@@ -357,3 +357,6 @@
 | F-730 | 🟢 A | 2026-11-28 | Intuición 337 — el esfuerzo propio sube el valor solo si la tarea termina; medir qué parte del flujo de autoservicio se completa (resúmenes y repositorio de Harvard; lectura débil) |
 | F-726 | 🟢 A | 2026-11-28 | Intuición 338 — comparar grupos solo sobre los mismos estímulos; si no, la diferencia puede ser de mezcla (resúmenes y respuesta de los autores; lectura débil) |
 | F-814 | 🟢 A | 2026-11-28 | Intuición 339 — bajar de nivel destruye más rentabilidad en el cliente alto; calcular lo que deja de aportar y ofrecer salida suave (resumen DOAJ y fichas; lectura débil) |
+| F-708 | 🟢 A | 2026-11-29 | Intuición 340 — una réplica de 23 laboratorios que da cero no se rescata con el subgrupo favorable; declarar el segmento antes de mirar (resúmenes, PMC y prensa; lectura débil) |
+| F-680 | 🟢 A | 2026-11-29 | Intuición 341 — el efecto que se achica a medida que se acumulan estudios se está desinflando; el color sirve por contraste, no por «activación» (resumen y PMC; lectura débil) |
+| F-736 | 🟢 A | 2026-11-29 | Intuición 342 — el sesgo del presente pesa más con esfuerzo que con dinero; atacar el trámite antes que el precio (resúmenes RePEc/Caltech/CESifo; lectura débil) |
