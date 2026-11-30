@@ -18,10 +18,10 @@ nuevo (por ejemplo con `/trinidad`) y crear o ampliar su node.
 | efectividad_nudges_comportamiento | 10 | 0 | 1 | 9 | no |
 | validez_predictiva_autocontrol_temprano | 3 | 0 | 1 | 2 | no |
 | fenomenos_psicologicos_aplicados_diseno | 2 | 0 | 1 | 1 | no |
-| fenomeno_el_nino_impacto_personas | 2 | 0 | 1 | 1 | no |
+| fenomeno_el_nino_impacto_personas | 3 | 0 | 1 | 2 | no |
 | mercado_seguros_peru_general | 1 | 0 | 1 | 0 | no |
 | seguros_parametricos_clima_hogares_peru | 1 | 0 | 1 | 0 | no |
 | seguros_empresariales_peru_mercado | 1 | 0 | 1 | 0 | no |
 | conciencia_cuantica_evidencia_hipotesis | 1 | 0 | 0 | 1 | no |
 
-*Última revisión: 2026-11-02 (43 consultas, 1 temas, 0 protocolos activos).*
+*Última revisión: 2026-11-30 (44 consultas, 12 temas, 0 protocolos activos).*
