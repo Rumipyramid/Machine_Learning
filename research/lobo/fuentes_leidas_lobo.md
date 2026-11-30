@@ -213,3 +213,153 @@
 | F-711 | 🟢 A | 2026-10-11 | Intuición 193 — réplicas directas con más poder no hallan el efecto Macbeth; el nulo bien hecho pesa más que el original |
 | F-751 | 🟢 A | 2026-10-11 | Intuición 194 — tras el Niño de 2017 la crisis aguda se disipa en ~12 meses; importa el momento del contacto (observacional) |
 | F-753 | 🟢 A | 2026-10-11 | Intuición 195 — el Niño de 2017 redujo el gasto en salud y educación de hogares rurales; el seguro vale por el recorte que evita |
+| F-727 | 🟢 A | 2026-10-12 | Intuición 196 — el coeficiente medio de aversión a la pérdida (~1,96) es punto de partida, no parámetro de producto; pedir dispersión y similitud con la decisión real |
+| F-542 | 🟢 A | 2026-10-12 | Intuición 197 — persuasión de GPT-4 con datos personales: real en debate de laboratorio, sin prueba de transferencia a conversión de ventas |
+| F-566 | 🟢 A | 2026-10-12 | Intuición 198 — un predictor flexible de elecciones diagnostica fallas de la teoría; no es teoría (lectura muy débil, solo ficha) |
+| F-745 | 🟢 A | 2026-10-13 | Intuición 199 — choque en gestación (El Niño, Ecuador): huella en talla y cognición años después; proteger consumo y nutrición del hogar (lectura débil) |
+| F-665 | 🟢 A | 2026-10-13 | Intuición 200 — réplica de campo: cualquier mensaje bate al silencio, la norma descriptiva no bate al mensaje estándar; medir lo caro contra lo simple (lectura débil) |
+| F-705 | 🟢 A | 2026-10-13 | Intuición 201 — priming de vejez (Bargh 1996) no replica con medición automática; hipótesis, no palanca (lectura débil) |
+| F-721 | 🟢 A | 2026-10-14 | Intuición 202 — la brecha pagar-vender se apaga y prende con el procedimiento y las réplicas se contradicen; el tamaño es del método (lectura débil) |
+| F-693 | 🟢 A | 2026-10-14 | Intuición 203 — priming de la taza caliente: n=41/53, réplicas multisitio sin efecto; pista, no palanca (lectura débil) |
+| F-582 | 🟢 A | 2026-10-14 | Intuición 204 — IA que ayuda dentro y daña fuera de su frontera; mapear el borde antes de desplegar (solo ficha, búsqueda fallida) |
+| F-682 | 🟢 A | 2026-10-15 | Intuición 205 — ceguera por falta de atención: la tarea absorbe y la mitad no ve lo evidente; probar avisos con la tarea real (lectura débil) |
+| F-676 | 🟢 A | 2026-10-15 | Intuición 206 — bouba/kiki robusto entre lenguas pero muestra por conveniencia; efecto universal ≠ palanca de venta (lectura débil) |
+| F-756 | 🟢 A | 2026-10-15 | Intuición 207 — clima-conflicto (Nature 2011): el resultado depende de decisiones del modelo y las réplicas discrepan (lectura débil) |
+| F-649 | 🟢 A | 2026-10-16 | Intuición 208 — Asch replica en 2023 (33% de error; incentivo lo baja a 25%, no a cero); réplica abierta que confirma el efecto de laboratorio |
+| F-740 | 🟢 A | 2026-10-16 | Intuición 209 — malvavisco: la asociación cae a la mitad en la réplica y dos tercios más con controles; restar contexto antes de tratar una conducta como palanca (lectura débil) |
+| F-1075 | 🟢 A | 2026-10-16 | Intuición 210 — programa de umbral +6% en ventas mientras dura; el retorno vive en la tasa y el perfil de canje (solo reseña de proveedor; lectura muy débil) |
+| F-700 | 🟢 A | 2026-10-17 | Intuición 211 — el nulo de 17 laboratorios con protocolo fijo pesa más que el estudio original (lápiz en la boca: 0,03 vs 0,82; lectura débil) |
+| F-552 | 🟢 A | 2026-10-17 | Intuición 212 — la muestra sintética acierta la media y falla dispersión, coeficientes y estabilidad (lectura débil) |
+| F-755 | 🟢 A | 2026-10-17 | Intuición 213 — estudio de caso del Niño Costero 2017: dice qué falló, no cuánta demanda hay (lectura débil) |
+| F-791 | 🟢 A | 2026-10-18 | Intuición 214 — seguro de inundación sube ~9-10% tras el evento y se apaga; vecinos a un tercio (lectura débil) |
+| F-1073 | 🟢 A | 2026-10-18 | Intuición 215 — canje de recompensas eleva compra antes y después, pero es observacional (lectura débil) |
+| F-585 | 🟢 A | 2026-10-18 | Intuición 216 — IA conversacional persuade con hechos, algunos inexactos (lectura débil) |
+| F-716 | 🟢 A | 2026-10-19 | Intuición 217 — el recuerdo del dolor sigue al pico y al final, no a la duración; cuidar el cierre del siniestro (observacional; lectura débil) |
+| F-646 | 🟢 A | 2026-10-19 | Intuición 218 — el diseño escalonado evalúa lo ya desplegado; pedir plan de análisis antes de aceptar el piloto (lectura débil) |
+| F-679 | 🟢 A | 2026-10-19 | Intuición 219 — el efecto del rojo sobre el desempeño no sobrevive a réplicas ni a corrección por sesgo de publicación (lectura débil) |
+| F-1082 | 🟢 A | 2026-10-20 | Intuición 220 — gamificar en tienda sin compromiso real puede bajar el uso de la oferta; el quiz es fricción (lectura débil) |
+| F-596 | 🟢 A | 2026-10-20 | Intuición 221 — Machine behaviour es un marco (Tinbergen), no un hallazgo; pedir el experimento (lectura débil) |
+| F-657 | 🟢 A | 2026-10-20 | Intuición 222 — Stanford: guardias instruidos y datos sesgados; el guion indujo la conducta; disputa abierta (lectura débil) |
+| F-706 | 🟢 A | 2026-10-21 | Intuición 223 — el priming de la caminata lenta aparece solo si el experimentador espera lentitud; quien mide no debe saber el grupo (lectura débil) |
+| F-678 | 🟢 A | 2026-10-21 | Intuición 224 — color-emoción: patrón casi universal (r = 0,88) pero el país predice más allá; partir de lo común y probar lo local (lectura débil) |
+| F-713 | 🟢 A | 2026-10-21 | Intuición 225 — Many Labs: 10 de 13 efectos replican, los de priming no; la replicabilidad vive en el efecto (lectura débil) |
+| F-732 | 🟢 A | 2026-10-22 | Intuición 226 — el verbo de la pregunta moldea el recuerdo; neutralizar el guion del siniestro (secundarias; lectura débil) |
+| F-568 | 🟢 A | 2026-10-22 | Intuición 227 — completitud: medir cuánto de lo predecible explica un modelo antes de afinarlo (solo resumen; lectura débil) |
+| F-749 | 🟢 A | 2026-10-22 | Intuición 228 — clima y brotes: alerta temprana, no tarifa; diseño asociacional (lectura débil) |
+| F-648 | 🟢 A | 2026-10-23 | Intuición 229 — la conformidad varía con cultura y época; no trasladar un efecto social sin medición local (resúmenes; lectura débil) |
+| F-650 | 🟢 A | 2026-10-23 | Intuición 230 — Milgram: guion improvisado según Perry y réplica de Burger solo hasta 150 V (reseñas; lectura débil) |
+| F-746 | 🟢 A | 2026-10-23 | Intuición 231 — choque temprano daña por ingreso y dieta; la transferencia no mitigó (año de la ficha sin confirmar; lectura débil) |
+| F-659 | 🟢 A | 2026-10-24 | Intuición 232 — efecto espectador: g = −0,35 que se atenúa con peligro claro, agresor o costo físico; ubicar el caso en sus condiciones (resumen y reseñas; lectura débil) |
+| F-586 | 🟢 A | 2026-10-24 | Intuición 233 — diálogo con IA: −20% de creencia conspirativa, sostenido 2 meses; capacidad neutra, decide la exactitud (resumen; lectura débil) |
+| F-1071 | 🟢 A | 2026-10-24 | Intuición 234 — gamificación vs. cupón: menos en el pico, más rastro al retirar; medir lo que queda (resumen; lectura débil) |
+| F-687 | 🟢 A | 2026-10-25 | Intuición 235 — el Stroop es un efecto robusto, pero robusto no es útil: preguntar qué decisión del cliente cambia (lectura débil) |
+| F-677 | 🟢 A | 2026-10-25 | Intuición 236 — correspondencias entre sentidos: hipótesis de diseño por probar con clientes reales (lectura débil) |
+| F-758 | 🟢 A | 2026-10-25 | Intuición 237 — sequía y violencia de pareja: el choque climático es choque de hogar; segmentar por quién queda más expuesto (lectura débil) |
+| F-555 | 🟢 A | 2026-10-26 | Intuición 238 — la IA que produce más no prueba que se comprenda más; preguntar en qué papel actúa y qué juicio humano sustituye (marco teórico; lectura débil) |
+| F-584 | 🟢 A | 2026-10-26 | Intuición 239 — el lego sigue más el consejo algorítmico, el experto menos y pierde precisión; probar por segmento (resumen; lectura débil) |
+| F-1066 | 🟢 A | 2026-10-26 | Intuición 240 — progreso dotado: cifras del ledger sin confirmar y sin réplica a la vista; no trasladar a seguros (secundarias; lectura débil) |
+| F-580 | 🟢 A | 2026-10-27 | Intuición 241 — la IA generativa sube +34% al novato y poco al experto; preguntar quién gana (cifra final sin confirmar; lectura débil) |
+| F-548 | 🟢 A | 2026-10-27 | Intuición 242 — el modelo que imita al público falla con grupos concretos (mayores, viudos); pedir el error por grupo (lectura débil) |
+| F-1079 | 🟢 A | 2026-10-27 | Intuición 243 — la tasa de canje mide a quien participa, no el efecto; pedir el grupo comparable (lectura débil) |
+| F-720 | 🟢 A | 2026-10-28 | Intuición 244 — la mera exposición tiene forma de U invertida; medir la curva de contactos antes de subir la frecuencia (resumen; lectura débil) |
+| F-731 | 🟢 A | 2026-10-28 | Intuición 245 — el efecto IKEA se replica en dirección, no en magnitud; medir abandono en cotizadores configurables (nota breve; lectura débil) |
+| F-744 | 🟢 A | 2026-10-28 | Intuición 246 — El Niño 1997-98 frenó el crecimiento infantil en hogares inundables de Tumbes; segmentar por vulnerabilidad del hogar (lectura débil) |
+| F-717 | 🟢 A | 2026-10-29 | Intuición 247 — cuidar el cierre de la experiencia: mejora el recuerdo y sube algo el retorno (resumen; lectura débil) |
+| F-698 | 🟢 A | 2026-10-29 | Intuición 248 — el power posing sobrevive solo en ánimo declarado y lo defiende su autora; pedir control neutro y medida objetiva (secundarias; lectura débil) |
+| F-652 | 🟢 A | 2026-10-29 | Intuición 249 — Milgram en Polonia: ~90% con tope de 150 V y 80 personas; usar la dirección, no la cifra (prensa y resúmenes; lectura débil) |
+| F-729 | 🟢 A | 2026-10-30 | Intuición 250 — el efecto señuelo no aparece cuando el producto se experimenta; probar en el formato real (ficha y resumen; lectura débil) |
+| F-658 | 🟢 A | 2026-10-30 | Intuición 251 — Stanford: el liderazgo dio a los guardias una causa; revisar cómo enmarcan los supervisores (repositorio y notas; lectura débil) |
+| F-733 | 🟢 A | 2026-10-30 | Intuición 252 — las advertencias frenan la desinformación solo a veces; guion de siniestros neutro (ficha y PubMed; lectura débil) |
+| F-670 | 🟢 A | 2026-10-31 | Intuición 253 — el «tiempo lento» del miedo es memoria, no percepción; contrastar el relato del siniestro con registros (ficha y PMC; lectura débil) |
+| F-655 | 🟢 A | 2026-10-31 | Intuición 254 — Milgram como seguidismo comprometido; corregir la causa que da el líder (ficha y resumen; lectura débil) |
+| F-1076 | 🟢 A | 2026-10-31 | Intuición 255 — lealtad: autoselección y erosión a 6-9 meses; comparar contra no afiliados y medir a 9-12 meses (resumen; lectura débil) |
+| F-560 | 🟢 A | 2026-11-01 | Intuición 256 — una muestra sintética parece representativa si responde casi al azar; comparar contra el azar (resumen de NeurIPS; lectura débil) |
+| F-569 | 🟢 A | 2026-11-01 | Intuición 257 — un predictor que acierta sirve para generar hipótesis, no para explicar (ficha y resúmenes; lectura débil) |
+| F-695 | 🟢 A | 2026-11-01 | Intuición 258 — las poses de poder sobreviven solo en lo declarado; no diseñar sobre conducta (resúmenes y secundarias; lectura débil) |
+| F-545 | 🟢 A | 2026-11-02 | Intuición 259 — un modelo replica el promedio pero puede distorsionar la dispersión; pedir la distorsión por conducta (resumen; lectura débil) |
+| F-696 | 🟢 A | 2026-11-02 | Intuición 260 — réplica ciega con N = 200: sube lo declarado, no la conducta; pesar la réplica grande (PDF y prensa; lectura débil) |
+| F-741 | 🟢 A | 2026-11-02 | Intuición 261 — la letra difícil no mejora el razonamiento al sumar 16 réplicas; no meter fricción sin probarla (resúmenes; lectura débil) |
+| F-567 | 🟢 A | 2026-11-03 | Intuición 262 — datos sesgados producen modelos que aprenden el sesgo; preguntar cómo se recogió el dato (texto abierto PMC; lectura débil) |
+| F-579 | 🟢 A | 2026-11-03 | Intuición 263 — delegar a la IA por metas vagas sube la trampa; barreras explícitas y auditoría (fichas y resúmenes; lectura débil) |
+| F-583 | 🟢 A | 2026-11-03 | Intuición 264 — se abandona al algoritmo tras su primer error visible; planear ese momento (resúmenes; lectura débil) |
+| F-1080 | 🟢 A | 2026-11-04 | Intuición 265 — la membresía vende por cómo la vive el cliente y la cuota lo ata; separar valor real de costo hundido (resúmenes y SSRN; lectura débil) |
+| F-668 | 🟢 A | 2026-11-04 | Intuición 266 — la carga mental acorta o alarga el tiempo percibido según si avisaron; medir duración real y recordada (resúmenes y fichas; lectura débil) |
+| F-701 | 🟢 A | 2026-11-04 | Intuición 267 — sonreír mueve poco la emoción; no diseñar sobre un efecto pequeño y variable (PubMed y tesis previa; lectura débil) |
+| F-663 | 🟢 A | 2026-11-05 | Intuición 268 — la disonancia cognitiva no replicó en 39 laboratorios; no diseñar compromisos sobre esa teoría (abstracts; lectura débil) |
+| F-757 | 🟢 A | 2026-11-05 | Intuición 269 — vínculo clima-conflicto en disputa; plan con escenarios para ambos lados (prensa y resúmenes; lectura débil) |
+| F-546 | 🟢 A | 2026-11-05 | Intuición 270 — el ensayo de «IA reemplaza participantes» era más cauto que su titular; usar muestras sintéticas para pilotear (abstracto y críticas; lectura débil) |
+| F-669 | 🟢 A | 2026-11-06 | Intuición 271 — la emoción acelera el reloj interno pero no se separa de la atención; medir tiempo real y recordado (fichas y citas; lectura débil) |
+| F-692 | 🟢 A | 2026-11-06 | Intuición 272 — una crítica teórica pide predicciones comprobables antes de diseñar sobre «el cuerpo influye» (abstract y réplica; lectura débil) |
+| F-1070 | 🟢 A | 2026-11-06 | Intuición 273 — el programa de lealtad mueve al cliente ligero, no al intensivo; mirar el tercer mes (abstract y resumen de la autora; lectura débil) |
+| F-723 | 🟢 A | 2026-11-07 | Intuición 274 — la aversión a la pérdida no está probada como regla; parte es inercia: probar inercia antes de encuadrar como pérdida (abstract y comentarios; lectura débil) |
+| F-739 | 🟢 A | 2026-11-07 | Intuición 275 — una correlación nacida de pocos niños de un solo ambiente se encogió en la réplica grande con controles (resúmenes y prensa; lectura débil) |
+| F-551 | 🟢 A | 2026-11-07 | Intuición 276 — un modelo de lenguaje acierta lo estándar y falla con variaciones mínimas; probar con casos reformulados (preprint, PMC y prensa; lectura débil) |
+| F-714 | 🟢 A | 2026-11-08 | Intuición 277 — el efecto pesa más que la muestra; asumir que el tamaño real es una fracción del publicado (abstracts y fichas; lectura débil) |
+| F-750 | 🟢 A | 2026-11-08 | Intuición 278 — el daño climático se concentra en embarazadas y hogares pobres; dirigir la alerta al grupo (resumen y fichas; lectura débil) |
+| F-686 | 🟢 A | 2026-11-08 | Intuición 279 — con un solo estímulo no se separa persona de ejemplo; probar varios mensajes (PMC y resúmenes; lectura débil) |
+| F-660 | 🟢 A | 2026-11-09 | Intuición 280 — en conflictos reales grabados casi siempre alguien interviene; no asumir que la gente mira (resúmenes y prensa; lectura débil) |
+| F-540 | 🟢 A | 2026-11-09 | Intuición 281 — rastrear la cita de una cifra redonda de fracaso antes de usarla; suele ser un eco (ficha y secundarias; lectura débil) |
+| F-800 | 🟢 A | 2026-11-09 | Intuición 282 — el seguro indexado no se vende solo: mirar riesgo de base, subsidio y paquete con crédito (resumen y fichas; lectura débil) |
+| F-667 | 🟢 A | 2026-11-10 | Intuición 283 — parte de la ley de Vierordt la produce el orden aleatorio del protocolo; probar el orden real del producto (resumen y comentario; lectura débil) |
+| F-722 | 🟢 A | 2026-11-10 | Intuición 284 — la brecha pagar-vender persiste con entrenamiento; asumir que el que ya tiene el bien lo valora más (resumen y fichas; lectura débil) |
+| F-597 | 🟢 A | 2026-11-10 | Intuición 285 — simulaciones con modelos de lenguaje: explorar sí, confirmar no; cinco problemas abiertos (resumen y metadatos; lectura débil) |
+| F-702 | 🟢 A | 2026-11-11 | Intuición 286 — sonreír a propósito sube poco la felicidad declarada y el método discreto no lo prueba; preguntar si el efecto funciona sin que el cliente sepa que lo miden (resúmenes y prensa; lectura débil) |
+| F-737 | 🟢 A | 2026-11-11 | Intuición 287 — elegir no crea ilusión de control en 17 experimentos; medir si el cliente cree que las opciones son distintas (resúmenes y fichas; lectura débil) |
+| F-703 | 🟢 A | 2026-11-11 | Intuición 288 — el peso del objeto no sube la importancia percibida (d = 0,03 en la réplica grande); no pagar por «peso» en materiales (resúmenes y atlas de réplicas; lectura débil) |
+| F-674 | 🟢 A | 2026-11-12 | Intuición 289 — una barra de progreso animada acorta la espera percibida; vale para esperas de segundos y se mide con abandono real (resúmenes y prensa; lectura débil) |
+| F-691 | 🟢 A | 2026-11-12 | Intuición 290 — que algo se active junto al resultado no prueba que lo cause; se prueba quitándolo (resumen y comentarios; lectura débil) |
+| F-572 | 🟢 A | 2026-11-12 | Intuición 291 — los sesgos de un modelo de lenguaje caducan con la versión; repetir la prueba en el modelo que se usará (resúmenes y fichas; lectura débil) |
+| F-685 | 🟢 A | 2026-11-13 | Intuición 292 — un promedio puede esconder dos grupos estables; mirar la distribución y el formato de respuesta antes de usarlo (resumen y fichas; lectura débil) |
+| F-591 | 🟢 A | 2026-11-13 | Intuición 293 — un catálogo de usos de IA sirve de mapa para pilotos, no de prueba de ahorro; mirar la fecha (resúmenes y fichas; lectura débil) |
+| F-577 | 🟢 A | 2026-11-13 | Intuición 294 — el puntaje de un modelo no dice el mecanismo; cambiar la pregunta para ver si falla por cautela o acierta por sesgo (resúmenes y prensa; lectura débil) |
+| F-748 | 🟢 A | 2026-11-14 | Intuición 295 — atar un producto climático solo a las enfermedades con vínculo probado con El Niño; el pronóstico estacional sirve de disparador (resumen y fichas; lectura débil) |
+| F-747 | 🟢 A | 2026-11-14 | Intuición 296 — el costo de salud de El Niño se mide por día y por grado con datos de un hospital (+8% por °C en Lima); la anomalía pesa más que la temperatura (resumen y prensa; lectura débil) |
+| F-564 | 🟢 A | 2026-11-14 | Intuición 297 — cambiar la instrucción para ver si un modelo imita la decisión o recuerda el examen (nota de la revista y prensa; lectura débil) |
+| F-688 | 🟢 A | 2026-11-15 | Intuición 298 — un efecto robusto en el promedio puede ser inútil para clasificar personas; pedir fiabilidad test-retest antes de segmentar (resumen y fichas; lectura débil) |
+| F-699 | 🟢 A | 2026-11-15 | Intuición 299 — la sonrisa forzada solo funcionó sin cámara; preguntar si un efecto sobrevive cuando el cliente se sabe observado (resúmenes e informe de réplica; lectura débil) |
+| F-573 | 🟢 A | 2026-11-15 | Intuición 300 — un modelo de lenguaje tiene sesgos humanos de decisión; sirve para ensayar mensajes y obliga a auditar al agente (resumen, PubMed y preprint; lectura débil) |
+| F-718 | 🟢 A | 2026-11-16 | Intuición 301 — se recuerda el peor momento y el cierre, no la duración; diseñar el cierre del siniestro (resúmenes y fichas; lectura débil) |
+| F-544 | 🟢 A | 2026-11-16 | Intuición 302 — la muestra sintética imita al subgrupo promedio; probar la fidelidad en cada segmento (resumen y fichas; lectura débil) |
+| F-654 | 🟢 A | 2026-11-16 | Intuición 303 — la desobediencia se juega en el primer pedido de parar; en retención, atender el primer reclamo (resumen y secundarias; lectura débil) |
+| F-735 | 🟢 A | 2026-11-17 | Intuición 304 — la impaciencia medida mezcla desconfianza en el pago, liquidez y preferencia pura; separar antes de segmentar o tarifar (resumen y fichas; lectura débil) |
+| F-683 | 🟢 A | 2026-11-17 | Intuición 305 — la mitad no nota el cambio de interlocutor; en el traspaso bot-humano se protege el contexto, no la cara (resumen y reseñas; lectura débil) |
+| F-690 | 🟢 A | 2026-11-17 | Intuición 306 — la cognición encarnada son seis tesis con respaldo desigual; la de descarga en el entorno es la útil (resumen y copia en PhilArchive; lectura débil) |
+| F-671 | 🟢 A | 2026-11-18 | Intuición 307 — lo distinto se siente más largo en milisegundos; no estirar el efecto a esperas de días; dos explicaciones rivales piden jugadas distintas (resumen y fichas; lectura débil) |
+| F-1068 | 🟢 A | 2026-11-18 | Intuición 308 — el programa de lealtad compra conducta, no actitud; la renovación comprada no repara la desconfianza (resumen; texto cerrado; lectura débil) |
+| F-651 | 🟢 A | 2026-11-18 | Intuición 309 — una réplica cortada en un punto seguro mide un indicador temprano y presta el resto; cuidado con pilotos que proyectan la venta desde el clic (resumen, nota APA y comentarios; lectura débil) |
+| F-709 | 🟢 A | 2026-11-19 | Intuición 310 — si los defensores de un efecto diseñan la prueba y da cero, no es palanca de diseño; la fatiga declarada sí parece moderar (resúmenes y fichas; lectura débil) |
+| F-574 | 🟢 A | 2026-11-19 | Intuición 311 — un modelo de lenguaje se equivoca distinto que una persona; clasificar sus errores antes de usarlo para simular clientes (resumen y prensa; lectura débil) |
+| F-704 | 🟢 A | 2026-11-19 | Intuición 312 — antes de culpar a la muestra, verificar que el efecto exista; las interacciones rasgo-tratamiento se caen primero (resúmenes y reseña; lectura débil) |
+| F-1067 | 🟢 A | 2026-11-20 | Intuición 313 — el avance regalado acelera la meta si es creíble y proporcional; tras el canje, reabrir meta (ficha y resúmenes; lectura débil) |
+| F-719 | 🟢 A | 2026-11-20 | Intuición 314 — la repetición construye simpatía, no comprensión; no cierra la desconfianza (resúmenes y secundarias; lectura débil) |
+| F-656 | 🟢 A | 2026-11-20 | Intuición 315 — quien no cree el escenario obedece más; una prueba sin nada en juego infla la aceptación (resúmenes y prensa; lectura débil) |
+| F-1077 | 🟢 A | 2026-11-21 | Intuición 316 — bajar de nivel cuesta más lealtad de la que gana subir; diseñar la salida de los niveles antes de lanzarlos (resúmenes y citas; lectura débil) |
+| F-1072 | 🟢 A | 2026-11-21 | Intuición 317 — un push puede subir más el canje que la venta; medir venta neta del costo del premio, por segmento (resumen oficial; lectura débil) |
+| F-710 | 🟢 A | 2026-11-21 | Intuición 318 — la fama de un estudio mide novedad, no solidez; pedir muestra y réplica antes que la revista (reseñas y prensa; lectura débil) |
+| F-571 | 🟢 A | 2026-11-22 | Intuición 319 — un modelo más coherente que las personas es mal espejo del cliente; probarlo con el encuadre real del precio (resumen y columna VoxEU; lectura débil) |
+| F-799 | 🟢 A | 2026-11-22 | Intuición 320 — si bajar el precio no masifica, el freno es confianza y liquidez; invertir en el canal confiable y en el momento de cobro (resúmenes y reporte NY Fed; lectura débil) |
+| F-792 | 🟢 A | 2026-11-22 | Intuición 321 — el seguro protege comida en el pobre y patrimonio en el menos pobre; dos promesas, y no citar cifras de borrador (resúmenes NBER; lectura débil) |
+| F-598 | 🟢 A | 2026-11-23 | Intuición 322 — el agente de IA aprueba el 99,8% de los controles de atención; verificar que respondió una persona antes de decidir con una encuesta online (resumen y comentarios; lectura débil) |
+| F-653 | 🟢 A | 2026-11-23 | Intuición 323 — la obediencia promedio de Milgram fue 43,6%, no 65%; buscar el rango entre condiciones antes de citar la cifra icónica (resumen y PMC; lectura débil) |
+| F-575 | 🟢 A | 2026-11-23 | Intuición 324 — resolver una prueba de «leer la mente» no prueba comprensión; probar al agente con casos reformulados (PubMed, preprint y revisiones; lectura débil) |
+| F-694 | 🟢 A | 2026-11-24 | Intuición 325 — la compresa caliente no vuelve generosa a la gente; pedir réplicas directas, no conceptuales, antes de invertir en «ambiente cálido» (resumen y comentarios; lectura débil) |
+| F-724 | 🟢 A | 2026-11-24 | Intuición 326 — la aversión a la pérdida se achica con el conocimiento del atributo; encuadrar en pérdidas rinde más con el novato y el mayor (resumen y nota de prensa; lectura débil) |
+| F-666 | 🟢 A | 2026-11-24 | Intuición 327 — una espera se juzga contra las esperas previas; comunicar consistencia, no el récord (resumen y PMC; lectura débil) |
+| F-681 | 🟢 A | 2026-11-25 | Intuición 330 — los principios de agrupamiento visual son sólidos y sus explicaciones viejas no; diseñar la cotización con el fenómeno y probar cuál gana cuando chocan (resumen y fichas; lectura débil) |
+| F-581 | 🟢 A | 2026-11-25 | Intuición 329 — la IA generativa acelera tareas cerradas y el 68% entrega el borrador sin editar; medir el piloto con el contexto real y revisar contenido (documento de trabajo; lectura media) |
+| F-662 | 🟢 A | 2026-11-25 | Intuición 328 — el incentivo chico puede hacer creer en lo hecho y el grande solo compra la conducta; el clásico es frágil, probar en piloto (resúmenes y textos docentes; lectura débil) |
+| F-725 | 🟢 A | 2026-11-26 | Intuición 331 — el peso de la pérdida cambia con el rango de montos mostrado; la atenuación resiste, la inversión no replicó; probar el encuadre con dos menús (resumen, PMC, crítica y réplica; lectura débil) |
+| F-1069 | 🟢 A | 2026-11-26 | Intuición 332 — corregir la autoselección divide por siete el efecto de un programa de lealtad; preguntar cuánto gastaría el afiliado sin afiliarse (resúmenes y nota de prensa; lectura débil) |
+| F-712 | 🟢 A | 2026-11-26 | Intuición 333 — la fuerza de la evidencia original y lo sorprendente del efecto predicen la réplica; dividir el efecto publicado por dos al planificar (resúmenes y repositorios; lectura débil) |
+| F-715 | 🟢 A | 2026-11-27 | Intuición 334 — se prefiere más dolor con mejor final; la prueba fue con dolor leve y breve: probar el cierre suave del siniestro midiendo renovación (resúmenes y reseñas; lectura débil) |
+| F-743 | 🟢 A | 2026-11-27 | Intuición 335 — El Niño resta en unos países, suma en otros y sube precios: preguntar quién pierde y por qué canal (resúmenes FMI y RePEc; lectura débil) |
+| F-1074 | 🟢 A | 2026-11-27 | Intuición 336 — la caducidad de puntos sube la compra solo en el cliente con holgura; segmentar por capacidad de respuesta (fichas y página de la autora; lectura débil) |
+| F-730 | 🟢 A | 2026-11-28 | Intuición 337 — el esfuerzo propio sube el valor solo si la tarea termina; medir qué parte del flujo de autoservicio se completa (resúmenes y repositorio de Harvard; lectura débil) |
+| F-726 | 🟢 A | 2026-11-28 | Intuición 338 — comparar grupos solo sobre los mismos estímulos; si no, la diferencia puede ser de mezcla (resúmenes y respuesta de los autores; lectura débil) |
+| F-1078 | 🟢 A | 2026-11-28 | Intuición 339 — bajar de nivel destruye más rentabilidad en el cliente alto; calcular lo que deja de aportar y ofrecer salida suave (resumen DOAJ y fichas; lectura débil) |
+| F-708 | 🟢 A | 2026-11-29 | Intuición 340 — una réplica de 23 laboratorios que da cero no se rescata con el subgrupo favorable; declarar el segmento antes de mirar (resúmenes, PMC y prensa; lectura débil) |
+| F-680 | 🟢 A | 2026-11-29 | Intuición 341 — el efecto que se achica a medida que se acumulan estudios se está desinflando; el color sirve por contraste, no por «activación» (resumen y PMC; lectura débil) |
+| F-736 | 🟢 A | 2026-11-29 | Intuición 342 — el sesgo del presente pesa más con esfuerzo que con dinero; atacar el trámite antes que el precio (resúmenes RePEc/Caltech/CESifo; lectura débil) |
+| F-742 | 🟢 A | 2026-11-30 | Intuición 343 — el costo de un desastre dura más de cinco años; presupuestar renovaciones y cobranza deprimidas, no solo siniestros (resumen y notas de Dartmouth/NSF; lectura débil). Cierra el nivel 🟢A del ciclo |
+| F-517 | 🔵 B | 2026-11-30 | Intuición 344 — la IA mejora la idea individual y homogeniza el conjunto; medir la dispersión de las propuestas (repositorio y resúmenes; lectura débil) |
+| F-684 | 🔵 B | 2026-11-30 | Intuición 345 — las cantidades se comparan por proporción; diseñar recargos y escalas en saltos proporcionales (resúmenes y citas; lectura débil) |

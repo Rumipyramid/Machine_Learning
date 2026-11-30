@@ -3,8 +3,8 @@
   {
    "id": "behavioral-design-estado-disciplina",
    "type": "node",
-   "lines": 327,
-   "cites": 12,
+   "lines": 328,
+   "cites": 13,
    "design": false
   },
   {
@@ -94,7 +94,7 @@
   {
    "id": "fenomenos-psicologicos",
    "type": "node",
-   "lines": 561,
+   "lines": 562,
    "cites": 115,
    "design": false
   },
@@ -127,6 +127,13 @@
    "design": false
   },
   {
+   "id": "lealtad-gamificacion-recompensas-retail",
+   "type": "node",
+   "lines": 222,
+   "cites": 44,
+   "design": false
+  },
+  {
    "id": "material-visual-venta-consultiva",
    "type": "node",
    "lines": 379,
@@ -143,7 +150,7 @@
   {
    "id": "mecanismos-seguros-salud",
    "type": "node",
-   "lines": 358,
+   "lines": 359,
    "cites": 57,
    "design": false
   },
@@ -164,7 +171,7 @@
   {
    "id": "proyecto-back-to-basics-ffvv-vida",
    "type": "node",
-   "lines": 940,
+   "lines": 984,
    "cites": 34,
    "design": false
   },
@@ -192,7 +199,7 @@
   {
    "id": "tendencias-diseno-innovacion",
    "type": "node",
-   "lines": 1124,
+   "lines": 1125,
    "cites": 266,
    "design": true
   },
@@ -9815,6 +9822,411 @@
    "autor": "Gestión (cita a un directivo que cita a Ipsos)",
    "anio": "2023",
    "huerfana": false
+  },
+  {
+   "id": "F-1066",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Endowed Progress Effect: How Artificial Advancement Increases Effort (revista JCR según fuente secundaria; vol. no verificado)",
+   "autor": "Nunes, J. C. & Drèze, X.",
+   "anio": "2006",
+   "huerfana": false
+  },
+  {
+   "id": "F-1067",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Goal-Gradient Hypothesis Resurrected: Purchase Acceleration, Illusionary Goal Progress, and Customer Retention (Journal of Marketing Res",
+   "autor": "Kivetz, R.; Urminsky, O.; Zheng, Y.",
+   "anio": "2006",
+   "huerfana": false
+  },
+  {
+   "id": "F-1068",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "40 years of loyalty programs: how effective are they? Generalizations from a meta-analysis (J. Acad. Mark. Sci. 50(1):147-173; DOI 10.1007/s",
+   "autor": "Belli, A. et al.",
+   "anio": "2022",
+   "huerfana": false
+  },
+  {
+   "id": "F-1069",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Do loyalty programs really enhance behavioral loyalty? An empirical analysis accounting for self-selecting members (Int. J. Res. Mark. 24(1)",
+   "autor": "Leenheer, J.; van Heerde, H.; Bijmolt, T.; Smidts, A.",
+   "anio": "2007",
+   "huerfana": false
+  },
+  {
+   "id": "F-1070",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Long-Term Impact of Loyalty Programs on Consumer Purchase Behavior and Loyalty (J. Mark. 71(4):19-35)",
+   "autor": "Liu, Y.",
+   "anio": "2007",
+   "huerfana": false
+  },
+  {
+   "id": "F-1071",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Fun Shopping: A Randomized Field Experiment on Gamification (Inf. Syst. Res. 34(2):766-785; DOI 10.1287/isre.2022.1147)",
+   "autor": "Ho, Y.-J.; Liu, S.; Wang, L.",
+   "anio": "2023",
+   "huerfana": false
+  },
+  {
+   "id": "F-1072",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "How push messaging impacts consumer spending and reward redemption in store-loyalty programs (*International Journal of Research in Marketin",
+   "autor": "Bies, Suzanne; Bronnenberg, Bart J.; Gijsbrechts, Els",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1073",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Estudio sobre canje de recompensas en programa sin caducidad (Int. J. Res. Mark.; título exacto no verificado)",
+   "autor": "Dorotic, M.; Verhoef, P. C. et al. (lista completa no verificada)",
+   "anio": "2014",
+   "huerfana": false
+  },
+  {
+   "id": "F-1074",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Estudio sobre caducidad de puntos (Marketing Letters 28(4); título exacto no verificado)",
+   "autor": "Breugelmans, E. & Liu-Thompkins, Y.",
+   "anio": "2017",
+   "huerfana": false
+  },
+  {
+   "id": "F-1075",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Efecto de ventas de un programa de frecuencia de retail (título y revista no verificados; leído solo vía revisión secundaria)",
+   "autor": "Taylor, G. A. & Neslin, S. A.",
+   "anio": "2005",
+   "huerfana": false
+  },
+  {
+   "id": "F-1076",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Grocery retail loyalty program effects: self-selection or purchase behavior change? (J. Acad. Mark. Sci.)",
+   "autor": "Autores no confirmados en la búsqueda (atribución de memoria, sin verificar: Meyer-Waarden & Benavent)",
+   "anio": "2009",
+   "huerfana": false
+  },
+  {
+   "id": "F-1077",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Does Customer Demotion Jeopardize Loyalty? (*Journal of Marketing* 73(3):69-85; DOI 10.1509/jmkg.73.3.69) — ⚠️ volumen, páginas y DOI añadid",
+   "autor": "Wagner, T.; Hennig-Thurau, T.; Rudolph, T.",
+   "anio": "2009",
+   "huerfana": false
+  },
+  {
+   "id": "F-1078",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Estudio de retiro de estatus en banco minorista de Corea del Sur (Asia Marketing Journal 22(1))",
+   "autor": "Chang (nombre completo no verificado)",
+   "anio": "2020",
+   "huerfana": false
+  },
+  {
+   "id": "F-1079",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Designing successful temporary loyalty programs: An exploratory study on retailer and country differences (Int. J. Res. Mark.; año inferido ",
+   "autor": "Autores no verificados",
+   "anio": "2022",
+   "huerfana": false
+  },
+  {
+   "id": "F-1080",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Impacto de programas de suscripción en la conducta del cliente (J. Mark. Res.; año 2022/2023 según la fuente)",
+   "autor": "Iyengar, R.; Park, Y.-H.; Yu, Q. (título exacto no verificado)",
+   "anio": "2022",
+   "huerfana": false
+  },
+  {
+   "id": "F-1081",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Suscripción y conducta de compra en un gran retailer en línea (PACIS 2023; título exacto no verificado)",
+   "autor": "Fang; Wang; Wang; Leung",
+   "anio": "2023",
+   "huerfana": false
+  },
+  {
+   "id": "F-1082",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Gamified in-store mobile marketing: The mixed effect of gamified point-of-purchase advertising (J. Retail. Consum. Serv. 50:298-304)",
+   "autor": "Högberg, J., Shams, P. & Wästlund, E.",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1083",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Gamified loyalty programs in online grocery retail: A mixed-methods investigation of consumer engagement and behaviour (J. Retail. Consum. S",
+   "autor": "Autores no verificados",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1084",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "How does gamification affect customer behavior and revenue?",
+   "autor": "Autores y revista no verificados",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1085",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Gamificación y compra por impulso en Taobao/Tmall (PACIS 2019)",
+   "autor": "Autores no verificados",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1086",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Mecánicas de gamificación en compra grupal en línea (AMCIS 2019; Pinduoduo)",
+   "autor": "Autores no verificados",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1087",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "'I Am So Done' — Starbucks New Reward Program Has Customers Fuming",
+   "autor": "The Takeout",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1088",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "Starbucks Rewards program changes 3/10/2026 (hilo y nota)",
+   "autor": "Slickdeals (foro de usuarios)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1089",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Starbucks Rewards changes devaluation elite status",
+   "autor": "One Mile at a Time",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1090",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Starbucks defends changes to rewards program; The new Starbucks Rewards program confused a lot of people",
+   "autor": "Fast Casual / Motley Fool",
+   "anio": "2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1091",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Shoppers Drug Mart controversy (Optimum)",
+   "autor": "Castanet Kamloops (Canadian Press)",
+   "anio": "2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1092",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Have loyalty programs fallen miles behind customer needs?",
+   "autor": "Canadian Grocer",
+   "anio": "2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1093",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "CMA probe into supermarket loyalty comes to nothing",
+   "autor": "Decision Marketing (UK)",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1094",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Supermarkets hike prices to make loyalty card customers feel like they are getting a discount, new study claims",
+   "autor": "City A.M. (sobre estudio de Which?)",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1095",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Formulario 10-K FY2016",
+   "autor": "Starbucks Corp.",
+   "anio": "2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1096",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Starbucks brings back chance to win free coffee (y nota 2017 'confused a lot of people')",
+   "autor": "Motley Fool (citando llamadas de resultados de Starbucks)",
+   "anio": "2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1097",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "Starbucks Loyalty Program: Complete Breakdown of the 2026 Rewards Overhaul",
+   "autor": "Joy.so (blog de proveedor de lealtad)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1098",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Amazon Prime vs Walmart+ (informes de CIRP en Substack)",
+   "autor": "CIRP (Consumer Intelligence Research Partners)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1099",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Notas sobre Mifarma/Inkafarma (Monedero del Ahorro >12 M de suscriptores; ingresos 3T2020 +9,6%)",
+   "autor": "Peru Retail",
+   "anio": "2020",
+   "huerfana": false
+  },
+  {
+   "id": "F-1100",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Cencosud cambia su programa de puntos: duplica la acumulación y reduce el mínimo para canjear",
+   "autor": "Peru Retail",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1101",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Grupo Falabella dice adiós a CMR Puntos y presenta Fpuntos",
+   "autor": "Peru Retail",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1102",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Pasivos del retail por canje de puntos superan los US$ 60 millones",
+   "autor": "Diario Financiero",
+   "anio": "2011",
+   "huerfana": true
+  },
+  {
+   "id": "F-1103",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Programas de fidelización prefieren descuentos en productos",
+   "autor": "Nielsen (citado por Diario Financiero / CERET U. de Chile)",
+   "anio": "2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1104",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "More than 50% of Middle East and Africa consumers in loyalty programmes want freebies",
+   "autor": "Euromonitor International",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1105",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Loyalty programmes draw in shoppers",
+   "autor": "Business Report / Nielsen",
+   "anio": "2017",
+   "huerfana": false
+  },
+  {
+   "id": "F-1106",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "The Sisyphean tasks of Pinduoduo's gamification (partes 1 y 2)",
+   "autor": "ChinaTalk",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1107",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Loyalty plans emerge as new battleground for drug chains (y notas afines)",
+   "autor": "Chain Drug Review",
+   "anio": "2013",
+   "huerfana": false
+  },
+  {
+   "id": "F-1108",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "QSR gamification mechanics",
+   "autor": "Open Loyalty (proveedor de software)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1109",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Estudio de retail alimentario en Brasil",
+   "autor": "CVA Solutions (citado por ESM Magazine)",
+   "anio": "2018",
+   "huerfana": false
+  },
+  {
+   "id": "F-1110",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Ahora se podrán acumular CMR Puntos en Tottus con cualquier medio de pago",
+   "autor": "Chocale.cl",
+   "anio": "2019",
+   "huerfana": false
   }
  ],
  "edges": [
@@ -9856,6 +10268,12 @@
   },
   {
    "s": "behavioral-design-estado-disciplina",
+   "t": "lealtad-gamificacion-recompensas-retail",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
    "t": "material-visual-venta-consultiva",
    "k": "wikilink",
    "recip": true
@@ -10318,6 +10736,12 @@
   },
   {
    "s": "fenomenos-psicologicos",
+   "t": "lealtad-gamificacion-recompensas-retail",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "fenomenos-psicologicos",
    "t": "material-visual-venta-consultiva",
    "k": "wikilink",
    "recip": true
@@ -10485,6 +10909,30 @@
    "recip": true
   },
   {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "behavioral-design-estado-disciplina",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "fenomenos-psicologicos",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "mecanismos-seguros-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "tendencias-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
    "s": "material-visual-venta-consultiva",
    "t": "behavioral-design-estado-disciplina",
    "k": "wikilink",
@@ -10589,6 +11037,12 @@
   {
    "s": "mecanismos-seguros-salud",
    "t": "glosario-seguro-salud-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "lealtad-gamificacion-recompensas-retail",
    "k": "wikilink",
    "recip": true
   },
@@ -11087,6 +11541,12 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "innovacion-evidencia",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
+   "t": "lealtad-gamificacion-recompensas-retail",
    "k": "wikilink",
    "recip": true
   },
@@ -17862,6 +18322,231 @@
    "s": "seguros-comportamiento-mundo-peru",
    "t": "F-1065",
    "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1066",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1067",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1068",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1069",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1070",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1071",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1071",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1072",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1073",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1074",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1075",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1076",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1077",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1078",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1079",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1080",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1081",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1082",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1083",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1084",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1085",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1086",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1087",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1088",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1089",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1090",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1091",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1092",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1093",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1094",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1095",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1096",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1097",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1098",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1099",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1100",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1101",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1103",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1104",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1105",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1106",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1107",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1108",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1109",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1110",
+   "k": "cita"
   }
  ],
  "meta": {
@@ -18165,9 +18850,22 @@
     }
    },
    {
+    "fecha": "2026-10-15",
+    "nuevas": 45,
+    "acumuladas": 1021,
+    "AB": 17,
+    "rigor": {
+     "A": 16,
+     "C": 10,
+     "D": 15,
+     "E": 3,
+     "B": 1
+    }
+   },
+   {
     "fecha": "2026-10-25",
     "nuevas": 88,
-    "acumuladas": 1064,
+    "acumuladas": 1109,
     "AB": 52,
     "rigor": {
      "A": 28,
@@ -21415,23 +22113,23 @@
     "fuente": "git"
    },
    {
-    "fuentes": 976,
+    "fuentes": 800,
     "rigor": {
-     "B": 171,
-     "A": 319,
-     "C": 213,
-     "D": 217,
+     "B": 124,
+     "A": 287,
+     "C": 174,
+     "D": 167,
      "?": 15,
-     "E": 41
+     "E": 33
     },
-    "nodes": 20,
+    "nodes": 19,
     "outputs": 5,
-    "wikilinks": 158,
+    "wikilinks": 116,
     "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 870,
+    "fuentes_citadas_en_nodes": 694,
     "diseno": {
      "hyp": {
-      "abierta": 16,
+      "abierta": 15,
       "parcial": 14,
       "refutada": 4,
       "respaldada": 2
@@ -21444,12 +22142,12 @@
       "🔴": 15,
       "⚔️": 4
      },
-     "iterations": 9,
-     "lines": 2215,
-     "cites": 373
+     "iterations": 5,
+     "lines": 2001,
+     "cites": 274
     },
     "fecha": "2026-10-12",
-    "commit": "90d0074",
+    "commit": "e54ba41",
     "fuente": "git"
    },
    {
@@ -21491,23 +22189,23 @@
     "fuente": "git"
    },
    {
-    "fuentes": 976,
+    "fuentes": 800,
     "rigor": {
-     "B": 171,
-     "A": 319,
-     "C": 213,
-     "D": 217,
+     "B": 124,
+     "A": 287,
+     "C": 174,
+     "D": 167,
      "?": 15,
-     "E": 41
+     "E": 33
     },
-    "nodes": 20,
+    "nodes": 19,
     "outputs": 5,
-    "wikilinks": 158,
+    "wikilinks": 116,
     "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 870,
+    "fuentes_citadas_en_nodes": 694,
     "diseno": {
      "hyp": {
-      "abierta": 16,
+      "abierta": 15,
       "parcial": 14,
       "refutada": 4,
       "respaldada": 2
@@ -21520,12 +22218,392 @@
       "🔴": 15,
       "⚔️": 4
      },
-     "iterations": 9,
-     "lines": 2215,
-     "cites": 373
+     "iterations": 5,
+     "lines": 2001,
+     "cites": 274
+    },
+    "fecha": "2026-10-14",
+    "commit": "0798365",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
     },
     "fecha": "2026-10-15",
-    "commit": "3ed2b38",
+    "commit": "d2adac5",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-10-16",
+    "commit": "c0a2c03",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-10-17",
+    "commit": "0c09965",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-10-18",
+    "commit": "2af3787",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-10-19",
+    "commit": "e34cc82",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-10-20",
+    "commit": "9ec515f",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-10-21",
+    "commit": "604f16e",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-10-22",
+    "commit": "a046a98",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-10-23",
+    "commit": "bbc486e",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-10-24",
+    "commit": "00d6d2e",
     "fuente": "git"
    },
    {
@@ -21643,6 +22721,196 @@
     "fuente": "git"
    },
    {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-10-28",
+    "commit": "91e3195",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-10-29",
+    "commit": "470c10c",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-10-30",
+    "commit": "ee1c4e7",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-10-31",
+    "commit": "64922fd",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-01",
+    "commit": "ee839a4",
+    "fuente": "git"
+   },
+   {
     "fuentes": 1064,
     "rigor": {
      "B": 195,
@@ -21678,6 +22946,196 @@
     },
     "fecha": "2026-11-02",
     "commit": "527a01c",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-03",
+    "commit": "b66993f",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-04",
+    "commit": "7d9fb5b",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-05",
+    "commit": "a8bbe6f",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-06",
+    "commit": "053c783",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-07",
+    "commit": "7a2df68",
     "fuente": "git"
    },
    {
@@ -21717,6 +23175,842 @@
     "fecha": "2026-11-08",
     "commit": "2b5bc24",
     "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-09",
+    "commit": "b36b1e2",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-10",
+    "commit": "fc88826",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-11",
+    "commit": "511088d",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-12",
+    "commit": "e7200f7",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-13",
+    "commit": "bd70c47",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-14",
+    "commit": "44c27d4",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-15",
+    "commit": "4bbb8f0",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-16",
+    "commit": "47a8f4e",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-17",
+    "commit": "5dda454",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-18",
+    "commit": "10e02eb",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-19",
+    "commit": "6ba3822",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-20",
+    "commit": "cdb2b5a",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-21",
+    "commit": "fe2934c",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-22",
+    "commit": "cf9fbdd",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-23",
+    "commit": "5108826",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-24",
+    "commit": "133ed92",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-25",
+    "commit": "d8e6700",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-26",
+    "commit": "94293e4",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-27",
+    "commit": "95b3e82",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-28",
+    "commit": "bc8a5b1",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 845,
+    "rigor": {
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
+     "?": 15,
+     "E": 36
+    },
+    "nodes": 20,
+    "outputs": 5,
+    "wikilinks": 124,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 738,
+    "diseno": {
+     "hyp": {
+      "abierta": 15,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
+    },
+    "fecha": "2026-11-29",
+    "commit": "fa18c5b",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1109,
+    "rigor": {
+     "B": 196,
+     "A": 363,
+     "C": 240,
+     "D": 249,
+     "?": 15,
+     "E": 46
+    },
+    "nodes": 31,
+    "outputs": 5,
+    "wikilinks": 238,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 1071,
+    "diseno": {
+     "hyp": {
+      "abierta": 16,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 9,
+     "lines": 1125,
+     "cites": 444
+    },
+    "fecha": "2026-11-30",
+    "commit": "5265aed",
+    "fuente": "git"
    }
   ],
   "design": {
@@ -21735,7 +24029,7 @@
     "⚔️": 4
    },
    "iterations": 9,
-   "lines": 1124,
+   "lines": 1125,
    "iter_dates": [
     "2026-07-26",
     "2026-07-29",

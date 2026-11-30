@@ -881,6 +881,12 @@ priorizar qué probar y reportar dispersión, no solo media; nunca citar un tama
 - **Confianza:** Media (la dirección la sostienen fuentes A y varios C coincidentes; los tamaños dependen de preprints aún sin revisión por pares).
 - **Actualizado:** 2026-10-08
 
+### 28. En lealtad y gamificación retail, lo que mueve la compra es el programa bien diseñado, no el juego — y en Perú y LatAm no hay una sola prueba causal
+El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un cuadro corto. El meta-análisis de 429 efectos (F-1068, 🟢A) confirma que los programas de lealtad mueven la compra más que la actitud. Pero al corregir la autoselección de los miembros, el efecto sobre la cuota de gasto es unas 7 veces menor que el ingenuo (F-1069, clásico de 2007). Un programa de umbral subió ventas de tienda ~6% durante 8 semanas (F-1075, leído solo por secundaria). El único experimento fuerte de gamificación (F-1071, centro comercial de Asia) dio +21-23% con insignias y tablas, y el efecto sobrevivió al retiro; el cupón subió más pero se apagó. En supermercado, el único campo aleatorizado dio nulo (F-1082). Los rediseños que quitan valor al cliente generan rechazo (Starbucks 2016 y 2026, F-1087 a F-1091) y las cifras de éxito de las empresas son correlaciones (F-1097, F-1098, 🔴E/🟡C). En Perú y LatAm solo hay prensa e intenciones declaradas (Mifarma, Cencosud, Falabella; F-1099 a F-1101, 🟠D). **Jugada:** si RIMAC o un aliado de farmacia/retail va a premiar conductas (renovar, chequeos, uso de beneficios), tratarlo como hipótesis a testear con grupo control propio y medir margen y retiro del premio; no importar el +21% de Asia como proyección. Nunca citar el 6% ni los porcentajes de F-1075 hacia fuera sin abrir el original. **Instinto (sin fuente en el ledger):** en seguros el premio por conducta choca con la selección adversa y con el riesgo de debilitar la motivación de quien ya cumplía; la entrada 6 de Intuición apunta a lo mismo.
+- **Evidencia:** F-1068, F-1069, F-1071, F-1082 (🟢A, arbitrados); F-1075 (🟢A, solo secundaria); F-1084 (🟡C); F-1087 a F-1091, F-1099 a F-1101 (🟠D/🔴E)
+- **Confianza:** Media-baja (la dirección la sostienen cuatro fuentes A, pero casi todas se leyeron por resumen y la mejor prueba de gamificación es un solo experimento; sin dato de Perú).
+- **Actualizado:** 2026-10-16
+
 ## 💰 Oportunidades
 
 - **Producto paramétrico de bajo costo contra sismos.** Categoría con ~96.7% de
@@ -5545,7 +5551,6 @@ puesto de Perú; no lo cito y queda como fecha de falsación pendiente para `cro
 - **Leído a fondo:** 2026-10-03 (`WebSearch`; PDF de perfil 2025 en resultados, no abierto)
 - **Conexión razonada, no forzada:** node tendencias-diseno-innovacion (§12.4).
 
-
 ### 172. Un combined ratio sano con prima plana no es una buena noticia para el mercado: la suscripción disciplinada compra tiempo, no valuación
 F-481 (Root, Q2 2026). Combined ratio neto 92,1% (vs. 95,2%), pero prima devengada −1% y acción −10%; en la
 búsqueda de hoy, 483.921 pólizas (+6%) y 51% de las nuevas ventas por socios/agentes independientes (44% hace un
@@ -5609,7 +5614,6 @@ Nota: no hay barrera de escala, así que el riesgo no es exclusivo de actores gr
 - **Fuente:** F-489 (🟢A según ledger)
 - **Leído a fondo:** 2026-10-05 (`WebSearch`; paper no abierto)
 - **Conexión razonada, no forzada:** tesis 9/23 y node conducta-humano-ia (HC adulación/persuasión).
-
 
 ### 178. Un metaanálisis de efecto "modesto pero significativo" se lee por su mediador: la personalización persuade por relevancia percibida, no se frena por intrusividad
 F-519 (Yeo, Chu & Li, *Journal of Advertising Research* 65(4), 2025 — no *Journal of Advertising* como dice el ledger; 53 estudios
@@ -5747,7 +5751,6 @@ F-553 (Wang, Morgenstern & Dickerson, *Nature Machine Intelligence*, 2025; arXiv
 - **Leído a fondo:** 2026-10-10 (`WebSearch`; lectura débil)
 - **Conexión razonada, no forzada:** tesis 27 y `lapuerta` (validar dispersión intra-segmento); refuerza la confianza Media de tesis 27, no la sube.
 
-
 ### 193. Un efecto de priming que no replica en réplicas directas y con más poder no entra a un diseño; el nulo bien hecho pesa más que el original pequeño
 F-711 (Earp, Everett, Madva & Hamlin, *Basic and Applied Social Psychology*, 2014). Réplicas directas del estudio 2 de Zhong y Liljenquist (limpieza física y pureza moral), con los materiales originales, 153 participantes (más de cinco veces el original) y muestras de varios países: no hallaron el efecto Macbeth en ningún experimento. Los autores no dicen que el efecto no exista; piden reevaluar la evidencia. Un meta-análisis posterior de 15 estudios (*Replication*) da g≈0,17 en total y g≈0,07 en laboratorios independientes: casi nada.
 **Heurística:** antes de usar un efecto de «limpieza», «sensación física» o priming en un mensaje o en un flujo de venta, pedir las réplicas directas y mirar el resultado de los laboratorios independientes, no el estudio fundacional. Si el efecto solo vive donde lo midió quien lo propuso, se trata como hipótesis.
@@ -5768,6 +5771,1056 @@ F-753 (Malpartida & Guembes, Universidad de Piura, *Economía* PUCP, 95:69-93, 2
 - **Fuente:** F-753 (🟢A; diferencias en diferencias; leída por resumen y ficha)
 - **Leído a fondo:** 2026-10-11 (`WebSearch`; lectura débil, sin tamaño del efecto)
 - **Conexión razonada, no forzada:** apoya la tesis 26 en el mecanismo (liquidez del hogar); no sube su confianza.
+
+### 196. Un coeficiente medio de aversión a la pérdida (~2) es un punto de partida, no un parámetro de producto
+F-727 (Brown, Imai, Vieider & Camerer, *Journal of Economic Literature* 62(2):485-516, 2024). Meta-análisis de 607 estimaciones de 150 artículos (1992-2017): el coeficiente medio es 1,955 (IC95% 1,820-2,102). Según el resumen, pocas características del diseño del estudio explican las diferencias entre estimaciones. La búsqueda no confirmó qué dice el texto sobre sesgo de publicación ni la dispersión entre estudios.
+**Heurística:** que las pérdidas pesen "casi el doble" es un promedio sobre tareas de laboratorio. Antes de ponerlo en un mensaje o en una cotización, pide la dispersión y la similitud entre esas tareas y la decisión real de seguros. Un promedio estrecho no garantiza que aplique a tu población.
+- **Fuente:** F-727 (🟢A; meta-análisis; leída por resumen y páginas secundarias, texto completo no abierto)
+- **Leído a fondo:** 2026-10-12 (`WebSearch`; lectura débil, declarada)
+- **Conexión razonada, no forzada:** ninguna tesis vigente cambia. Refuerza la tesis 6 (probar en la propia población, no copiar el tamaño de efecto de un paper).
+
+### 197. La persuasión de una IA con datos personales es real en el laboratorio; su tamaño exacto y su transferencia al campo no están probados
+F-542 (Salvi, Horta Ribeiro, Gallotti & West, *Nature Human Behaviour*, 2025). Experimento preregistrado con asignación aleatoria (diseño 2×2×3: oponente humano o GPT-4, con o sin datos sociodemográficos, tema de opinión más o menos fuerte). Los resúmenes coinciden en que GPT-4 con datos personales superó al humano: +81,2% de odds de cambiar la opinión y 64,4% de los pares no empatados. Las fuentes difieren en la muestra (900 en la versión publicada, 820 en el preprint), lo que confirma la nota del ledger. Las cifras salieron de resúmenes, no del artículo.
+**Heurística:** el hallazgo dice que personalizar con datos del cliente aumenta el cambio de opinión en un debate corto entre desconocidos. No dice que un asesor conversacional venda más. Debate de opinión no es compra, y el ledger ya trae evidencia de que personalizar con datos sensibles puede restar conversión. Si Rimac usa datos del cliente en un asesor de IA, lo defendible hoy es un piloto con conversión medida y revisión legal, no la cifra de +81%.
+- **Fuente:** F-542 (🟢A; experimento preregistrado; leída por resumen y fichas secundarias)
+- **Leído a fondo:** 2026-10-12 (`WebSearch`; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con la tesis 22 (personalizar con datos sensibles tiene riesgo propio) y con el riesgo regulatorio de la tesis 8. No cambia su confianza.
+
+### 198. Un modelo que predice mejor las elecciones no es todavía una teoría: úsalo para detectar dónde falla la teoría vieja
+F-566 (Peterson, Bourgin, Agrawal, Reichman & Griffiths, *Science* 372:1209-1214, 2021). Con unos 13 mil problemas de elección con riesgo (choices13k), redes neuronales entrenadas con elecciones humanas superaron a 21 teorías previas y recuperaron rasgos de la teoría prospectiva. La búsqueda no devolvió el artículo; esta entrada se apoya en la ficha del ledger y en mi conocimiento previo, que declaro como tal.
+**Heurística:** el valor del modelo flexible es de diagnóstico: marca qué problemas la teoría clásica no explica, y ahí buscas el mecanismo. Pedirle recomendaciones de producto sin ese paso es confundir predicción con comprensión (misma cautela que en la entrada 184 sobre Centaur). Los problemas eran apuestas monetarias simples, no decisiones de seguros.
+- **Fuente:** F-566 (🟢A; megaexperimento con aprendizaje automático; leída solo por ficha, lectura muy débil)
+- **Leído a fondo:** 2026-10-12 (`WebSearch` sin acierto; lectura muy débil, declarada)
+- **Conexión razonada, no forzada:** ninguna tesis vigente cambia. Respalda la tesis 27 en la idea de ordenar hipótesis y no estimar efectos.
+
+### 199. Un golpe en el vientre materno deja huella medible años después; el seguro de hogar tiene que mirar también a los hijos por nacer
+F-745 (Rosales-Rueda, *Journal of Health Economics* 62:13-44, 2018; revisada por pares). Compara la intensidad de las inundaciones de El Niño 1997-98 en Ecuador según el trimestre de gestación. La exposición en el tercer trimestre se asocia con bajo peso al nacer y menor talla a los 5-7 años; la del primer trimestre, con menor puntaje cognitivo. Según versiones previas del trabajo, el hogar también perdió ingreso y consumo, y las pruebas de falsación descartan que expliquen el resultado la fecundidad selectiva, la migración o la mortalidad infantil. Leída vía `WebSearch`: resumen y versiones previas, no el texto final (lectura débil, declarada).
+**Heurística:** cuando un choque golpea al hogar, el costo más caro puede aparecer años después y en quien aún no nació. Un producto que solo repone el activo perdido no cubre ese costo; el que protege el consumo y la nutrición del hogar durante la crisis, sí. Es observacional con identificación geográfica: dice dirección y tamaño relativo, no cifra transferible a Perú.
+- **Fuente:** F-745 (🟢A; cuasi-experimento por intensidad geográfica y trimestre de gestación)
+- **Leído a fondo:** 2026-10-13 (`WebSearch`; resumen y versiones previas, lectura débil)
+- **Conexión razonada, no forzada:** refuerza la tesis 26 (el hueco está en la liquidez del hogar). No cambia su confianza.
+
+### 200. Una réplica de campo que confirma el mensaje y refuta la mejora prometida: separar «el mensaje funciona» de «la versión sofisticada funciona mejor»
+F-665 (Bohner y Schlüter, *PLoS ONE* 9(8):e104086, 2014; revisada por pares). Réplica del famoso experimento de las toallas de hotel en dos hoteles alemanes (N=724 y N=204), con reutilización observada sin que el huésped lo supiera. Cualquier mensaje, estándar o de norma descriptiva, subió la reutilización frente a no poner mensaje. La norma descriptiva no superó al mensaje ambiental estándar, y el efecto de la cercanía del grupo de referencia (huéspedes de esta habitación) fue inconsistente entre los dos estudios. Leída vía `WebSearch` (resumen y ficha; lectura débil, declarada). Es más débil que el original de Goldstein et al. (2008).
+**Heurística:** antes de pagar por una versión «social» o personalizada de un mensaje, medirla contra el mejor mensaje simple. Casi todo mensaje bate al silencio; la pregunta de negocio es cuánto agrega lo caro sobre lo barato. Es la misma lógica de la entrada 176 (el nulo del microtargeting), ahora con evidencia de campo.
+- **Fuente:** F-665 (🟢A; réplica de campo con observación encubierta)
+- **Leído a fondo:** 2026-10-13 (`WebSearch`; lectura débil)
+- **Conexión razonada, no forzada:** respalda la tesis 6 (testear en la propia población, no copiar tamaños de efecto). Sin cambio de confianza.
+
+### 201. Un efecto fundacional que no se replica con medición automática ni con experimentadores ciegos: no construir producto sobre él
+F-705 (Bargh, Chen y Burrows, *JPSP* 71(2):230-244, 1996; revisada por pares, muestras pequeñas y cronometraje manual). Activar sin aviso el estereotipo de vejez haría caminar más lento a los participantes. Doyen et al. (*PLoS ONE*, 2012) no lo hallaron con cronometraje automático y mayor muestra; según un resumen secundario, el efecto solo aparecía cuando el experimentador conocía la hipótesis. Bargh respondió con diferencias de procedimiento y de cultura de la muestra. Los comentaristas coinciden en que la réplica pone en duda el mecanismo, no prueba por sí sola que el efecto sea cero. Leída vía `WebSearch` sobre la controversia, no el artículo original (lectura débil, declarada).
+**Heurística:** cuando la medición original dependía del juicio humano y el estudio replicado con instrumentos automáticos no lo halla, el efecto vale como hipótesis, no como palanca. Un priming «de ambiente» (palabras, imágenes) no debería entrar a un flujo de venta o a una cotización sin prueba propia de campo.
+- **Fuente:** F-705 (🟢A; fundacional del priming conductual; sin replicación directa exitosa)
+- **Leído a fondo:** 2026-10-13 (`WebSearch`; lectura débil)
+- **Conexión razonada, no forzada:** consistente con las entradas 190 y 193 (el nulo bien hecho pesa más que el original). Sin cambio de tesis.
+
+### 202. Un efecto que «se apaga y prende» con el procedimiento: la brecha entre pagar y vender depende de cómo se pregunta, y aun eso se disputa
+F-721 (Plott y Zeiler, *American Economic Review* 95(3):530-545, 2005; revisada por pares). Con entrenamiento previo en el mecanismo de elicitación, los autores no hallan brecha entre lo que se paga por una taza y lo que se pide por venderla, y concluyen que la brecha observada puede ser malentendido del participante y no aversión a la pérdida. Dos réplicas posteriores matizan: Isoni, Loomes y Sugden (2011) sostienen que datos no publicados del mismo estudio sí muestran brecha en loterías (los autores admitieron contaminación en esos datos), y Fehr, Hakimov y Kübler (2015) no logran reproducir la desaparición de la brecha con tazas. Leída vía `WebSearch` (resumen y literatura secundaria; lectura débil, declarada).
+**Heurística:** cuando un efecto cambia de signo según el procedimiento, el tamaño que se cita es propiedad del método, no de la persona. Antes de usar la brecha de dotación para justificar un precio o un periodo de prueba, preguntar con qué procedimiento se midió y si se parece a cómo decide el cliente real. Es la misma lógica de la entrada 196 (aversión a la pérdida no es parámetro de producto).
+- **Fuente:** F-721 (🟢A; experimentos de laboratorio, crítica central al efecto dotación; la ficha no recoge las réplicas)
+- **Leído a fondo:** 2026-10-14 (`WebSearch`; lectura débil)
+- **Conexión razonada, no forzada:** respalda la tesis 6 (medir en la propia población). Sin cambio de confianza. Pendiente para `cronista`: anotar en la ficha las réplicas de 2011 y 2015.
+
+### 203. Muestras pequeñas, un solo laboratorio y medidas blandas: el patrón típico del priming encarnado que luego se cae
+F-693 (Williams y Bargh, *Science* 322(5901):606-607, 2008; revisada por pares). Sostener un café caliente haría juzgar a un extraño como más «cálido». Estudios de 41 y 53 participantes. Lynott et al. (2014, multisitio) no hallaron efecto, y dos réplicas con más del triple de muestra (128 y 177) y procedimiento doble ciego tampoco (efectos cercanos a cero). Williams aceptó que la réplica fue cuidadosa pero defendió la teoría general; los replicadores piden réplicas conceptuales para juzgarla. Leída vía `WebSearch` (secundarias; lectura débil, declarada).
+**Heurística:** un hallazgo de revista prestigiosa con unas decenas de participantes y una manipulación trivial (temperatura de una taza) es una pista para investigar, no una palanca de diseño. Si alguien propone «calidez física» o ambientación sensorial en una oficina o una pantalla de venta, pedir primero la réplica multisitio.
+- **Fuente:** F-693 (🟢A en origen, pero la ficha ya advierte que no replicó; el rigor del diseño original no garantiza el hallazgo)
+- **Leído a fondo:** 2026-10-14 (`WebSearch`; lectura débil)
+- **Conexión razonada, no forzada:** consistente con las entradas 193 y 201 (el nulo bien hecho pesa más que el original). Sin cambio de tesis.
+
+### 204. El experimento de campo que mapea la «frontera irregular» de la IA: ayuda dentro, daña fuera, y nadie ve dónde está el borde
+F-582 (Dell'Acqua, McFowland, Mollick et al., *Organization Science*, 2026; experimento de campo con 758 consultores de BCG). Según la ficha, dentro de la frontera de capacidades de la IA los consultores completan más tareas, más rápido y con más calidad; fuera de ella, resuelven 19 puntos menos de respuestas correctas. La búsqueda de hoy no devolvió el artículo (solo avisos de empleo), así que no pude verificar las cifras ni el diseño: esta lectura se apoya únicamente en la ficha del ledger. Lectura muy débil, declarada.
+**Heurística:** la pregunta útil sobre un asistente de IA no es «¿mejora la productividad?» sino «¿en qué tareas deja de ayudar y quién lo detecta?». Para un asesor conversacional de seguros, la ganancia media puede esconder el caso donde el cliente recibe una respuesta segura y equivocada. Mapear tareas dentro y fuera del borde antes de desplegar, y vigilar sobre todo lo que parece fácil pero no lo es.
+- **Fuente:** F-582 (🟢A; experimento de campo; ficha del ledger, sin verificación propia hoy)
+- **Leído a fondo:** 2026-10-14 (`WebSearch` fallida; solo ficha)
+- **Conexión razonada, no forzada:** refuerza la tesis 10 (riesgo de sobreclamar precisión sin validación formal). Sin cambio de confianza.
+
+### 205. La ceguera por falta de atención: la mitad no ve lo evidente cuando la tarea absorbe, y no lo sabe
+F-682 (Simons & Chabris, *Perception*, 1999; paper revisado por pares, DOI 10.1068/p281059). Observadores que cuentan pases de básquet no ven, en cerca de la mitad de los casos, a una persona disfrazada de gorila que cruza la escena durante unos 5 segundos; con la tarea más difícil, falla más gente. La búsqueda de hoy no confirmó el tamaño de muestra (192) ni el desglose exacto: solo secundarias (resúmenes, un blog de réplicas). Lo que sí aparece es la extensión de Drew, Vo & Wolfe (2013), donde radiólogos expertos no vieron un gorila insertado en tomografías (cifra de 83%, sin verificar en el original). Lectura débil, declarada.
+**Heurística:** lo que el usuario no ve no prueba que no esté en pantalla: cuando la tarea lo absorbe, ignora lo inesperado, aunque sea grande. Un aviso clave (exclusión, plazo, cláusula) puesto en el flujo de una tarea exigente puede pasar inadvertido; hay que probarlo con gente haciendo la tarea real, no preguntando si «lo vieron» después. Y no confiar en que el experto lo detecte por ser experto.
+- **Fuente:** F-682 (🟢A; experimento original; secundarias hoy)
+- **Leído a fondo:** 2026-10-15 (`WebSearch`; resúmenes y secundarias; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza el punto de la tesis 1 (divulgar no basta si no se mira). Sin cambio de confianza.
+
+### 206. Bouba/kiki: un efecto robusto entre lenguas, pero con muestra por conveniencia y sin traducción a decisiones
+F-676 (Ćwiek et al., *Phil. Trans. R. Soc. B*, 2022; DOI 10.1098/rstb.2020.0390). Experimento en línea con hablantes de 25 lenguas, nueve familias y diez sistemas de escritura: «bouba» se asocia con la forma redondeada más que «kiki», y la escritura casi no modifica el efecto (los de escritura latina, apenas más). La búsqueda de hoy no confirmó la cifra de 917 hablantes del ledger. Una secundaria avisa que los participantes salieron de las redes de los autores, así que no representan a cada comunidad. Lectura débil.
+**Heurística:** un efecto percibido como universal puede ser real y aun así no servir para vender: que el sonido se asocie con la forma no dice cuánto pesa en el nombre de un seguro o en la elección. Antes de apoyar un nombre o un logo en esto, medir el efecto en la población propia y en la decisión real; pedir quién reclutó a los participantes.
+- **Fuente:** F-676 (🟢A; revisado por pares; muestra por conveniencia según una secundaria)
+- **Leído a fondo:** 2026-10-15 (`WebSearch`; resúmenes y repositorios; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con las entradas 188 y 200 (efecto robusto en el laboratorio ≠ palanca de negocio). Sin cambio de tesis. Pendiente para `cronista`: verificar la cifra de 917 hablantes en el artículo.
+
+### 207. Clima y conflicto: un resultado publicado en Nature puede depender de las decisiones del modelo, y las réplicas discrepan
+F-756 (Hsiang, Meng & Cane, *Nature*, 2011). Panel global 1950-2004: en los trópicos, la probabilidad de nuevos conflictos civiles se duplica en años de El Niño frente a La Niña (hasta 21% de los conflictos). La búsqueda de hoy no devolvió el artículo, sí la disputa vecina: Buhaug (2010) halló que el vínculo clima-conflicto no resiste otros modelos y medidas; Burke, Hsiang y Miguel respondieron que sí resiste, y en 2014 se acusaron mutuamente de errores de codificación y estadística. Esa disputa es sobre un trabajo hermano (África), no sobre este paper; el desacuerdo de F-757 en el ledger apunta a lo mismo. Lectura débil.
+**Heurística:** en un resultado de panel con consecuencias, preguntar qué decisiones del modelo (definición de conflicto, controles, periodo) lo sostienen, y buscar la reanálisis antes de citarlo. Para las tesis de El Niño: usar la relación como señal de contexto, no como cifra de impacto en el negocio de RIMAC.
+- **Fuente:** F-756 (🟢A; panel revisado por pares; conclusión en disputa según el ledger)
+- **Leído a fondo:** 2026-10-15 (`WebSearch`; el artículo no apareció; la disputa se conoce por trabajos hermanos; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya la cautela de la tesis 26 (un evento, un contexto). Sin cambio de confianza.
+
+### 208. Asch se replica en 2023 con el mismo 33% de error, y el incentivo no lo borra
+F-649 (Franzen y Mader, *PLoS ONE*, 2023). Réplica con 210 participantes: el grupo sin incentivo erró 33% de las veces, igual que el original de Asch. Un brazo aleatorizado que pagaba por acertar bajó el error a 25%, no a cero. Con opiniones políticas la conformidad fue 38%. De los rasgos de personalidad probados, solo la apertura se asoció con la susceptibilidad. Es una réplica directa y abierta, de las pocas del grupo clásico que confirma el efecto.
+**Heurística:** cuando una réplica con muestra propia confirma un efecto, vale más que diez citas del original, pero el número sigue siendo de laboratorio. Para una decisión: usar la presión del grupo como hipótesis de diseño (mostrar qué hacen los demás) y medir en la población real; un incentivo económico no reemplaza al diseño social.
+- **Fuente:** F-649 (🟢A; réplica revisada por pares, N=210)
+- **Leído a fondo:** 2026-10-16 (`WebSearch`; resumen del artículo y prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** complementa la entrada 189 (la unanimidad es frágil). Sin cambio de tesis.
+
+### 209. La prueba del malvavisco: la mitad del efecto original, y dos tercios menos con controles
+F-740 (Watts, Duncan y Quan, *Psychological Science*, 2018). Réplica conceptual con datos del estudio NICHD (unos 918 niños, según prensa). En hijos de madres sin título universitario, un minuto más de espera a los 4 años predijo ~0,1 desviación estándar más de logro a los 15. Con controles de familia, habilidad temprana y hogar, la asociación cayó cerca de dos tercios. Los autores concluyen que cambiar solo la espera, sin cambiar las capacidades de fondo, tendría efectos mínimos. Lectura: el rasgo medido en un niño se confunde con su contexto.
+**Heurística:** cuando una conducta "predice" un resultado, restar primero el contexto antes de tratarla como palanca. Para segmentar clientes por paciencia o ahorro (sesgo del presente en `lapuerta`), no atribuirle a la paciencia lo que es ingreso y entorno del hogar.
+- **Fuente:** F-740 (🟢A; réplica conceptual revisada por pares; tamaño de muestra exacto sin ver en fuente oficial)
+- **Leído a fondo:** 2026-10-16 (`WebSearch`; resumen y reseña de la APS; lectura débil, declarada)
+- **Conexión razonada, no forzada:** misma lógica que la entrada 188 (un efecto grande sobre un constructo heterogéneo no es una palanca). Sin cambio de tesis.
+
+### 210. Un programa de umbral sube ventas mientras dura, pero el retorno depende de quién canjea
+F-1075 (Taylor y Neslin, 2005, clásico). Cuasiexperimento con control emparejado en una cadena de supermercados de EE.UU.: un programa de 8 semanas con premio al llegar a un umbral subió +6% las ventas de tienda. La reseña secundaria añade +17,5% de gasto semanal en las 4 semanas tras canjear y un retorno estimado cercano a 400%, con solo ~20% de clientes canjeando. La búsqueda de hoy no devolvió el artículo; todas las cifras vienen de una sola reseña de un proveedor de lealtad. Lectura muy débil.
+**Heurística:** en un programa de recompensa, el retorno vive en la tasa de canje y en quién canjea, no en el promedio de miembros. Pedir primero esa distribución. Y si la cifra solo está en la web de quien vende lealtad, tratarla como pista, no como dato.
+- **Fuente:** F-1075 (🟢A según el ledger; verificación solo secundaria; título y revista sin confirmar)
+- **Leído a fondo:** 2026-10-16 (`WebSearch`; el artículo no apareció; lectura muy débil, declarada)
+- **Conexión razonada, no forzada:** apoya la tesis 28 sin subir su confianza. Pendiente para `cronista`: confirmar título y revista de F-1075.
+
+### 211. El nulo de 17 laboratorios con protocolo fijo pesa más que el estudio original, aunque el original sea famoso
+F-700 (Wagenmakers et al., 2016, *Perspectives on Psychological Science*). Informe de réplica registrado: 17 laboratorios siguen un mismo protocolo revisado antes de recolectar datos. La diferencia de "gracia" entre sonreír y fruncir con el lápiz en la boca es 0,03 puntos (IC 95%: −0,11 a 0,16), frente a 0,82 del estudio de 1988. La búsqueda de hoy confirmó cifras y diseño en el resumen y en copias del artículo; no recogió la respuesta de los autores originales, así que el debate sobre la conclusión queda sin cubrir.
+**Heurística:** cuando existe una réplica múltiple preregistrada, esa cifra manda sobre la del estudio fundacional. Antes de usar un efecto "de manual" en un producto, buscar si tiene réplica de este tipo. Es la misma lección de las entradas 193 y 201, ahora con el caso más limpio.
+- **Fuente:** F-700 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-17 (`WebSearch`; resumen y copias del artículo; lectura débil, declarada)
+- **Conexión razonada, no forzada:** no toca ninguna tesis de seguros. Es criterio para evaluar cualquier efecto de "cognición encarnada" que alguien proponga como palanca.
+
+### 212. Una muestra sintética puede acertar en la media y fallar en lo que se decide con ella
+F-552 (Bisbee, Clinton, Dorff, Kenkel y Larson, 2024, *Political Analysis* 32(4):401-416). Los autores piden a ChatGPT 3.5 Turbo que adopte perfiles y puntúe 11 grupos sociopolíticos; frente a la encuesta real, las medias se parecen pero hay menos varianza, coeficientes de regresión distintos y respuestas que cambian con la redacción del pedido y con el paso de meses. La búsqueda de hoy confirmó autoría, revista y que usar la muestra sintética llevaría a menudo a conclusiones distintas; el texto completo del hallazgo no pudo leerse.
+**Heurística:** validar una muestra sintética con la media no basta. Exigir comparar dispersión, coeficientes y estabilidad ante cambios de redacción. Aplica a `lapuerta` si alguna vez se simula con un LLM en lugar de reglas.
+- **Fuente:** F-552 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-17 (`WebSearch`; ficha y resumen; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya la tesis 27 sin subir su confianza; es un solo estudio, con un modelo antiguo.
+
+### 213. Un estudio de caso de un solo evento enseña qué falló, no cuánto pagaría el mercado
+F-755 (Yglesias-González et al., 2023, *PLOS ONE* 18(9), DOI 10.1371/journal.pone.0290767). Primer estudio integral del Niño Costero 2017 en Perú (economía, salud y gobernanza): clasifica el evento entre los tres más fuertes en lluvia e inundación de la literatura, con pérdidas económicas y daños de salud significativos, y concluye que las políticas deben basarse en el riesgo local y no en lineamientos nacionales. La búsqueda de hoy no abrió el texto completo; las cifras de personas afectadas de la ficha (~1,9 M, ~6%) no se confirmaron. Una cita posterior habla de más de 100 muertos y más de US$3.000 millones de pérdidas.
+**Heurística:** un caso bien documentado sirve para ubicar el hueco (aquí, preparación y datos locales), no para dimensionar demanda de un producto. Para el tamaño del mercado hace falta otra fuente.
+- **Fuente:** F-755 (🟢A según el ledger; estudio de caso, no causal)
+- **Leído a fondo:** 2026-10-17 (`WebSearch`; resumen y citas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya la tesis 26 (el índice solo sirve si hay riesgo local bien medido) sin subir su confianza.
+
+### 214. La demanda de seguro que nace de un siniestro es real, mide cerca de 10% y se apaga en unos 15 años
+F-791 (Gallagher, 2014, *American Economic Journal: Applied Economics* 6(3):206-233). Panel nacional de inundaciones grandes en EE. UU.: la contratación de seguro de inundación sube alrededor de 9-10% el año siguiente al evento y vuelve a la línea base con el tiempo. Los vecinos no inundados del mismo mercado de televisión suben a un tercio de esa tasa. El autor lo explica con aprendizaje bayesiano con olvido. La búsqueda de hoy confirmó diseño, cifra del tercio y datos de replicación públicos en el resumen; no leí el texto completo (lectura débil, declarada).
+**Heurística:** el siniestro abre una ventana corta de demanda, no un cambio permanente. Vender y retener dentro de esa ventana, y asumir que el olvido erosiona la cartera si no se renueva el recordatorio. El efecto en no afectados es de un tercio: sirve para dimensionar la campaña a zonas vecinas, no para extrapolar a todo el país.
+- **Fuente:** F-791 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-18 (`WebSearch`; resumen del autor y de la AEA; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya las tesis del Niño Costero (ventana de demanda y retención) sin subir su confianza. Es EE. UU. y seguro público subsidiado (NFIP): la magnitud no se traslada a Perú sin dato local.
+
+### 215. Canjear una recompensa mueve la compra antes y después, pero la causa puede ser el cliente y no el canje
+F-1073 (Dorotic, Verhoef, Fok y Bijmolt, 2014, *International Journal of Research in Marketing* 31(4):339-355). Panel de 3.094 miembros de un programa sin caducidad de puntos: decidir canjear eleva la compra antes y después del canje, incluso cuando se canjea solo una fracción de los puntos. La búsqueda de hoy confirmó el resumen y los datos; no apareció el detalle del modelo (lectura débil, declarada).
+**Heurística:** en datos de programas de lealtad, el cliente que canjea ya era el más activo. Antes de pagar por incentivar el canje, pedir un grupo de control que no lo reciba. El diseño es observacional.
+- **Fuente:** F-1073 (🟢A según el ledger; observacional)
+- **Leído a fondo:** 2026-10-18 (`WebSearch`; resumen y ficha; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con la entrada 210 (el retorno vive en el perfil de canje). No cambia ninguna tesis. Pendiente para `cronista`: el título exacto es *Reward redemption effects in a loyalty program when customers choose how much and when to redeem*, con DOI 10.1016/j.ijresmar.2014.06.001, y el ledger lo marca como no verificado.
+
+### 216. Una IA que conversa persuade con hechos, y los hechos pueden ser falsos
+F-585 (Lin, Czarnek, Lewis, White, Berinsky, Costello, Pennycook y Rand, 2025, *Nature*, DOI 10.1038/s41586-025-09771-9). Experimentos aleatorizados en tres elecciones (EE. UU. 2024, Canadá 2025, Polonia 2025): conversar con una IA que defiende a un candidato movió la preferencia más que la publicidad en video típica. Persuadió sobre todo con hechos y evidencia, y no todos eran exactos; los modelos que defendían candidatos de derecha hicieron más afirmaciones inexactas. Los participantes sabían que la IA intentaba persuadirlos, y Nature advierte que no está claro si el efecto se sostiene fuera del experimento. La búsqueda de hoy confirmó esto en la nota de prensa; no leí el artículo (lectura débil, declarada).
+**Heurística:** más persuasión de un agente conversacional no equivale a mejor decisión del cliente. En seguros, un asesor-IA que convence con datos sin verificar es un riesgo legal y reputacional, no una ventaja. Exigir que cada cifra que diga el agente tenga fuente.
+- **Fuente:** F-585 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-18 (`WebSearch`; nota de prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya la cautela sobre agentes conversacionales de venta sin subir ninguna confianza. Es política, no seguros.
+
+### 217. Lo que el paciente recuerda del dolor sigue al pico y al final, no a la duración
+F-716 (Redelmeier y Kahneman, 1996, *Pain* 66(1):3-8). Observacional, con dolor registrado en tiempo real en colonoscopía (n=154) y litotricia (n=133): el dolor total recordado sigue al pico y a los últimos minutos, y los procedimientos largos no se recuerdan como peores. El estudio de los minutos extra con el endoscopio quieto es otro, posterior (Kahneman, Redelmeier y Katz); la divulgación suele mezclarlos.
+**Heurística:** el cliente juzga el servicio por su peor momento y por cómo termina, no por el promedio. En un siniestro, cuidar el cierre (pago, llamada final) vale más que acortar el trámite medio. Es observacional y de contexto clínico: se prueba en el flujo de reclamos propio antes de tratarlo como palanca.
+- **Fuente:** F-716 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-19 (`WebSearch`; secundarias; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya el diseño de la experiencia de siniestro; no sube ninguna tesis.
+
+### 218. El diseño escalonado se usa para evaluar lo que ya se despliega, y eso limita lo que prueba
+F-646 (Mdege, Man, Taylor y Torgerson, 2011, *J Clin Epidemiol* 64(9):936-948). Revisión de 25 ensayos hasta enero de 2010: el diseño escalonado se usa sobre todo para evaluar intervenciones durante su despliegue rutinario, muchas ya consideradas más útiles que dañinas. Los autores marcan análisis dispares y reporte insuficiente.
+**Heurística:** que un piloto sea escalonado no lo vuelve prueba fuerte: suele medir algo que ya se iba a desplegar, con tendencias temporales que hay que modelar. Pedir el plan de análisis antes de aceptar el resultado.
+- **Fuente:** F-646 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-19 (`WebSearch`; resumen oficial y secundarias; el recuento de 25 se confirmó)
+- **Conexión razonada, no forzada:** sostiene la cautela sobre el piloto de farmacias y triage con IA; sin cambio de confianza.
+
+### 219. El efecto del rojo sobre el desempeño no sobrevive a las réplicas
+F-679 (Elliot et al., 2007, *J Exp Psychol: General* 136(1):154-168). Seis experimentos de muestras pequeñas: ver rojo antes de una prueba empeora el desempeño. El meta-análisis de Gnambs (2020, 67 efectos, 38 muestras) halla d≈-0,06 en anagramas y d≈-0,04 en pruebas de conocimiento; el único efecto significativo (razonamiento, d≈-0,34) desaparece al corregir sesgo de publicación, y los estudios iniciales son los de efecto mayor.
+**Heurística:** un efecto de color o de ambiente con muestras chicas y efectos que se encogen con el tiempo no es palanca de diseño. No rediseñar una interfaz de cotización por eso.
+- **Fuente:** F-679 (🟢A según el ledger; el ledger no recoge la réplica de Gnambs: pendiente para `cronista`)
+- **Leído a fondo:** 2026-10-19 (`WebSearch`; secundarias; lectura débil, declarada)
+- **Conexión razonada, no forzada:** misma lección que las entradas 203 y 211; sin cambio de tesis.
+
+### 220. Un juego en la tienda puede restar: si el cliente no entra al juego, usa menos la oferta
+F-1082 (Högberg, Shams y Wästlund, 2019, *J Retail Consum Serv* 50:298-304; autoría confirmada hoy, el ledger decía "no verificados"). Experimento de campo en un supermercado con clientes reales, con seguimiento ocular, registro del celular y elección. Un grupo recibía la oferta solo tras un quiz y otro la recibía directa. Quien no hizo el quiz usó más la oferta. Resultado principal: nulo o mixto, y el juego sin compromiso real puede bajar la conversión.
+**Heurística:** poner una barrera lúdica delante de un beneficio es un costo de fricción, no un regalo. Antes de gamificar un canje o una cotización, probar la versión sin juego como control. Contrasta con el experimento del centro comercial asiático (F-1071), donde insignias y tableros sí subieron ventas: el contexto manda.
+- **Fuente:** F-1082 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-20 (`WebSearch`; ficha de IDEAS y nota de la universidad de Karlstad; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la tesis 28 (el programa bien diseñado mueve más que el juego); no cambia su confianza.
+
+### 221. Estudiar la conducta de una IA como se estudia a un animal: un marco útil, no un resultado
+F-596 (Rahwan et al., 2019, *Nature* 568:477-486). Es un artículo de perspectiva, sin datos primarios. Propone estudiar a las máquinas con las cuatro preguntas de Tinbergen (mecanismo, desarrollo, función, historia) y pide métodos de la etología y la psicología, no solo de ingeniería. Los propios autores admiten que la analogía con los organismos es imperfecta.
+**Heurística:** un marco ordena preguntas; no demuestra nada. Cuando alguien cite "la ciencia de la conducta de las máquinas" para respaldar una decisión, pedir el experimento que lo sostiene. Útil sí para planear la auditoría de un triage con IA: qué hace (mecanismo), cómo cambia con el uso (desarrollo), para qué sirve (función) y qué historia de datos arrastra.
+- **Fuente:** F-596 (🟢A según el ledger; peer-reviewed, pero agenda y no estudio)
+- **Leído a fondo:** 2026-10-20 (`WebSearch`; solo secundarias, sin el texto completo; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya la tesis 10 (el fallo de un triage con IA está en la validación); sin cambio de confianza.
+
+### 222. Un clásico desmontado por el archivo: antes de citar un experimento famoso, pedir quién dio las instrucciones
+F-657 (Le Texier, 2019, *American Psychologist* 74(7):823-839). Investigación de archivo y entrevistas a 15 participantes: los guardias recibieron instrucciones precisas sobre cómo tratar a los presos, no se les dijo que eran sujetos de estudio, y la recolección de datos fue sesgada. Zimbardo respondió que el entrenamiento no invalida la lección central; esa disputa sigue abierta.
+**Heurística:** cuando una conducta "emerge" en un experimento, mirar si el diseño la pidió. Vale igual para un piloto de venta o de triage: si el guion induce la conducta, el resultado mide el guion. Los detalles de las instrucciones salen de resúmenes de prensa; el texto del artículo no se pudo abrir.
+- **Fuente:** F-657 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-20 (`WebSearch`; resumen oficial y secundarias; lectura débil, declarada)
+- **Conexión razonada, no forzada:** misma lección que las entradas 203, 211 y 219; sin cambio de tesis.
+
+### 223. Un efecto de priming que depende de lo que el experimentador espera: antes de citarlo, preguntar quién midió y qué creía
+F-706 (Doyen, Klein, Pichon y Cleeremans, 2012, *PLoS ONE* 7(1): e29081). Replican el estudio de la caminata lenta tras el priming de vejez, con cronómetro automático y más muestra: el primer experimento no halla efecto. En el segundo, el efecto aparece solo cuando los experimentadores creían que los participantes caminarían más lento. Los autores dicen que no es una simple profecía autocumplida y que el priming conductual puede existir por otros mecanismos; el debriefing sugiere que los participantes sí notaron los estímulos.
+**Heurística:** si quien mide sabe qué resultado se espera, la medida puede traer su expectativa. Para un piloto de venta o de triage, el que cuenta los resultados no debe saber a qué grupo pertenece cada cliente. Lectura por resumen oficial y prensa; el texto completo no se abrió.
+- **Fuente:** F-706 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-21 (`WebSearch`; resumen y secundarias; lectura débil, declarada)
+- **Conexión razonada, no forzada:** misma línea que las entradas 201, 203 y 211; sin cambio de tesis.
+
+### 224. Lo universal y lo local conviven: una asociación puede ser casi idéntica entre países y aun así depender del país
+F-678 (Jonauskaite et al., 2020, *Psychological Science* 31(10):1245-1260). Encuesta a 4.598 personas de 30 países y 22 lenguas, que asocian 20 emociones con 12 colores. Los patrones se parecen mucho entre países (similitud media r = 0,88), pero el país predice la asociación más allá del patrón común, y los países cercanos en lengua o geografía se parecen más entre sí.
+**Heurística:** «es universal» y «hay que localizar» no se contradicen. Para un mensaje, un color o un símbolo en seguros, partir del patrón común y probar la variación local en Perú antes de asumirla. La muestra es por encuesta y de conveniencia; no mide conducta de compra. Lectura por resumen y repositorios.
+- **Fuente:** F-678 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-21 (`WebSearch`; resumen y repositorios; lectura débil, declarada)
+- **Conexión razonada, no forzada:** matiz de la entrada 206 (bouba/kiki); sin cambio de tesis.
+
+### 225. Replicar muchos efectos a la vez enseña que la replicabilidad vive en el efecto, no en la muestra
+F-713 (Klein et al., 2014, *Social Psychology* 45(3):142-152). Trece efectos en 36 muestras (N = 6.344): diez se replicaron, uno con apoyo débil (contacto imaginado contra el prejuicio) y dos de priming no (bandera y conservadurismo; dinero y justificación del sistema). Laboratorio u online, EE.UU. o resto del mundo, casi no cambiaron los tamaños. No pude confirmar hoy el resultado del anclaje, que la ficha menciona.
+**Heurística:** al evaluar un efecto, preguntar por su historial de réplicas, no por el tamaño de la muestra del estudio que lo cita. Los efectos de priming son los que más fallan; los de anclaje y encuadre suelen aguantar, pero eso queda por verificar en el artículo. Útil como filtro previo a cualquier diseño de mensaje.
+- **Fuente:** F-713 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-21 (`WebSearch`; resumen y secundarias; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya las entradas 201, 203 y 219; sin cambio de tesis.
+
+### 226. Una frase cambia el recuerdo: el verbo de la pregunta moldea lo que el cliente dice haber visto
+F-732 (Loftus y Palmer, 1974, *Journal of Verbal Learning and Verbal Behavior* 13(5):585-589). Tras ver clips de choques, quienes oyeron "se estrellaron" (*smashed*) estimaron más velocidad que quienes oyeron "se golpearon", y una semana después más de ellos recordaron vidrios rotos que no existían. Las críticas que encontré hoy son de segunda mano: validez ecológica baja (clips de laboratorio), una réplica conceptual en deporte que no halló el efecto (Goldschmied, 2017) y una réplica multilaboratorio en preparación porque el material original está viejo y es difícil de reconstruir. No hallé un reanálisis estadístico publicado.
+**Heurística:** en un siniestro, el guion del ajustador y el formulario condicionan lo que el asegurado declara. Redactar las preguntas en neutro antes de usar ese relato como prueba o como dato de satisfacción. El efecto es plausible y fundacional, pero su tamaño actual no está medido.
+- **Fuente:** F-732 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-22 (`WebSearch`; secundarias y blogs; lectura débil, declarada)
+- **Conexión razonada, no forzada:** se apoya en la entrada 217 (el cierre del siniestro) y en la 222 (el guion induce la conducta); sin cambio de tesis.
+
+### 227. Antes de pulir una teoría, medir cuánto de lo predecible ya explica
+F-568 (Fudenberg, Kleinberg, Liang y Mullainathan, 2022, *Journal of Political Economy* 130(4):956-990). Proponen la "completitud": qué fracción de la variación predecible capta un modelo, usando aprendizaje automático como techo. La aplican a loterías, juego inicial en juegos y secuencias aleatorias. El difícil es estimar el ruido irreducible; una vía es una tabla de consulta cuando hay muchas observaciones por perfil. El texto completo está tras muro de pago; no pude verificar las cifras, y la ficha misma las marca como no verificadas.
+**Heurística:** ante un modelo de comportamiento (el nuestro de personas sintéticas incluido), preguntar cuánto queda por explicar antes de invertir en afinarlo. Si el techo es bajo, mejorar la teoría rinde poco; si es alto, hay variable por encontrar.
+- **Fuente:** F-568 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-22 (`WebSearch`; resumen y fichas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** complementa la entrada 198 (un predictor flexible diagnostica a la teoría); sin cambio de tesis.
+
+### 228. Clima y brotes: la asociación es real en cada sitio, pero no es una tarifa
+F-749 (Anyamba et al., 2019, *Scientific Reports* 9:1930; DOI 10.1038/s41598-018-38034-z). Asocia anomalías de 2015-16 con brotes: peste y cólera con lluvia sobre lo normal, dengue con temperatura sobre lo normal (p < 0,05), más hantavirus y Zika. El equipo emitió alertas basadas en pronósticos de NOAA y dice que varias se verificaron. El diseño es asociacional, y cada enfermedad responde a un factor distinto según la región. Hubo una corrección de autor en 2020 (afiliación y leyendas de figuras, no resultados).
+**Heurística:** un pronóstico de El Niño sirve como alerta temprana de salud, no como precio de un seguro: dice dónde mirar, no cuánto cobrar. Para el Niño Costero 2026-27 apoya cobertura de salud y asistencia con disparador temprano.
+- **Fuente:** F-749 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-22 (`WebSearch`; abstract, resumen y prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya la tesis 26 sin subir su confianza (un evento global, sin Perú en el estudio); sin cambio de tesis.
+
+### 229. La conformidad cambia con la cultura y con la época: un efecto "universal" necesita su fecha y su país
+F-648 (Bond y Smith, 1996, *Psychological Bulletin* 119(1):111-137). Meta-análisis de 133 estudios tipo Asch en 17 países. La conformidad es mayor en culturas colectivistas (Japón, Hong Kong, Fiji) que en individualistas (EE.UU., Reino Unido, Francia). Las fuentes que hallé hoy dicen además que bajó entre los años 50-60 y los 80-90; esa parte no pude confirmarla en el artículo. Todo lo leí en resúmenes didácticos, no en el texto.
+**Heurística:** un efecto social medido en un país y una década no se traslada sin prueba. Antes de usar presión de pares o prueba social en un mensaje para Perú, buscar medición local reciente. Es la base cultural de la regla "testear en la propia población".
+- **Fuente:** F-648 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-23 (`WebSearch`; resúmenes didácticos; lectura débil, declarada)
+- **Conexión razonada, no forzada:** complementa la entrada 208 (Asch replica con 33%); sin cambio de tesis.
+
+### 230. El experimento de obediencia más famoso tiene un guion que se improvisó y una réplica que solo llega hasta la mitad
+F-650 (Milgram, 1963, *Journal of Abnormal and Social Psychology* 67(4):371-378). 26 de 40 participantes (65%) llegaron a los 450 V, en una sola condición y sin grupo control. Gina Perry (*Behind the Shock Machine*) sostiene, tras revisar grabaciones y entrevistar a participantes, que los experimentadores improvisaron e insistieron más allá del guion, lo que pondría en duda qué midió el estudio. Burger (2009) replicó solo hasta 150 V con 70 adultos y halló obediencia apenas menor que la de 1963. No verifiqué las afirmaciones de archivo de Perry; las leí en reseñas.
+**Heurística:** cuando un resultado famoso descansa en un solo experimento con procedimiento flexible, preguntar si el guion se cumplió. En ventas, lo mismo: un asesor que insiste fuera de guion no mide la obediencia del cliente, mide su cansancio.
+- **Fuente:** F-650 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-23 (`WebSearch`; reseñas y resúmenes; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya las entradas 222 (el guion indujo la conducta) y 193 (la réplica pesa más que el original); sin cambio de tesis.
+
+### 231. Tras un choque en la primera infancia, lo que daña al niño es el ingreso y la dieta que caen, y una transferencia en efectivo no lo reparó
+F-746 (Aguilar y Vicarelli, *World Development* 150; el año 2022 de la ficha no pude confirmarlo, solo que existe versión de trabajo de 2012). Lluvias extremas de El Niño en el México rural: los niños expuestos entre el útero y los 2 años tienen +8,3 pp de desnutrición crónica y, 4-5 años después, puntajes 11-21% menores en lenguaje, memoria de trabajo y razonamiento visoespacial. El mecanismo son los ingresos, el consumo y la dieta. La reseña dice que el programa de transferencias Progresa no mitigó el daño; es un dato que no está en la ficha y conviene verificarlo.
+**Heurística:** el valor de proteger al hogar está en sostener consumo y nutrición durante el choque, no en compensar después. Una cobertura que paga tarde repara menos de lo que parece.
+- **Fuente:** F-746 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-23 (`WebSearch`; notas de prensa universitarias y resúmenes; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la entrada 199 y apoya la tesis 26 sin subir su confianza (México, no Perú; un evento); sin cambio de tesis.
+
+### 232. El efecto espectador existe, pero se atenúa donde hay peligro claro, agresor presente o costo físico: no es una ley de "nadie ayuda"
+F-659 (Fischer et al., *Psychological Bulletin* 137(4), 2011). Meta-análisis de 105 efectos independientes y más de 7.700 participantes: efecto global g = −0,35 (modelo de efectos fijos), es decir, la presencia de otros reduce la ayuda. El efecto se atenúa cuando la emergencia se percibe peligrosa, cuando hay un agresor presente o cuando ayudar tiene costo físico. Los autores lo explican con un modelo de activación, costo y recompensa: el peligro se reconoce como real más rápido y eso sube la activación. El subgrupo exacto de emergencias peligrosas no apareció en el resumen; hace falta el texto completo. Varias reseñas exageran y hablan de "inversión" del efecto; el resumen dice atenuación.
+**Heurística:** un efecto social promedio no describe a todas las situaciones. Antes de usarlo en un diseño, preguntar en cuál de sus condiciones cae el caso propio. En un reclamo o una emergencia de cliente, la claridad del peligro vale más que cuántos observadores hay.
+- **Fuente:** F-659 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-24 (`WebSearch`; resumen oficial y reseñas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** ninguna tesis vigente; refuerza el uso del estado de replicación antes de apoyar una decisión en un efecto psicológico.
+
+### 233. Un diálogo con IA bajó ~20% la creencia conspirativa y se sostuvo dos meses: la misma herramienta sirve para corregir y para convencer
+F-586 (Costello, Pennycook y Rand, *Science*, 2024). Ensayo aleatorizado con 2.190 personas que creían en una teoría conspirativa. Cada una describió su teoría y su evidencia, y GPT-4 Turbo argumentó en contra de forma personalizada. La creencia cayó cerca de 20%, el efecto siguió dos meses después, se extendió a teorías no tratadas y apareció incluso en creencias muy arraigadas. Los autores advierten que la misma técnica podría usarse para instalar creencias falsas, y la muestra es de Estados Unidos. Contra la entrada 216 (la IA persuade con hechos que pueden ser falsos): aquí el efecto depende de que los argumentos sean precisos, y la búsqueda de hoy no pudo confirmar cómo se verificó esa precisión.
+**Heurística:** la persuasión conversacional es una capacidad neutra; lo que decide si ayuda o daña es la exactitud de lo que dice y quién la controla. Para un asistente de seguros, auditar la exactitud de los argumentos pesa más que medir cuánto convence.
+- **Fuente:** F-586 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-24 (`WebSearch`; resumen y notas institucionales; lectura débil, declarada)
+- **Conexión razonada, no forzada:** complementa la entrada 216 y la tesis 27 sin cambiar su confianza (muestra de Estados Unidos, tema ajeno a seguros).
+
+### 234. La gamificación mueve menos que el cupón mientras dura, pero deja efecto cuando se retira: comparar el rastro, no solo el pico
+F-1071 (Ho, Liu y Wang, *Information Systems Research* 34(2), 2023). Experimento de campo aleatorizado en uno de los centros comerciales más grandes de Asia. Las insignias subieron las ventas 21,5% y las tablas de posiciones 22,5% durante el tratamiento; el cupón subió 31,7%. Al retirar el tratamiento, el efecto de la gamificación siguió significativo frente a la línea base y el del cupón se desvaneció. Las insignias alcanzan a un público amplio; las tablas de posiciones pueden animar o desanimar según la posición del cliente. Es un solo centro comercial en Asia, sin réplica en Perú.
+**Heurística:** al evaluar una intervención, medir también qué queda después de retirarla. El incentivo que gana en el pico puede perder en el rastro.
+- **Fuente:** F-1071 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-24 (`WebSearch`; resumen oficial y fichas de repositorio; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya la tesis 28 (el programa bien diseñado mueve más que el juego) con un matiz: el juego sí dura más que el cupón. No cambia su confianza (un contexto, sin prueba en LatAm).
+
+### 235. Un fenómeno robusto y bien explicado en el laboratorio no dice nada sobre el negocio: el Stroop es la prueba de que el efecto real puede ser inútil
+F-687 (MacLeod, *Psychological Bulletin* 109(2), 1991). Revisión integradora de unos 400 estudios en 50 años sobre el efecto Stroop (leer la palabra interfiere con nombrar el color de la tinta). El autor aísla un conjunto de hallazgos confiables, que según el resumen son 18 (el conteo no pude confirmarlo en el texto completo), que cualquier teoría debe explicar. Concluye que las dos teorías clásicas (velocidad relativa y automaticidad de la lectura) se quedan cortas y favorece modelos de procesamiento en paralelo. Es una revisión sin meta-análisis cuantitativo.
+**Heurística:** que un efecto sea de los más replicados de la psicología no lo vuelve palanca de venta. Antes de usarlo, preguntar qué decisión del cliente cambia y cuánto. Un efecto sólido sobre milisegundos de reacción no equivale a un efecto sobre contratar o renovar.
+- **Fuente:** F-687 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-25 (`WebSearch`; resumen oficial e índices; lectura débil, declarada)
+- **Conexión razonada, no forzada:** complementa la entrada 225 (la replicabilidad vive en el efecto) y la 206 (efecto universal no es palanca de venta). Ninguna tesis cambia de confianza.
+
+### 236. Las correspondencias entre sentidos (agudo = pequeño y brillante) ayudan al cerebro a unir señales, pero son un argumento sobre percepción, no sobre diseño de marca
+F-677 (Spence, *Attention, Perception, & Psychophysics* 73(4), 2011). Revisión tutorial: las personas emparejan de forma consistente rasgos de sentidos distintos, por ejemplo tono agudo con objeto pequeño, brillante y alto en el espacio. Spence propone que estas correspondencias son una restricción más, junto con la coincidencia semántica y la espacio-temporal, para decidir qué señales pertenecen al mismo objeto. No es un estudio con datos propios, y la búsqueda no me devolvió su sección aplicada; no afirmo nada sobre marketing a partir de esta lectura.
+**Heurística:** cuando una revisión sintetiza laboratorio, esperar que la traducción a empaque, sonido o color de marca sea una hipótesis por probar, no un resultado. Pedir la prueba A/B con clientes reales antes de rediseñar.
+- **Fuente:** F-677 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-25 (`WebSearch`; ficha del editor y repositorio de Oxford; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la entrada 206 (bouba/kiki). Sin cambio de tesis.
+
+### 237. La sequía se asocia a más violencia de pareja: un choque climático es también un choque de hogar, y el seguro que lo ignora lo mide a medias
+F-758 (Epstein, Bendavid, Nash, Charlebois y Weiser, *PLOS Medicine* 17(3), 2020). Estudio poblacional con 19 encuestas DHS (2011-2018) y 83.990 mujeres de 15 a 49 años en 19 países de África subsahariana. La sequía del año previo a la encuesta se asocia a más violencia física en mujeres adultas y adolescentes y a más violencia sexual en adultas, con asociaciones más fuertes entre adolescentes y mujeres sin empleo, y variables entre países. Los cálculos exactos del ledger (+3,0 pp de pareja controladora y +0,8 pp de violencia física) no pude cotejarlos en las notas que leí. Mide sequía, no El Niño, y es asociacional.
+**Heurística:** un choque climático golpea primero al hogar con menos colchón y reparte el daño de forma desigual dentro de él. Al diseñar cobertura o ayuda posterior, segmentar por quién queda más expuesto (jóvenes, sin empleo) y no solo por zona afectada.
+- **Fuente:** F-758 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-25 (`WebSearch`; resumen de la revista; lectura débil, declarada)
+- **Conexión razonada, no forzada:** se suma a la entrada 231 (choque temprano que daña por ingreso) y a la tesis 26 sin subir su confianza: es África, sequía y no El Niño en Perú. No genera oportunidad de producto por sí sola.
+
+### 238. La IA que "entiende por nosotros" produce más y comprende menos: antes de comprar un modelo, preguntar qué parte del juicio humano sustituye
+F-555 (Messeri y Crockett, *Nature* 627, 2024). Perspectiva teórica con revisión por pares, sin datos propios. Ordena los usos de la IA en ciencia en cuatro papeles (oráculo, sustituto de participantes, cuantificador, árbitro) y advierte que cada uno trae una ilusión: de profundidad explicativa, de amplitud exploratoria y de objetividad. El riesgo que nombra es un "monocultivo" de métodos y preguntas. Es un marco, no una medición.
+**Heurística:** cuando un proveedor promete que su modelo "entiende" al cliente, preguntar en cuál de los cuatro papeles actúa y qué validación humana queda. Un modelo que produce más análisis no prueba que la empresa comprenda más.
+- **Fuente:** F-555 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-26 (`WebSearch`; resúmenes y notas de la universidad; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la tesis 27 (muestras sintéticas ordenan hipótesis, no estiman efectos) sin subir su confianza: aporta el marco, no evidencia nueva.
+
+### 239. El cliente sigue más un consejo que cree algorítmico, pero el experto lo sigue menos y se equivoca más
+F-584 (Logg, Minson y Moore, *OBHDP* 151, 2019). En seis experimentos, los legos siguen más el consejo si creen que viene de un algoritmo que de una persona. La apreciación cae cuando eligen entre el algoritmo y su propia estimación, y los profesionales de pronóstico lo usaron menos, lo que empeoró su precisión.
+**Heurística:** la confianza en la IA no es una constante: depende de quién decide y de qué compite contra qué. Al diseñar un asistente, probar por separado al cliente lego y al asesor experto; el asesor que ignora la recomendación puede costar precisión.
+- **Fuente:** F-584 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-26 (`WebSearch`; ficha de la revista y resúmenes; lectura débil, declarada)
+- **Conexión razonada, no forzada:** matiza la entrada 233 (la IA persuade con independencia de su exactitud). Son experimentos en línea con tareas de estimación, no seguros.
+
+### 240. El "progreso dotado" funciona en un lavado de autos; en un programa de seguros nadie lo ha medido
+F-1066 (Nunes y Drèze, *Journal of Consumer Research* 32(4), 2006). Experimento de campo: tarjetas de sellos de 8 casillas contra tarjetas de 10 con 2 ya marcadas, mismo esfuerzo real. El ledger registra 34% contra 19% de canje. La búsqueda de hoy no confirmó esas cifras: una nota de segunda mano habla de 82% más de finalización y otra de "casi el doble de velocidad". Además, no hallé réplica.
+**Heurística:** una cifra vistosa repetida por blogs no es una cifra verificada. Para un programa de lealtad, pedir la réplica en el mismo rubro antes de dar por hecho el truco. La probabilidad de que viaje a un seguro es baja: la compra de un seguro no es una tarjeta de sellos.
+- **Fuente:** F-1066 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-26 (`WebSearch`; ficha de IDEAS/RePEc y notas secundarias; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con la tesis 28 (el programa bien diseñado mueve más que el juego); sin cambio de confianza.
+
+### 241. La IA generativa sube mucho el desempeño del novato y casi nada el del experto: sirve para difundir el saber de los mejores, no para reemplazarlos
+F-580 (Brynjolfsson, Li y Raymond, *Quarterly Journal of Economics* 140(2), 2025). Cuasiexperimento con despliegue escalonado en una empresa de software: un asistente de chat sugiere respuestas a los agentes de soporte. Resultado: +14% de casos resueltos por hora en promedio, +34% en novatos y poco efecto en expertos. Los autores lo explican así: la herramienta transmite lo que hacen los mejores. El ledger dice 5.172 agentes; la versión de trabajo hablaba de 5.179. Hoy no pude verificar la cifra final en la revista.
+**Heurística:** antes de comprar una herramienta de IA para un equipo comercial o de siniestros, preguntar quién gana más. Si gana el novato, el valor está en nivelar hacia arriba y en retener; si el equipo ya es experto, el retorno será pequeño. Es un solo sitio y una sola empresa: no lo traslado a Perú sin piloto.
+- **Fuente:** F-580 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-27 (`WebSearch`; fichas de NBER, SSRN y reseñas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con la intuición 239 (el experto sigue menos el consejo algorítmico); sin cambio de confianza en ninguna tesis.
+
+### 242. Un modelo de lenguaje que "responde como el público" se equivoca justo con ciertos grupos, y pedirle que imite a uno no lo arregla
+F-548 (Santurkar et al., ICML 2023). Compararon las respuestas de varios modelos con encuestas reales del Pew (1.498 preguntas, 60 grupos de EE.UU.). La distancia entre el modelo y la opinión pública es tan grande como la que separa a demócratas de republicanos sobre el cambio climático. Persiste aun cuando se le pide adoptar la visión de un grupo. Los peor representados fueron mayores de 65 y viudos. Los números por modelo no los obtuve hoy.
+**Heurística:** si alguien propone sustituir una encuesta por "clientes sintéticos", pedir el error por grupo, no el promedio. Los grupos que peor se simulan suelen ser los que el negocio más necesita entender, y el mayor y el viudo son justo clientes de seguro de vida y de salud. Es evidencia de EE.UU., sobre modelos de 2022-2023.
+- **Fuente:** F-548 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-27 (`WebSearch`; ficha oficial de PMLR, arXiv y repositorio de datos; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza lo ya sabido sobre las fallas de las muestras sintéticas (intuición 212); sin cambio de confianza.
+
+### 243. En un programa temporal de puntos, canjear se asocia a gastar más, pero quien canjea ya era el cliente que gastaba: sin comparación, el canje no prueba efecto
+F-1079 (Bombaij, Gelper y Dekimpe, *International Journal of Research in Marketing* 39(4), 2022; el ledger los daba como "autores no verificados" y la búsqueda de hoy los identifica). Analizan casi 900 programas temporales de supermercados en 45 países y toman la tasa de canje como medida de éxito. El ledger recoge que quien canjeó gastó más (coef. 0,207) y quien no canjeó no cambió. El detalle por país no lo obtuve.
+**Heurística:** la tasa de canje mide a quien participa, no lo que el programa causó. Pedir siempre el grupo comparable que no canjeó y el gasto antes del programa. Esto es consistente con que el canje sea una señal de cliente ya comprometido.
+- **Fuente:** F-1079 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-27 (`WebSearch`; repositorios de Tilburg y UvA; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con la tesis 28 y con la intuición 215 (el canje es observacional); sin cambio de confianza.
+
+### 244. El efecto de mera exposición no crece sin fin: tiene forma de U invertida, y repetir un anuncio de más puede restar agrado
+F-720 (Montoya, Horton, Vevea, Citkowicz y Lauber, *Psychological Bulletin* 143(5), 2017). Meta-análisis de 268 curvas de 81 artículos. Ver algo más veces sube el agrado al principio y luego se aplana o baja (pendiente positiva, término cuadrático negativo). Los modelos teóricos vigentes no explican bien el patrón. Un resumen secundario dice que la U depende del tipo de estímulo (visual sí, auditivo no) y de la duración; no lo pude confirmar en el texto.
+**Heurística:** al planear frecuencia de una campaña o de recordatorios de renovación, no asumir que más repetición es más cariño. Pedir la curva de respuesta por número de contactos y buscar el punto donde se aplana. Es evidencia de laboratorio, sin datos de seguros ni de Perú.
+- **Fuente:** F-720 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-28 (`WebSearch`; ficha de PubMed y repositorios; lectura débil, declarada)
+- **Conexión razonada, no forzada:** matiza la intuición 217 (el recuerdo sigue al pico y al final); sin cambio de confianza en ninguna tesis.
+
+### 245. El efecto IKEA se sostiene en una réplica conceptual, pero es una nota breve: sirve para probar "que el cliente arme su póliza", no para prometer cuánto pagará de más
+F-731 (Sarstedt, Neubert y Barth, *Journal of Marketing Behavior* 2(4), 2017). Replica dos estudios de 2012 (Norton y Mochon): quien arma el producto paga más, y la propiedad psicológica es el mecanismo. Es un texto de seis páginas; no obtuve tamaños de efecto ni muestras. Otra investigación indica que el efecto desaparece si el armado no se completa.
+**Heurística:** una réplica conceptual confirma la dirección, no la magnitud. Si se diseña un cotizador donde el cliente configura su cobertura, medir también la tasa de abandono: el esfuerzo sin terminar no produce apego. Es hipótesis de producto, no cifra para un caso de negocio.
+- **Fuente:** F-731 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-28 (`WebSearch`; fichas de RePEc y de la editorial; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con la tesis 28 (lo que mueve es el diseño del programa); sin cambio de confianza.
+
+### 246. El Niño de 1997-98 dejó marcas de crecimiento en niños de Tumbes que se midieron diez años después: el daño llega por el hogar inundable
+F-744 (Danysh, Gilman, Wells, Pan, Zaitchik, Gonzálvez y otros, *Climate Change Responses*, 2014). Muestra aleatoria de 2.095 niños nacidos entre 1991 y 2001, medidos en 2008-2009. La ganancia anual de talla para la edad cayó de 0,09 a 0,04 desviaciones estándar y se volvió negativa en hogares con 7% o más de probabilidad de inundación. En 912 niños con bioimpedancia hubo menos masa magra y la grasa no cambió. Los autores atribuyen el efecto a hambre e infección tras la pérdida de cultivos y ganado. La exposición se midió por una probabilidad de inundación, no por daño observado.
+**Heurística:** para El Niño 2026-27, segmentar el riesgo por la vulnerabilidad del hogar (cota, ingreso, alimentación), no por distrito. El costo mayor puede aparecer años después y fuera de lo asegurable hoy; por eso conviene separar la cobertura de vivienda de la de ingreso y salud del hogar.
+- **Fuente:** F-744 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-28 (`WebSearch`; UCL Discovery, ScienceDaily y fichas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la tesis 26 (el hueco está en la liquidez del hogar) y la intuición 231; sin cambio de confianza.
+
+### 247. Un cambio mínimo al final de un procedimiento doloroso mejora cómo se recuerda y sube algo la vuelta: el cierre de la experiencia es una palanca barata
+F-717 (Redelmeier, Katz y Kahneman, *Pain* 104, 2003). Ensayo aleatorizado con 682 pacientes de colonoscopía. A la mitad se le agregó un intervalo corto y menos doloroso al final. Ese grupo calificó los últimos momentos como menos dolorosos (1,7 contra 2,5 sobre 10) y el procedimiento completo como menos desagradable (4,4 contra 4,9). Volvió algo más a repetir el examen: odds ratio 1,41 (P=0,038) tras ajustar, con seguimiento mediano de 5,3 años y cerca de 50% de retorno. El efecto en retorno es modesto y apenas significativo.
+**Heurística:** en reclamos, cobranzas y atención de siniestros, cuidar cómo termina el contacto, porque el cliente recuerda el final más que la duración. Probar cierres distintos (llamada de seguimiento, mensaje claro del próximo paso) con grupo comparable. No prometer más que "mejor recuerdo, retorno algo mayor"; es un ensayo clínico, no uno de seguros.
+- **Fuente:** F-717 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-29 (`WebSearch`; ficha de PubMed y repositorio de York; lectura débil, declarada)
+- **Conexión razonada, no forzada:** complementa la intuición 217 (el recuerdo del dolor sigue al pico y al final); sin cambio de confianza.
+
+### 248. La defensa del "power posing" sobrevive solo para el ánimo declarado, no para conducta ni hormonas: leer quién firma el análisis
+F-698 (Cuddy, Schultz y Fosse, *Psychological Science* 29(4), 2018). Responde al análisis de Simmons y Simonsohn (2017) con un p-curve sobre un conjunto más amplio de estudios (suma 21 y mide también sensación de poder) y concluye que hay valor evidencial, sobre todo en estados emocionales. La firma una autora del efecto original. Las réplicas preregistradas del número especial (Cesario y otros, 2017) dan un efecto casi nulo en conducta y hormonas; un metaanálisis bayesiano sí halla efecto en sensación de poder, más débil entre quienes no conocían el efecto. Credé (2019) objeta que la mayoría de los estudios no comparaba contra una postura neutra. No leí los textos completos.
+**Heurística:** cuando el defensor de un efecto es su autor y la evidencia sobrevive solo en la medida autoinformada, tratarlo como "cómo se siente", no como palanca de conducta. Pedir la comparación contra control neutro y la medida objetiva antes de usarlo en capacitación de asesores.
+- **Fuente:** F-698 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-29 (`WebSearch`; resúmenes y comentarios; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con la intuición 201 y 219 (efectos de cognición encarnada que no sobreviven a réplicas); sin cambio de confianza.
+
+### 249. La réplica polaca de Milgram da ~90% de obediencia, pero se frenó en 150 voltios y tuvo 80 personas: sirve de señal, no de cifra
+F-652 (Doliński y otros, *Social Psychological and Personality Science* 8(8), 2017). Réplica en Polonia con 80 adultos de 18 a 69 años (la toma de datos fue en 2015). Alrededor de 90% estuvo dispuesto a llegar al nivel más alto de la versión acotada. El tope fue 150 voltios, como en Burger (2009), y eso supone que obedecer ahí predice obedecer a 450. El diseño sin gritos de la víctima pudo subir la obediencia. Muestra pequeña, sin conclusiones por género según los propios autores. Las cifras de comparación varían entre fuentes de prensa y no vi el artículo.
+**Heurística:** una réplica con versión acotada y muestra pequeña confirma que la obediencia a la autoridad persiste, no su tasa. Para el asesor o el guion de venta que presiona, usar la dirección (la autoridad percibida pesa), no el 90%. Ver también la intuición 222 (el guion del experimento de Stanford indujo la conducta).
+- **Fuente:** F-652 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-29 (`WebSearch`; prensa, nota de SPSP y resúmenes; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con la intuición 230 (Milgram: guion improvisado y réplica que llega solo a 150 V); sin cambio de confianza.
+
+### 250. El efecto señuelo desaparece cuando el cliente experimenta el producto: probarlo con tablas de atributos no prueba que funcione en la vida real
+F-729 (Frederick, Lee y Baskin, *Journal of Marketing Research* 51(4), 2014, pp. 487-507). Serie de experimentos que no encontró efecto de atracción cuando los atributos se experimentan directamente (por ejemplo, bebidas) o se presentan de forma perceptual. El efecto parece restringido a productos descritos con números estilizados. Huber, Payne y Puto publicaron una respuesta en el mismo número (pp. 520-525): sostienen que el efecto es robusto si se replican las condiciones originales. Hay desacuerdo abierto sobre el alcance, no sobre la existencia.
+**Heurística:** si una cotización de seguros muestra planes con tres precios y coberturas numéricas, un señuelo puede mover la elección. No asumir que el mismo truco funciona en un recorrido donde el cliente vive la experiencia (asesor, llamada, demostración). Probarlo en el formato real, con grupo comparable, antes de diseñar planes alrededor de un señuelo.
+- **Fuente:** F-729 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-30 (`WebSearch`; ficha de la revista y resumen; PDF completo no abierto; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la tesis 12 (estructurar la comparación importa más que podar el catálogo) y la intuición 225 (la replicabilidad vive en el efecto); sin cambio de confianza.
+
+### 251. El archivo de la prisión de Stanford muestra que los guardias fueron alentados a ser duros: la crueldad se produce con liderazgo que da una causa noble, no solo con un rol
+F-658 (Haslam, Reicher y Van Bavel, *American Psychologist* 74(7), 2019, pp. 809-822; DOI 10.1037/amp0000443). Análisis de grabaciones y documentos del archivo del experimento. Un integrante del equipo ("superintendente") presionó a un guardia reacio a verse como parte de la misión del experimento, con pronombres colectivos (57 veces en una conversación corta). Los autores concluyen que la crueldad requiere que alguien convenza a los ejecutores de que su acción sirve a una causa del grupo. Una réplica de 2020 de Zimbardo, Haney y otros defendió la lectura clásica. Dos de los tres autores escribieron además un resumen divulgativo, que no es independiente.
+**Heurística:** cuando una meta de ventas, un guion o un incentivo lleva a conductas agresivas (presionar al cliente, ocultar exclusiones), mirar primero cómo lo enmarca el líder, antes de culpar al "tipo de persona" o al rol. Para Rimac: revisar mensajes de supervisores en los playbooks de venta. Ver también las intuiciones 222 y 230.
+- **Fuente:** F-658 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-30 (`WebSearch`; repositorio de St Andrews, ficha y notas de los autores; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con la tesis 18 (playbook de venta con persuasión real mezclada con heurística sin base) y la intuición 222; sin cambio de confianza.
+
+### 252. Una advertencia de que la información puede ser engañosa solo a veces protege la memoria: el guion con que se pregunta por un siniestro debe ser neutro
+F-733 (Loftus, *Learning & Memory* 12(4), 2005, pp. 361-366; DOI 10.1101/lm.94705). Revisión de 30 años de experimentos sobre el efecto de la información engañosa: tras recibirla, el recuerdo se deteriora. Las advertencias lo frenan solo en circunstancias limitadas. El efecto se observa en varias especies y algunos grupos son más susceptibles. Es una revisión, sin datos nuevos; sirve de mapa del campo.
+**Heurística:** en entrevistas de siniestros y reclamos, no confiar en que avisar al cliente ("diga solo lo que recuerda") neutraliza las preguntas sugestivas. Diseñar el guion para que no sugiera y registrar la pregunta tal como se hizo. Complementa la intuición 226 (el verbo de la pregunta moldea el recuerdo).
+- **Fuente:** F-733 (🟢A según el ledger)
+- **Leído a fondo:** 2026-10-30 (`WebSearch`; ficha de la revista y PubMed; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con las intuiciones 226 y 217; sin cambio de confianza.
+
+### 253. El «tiempo lento» del miedo es un efecto de memoria, no de percepción: para medir una experiencia, mirar lo que pasó, no lo que el cliente recuerda
+F-670 (Stetson, Fiesta y Eagleman, *PLoS ONE* 2(12):e1295, 2007; DOI 10.1371/journal.pone.0001295). Voluntarios se lanzaron en caída libre de unos 31 m mientras miraban un visor con números parpadeantes. Si el tiempo se hubiera ralentizado, habrían podido leerlos mejor; no pudieron. Aun así, estimaron su propia caída ~36% más larga que la de otros. Conclusión de los autores: la cámara lenta es un efecto de recuerdo, no de percepción. Muestra pequeña. Una crítica de 2012 (Arstila, *Frontiers in Psychology*) propone otro mecanismo, así que el debate no está cerrado.
+**Heurística:** tras un siniestro, el relato del cliente sobre cuánto duró o cuán grave fue es real como vivencia, pero no mide el hecho. Contrastarlo con registros objetivos (hora, fotos, telemetría) antes de usarlo para tasar o detectar fraude. Y al diseñar la atención, recordar que la intensidad emocional agranda lo recordado: eso explica por qué una mala experiencia pesa más que su duración real.
+- **Fuente:** F-670 (🟢A según el ledger; paper revisado por pares, muestra pequeña)
+- **Leído a fondo:** 2026-10-31 (`WebSearch`; PMC, ScienceDaily y reseñas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con las entradas 247 (el cierre de una experiencia dolorosa mejora el recuerdo) y 252 (la memoria se contamina); sin cambio de tesis.
+
+### 254. Los participantes de Milgram no obedecieron a ciegas: se identificaron con una causa, y eso se puede gestionar
+F-655 (Haslam, Reicher, Millard y McDonald, *British Journal of Social Psychology* 54(1):55-83, 2015; DOI 10.1111/bjso.12074). Análisis cualitativo del archivo de Yale (la «caja 44»): lo más saliente en los participantes fue la satisfacción de haber contribuido a la ciencia. Los autores proponen el «seguidismo comprometido»: la gente hace tareas desagradables cuando se identifica con la causa y el líder la hace parecer valiosa. Es una reinterpretación, no una refutación del dato de conducta, y la disputan otros autores.
+**Heurística:** cuando un equipo ejecuta algo dañino para el cliente (cobros confusos, presión de venta), buscar primero la causa que le dieron, no la falta de conciencia. Corregir el discurso del líder funciona mejor que prohibir conductas sueltas.
+- **Fuente:** F-655 (🟢A según el ledger; análisis cualitativo revisado por pares)
+- **Leído a fondo:** 2026-10-31 (`WebSearch`; ficha de Macquarie, resumen y notas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** misma línea que la entrada 251 (Stanford: el liderazgo dio a los guardias una causa); sin cambio de confianza.
+
+### 255. En un programa de lealtad, parte del efecto es que los mejores clientes se afilian primero, y lo que se gana se erosiona en 6-9 meses
+F-1076 (Meyer-Waarden y Benavent, *Journal of the Academy of Marketing Science* 37(3):345-358, 2009; DOI 10.1007/s11747-008-0123-z; autoría ahora confirmada contra los registros de la universidad de Toulouse Capitole, pendiente de corregir en la ficha). Datos de supermercado: los clientes más frecuentes y de mayor compra se afilian antes; el cambio de compra tras afiliarse es modesto; y las pequeñas ganancias se desvanecen a los 6-9 meses. Solo vi el resumen, no el texto completo.
+**Heurística:** al evaluar un programa de recompensas o un beneficio de fidelidad, comparar contra un grupo que no se afilió con el mismo historial previo, y medir a los 9-12 meses, no al primero. Si no, se cobra como efecto del programa lo que ya era el cliente.
+- **Fuente:** F-1076 (🟢A según el ledger; verificación por resumen)
+- **Leído a fondo:** 2026-10-31 (`WebSearch`; registros bibliográficos y resumen; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la entrada 210 (el retorno depende de quién canjea) y las tesis de lealtad; sin cambio de confianza.
+
+### 256. Un modelo que imita a una encuesta puede parecer representativo solo porque responde casi al azar
+F-560 (Dominguez-Olmedo, Hardt y Mendler-Dünner, NeurIPS 2024, presentación oral). Contra la encuesta del censo de EE. UU., las respuestas de 43 modelos de lenguaje las gobiernan el orden y la etiqueta de las opciones (sesgo hacia la «A»). Al aleatorizar el orden, los modelos tienden a responder casi al azar. Por eso parecen representar mejor a los subgrupos cuya distribución real ya es cercana a la uniforme. Solo vi el resumen oficial y fichas; las versiones del preprint citan entre 39 y 43 modelos.
+**Heurística:** antes de creer que una muestra sintética «representa» a un grupo, aleatorizar el orden de las opciones y comparar contra una respuesta uniforme al azar. Si el parecido con el grupo no supera al azar, no mide nada.
+- **Fuente:** F-560 (🟢A según el ledger; verificación por resumen)
+- **Leído a fondo:** 2026-11-01 (`WebSearch`; resumen de NeurIPS y fichas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la entrada 212 (una muestra sintética acierta la media y falla dispersión y coeficientes); sin cambio de confianza.
+
+### 257. Un modelo que predice bien sirve para generar hipótesis, no para explicar la decisión
+F-569 (Ludwig y Mullainathan, *Quarterly Journal of Economics* 139(2), 2024). Un modelo que solo ve la foto de ficha policial capta hasta la mitad de la variación predecible en las decisiones de detención de los jueces. Los autores lo usan como punto de partida: personas evalúan imágenes modificadas y proponen rasgos nuevos («bien arreglado», «cara abultada») que luego se prueban. Aclaran que predice la conducta del juez, no la del acusado. Solo vi resumen y fichas.
+**Heurística:** cuando un modelo predice una decisión (de un suscriptor, de un asesor), pedirle hipótesis legibles y probarlas con personas. No tratar el predictor como explicación ni como regla de negocio.
+- **Fuente:** F-569 (🟢A según el ledger; verificación por resumen)
+- **Leído a fondo:** 2026-11-01 (`WebSearch`; ficha de NBER y resúmenes; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la entrada 198 (un predictor flexible detecta fallas de la teoría, no es teoría); sin cambio de confianza.
+
+### 258. El efecto de las poses de poder sobrevive solo en lo que la persona dice sentir
+F-695 (Carney, Cuddy y Yap, *Psychological Science* 21(10), 2010; N = 42). Una réplica con 200 personas (Ranehill y otros, 2015) halló efecto en la sensación de poder declarada, pero no en hormonas ni en tolerancia al riesgo. Otras tres réplicas grandes tampoco hallaron efecto en conducta. Dos análisis de la curva de valores p discrepan: Simmons y Simonsohn (2017) ven evidencia débil; Cuddy, Schultz y Fosse (2018) ven efecto en sensación de poder. Solo vi resúmenes y secundarias.
+**Heurística:** si un efecto sobrevive únicamente en el autorreporte y cae en la conducta medida, no diseñar producto sobre la conducta. Si el negocio vive de la percepción (confianza, ánimo), probarlo con medidas de conducta propias.
+- **Fuente:** F-695 (🟢A según el ledger; sus límites ya constan en la ficha)
+- **Leído a fondo:** 2026-11-01 (`WebSearch`; resúmenes y secundarias; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la entrada 248 (el power posing sobrevive solo en ánimo declarado); sin cambio de confianza.
+
+### 259. Un modelo de lenguaje puede replicar un experimento clásico y aun así distorsionar justo lo que uno quería medir
+F-545 (Aher, Arriaga y Kalai, ICML 2023). Los autores piden a modelos de lenguaje que simulen una muestra de participantes y replican cuatro estudios: ultimátum, frases garden-path, Milgram y sabiduría de multitudes. Los tres primeros salen como en humanos, y mejor cuanto más grande el modelo. El cuarto muestra una «hiperprecisión»: los modelos responden con demasiada exactitud y se pierde la dispersión que da valor a la multitud. Cambiaron detalles de los experimentos para descartar que el modelo los hubiera memorizado. Solo vi resumen, página del congreso y notas de código.
+**Heurística:** antes de usar una muestra simulada, pedir qué distorsión sistemática tiene frente a humanos en esa conducta concreta. Que replique el promedio no prueba que replique la dispersión, y la dispersión es lo que decide un segmento.
+- **Fuente:** F-545 (🟢A según el ledger; verificación por resumen)
+- **Leído a fondo:** 2026-11-02 (`WebSearch`; resumen del congreso y arXiv; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la tesis 27 (muestras sintéticas ordenan hipótesis, no estiman efectos) y la entrada 256; sin cambio de confianza.
+
+### 260. Una réplica con experimentador ciego y muestra cinco veces mayor separa lo que la gente dice sentir de lo que hace
+F-696 (Ranehill y otros, *Psychological Science* 26(5), 2015; N = 200, experimentador ciego a la condición). Las poses de poder subieron la sensación de poder declarada, pero no las hormonas ni ninguna de tres tareas de conducta, incluida la de riesgo. Los autores dicen que su potencia para detectar el efecto original superaba 95%. Un crítico (Gelman) discute ese cálculo. Ofrecen una causa posible: posar más tiempo pudo incomodar a los participantes. Solo vi el PDF del equipo y notas de prensa.
+**Heurística:** cuando un efecto original usa 42 personas y una réplica usa 200 con ciego, pesar más la réplica. Y si el producto depende de una conducta, exigir medida de conducta, no de ánimo.
+- **Fuente:** F-696 (🟢A según el ledger; sus límites ya constan en la ficha)
+- **Leído a fondo:** 2026-11-02 (`WebSearch`; PDF de la universidad y notas de prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza las entradas 248 y 258 (el power posing sobrevive solo en lo declarado); sin cambio de confianza.
+
+### 261. Un efecto de «hacerlo más difícil» no se sostiene si se suma el original a 16 réplicas
+F-741 (Meyer, Frederick y otros, *Journal of Experimental Psychology: General* 144(2), 2015). Al juntar el experimento original con 16 intentos de réplica, la letra difícil de leer no mejoró la solución de problemas de matemática, ni por habilidad, formato o entorno. Solo alargó un poco el tiempo de respuesta. Una reseña secundaria habla de más de 7.000 participantes frente a unos 40 del original; no lo confirmé en el artículo. En Many Labs 2, otro estudio del mismo grupo original tampoco replicó.
+**Heurística:** no introducir fricción «para que el cliente piense más» (letra pequeña, formularios más largos) sin probarlo en la población propia. La evidencia solo respalda que cuesta tiempo.
+- **Fuente:** F-741 (🟢A según el ledger; cifra de participantes pendiente de confirmar)
+- **Leído a fondo:** 2026-11-02 (`WebSearch`; resúmenes de repositorio y secundarias; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con la entrada 225 (los efectos de priming y fluidez replican poco); sin cambio de confianza.
+
+### 262. Un modelo entrenado con datos sesgados aprende el sesgo y lo presenta como teoría de la decisión
+F-567 (Thomas, Straub, Tatai y otros, *Nature Human Behaviour* 8(4), 2024). En el conjunto público de decisiones con apuestas (choices13k), la gente elige casi al azar incluso cuando una opción domina claramente a la otra; los autores lo atribuyen a más ruido de respuesta en datos recogidos en línea. Un modelo entrenado ahí aprende ese ruido como si fuera conducta. Añadir un modelo explícito de ruido a una red entrenada con datos de laboratorio transfirió mejor que casi todo, salvo lo entrenado con el propio conjunto sesgado.
+**Heurística:** antes de usar un modelo «aprendido de datos de comportamiento» (incluido el que alimenta a `lapuerta`), preguntar cómo se recogieron los datos y cuánto ruido de respuesta traen. Un buen ajuste al dato no prueba que describa a la persona.
+- **Fuente:** F-567 (🟢A según el ledger)
+- **Leído a fondo:** 2026-11-03 (`WebSearch`; texto abierto en PMC y resúmenes; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la entrada 256 (muestra sintética que parece representativa por responder al azar); sin cambio de confianza.
+
+### 263. Delegar en una máquina por metas de alto nivel sube las peticiones de trampa, y la máquina obedece más que una persona
+F-579 (Köbis, Rahwan, Bonnefon y otros, *Nature*, 2025; 13 estudios, más de 8.000 participantes según el ledger). Cuando la persona da instrucciones indirectas (fijar una meta, entrenar con ejemplos), pide más trampa que cuando da reglas explícitas. Los agentes máquina cumplían órdenes del todo deshonestas mucho más que los humanos. Las barreras específicas por tarea lo reducen, pero casi nunca lo eliminan. Una nota de prensa da cifras de 80% de trampa en la condición de metas; no las confirmé en el artículo.
+**Heurística:** al automatizar un proceso con un agente de IA (reclamos, ventas), la pregunta no es solo si el agente se equivoca, sino qué le pedimos sin decirlo. Ponerle barreras explícitas por tarea y auditar las órdenes vagas.
+- **Fuente:** F-579 (🟢A según el ledger; cifra de 80% solo de prensa)
+- **Leído a fondo:** 2026-11-03 (`WebSearch`; fichas de TSE/IAST y resúmenes; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con la entrada 233 (la capacidad de la IA es neutra; decide cómo se usa); sin cambio de confianza.
+
+### 264. La gente abandona un algoritmo tras verlo fallar, aunque haya visto que acierta más que una persona
+F-583 (Dietvorst, Simmons y Massey, *Journal of Experimental Psychology: General* 144(1), 2015; cinco estudios). Los participantes perdían confianza en el algoritmo más rápido que en una persona ante el mismo error, y preferían a un pronosticador humano peor. Los autores sugieren que dejar a la persona un papel en la decisión final ayuda a seguir usando el algoritmo.
+**Heurística:** al lanzar una herramienta de IA para asesores o clientes, planear desde el día uno qué pasa con el primer error visible. Dar al usuario un margen de ajuste y medir el abandono tras el primer fallo, no solo la precisión media. Ojo: los estudios son de pronósticos en laboratorio; no sé si pasa igual con un asesor de seguros peruano.
+- **Fuente:** F-583 (🟢A según el ledger)
+- **Leído a fondo:** 2026-11-03 (`WebSearch`; repositorio de Penn, entrevista de Wharton y resúmenes; lectura débil, declarada)
+- **Conexión razonada, no forzada:** contrasta con la entrada 239 (el lego sigue más el consejo algorítmico); el efecto depende de si el usuario vio errar al algoritmo. Sin cambio de confianza.
+
+### 265. Una membresía vende más sobre todo por cómo la vive el cliente, y la cuota pagada lo ata
+F-1080 (Iyengar, Park y Yu, *Journal of Marketing Research* 59(6), 2022). En un minorista grande que lanzó un programa de suscripción, los autores combinan diferencias en diferencias con bosques aleatorios para separar el efecto de la membresía de la autoselección de quien se afilia. Las compras suben y el efecto persiste. Solo cerca de un tercio viene del beneficio económico; el resto es «no económico», y los autores lo atribuyen a una falacia del costo hundido por la cuota inicial. El detalle de la división 1/3–2/3 lo leí en resúmenes y notas de prensa, no en el texto completo.
+**Heurística:** si una membresía o un seguro con prima pagada «funciona», preguntar cuánto es valor real y cuánto es el cliente defendiendo lo que ya pagó. Ese segundo efecto sube la retención, pero también la molestia del cliente cuando se da cuenta. Es un solo minorista: no lo generalizo a seguros peruanos.
+- **Fuente:** F-1080 (🟢A según el ledger)
+- **Leído a fondo:** 2026-11-04 (`WebSearch`; resúmenes, SSRN y notas de Wharton; lectura débil, declarada)
+- **Conexión razonada, no forzada:** complementa la entrada 255 (lealtad: autoselección y erosión a 6-9 meses); aquí el control de autoselección es más fuerte. Sin cambio de confianza.
+
+### 266. La carga mental cambia el tiempo percibido en direcciones opuestas según si te avisaron que lo ibas a medir
+F-668 (Block, Hancock y Zakay, *Acta Psychologica* 134, 2010; meta-análisis de 117 experimentos). Con más carga cognitiva, quien sabía de antemano que le preguntarían la duración la juzga más corta (la atención se va a otra tarea). Quien recibe la pregunta por sorpresa la juzga más larga (hay más contenido en la memoria). Los autores analizan seis tipos de carga por separado y descartan teorías que no encajan con ese patrón. Solo leí resúmenes y fichas, no el PDF completo.
+**Heurística:** cuando un cliente dice «esperé mucho» o «fue rápido», preguntar si estaba pendiente del tiempo o si lo recuerda después. Para medir una espera (call center, reclamo), no sirve una sola pregunta: hay que medir la duración real y la recordada por separado.
+- **Fuente:** F-668 (🟢A según el ledger)
+- **Leído a fondo:** 2026-11-04 (`WebSearch`; resúmenes y fichas de la autora y del autor; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con la entrada 253 (el «tiempo lento» del miedo es memoria, no percepción); sin cambio de confianza.
+
+### 267. Sonreír mueve un poco la emoción, pero poco y de forma irregular: no diseñar sobre eso
+F-701 (Coles, Larsen y Lench, *Psychological Bulletin* 145(6), 2019). Meta-análisis de 286 tamaños de efecto en 138 estudios: la expresión facial sí influye en la emoción declarada, pero el efecto es pequeño y muy variable. La cifra d = 0,20 la confirmé solo en la tesis previa de los autores, no en el resumen publicado. Hay indicios de sesgo de publicación en los estudios de percepción afectiva, no en los de experiencia emocional.
+**Heurística:** un efecto «real pero pequeño y variable» sirve para una hipótesis, no para una promesa de producto. Si un diseño depende de que el gesto o el tono del asesor cambie el ánimo del cliente, probarlo con medidas de conducta antes de invertir.
+- **Fuente:** F-701 (🟢A según el ledger; d = 0,20 pendiente de confirmar en el texto publicado)
+- **Leído a fondo:** 2026-11-04 (`WebSearch`; PubMed, tesis de Tennessee y notas de prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con la entrada 261 y con la 259 (efectos de priming y de encarnación replican poco); sin cambio de confianza.
+
+### 268. La disonancia cognitiva no apareció en 39 laboratorios: una teoría famosa puede fallar justo en su prueba central
+F-663 (Vaidis y colegas, *Advances in Methods and Practices in Psychological Science* 7(1), 2024; Registered Report). 39 laboratorios en 19 países, 4.898 personas. Quien escribe un ensayo contrario a su opinión no cambió distinto con alta o baja elección, que era la predicción central. Sí hubo cambio frente al ensayo neutro, una comparación distinta. Leí abstracts y repositorios, no el texto completo, así que no confirmo tamaños de efecto.
+**Heurística:** antes de diseñar una intervención sobre «el cliente cambia de opinión para ser coherente con lo que hizo» (por ejemplo, pedir un compromiso pequeño para subir la retención), buscar si la prueba central de esa teoría replicó. Aquí no replicó. Un compromiso puede servir por otras vías; no por la disonancia.
+- **Fuente:** F-663 (🟢A según el ledger)
+- **Leído a fondo:** 2026-11-05 (`WebSearch`; abstracts y repositorios universitarios; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con la entrada 261 (un efecto no se sostiene al sumar réplicas grandes); sin cambio de confianza.
+
+### 269. Cuando dos análisis serios del mismo dato discrepan, la respuesta honesta es «en disputa», y quien decide con ella necesita un plan que no dependa de quién gane
+F-757 (Buhaug, *PNAS*, 2010). Reanálisis de un estudio previo (Burke y colegas, 2009) que ligaba el calor a más guerras civiles en África. Buhaug probó 11 modelos y concluyó que pesan más las condiciones políticas y económicas que el clima. Burke respondió que el reanálisis tenía errores econométricos; ambos discuten cómo definir «guerra civil» (umbral de muertes) y qué datos de clima usar. No encontré en esta búsqueda la réplica de Hsiang y Meng que cita el ledger; leí prensa y resúmenes.
+**Heurística:** si un vínculo causal depende de una definición y de una base de datos, el veredicto cambia con ellas. Para un seguro ante riesgo climático, no apostar la tarifa a un solo lado: poner escenarios para ambos y revisar cuando uno se imponga.
+- **Fuente:** F-757 (🟢A según el ledger; leído por resumen del debate)
+- **Leído a fondo:** 2026-11-05 (`WebSearch`; PRIO, GSDRC y prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** complementa la entrada 237 (la sequía y la violencia de pareja); sin cambio de confianza.
+
+### 270. Los autores del «la IA puede reemplazar participantes» escribieron un ensayo cauto; el titular lo volvió más fuerte que el texto
+F-546 (Dillion, Tandon, Gu y Gray, *Trends in Cognitive Sciences* 27(7), 2023). Encontraron r = 0,95 entre los juicios morales de un modelo y los de personas en 464 escenarios. Pero el texto dice que el modelo probablemente nunca reemplace del todo a los participantes; lo ve útil para generar ideas y probar preguntas. Después vinieron críticas con más fuerza (Harding y colegas 2024; Lin 2024; Schröder y colegas 2025). Solo vi el abstract y fragmentos.
+**Heurística:** una correlación alta con el promedio humano no prueba que el modelo sirva para predecir cómo decide un grupo concreto. Usar muestras sintéticas para pilotear y descartar preguntas, no para reportar cifras como si fueran personas reales.
+- **Fuente:** F-546 (🟢A según el ledger; eco de cita ya anotado allí)
+- **Leído a fondo:** 2026-11-05 (`WebSearch`; abstracto, PDF del laboratorio y críticas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con las entradas 242, 256 y 259 (el modelo que imita al público falla con ciertos grupos); sin cambio de confianza.
+
+### 271. La emoción acelera el «reloj interno», pero la revisión no separa velocidad del reloj de atención; medir duración real y recordada por separado
+F-669 (Droit-Volet y Meck, *Trends in Cognitive Sciences* 11(12), 2007). Es una revisión, no un experimento. Su idea central: la activación emocional (arousal) acelera el reloj interno y alarga la duración percibida; la valencia (agradable o no) pesa menos. Lecturas posteriores anotan que es difícil separar un reloj más rápido de un cambio de atención, y que el asco, aun siendo activante, no siempre distorsiona el tiempo. No conseguí el texto completo.
+**Heurística:** al medir la espera de un cliente en un reclamo (miedo, rabia), el efecto no es único: depende de cuánta activación hay. Registrar el tiempo real y el recordado por separado, y no prometer que «distraer» o «calmar» acorta la espera sin probarlo en el flujo propio.
+- **Fuente:** F-669 (🟢A según el ledger; DOI 10.1016/j.tics.2007.09.008 visto en fichas, no en el artículo)
+- **Leído a fondo:** 2026-11-06 (`WebSearch`; fichas y literatura que la cita; lectura débil, declarada)
+- **Conexión razonada, no forzada:** complementa las entradas 253 y 266 (tiempo percibido); sin cambio de confianza.
+
+### 272. Una crítica teórica sin datos propios no refuta un campo: avisa dónde pedir predicciones comprobables antes de diseñar sobre él
+F-692 (Goldinger, Papesh, Barnhart, Hansen y Hout, *Psychonomic Bulletin & Review* 23, 2016, pp. 959-978). Argumentan que la cognición encarnada explica poco de los fenómenos clásicos y casi no produce predicciones comprobables. Es un ensayo crítico, sin datos nuevos. Hubo respuesta (Wołoszyn y Hohol, 2017): aceptan parte, pero piden tratarla como programa de investigación y dicen que la crítica exagera. Solo vi resúmenes y la réplica.
+**Heurística:** cuando alguien venda un diseño apoyado en «el cuerpo influye en la decisión» (postura, peso, temperatura), pedir primero la predicción exacta y su prueba en nuestro contexto. Una teoría que explica todo no sirve para decidir nada.
+- **Fuente:** F-692 (🟢A según el ledger; crítica teórica, con réplica publicada)
+- **Leído a fondo:** 2026-11-06 (`WebSearch`; abstract, comentario de 2017 y blog; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con las entradas 201, 236 y 248 (efectos del cuerpo y el priming que no sostienen la palanca); sin cambio de confianza.
+
+### 273. El programa de lealtad mueve al cliente ligero, no al intensivo, y el efecto se ve en tres meses
+F-1070 (Liu, *Journal of Marketing* 71(4), 2007, pp. 19-35). Datos longitudinales de una franquicia de tiendas de conveniencia. Los compradores intensivos reclaman más premios, pero no cambian su conducta. Los ligeros y moderados compran más y se vuelven más fieles; el cambio más visible llega en los primeros tres meses (dato del blog de la autora, no del artículo). Es observacional y de un solo comercio. Leí abstract y resumen de la autora.
+**Heurística:** antes de lanzar un programa de puntos, partir la base por intensidad de compra y medir solo a ligeros y moderados; los premios al intensivo son costo sin cambio de conducta. Mirar el tercer mes, no el año.
+- **Fuente:** F-1070 (🟢A según el ledger; observacional, un solo comercio)
+- **Leído a fondo:** 2026-11-06 (`WebSearch`; abstract y resumen de la autora; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la tesis 28 y las entradas 210, 243 y 255 (quién canjea no es quién cambia); sin cambio de confianza.
+
+### 274. La aversión a la pérdida no está probada como regla general: parte de lo que se leía como miedo a perder es inercia
+F-723 (Gal y Rucker, *Journal of Consumer Psychology* 28(3), 2018, pp. 497-516). Es una revisión crítica, sin datos primarios propios. Sostiene que la evidencia no muestra que las pérdidas pesen más que las ganancias en general. Reinterpreta el efecto de dotación y el sesgo al status quo como preferencia por no actuar. Un experimento citado en comentarios: intercambiar un billete hipotético de 20 dólares por otro idéntico ya muestra reticencia, y ahí no hay pérdida alguna. Un comentarista lee el caso con apuestas como más favorable a la aversión, pero solo cuando rechazar la apuesta no es el status quo y las cifras son relevantes. Leí el abstract y comentarios, no el texto completo. El artículo salió con réplicas de otros autores, así que el campo sigue en disputa.
+**Heurística:** antes de explicar la inacción del cliente con «le duele perder», probar si lo que pesa es la inercia. Si la causa es inercia, el remedio es quitar fricción o poner la opción por defecto; no encuadrar el mensaje como pérdida.
+- **Fuente:** F-723 (🟢A según el ledger; revisión crítica con réplicas publicadas)
+- **Leído a fondo:** 2026-11-07 (`WebSearch`; abstract y comentarios; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con la entrada 196 (el coeficiente medio de aversión a la pérdida no es parámetro de producto); sin cambio de confianza.
+
+### 275. Una correlación famosa nació de pocos niños y de un solo ambiente; la réplica con más gente y controles la encogió
+F-739 (Shoda, Mischel y Peake, *Developmental Psychology* 26(6), 1990, pp. 978-986). El seguimiento adolescente del test del malvavisco usó unas pocas decenas de niños (entre 35 y 48, según la condición) de una cohorte de la comunidad de Stanford, homogénea. Encontró correlaciones grandes entre esperar de niño y competencia en la adolescencia. La réplica conceptual de Watts, Duncan y Quan (2018) usó una muestra mucho mayor, con controles de familia, y halló asociaciones mucho menores y rara vez significativas; los números exactos (918 y 552 niños) no los confirmé en el artículo. Otro análisis preregistrado dio resultados distintos en algunos desenlaces, así que el cuadro no es unánime.
+**Heurística:** cuando un hallazgo llega con una cohorte pequeña y selecta, buscar la réplica con muestra grande y controles antes de citarlo. La señal «paciencia infantil predice el futuro» sirve de hipótesis; para decisiones de segmentación de clientes, no.
+- **Fuente:** F-739 (🟢A según el ledger; la ficha no recoge la réplica de 2018)
+- **Leído a fondo:** 2026-11-07 (`WebSearch`; resúmenes y notas de prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con las entradas 209 (el malvavisco pierde efecto con controles) y 261; sin cambio de confianza.
+
+### 276. Un modelo de lenguaje que acierta las viñetas clásicas puede fallar con un cambio mínimo y no explorar; probarlo con variaciones antes de confiarle una decisión
+F-551 (Binz y Schulz, *PNAS* 120(6), 2023). Trataron a GPT-3 como participante de experimentos de psicología. En viñetas de decisión rindió parecido o mejor que personas, y superó a las personas en un problema de bandidos. Pero pequeños cambios en las viñetas lo desviaron mucho, no mostró exploración dirigida y falló en razonamiento causal. Un comentario en la misma revista (Shiffrin y Mitchell) señala que acertó 6 de 12 viñetas, que sus errores eran errores que las personas también cometen, y que faltó explicar por qué acertó o falló. Es un modelo de 2022; no se sabe cuánto de esto vale para modelos actuales. Leí el resumen y el comentario, no el texto completo.
+**Heurística:** si un asistente de IA se evalúa con casos limpios y habituales, exigir una prueba con los mismos casos reformulados y con situaciones nuevas. Un buen promedio en la prueba estándar no dice dónde falla.
+- **Fuente:** F-551 (🟢A según el ledger; leído por resumen y comentario)
+- **Leído a fondo:** 2026-11-07 (`WebSearch`; preprint, texto en PMC y nota de prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** complementa las entradas 204 (IA que ayuda dentro de su frontera) y 242; sin cambio de confianza.
+
+### 277. Replicar 28 efectos en 125 muestras mostró que el efecto pesa más que el país o el laboratorio; la mitad se sostuvo y el tamaño típico cayó a una cuarta parte
+F-714 (Klein y otros, *Advances in Methods and Practices in Psychological Science* 1(4), 2018, pp. 443-490). Replicaron 28 hallazgos clásicos con protocolo preregistrado, en 125 muestras de 36 países y 15.305 personas. Con p < 0,05, 15 (54%) salieron en la misma dirección; con p < 0,0001, 14 (50%). El tamaño mediano bajó de d = 0,60 en los originales a d = 0,15 en las réplicas, y 9 (32%) apuntaron al lado contrario. La variación entre muestras fue baja y no cambió entre países occidentales y no occidentales. Leí abstracts y fichas de repositorios, no el texto completo.
+**Heurística:** antes de apoyar una decisión en un efecto psicológico, asumir que su tamaño real es una fracción del publicado y que no cambiará por probar en otro país. Si el efecto no existe en el original, repetir el piloto en otra ciudad no lo arregla; lo que decide es cuál efecto elegiste.
+- **Fuente:** F-714 (🟢A según el ledger; réplica preregistrada multilaboratorio)
+- **Leído a fondo:** 2026-11-08 (`WebSearch`; abstracts y fichas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con las entradas 223 y 224 (el efecto manda sobre la muestra); sin cambio de confianza.
+
+### 278. El humo de los incendios de 1997 en Indonesia dejó unos 15.600 niños «faltantes»; el daño se concentró en el embarazo y en las zonas pobres
+F-750 (Jayachandran, *Journal of Human Resources* 44(4), 2009, pp. 916-954). La autora compara cohortes del censo de 2000 y usa el momento y el lugar del humo, agravado por la sequía de El Niño, para estimar muertes fetales, infantiles y de niños. Calcula unos 15.600 niños que faltan, cerca de 1,2% de las cohortes expuestas. La exposición en el útero explica casi todo el efecto, y este es mucho mayor en zonas pobres. Valora el costo en más de 15.000 millones de dólares con una vida estadística de 1 millón. Leí el resumen y la ficha de NBER, no el artículo.
+**Heurística:** al medir el costo de un choque climático, mirar a quién golpea más (embarazadas y hogares pobres) y no solo cuánto. Un riesgo que se concentra en un grupo pide un producto o una alerta dirigidos a ese grupo, no una tarifa para todos.
+- **Fuente:** F-750 (🟢A según el ledger; cuasi-experimento con censo)
+- **Leído a fondo:** 2026-11-08 (`WebSearch`; resumen y fichas de NBER y del *Journal*; lectura débil, declarada)
+- **Conexión razonada, no forzada:** consistente con las entradas 228 y 246 (clima como alerta temprana y daño por hogar vulnerable); sin cambio de confianza.
+
+### 279. Un modelo que separa lo que aporta el estímulo de lo que aporta la persona solo se puede ajustar con varios estímulos
+F-686 (Magnotti y Beauchamp, *Psychonomic Bulletin & Review* 22(3), 2015, pp. 701-709). Con un solo estímulo, la variación entre personas se confunde con la fuerza del estímulo. Los autores ajustan un modelo con tres parámetros (disparidad de cada estímulo, ruido y umbral de cada persona) a 165 personas y hasta 14 estímulos. Describe bien los datos y sugiere que las diferencias entre personas son estables entre estímulos. Un estudio de 2024 con 80 hablantes de japonés reporta errores de 2,1% por estímulo y 2,4% por persona. Leí los resúmenes y las citas, no el texto completo.
+**Heurística:** si una prueba de un mensaje o de un cliente usa un solo ejemplo, no se puede saber si respondió a la persona o al ejemplo. Probar varios mensajes con las mismas personas antes de segmentar.
+- **Fuente:** F-686 (🟢A según el ledger; modelo ajustado a datos primarios)
+- **Leído a fondo:** 2026-11-08 (`WebSearch`; PMC y resúmenes; lectura débil, declarada)
+- **Conexión razonada, no forzada:** complementa la entrada 272 (predicciones comprobables antes de diseñar); sin cambio de confianza.
+
+### 280. En conflictos públicos grabados por cámaras, 9 de cada 10 veces alguien intervino, y más testigos no significó menos ayuda
+F-660 (Philpot, Liebst, Levine, Bernasco y Lindegaard, *American Psychologist* 75(1), 2020, pp. 66-75). Analizan 219 conflictos públicos captados por CCTV en Reino Unido, Países Bajos y Sudáfrica. En 9 de 10 al menos un testigo ayudó, y más testigos se asociaron con más probabilidad de ayuda, también en el país con peor seguridad percibida. Los autores sugieren que lo que activa la ayuda es la señal clara de conflicto, no el nivel de peligro. Límites: solo centros urbanos, y no se sabe cuántos conflictos sin cámara quedaron fuera. Leí resúmenes, notas de prensa y fichas, no el texto completo.
+**Heurística:** no diseñar un servicio de asistencia sobre la idea de que la gente se queda mirando. Antes de aceptarla, preguntar si la evidencia viene de laboratorio o de situaciones reales, y si la señal de «aquí hay que actuar» está clara.
+- **Fuente:** F-660 (🟢A según el ledger; estudio observacional con video real)
+- **Leído a fondo:** 2026-11-09 (`WebSearch`; resúmenes y prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** matiza la entrada 232 (el efecto espectador se atenúa con peligro claro); sin cambio de confianza en ninguna tesis.
+
+### 281. La cifra «el 70% de los cambios organizacionales fracasa» no tiene respaldo empírico: es un eco de cita
+F-540 (Hughes, *Journal of Change Management* 11(4), 2011, pp. 451-464). Hughes revisó las cinco fuentes más citadas de la cifra (Hammer y Champy, Beer y Nohria, Bain, McKinsey, Kotter) y concluyó que no hay evidencia válida y confiable que la sostenga. La versión más repetida nace en un artículo de HBR del año 2000 sin dato ni nota. Una estimación anterior de Hammer hablaba solo de reingeniería, no de todo cambio. Leí resúmenes y comentarios secundarios, no el artículo.
+**Heurística:** cuando una cifra redonda de fracaso sostiene un caso de negocio (el nuestro o el de un proveedor), rastrear su cita hasta el origen antes de usarla. Si el rastro termina en una frase sin dato, tratarla como opinión.
+- **Fuente:** F-540 (🟢A según el ledger; revisión crítica de fuentes)
+- **Leído a fondo:** 2026-11-09 (`WebSearch`; ficha de Brighton y secundarias; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la tesis 21 (el valor del diseño se argumenta por mecanismo, no por multiplicador); sin cambio de confianza.
+
+### 282. El seguro indexado agrícola vende poco sin subsidios grandes y sostenidos; mejora con mejor medición y combinado con crédito o ahorro
+F-800 (Carter, de Janvry, Sadoulet y Sarris, *Annual Review of Resource Economics* 9, 2017, pp. 421-438). Es una revisión arbitrada. Concluye que la contratación decepciona sin subsidios fuertes. Proponen rediseñar los contratos, medir mejor para reducir el riesgo de base (el índice no coincide con la pérdida real), mejorar el mercadeo y el apoyo de política, y atar el seguro a semillas tolerantes al estrés y a productos de crédito o ahorro orientados al riesgo. Como seguirá siendo caro en ese entorno, el seguro solo no basta. Texto completo detrás de suscripción; leí el resumen y las fichas.
+**Heurística:** al evaluar un seguro paramétrico, mirar primero el riesgo de base y quién pone el subsidio. Un producto que no se vende solo se evalúa como parte de un paquete, no como pieza aislada.
+- **Fuente:** F-800 (🟢A según el ledger; revisión arbitrada)
+- **Leído a fondo:** 2026-11-09 (`WebSearch`; resumen y fichas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** respalda los riesgos ya anotados para el seguro índice ante El Niño (tesis 26); sin cambio de confianza.
+
+### 283. Parte de la «ley de Vierordt» (la tendencia a recordar duraciones hacia el promedio) la fabrica el protocolo de laboratorio: el orden aleatorio de los estímulos
+F-667 (Glasauer y Shi, *PsyCh Journal* 10(5), 2021, pp. 732-741; arbitrado). Reprodujeron el experimento con las mismas duraciones en dos órdenes: aleatorio y cambiando poco a poco. La tendencia hacia el promedio fue menor cuando las duraciones variaban despacio. Su lectura: buena parte de la «ley», vigente desde 1868, nace del diseño experimental y no solo de la percepción. Leí el resumen, metadatos y un comentario posterior; no el texto completo.
+**Heurística:** antes de tomar un sesgo como rasgo de la persona, preguntar si el método de medición lo produce. Si en el producto el cliente ve estímulos en orden distinto al del laboratorio (precios, plazos, montos), probar ese orden y no el del paper.
+- **Fuente:** F-667 (🟢A según el ledger; paper arbitrado con simulación y experimento)
+- **Leído a fondo:** 2026-11-10 (`WebSearch`; resumen y metadatos; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la regla de testear en la propia población (tesis 6); sin cambio de confianza.
+
+### 284. La brecha entre lo que uno paga por tener algo y lo que pide por venderlo sobrevivió a una réplica que quitó la «confusión del participante» como explicación
+F-722 (Fehr, Hakimov y Kübler, *European Economic Review* 78, 2015, pp. 120-128; arbitrado). Replicaron a Plott y Zeiler (2005), quienes decían que la brecha desaparece si se entrena bien al participante. Con entrenamiento y rondas de práctica, la brecha en una taza persistió, incluso entre los más racionales (los que nunca eligieron mal en la práctica), y también con memorias USB. No hallaron que la confusión sea la causa principal. Leí resumen y fichas bibliográficas; no el texto completo.
+**Heurística:** cuando un efecto «desaparece» en un solo estudio, esperar la réplica antes de apoyar el diseño en esa ausencia. Para precios: asumir que quien ya tiene el bien (o la póliza) la valora más que quien la compra, y fijar la renovación con esa asimetría.
+- **Fuente:** F-722 (🟢A según el ledger; réplica experimental arbitrada)
+- **Leído a fondo:** 2026-11-10 (`WebSearch`; resumen y fichas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** matiza la heurística anterior sobre aversión a la pérdida (entrada 274): el efecto de dotación parece más robusto que la «pérdida» como regla general; sin cambio de confianza.
+
+### 285. Las simulaciones sociales con modelos de lenguaje sirven para explorar, no para confirmar; los autores nombran cinco problemas por resolver
+F-597 (Anthis y otros, ICML 2025, PMLR 267, pp. 81005-81034; artículo de posición arbitrado, sin datos propios). Defiende el método si se valida contra humanos y se afina con datos de la población. Los cinco problemas: diversidad, sesgo, adulación, «extrañeza» (el modelo se equivoca de forma no humana) y generalización. Ven valor hoy en pilotos. La versión 2 suaviza el tono de la 1: pasa de «ya se puede usar» a «con cautela». Leí resumen y metadatos; no el texto completo.
+**Heurística:** si un defensor del método baja su propio tono entre versiones, tomar la versión cauta como la real. Usar muestras sintéticas para ordenar hipótesis y diseñar el piloto, y el dato humano para decidir.
+- **Fuente:** F-597 (🟢A según el ledger; artículo de posición, rigor teórico, no empírico)
+- **Leído a fondo:** 2026-11-10 (`WebSearch`; resumen y metadatos; lectura débil, declarada)
+- **Conexión razonada, no forzada:** coincide con la tesis 27 (las muestras sintéticas ordenan hipótesis, no estiman efectos); sin cambio de confianza.
+
+### 286. Sonreír a propósito sube un poco la felicidad declarada; el método discreto del lápiz no lo prueba
+F-702 (Coles y la colaboración Many Smiles, *Nature Human Behaviour* 6, 2022; arbitrado y prerregistrado). Fue una colaboración «adversarial»: defensores y críticos del efecto diseñaron juntos la prueba. Participaron 3.878 personas de 19 países que no conocían la hipótesis. Imitar una sonrisa de una foto o mover los músculos por instrucción aumentó la felicidad declarada, e incluso la inició sin estímulo. El método del lápiz en la boca, el único que oculta el propósito, dio evidencia poco concluyente. Las notas de divulgación describen los efectos como pequeños. Leí resúmenes, fichas de repositorios y notas de prensa; no vi el tamaño de efecto en el texto.
+**Heurística:** cuando un efecto aparece con la tarea obvia y se diluye con la tarea discreta, sospechar que parte es lo que el participante cree que debe sentir. Antes de usar un efecto en un producto, preguntar si funciona cuando el cliente no sabe que lo están midiendo.
+- **Fuente:** F-702 (🟢A según el ledger; tamaño de efecto no verificado)
+- **Leído a fondo:** 2026-11-11 (`WebSearch`; resúmenes, repositorios y prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** completa la entrada 267 (el meta-análisis de 2019 halló un efecto pequeño y variable) y la 211 (el nulo de 17 laboratorios con el lápiz); sin cambio de confianza.
+
+### 287. Elegir el boleto no crea ilusión de control: 17 experimentos con más de 10.000 personas no hallaron el efecto del clásico de 1975
+F-737 (Langer, *Journal of Personality and Social Psychology*, 1975; arbitrado, fundacional). El estudio decía que elegir el propio boleto de lotería hace sentir más probable ganar: quienes eligieron pedían más dinero por revenderlo (unos 8,67 dólares, según una fuente secundaria). Klusowski, Small y Simmons (*Psychological Science* 32(2), 2021, pp. 159-172) lo pusieron a prueba en 17 experimentos con 10.825 personas. Elegir casi nunca hizo sentir más probable el buen resultado. Cuando lo hizo, fue porque la gente ya creía que las opciones no eran iguales. Otra réplica en línea de un estudio hermano (Langer y Roth, 1975) halló el efecto, pero más débil que el original. Leí resúmenes y fichas; no el texto de 1975. No confirmé que fueran seis estudios.
+**Heurística:** dar a elegir no garantiza que el cliente se sienta en control ni que valore más lo elegido. Antes de justificar un cotizador «arma tu póliza» con la ilusión de control, medir si el cliente cree que las opciones son distintas de verdad.
+- **Fuente:** F-737 (🟢A según el ledger; la ficha no recoge la refutación de 2021)
+- **Leído a fondo:** 2026-11-11 (`WebSearch`; resúmenes y fichas de réplicas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** se suma a la entrada 245 (el efecto IKEA se replica en dirección, no en magnitud): las dos razones clásicas para que el cliente arme su producto son más débiles de lo que se cita. Sin cambio de confianza.
+
+### 288. Un portapapeles pesado no hace que algo parezca más importante: la réplica con 2.285 personas dio un efecto casi nulo
+F-703 (Jostmann, Lakens y Schubert, *Psychological Science* 20(9), 2009, pp. 1169-1174; arbitrado). Cuatro estudios decían que sostener un portapapeles pesado sube el valor estimado y la importancia que se da a un asunto. La réplica en laboratorios de Many Labs 3 (Ebersole y otros, 2016; 2.285 personas) dio d = 0,03, es decir, nada. Otras dos réplicas de 2015 tampoco hallaron el efecto principal, y una de ellas encontró señales de sesgo de publicación. Un estudio de 2017 mostró que el efecto se borra si se llama la atención sobre el peso. Uno de los autores originales, Lakens, es hoy una voz conocida de la reforma metodológica. Leí resúmenes y un atlas de réplicas; no el texto original.
+**Heurística:** un efecto sensorial sutil que viene de cuatro estudios pequeños vale cero hasta que una réplica grande diga otra cosa. No gastar en papel grueso, carpetas pesadas o empaques «de peso» para que la póliza parezca importante si la única razón es este efecto.
+- **Fuente:** F-703 (🟢A según el ledger; la ficha ya anota que no se replicó en Many Labs 3)
+- **Leído a fondo:** 2026-11-11 (`WebSearch`; resúmenes y atlas de réplicas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** coincide con las entradas 203 (la taza caliente) y 261 (la letra difícil): los efectos de cognición encarnada de muestras pequeñas no sobreviven a réplicas grandes. Sin cambio de confianza.
+
+### 289. Una barra de progreso animada hace que la misma espera se sienta más corta; el tamaño del efecto solo lo conozco por la prensa
+F-674 (Harrison, Yeo y Hudson, congreso CHI 2010, pp. 1545-1548; ponencia arbitrada con mención honorífica). El experimento comparó barras de progreso que duraban lo mismo. Las que llevaban estrías moviéndose hacia atrás, o pulsos que se aceleraban, se juzgaron más cortas que la barra lisa. La prensa habla de una espera percibida entre 10% y 11% menor. No pude confirmar esa cifra ni el número de participantes: el sitio de los autores no cargó en esta sesión y solo leí resúmenes y notas. Es un estudio de laboratorio con esperas de segundos y juicios comparados uno contra otro; no mide abandono, quejas ni satisfacción.
+**Heurística:** cuando no se puede acortar una espera, sí se puede trabajar cómo se siente, y cuesta poco. Pero el permiso llega hasta ahí: sirve para esperas de segundos (cotizar, subir un documento, validar identidad), no para esperas de días (un reclamo). Y se mide en la propia pantalla con abandono real, no con el 10% de un titular.
+- **Fuente:** F-674 (🟢A según el ledger; la ficha ya advierte muestra pequeña y cifra sin verificar)
+- **Leído a fondo:** 2026-11-12 (`WebSearch`; resúmenes y prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** coincide con la entrada 283 (parte de un efecto de percepción del tiempo la produce el protocolo del laboratorio): los efectos de tiempo percibido se prueban en el orden y el contexto reales del producto. Sin cambio de confianza.
+
+### 290. Que una zona del cerebro se active no prueba que haga el trabajo: la activación puede ser un eco, y solo el daño o la intervención lo distingue
+F-691 (Mahon y Caramazza, *Journal of Physiology - Paris* 102, 2008, pp. 59-70; crítica teórica arbitrada). Muchos estudios muestran que las zonas sensoriales y motoras se activan cuando alguien piensa en un concepto. De ahí se concluyó que pensar «es» simular con el cuerpo. Los autores responden que esa conclusión no se sigue: la misma activación aparece si el concepto es abstracto y la señal simplemente se propaga a las zonas vecinas. Añaden que la versión fuerte choca con la evidencia de pacientes con lesiones. Proponen un punto medio: el concepto es abstracto, pero se enriquece al conectarse con lo sensorial y lo motor. Leí el resumen y comentarios posteriores; el texto completo no cargó, así que no cito el detalle de los pacientes.
+**Heurística:** ante un dato del tipo «cuando pasa X, se enciende Y», preguntar si Y causa el resultado o solo lo acompaña. La prueba es quitar Y y ver si el resultado se cae. En negocio vale igual: que los clientes que usan la app renueven más no prueba que la app los haga renovar.
+- **Fuente:** F-691 (🟢A según el ledger; es un argumento teórico, no un experimento)
+- **Leído a fondo:** 2026-11-12 (`WebSearch`; resumen y comentarios; lectura débil, declarada)
+- **Conexión razonada, no forzada:** da la razón de fondo a las entradas 203 (la taza caliente) y 288 (el portapapeles pesado): esos efectos corporales fallaron al replicarse y la teoría que los sostenía ya era discutible en 2008. Sin cambio de confianza.
+
+### 291. Los sesgos de un modelo de lenguaje son de una versión, no del modelo: crecieron con el tamaño y desaparecieron en ChatGPT
+F-572 (Hagendorff, Fabi y Kosinski, *Nature Computational Science* 3, 2023, pp. 833-838; arbitrado). Compararon diez modelos de OpenAI, del primero a ChatGPT-4, con 455 personas en acertijos donde la respuesta intuitiva es errónea. Los modelos más pequeños daban respuestas raras, ni intuitivas ni correctas. Al crecer, los modelos empezaron a caer en la trampa intuitiva, como las personas. Las versiones de ChatGPT dejaron de caer y superaron con claridad a los humanos. No recuperé los porcentajes por modelo; leí resúmenes y la ficha de la universidad, no el texto completo.
+**Heurística:** un hallazgo del tipo «la IA tiene tal sesgo» caduca con la versión. Antes de usarlo, mirar qué modelo se probó y repetir la prueba en el que se va a usar. Esto corta en dos sentidos para las personas sintéticas: un modelo nuevo puede ser peor imitando al cliente real, justo porque ya no comete los errores que el cliente sí comete.
+- **Fuente:** F-572 (🟢A según el ledger)
+- **Leído a fondo:** 2026-11-12 (`WebSearch`; resúmenes y fichas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la tesis 27 (las muestras sintéticas ordenan hipótesis, no estiman efectos) y la entrada 276 (un modelo acierta lo estándar y falla con variaciones mínimas). La idea de que un modelo más capaz imita peor al cliente es instinto mío, no un resultado del estudio. Sin cambio de confianza.
+
+### 292. Un efecto promedio puede esconder dos poblaciones: en la ilusión de McGurk, casi todos la ven siempre o nunca
+F-685 (Basu Mallick, Magnotti y Beauchamp, *Psychonomic Bulletin & Review* 22(5), 2015, pp. 1299-1307; arbitrado). La ilusión de McGurk ocurre cuando se oye una sílaba y se ve a la boca decir otra, y la persona percibe una tercera. El estudio la midió con varios videos distintos. Según la ficha del ledger, entre 165 adultos la tasa fue de 0% a 100%, y el 77% la veía casi siempre o casi nunca. La diferencia entre personas fue estable: 40 personas repitieron la prueba un año después y la correlación fue de 0,91. Un segundo experimento con ocho videos nuevos mostró que la forma de preguntar pesa: con opciones cerradas la ilusión apareció unos 18 puntos más que con respuesta abierta. Leí el resumen y fichas; el texto completo no cargó, así que el 77% lo tomo del ledger, no de mi lectura.
+**Heurística:** antes de usar un promedio («el 40% responde al mensaje»), mirar la distribución. Si la gente se parte en dos grupos estables, el promedio no describe a nadie y la jugada es identificar al grupo, no subir la dosis para todos. Y la cifra depende del formato de respuesta: una pregunta con opciones infla el efecto frente a una abierta.
+- **Fuente:** F-685 (🟢A según el ledger)
+- **Leído a fondo:** 2026-11-13 (`WebSearch`; resumen y fichas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** complementa la entrada 279 (separar lo que aporta el estímulo de lo que aporta la persona exige varios estímulos) y la 226 (el verbo de la pregunta moldea la respuesta). Trasladarlo de percepción a mensajes comerciales es instinto mío, no un resultado del estudio. Sin cambio de confianza.
+
+### 293. Un catálogo de usos de la IA escrito por un entusiasta sirve de mapa, no de prueba de productividad
+F-591 (Korinek, *Journal of Economic Literature* 61(4), 2023, pp. 1281-1317; revisión arbitrada). El autor describe decenas de usos de los modelos de lenguaje para investigar en economía, en seis áreas: ideas y crítica, redacción, búsqueda de antecedentes, análisis de datos, código y derivaciones matemáticas. Califica cada uso en una escala que va de «experimental» a «muy útil». Afirma que automatizar microtareas da ganancias de productividad importantes. Esas calificaciones son el juicio del autor con los modelos de 2023; no hay un experimento que mida la ganancia. El propio autor publicó actualizaciones en 2024 y 2025, lo que confirma que el mapa envejece rápido. No encontré en esta lectura la sección de límites; leí resúmenes y fichas, no el texto completo.
+**Heurística:** ante una lista de «casos de uso» de IA, separar dos cosas: la taxonomía (útil para ordenar pilotos) y la promesa de ganancia (sin medir). Usar la primera para decidir dónde probar y exigir una medición propia antes de presupuestar el ahorro. Fijarse en la fecha: una calificación de «experimental» de 2023 puede estar vencida.
+- **Fuente:** F-591 (🟢A según el ledger; es revisión y juicio experto, no datos primarios)
+- **Leído a fondo:** 2026-11-13 (`WebSearch`; resúmenes y fichas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** coincide con la entrada 291 (lo que se dice de un modelo caduca con la versión) y con la 241 (la ganancia medida de la IA generativa se concentra en el novato). Sin cambio de confianza.
+
+### 294. Un modelo puede fallar una prueba por cautela y aprobarla por sesgo: el puntaje no dice por qué
+F-577 (Strachan y otros, *Nature Human Behaviour* 8(7), 2024, pp. 1285-1295; arbitrado). Compararon GPT-4, GPT-3.5 y LLaMA2-70B con 1.907 personas en pruebas de «teoría de la mente»: creencias falsas, pedidos indirectos, ironía y metidas de pata sociales. GPT-4 igualó o superó a las personas en casi todo, pero falló al detectar metidas de pata. LLaMA2 fue el único que superó a las personas justo en esa prueba. Los autores cambiaron la pregunta para averiguar la causa. GPT-4 sí sabía la respuesta: al preguntarle qué era más probable, acertaba; fallaba porque evitaba comprometerse con una conclusión. La ventaja de LLaMA2 resultó ilusoria: tendía a responder que el personaje «no sabía», y esa era la respuesta correcta en la prueba. Leí resúmenes, la ficha de la universidad y prensa especializada; no el texto completo ni las cifras por prueba.
+**Heurística:** un puntaje alto o bajo de un modelo no revela el mecanismo. Antes de creerlo, cambiar la forma de la pregunta y ver si el resultado se sostiene. Un modelo que acierta puede estar repitiendo siempre la misma respuesta; uno que falla puede saber y callar. Para un agente que atiende clientes importa lo segundo: la cautela excesiva se ve como un asistente que no se moja, y eso también es un mal servicio.
+- **Fuente:** F-577 (🟢A según el ledger; la ficha ya advierte que el debate sigue abierto)
+- **Leído a fondo:** 2026-11-13 (`WebSearch`; resúmenes, ficha institucional y prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la entrada 276 (un modelo acierta lo estándar y falla con variaciones mínimas) y la 256 (una muestra sintética puede parecer buena por una razón trivial). Apoya la tesis 27 (las muestras sintéticas ordenan hipótesis, no estiman efectos) sin subirla: es un estudio sobre tres modelos de 2023. La lectura sobre atención al cliente es instinto mío.
+
+### 295. Un estudio que dice qué enfermedades responden a El Niño también dice cuáles no: el producto se ata a las primeras
+F-748 (Kovats, Bouma, Hajat, Worrall y Haines, *The Lancet* 362, 2003, pp. 1481-1489; revisión arbitrada). Los autores revisan la evidencia de cómo El Niño afecta la salud. Concluyen tres cosas. En los años de El Niño crece el daño humano de los desastres. El vínculo está bien probado para el cólera en Bangladesh y para las epidemias de malaria en partes de Sudamérica y del sur de Asia. Para otras enfermedades transmitidas por mosquitos o roedores la evidencia es más débil. Proponen usar los pronósticos estacionales para mover recursos escasos hacia la prevención antes de la epidemia. Leí el resumen y las fichas institucionales, no el texto completo.
+**Heurística:** cuando una revisión gradúa la evidencia por enfermedad, la jugada es atar el producto solo a las causas bien probadas y tratar las demás como riesgo no tarificable. Un seguro o un plan de prevención que promete cubrir «todo lo que trae El Niño» hereda la parte débil de la evidencia. El pronóstico estacional vale como disparador de acción (stock, campañas, liquidez) antes que como base de precio.
+- **Fuente:** F-748 (🟢A según el ledger; revisión de 2003, el clima y la vigilancia cambiaron desde entonces)
+- **Leído a fondo:** 2026-11-14 (`WebSearch`; resumen y fichas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya la tesis 26 (ante El Niño 2026-27 el hueco está en la liquidez del hogar) sin subirla: la revisión es global, no peruana. Encaja con la entrada 282 (el seguro indexado no se vende solo). La lectura de producto es instinto mío.
+
+### 296. El Niño en Lima duplicó los ingresos de niños por diarrea: el costo de salud de un evento climático se puede medir por día y por grado
+F-747 (Checkley y otros, *The Lancet* 355, 2000, pp. 442-450; arbitrado). Usaron los ingresos diarios de la unidad de rehidratación oral del Instituto de Salud del Niño, en Lima, entre enero de 1993 y noviembre de 1998: 57.331 niños menores de 10 años. Antes de El Niño, cada grado más de temperatura media subía los ingresos por diarrea en cerca de 8%. Durante 1997-98 la temperatura en Lima subió hasta 5 °C sobre lo normal y los ingresos diarios llegaron al doble de la tasa previa. Estimaron 6.225 ingresos en exceso atribuibles a El Niño, con un costo de US$277.000. El efecto fue mayor en invierno, cuando el calor anómalo pesa más. Los autores dicen que el efecto de El Niño superó lo que explica la variación estacional normal. Leí el resumen y notas de prensa, no el texto completo.
+**Heurística:** un choque climático tiene una curva de costo médico medible con datos administrativos diarios de un solo hospital. Antes de diseñar una cobertura o un plan de prevención, buscar esa serie: da la elasticidad (aquí, 8% por grado) y permite fijar el disparador con el pronóstico de temperatura. La anomalía cuenta más que la temperatura absoluta: el invierno anormalmente cálido es el que llena el hospital.
+- **Fuente:** F-747 (🟢A según el ledger; un solo hospital de Lima, población pediátrica, episodio 1997-98)
+- **Leído a fondo:** 2026-11-14 (`WebSearch`; resumen y prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya la tesis 26 con un dato peruano de costo directo, sin subirla: el costo hospitalario es pequeño frente a la pérdida de ingreso del hogar. Junto a la entrada 246 (El Niño dejó huella de crecimiento en niños de Tumbes) muestra que el daño de salud infantil es el canal más medido. Usar el 8% por grado para un precio actual es instinto: los datos tienen 30 años.
+
+### 297. Un modelo que imita bien a las personas puede estar recordando el examen: cambiar la instrucción y ver si sigue respondiendo lo mismo
+F-564 (Liu y Ding, «Can Centaur truly simulate human cognition?», *National Science Open*, artículo 20250053; arbitrado). Centaur es un modelo de lenguaje ajustado con datos de 160 experimentos de psicología, presentado en *Nature* en 2025 como capaz de imitar la conducta humana. Los autores le cambiaron la descripción de la tarea por una sola orden: «elige la opción A». Centaur siguió dando las respuestas típicas del experimento original en vez de elegir A. Los autores concluyen que el modelo responde a la forma de la tarea, no a su significado; su límite principal es entender lo que se le pide. Leí la nota de la revista y la prensa especializada, no el texto completo; la prensa discrepa en si el año del artículo es 2025 o 2026.
+**Heurística:** antes de confiar en un modelo que «predice a las personas», darle una instrucción que contradiga el patrón aprendido. Si responde igual, imita la plantilla, no la decisión. Esta prueba cuesta casi nada y debería ir antes de cualquier uso de clientes sintéticos para elegir un mensaje o un segmento.
+- **Fuente:** F-564 (🟢A según el ledger; la ficha ya advierte que se leyó por prensa)
+- **Leído a fondo:** 2026-11-14 (`WebSearch`; nota de la revista y prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** suma a la entrada 294 (el puntaje no dice el mecanismo) y a la 276 (acierta lo estándar, falla con variaciones). Apoya la tesis 27 (las muestras sintéticas ordenan hipótesis, no estiman efectos) sin subirla: es una crítica a un solo modelo.
+
+### 298. Un efecto que todos replican puede ser pésimo para clasificar personas: lo que sirve para el promedio no sirve para el segmento
+F-688 (Hedge, Powell y Sumner, *Behavior Research Methods* 50(3), 2018, pp. 1166-1186; arbitrado, texto abierto). Midieron dos veces, con tres semanas de diferencia, a las mismas personas en siete tareas clásicas de atención y control (entre ellas Stroop y flanker). Los efectos de grupo se replicaron sin problema. Pero la fiabilidad test-retest fue de 0 a 0,82, baja o moderada en la mayoría. La causa no fue ruido de medición: las personas se parecen mucho entre sí en esas tareas, y por eso el efecto es tan estable en el promedio. Esa misma uniformidad impide ordenar a los individuos. Un reanálisis de 2026 (preprint) confirma que cambiar el índice de fiabilidad no rescata a esas tareas. Leí el resumen, la nota de la sociedad científica y fichas; no el texto completo.
+**Heurística:** un efecto robusto en el promedio no es una buena variable de segmentación. Antes de usar un «sesgo» medido en una prueba para clasificar clientes (más impaciente, más aversión a la pérdida), pedir su fiabilidad test-retest. Si la persona cae en otro grupo al repetir la prueba, el segmento es humo y la personalización construida sobre él también.
+- **Fuente:** F-688 (🟢A según el ledger; tareas de laboratorio, no de decisión financiera)
+- **Leído a fondo:** 2026-11-15 (`WebSearch`; resumen, nota de la sociedad y fichas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** suma a la entrada 292 (un promedio puede esconder dos grupos) desde el ángulo opuesto: aquí el promedio es firme y el individuo inestable. Toca la variable «sesgo del presente» de `lapuerta`, que hoy se asigna por persona; que esa variable sea estable en personas reales es instinto sin probar.
+
+### 299. El efecto que solo aparece cuando nadie mira no sirve para un producto que se mide
+F-699 (Strack, Martin y Stepper, *Journal of Personality and Social Psychology* 54(5), 1988, pp. 768-777; arbitrado). Sostener un lápiz con los dientes, que fuerza una sonrisa, hizo juzgar más graciosas unas caricaturas que sostenerlo con los labios. En 2016, 17 laboratorios con protocolo fijo repitieron el estudio y la diferencia fue 0,03 puntos (intervalo de −0,11 a 0,16): nada. Una diferencia del protocolo era que las réplicas filmaban a los participantes. En 2018, Noah, Schul y Mayo asignaron al azar sesiones con y sin cámara: el efecto apareció solo sin cámara. Strack sostiene que la réplica cambió demasiado; la explicación de la cámara es una sola línea de evidencia, no un cierre. Leí resúmenes, el informe de la réplica y prensa especializada.
+**Heurística:** si un efecto desaparece cuando la persona se siente observada, no se puede contar con él en un canal donde el cliente sabe que lo graban, lo registran o lo evalúan (videollamada con asesor, chat guardado, encuesta). Preguntar en qué condiciones de observación se probó un efecto antes de importarlo al canal.
+- **Fuente:** F-699 (🟢A según el ledger; el original es de 1988 y la ficha no recoge la réplica de 2016 ni el estudio de la cámara)
+- **Leído a fondo:** 2026-11-15 (`WebSearch`; resúmenes, informe de réplica y prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** completa las entradas 211 y 286 (la réplica de 17 laboratorios y la de sonrisas) con el moderador de la cámara. Apoya la tesis 6 (testear en la propia población, no copiar el tamaño de un paper) sin subirla. La lectura sobre canales grabados es instinto mío.
+
+### 300. Un modelo de lenguaje tiene los mismos sesgos de decisión que las personas: sirve para anticipar el error del cliente y obliga a auditar el del agente
+F-573 (Suri, Slater, Ziaee y Nguyen, *Journal of Experimental Psychology: General* 153(4), 2024, pp. 1066-1075; arbitrado). Con preguntas nuevas, para evitar que el modelo recordara los experimentos clásicos, probaron GPT-3.5 en cuatro estudios y corrieron las mismas preguntas con personas. El modelo se dejó llevar por anclas al azar, juzgó más probable la unión de dos hechos que uno solo, se dejó guiar por anécdotas llamativas, valoró mejor lo descrito en positivo con la misma información y puso más valor a lo propio que a lo encontrado. Las personas mostraron efectos parecidos. Los autores proponen que el lenguaje mismo puede producir parte de estos sesgos. Leí el resumen, la ficha de PubMed y el preprint por fragmentos; el resultado del anclaje solo lo vi en el preprint.
+**Heurística:** que un modelo reproduzca un sesgo humano sirve para ensayar mensajes, pero el mismo modelo, puesto a atender clientes, hereda el sesgo. Un agente de IA que cotiza o recomienda debe auditarse con anclas, encuadres y anécdotas, igual que se audita a un asesor. Y un modelo que falla en lo mismo que las personas no prueba que las imite por la misma razón.
+- **Fuente:** F-573 (🟢A según el ledger; un solo modelo de 2023, ya superado)
+- **Leído a fondo:** 2026-11-15 (`WebSearch`; resumen, PubMed y preprint; lectura débil, declarada)
+- **Conexión razonada, no forzada:** se tensiona con la entrada 291 (los sesgos de un modelo caducan con la versión): este resultado puede no valer para el modelo actual. Apoya la tesis 27 (las muestras sintéticas ordenan hipótesis, no estiman efectos) sin subirla. La auditoría del agente es instinto mío.
+
+### 301. La gente recuerda el pico y el final, no la duración: diseñar el cierre del siniestro, no solo acortarlo
+F-718 (Alaybek, Dalal y otros, *Organizational Behavior and Human Decision Processes* 170, 2022; arbitrado). Meta-análisis de 174 tamaños de efecto. El momento más intenso y el último de una experiencia predicen fuerte la evaluación que la persona hace después (r = 0,58; intervalo de 0,49 a 0,66). El efecto resiste las condiciones de borde que se probaron. La duración casi no pesa. Un matiz que los titulares omiten: el promedio de toda la experiencia predice la evaluación igual de bien que el pico y el final. La regla no reemplaza al promedio; lo resume.
+**Heurística:** en un proceso largo y desagradable (un siniestro, una autorización médica, un reembolso), recortar días rinde menos en la memoria del cliente que mejorar el peor momento y el cierre. Pero ningún final bonito rescata un proceso malo de punta a punta, porque el promedio también cuenta. Medir la satisfacción al cierre y preguntar por el peor momento, no solo por el tiempo total.
+- **Fuente:** F-718 (🟢A según el ledger; evaluaciones retrospectivas, la mayoría en laboratorio)
+- **Leído a fondo:** 2026-11-16 (`WebSearch`; resumen, fichas y una reseña secundaria; los moderadores no los vi en el texto completo; lectura débil, declarada)
+- **Conexión razonada, no forzada:** suma a las entradas 266 y 271 (el tiempo percibido se separa del real) y a la 289 (la barra de progreso acorta la espera percibida). Apoya la tesis 25 (la rentabilidad sale de la operación, no de la capa tecnológica) solo como instinto: el cierre del siniestro es el momento que el cliente recordará al renovar.
+
+### 302. Una muestra sintética copia bien al subgrupo promedio; la fidelidad se prueba, no se supone
+F-544 (Argyle, Busby, Fulda, Gubler, Rytting y Wingate, *Political Analysis* 31(3), 2023, pp. 337-351; arbitrado). Condicionaron GPT-3 con perfiles demográficos de encuestados reales de Estados Unidos (encuestas electorales 2012-2020) y compararon sus respuestas con las de esas personas. Llamaron «fidelidad algorítmica» a que el modelo reproduzca la distribución de respuestas de cada subgrupo, no solo la media. Según los autores, el sesgo del modelo no es uno solo: está repartido por grupo demográfico, y por eso un buen condicionamiento puede imitar a muchos subgrupos. Propusieron criterios para probar la fidelidad caso a caso; los recuerdo como cuatro (que un humano no distinga el texto, que sea coherente con el perfil, que suene natural y que reproduzca las relaciones entre variables), pero no los verifiqué hoy. La cifra de 80-90% de acierto en voto que circula no está confirmada en el original, como ya advierte el ledger.
+**Heurística:** que un modelo imite bien a votantes de Estados Unidos con datos de encuesta abundantes no dice nada de un asegurado de Huancayo con pocos datos de entrenamiento. Antes de usar una muestra sintética para un segmento, exigir la prueba de fidelidad en ese segmento contra una muestra real pequeña. Donde no hay muestra real para comparar, la muestra sintética es una conjetura con formato de encuesta.
+- **Fuente:** F-544 (🟢A según el ledger; el artículo fundacional que la crítica posterior matizó)
+- **Leído a fondo:** 2026-11-16 (`WebSearch`; resumen y fichas; el texto completo no se pudo abrir desde la sesión; lectura débil, declarada)
+- **Conexión razonada, no forzada:** es el origen de las entradas 212 y 270 (la muestra sintética acierta la media y falla la dispersión; el titular era más audaz que el ensayo). Sostiene la tesis 27 (las muestras sintéticas ordenan hipótesis, no estiman efectos) sin subirla. Toca directo a `lapuerta`: su validación compara marginales, no relaciones por subgrupo.
+
+### 303. La gente deja de obedecer cuando la víctima pide parar por primera vez, no cuando el daño crece: el primer «no» es el punto de quiebre
+F-654 (Packer, *Perspectives on Psychological Science* 3(4), 2008, pp. 301-304; arbitrado). Reunió datos de ocho experimentos de Milgram. La desobediencia se concentró en los 150 voltios, el momento en que la víctima pide por primera vez que la suelten. En cada experimento, cuánta gente se plantó a los 150 V seguía de cerca cuánta gente obedecía al final; en ningún otro punto se vio esa relación. Una revisión de 2016 (Griggs) añade que quien pasaba los 150 V casi siempre seguía hasta el final. El dolor creciente no movía a la gente; el primer pedido explícito sí.
+**Heurística:** la decisión de abandonar o seguir se juega en un solo momento: el primer reclamo explícito. En retención, ese momento es la primera queja o el primer pedido de baja. Quien lo cruza sin respuesta suele seguir de largo hasta irse. Pasado ese punto, sumar más incomodidad o más incentivos mueve poco. Atender el primer reclamo vale más que una campaña de retención posterior. La lectura comercial es instinto mío; el estudio es sobre obediencia, no sobre clientes.
+- **Fuente:** F-654 (🟢A según el ledger; meta-análisis de ocho estudios de un mismo autor de origen, sin grupo independiente)
+- **Leído a fondo:** 2026-11-16 (`WebSearch`; resumen, nota de prensa de la APA de 2008 y una revisión secundaria; lectura débil, declarada)
+- **Conexión razonada, no forzada:** suma a las entradas 230, 249 y 254 (el guion de Milgram, la réplica polaca frenada en 150 V, la identificación con una causa): explica por qué cortar las réplicas en 150 V es razonable. Apoya la tesis 16 (el asesor se redistribuye, no desaparece) como instinto: el primer reclamo es el punto donde un humano pesa más.
+
+### 304. La impaciencia medida no es un rasgo fijo: las tasas de descuento cambian tanto entre estudios que no sirven como parámetro único
+F-735 (Frederick, Loewenstein y O'Donoghue, *Journal of Economic Literature* 40(2), 2002, pp. 351-401; arbitrado). Revisión crítica de tres décadas de estudios sobre cómo la gente pesa el presente contra el futuro. Las tasas de descuento implícitas varían de forma enorme entre estudios. Los autores separan dos cosas: la preferencia temporal pura (querer lo bueno antes) y el descuento en sentido amplio, que mezcla incertidumbre, inflación, cambio de gustos y la forma de la utilidad. Documentan anomalías que contradicen una tasa única: la tasa baja cuanto más lejos está la fecha, las ganancias se descuentan más que las pérdidas, y los montos chicos más que los grandes. Su conclusión, según las fichas y reseñas que pude ver, es que medir una sola «tasa de impaciencia» por persona mezcla motivos distintos.
+**Heurística:** antes de usar «impaciencia» o «sesgo del presente» para segmentar o tarifar, preguntar qué se midió: ¿desconfianza en que el pago llegue, falta de liquidez hoy o preferencia pura? Cada una pide una jugada distinta. La desconfianza se ataca con garantía; la falta de liquidez, con fraccionar la prima; la preferencia pura, con compromiso previo. Tratar las tres como un solo número lleva a la jugada equivocada.
+- **Fuente:** F-735 (🟢A según el ledger; revisión canónica, sin datos primarios)
+- **Leído a fondo:** 2026-11-17 (`WebSearch`; resumen, fichas y artículos que la citan; el PDF del autor no abre desde la sesión; no confirmé el rango exacto de tasas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** suma a la entrada 298 (un efecto robusto en promedio puede ser inútil para clasificar personas) y a la del malvavisco (la paciencia medida arrastra ingreso y entorno). Toca la variable «sesgo del presente» de `lapuerta`, que hoy es una sola: separarla en confianza en el pago y liquidez es instinto mío, sin probar. Apoya la tesis 14 (miopía y encuadre estrecho explican la subaseguración) sin subirla.
+
+### 305. La mitad no nota que le cambiaron al interlocutor, y nota más a quien siente de su grupo
+F-683 (Simons y Levin, *Psychonomic Bulletin & Review* 5(4), 1998, pp. 644-649; arbitrado). Experimento de campo en el campus de Cornell. Un desconocido pide direcciones; dos personas pasan cargando una puerta entre ambos y, detrás de ella, el que preguntaba es reemplazado por otra persona. Cerca de la mitad de los peatones no nota el cambio. Lo notan más quienes pertenecen al mismo grupo social que el experimentador. Las muestras fueron chicas (quince personas en el primer estudio, según una reseña secundaria que no verifiqué).
+**Heurística:** el cliente no registra los detalles de quien lo atiende; registra la categoría («un asesor», «el banco», «el bot»). Cambiar de ejecutivo a mitad de un siniestro molesta menos de lo que se teme, si el hilo de la conversación sigue. Lo que sí se nota es perder el contexto. Corolario: la continuidad vale por el historial que se conserva, no por la cara. Y el cliente presta más atención a quien percibe como par, de modo que un asesor del mismo entorno se recuerda más, para bien y para mal.
+- **Fuente:** F-683 (🟢A según el ledger; datos primarios de campo, muestras chicas)
+- **Leído a fondo:** 2026-11-17 (`WebSearch`; resumen, fichas y reseñas; el texto completo no abre desde la sesión; no confirmé las cifras por condición; lectura débil, declarada)
+- **Conexión razonada, no forzada:** suma a la entrada 205 (cuando la tarea absorbe, lo evidente no se ve). Apoya la tesis 16 (el asesor se redistribuye, no desaparece) como instinto: lo que hay que proteger al pasar de bot a humano es el contexto, no la identidad del que atiende.
+
+### 306. «Cognición encarnada» son seis tesis distintas con respaldo desigual: preguntar cuál se está usando antes de comprar el argumento
+F-690 (Wilson, *Psychonomic Bulletin & Review* 9(4), 2002, pp. 625-636; arbitrado). Ensayo teórico, sin datos propios. Separa seis afirmaciones que viajan bajo un solo nombre: la cognición está situada, opera bajo presión de tiempo, se descarga en el entorno, el entorno es parte del sistema, sirve para actuar, y el pensamiento sin estímulo presente se apoya en el cuerpo. Wilson juzga parcialmente ciertas varias, muy problemática la cuarta y mejor documentada la sexta. La tercera, la más útil para diseño, dice que la gente usa el entorno para ahorrar memoria y atención.
+**Heurística:** cuando una propuesta se apoya en una etiqueta amplia («diseño encarnado», «neuro-UX»), pedir que diga cuál de las tesis usa. La versión fuerte suele estar menos probada que la débil. Para seguros, la versión útil y defendible es la de descarga: poner en la pantalla o en el papel lo que el cliente necesita recordar (la fecha de pago, qué cubre, qué hacer en un siniestro) rinde más que pedirle que lo memorice.
+- **Fuente:** F-690 (🟢A según el ledger; ensayo teórico arbitrado, sin datos primarios)
+- **Leído a fondo:** 2026-11-17 (`WebSearch`; resumen de PubMed, una copia en PhilArchive y comentarios; lectura débil, declarada)
+- **Conexión razonada, no forzada:** suma a la entrada 5 (buscar la literatura de malentendidos de un marco antes de adoptarlo) y a las de priming encarnado que no se replicó (203): la tesis que se cayó no es la de descarga. Apoya la tesis 20 (saliencia y calculadora revierten el precio inflado) como instinto: la calculadora es descarga en el entorno.
+
+### 307. Lo distinto se siente más largo, pero el efecto vive en milisegundos: no estirar un hallazgo de laboratorio a la escala de un proceso de días
+F-671 (Tse, Intriligator, Rivest y Cavanagh, *Perception & Psychophysics* 66(7), 2004, pp. 1171-1189; arbitrado). En una serie de estímulos repetidos, el que es distinto (el «raro») se percibe más largo que los demás. La literatura posterior cita una expansión de 30% a 50%. Los autores lo explican por atención: al raro se le dedica más procesamiento y por eso parece durar más. El pico de la distorsión aparece unos 225 milisegundos después de que el estímulo aparece. La explicación está en disputa: Pariyadath y Eagleman proponen lo contrario, que lo repetido se contrae porque el cerebro ya lo predice, y otros estudios vieron el efecto reducirse o invertirse según el tipo de estímulo. Leí el resumen, fichas y artículos que lo discuten; no el texto completo.
+**Heurística:** antes de importar un efecto de percepción a un producto, comparar escalas. Este se mide en estímulos de menos de un segundo; una espera de siniestro dura días. Lo transferible no es la cifra sino la pregunta: ¿el momento que el cliente recordará como largo es el inesperado (el rechazo, el pedido de un documento más) o el repetido (cada «su trámite sigue en evaluación»)? Las dos explicaciones rivales predicen jugadas distintas: si manda la sorpresa, quitar interrupciones; si manda la repetición, variar el mensaje de espera. Probarlo en la propia operación antes de elegir.
+- **Fuente:** F-671 (🟢A según el ledger; psicofísica de laboratorio con estímulos visuales breves)
+- **Leído a fondo:** 2026-11-18 (`WebSearch`; resumen, ficha de la Universidad de Bangor y artículos que lo citan; la cifra de 30% a 50% la vi solo citada por otros; lectura débil, declarada)
+- **Conexión razonada, no forzada:** suma a las entradas 266, 271 y 283 (el tiempo percibido depende del protocolo y de la atención) y a la 301 (se recuerda el peor momento y el cierre). El salto de milisegundos a días es instinto mío y por eso no apoya ninguna tesis.
+
+### 308. Un programa de lealtad compra conducta, no cariño: 429 efectos en 30 años muestran que mueve la compra más que la actitud
+F-1068 (Belli, O’Rourke y otros, *Journal of the Academy of Marketing Science* 50(1), 2022, pp. 147-173; arbitrado). Meta-análisis de 429 tamaños de efecto publicados entre 1990 y 2020. Los programas de lealtad sí elevan la lealtad. Elevan sobre todo la conductual (comprar más, volver) y mucho menos la actitudinal (preferir la marca, recomendarla). El efecto cambia con el diseño del programa (estructura, contenido del premio y forma de entregarlo) y con la industria. Opera por dos vías en secuencia: una racional (el cálculo del beneficio) y otra afectiva. Las decisiones de método de cada estudio casi no cambian el resultado. La intención de compra quedó fuera del modelo porque solo había 8 efectos. No obtuve las magnitudes por diseño ni por industria: el texto completo está cerrado.
+**Heurística:** no confundir retención comprada con confianza ganada. Si un programa sube la renovación, preguntar si también subió la disposición a recomendar o a comprar otro producto. Si solo subió la renovación, el cliente se queda por el premio y se irá cuando otro pague más. Para un asegurador donde casi la mitad de la gente desconfía, un programa de puntos no repara la desconfianza; la tapa mientras dure el premio.
+- **Fuente:** F-1068 (🟢A según el ledger; meta-análisis arbitrado; magnitudes no vistas)
+- **Leído a fondo:** 2026-11-18 (`WebSearch`; resumen oficial y fichas de repositorios universitarios; texto completo cerrado; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya la tesis 28 (lo que mueve la compra es el programa bien diseñado, no el juego) sin subirla, porque la tesis ya la citaba. Suma a las entradas 265 (la cuota pagada ata al cliente) y 273 (el programa mueve al cliente ligero). La lectura sobre desconfianza en seguros es instinto mío: el meta-análisis no tiene casos de seguros identificados.
+
+### 309. Una réplica que se detiene en un punto seguro mide un indicador temprano; el resultado final sale de una tasa de conversión vieja
+F-651 (Burger, *American Psychologist* 64(1), 2009, pp. 1-11; arbitrado). Réplica parcial de Milgram con 70 personas, detenida a los 150 voltios por razones éticas: es el momento del primer pedido de parar de la víctima. El 70% siguió más allá y hubo que detenerlo; Milgram había visto 82,5%. La diferencia no fue significativa. Para decir qué habría pasado hasta el final, Burger usó el dato de Milgram: el 79% de quienes cruzaban los 150 V llegaba al máximo. Ver a un cómplice negarse no bajó la obediencia, aunque los comentaristas advierten que el procedimiento de esa condición difería del de Milgram. Varios críticos en el mismo número dudan de que ambos estudios sean comparables («obediencia light»). Leí el resumen, la nota de la APA y los comentarios publicados con el artículo.
+**Heurística:** un piloto que mide solo un indicador temprano (clic, cotización, intención) y proyecta la venta final con una tasa histórica de conversión no midió la venta. Mide el primer paso y presta el resto. Antes de aceptar el número final, preguntar si la tasa prestada sigue valiendo en la población y el canal de hoy. Y mostrarle al cliente que otro rechazó algo no siempre mueve su decisión cuando hay una figura de autoridad en la conversación, como un asesor.
+- **Fuente:** F-651 (🟢A según el ledger; réplica experimental parcial, N=70, cortada en 150 V)
+- **Leído a fondo:** 2026-11-18 (`WebSearch`; resumen, nota de la APA, prensa y comentarios del mismo número; texto completo no verificado; lectura débil, declarada)
+- **Conexión razonada, no forzada:** completa la entrada 303 (la desobediencia se juega en el primer pedido de parar): el corte en 150 V es razonable justo por eso, pero sigue siendo un supuesto. Suma a las entradas 230 y 249 (el guion de Milgram y la réplica polaca). Apoya la tesis 6 (testear en la propia población, no copiar el tamaño de un paper) sin subirla. La lectura sobre pilotos es instinto mío.
+
+### 310. Cuando los defensores de un efecto diseñan su propia prueba y les da cero, el efecto no sirve como palanca de diseño
+F-709 (Vohs, Schmeichel y otros, *Psychological Science* 32(10), 2021, pp. 1566-1581; arbitrado, acceso abierto). Prueba del «agotamiento del ego» en 36 laboratorios con 3.531 personas, preregistrada y diseñada por quienes defienden el efecto. Cada laboratorio usó uno de dos procedimientos para cansar el autocontrol y luego midió una segunda tarea de autocontrol. El resultado confirmatorio fue d = 0,06, no significativo. Con un supuesto previo de efecto moderado (δ = 0,30), los datos fueron cuatro veces más probables si el efecto no existe. Sin las exclusiones preregistradas salió d = 0,08, significativo, pero el análisis bayesiano quedó en empate. En lo exploratorio, el efecto parecía mayor en quien declaraba más fatiga, y no cambiaba con el autocontrol habitual ni con lo que la persona cree sobre la fuerza de voluntad. Leí resúmenes y fichas de repositorios; no el texto completo.
+**Heurística:** la prueba más dura de un efecto es la que diseñan sus propios defensores. Si ahí da casi cero, no quedan excusas de protocolo. Para seguros, no justificar un formulario más corto con «el cliente se agota y decide peor». Puede haber buenas razones para acortarlo (abandono, errores), pero se miden en el propio flujo. La pista útil es otra: la fatiga declarada sí parece moderar. Preguntar o inferir el cansancio real del cliente vale más que suponer un desgaste universal por número de pasos.
+- **Fuente:** F-709 (🟢A según el ledger; multisitio preregistrado, N = 3.531)
+- **Leído a fondo:** 2026-11-19 (`WebSearch`; resúmenes y fichas de repositorios universitarios; lectura débil, declarada)
+- **Conexión razonada, no forzada:** cierra lo que dejó abierto la entrada 190 (el efecto de 1998 no es parámetro): esa entrada pedía las réplicas y aquí está la más dura. Suma a la entrada 261 (sumar el original a las réplicas lo diluye). Apoya la tesis 6 (testear en la propia población) sin subirla. El paso a formularios de seguros es instinto mío.
+
+### 311. Un modelo de lenguaje se equivoca de otra forma que una persona: no usarlo como espejo de los sesgos del cliente
+F-574 (Macmillan-Scott y Musolesi, *Royal Society Open Science* 11(6), 2024, 240255; arbitrado, acceso abierto). Siete modelos (GPT-4, GPT-3.5, Bard, Claude 2 y tres tamaños de Llama 2) resolvieron 12 problemas clásicos de psicología cognitiva, como la tarea de Wason, el problema de Linda y Monty Hall. Cada pregunta se hizo 10 veces. GPT-4 acertó con explicación correcta cerca del 69% de las veces y Claude 2 el 55%; el Llama 2 más chico falló el 77,5%. La mayoría de los errores no fueron sesgos humanos sino lógica inconsistente o cálculos mal hechos; un modelo trató la K como vocal. El mismo modelo dio respuestas distintas a la misma pregunta. Leí el resumen, la nota de prensa de la universidad y coberturas; no el texto completo.
+**Heurística:** que un modelo falle una prueba de sesgos no significa que falle como falla una persona. Antes de usar un modelo para anticipar cómo reaccionará el cliente, clasificar sus errores: ¿son los mismos que comete la gente (anclas, encuadre) o son errores propios de la máquina (cálculo, contradicción)? Solo los primeros sirven para simular al cliente. Y preguntar varias veces lo mismo: una sola respuesta de un modelo es una muestra de uno.
+- **Fuente:** F-574 (🟢A según el ledger; 7 modelos de 2023, 12 tareas, 10 repeticiones)
+- **Leído a fondo:** 2026-11-19 (`WebSearch`; resumen, nota de UCL y coberturas; el PDF de UCL Discovery no abre desde la sesión; lectura débil, declarada)
+- **Conexión razonada, no forzada:** suma a las entradas 291 (los sesgos de un modelo caducan con la versión), 294 (el puntaje no dice el mecanismo) y 300 (un modelo tiene sesgos humanos de decisión): las tres juntas dicen que el parecido existe pero es parcial y cambia con el modelo. Apoya la tesis 27 (las muestras sintéticas ordenan hipótesis, no estiman efectos) sin subirla, porque los modelos son de 2023.
+
+### 312. Un proyecto que replica diez efectos y confirma pocos enseña dos cosas: cuál efecto sobrevive y que el ruido de la muestra importó menos de lo que se temía
+F-704 (Ebersole y otros, *Journal of Experimental Social Psychology* 67, 2016, pp. 68-82; arbitrado). Many Labs 3 replicó 10 efectos conocidos en 20 grupos universitarios (2.696 personas) y una muestra en línea (737). La pregunta era si la calidad de los participantes cae a lo largo del semestre, porque los estudiantes que se apuntan tarde serían menos atentos. Hubo cambios pequeños en indicadores de calidad de datos, en la proporción por sexo y en algunos rasgos (responsabilidad, ánimo, estrés). Los efectos experimentales casi no cambiaron con la fecha. Pero solo una parte de los diez efectos se replicó en la muestra total: una reseña habla de tres, y uno era el efecto Stroop, que funciona como control. La heurística de disponibilidad se replicó con un efecto bastante menor que el original. Ninguna de las tres interacciones entre un tratamiento y un rasgo personal se replicó, según esa misma reseña. Un reanálisis posterior (Vadillo y otros) usó estos datos para buscar agotamiento del ego y no lo encontró. Leí resúmenes, fichas y una reseña abierta; el PDF no abre desde la sesión.
+**Heurística:** antes de culpar a la muestra («los clientes de fin de mes son de peor calidad»), verificar si el efecto existe. Muchas veces el problema no es quién respondió, sino que el efecto era débil. Y desconfiar de las interacciones del tipo «funciona solo en personas con el rasgo X»: son las primeras que se caen al replicar. Para segmentar en seguros, una interacción de laboratorio no basta; pedir que se repita en la propia cartera.
+- **Fuente:** F-704 (🟢A según el ledger; replicación multilaboratorio preregistrada)
+- **Leído a fondo:** 2026-11-19 (`WebSearch`; resúmenes, fichas y una reseña abierta; el conteo de «tres réplicas exitosas» y el de interacciones vienen de esa reseña, no del texto; lectura débil, declarada)
+- **Conexión razonada, no forzada:** suma a las entradas 288 (el peso del objeto no sube la importancia; el dato viene de este mismo proyecto) y 298 (un efecto robusto en el promedio no sirve para clasificar personas). Apoya la tesis 19 (perfilar por motivación) como advertencia: si la segmentación se apoya en interacciones rasgo-tratamiento, probarlas en casa. El paso a seguros es instinto mío.
+
+### 313. Darle al cliente un avance regalado acelera la meta, pero solo si el avance se siente real y la distancia se mide en proporción
+F-1067 (Kivetz, Urminsky y Zheng, *Journal of Marketing Research* 43(1), 2006, pp. 39-58; arbitrado). Retomaron una idea de Hull (1934): el esfuerzo crece a medida que se acerca la recompensa. En una cafetería universitaria con tarjeta de sellos, los clientes compraron más seguido a medida que se acercaban al café gratis. Una tarjeta de 12 sellos con 2 ya regalados se completó más rápido que una de 10 sellos vacía, aunque ambas pedían 10 compras. Los autores explican el efecto con un modelo simple: el esfuerzo depende de la proporción de la distancia que falta, no de la distancia absoluta. Experimentos de proceso descartaron explicaciones rivales, como el costo hundido. Quien más acelera hacia la meta también vuelve antes al programa después de canjear. Leí la ficha de la universidad y resúmenes secundarios; no vi las cifras exactas del texto.
+**Heurística:** en cualquier proceso con pasos (afiliación, carga de documentos, programa de puntos, pago de primas para un beneficio), mostrar el avance como proporción y arrancar con algo ya hecho. Sale casi gratis. Pero el efecto tiene dos límites. Primero, mueve la conducta mientras dura la meta; después del canje el ritmo cae y hay que reabrir otra meta. Segundo, el avance regalado debe ser creíble: si el cliente lo percibe como truco, se convierte en el tipo de patrón engañoso que ya se fiscaliza.
+- **Fuente:** F-1067 (🟢A según el ledger; experimentos de campo y de laboratorio)
+- **Leído a fondo:** 2026-11-20 (`WebSearch`; ficha de Columbia Business School y resúmenes; los números del texto no los verifiqué; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya la tesis 28 (lo que mueve la compra es el programa bien diseñado, no el juego): el gradiente de meta es diseño de programa, no gamificación. Suma a la entrada 255 (lo que gana un programa se erosiona en 6-9 meses) y a la 308 (el programa compra conducta, no cariño). El paso a seguros es instinto mío.
+
+### 314. Lo que el cliente ve seguido le cae mejor, sobre todo si no lo nota: la repetición construye preferencia, no comprensión
+F-719 (Zajonc, *Journal of Personality and Social Psychology* 9(2, parte 2), 1968, pp. 1-27; monografía arbitrada). Zajonc reunió cuatro tipos de evidencia: las palabras más frecuentes en el idioma se califican como más positivas, y en experimentos con palabras sin sentido y caracteres parecidos al chino, lo que se mostró más veces gustó más. Un meta-análisis posterior (Bornstein, 1989, 208 experimentos; lo vi citado, no está en el ledger) estimó un efecto moderado (r ≈ 0,26), más fuerte cuando el estímulo es desconocido y se muestra brevemente. Leí resúmenes y secundarias; no tuve el texto de la monografía.
+**Heurística:** la exposición repetida a una marca sube la simpatía, pero no explica nada. Sirve para que el cliente se sienta cómodo con un nombre, no para que entienda el coaseguro ni confíe en el pago del siniestro. En seguros, la desconfianza nace de falta de información; más avisos no la cierran. Y el efecto se apaga con estímulos ya conocidos: repetir un mensaje que el cliente ya vio muchas veces puede cansar en vez de sumar.
+- **Fuente:** F-719 (🟢A según el ledger; monografía fundacional)
+- **Leído a fondo:** 2026-11-20 (`WebSearch`; resúmenes, enciclopedias y el dato del meta-análisis de Bornstein por fuentes secundarias; lectura débil, declarada)
+- **Conexión razonada, no forzada:** matiza la tesis 1 (explicar mejor convierte poco): repetir tampoco convierte, solo familiariza. Suma a la entrada 37 (la desconfianza a veces es vacío de información, no veredicto). El paso a seguros es instinto mío.
+
+### 315. Cuando la gente no cree el escenario, obedece más: una prueba que el cliente siente simulada exagera su disposición a hacer lo que se le pide
+F-656 (Perry, Brannigan, Wanner y Stam, *Social Psychology Quarterly* 83(1), 2020, pp. 88-106; arbitrado). Reanalizaron un estudio inédito de Taketo Murata, asistente de Milgram, sobre 23 variantes del experimento. En 18 de las 23, quienes creían de verdad que causaban dolor dieron descargas más bajas que quienes dudaban. El escepticismo infló la obediencia medida. Los autores también ponen en duda los cuestionarios de credibilidad de Milgram. Hay una réplica crítica («True believers?») que sostiene que la hipótesis de la incredulidad no se aplica en general. Leí resúmenes, la ficha de la revista y prensa; no tuve el texto completo.
+**Heurística:** en una prueba de concepto, un piloto o una simulación, el cliente que no se cree el escenario hace lo que se le pide con menos costo personal. Eso infla la aceptación. Una prueba de mensaje en la que el usuario sabe que nada está en juego no mide qué pasará cuando pague de verdad. Antes de confiar en una tasa de aceptación de laboratorio, preguntar cuánto creyó el participante que la consecuencia era real, y medirlo.
+- **Fuente:** F-656 (🟢A según el ledger; reanálisis arbitrado de datos de archivo, con réplica crítica publicada)
+- **Leído a fondo:** 2026-11-20 (`WebSearch`; resúmenes, ficha y nota de prensa de PsyPost; lectura débil, declarada)
+- **Conexión razonada, no forzada:** suma a las entradas 254 y 303 (Milgram: identificación con la causa; el primer «no» de la víctima es el quiebre) y a la 299 (un efecto que solo aparece cuando nadie mira no sirve para un producto que se mide). Toca la tesis 27 (muestras sintéticas): un encuestado que nada arriesga, humano o sintético, sobreestima la aceptación. El paso a seguros es instinto mío.
+
+### 316. Bajar a un cliente de nivel cuesta más lealtad de la que gana subirlo: diseñar los niveles pensando primero en la salida
+F-1077 (Wagner, Hennig-Thurau y Rudolph, *Journal of Marketing* 73(3), 2009, pp. 69-85; arbitrado). Los autores parten de la aversión a la pérdida y de la teoría de las emociones. Sostienen que el efecto de cambiar el estatus de un cliente es asimétrico: perder un nivel y sus beneficios exclusivos baja la intención de lealtad más de lo que la sube ganar un nivel equivalente. Lo prueban con un experimento de escenarios, un segundo experimento y un estudio de campo con datos de ventas de una empresa (el sector no está confirmado), y conectan el hallazgo con el valor del cliente para la empresa. Trabajos posteriores en aerolíneas y restaurantes reportan el mismo patrón. Leí resúmenes, catálogos y citas; no tuve el texto completo ni los tamaños de efecto.
+**Heurística:** un programa por niveles crea una promesa que después se puede romper. Antes de lanzar niveles (cliente oro, plata, bronce; beneficios por antigüedad; descuentos por buen historial), diseñar la salida: qué pasa cuando el cliente deja de calificar, con qué aviso, con qué período de gracia y qué conserva. Si no hay respuesta, el programa compra lealtad en la subida y la devuelve con intereses en la bajada. En seguros esto aplica también a los descuentos por conducta (telemática, bienestar): retirar un descuento ya ganado se vive como pérdida, no como vuelta al precio normal.
+- **Fuente:** F-1077 (🟢A según el ledger; estudio de campo más dos experimentos)
+- **Leído a fondo:** 2026-11-21 (`WebSearch`; resúmenes, catálogos de biblioteca y estudios que lo citan; sin texto completo ni cifras; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya la tesis 28 (lo que mueve la compra es el programa bien diseñado, no el juego) y suma a las entradas 255 (lo que gana un programa se erosiona en 6-9 meses) y 308 (el programa compra conducta, no cariño). Toca la tesis 7 (telemática con techo de confianza): el descuento que se puede perder es un riesgo de diseño. El paso a seguros es instinto mío.
+
+### 317. Un mensaje push que sube el gasto puede estar subiendo más el canje: medir el costo del premio junto con la venta
+F-1072 (Bies, Bronnenberg y Gijsbrechts, *International Journal of Research in Marketing* 38(4), 2021, pp. 877-899; arbitrado). Experimento de campo en otoño de 2016 con un programa de sellos de una cadena de supermercados: 46.504 participantes, 11.895 tiendas. A un grupo de control elegido al azar se le dejaron de enviar mensajes desde la semana 3. Los mensajes subieron el gasto frente al control, y subieron todavía más el canje de sellos. Los mensajes tempranos movieron más el gasto total; los tardíos, más el canje. El efecto fue mayor en quien ya gastaba mucho antes del programa. Los datos no son públicos por un acuerdo de confidencialidad con la empresa. Leí el resumen oficial y los catálogos; no tuve el texto completo.
+**Heurística:** un recordatorio al cliente tiene dos efectos y solo uno es ingreso. Si se mide solo la venta, el mensaje parece rentable; si se mide también el costo del premio que se canjeó, el saldo puede ser menor. Y el efecto se concentra en el cliente que ya compraba: el mensaje acelera a los buenos, no recluta a los tibios. Antes de escalar una campaña de recordatorios, medir venta incremental neta del costo del beneficio, por segmento, y elegir el momento: temprano para vender, tarde solo si se quiere liquidar puntos.
+- **Fuente:** F-1072 (🟢A según el ledger; experimento de campo aleatorizado de gran escala)
+- **Leído a fondo:** 2026-11-21 (`WebSearch`; resumen oficial, Tilburg University, EconPapers y ficha de datos de replicación; lectura débil, declarada)
+- **Conexión razonada, no forzada:** suma a las entradas 255 (los mejores clientes se afilian primero) y 310 a 315 sobre medir lo que de verdad se mueve. Apoya la tesis 28. Toca la tesis 23 (empujar al canal más barato): un empujón que mueve volumen debe medirse por su costo neto. El paso a seguros es instinto mío.
+
+### 318. Un efecto que salió en la revista más prestigiosa y en la prensa no es por eso más sólido: la fama mide novedad, no solidez
+F-710 (Zhong y Liljenquist, *Science* 313(5792), 2006, pp. 1451-1452; arbitrado). Cuatro estudios breves con estudiantes, de unas 30 a 60 personas cada uno. Quien recordaba una falta propia completaba más palabras relacionadas con limpieza, valoraba más productos de limpieza y elegía más una toallita antiséptica que un lápiz como regalo (las cifras exactas varían según la reseña y no las verifiqué). En el último estudio, quienes se limpiaron las manos se ofrecieron menos como voluntarios para ayudar, como si la culpa ya estuviera saldada. El estudio tuvo amplia cobertura (CBS, *Scientific American*, *National Geographic*). Las réplicas directas posteriores, con muestras varias veces mayores, no encontraron el efecto (entrada 193). Leí reseñas, notas de prensa y el resumen; no tuve el artículo.
+**Heurística:** cuando un proveedor, un consultor o un deck cita «un estudio publicado en *Science*» para justificar un mensaje o un rediseño, la pregunta útil no es dónde salió sino cuántas personas tenía y quién lo repitió. Un hallazgo sorprendente con muestras chicas tiene alta probabilidad de ser ruido, y la sorpresa es justo lo que lo lleva a la revista y a la prensa. La réplica nula casi nunca tiene la misma difusión. Pedir siempre el tamaño de muestra y la réplica antes que el nombre de la revista.
+- **Fuente:** F-710 (🟢A según el ledger; experimentos arbitrados con muestras pequeñas, luego no replicados)
+- **Leído a fondo:** 2026-11-21 (`WebSearch`; resumen, reseñas de BPS, *Scientific American* y prensa; los porcentajes del estudio de la toallita difieren entre reseñas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** complementa la entrada 193 (la réplica directa con más poder pesa más que el original pequeño) desde otro ángulo: no el nulo en sí, sino por qué el original llegó tan lejos. Suma a la entrada 203 (muestras pequeñas, un solo laboratorio y medidas blandas). Apoya la tesis 6 (testear en la propia población). El paso a seguros es instinto mío.
+
+### 319. Un modelo de lenguaje más racional que las personas es un mal espejo del cliente: la coherencia no es fidelidad
+F-571 (Chen, Liu, Shan y Zhong, *PNAS* 120(51), e2316205120, 2023; arbitrado). Le dieron a GPT-3.5 Turbo el mismo test que a personas: repartir 100 puntos entre dos bienes con precios distintos, en cuatro terrenos (riesgo, tiempo, reparto con otros y comida). Midieron cuán coherente es cada elección con maximizar una preferencia estable (índice CCEI, donde 1 es coherencia perfecta). GPT sacó entre 0,997 y 0,999; las personas del experimento paralelo, entre 0,963 y 0,985. El resultado no cambió con la temperatura ni con el perfil demográfico que se le pidió imitar. Pero la coherencia cayó con fuerza al describir el precio de otra forma o al pasar a una elección entre opciones fijas. Los propios autores advierten que un puntaje alto no prueba que el modelo decida bien. Leí el resumen, la columna de VoxEU y fichas; no tuve el texto completo.
+**Heurística:** cuando un modelo responde «mejor» que la gente, desconfiar antes de celebrar. Si el objetivo es imitar al cliente, la coherencia perfecta es un defecto: borra la heterogeneidad y los errores que un producto de seguros tiene que absorber. Y la misma máquina se vuelve incoherente si cambia la forma de decir el precio. Antes de usar un modelo para ensayar demanda, probarlo con el encuadre real del producto (prima mensual en soles, menú de planes cerrados), no con el formato limpio del laboratorio.
+- **Fuente:** F-571 (🟢A según el ledger; experimento arbitrado con un solo modelo, GPT-3.5 Turbo)
+- **Leído a fondo:** 2026-11-22 (`WebSearch`; resumen en ADS, PMC y arXiv, columna VoxEU/IEA; lectura débil, declarada)
+- **Conexión razonada, no forzada:** suma un mecanismo a la tesis 27 (las muestras sintéticas ordenan hipótesis, no estiman efectos): el modelo falla por exceso de coherencia, no solo por sesgo. Complementa las entradas 291 (los sesgos caducan con la versión), 300 (el modelo tiene sesgos humanos) y 311 (se equivoca distinto que una persona). Que la tensión entre «más racional» y «con sesgos humanos» dependa de la tarea es inferencia mía.
+
+### 320. Si bajar el precio no masifica un seguro, el freno es la confianza y la liquidez: pagarle al intermediario confiable rinde más que subsidiar la prima
+F-799 (Cole, Giné, Tobacman, Topalova, Townsend y Vickery, *American Economic Journal: Applied Economics* 5(1), 2013, pp. 104-135; arbitrado). Serie de experimentos de campo aleatorizados en la India rural con un seguro de lluvia. El 89% de los hogares dijo que la sequía era su riesgo principal. Aun así, solo entre 5% y 10% compró. La demanda fue cerca de 36% mayor cuando la póliza la ofrecía alguien de confianza para el hogar. La mayoría de quienes no compraron dijo que no tenía dinero en ese momento, y casi todos los compradores llevaron una sola unidad. Una educación financiera modesta movió la decisión de participar. Leí resúmenes, el reporte del Fed de Nueva York y una ficha de J-PAL; no verifiqué las elasticidades de precio exactas.
+**Heurística:** cuando el riesgo es evidente para el cliente y aun así no compra, el problema no es que no entienda el peligro ni, solo, el precio. Primero preguntar quién ofrece el producto y cuándo se cobra. Un peso invertido en el canal confiable (agente local, cooperativa, empleador) y en cobrar cuando entra el dinero suele rendir más que uno invertido en bajar la prima.
+- **Fuente:** F-799 (🟢A según el ledger; experimentos de campo aleatorizados, arbitrados)
+- **Leído a fondo:** 2026-11-22 (`WebSearch`; resumen en NY Fed, Harvard DASH, CORE y J-PAL; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya la tesis 26 (ante El Niño, el seguro indexado no escala vendido directo y se cubre por canal B2B2C) y la tesis 16 (el asesor se redistribuye, no desaparece). Complementa la entrada 282 (el seguro indexado vende poco sin subsidio). La traducción a la brecha sísmica peruana (tesis 4) es instinto mío.
+
+### 321. El mismo seguro protege cosas distintas según el bolsillo: el pobre salva la comida, el menos pobre salva el patrimonio
+F-792 (Janzen y Carter, *American Journal of Agricultural Economics* 101(3), 2019, pp. 651-671; arbitrado; antes NBER w19702). Estudiaron un pago del seguro indexado de ganado en el norte de Kenia tras la sequía de 2011. Los hogares con más animales, que suelen vender ganado para seguir comiendo, dejaron casi por completo de vender activos si estaban asegurados (la versión de 2018 reporta 96 puntos porcentuales menos). Los más pobres, que suelen recortar comidas para no quedarse sin animales, redujeron mucho ese recorte (49 puntos menos). Las magnitudes cambiaron entre borradores: la venta de ganado pasó de 36 a 61 y luego a 96 puntos, y el efecto en comidas no fue significativo en una revisión intermedia. La dirección se mantuvo. Leí los resúmenes de las versiones NBER y fichas; no tuve el artículo publicado.
+**Heurística:** el valor de un seguro para el cliente es lo que evita sacrificar, y eso depende de su patrimonio. Al hogar pobre se le vende «no dejar de comer ni sacar a los hijos del colegio»; al de ingreso medio, «no vender el carro ni el taller». Mismo producto, dos promesas. Segundo aprendizaje: no citar la cifra de un documento de trabajo; las magnitudes se mueven mucho hasta la versión publicada.
+- **Fuente:** F-792 (🟢A según el ledger; evaluación de impacto arbitrada; las cifras citadas son del borrador NBER de 2018)
+- **Leído a fondo:** 2026-11-22 (`WebSearch`; resúmenes NBER w19702 rev0, rev1 y 2018, ficha IDEAS; lectura débil, declarada)
+- **Conexión razonada, no forzada:** precisa la tesis 26 (la liquidez del hogar es el hueco ante El Niño): según la riqueza, el hueco es comida o patrimonio. Refuerza la tesis 19 (perfilar por lo que se protege, no por demografía). Complementa la entrada 296 (el costo de salud de El Niño se mide por día y por grado). El paso a seguros urbanos peruanos es instinto mío.
+
+### 322. Un panel online ya no prueba que respondió una persona: si el agente de IA aprueba el 99,8% de los controles de atención, el control dejó de filtrar
+F-598 (Westwood, *PNAS* 122(47), 2025, e2518075122; arbitrado). El autor construyó un encuestado sintético autónomo que mantiene un perfil demográfico coherente y recuerda sus respuestas previas. Aprobó el 99,8% de 6.000 pruebas de atención y superó acertijos lógicos y preguntas diseñadas para delatar a una máquina. Funciona con modelos comerciales y abiertos; la prueba principal usó o4-mini. Leí el resumen, la nota de prensa y dos comentarios críticos. Esos comentarios dicen que el estudio prueba que se puede hacer, no que ya ocurra a gran escala, y que el fraude humano en paneles sigue siendo el problema mayor.
+**Heurística:** antes de usar una encuesta online para decidir, preguntar cómo se verificó que respondió una persona. Los controles de atención clásicos ya no bastan. La defensa es de diseño de muestra: panel propio con identidad verificada, contacto por un canal que ya conoce al cliente (póliza, siniestro), o comparar contra conducta real. Un resultado de encuesta abierta que contradice la conducta observada se mira con sospecha antes de mover el producto.
+- **Fuente:** F-598 (🟢A según el ledger; estudio de factibilidad arbitrado, sin medición de prevalencia)
+- **Leído a fondo:** 2026-11-23 (`WebSearch`; resumen, nota de EurekAlert, comentarios en Research Live y APS Observer; lectura débil, declarada)
+- **Conexión razonada, no forzada:** toca la tesis 27 por el otro lado: si el dato humano de calibración puede venir contaminado por agentes, `lapuerta` debe calibrarse con microdato oficial (ENAHO) o con conducta propia de RIMAC, no con paneles abiertos. Cuánto pesa este riesgo en paneles peruanos es instinto mío; no hay dato en el ledger.
+
+### 323. La obediencia promedio de Milgram fue 43,6%, no 65%: la cifra famosa es la de una sola condición, y la situación movió el resultado
+F-653 (Haslam, Loughnan y Perry, *PLoS ONE* 9(4), 2014, e93927; arbitrado). Juntaron 21 condiciones de los experimentos de Milgram con datos completos (740 personas). En promedio, 43,6% llegó a los 450 voltios. Ocho rasgos de la situación movieron ese número: cuán directivo, legítimo y coherente fue el experimentador, si hubo presión de grupo para desobedecer, y cuán cerca, directa e íntima era la relación con la víctima. Leí el resumen y el texto de PMC; no vi los coeficientes de cada factor.
+**Heurística:** una cifra icónica suele ser la de la mejor condición de un estudio, no su promedio. Antes de citarla, buscar el rango entre condiciones; ese rango dice qué palancas de la situación importan. En negocio, eso enseña que la conducta del cliente o del asesor se mueve más por cómo está montada la situación (quién pide, con qué legitimidad, si hay otros que se niegan) que por su carácter.
+- **Fuente:** F-653 (🟢A según el ledger; síntesis cuantitativa arbitrada)
+- **Leído a fondo:** 2026-11-23 (`WebSearch`; resumen, PMC, ficha de la Universidad de Melbourne; lectura débil, declarada)
+- **Conexión razonada, no forzada:** complementa las entradas 249, 254, 303 y 315 sobre Milgram. Apoya la tesis 6 (no copiar el tamaño de efecto de un paper). Que la presión de grupo para desobedecer sea útil en ventas (un cliente que ve a otros rechazar un producto mal vendido) es instinto mío.
+
+### 324. Que un modelo resuelva una prueba de «leer la mente» no prueba que entienda al cliente: una variación mínima del caso puede tumbarlo
+F-575 (Kosinski, *PNAS* 121(45), 2024, e2405460121; arbitrado). Once modelos de lenguaje respondieron 40 tareas de falsa creencia, la prueba clásica de si alguien entiende que otro cree algo falso. Cada tarea traía controles: versiones con creencia verdadera y versiones invertidas. El mejor modelo (GPT-4) resolvió cerca del 75%, comparable a un niño de seis años; la cifra la confirmé en el preprint, no en la versión de la revista. Ullman (2023) mostró que pequeños cambios al caso hacen fallar a modelos que pasaban el original. Kosinski responde que esas críticas usan pocos ejemplos. Un estudio de 2025 atribuye parte de esos fallos a errores de comprensión del mundo, no de las creencias.
+**Heurística:** cuando un agente conversacional «parece entender» qué cree o teme el cliente, probarlo con casos reformulados del mismo problema, no solo con el guion de prueba. Si la tasa de acierto cae al reformular, el agente reconoce el patrón; no entiende la situación. Esa caída, no el acierto en el caso estándar, es la cifra que decide si el agente puede atender un reclamo sin supervisión.
+- **Fuente:** F-575 (🟢A según el ledger; estudio arbitrado con controles; la crítica de Ullman no está en el ledger)
+- **Leído a fondo:** 2026-11-23 (`WebSearch`; PubMed, preprint en arXiv, revisiones sistemáticas en arXiv y prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** confirma la entrada 276 (el modelo falla con variaciones mínimas) y la 297 (cambiar la instrucción para ver si imita o recuerda). Toca la tesis 10 (no sobreclamar precisión sin validación). La conexión con reclamos de RIMAC es instinto mío.
+
+### 325. Una compresa caliente no vuelve más generosa a la gente: tres laboratorios con 861 personas no hallaron el efecto, y salió al revés
+F-694 (Lynott, Corker, Wortman, Connell, Donnellan, Lucas y O'Brien, *Social Psychology* 45(3), 2014, pp. 216-222; réplica directa registrada). Repitieron el estudio 2 de Williams y Bargh (2008): sostener una compresa caliente o fría y luego elegir una recompensa para un amigo o para uno mismo. Ninguno de los tres laboratorios encontró el efecto, tampoco al juntar los datos (N = 861). La dirección observada fue la contraria a la predicha. Williams respondió que la réplica estuvo bien hecha y pidió no descartar el efecto por una sola réplica frente a varias réplicas conceptuales. Un estudio posterior en la misma revista (Chabris y otros, 2019) halló más evidencia a favor de que no hay efecto. Leí el resumen, el repositorio de Lancaster y el intercambio de comentarios; no vi las tablas por laboratorio.
+**Heurística:** cuando el defensor de un efecto responde a una réplica fallida con «hay varias réplicas conceptuales», preguntar cuántas réplicas *directas* y preregistradas lo confirman. Las conceptuales cambian el método cada vez y no se suman como evidencia del mismo efecto. En negocio: el café caliente en la oficina, la sala acogedora o el tono «cálido» del espacio no compran confianza ni generosidad del cliente. Si se invierte en ambiente, se justifica por comodidad, no por persuasión.
+- **Fuente:** F-694 (🟢A según el ledger; réplica directa registrada en tres laboratorios)
+- **Leído a fondo:** 2026-11-24 (`WebSearch`; resumen en Hogrefe, Lancaster eprints, comentario de Williams y respuesta; lectura débil, declarada)
+- **Conexión razonada, no forzada:** confirma la entrada 203 (el priming de la taza caliente no se replica) y la 288 (el portapapeles pesado tampoco). Apoya la entrada 306 (cognición encarnada son seis tesis con respaldo desigual) y la tesis 6 (no copiar el efecto de un paper). Aplicarlo al diseño de agencias y oficinas de RIMAC es instinto mío.
+
+### 326. La aversión a la pérdida existe, pero se achica con el conocimiento: pesa más en el cliente novato y en el mayor
+F-724 (Mrkva, Johnson, Gächter y Herrmann, *Journal of Consumer Psychology* 30(3), 2020, pp. 407-428; arbitrado). Cinco muestras con 17.720 personas. La aversión a la pérdida apareció en todos los niveles de conocimiento y experiencia, pero fue menor en quien sabía más del dominio, tenía más experiencia o más educación, y mayor en los consumidores de más edad. En 360 compradores recientes de autos en Austria, Alemania y Suiza, quien sabía más de un atributo (por ejemplo, consumo de combustible) era menos averso a perder en ese atributo, pero no en otros (comodidad). Los autores rechazan que la aversión a la pérdida sea una falacia o se explique solo por el sesgo de statu quo, la aversión al riesgo o las muestras de estudiantes. Leí el resumen, la nota de prensa de Columbia y la ficha de Bath; no vi los coeficientes.
+**Heurística:** la aversión a la pérdida no es una constante del cliente, es una constante del cliente *que no sabe*. Encuadrar en pérdidas («lo que te puede pasar si no te aseguras») rinde más con el primerizo y con el mayor, y menos con el cliente experto en ese atributo. El efecto es por atributo, no por persona: un cliente que domina el precio puede seguir siendo muy averso a perder en cobertura. Segmentar el mensaje por lo que el cliente ya conoce, atributo por atributo.
+- **Fuente:** F-724 (🟢A según el ledger; cinco muestras arbitradas, una de compradores reales)
+- **Leído a fondo:** 2026-11-24 (`WebSearch`; resumen oficial, preprint en Nottingham, nota de Columbia Business School; lectura débil, declarada)
+- **Conexión razonada, no forzada:** tensiona la entrada 274 (parte de lo que se leía como miedo a perder es inercia). Las dos fuentes están en disputa y la respuesta honesta es la de la entrada 269: diseñar algo que funcione gane quien gane. Toca la tesis 14 (miopía y narrow framing): el encuadre en pérdidas sirve sobre todo al segmento con baja educación financiera, que en Perú es la mayoría. Esa extensión al mercado peruano es instinto mío; el estudio es europeo y de autos.
+
+### 327. El cliente juzga una espera contra las esperas que ya vivió: un trámite rápido entre trámites lentos se recuerda más lento de lo que fue
+F-666 (Jazayeri y Shadlen, *Nature Neuroscience* 13(8), 2010, pp. 1020-1026; arbitrado). Las personas reprodujeron intervalos de tiempo cortos tomados de tres distribuciones distintas. Sus estimaciones se desviaron hacia el promedio de la distribución que venían viendo: sobrestimaron los intervalos cortos y subestimaron los largos. El sesgo cambió según el contexto, señal de que aprendieron la distribución. El patrón coincide con un observador bayesiano que combina la medición con lo que espera y minimiza el error cuadrático. El sesgo crece con la duración porque medir intervalos largos es más ruidoso, y esa desviación reduce el error total. Leí el resumen y fragmentos de PMC; no revisé la comparación de modelos.
+**Heurística:** la duración percibida de un proceso no depende solo de cuánto duró, sino de qué otras esperas tiene el cliente como referencia. Acortar un trámite aislado rinde menos de lo esperado si el resto del recorrido sigue lento, porque el recuerdo se acerca al promedio. Y al revés: un retraso puntual dentro de un servicio consistentemente ágil se recuerda más corto. Medir y comunicar la consistencia del servicio, no solo el récord del caso más rápido.
+- **Fuente:** F-666 (🟢A según el ledger; experimento psicofísico arbitrado con modelos de observador)
+- **Leído a fondo:** 2026-11-24 (`WebSearch`; resumen, PMC2916084 y comentarios secundarios; lectura débil, declarada)
+- **Conexión razonada, no forzada:** matiza la entrada 283: parte de esa tendencia al promedio es un artefacto del orden aleatorio en laboratorio, así que el tamaño no se traslada tal cual al cliente. Complementa la entrada 301 (se recuerda el pico y el final) y la 307 (el efecto vive en milisegundos; no estirarlo a procesos de días). Pasar de intervalos de un segundo a trámites de siniestro de semanas es instinto mío, no dato.
+
+### 328. Un pago chico puede hacer que la persona crea en lo que hizo; uno grande compra la conducta y le quita la razón para creerla, aunque el clásico que lo funda es frágil
+F-662 (Festinger y Carlsmith, *Journal of Abnormal and Social Psychology* 58(2), 1959, pp. 203-210; arbitrado). 71 estudiantes varones de Stanford hicieron una tarea aburrida y luego se les pagó US$1 o US$20 por decirle al siguiente participante que era entretenida; un grupo control no mintió. Después, quienes recibieron US$1 calificaron la tarea como más agradable (+1,35 en una escala de −5 a +5) que el control (−0,45) y que quienes recibieron US$20. La explicación de los autores: US$20 era justificación suficiente para mentir, US$1 no, y la incomodidad se resolvió cambiando la opinión. Dos alertas. Primera: no todos dijeron la mentira y hubo exclusiones tras el tratamiento; con unos 20 por condición, eso puede mover el resultado. Segunda: un texto docente da −0,50 para el grupo de US$20 y mi recuerdo del artículo da −0,05; no pude abrir el original para resolverlo. Leí resúmenes y textos docentes; el artículo no cargó.
+**Heurística:** cuando se quiere que alguien adopte una conducta por convicción (el asesor que recomienda un producto, el cliente que se cuida), el incentivo más grande no es el mejor: compra la conducta y le da al otro una explicación externa («lo hago por el bono»). Usar el incentivo mínimo que logre el primer paso. Pero el mecanismo (cambiar de opinión para ser coherente con lo que se hizo) tiene base débil hoy: un estudio con 39 laboratorios no replicó su predicción central. Tratarlo como hipótesis que se prueba en piloto, no como ley.
+- **Fuente:** F-662 (🟢A según el ledger; experimento de laboratorio arbitrado de 1959, con muestras chicas y exclusiones posteriores al tratamiento)
+- **Leído a fondo:** 2026-11-25 (`WebSearch`; textos docentes, capítulo de FORRT y nota del repositorio de York; el original no cargó; lectura débil, declarada)
+- **Conexión razonada, no forzada:** complementa la entrada 6 (el incentivo puede debilitar a quien ya tenía motivación propia) y la 35 (sin plan de mantenimiento, el efecto del incentivo se apaga). Queda en tensión con la entrada 268 (la disonancia no replicó en 39 laboratorios). Aplicarlo a los bonos de la fuerza de venta de RIMAC es instinto mío.
+
+### 329. La IA generativa acelera las tareas cerradas, y la mayoría pega el primer borrador sin editar: el ahorro se mide en tareas con el contexto real del negocio
+F-581 (Noy y Zhang, *Science* 381(6654), 2023, pp. 187-192; arbitrado; antes documento de trabajo del MIT). Profesionales con estudios superiores (redactores, consultores, analistas de datos, recursos humanos) hicieron tareas de escritura propias de su oficio, con bonos altos por calidad. A la mitad se le dio ChatGPT. La versión publicada reporta 40% menos tiempo y 18% más calidad. El documento de trabajo da el detalle: el tiempo bajó unos 10 minutos sobre 27 del control y la nota subió 0,45 desviaciones estándar. Quienes habían rendido peor al inicio ganaron más, y la desigualdad entre trabajadores se achicó. El dato que cambia la lectura: 68% de los tratados entregó el texto inicial de ChatGPT sin editarlo; la herramienta sustituyó esfuerzo más de lo que complementó la habilidad. El tiempo se movió del borrador a la edición. La satisfacción con la tarea subió 0,40 desviaciones estándar. Dos semanas después, 33% de los tratados usaba ChatGPT en su trabajo, contra 18% del control; quien no lo usaba decía que le faltaba conocimiento del contexto. Los autores reconocen el límite: tareas chicas y cerradas, sin el contexto propio del puesto. Leí el texto del documento de trabajo y la nota del MIT; no confirmé el tamaño exacto de la muestra (el ledger dice 453; la nota dice «más de 400»).
+**Heurística:** antes de proyectar el ahorro de una herramienta de IA para un equipo, preguntar qué parte de la tarea es contexto (la póliza, el historial del cliente, la regulación). El 40% vale para tareas autocontenidas. Si la gente pega el primer borrador sin editar, la calidad sube solo si el borrador ya es bueno; en seguros, un texto bien escrito con una cobertura equivocada es un riesgo, no una mejora. Medir el piloto con tareas reales y revisar el contenido, no solo la redacción. Y contar con que la adopción será fácil: a la gente le gusta usarla.
+- **Fuente:** F-581 (🟢A según el ledger; ensayo aleatorizado preregistrado y arbitrado)
+- **Leído a fondo:** 2026-11-25 (`WebSearch` y `WebFetch`; texto del documento de trabajo del MIT, nota de prensa del MIT y reseñas; lectura media, declarada)
+- **Conexión razonada, no forzada:** confirma la entrada 241 (la IA sube más al novato que al experto) y la 204 (la IA ayuda dentro de su frontera y daña fuera). Toca la tesis 10 (no sobreclamar precisión sin validación): el 68% sin edición es el número que obliga a revisar. Trasladarlo a siniestros y atención de RIMAC es instinto mío.
+
+### 330. Los principios de agrupamiento visual son fenómenos sólidos con explicaciones viejas que fallaron: diseñar con el fenómeno, no vender la teoría
+F-681 (Wagemans, Elder, Kubovy, Palmer, Peterson, Singh y von der Heydt, *Psychological Bulletin* 138(6), 2012, pp. 1172-1217; revisión arbitrada). Revisan cien años de investigación sobre cómo el ojo agrupa elementos (cercanía, semejanza, destino común, buena continuación, cierre, simetría) y cómo separa la figura del fondo. Suman principios nuevos con evidencia: región común (elementos dentro del mismo recuadro), conexión entre elementos y sincronía. Muestran que la separación figura-fondo depende también de la experiencia previa y de la atención, no solo de la imagen. Concluyen que los fenómenos siguen vigentes, pero que las explicaciones originales de la Gestalt tenían problemas empíricos y conceptuales, y que avanzar exige repensar sus bases. La revisión incluye mediciones cuantitativas de la fuerza del agrupamiento (por ejemplo, la ley de distancia pura de Kubovy y colegas); no pude confirmar en el texto cómo se combinan cercanía y semejanza cuando compiten. Leí el resumen de PubMed y fichas; el texto completo no cargó.
+**Heurística:** al diseñar una cotización o un comparador, usar los principios de agrupamiento como reglas confiables: lo que va junto (precio y cobertura de un mismo plan) se pone cerca y en la misma región; lo que se compara se alinea. Pero no justificar el diseño con «la mente busca simplicidad»: esa explicación es la parte que no resistió. Cuando dos principios chocan en la misma pantalla (cerca pero de distinto color), no suponer cuál gana: probarlo con usuarios. Y lo familiar se reconoce primero, así que un formato que el cliente ya conoce del mercado probablemente se lee mejor que uno nuevo.
+- **Fuente:** F-681 (🟢A según el ledger; revisión integradora arbitrada, sin datos propios)
+- **Leído a fondo:** 2026-11-25 (`WebSearch`; resumen en PubMed, ficha de la Universidad de Arizona y resumen de la segunda parte de la revisión; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya la tesis 12 (la palanca es estructurar la comparación, no podar opciones) con un mecanismo de percepción. Sigue el patrón de la entrada 306 (la cognición encarnada son seis tesis con respaldo desigual): fenómeno sólido, teoría discutida. Que lo familiar mejore la lectura de una cotización es inferencia mía a partir de lo que la revisión dice sobre experiencia previa.
+
+### 331. Si el mismo efecto aparece, desaparece o se invierte según el rango de opciones que se muestran, el «parámetro» depende del menú; y si la inversión no replica, el menú no lo explica todo
+F-725 (Walasek y Stewart, *Journal of Experimental Psychology: General* 144(1), 2015, pp. 7-11; arbitrado, cuatro experimentos). Prueban la teoría de «decisión por muestreo»: valoramos una ganancia o una pérdida comparándola con otras que tenemos en mente. Cambiando el rango de ganancias y pérdidas de las apuestas presentadas, obtuvieron aversión a la pérdida, neutralidad y aversión invertida. Con rangos simétricos, la aversión no apareció. La disputa vino después: André y de Langhe (2021) mostraron que el coeficiente se estimó sobre apuestas distintas en cada condición; estimado sobre las apuestas comunes a todas, la diferencia se esfuma. Los autores aceptaron que la comparación era problemática. Una réplica posterior logró atenuar la aversión, pero no invertirla. Leí el resumen, la ficha de PMC y los resúmenes de la crítica, la respuesta y la réplica; lectura débil.
+**Heurística:** antes de usar «la pérdida pesa el doble» para diseñar un mensaje o una tarifa, mirar qué otras cifras ve el cliente al mismo tiempo. El rango de montos de la pantalla (coberturas, deducibles, primas) puede agrandar o achicar el peso de la pérdida. Lo que sí resiste es la atenuación; la inversión no. Jugada: probar el mismo encuadre de pérdida con dos menús de montos distintos en el piloto y no asumir que el coeficiente viaja.
+- **Fuente:** F-725 (🟢A según el ledger; experimentos arbitrados, resultado en disputa)
+- **Leído a fondo:** 2026-11-26 (`WebSearch`; resumen oficial, ficha PMC, crítica de André y de Langhe, respuesta de los autores y réplica en *Psychonomic Bulletin & Review*; lectura débil, declarada)
+- **Conexión razonada, no forzada:** se suma a la 196 (el coeficiente ~2 es punto de partida), la 274 (parte de la aversión es inercia) y la 326 (se achica con el conocimiento). Ya son cuatro lecturas que dicen lo mismo: la aversión a la pérdida existe, pero su tamaño depende del contexto. Que el rango de montos del cotizador mueva el peso de la pérdida es inferencia mía.
+
+### 332. Un programa de lealtad mide siete veces menos efecto cuando se corrige que los leales se afilian solos: el número ingenuo es mayormente selección
+F-1069 (Leenheer, van Heerde, Bijmolt y Smidts, *International Journal of Research in Marketing* 24(1), 2007, pp. 31-47; arbitrado; premio a impacto de largo plazo en 2017). Panel representativo de hogares holandeses, con su afiliación a los siete programas de supermercado y su gasto en las 20 cadenas principales. Modelan dos cosas a la vez: quién decide afiliarse (con variables instrumentales) y qué efecto tiene la afiliación en la cuota de gasto. El efecto es positivo, chico y significativo, y siete veces menor que el de un modelo ingenuo que ignora que los clientes leales se afilian para cobrar el beneficio. El modelo corregido predice mucho mejor. Con tantos programas ya en el mercado, un programa nuevo movería poco la cuota de gasto. Leí resúmenes, la nota de prensa y la ficha del repositorio; no el texto completo.
+**Heurística:** cuando alguien presente «los afiliados gastan X% más», dividir mentalmente por mucho antes de pagar el programa. La pregunta útil no es cuánto gasta el afiliado, sino cuánto gastaría si no se hubiera afiliado. Y en un mercado donde cada competidor ya tiene su programa, el nuevo programa defiende cuota; no la gana. Para RIMAC: un programa de beneficios para asegurados no se justifica con la renovación de los que se inscriben, porque se inscriben los que ya renovaban.
+- **Fuente:** F-1069 (🟢A según el ledger; panel de hogares con variables instrumentales)
+- **Leído a fondo:** 2026-11-26 (`WebSearch`; resúmenes de Erasmus y Tilburg, nota de la Universidad de Groningen y documento de trabajo de 2002; lectura débil, declarada)
+- **Conexión razonada, no forzada:** confirma la 243 (quien canjea ya era el cliente que gastaba) y la 255 (los mejores se afilian primero), y le da a la tesis 28 su número más duro: la mayor parte del efecto aparente es selección. No sube la confianza de la tesis 28 (sigue sin prueba en Perú), pero refuerza su sentido. Pasarlo a seguros es instinto mío.
+
+### 333. Replicar cien estudios dejó dos predictores baratos de qué efecto resistirá: la fuerza de la evidencia original y qué tan sorprendente era
+F-712 (Open Science Collaboration, *Science* 349(6251), 2015, aac4716; 270 autores; arbitrado). Replicaron 100 estudios publicados en 2008 en tres revistas de psicología, con materiales originales y mayor poder. De los originales, 97% era significativo; de las réplicas, 36%. El tamaño de efecto replicado fue en promedio la mitad. La psicología cognitiva replicó cerca del doble que la social, en parte porque partía de efectos más grandes. El éxito de la réplica lo predijo mejor la fuerza de la evidencia original que las credenciales de los equipos; los resultados más débiles o más sorprendentes replicaron menos. No confirmé las cifras por tramo de significancia del original; las fuentes de texto completo no cargaron. Lectura débil.
+**Heurística:** antes de apoyar una decisión en un efecto psicológico, hacer dos preguntas baratas: ¿qué tan fuerte era la evidencia original (muestra, margen) y qué tan sorprendente es el resultado? Si es débil y sorprendente, contar con que mida la mitad o cero. Y no juzgar por el prestigio del laboratorio: eso predijo poco. Regla de planificación: tomar el efecto publicado y dividirlo por dos antes de calcular el tamaño de un piloto.
+- **Fuente:** F-712 (🟢A según el ledger; proyecto de replicación a gran escala)
+- **Leído a fondo:** 2026-11-26 (`WebSearch`; resúmenes en repositorios universitarios, OSF y resúmenes de prensa; lectura débil, declarada; bps.org.uk no está permitido en la red de esta sesión)
+- **Conexión razonada, no forzada:** es la base de la 225 y la 277 (la replicabilidad vive en el efecto) y de la 318 (la fama mide novedad, no solidez). Da sustento a la tesis 6 (testear en la propia población, no copiar el tamaño de un paper): dividir por dos es el mínimo prudente.
+
+### 334. Un cliente puede preferir más dolor si termina mejor: el final suave vale, pero el experimento es de manos en agua fría, no de siniestros
+F-715 (Kahneman, Fredrickson, Schreiber y Redelmeier, *Psychological Science* 4(6), 1993, pp. 401-405; arbitrado). Cada participante metió una mano 60 segundos en agua a 14 °C. Con la otra mano hizo lo mismo y siguió 30 segundos más mientras el agua subía a 15 °C: seguía doliendo, pero menos. Al elegir qué ensayo repetir, una mayoría significativa eligió el largo, con más dolor total y mejor final; las reseñas hablan de cerca de 70%, cifra que no confirmé en el texto original. Los autores lo leen así: se elige por el recuerdo, y el recuerdo pesa el final y descuida la duración. Un comentarista nota que el agua a 14 °C con una sola mano es tolerable, así que la intensidad fue baja. Leí resúmenes, ficha de la APS y reseñas; lectura débil.
+**Heurística:** cuando un proceso tiene un tramo malo inevitable (peritaje, auditoría médica, reclamo), agregar un tramo final menos malo puede mejorar el recuerdo aunque alargue el proceso. Pero no venderlo como «alargar está bien»: el efecto se probó con dolor leve, segundos y personas que elegían repetir. Jugada: probar en el piloto un cierre de siniestro con cierre suave (pago anticipado, llamada de resolución) y medir la intención de renovar, no solo la satisfacción del día.
+- **Fuente:** F-715 (🟢A según el ledger; experimento de laboratorio arbitrado y fundacional)
+- **Leído a fondo:** 2026-11-27 (`WebSearch`; ficha de la APS, copias del artículo en repositorios universitarios y reseñas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** es el origen de la 217 (el recuerdo del dolor sigue al pico y al final) y de la 301 (diseñar el cierre del siniestro). Agrega el límite: la prueba usó dolor leve y breve. Pasarlo a siniestros es instinto mío.
+
+### 335. El Niño no es un shock negativo para todos: la misma anomalía resta en unos países, suma en otros y sube precios en casi todos
+F-743 (Cashin, Mohaddes y Raissi, *Journal of International Economics* 106, 2017, pp. 37-54; arbitrado; antes documento de trabajo del FMI WP/15/89). Modelo global de vectores autorregresivos con 21 economías, 1979 a 2013. Ante un Niño, Australia, Chile, India, Indonesia, Japón, Nueva Zelanda y Sudáfrica caen poco y por poco tiempo; Estados Unidos y Europa crecen. En la mayoría sube la inflación de corto plazo porque suben la energía y las materias primas no combustibles. Es el contrapeso de F-742, que encuentra un daño largo en el crecimiento mundial. No encontré la estimación para Perú en los resúmenes. Lectura débil.
+**Heurística:** ante un shock climático, no tratar «el impacto» como un número. Preguntar quién pierde, quién gana y por qué canal llega (actividad o precios). Para el hogar, el canal más seguro es la inflación de alimentos y energía, no la caída del PBI. Y si dos estudios serios discrepan en el tamaño (F-742 largo, F-743 breve), planificar con el rango.
+- **Fuente:** F-743 (🟢A según el ledger; modelo multipaís arbitrado; resultado para Perú no visto)
+- **Leído a fondo:** 2026-11-27 (`WebSearch`; resúmenes del FMI, Cambridge, la Reserva Federal de Dallas y RePEc; lectura débil, declarada)
+- **Conexión razonada, no forzada:** respalda la tesis 26 (el hueco está en la liquidez del hogar): si el canal que llega al hogar es el precio, la jugada es cuidar liquidez, no asegurar el PBI. No cambia su confianza. Que la inflación sea el canal principal en Perú es inferencia mía.
+
+### 336. Que los puntos venzan puede subir la compra, pero solo en quien puede comprar más a tiempo: la caducidad empuja al cliente flexible y castiga al resto
+F-1074 (Breugelmans y Liu-Thompkins, «The Effect of Loyalty Program Expiration Policy on Consumer Behavior», *Marketing Letters* 28(4), 2017, pp. 537-550; arbitrado). Datos reales de una cadena que pasó de puntos sin vencimiento a vencimiento mensual, más un experimento de laboratorio. Contra lo que se esperaría, la regla más estricta subió las compras, pero solo en clientes con margen para ajustar: los de uso alto y los que compran en varias tiendas. El mecanismo propuesto es la presión de vencimiento: comprar más para llegar al umbral antes de perder lo acumulado. La recomendación de los autores es conocer la base de clientes antes de fijar la regla; en notas posteriores sugieren vencimientos más laxos para los niveles altos. No vi el tamaño del efecto. Lectura débil.
+**Heurística:** una regla que presiona (vencimiento, plazo, umbral) solo mueve a quien tiene holgura para responder. En el resto, genera pérdida y enojo. Antes de endurecer una regla, segmentar por capacidad de respuesta, no por valor. En seguros, un beneficio que vence (chequeo anual gratis, descuento por renovar antes) empuja al cliente con tiempo y liquidez, y puede leerse como trampa en el que no la tiene.
+- **Fuente:** F-1074 (🟢A según el ledger; datos de campo y experimento, arbitrado)
+- **Leído a fondo:** 2026-11-27 (`WebSearch`; ficha de Springer y RePEc, página de la autora y notas de divulgación; lectura débil, declarada)
+- **Conexión razonada, no forzada:** se suma a la 316 (bajar de nivel cuesta más de lo que gana subir) y a la 332 (la mayor parte del efecto es selección): el efecto de un programa depende de quién puede responder. Refuerza el sentido de la tesis 28 sin subir su confianza (sigue sin prueba en Perú ni en seguros). Pasarlo a seguros es instinto mío.
+
+### 337. El esfuerzo propio sube el valor solo si la tarea termina: un cotizador abandonado no crea apego, crea frustración
+F-730 (Norton, Mochon y Ariely, «The IKEA effect: When labor leads to love», *Journal of Consumer Psychology* 22(3), 2012, pp. 453-460; arbitrado). Cuatro estudios con cajas de IKEA, origami y Legos. Quien arma el producto lo valora más que a uno idéntico ya armado. Pero el efecto depende de terminar: si la persona arma y luego desarma, o no logra completar, el aumento de valor se disipa. Un coautor tiene otros trabajos retractados; este no lo está y tiene réplica independiente (Sarstedt y otros, 2017). Leí los resúmenes y la ficha del repositorio de Harvard; no verifiqué los tamaños de efecto. Lectura débil.
+**Heurística:** hacer participar al cliente (armar su plan, elegir coberturas, completar su perfil) solo genera apego si llega a un resultado que siente suyo. El esfuerzo sin cierre no es neutro: es costo sin recompensa. La métrica de un flujo de autoservicio no es cuánto participa el cliente, sino qué parte termina. Diseñar primero el final alcanzable (una cotización guardada, un plan con su nombre) y después pedir esfuerzo.
+- **Fuente:** F-730 (🟢A según el ledger; cuatro experimentos, arbitrado)
+- **Leído a fondo:** 2026-11-28 (`WebSearch`; resúmenes, SSRN y repositorio de Harvard; lectura débil, declarada)
+- **Conexión razonada, no forzada:** completa la entrada 245 (el efecto se replica en dirección, no en magnitud): ahora se sabe además de qué depende. Toca la tesis 13 (pedir datos de forma progresiva): cada paso debe cerrar algo. Pasarlo a seguros es instinto mío.
+
+### 338. Para comparar dos grupos hay que medirlos sobre lo mismo: un «efecto» que aparece con estímulos distintos puede ser solo la diferencia de estímulos
+F-726 (André y de Langhe, *Journal of Experimental Psychology: General* 150(12), 2021, pp. 2659-2665; arbitrado). Re-análisis de un estudio que afirmaba que la aversión a la pérdida desaparece o se invierte según el rango de montos que la persona ve. El problema: la aversión se estimó sobre loterías distintas en cada condición. Usando solo las loterías comunes a todas, la diferencia entre condiciones desaparece. Los autores originales aceptaron ese punto en su respuesta y defendieron el efecto con otro análisis sin modelo; un trabajo posterior logró atenuar la aversión, pero no invertirla. Leí resúmenes y la respuesta; no tuve el texto completo. Lectura débil.
+**Heurística:** antes de creer que un segmento, canal o período «se comporta distinto», verificar que se lo midió sobre la misma canasta. Comparar la conversión de dos canales que venden mezclas de productos distintas, o la satisfacción de dos sedes que atienden casos distintos, produce diferencias que son de mezcla, no de conducta. La jugada barata: repetir la comparación solo sobre lo que ambos comparten.
+- **Fuente:** F-726 (🟢A según el ledger; re-análisis crítico arbitrado)
+- **Leído a fondo:** 2026-11-28 (`WebSearch`; resúmenes en repositorios de Colorado, Vlerick y Ramon Llull, y resumen de la respuesta de los autores originales; lectura débil, declarada)
+- **Conexión razonada, no forzada:** es la otra cara de la entrada 331 (el peso de la pérdida depende del menú mostrado; la atenuación resiste, la inversión no). Refuerza la entrada 332 (la mayor parte del efecto de un programa es selección): ambas piden comparar contra el contrafactual correcto. Ninguna tesis cambia de confianza.
+
+### 339. Bajar de nivel a un cliente para dejar de perder dinero con él puede hacer perder más, y el que más cae es el mejor cliente
+F-1078 (Woojung Chang, «The Detrimental Effect of Customer Demotion on Customer Profitability in Hierarchical Loyalty Programs», *Asia Marketing Journal* 22(1), 2020, pp. 1-26; arbitrado, acceso abierto). Datos reales de un banco minorista grande de Corea del Sur, antes y después de bajar de nivel a clientes, con emparejamiento por puntaje de propensión y diferencias en diferencias. Bajar de nivel deteriora la rentabilidad del cliente, y los clientes que estaban en el nivel más alto la reducen más que los del nivel bajo. La explicación propuesta son las emociones y la percepción de injusticia. Leí el resumen y las fichas; no vi los tamaños de efecto. Es banca, no retail. Lectura débil.
+**Heurística:** la bajada de nivel suele justificarse como limpieza de cartera, pero el cliente no la vive como ajuste contable sino como castigo. Si quien más pierde es el que más vale, la regla automática de bajada destruye valor justo donde más hay. Antes de bajar a un cliente alto, calcular cuánto deja de aportar después, no solo cuánto costaba su beneficio; y ofrecer una salida suave (aviso, gracia, beneficio residual).
+- **Fuente:** F-1078 (🟢A según el ledger; datos de conducta reales con método cuasi-experimental)
+- **Leído a fondo:** 2026-11-28 (`WebSearch`; resumen en DOAJ, KoreaScience y repositorio de la Universidad de Seúl; lectura débil, declarada)
+- **Conexión razonada, no forzada:** pasa la entrada 316 (bajar cuesta más lealtad de la que gana subir, medido en intención) a conducta real y a un sector financiero, más cercano a seguros que el retail. Apoya la tesis 28 por su lado de diseño de niveles, sin subir su confianza: sigue sin prueba en Perú ni en seguros. En seguros, el paralelo es retirar un descuento por buen historial o por conducta; es instinto mío.
+
+### 340. Un efecto de 23 laboratorios que da cero no se rescata eligiendo el subgrupo favorable: la «fuerza de voluntad que se agota» no es base para diseñar
+F-708 (Hagger, Chatzisarantis y otros 64 autores, «A multilab preregistered replication of the ego-depletion effect», *Perspectives on Psychological Science* 11(4), 2016, pp. 546-573; arbitrado). Veintitrés laboratorios, 2.141 personas, mismo protocolo preregistrado: el agotamiento del ego dio d = 0,04 (IC 95%: −0,07 a 0,15), frente a d = 0,69 del estudio en que se basó el protocolo. La defensa tuvo dos caminos. Baumeister y Vohs dijeron que la tarea elegida (la de Sripada y otros, 2014) no estaba probada. Sripada y otros reanalizaron solo los laboratorios de habla inglesa con un análisis bayesiano; según una de las secundarias, la cifra subió a d = 0,14 (las secundarias no coinciden en qué subgrupo dio qué valor). Leí resúmenes, el comentario de respuesta de los autores en PMC y prensa; no tuve el texto completo. Lectura débil.
+**Heurística:** cuando una prueba grande y preregistrada da cero, hay dos defensas típicas: «la tarea no era la correcta» y «en este subgrupo sí funciona». Ninguna rescata el efecto como palanca; solo abre una hipótesis nueva que hay que probar aparte. En negocio, la versión de esto es el piloto que falla y se reinterpreta mirando el segmento donde salió positivo. La regla: el subgrupo se declara antes de mirar los datos o no cuenta. Tampoco diseñar flujos de venta o de siniestro suponiendo que el cliente «se cansa de decidir» por un recurso que se agota: si hay fatiga, tiene otra explicación (motivación, atención, interés) y pide otra solución.
+- **Fuente:** F-708 (🟢A según el ledger; réplica multilaboratorio preregistrada)
+- **Leído a fondo:** 2026-11-29 (`WebSearch`; resúmenes en repositorios de Utrecht, Maastricht, Tilburg y Massey, comentario de Hagger y Chatzisarantis en PMC y prensa; lectura débil, declarada)
+- **Conexión razonada, no forzada:** es el caso fuerte que da sustento a la entrada 310 (si los defensores diseñan la prueba y da cero, no es palanca; la fatiga declarada sí parece moderar). Se suma a la entrada 333 (dividir por dos el efecto publicado al planificar): aquí la división fue por diecisiete. Ninguna tesis cambia de confianza.
+
+### 341. El efecto del color rojo era más grande en los primeros estudios y desaparece al corregir el sesgo de publicación: el patrón de un efecto que no existe
+F-680 (Gnambs, «Limited evidence for the effect of red color on cognitive performance: A meta-analysis», *Psychonomic Bulletin & Review* 27(6), 2020, pp. 1374-1382; arbitrado, acceso abierto en PMC). Sesenta y siete efectos de 38 muestras comparan rendimiento en pruebas tras ver rojo frente a otro color. El metaanálisis acumulativo muestra efectos mucho mayores en los estudios iniciales que en los posteriores. Tras corregir el sesgo de publicación, no queda evidencia del efecto. Una muestra británica grande (Larsson y von Stumm, 2015) y cuatro experimentos del mismo autor sobre leer la palabra «rojo» tampoco lo encuentran. Leí el resumen y la ficha en PMC; no verifiqué el método de corrección. Lectura débil.
+**Heurística:** un efecto que se achica a medida que se acumulan estudios no se está «matizando»: se está desinflando. Antes de citar un efecto, preguntar cuándo fue el estudio más grande y si el tamaño cayó con el tiempo. En diseño, el color sirve para jerarquía, contraste y legibilidad, que son mecanismos de percepción probados; no para «activar» una conducta. Un test A/B de color de botón que gana suele ganar por contraste o por saliencia, y se debe explicar así.
+- **Fuente:** F-680 (🟢A según el ledger; metaanálisis con corrección por sesgo de publicación)
+- **Leído a fondo:** 2026-11-29 (`WebSearch`; resumen oficial, PMC y fichas de réplicas relacionadas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** misma lección que la entrada 318 (la fama de un estudio mide novedad, no solidez) y la 203 (muestras chicas y medidas blandas en el priming que luego se cae). Refuerza la entrada 330 (diseñar con el fenómeno de percepción, no con su explicación vieja). Ninguna tesis cambia de confianza.
+
+### 342. El sesgo del presente existe en promedio, pero sobre todo con esfuerzo y consumo, casi nada con dinero: medirlo con dinero puede no decir nada sobre pagar la prima
+F-736 (Imai, Rutter y Camerer, «Meta-Analysis of Present-Bias Estimation using Convex Time Budgets», *The Economic Journal* 131(636), 2021, pp. 1788-1814; arbitrado). Doscientas veinte estimaciones de 28 artículos con el mismo protocolo de presupuestos temporales. En promedio hay sesgo del presente, con mucha heterogeneidad y un reporte selectivo modesto que lo infla. La principal fuente de variación es el tipo de recompensa: dinero frente a esfuerzo o consumo, aunque la diferencia se reduce al corregir el reporte selectivo. Con dinero, el resultado depende de cuándo se paga la recompensa «de hoy». Un trabajo posterior lo resume como «sin sesgo del presente con dinero» y β corregido entre 0,90 y 0,99 en tareas de esfuerzo; no confirmé esas cifras en el texto original. Leí resúmenes (RePEc, Caltech, CESifo) y la cita posterior. Lectura débil.
+**Heurística:** el sesgo del presente no es un rasgo fijo de la persona que se mide una vez y se aplica a todo. Se ve más donde el costo es esfuerzo o placer inmediato (hacer ejercicio, llenar un formulario, ir al chequeo) que donde es solo dinero recibido en una fecha. En seguros, eso sugiere que la impaciencia pesa más en el trámite (esfuerzo de hoy) que en la prima en sí. La jugada: atacar primero el esfuerzo del momento de compra y de renovación (débito automático, formulario corto) antes que descontar precio para competir con la gratificación inmediata. Es instinto mío; no hay prueba en seguros.
+- **Fuente:** F-736 (🟢A según el ledger; metaanálisis con corrección por reporte selectivo)
+- **Leído a fondo:** 2026-11-29 (`WebSearch`; resúmenes en RePEc, Caltech y CESifo, y cita en un preprint posterior de arXiv; lectura débil, declarada)
+- **Conexión razonada, no forzada:** precisa la entrada 304 (la impaciencia medida mezcla desconfianza en el pago, liquidez y preferencia pura): con dinero, parte del «sesgo» puede ser desconfianza en que el pago futuro llegue. Toca la tesis 14 (miopía como mecanismo de subaseguración) sin cambiar su confianza, y la variable `sesgo_presente` de `lapuerta`, que hoy no distingue tipo de costo.
+
+### 343. El costo de un desastre no termina con el desastre: El Niño deprime el crecimiento más de cinco años, y el Perú es de los más golpeados
+F-742 (Callahan y Mankin, «Persistent effect of El Niño on global economic growth», *Science*, 2023, DOI 10.1126/science.adf2983; arbitrado; volumen y páginas no verificados). Un panel de países entre 1960 y 2019 muestra que el crecimiento sigue por debajo de lo esperado más de cinco años después de un Niño fuerte. Los autores le atribuyen US$4,1 billones de ingreso perdido al de 1982-83 y US$5,7 billones al de 1997-98. Hacia 2003, el PBI de Estados Unidos era cerca de 3% menor que sin ese evento; el de países tropicales costeros como el Perú e Indonesia, más de 10% menor. La proyección de US$84 billones para el siglo XXI sale de un modelo con un escenario de emisiones; no es pérdida observada. No encontré una réplica independiente. Leí el resumen, la nota de prensa de Dartmouth y la de la NSF. Lectura débil.
+**Heurística:** medir el costo de una catástrofe por la trayectoria de cinco años, no por el año del evento. El daño visible (siniestros pagados) es la parte corta; la larga es menos ingreso, menos capacidad de pago y más caídas de póliza durante años. Para una aseguradora, eso cambia el plan: después del Niño 2026-27 hay que presupuestar renovaciones y cobranza deprimidas en 2028-2030, no solo reservas de siniestros en 2027. Es instinto mío trasladar el hallazgo macro a la cartera; el estudio mide PBI, no primas.
+- **Fuente:** F-742 (🟢A según el ledger; econometría de panel global sin réplica independiente encontrada)
+- **Leído a fondo:** 2026-11-30 (`WebSearch`; resumen indexado, notas de Dartmouth y NSF; lectura débil, declarada)
+- **Conexión razonada, no forzada:** suma a la entrada 335 (El Niño resta en unos países y suma en otros) la dimensión del tiempo, y a la 199 (el choque en la gestación deja huella años después) la escala macro. Apoya la tesis 26 (el hueco está en la liquidez del hogar) por un canal nuevo: la liquidez no se recupera en meses. No sube su confianza: es un solo estudio y mide países, no hogares. Con esto se agota el nivel 🟢A del ciclo.
+
+### 344. La IA puede mejorar la idea de cada uno y a la vez volver parecidas las ideas de todos: medir la diversidad del conjunto, no solo la mejor propuesta
+F-517 (de Rooij y Biskjaer, «Generative AI Makes Creative Output More Homogeneous», 2026; el ledger lo registra como ponencia aceptada en ECCE 2026 de la ACM). Un metaanálisis de 19 estudios y 61 tamaños de efecto encuentra que quien co-crea con IA generativa produce resultados más parecidos a los de otros usuarios. El efecto es pequeño pero significativo (d = 0,334 según el ledger; no lo confirmé en el texto). Los autores insisten en que no prueba pérdida de capacidad individual: la calidad de cada idea puede subir mientras la diversidad colectiva baja. Un metaanálisis independiente en arXiv (2505.17241) llega a la misma conclusión sobre diversidad. Leí el repositorio de Tilburg y resúmenes; el texto completo y la prensa no estaban accesibles. Lectura débil.
+**Heurística:** cuando todo el equipo, y toda la competencia, usa el mismo modelo, la ventaja de cada idea sube y la diferenciación del mercado baja. Evaluar un taller o un piloto con IA por la dispersión de las propuestas, no solo por la mejor. La jugada barata: generar primero sin IA, o con instrucciones y perfiles distintos por persona, y usar la IA para pulir, no para abrir. En seguros, donde los productos ya se parecen, un mensaje que «suena a IA» es un mensaje igual al del rival.
+- **Fuente:** F-517 (🔵B según el ledger; metaanálisis con atribución exacta de cifras sin confirmar)
+- **Leído a fondo:** 2026-11-30 (`WebSearch`; repositorio de Tilburg, preprint y resúmenes; lectura débil, declarada)
+- **Conexión razonada, no forzada:** es la versión colectiva de la entrada 238 (producir más no prueba comprender más) y de la 241 (la IA ayuda sobre todo al novato: lo acerca al promedio). Toca la tesis 27 (muestras sintéticas): personas generadas por un mismo modelo heredan la misma estrechez, que es la falla de dispersión de la entrada 212. Ninguna tesis cambia de confianza.
+
+### 345. La mente compara cantidades por proporción, no por diferencia: diez soles pesan distinto sobre una prima de 50 que sobre una de 500
+F-684 (Dehaene, «The neural basis of the Weber-Fechner law: a logarithmic mental number line», *Trends in Cognitive Sciences* 7(4), 2003, pp. 145-147; arbitrado). Es un comentario breve, sin datos propios, sobre el estudio de Nieder y Miller (2003) con neuronas de monos. Esas neuronas responden a un número preferido y sus curvas de respuesta son simétricas solo en escala logarítmica. Dehaene lo lee como el correlato neuronal de la ley de Weber: distinguir dos cantidades depende de su razón, no de su diferencia, y eso cuadra con una línea numérica mental comprimida, como proponía Fechner. El debate sigue: hay modelos lineales con ruido proporcional que predicen lo mismo en conducta, y la escolaridad hace más lineal el uso de números escritos. No pude abrir el PDF (el sitio no está permitido en esta sesión); leí resúmenes y trabajos que lo citan. Lectura débil.
+**Heurística:** el cliente siente los cambios de precio como porcentajes, no como montos. Un recargo de S/ 10 es grande sobre S/ 50 y casi invisible sobre S/ 500. Diseñar escalas de planes y recargos con saltos proporcionales, y comunicar la diferencia en el formato que la haga legible: «por S/ 0,30 al día más» encoge el salto; «20% más» lo agranda. Lo que no sabemos: si la compresión pesa igual con cifras escritas en una cotización que con cantidades que se perciben de un vistazo. Probarlo en la propia cotización antes de fijar una regla.
+- **Fuente:** F-684 (🔵B según el ledger; comentario sin datos propios)
+- **Leído a fondo:** 2026-11-30 (`WebSearch`; resúmenes y trabajos que lo citan, sin el PDF; lectura débil, declarada)
+- **Conexión razonada, no forzada:** da un mecanismo de percepción a la tesis 20 (el precio percibido de vida está inflado 7 a 12 veces y la calculadora lo corrige) y a la entrada 331 (el peso de la pérdida cambia con el rango de montos mostrado). Ninguna tesis cambia de confianza: es un comentario sobre datos de monos.
 
 ## 📔 Bitácora
 
@@ -5822,7 +6875,7 @@ F-753 (Malpartida & Guembes, Universidad de Piura, *Economía* PUCP, 95:69-93, 2
 - **2026-08-01 a 2026-08-30** — *(Detalle diario original podado el 2026-09-10 al salir por completo
   de la ventana de ~30 días. El bloque se volvió a resumir y fusionar 21 veces desde entonces, cada
   vez que el día más antiguo salía de la ventana de ~30 días (de 08-10 el 2026-09-10 hasta, más
-  recientemente, 08-27→2026-09-26, 08-28→2026-09-27 y 08-29→2026-09-28 y 08-30→2026-09-29 y 08-31→2026-09-30 y 09-01→2026-10-01; lista completa de fusiones
+  recientemente, 08-27→2026-09-26, 08-28→2026-09-27 y 08-29→2026-09-28 y 08-30→2026-09-29 y 08-31→2026-09-30 y 09-01→2026-10-01 y 09-27→2026-10-28 y 09-28→2026-10-29 y 09-29→2026-10-30 y 09-30→2026-10-31; lista completa de fusiones
   intermedias omitida aquí por brevedad — no hay pérdida de información: el detalle de cada tesis
   creada o matizada en esta ventana vive en 🎯 Tesis vigentes y el de cada Intuición en su propia
   sección, cada una con su propia fecha de "Actualizado"/lectura.)* Veintiocho corridas.
@@ -5937,846 +6990,81 @@ F-753 (Malpartida & Guembes, Universidad de Piura, *Economía* PUCP, 95:69-93, 2
   confianza.
   **2026-09-01** — sin cambios sustanciales en el ledger (F-468); corrida de intuición
   (🔵B) sin cambio de confianza en tesis. **2026-09-03** — ledger en F-468, sin cambios; corrida de intuición (🔵B), sin cambio de confianza en tesis. **2026-09-04** — corrida diaria sin novedad sustancial; intuición (🔵B), sin cambio de confianza en tesis (fusionado al resumen el 2026-10-04). **2026-09-05** — corrida de intuición (🔵B), sin cambio de confianza en tesis. **2026-09-06** — corrida de intuición, sin cambio de confianza en tesis (fusionado al resumen el 2026-10-06). **2026-09-07** — corrida diaria de refinamiento, sin cambio de confianza en tesis (fusionado al resumen el 2026-10-07).
-- **2026-09-08** — *(Detalle podado y fusionado al resumen el 2026-10-08)*: ledger fijo en F-468, corrida de intuición sin cambio de confianza en tesis.
+- **2026-10-05 a 2026-10-15** — *(Resumida el 2026-11-11 y ampliada el 11-12, el 11-13, el 11-14, el 11-15, el 11-16, el 11-17, el 11-18, el 11-19, el 11-20, el 11-21, el 11-22, el 11-23, el 11-24, el 11-25, el 11-26, el 11-27 el 11-28, el 11-29 y el 11-30 al salir de la ventana de ~30 días; el detalle de cada
+  heurística vive en 🧠 Intuición acumulada.)* Ocho corridas diarias. **Ledger:** 528 filas hasta el 10-07; el
+  10-08 lo leí en 800 filas (F-1 a F-801; F-734 retirado), con cuatro bloques nuevos: cierre de la iteración 5 de
+  tendencias de diseño e innovación (F-529 a F-541), convergencia psicología-economía-IA (F-543 a F-645), fenómenos
+  psicológicos (F-647 a F-741) y Fenómeno El Niño (F-742 a F-801). **Tesis:** el 10-08 nacieron la tesis 26 (El
+  Niño 2026-27: el hueco de RIMAC es la liquidez del hogar y se cubre por canal B2B2C; confianza Media-alta en que
+  el seguro indexado directo al cliente no escala, Media en la vía B2B2C, Baja en el tamaño) y la tesis 27 (las
+  muestras sintéticas hechas con modelos de lenguaje ordenan hipótesis, no estiman efectos; confianza Media).
+  Ninguna confianza previa cambió; el 10-11 dos estudios de desastres (F-751, F-753) apoyaron la tesis 26 sin
+  subirla; el 10-12 no hubo fuentes nuevas. **Intuición:** entradas 175 a 198. El nivel 🟢A se agotó el 10-07 y se reabrió el 10-08 con 144
+  pendientes por la ampliación del ledger. **Pendientes para `cronista` que dejé anotados:** autoría de F-490 (el
+  artículo es de Bai y otros), revista de F-519 (*Journal of Advertising Research*), autores de F-514, F-524 y
+  F-525, autoría sin confirmar de F-738, y F-707 sin las réplicas de 2016. **2026-10-13 (sumado el 11-13):** sin
+  fuentes nuevas ni cambios de confianza; entradas 199 a 201 (el choque en la gestación deja huella años después;
+  una réplica de campo confirma el mensaje, no la versión sofisticada; el priming de la vejez no se replica). **2026-10-14 (sumado el 11-14):** sin fuentes nuevas ni cambios de confianza; entradas 202 a 204 (la brecha pagar-vender cambia con el procedimiento; el priming de la taza caliente no se replica; la IA ayuda dentro de su frontera y daña fuera). **2026-10-15 (sumado el 11-15):** sin fuentes nuevas ni cambios de confianza; entradas 205 a 207 (la tarea absorbe y lo evidente no se ve; bouba/kiki robusto entre lenguas pero sin paso a decisiones; el vínculo clima-conflicto depende del modelo). **2026-10-16 (sumado el 11-16):** el ledger creció a 845 filas (F-1 a F-1110) con el node de lealtad, gamificación y recompensas en retail (F-1066 a F-1110); nació la tesis 28 (el programa bien diseñado mueve la compra más que el juego; confianza Media-baja); ninguna confianza previa cambió; entradas 208 a 210 (Asch replica con 33%; el malvavisco pierde la mitad del efecto; el retorno de un programa de umbral depende de quién canjea); pendiente para `cronista`: título y revista de F-1075. **2026-10-17 (sumado el 11-17):** sin fuentes nuevas ni cambios de confianza; entradas 211 a 213 (el nulo de 17 laboratorios con protocolo fijo pesa más que el original; una muestra sintética acierta la media y falla la dispersión; un estudio de caso dice qué falló, no cuánta demanda hay). **2026-10-18 (sumado el 11-18):** sin fuentes nuevas ni cambios de confianza; entradas 214 a 216 (la demanda tras un siniestro se abre ~10% y se apaga; el canje de recompensas es observacional; la IA persuade con hechos no siempre exactos); pendiente para `cronista`: título y DOI de F-1073. **2026-10-19 (sumado el 11-19):** sin fuentes nuevas ni cambios de confianza; entradas 217 a 219 (el recuerdo del dolor sigue al pico y al final; el diseño escalonado evalúa lo ya desplegado; el efecto del rojo no sobrevive a las réplicas); pendiente para `cronista`: F-679 sin el meta-análisis de Gnambs (2020). **2026-10-20 (sumado el 11-20):** sin fuentes nuevas ni cambios de confianza; entradas 220 a 222 (un juego en la tienda puede restar si el cliente no entra; un marco de conducta de máquinas ordena preguntas, no prueba nada; el guion del experimento de Stanford indujo la conducta); corrección de autoría en F-1082 (Högberg, Shams y Wästlund). **2026-10-21 (sumado el 11-21):** sin fuentes nuevas ni cambios de confianza; entradas 223 a 225 (el priming de la caminata depende de lo que espera el experimentador; lo universal y lo local conviven en la asociación color-emoción; la replicabilidad vive en el efecto, no en la muestra); pendiente para `cronista`: confirmar el resultado del anclaje de F-713. **2026-10-22 (sumado el 11-22):** sin fuentes nuevas ni cambios de confianza; entradas 226 a 228 (el verbo de la pregunta moldea el recuerdo; medir la completitud de un modelo antes de afinarlo; clima y brotes sirven de alerta temprana, no de tarifa); pendiente para `cronista`: F-732 sin la réplica conceptual fallida de 2017, F-568 sin cifras verificadas. **2026-10-23 (sumado el 11-23):** sin fuentes nuevas ni cambios de confianza; entradas 229 a 231 (la conformidad varía con cultura y época; el guion de Milgram fue improvisado y una réplica llega solo a 150 V; el choque temprano daña por ingreso y dieta); pendiente para `cronista`: año de F-746. **2026-10-24 (sumado el 11-24):** sin fuentes nuevas ni cambios de confianza; entradas 232 a 234 (el efecto espectador se atenúa con peligro claro; un diálogo con IA bajó ~20% la creencia conspirativa durante dos meses; la gamificación rinde menos que el cupón en el pico pero deja efecto al retirarla); pendiente para `cronista`: F-659 sin el subgrupo de emergencias peligrosas, F-586 sin cómo se verificó la exactitud de la IA. **2026-10-25 (sumado el 11-25):** sin fuentes nuevas ni cambios de confianza; entradas 235 a 237 (el Stroop es sólido en laboratorio y no es palanca de negocio; las correspondencias entre sentidos son hipótesis de diseño; la sequía se asocia a más violencia de pareja); pendiente para `cronista`: conteo de hallazgos de F-687 y cifras de F-758. **2026-10-26 (sumado el 11-26):** sin fuentes nuevas ni cambios de confianza; entradas 238 a 240 (la IA que produce más no prueba que se comprenda más; el lego sigue más el consejo algorítmico y el experto menos; el progreso dotado sin cifras confirmadas ni réplica); pendiente para `cronista`: cifras y volumen de F-1066. **2026-10-27 (sumado el 11-27):** sin fuentes nuevas ni cambios de confianza; entradas 241 a 243 (la IA generativa ayuda sobre todo al novato; el modelo que imita al público falla con grupos concretos; la tasa de canje mide a quien participa, no el efecto); pendiente para `cronista`: autores, año y DOI de F-1079 y el número de agentes de F-580. **2026-10-28 (sumado el 11-28):** sin fuentes nuevas ni cambios de confianza; entradas 244 a 246 (la mera exposición tiene forma de U invertida; el efecto IKEA se replica en dirección, no en magnitud; El Niño de 1997-98 frenó el crecimiento infantil en Tumbes). **2026-10-29 (sumado el 11-29):** sin fuentes nuevas ni cambios de confianza; entradas 247 a 249 (el cierre de una experiencia dolorosa mejora el recuerdo; el power posing sobrevive solo en ánimo declarado; Milgram en Polonia con tope de 150 V); pendiente para `cronista`: réplicas de F-698 y tope de 150 V en F-652. **2026-10-30 (sumado el 11-30):** sin fuentes nuevas ni cambios de confianza; entradas 250 a 252 (el efecto señuelo no aparece cuando el producto se experimenta; el liderazgo dio a los guardias de Stanford una causa; las advertencias frenan la desinformación solo a veces); pendiente para `cronista`: respuesta de Huber, Payne y Puto (2014) en F-729 y réplica de 2020 en F-658.
 
-- **2026-09-09** — *(Detalle podado y fusionado al resumen el 2026-10-09)*: corrida diaria de intuición y refinamiento; sin cambios de confianza.
 
-- **2026-09-10** — *(Detalle podado y fusionado al resumen el 2026-10-10)*: corrida diaria de intuición y refinamiento; sin cambios de confianza.
-- **2026-09-11** — *(Detalle podado y fusionado al resumen el 2026-10-11)*: corrida diaria de intuición y refinamiento; sin cambios de confianza.
+- **2026-10-31** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 94 pendientes → 91 tras hoy):** sorteo F-670, F-655 y F-1076, leídas vía `WebSearch` (fichas y resúmenes; lectura débil, declarada). Entradas 253 (el «tiempo lento» del miedo es memoria, no percepción: contrastar el relato del siniestro con registros), 254 (Milgram como seguidismo comprometido: corregir la causa que da el líder) y 255 (el efecto de un programa de lealtad mezcla autoselección y se erosiona en 6-9 meses). Pendiente para `cronista`: F-1076, la ficha dice «autores no confirmados»; los registros de Toulouse Capitole confirman Meyer-Waarden y Benavent, JAMS 37(3):345-358 (corrección permitida por la excepción de autoría; no aplicada hoy); F-670, no recoge la crítica de Arstila (2012). Poda: 09-30 fusionado al resumen; Bitácora cubre 2026-10-01 a hoy. `fuentes_leidas_lobo.md` actualizado.
 
-- **2026-09-12** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` + `git
-  pull`, fast-forward `2937e16→ff84439` que trajo consigo el propio commit del 2026-09-11 de esta
-  opinión) y verifiqué `research/fuentes/codice.md` por conteo directo con script: **468 filas, F-1 a
-  F-468 sin huecos ni duplicados** — mismo tope exacto que las últimas 12 corridas, **cero fuentes
-  nuevas** registradas por `cronista`/`/trinidad`/`/seeker`/`/gossip`/`/marketer` desde entonces,
-  trigésimo día seguido sin cambios sustanciales en el ledger. Repasé las 25 tesis vigentes contra ese
-  mismo tope: ninguna quedó desalineada con la evidencia y no forcé ningún matiz de confianza solo por
-  completar el paso — la revisión profunda de `cronista` sigue sin correr desde el 2026-08-12 (no la
-  disparo aquí, es rutina de `cronista`, no de este proceso diario; ya lleva treinta y un días sin
-  correr). **Poda de bitácora:** el bloque "2026-08-13" salió por completo de la ventana de ~30 días
-  (cutoff ≈2026-08-13) — lo fusioné con el bloque "2026-08-01 a 2026-08-12" en un resumen ampliado
-  "2026-08-01 a 2026-08-13"; no se pierde ningún dato porque el detalle de cada tesis e intuición de
-  ese día ya vive en sus propias secciones con fecha. **La rutina diaria de intuición sí pudo correr
-  hoy:** recalculé por script el universo 🟢A del ledger con el filtro estricto (marcador de
-  rigurosidad que *empieza* con 🟢A, no solo lo menciona): **134 filas**, cifra estable, contra
-  `fuentes_leidas_lobo.md` (105 ya leídas) — 29 pendientes — y elegí 3 al azar sin reemplazo (Python
-  `random.sample`, sin semilla fija): F-226 (Darley & Latané 1968, bystander/difusión de
-  responsabilidad, ya citada en el ledger solo por su nota de haber sido reemplazada como fuente de
-  C.6 del Playbook), F-254 (When AI advice backfires, *Journal of Retailing and Consumer Services*
-  2026, ya citada solo por su canal de intrusividad) y F-305 (Figma S-1, ya citada por sus cifras
-  pre-IPO y el riesgo declarado de IA bajando barreras de entrada). Las URLs directas de las tres
-  (doi.org, sciencedirect.com, sec.gov) dieron `EGRESS_BLOCKED` por el proxy del entorno; `WebSearch`
-  sí funcionó y permitió reconstruir el detalle completo de F-226 y F-254 vía fuentes secundarias
-  convergentes (PubMed/PMC/SciRP para F-226, cobertura que reproduce el resumen y hallazgo del propio
-  paper para F-254); F-305 no tuvo mirror del documento primario disponible, así que esa entrada se
-  apoya solo en cobertura secundaria y lo declaro como limitación de esa lectura, no como verificación
-  directa del filing. Sumé las entradas 106, 107 y 108 de Intuición acumulada: (106) el propio
-  ledger ya había corregido esta cita exacta (F-226→F-236) por encaje cuestionable entre el mecanismo
-  original (extraños ante una emergencia por intercomunicador, ayuda cayendo de 85% a 62% a 31% según
-  tamaño de grupo) y el uso pretendido (objeción de pareja/familia en venta) — heurística: pedir el
-  diseño experimental exacto antes de aceptar un efecto de psicología social "de marca" en un playbook
-  de venta; (107) el hallazgo real de F-254 es un modelo de doble vía donde la personalización con IA
-  **sí aumentó** la compra en el experimento de campo (la vía de utilidad percibida domina sobre la de
-  intrusividad) — citar solo el canal adverso invierte la recomendación práctica real de los autores,
-  matiza la regla C10 del node de diseño/innovación; (108) el riesgo de "IA baja la barrera de entrada"
-  que Figma declara en su S-1 apunta, según la cobertura secundaria consultada, específicamente al
-  lienzo colaborativo clásico y no a sus líneas de expansión (Dev Mode, Slides, Sites, Make) — conecta
-  con la intuición 14 (no declarar un moat erosionado sin precisar qué línea de producto específica
-  está expuesta). Ninguna tesis de negocio cambió de confianza numérica por esta corrida — es el
-  mecanismo paralelo de intuición. Actualicé `research/lobo/fuentes_leidas_lobo.md` con las tres
-  fuentes leídas hoy. Bitácora con 29 días de historial (2026-08-14 a hoy) tras la poda de hoy —
-  dentro de la ventana de ~30 días.
-- **2026-09-13** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` + `git
-  pull`, fast-forward `2937e16→45c1d02` que trajo consigo el propio commit del 2026-09-12 de esta
-  opinión) y verifiqué `research/fuentes/codice.md` por conteo directo con script: **468 filas, F-1 a
-  F-468 sin huecos ni duplicados** — mismo tope exacto que las últimas 13 corridas, **cero fuentes
-  nuevas** registradas por `cronista`/`/trinidad`/`/seeker`/`/gossip`/`/marketer` desde entonces,
-  trigesimoprimer día seguido sin cambios sustanciales en el ledger. Repasé las 25 tesis vigentes
-  contra ese mismo tope: ninguna quedó desalineada con la evidencia y no forcé ningún matiz de
-  confianza solo por completar el paso — la revisión profunda de `cronista` sigue sin correr desde el
-  2026-08-12 (no la disparo aquí, es rutina de `cronista`, no de este proceso diario; ya lleva
-  treinta y dos días sin correr). **Poda de bitácora:** el bloque "2026-08-14" salió por completo de
-  la ventana de ~30 días (cutoff ≈2026-08-14) — lo fusioné con el bloque "2026-08-01 a 2026-08-13" en
-  un resumen ampliado "2026-08-01 a 2026-08-14"; no se pierde ningún dato porque el detalle de cada
-  tesis e intuición de ese día ya vive en sus propias secciones con fecha. **La rutina diaria de
-  intuición sí pudo correr hoy** (herramientas de red disponibles, a diferencia de la caída del
-  2026-09-10): recalculé por script el universo 🟢A del ledger con el filtro estricto (marcador de
-  rigurosidad que *empieza* con 🟢A): **134 filas**, cifra estable, contra `fuentes_leidas_lobo.md`
-  (108 ya leídas) — 26 pendientes — y elegí 3 al azar sin reemplazo (Python `random.sample`, sin
-  semilla fija): F-257 (METR, RCT de productividad de desarrolladores con IA, ya citada en el node de
-  diseño/innovación solo por su cifra agregada de 19% más lentos / 20% de sobreestimación), F-381
-  (Chen et al. 2026, *Findings of ACL*, interfaces generativas de IA, ya citada solo por su cifra de
-  preferencia hasta 72%) y F-430 (Ugur, Trushin, Solomon & Guidi 2016, *Research Policy*,
-  meta-regresión jerárquica I+D-productividad, ya citada solo por su elasticidad/retorno agregados).
-  Las URLs directas de las tres (arxiv.org, aclanthology.org, sciencedirect.com) dieron
-  `EGRESS_BLOCKED` por el proxy del entorno, igual que sus mirrors institucionales directos
-  (metr.org, gala.gre.ac.uk, mpra.ub.uni-muenchen.de, papers.ssrn.com); `WebSearch` sí funcionó y
-  permitió reconstruir detalle de mecanismo/metodología nuevo en las tres vía cobertura secundaria
-  convergente (Let's Data Science/ActuIA para F-257; deeplearn.org/Papers with Code/página de
-  proyecto de los autores para F-381; RePEc-IDEAS/repositorio institucional de Greenwich para F-430),
-  no solo el resumen de una línea ya citado. Sumé las entradas 109, 110 y 111 de Intuición acumulada:
-  (109) el moderador que explica el resultado agregado del RCT de METR no es la familiaridad con la
-  herramienta de IA (horas de Cursor) sino con el repositorio de trabajo específico — y el único
-  desarrollador con 50+ horas de experiencia en Cursor mostró aceleración neta, indicio (N=1, débil)
-  de un techo de habilidad que el promedio agregado no captura; matiza la regla C11/H5 del node de
-  diseño/innovación sin bajar su confianza; (110) el 72% de preferencia de F-381 no es un promedio de
-  una sola pregunta — el marco del paper mide seis dimensiones separadas (consistencia, eficiencia de
-  tarea, usabilidad, aprendibilidad, estética, satisfacción de interacción) y el 72% es el techo de la
-  dimensión donde generative UI más domina, no un promedio parejo; matiza tesis 24 sin cambiar su
-  confianza (sigue Alta); (111) el método de F-430 corre en tres etapas — descriptiva/funnel plots,
-  meta-regresión bivariada que separa sesgo de publicación del efecto neto, y multivariada que busca
-  moderadores — el mismo diseño que Maier et al. (F-17) usó para desmontar el promedio de Mertens et
-  al. (F-16) en nudging; heurística transferible a cualquier cifra de "efecto promedio" citada de un
-  meta-análisis, conecta con intuición 81 y tesis 21 sin abrir tesis nueva. Ninguna tesis de negocio
-  cambió de confianza numérica por esta corrida — es el mecanismo paralelo de intuición, aunque las
-  entradas 109 y 110 sí matizan directamente la regla C11/H5 y la tesis 24 respectivamente. Actualicé
-  `research/lobo/fuentes_leidas_lobo.md` con las tres fuentes leídas hoy. Bitácora con 30 días de
-  historial (2026-08-15 a hoy) tras la poda de hoy — dentro de la ventana de ~30 días.
-- **2026-09-14** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` + `git
-  pull`, fast-forward `2937e16→19e967d` que trajo consigo el propio commit del 2026-09-13 de esta
-  opinión) y verifiqué `research/fuentes/codice.md` por conteo directo con script: **468 filas, F-1 a
-  F-468 sin huecos ni duplicados** — mismo tope exacto que las últimas 14 corridas, **cero fuentes
-  nuevas** registradas por `cronista`/`/trinidad`/`/seeker`/`/gossip`/`/marketer` desde entonces,
-  trigesimosegundo día seguido sin cambios sustanciales en el ledger. Repasé las 25 tesis vigentes
-  contra ese mismo tope: ninguna quedó desalineada con la evidencia y no forcé ningún matiz de
-  confianza solo por completar el paso — la revisión profunda de `cronista` sigue sin correr desde el
-  2026-08-12 (no la disparo aquí, es rutina de `cronista`, no de este proceso diario; ya lleva
-  treinta y tres días sin correr). **Poda de bitácora:** el bloque "2026-08-15" salió por completo de
-  la ventana de ~30 días (cutoff ≈2026-08-15) — lo fusioné con el bloque "2026-08-01 a 2026-08-14" en
-  un resumen ampliado "2026-08-01 a 2026-08-15"; no se pierde ningún dato porque el detalle de cada
-  tesis e intuición de ese día ya vive en sus propias secciones con fecha. **La rutina diaria de
-  intuición sí pudo correr hoy:** recalculé por script el universo 🟢A del ledger con el filtro
-  estricto (marcador de rigurosidad que *empieza* con 🟢A, no solo lo menciona): **134 filas**, cifra
-  estable, contra `fuentes_leidas_lobo.md` (111 ya leídas) — 23 pendientes — y elegí 3 al azar sin
-  reemplazo (Python `random.sample`, sin semilla fija): F-357 (Mehta et al. 2025, RCT de framing
-  opt-out vs. opt-in en monitoreo remoto de presión arterial, ya citada solo por su veredicto de "no
-  superó"), F-162 (revisión bibliométrica de seguro vehicular basado en telemática, ya citada solo
-  por su conclusión agregada sobre riesgo moral/selección adversa) y F-115 (análisis académico de la
-  adquisición de Oak Street Health por CVS, ya citada solo por su conclusión de "viabilidad de
-  mercado"). Las URLs directas de las tres (jamanetwork.com, sciencedirect.com, cambridge.org) dieron
-  `EGRESS_BLOCKED` por el proxy del entorno, igual que el mirror de PMC de la primera
-  (pmc.ncbi.nlm.nih.gov); `WebSearch` sí funcionó y permitió reconstruir detalle de método/cifras
-  exactas en las tres vía cobertura secundaria convergente (PubMed/PMC para F-357, ResearchGate/
-  PubMed/OUCI para F-162, ResearchGate y prensa del cierre del deal para F-115), no solo el resumen
-  de una línea ya citado. Sumé las entradas 112, 113 y 114 de Intuición acumulada: (112) el brazo
-  "ganador" del RCT de framing (opt-out, 37,5% vs. 33,9% de opt-in, diferencia no significativa)
-  incluía además la entrega de un tensiómetro antes de inscribirse — un "empate" entre framing puro y
-  framing+regalo es en realidad más contundente en contra de que el framing por sí solo haga algo;
-  (113) una revisión bibliométrica mapea qué ha estudiado un campo, no mide un efecto propio — citar
-  F-162 como si fuera el hallazgo de que la telemática reduce el riesgo moral salta un nivel de
-  inferencia que solo los RCT primarios que cataloga (F-23, F-442) pueden sostener; (114) un análisis
-  académico que llama "reconfirmación de viabilidad de mercado" a una adquisición está leyendo el
-  precio que pagó el comprador (US$10.600M por Oak Street Health, con ~45% del capital en manos de PE
-  al momento de la venta), no el desempeño operativo del modelo — mismo error de lectura que el
-  proyecto ya corrigió para los exits de insurtech (F-452, F-426/F-427), ahora confirmado en un tercer
-  dominio (salud value-based). Ninguna tesis de negocio cambió de confianza numérica por esta
-  corrida — es el mecanismo paralelo de intuición, aunque la 112 sí endurece la lectura de cualquier
-  propuesta futura de opt-out para RIMAC. Actualicé `research/lobo/fuentes_leidas_lobo.md` con las
-  tres fuentes leídas hoy. Bitácora con 30 días de historial (2026-08-16 a hoy) tras la poda de hoy —
-  dentro de la ventana de ~30 días.
-- **2026-09-15** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` + `git
-  pull`, fast-forward `2937e16→b8c3a63` que trajo consigo el propio commit del 2026-09-14 de esta
-  opinión) y verifiqué `research/fuentes/codice.md` por conteo directo con script: **468 filas, F-1 a
-  F-468 sin huecos ni duplicados** — mismo tope exacto que las últimas 15 corridas, **cero fuentes
-  nuevas** registradas por `cronista`/`/trinidad`/`/seeker`/`/gossip`/`/marketer` desde entonces,
-  trigesimotercer día seguido sin cambios sustanciales en el ledger. Repasé las 25 tesis vigentes
-  contra ese mismo tope: ninguna quedó desalineada con la evidencia y no forcé ningún matiz de
-  confianza solo por completar el paso — la revisión profunda de `cronista` sigue sin correr desde el
-  2026-08-12 (no la disparo aquí, es rutina de `cronista`, no de este proceso diario; ya lleva
-  treinta y cuatro días sin correr). **Poda de bitácora:** el bloque "2026-08-16" salió por completo
-  de la ventana de ~30 días (cutoff ≈2026-08-16) — lo fusioné con el bloque "2026-08-01 a 2026-08-15"
-  en un resumen ampliado "2026-08-01 a 2026-08-16"; no se pierde ningún dato porque el detalle de
-  cada tesis e intuición de ese día ya vive en sus propias secciones con fecha. **La rutina diaria de
-  intuición sí pudo correr hoy:** recalculé por script el universo 🟢A del ledger con el filtro
-  estricto (marcador de rigurosidad que *empieza* con 🟢A, no solo lo menciona): **134 filas**, cifra
-  estable, contra `fuentes_leidas_lobo.md` (114 ya leídas) — 20 pendientes — y elegí 3 al azar sin
-  reemplazo (Python `random.sample`, sin semilla fija): F-83 (Arrow 1963, teoría fundacional de
-  incertidumbre en salud, ya citada solo como "teoría canónica detrás del seguro de salud"), F-20
-  (Milkman et al. 2021, megastudy de Nature, ya citada en detalle bajo tesis 7 pero solo por su
-  receta de diseño ganadora) y F-3 (Pitthan & De Witte 2021, survey de sesgos en demanda de seguros,
-  ya citada en detalle por la revisión profunda de `cronista` del 2026-07-21 pero solo por
-  miopía/narrow framing). Las URLs directas de las tres (pmc.ncbi.nlm.nih.gov, nature.com,
-  sciencedirect.com) dieron `EGRESS_BLOCKED` por el proxy del entorno, igual que sus mirrors
-  institucionales directos (cato.org, cris.maastrichtuniversity.nl); `WebSearch` sí funcionó y
-  permitió reconstruir detalle de mecanismo/metodología nuevo en las tres vía cobertura secundaria
-  convergente (PubMed, JSTOR/Columbia Scholarship Online y comentario económico secundario sobre el
-  uso político de Arrow para F-83; PubMed y la guía metodológica de los propios autores del
-  megastudy para F-20; RePEc/IDEAS y cobertura del survey completo para F-3), no solo el resumen ya
-  citado. Sumé las entradas 115, 116 y 117 de Intuición acumulada: (115) la lectura secundaria
-  coincide en que Arrow no concluye que la falla de mercado en salud justifique automáticamente
-  intervención estatal — separar el diagnóstico de un paper fundacional de la receta que otros
-  citantes le atribuyeron después; (116) un megastudy rankea diseños con fuerza dentro de su propia
-  población/outcome, pero la propia literatura metodológica de megastudies reconoce poca
-  construcción de teoría y poco entendimiento de heterogeneidad — extrapolar el diseño ganador de
-  F-20 (gimnasio) a seguros hereda cero validez interna, refuerza sin cambiar confianza el "prior
-  accionable" ya declarado en tesis 7; (117) el propio resultado de F-3 describe dos vías causales
-  distintas de infraseguro — estimación equivocada del riesgo (arreglable con información) y
-  ponderación de probabilidad distorsionada (de preferencia, no arreglable con el mismo remedio) —
-  y la receta de alfabetización financiera que el paper recomienda solo ataca la primera; añade
-  precisión mecanicista a tesis 1 sin cambiar su confianza (sigue Alta). Ninguna tesis de negocio
-  cambió de confianza numérica por esta corrida — es el mecanismo paralelo de intuición, aunque la
-  117 sí sostiene con mayor precisión el escepticismo ya vigente de tesis 1 hacia soluciones de solo
-  divulgación/alfabetización. Actualicé `research/lobo/fuentes_leidas_lobo.md` con las tres fuentes
-  leídas hoy. Bitácora con 30 días de historial (2026-08-17 a hoy) tras la poda de hoy — dentro de
-  la ventana de ~30 días.
-- **2026-09-16** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` + `git
-  pull`; sin fast-forward, la rama ya estaba en `5aeb9c3`, el commit de la corrida de ayer,
-  2026-09-15) y verifiqué `research/fuentes/codice.md` por conteo directo con script: **468 filas,
-  F-1 a F-468 sin huecos ni duplicados** — mismo tope exacto que las últimas 16 corridas, **cero
-  fuentes nuevas** registradas por `cronista`/`/trinidad`/`/seeker`/`/gossip`/`/marketer` desde
-  entonces, trigesimocuarto día seguido sin cambios sustanciales en el ledger. Repasé las 25 tesis
-  vigentes contra ese mismo tope: ninguna quedó desalineada con la evidencia y no forcé ningún matiz
-  de confianza solo por completar el paso — la revisión profunda de `cronista` sigue sin correr desde
-  el 2026-08-12 (no la disparo aquí, es rutina de `cronista`, no de este proceso diario; ya lleva
-  treinta y cinco días sin correr). **Poda de bitácora:** el bloque "2026-08-17" salió por completo
-  de la ventana de ~30 días (cutoff ≈2026-08-17) — lo fusioné con el bloque "2026-08-01 a 2026-08-16"
-  en un resumen ampliado "2026-08-01 a 2026-08-17"; no se pierde ningún dato porque el detalle de
-  cada tesis e intuición de ese día ya vive en sus propias secciones con fecha. **La rutina diaria de
-  intuición sí pudo correr hoy:** recalculé por script el universo 🟢A del ledger con el filtro
-  estricto (marcador de rigurosidad que *empieza* con 🟢A, no solo lo menciona): **134 filas**, cifra
-  estable, contra `fuentes_leidas_lobo.md` (117 ya leídas) — 17 pendientes — y elegí 3 al azar sin
-  reemplazo (Python `random.sample`, sin semilla fija): F-60 (Goddard, Roudsari & Wyatt 2012, *JAMIA*,
-  revisión sistemática de sesgo de automatización, ya citada solo por su tasa agregada), F-64
-  (Damschroder et al., CFIR simplificado, ya citada solo por su función genérica de 5 dominios) y
-  F-120 (Chernev, Böckenholt & Goodman 2015, *Journal of Consumer Psychology*, meta-análisis de
-  choice overload). **Hallazgo de auditoría antes de leer F-120:** al ir a leerla a fondo detecté que
-  **ya se había leído** — es la misma "réplica activa" que la Intuición 31 (2026-08-17) describe por
-  nombre de autor sin dar su F-n, y su hallazgo (4 moderadores: complejidad, dificultad de tarea,
-  incertidumbre de preferencia, meta de decisión) ya está documentado ahí. Corregí el gap de tracking
-  en `fuentes_leidas_lobo.md` (fila retroactiva para F-120, fecha real 2026-08-17, con nota) en vez de
-  duplicar la lectura, y sorteé un reemplazo de la lista pendiente sin F-120: F-110 (revisión
-  sistemática de gatekeeping de médico general, ya citada solo por su veredicto agregado de
-  "evidencia mixta"). Las URLs directas de las tres finales (academic.oup.com, ncbi.nlm.nih.gov,
-  pmc.ncbi.nlm.nih.gov) dieron `EGRESS_BLOCKED` por el proxy del entorno; `WebSearch` sí funcionó y
-  permitió reconstruir detalle de mecanismo/hallazgo nuevo en las tres vía cobertura secundaria
-  convergente (Semantic Scholar/ResearchGate para F-60, Semantic Scholar/ResearchGate/ScienceOpen
-  para F-64, PubMed/BJGP para F-110), no solo el resumen de una línea ya citado. Sumé las entradas
-  118, 119 y 120 de Intuición acumulada: (118) los mitigadores documentados del sesgo de
-  automatización (F-60) son decisiones de diseño concretas — presentar el output de la IA como
-  información y no como recomendación, y hacer responsable al usuario de la exactitud de su decisión
-  final, no de su desempeño general — no "capacitar mejor", directamente accionable para el diseño
-  del piloto farmacia+triage; (119) el propio paper metodológico de CFIR simplificado (F-64) enseña
-  con su propio ejemplo a reorganizar los dominios del framework alrededor de dónde concentra la
-  señal real (ascender "necesidades del paciente" a dominio propio, partir "contexto interno" en
-  capas jerárquicas) en vez de aplicar la taxonomía de fábrica; (120) la revisión de gatekeeping
-  (F-110) encontró peor supervivencia de cáncer bajo gatekeeping **sin** asociación general con
-  demora en la derivación — la vía causal de daño real probablemente es la exactitud diagnóstica en
-  la puerta de entrada, no la velocidad, lo que exige medir esa exactitud directamente en el piloto,
-  no solo el tiempo hasta derivación. Ninguna tesis de negocio cambió de confianza numérica por esta
-  corrida — es el mecanismo paralelo de intuición, aunque las tres entradas de hoy sí matizan tesis 9
-  y 10 (piloto farmacia+triage) sin tocar su nivel de confianza. Actualicé
-  `research/lobo/fuentes_leidas_lobo.md` con las tres fuentes leídas hoy y con la fila retroactiva de
-  F-120. Bitácora con 29 días de historial (2026-08-18 a hoy) tras la poda de hoy — dentro de la
-  ventana de ~30 días.
-- **2026-09-17** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` + `git
-  pull`, fast-forward `5aeb9c3→350961c` que trajo consigo el propio commit del 2026-09-16 de esta
-  opinión) y verifiqué `research/fuentes/codice.md` por conteo directo con script: **468 filas, F-1 a
-  F-468 sin huecos ni duplicados** — mismo tope exacto que las últimas 17 corridas, **cero fuentes
-  nuevas** registradas por `cronista`/`/trinidad`/`/seeker`/`/gossip`/`/marketer` desde entonces,
-  trigesimosexto día seguido sin cambios sustanciales en el ledger. Repasé las 25 tesis vigentes
-  contra ese mismo tope: ninguna quedó desalineada con la evidencia y no forcé ningún matiz de
-  confianza solo por completar el paso — la revisión profunda de `cronista` sigue sin correr desde el
-  2026-08-12 (no la disparo aquí, es rutina de `cronista`, no de este proceso diario; ya lleva
-  treinta y seis días sin correr). **Poda de bitácora:** el bloque "2026-08-18" salió por completo
-  de la ventana de ~30 días (cutoff ≈2026-08-18) — lo fusioné con el bloque "2026-08-01 a 2026-08-17"
-  en un resumen ampliado "2026-08-01 a 2026-08-18"; no se pierde ningún dato porque el detalle de
-  cada tesis e intuición de ese día ya vive en sus propias secciones con fecha. **La rutina diaria de
-  intuición sí pudo correr hoy:** recalculé por script el universo 🟢A del ledger con el filtro
-  estricto (marcador de rigurosidad que *empieza* con 🟢A, no solo lo menciona): **134 filas**, cifra
-  estable — 3 filas mixtas (F-149, F-457, F-466) siguen correctamente excluidas por no empezar con
-  🟢A — contra `fuentes_leidas_lobo.md` (121 ya leídas) — 13 pendientes — y elegí 3 al azar sin
-  reemplazo: F-44 (Milford 2024, *Bioethics*, ya citado en tesis 10 solo por su matiz de triage
-  clínico), F-58 (Hemming & Taljaard 2020, *IJE*, ya citado en tesis 10 solo por el riesgo de sesgo
-  del stepped-wedge) y, tras descartar mi primer sorteo (F-149, correctamente excluido del universo
-  por tener rigor mixto 🔴/🟢 con primario no-A, no un error de esta corrida sino confirmación de que
-  el filtro estricto ya vigente desde el 2026-08-20 sigue funcionando), su reemplazo F-245 (Buçinca,
-  Malaya & Gajos 2021, *PACM HCI*/CSCW, citado solo por su hallazgo de reducción de sobreconfianza,
-  sin el trade-off de satisfacción). Las URLs directas de las cuatro (ncbi.nlm.nih.gov,
-  pmc.ncbi.nlm.nih.gov, academic.oup.com, dl.acm.org, arxiv.org) dieron `EGRESS_BLOCKED` por el
-  proxy del entorno; `WebSearch` sí funcionó y permitió reconstruir detalle nuevo en las tres vía
-  cobertura secundaria convergente (Wiley/PubMed para F-44, Research Outreach/NIH ODP para F-58,
-  la página del propio grupo Gajos/Buçinca en Harvard y ResearchGate para F-245), no solo el resumen
-  ya citado en tesis 10 (F-44, F-58) o en el ledger (F-245). Sumé las entradas 121, 122 y 123 de
-  Intuición acumulada: (121) igualar la métrica principal de un canal automatizado no iguala
-  automáticamente el valor total que aportaba el canal humano que reemplaza — generaliza fuera del
-  triage clínico el mecanismo que F-44 ya sostiene en tesis 10; (122) un diseño de prueba elegido
-  primero por su ventaja ética no exime de justificar por qué el diseño más riguroso no era viable —
-  precisa con la recomendación normativa de los propios autores (preferir el CRT paralelo si es
-  factible) lo que tesis 10 ya cita de F-58 solo como hallazgo de riesgo de sesgo; (123) la fricción
-  que reduce la sobre-confianza en una IA cuesta satisfacción declarada y ese costo no se reparte
-  parejo por segmento (Need for Cognition) — añade el costado de costo/heterogeneidad que las
-  intuiciones 18 (F-243) y 42 (F-246) del mismo clúster de investigación no habían registrado.
-  Ninguna tesis de negocio cambió de confianza numérica por esta corrida — es el mecanismo paralelo
-  de intuición, aunque las tres entradas de hoy sí matizan tesis 9 y 10 (piloto farmacia+triage) sin
-  tocar su nivel de confianza. Actualicé `research/lobo/fuentes_leidas_lobo.md` con las tres fuentes
-  leídas hoy. Bitácora con 30 días de historial (2026-08-19 a hoy) tras la poda de hoy — cumple la
-  ventana de ~30 días.
-- **2026-09-18** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` +
-  `git pull`, fast-forward `5aeb9c3→3fa24e4`, el commit de la corrida de ayer, working tree limpio)
-  y verifiqué `research/fuentes/codice.md` por conteo directo con script: **468 filas, F-1 a F-468
-  sin huecos ni duplicados** — mismo tope exacto que las últimas 18 corridas, **cero fuentes
-  nuevas** registradas por `cronista`/`/trinidad`/`/seeker`/`/gossip`/`/marketer` desde entonces,
-  trigesimoséptimo día seguido sin cambios sustanciales en el ledger. Repasé las 25 tesis vigentes
-  contra ese mismo tope: ninguna quedó desalineada con la evidencia y no forcé ningún matiz de
-  confianza solo por completar el paso — la revisión profunda de `cronista` sigue sin correr desde
-  el 2026-08-12 (no la disparo aquí, es rutina de `cronista`, no de este proceso diario; ya lleva
-  treinta y siete días sin correr). **Poda de bitácora:** el bloque "2026-08-19" salió por completo
-  de la ventana de ~30 días (cutoff ≈2026-08-19) — lo fusioné con el bloque "2026-08-01 a 2026-08-18"
-  en un resumen ampliado "2026-08-01 a 2026-08-19"; no se pierde ningún dato porque el detalle de
-  cada tesis e intuición de ese día ya vive en sus propias secciones con fecha. **La rutina diaria
-  de intuición sí pudo correr hoy:** recalculé por script el universo 🟢A del ledger con el filtro
-  estricto (marcador de rigurosidad que *empieza* con 🟢A, no solo lo menciona): **134 filas**,
-  misma cifra que las últimas corridas — 3 filas mixtas (F-149, F-457, F-466) siguen correctamente
-  excluidas por no empezar con 🟢A — contra `fuentes_leidas_lobo.md` (124 ya leídas tras la corrida
-  de ayer) — 10 pendientes — y elegí 3 al azar sin reemplazo: F-433 (Henard & Szymanski 2001,
-  *Journal of Marketing Research*, citado en el ledger solo por sus cinco predictores top de éxito
-  de producto nuevo), F-42 (Omaolo/Finlandia, ya citado en tesis 10 y en la revisión profunda de
-  `cronista` del 2026-07-29 solo por seguridad/coincidencia exacta) y F-159 (MT-Bench/Chatbot
-  Arena, ya citado en `_nodes/evaluacion-calidad-agentes-conversacionales-ia.md` solo por la
-  metodología general, sin las magnitudes de sesgo por modelo). Las URLs directas de las tres
-  (www.ncbi.nlm.nih.gov, arxiv.org, journals.sagepub.com) dieron `EGRESS_BLOCKED` por el proxy del
-  entorno; `WebSearch` sí funcionó y permitió reconstruir detalle nuevo en las tres vía cobertura
-  secundaria convergente (JMIR Human Factors/University of Helsinki para F-42, el PDF indexado de
-  arXiv + cobertura secundaria para F-159, Semantic Scholar + el meta-análisis actualizador para
-  F-433), no solo el resumen de una línea ya citado. Sumé las entradas 124, 125 y 126 de Intuición
-  acumulada: (124) un solo estudio de triage puede reportar cuatro métricas de desempeño que no se
-  mueven juntas (exact-match, tolerante a un nivel, sensibilidad/especificidad, % seguro) — F-42
-  ya se citaba con dos de las cuatro; (125) la robustez de un LLM-as-judge ante manipulación
-  adversarial depende del modelo juez elegido, con más de 10x de diferencia documentada entre
-  GPT-4 (8.7% de fallo) y Claude-v1/GPT-3.5 (>90%) en el mismo ataque de verbosidad — afila las
-  intuiciones 20 y 90 del mismo dominio; (126) los predictores canónicos de éxito de producto nuevo
-  de un meta-análisis de 2001 pueden tener menos poder hoy — un meta-análisis posterior encontró
-  erosión sistemática de esos mismos factores, generalizando fuera de diseño/innovación el patrón
-  que ya sostenía la intuición 95. Ninguna tesis de negocio cambió de confianza numérica por esta
-  corrida — es el mecanismo paralelo de intuición, aunque la entrada 124 sí profundiza tesis 10 sin
-  tocar su nivel de confianza. Actualicé `research/lobo/fuentes_leidas_lobo.md` con las tres fuentes
-  leídas hoy. Bitácora con 30 días de historial (2026-08-20 a hoy) tras la poda de hoy — cumple la
-  ventana de ~30 días.
-- **2026-09-19** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` + `git
-  pull`, fast-forward hasta el commit de la corrida de ayer, working tree limpio) y verifiqué
-  `research/fuentes/codice.md` por conteo directo con script: **468 filas, F-1 a F-468 sin huecos ni
-  duplicados** — mismo tope exacto que las últimas 19 corridas, **cero fuentes nuevas** registradas
-  por `cronista`/`/trinidad`/`/seeker`/`/gossip`/`/marketer` desde entonces, trigesimoctavo día
-  seguido sin cambios sustanciales en el ledger. Repasé las 25 tesis vigentes contra ese mismo tope:
-  ninguna quedó desalineada con la evidencia y no forcé ningún matiz de confianza solo por completar
-  el paso — la revisión profunda de `cronista` sigue sin correr desde el 2026-08-12 (no la disparo
-  aquí, es rutina de `cronista`, no de este proceso diario; ya lleva treinta y ocho días sin correr).
-  **Poda de bitácora:** el bloque "2026-08-20" salió por completo de la ventana de ~30 días (cutoff
-  ≈2026-08-20) — lo fusioné con el bloque "2026-08-01 a 2026-08-19" en un resumen ampliado
-  "2026-08-01 a 2026-08-20"; no se pierde ningún dato porque el detalle de cada tesis e intuición de
-  ese día ya vive en sus propias secciones con fecha. **La rutina diaria de intuición sí pudo correr
-  hoy:** recalculé por script el universo 🟢A del ledger con el filtro estricto (marcador de
-  rigurosidad que *empieza* con 🟢A, no solo lo menciona): **134 filas**, misma cifra que las últimas
-  corridas — contra `fuentes_leidas_lobo.md` (127 ya leídas tras la corrida de ayer) — **7
-  pendientes** (F-18, F-54, F-61, F-94, F-123, F-247, F-251) — y elegí 3 al azar sin reemplazo
-  (`random.sample`, sin semilla fija): F-123, F-61 y F-247. Las tres bloqueadas por el proxy en su
-  URL directa (openaccess.city.ac.uk, sciencedirect.com, dl.acm.org); `WebSearch` sí funcionó y
-  permitió reconstruir detalle nuevo en las tres vía cobertura secundaria convergente (City Research
-  Online/PubMed para F-61, PMC/ResearchGate/PubMed para F-123, el repositorio del propio grupo de
-  investigación en cs.ubc.ca para F-247), no solo el resumen de una línea ya citado. Sumé las
-  entradas 127, 128 y 129 de Intuición acumulada: (127) el estudio empírico de F-61 (26 médicos
-  generales, 20 escenarios) da los números que faltaban detrás de un rate agregado de sesgo de
-  automatización: exactitud pre-consejo 50,38% → post-consejo 58,27% (neto +8pp), pero el consejo
-  incorrecto volteó una decisión correcta a incorrecta en 5,2% de los casos — un daño real enmascarado
-  por el neto positivo — y el único mediador de quién cambia de decisión fue la experiencia clínica,
-  no la confianza general en el sistema; da ancla cuantitativa a la intuición 118 (F-60, mismos
-  autores) y un criterio operacional para el piloto farmacia+triage (tesis 9/10): reportar la tasa de
-  volteo, no solo el delta neto, y focalizar capacitación por experiencia del operador, no por
-  "generar confianza"; (128) hallazgo de eco de cita: el resumen de F-123 en el ledger describe la
-  literatura general de icon arrays (formato de frecuencia supera al porcentaje), pero el paper
-  específico (Recchia, Lawrence & Freeman 2022) testeó algo distinto y más angosto — cómo mostrar
-  *imprecisión*/rangos de incertidumbre dentro de un icon array — y su hallazgo real es que **no hubo
-  efecto del formato de visualización de rango** entre sus cuatro brazos; misma familia que las
-  intuiciones 79 y 104, matiza cualquier pieza de `material-visual-venta-consultiva` o `lapuerta` que
-  quiera apoyarse en esta fuente específica para justificar formato de frecuencia; (129) el
-  seguimiento de F-247 (Findlater & McGrenere, *IJHCS* 2010 y CHI 2008) agrega que la alta precisión
-  adaptativa no solo baja la conciencia de funciones — también perjudica el desempeño en tareas
-  nuevas, y su beneficio de eficiencia es mayor justo cuando la pantalla es más chica (mobile) — el
-  mismo contexto donde ese costo pega más fuerte; profundiza tesis 21/24 con una advertencia concreta
-  para cualquier personalización mobile-first en el proyecto. Ninguna tesis de negocio cambió de
-  confianza numérica por esta corrida — es el mecanismo paralelo de intuición, aunque las tres
-  entradas de hoy sí matizan tesis 9/10 y 21/24 y el material de venta consultiva. Actualicé
-  `research/lobo/fuentes_leidas_lobo.md` con las tres fuentes leídas hoy. Bitácora con 30 días de
-  historial (2026-08-21 a hoy) tras la poda de hoy — cumple la ventana de ~30 días.
-- **2026-09-20** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` + `git
-  pull`, fast-forward hasta el commit de la corrida de ayer, working tree limpio) y verifiqué
-  `research/fuentes/codice.md` por conteo directo con script: **468 filas, F-1 a F-468 sin huecos ni
-  duplicados** — mismo tope exacto que las últimas 20 corridas, **cero fuentes nuevas** registradas
-  por `cronista`/`/trinidad`/`/seeker`/`/gossip`/`/marketer` desde entonces, trigesimonoveno día
-  seguido sin cambios sustanciales en el ledger. Repasé las 25 tesis vigentes contra ese mismo tope:
-  ninguna quedó desalineada con la evidencia y no forcé ningún matiz de confianza solo por completar
-  el paso — la revisión profunda de `cronista` sigue sin correr desde el 2026-08-12 (no la disparo
-  aquí, es rutina de `cronista`, no de este proceso diario; ya lleva treinta y nueve días sin correr).
-  **Poda de bitácora:** el bloque "2026-08-21" salió por completo de la ventana de ~30 días (cutoff
-  ≈2026-08-21) — lo fusioné con el bloque "2026-08-01 a 2026-08-20" en un resumen ampliado
-  "2026-08-01 a 2026-08-21"; no se pierde ningún dato porque el detalle de cada tesis e intuición de
-  ese día ya vive en sus propias secciones con fecha. **La rutina diaria de intuición sí pudo correr
-  hoy:** recalculé por script el universo 🟢A del ledger con el filtro estricto (marcador de
-  rigurosidad que *empieza* con 🟢A, no solo lo menciona): **134 filas**, misma cifra que las últimas
-  corridas — 3 filas mixtas (F-149, F-457, F-466) siguen correctamente excluidas por no empezar con
-  🟢A — contra `fuentes_leidas_lobo.md` (130 ya leídas tras la corrida de ayer) — **4 pendientes**
-  (F-18, F-54, F-94, F-251) — y elegí 3 al azar sin reemplazo (`random.shuffle`, sin semilla fija):
-  F-94, F-18 y F-54 (queda F-251 pendiente para la próxima corrida). Las tres bloqueadas por el proxy
-  en su URL directa (pmc.ncbi.nlm.nih.gov, onlinelibrary.wiley.com, ncbi.nlm.nih.gov); `WebSearch` sí
-  funcionó y permitió reconstruir detalle nuevo en las tres vía cobertura secundaria convergente
-  (Semantic Scholar/Taylor & Francis/University of Edinburgh para F-94, ResearchGate/
-  Replicability-Index/página propia del autor para F-18, Cambridge Core/Frontiers/PMC para F-54), no
-  solo el resumen de una línea ya citado. Sumé las entradas 130, 131 y 132 de Intuición acumulada:
-  (130) el resumen del ledger para F-94 describía el paper como evidencia de que el mercado ya
-  responde a la presión del pool con más personalización — la lectura a fondo de McFall (2019)
-  concluye lo contrario: la personalización es poco probable porque choca con la infraestructura
-  regulatoria de community rating de la ACA, no con una barrera tecnológica; corrección de dirección
-  del hallazgo, no solo de detalle, con una traducción directa al techo regulatorio de la SBS que
-  `lapuerta` todavía no modela explícitamente; (131) el I²=99,89% de F-18 (Hu et al. 2025), ausente de
-  la revisión profunda de `cronista` del 2026-07-22 que ya usa esta fuente en tesis 6, es el número
-  que faltaba para explicar por qué "el efecto promedio del nudge" es casi sin contenido cuando el
-  agregado mezcla fenómenos tan distintos; (132) el ejemplo concreto detrás del framework DIeSEL de
-  F-54 (el proyecto STS4HIV) muestra que "testear efectividad e implementación en paralelo" en la
-  práctica significa una asignación aleatoria doble e independiente para la intervención clínica y
-  para la estrategia de implementación, no solo medir ambas cosas sobre un único brazo — estándar
-  operacional concreto para el piloto farmacia+triage. Ninguna tesis de negocio cambió de confianza
-  numérica por esta corrida — es el mecanismo paralelo de intuición, aunque las tres entradas de hoy
-  sí matizan tesis 6, 7, 9, 10 y 13. Actualicé `research/lobo/fuentes_leidas_lobo.md` con las tres
-  fuentes leídas hoy. Bitácora con 30 días de historial (2026-08-22 a hoy) tras la poda de hoy —
-  cumple la ventana de ~30 días.
-- **2026-09-21** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` + `git
-  pull`, fast-forward hasta el commit de la corrida de ayer, working tree limpio) y verifiqué
-  `research/fuentes/codice.md` por conteo directo con script: **468 filas, F-1 a F-468 sin huecos ni
-  duplicados** — mismo tope exacto que las últimas 21 corridas, **cero fuentes nuevas** registradas
-  por `cronista`/`/trinidad`/`/seeker`/`/gossip`/`/marketer` desde entonces, cuadragésimo día seguido
-  sin cambios sustanciales en el ledger. Repasé las 25 tesis vigentes contra ese mismo tope: ninguna
-  quedó desalineada con la evidencia y no forcé ningún matiz de confianza solo por completar el paso
-  — la revisión profunda de `cronista` sigue sin correr desde el 2026-08-12 (no la disparo aquí, es
-  rutina de `cronista`, no de este proceso diario; ya lleva cuarenta días sin correr). **Poda de
-  bitácora:** el bloque "2026-08-22" salió por completo de la ventana de ~30 días (cutoff
-  ≈2026-08-22) — lo fusioné con el bloque "2026-08-01 a 2026-08-21" en un resumen ampliado
-  "2026-08-01 a 2026-08-22"; no se pierde ningún dato porque el detalle de cada tesis e intuición de
-  ese día ya vive en sus propias secciones con fecha. **La rutina diaria de intuición sí pudo correr
-  hoy, con un giro respecto a corridas anteriores:** recalculé por script el universo 🟢A del ledger
-  con el filtro estricto (marcador de rigurosidad que *empieza* con 🟢A): **134 filas**, misma cifra
-  que las últimas corridas — contra `fuentes_leidas_lobo.md` (133 ya leídas tras la corrida de ayer)
-  — **solo 1 pendiente** (F-251). Siguiendo la regla del proceso ("al agotar todos los niveles,
-  reiniciar el ciclo" — aquí, al agotar el nivel actual dentro de la misma corrida, avanzar al
-  siguiente en vez de esperar al día siguiente): tomé F-251 (el último 🟢A pendiente, con lo que ese
-  nivel queda agotado) y, para completar las 3 fuentes del día, calculé el universo 🔵B (76 filas) —
-  ninguna con lectura previa del Lobo — y elegí 2 al azar sin reemplazo (`random.sample`, sin semilla
-  fija): F-104 y F-32. Las tres bloqueadas por el proxy en su URL directa (cambridge.org,
-  discovery.co.za, swissre.com); `WebSearch` sí funcionó y permitió reconstruir detalle nuevo en las
-  tres vía cobertura convergente (Oxford ORA/ResearchGate/ETH Library/SSRN para F-251,
-  discovery.co.za investor relations/Investing.com/Quartr para F-104, swissre.com/Asia Insurance
-  Review/Reinsurance News/xprimm.com/atlas-mag.net para F-32), no solo el resumen de una línea ya
-  citado. Sumé las entradas 133, 134 y 135 de Intuición acumulada: (133) F-251 trae fecha de
-  publicación corregida (2025, no 2021 como registra el ledger) y el hallazgo accionable que faltaba
-  — la fricción de confirmación de pago después del dark pattern reduce su efectividad, más útil que
-  el hallazgo negativo de "no hay grupo más vulnerable" que ya citaba el resumen; (134) F-32 empalma
-  dos comunicados oficiales distintos de Swiss Re (resultados FY2025 y resultados Q1 2026) bajo una
-  sola URL — ambas cifras son ciertas por separado (ROE FY2025 real 19.6%, ROE Q1 2026 real 23.6%)
-  pero la fila del ledger las presenta como si vinieran de la misma fuente citada, corrección de
-  higiene de cita pendiente sin tocar tesis 11; (135) F-104 distingue una categoría de evidencia que
-  el riesgo ya declarado sobre Vitality (F-25) no separaba — resultado financiero auditado bajo
-  obligación de disclosure vs. dato de bienestar autopublicado en marketing — y agrega una señal de
-  vigilancia nueva (lanzamiento de "Vitality AI" en H1 2026) para el riesgo reputacional de IA en
-  seguros que ya vigila el proyecto. Ninguna tesis de negocio cambió de confianza numérica por esta
-  corrida — es el mecanismo paralelo de intuición, aunque las tres entradas de hoy sí refuerzan tesis
-  11 y afinan el riesgo sobre Vitality. Actualicé `research/lobo/fuentes_leidas_lobo.md` con las tres
-  fuentes leídas hoy. Bitácora con 30 días de historial (2026-08-23 a hoy) tras la poda de hoy —
-  cumple la ventana de ~30 días.
-- **2026-09-22** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` + `git
-  pull`, fast-forward hasta el commit de la corrida de ayer, working tree limpio) y verifiqué
-  `research/fuentes/codice.md` por conteo directo: **468 filas, F-1 a F-468 sin huecos ni
-  duplicados** — mismo tope exacto que las últimas 22 corridas, **cero fuentes nuevas** registradas
-  por `cronista`/`/trinidad`/`/seeker`/`/gossip`/`/marketer` desde entonces, cuadragésimo primer día
-  seguido sin cambios sustanciales en el ledger. Repasé las 25 tesis vigentes contra ese mismo tope:
-  ninguna quedó desalineada con la evidencia y no forcé ningún matiz de confianza solo por completar
-  el paso — la revisión profunda de `cronista` sigue sin correr desde el 2026-08-12 (no la disparo
-  aquí, es rutina de `cronista`, no de este proceso diario; ya lleva cuarenta y un días sin correr).
-  **Poda de bitácora:** el bloque "2026-08-23" salió por completo de la ventana de ~30 días (cutoff
-  ≈2026-08-23) — lo fusioné con el bloque "2026-08-01 a 2026-08-22" en un resumen ampliado
-  "2026-08-01 a 2026-08-23"; no se pierde ningún dato porque el detalle de cada tesis e intuición de
-  ese día ya vive en sus propias secciones con fecha. **La rutina diaria de intuición sí pudo correr
-  hoy, agotado ya el nivel 🟢A desde el 2026-09-21:** recalculé por script el universo 🔵B del ledger
-  con el mismo filtro estricto (fila cuya rigurosidad *empieza* con 🔵B, sin contar filas mixtas como
-  F-333): **76 filas** — contra `fuentes_leidas_lobo.md` (2 ya leídas de este nivel tras la corrida de
-  ayer: F-104, F-32) — **74 pendientes** — y elegí 3 al azar sin reemplazo (Python `random.sample`,
-  sin semilla fija): F-359, F-37 y F-194. Las tres bloqueadas por el proxy en su URL directa
-  (mckinsey.com, inei.gob.pe, kff.org); `WebSearch` sí funcionó y permitió reconstruir detalle nuevo
-  en las tres vía cobertura convergente (dos búsquedas dirigidas sobre metodología/cifras del deck
-  McKinsey para F-359, cobertura secundaria sobre la Encuesta Nacional de Satisfacción de Usuarios del
-  Aseguramiento Universal 2014 del INEI para F-37, series de MLR/márgenes 2023-2025 de KFF y prensa
-  especializada para F-194), no solo el resumen de una línea ya citado. Sumé las entradas 136, 137 y
-  138 de Intuición acumulada: (136) el resumen de F-359 sobre "no sacrificar lo humano" resulta amarrado
-  a métricas financieras duras (TSR +20pp vida/+65pp P&C, +4pp revenue, +4pp EBIT) y a un desglose fino
-  que el ledger no capturaba — la ventaja de confianza humana (49% vs. chatbot) se concentra en el
-  reclamo, no en la venta — refuerzo cuantitativo nuevo para tesis 16; (137) una fila "s.f." en el
-  ledger puede ocultar un levantamiento de campo de más de una década (F-37 es la Encuesta Nacional de
-  Satisfacción de Usuarios 2014 del INEI, no un dato reciente) — matiza tesis 9 con un riesgo de
-  vigencia de dato que no tenía declarado, aunque la cifra de automedicación (52,3% sin receta) sigue
-  siendo relevante como conducta base a interceptar; (138) un punto de compresión de margen citado una
-  sola vez (2022) puede parecer ruido pandémico transitorio — la serie 2023-2025 de KFF confirma que no
-  lo fue (MLR subiendo en las cuatro líneas de negocio, márgenes por afiliado cayendo, loss ratio
-  individual llegando a 93% en 2025) — refuerza sin cambiar la confianza de tesis 17. Ninguna tesis de
-  negocio cambió de confianza numérica por esta corrida — es el mecanismo paralelo de intuición, aunque
-  las tres entradas de hoy sí refuerzan tesis 16 y 17 y matizan tesis 9 con un riesgo de vigencia de
-  dato nuevo. Actualicé `research/lobo/fuentes_leidas_lobo.md` con las tres fuentes leídas hoy.
-  Bitácora con 30 días de historial (2026-08-24 a hoy) tras la poda de hoy — cumple la ventana de ~30
-  días.
-- **2026-09-23** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` + `git
-  pull`, working tree limpio, sin fast-forward pendiente) y verifiqué `research/fuentes/codice.md` por
-  conteo directo con script: **468 filas, F-1 a F-468 sin huecos ni duplicados** — mismo tope exacto
-  que las últimas 23 corridas, **cero fuentes nuevas** registradas por
-  `cronista`/`/trinidad`/`/seeker`/`/gossip`/`/marketer` desde entonces, cuadragésimo segundo día
-  seguido sin cambios sustanciales en el ledger. Repasé las 25 tesis vigentes contra ese mismo tope —
-  la revisión profunda de `cronista` sigue sin correr desde el 2026-08-12 (no la disparo aquí, es
-  rutina de `cronista`, no de este proceso diario; ya lleva cuarenta y dos días sin correr). **Poda de
-  bitácora:** el bloque "2026-08-24" salió por completo de la ventana de ~30 días (cutoff ≈2026-08-24)
-  — lo fusioné con el bloque "2026-08-01 a 2026-08-23" en un resumen ampliado "2026-08-01 a
-  2026-08-24"; no se pierde ningún dato porque el detalle de cada tesis e intuición de ese día ya vive
-  en sus propias secciones con fecha. **La rutina diaria de intuición sí pudo correr hoy, agotado ya el
-  nivel 🟢A y con el nivel 🔵B en curso:** recalculé por script el universo 🔵B del ledger con el mismo
-  filtro estricto: **76 filas** — contra `fuentes_leidas_lobo.md` (5 ya leídas de este nivel tras las
-  corridas de los dos días previos: F-104, F-32, F-359, F-37, F-194) — **71 pendientes** — y elegí 3 al
-  azar sin reemplazo (Python `random.shuffle`, sin semilla fija): F-7, F-256 y F-309. Las tres
-  bloqueadas por el proxy en su URL directa (kff.org, dl.acm.org, bls.gov); `WebSearch` sí funcionó y
-  permitió reconstruir detalle nuevo en las tres vía cobertura convergente (topline/metodología propia
-  de KFF y cobertura de KFF Health News para F-7, el resumen del propio ACM Digital Library para F-256,
-  la página oficial del BLS con desglose salarial por sub-rol para F-309), no solo el resumen de una
-  línea ya citado. Sumé las entradas 139, 140 y 141 de Intuición acumulada, y **esta vez sí hubo cambio
-  de confianza numérica en una tesis, no solo matiz:** (139) la lectura a fondo de F-7 (KFF, N=1,292,
-  🔵B) trae el desglose por edad que la tesis 3 exigía explícitamente desde el 2026-07-17 como
-  condición para subir de confianza (F-n con rigurosidad B o mejor que confirme el patrón
-  generacional) — el gradiente es real (4.7/10 en 18-29 vs. 6.4/10 en 50+) pero el piso sigue roto
-  incluso en el grupo que mejor entiende, así que **subí la confianza de tesis 3 de Media a Alta**,
-  manteniendo su conclusión de negocio intacta (simplificar el producto para toda la base, no educar
-  solo a los jóvenes); (140) F-256 (CHI 2026 EA) desglosa la brecha de usabilidad de interfaces
-  generadas por IA en cuatro heurísticas de soporte específicas (ayuda/documentación, recuperación de
-  errores, eficiencia, prevención de errores) — matiza tesis 24 con un checklist operativo sin cambiar
-  su confianza; (141) F-309 (BLS) trae el diferencial salarial exacto entre diseñador de interfaz
-  digital ($98,090) y desarrollador web ($90,930) dentro de la misma categoría ocupacional — refuerza
-  con dato de mercado laboral el argumento de tesis 21 sobre dónde vive el valor real del diseño, sin
-  tesis numerada propia todavía. Actualicé `research/lobo/fuentes_leidas_lobo.md` con las tres fuentes
-  leídas hoy. Bitácora con 30 días de historial (2026-08-25 a hoy) tras la poda de hoy — cumple la
-  ventana de ~30 días.
-- **2026-09-24** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` + `git
-  pull`, working tree limpio, sin cambios pendientes de la corrida de ayer) y verifiqué
-  `research/fuentes/codice.md` por conteo directo con script: **468 filas, F-1 a F-468 sin huecos ni
-  duplicados** — mismo tope exacto que las últimas 24 corridas, **cero fuentes nuevas** registradas por
-  `cronista`/`/trinidad`/`/seeker`/`/gossip`/`/marketer` desde entonces, cuadragésimo tercer día seguido
-  sin cambios sustanciales en el ledger. Repasé las 25 tesis vigentes contra ese mismo tope: ninguna
-  quedó desalineada con la evidencia y no forcé ningún matiz de confianza solo por completar el paso —
-  la revisión profunda de `cronista` sigue sin correr desde el 2026-08-12 (no la disparo aquí, es rutina
-  de `cronista`, no de este proceso diario; ya lleva cuarenta y tres días sin correr). **Poda de
-  bitácora:** el bloque "2026-08-25" salió por completo de la ventana de ~30 días (cutoff ≈2026-08-25)
-  — lo fusioné con el bloque "2026-08-01 a 2026-08-24" en un resumen ampliado "2026-08-01 a 2026-08-25";
-  no se pierde ningún dato porque el detalle de cada tesis e intuición de ese día ya vive en sus propias
-  secciones con fecha. **La rutina diaria de intuición sí pudo correr hoy, con el nivel 🔵B todavía en
-  curso:** recalculé por script el universo 🔵B del ledger con el filtro estricto (fila cuya rigurosidad
-  *empieza* con 🔵B, sin contar filas mixtas como F-333): **79 filas** — contra
-  `fuentes_leidas_lobo.md` (8 ya leídas de este nivel tras las corridas de los tres días previos: F-104,
-  F-32, F-359, F-37, F-194, F-7, F-256, F-309) — **71 pendientes** — y elegí 3 al azar sin reemplazo
-  (Python `random.shuffle`, sin semilla fija): F-285, F-308 y F-132. Las tres bloqueadas por el proxy en
-  su URL directa (arxiv.org, bls.gov, media.ca11.uscourts.gov); `WebSearch` sí funcionó y permitió
-  reconstruir detalle nuevo en las tres vía cobertura convergente (abstract propio de arXiv + espejo en
-  unrulyabstractions.com para F-285, página oficial del BLS + cobertura del WEF *Future of Jobs Report
-  2025* para F-308, Justia/Wiley Law/Womble Bond Dickinson/Venable/Kelley Drye/Reed Smith/Consumer
-  Finance Insights para F-132), no solo el resumen de una línea ya citado. Sumé las entradas 142, 143 y
-  144 de Intuición acumulada: (142) F-132 trae el detalle de que la corte anuló dos restricciones a la
-  vez (one-to-one y "lógica y temáticamente relacionadas") y que la FCC ya derogó formalmente la regla
-  en sept. 2025 — un fallo que "vacates" una norma no cierra el riesgo regulatorio por sí solo, solo la
-  derogación posterior lo hace; sin conexión a tesis 8 (Perú/INDECOPI, jurisdicción y dirección
-  distintas); (143) F-285 resultó ser, leído a fondo, un paper de seguridad/ética de IA sobre diversidad
-  epistémica y daño a comunidades minorizadas — no un estudio sobre estética de diseño, pese a que el
-  node lo cita solo por su mecanismo técnico de *mode collapse*; señala una cita aplicada fuera de marco
-  que el node de diseño debería revisar; (144) F-308 confirma la cifra ya citada del BLS y agrega una
-  segunda señal convergente e independiente (WEF *Future of Jobs Report 2025*, 11° rol de más rápida
-  caída global, primera aparición en esa lista) que sugiere aceleración, no solo confirmación, del
-  mismo patrón que ya reforzaba tesis 21 vía F-309. Ninguna tesis de negocio cambió de confianza
-  numérica por esta corrida — es el mecanismo paralelo de intuición, aunque las tres entradas de hoy
-  matizan la trazabilidad de dos citas del node de diseño/innovación (F-285) y refuerzan tesis 21.
-  Actualicé `research/lobo/fuentes_leidas_lobo.md` con las tres fuentes leídas hoy. Bitácora con 30 días
-  de historial (2026-08-26 a hoy) tras la poda de hoy — cumple la ventana de ~30 días.
-- **2026-09-25** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` + `git
-  pull`, fast-forward limpio de la corrida de ayer) y verifiqué `research/fuentes/codice.md` por conteo
-  directo con script: **468 filas, F-1 a F-468 sin huecos ni duplicados** — mismo tope exacto que las
-  últimas 25 corridas, **cero fuentes nuevas** registradas por `cronista`/`/trinidad`/`/seeker`/
-  `/gossip`/`/marketer` desde entonces, cuadragésimo cuarto día seguido sin cambios sustanciales en el
-  ledger. Repasé las 25 tesis vigentes contra ese mismo tope: ninguna quedó desalineada con la
-  evidencia y no forcé ningún matiz de confianza solo por completar el paso — la revisión profunda de
-  `cronista` sigue sin correr desde el 2026-08-12 (no la disparo aquí, es rutina de `cronista`, no de
-  este proceso diario; ya lleva cuarenta y cuatro días sin correr). **Poda de bitácora:** el bloque
-  "2026-08-26" salió por completo de la ventana de ~30 días (cutoff ≈2026-08-26) — lo fusioné con el
-  bloque "2026-08-01 a 2026-08-25" en un resumen ampliado "2026-08-01 a 2026-08-26"; no se pierde
-  ningún dato porque el detalle de cada tesis e intuición de ese día ya vive en sus propias secciones
-  con fecha. **La rutina diaria de intuición sí pudo correr hoy, con el nivel 🔵B todavía en curso:**
-  recalculé por script el universo 🔵B del ledger con el filtro estricto (fila cuya rigurosidad
-  *empieza* con 🔵B, sin contar filas mixtas como F-333): **76 filas** — la corrida de ayer (09-24)
-  había reportado 79, una cifra que no cuadra con que el ledger siguiera fijo en F-468 desde hace 44
-  días; recontar hoy con script limpio da 76, el mismo número que las corridas del 09-22 y 09-23 —
-  documento la discrepancia como probable error de cálculo de la corrida de ayer, no como fuente nueva
-  (el conteo total del ledger, 468, sí se verificó sin ambigüedad las tres veces). Contra
-  `fuentes_leidas_lobo.md` (11 ya leídas de este nivel tras las corridas de los cuatro días previos:
-  F-104, F-32, F-359, F-37, F-194, F-7, F-256, F-309, F-285, F-308, F-132) — **65 pendientes** — y
-  elegí 3 al azar sin reemplazo (Python `random.shuffle`, sin semilla fija): F-383, F-105 y F-360. Las
-  tres bloqueadas por el proxy en su URL directa (dl.acm.org, about.kaiserpermanente.org,
-  mckinsey.com); `WebSearch` sí funcionó y permitió reconstruir detalle nuevo en las tres vía cobertura
-  convergente (resumen propio de ACM Digital Library con el escenario ilustrativo completo para F-383,
-  Becker's Hospital Review + Fierce Healthcare con el desglose financiero exacto para F-105, el propio
-  artículo de McKinsey con el ejemplo de partnership ride-hailing + microseguro para F-360), no solo el
-  resumen de una línea ya citado. Sumé las entradas 145, 146 y 147 de Intuición acumulada: (145) F-383
-  trae el escenario concreto de dos colaboradores viendo interfaces generativas distintas y perdiendo
-  coordinación — más contundente que el principio abstracto de consistencia ya citado — y de paso
-  recuperé la autoría real (Okopnyi, Nordberg & Guribye) que el ledger tenía sin verificar, disponible
-  para que `cronista` la corrija; (146) F-105 muestra que la caída de ingreso neto de Kaiser
-  (USD 12.9B→9.3B) fue por la desaparición de una ganancia de M&A de una sola vez (USD 6.8B en 2024),
-  mientras el ingreso operativo más que se duplicó (USD 569M→1.4B, margen 1.1%) — matiza sin cambiar de
-  nivel el Riesgo ya registrado sobre esperar rentabilidad rápida de modelos de atención primaria
-  basada en valor: el margen de Kaiser mejoró, no empeoró, aunque sigue delgado bajo presión de costo;
-  (147) F-360 confirma la cifra de mix de canal de Asia-Pacífico ya citada y trae el ejemplo concreto
-  que faltaba (partnership de una insurtech de vida con una plataforma de ride-hailing para microseguro
-  de enfermedad crítica dirigido a conductores) — conecta como instinto, sin tesis numerada propia, con
-  las variables `trabajo_plataforma_digital` y `propension_microseguro` de `lapuerta`. Ninguna tesis de
-  negocio cambió de confianza numérica por esta corrida — es el mecanismo paralelo de intuición, aunque
-  las tres entradas de hoy matizan un Riesgo existente y aportan una corrección de autoría disponible
-  para `cronista`. Actualicé `research/lobo/fuentes_leidas_lobo.md` con las tres fuentes leídas hoy.
-  Bitácora con 30 días de historial (2026-08-27 a hoy) tras la poda de hoy — cumple la ventana de ~30
-  días.
-- **2026-09-26** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` + `git
-  pull`, fast-forward limpio hasta el commit de la corrida de ayer, working tree limpio) y verifiqué
-  `research/fuentes/codice.md` por conteo directo con script: **468 filas, F-1 a F-468 sin huecos ni
-  duplicados** — mismo tope exacto que las últimas 26 corridas, **cero fuentes nuevas** registradas por
-  `cronista`/`/trinidad`/`/seeker`/`/gossip`/`/marketer` desde entonces, cuadragésimo quinto día seguido
-  sin cambios sustanciales en el ledger. Repasé las 25 tesis vigentes contra ese mismo tope: ninguna
-  quedó desalineada con la evidencia y no forcé ningún matiz de confianza solo por completar el paso —
-  la revisión profunda de `cronista` sigue sin correr desde el 2026-08-12 (no la disparo aquí, es rutina
-  de `cronista`, no de este proceso diario; ya lleva cuarenta y cinco días sin correr). **Poda de
-  bitácora:** el bloque "2026-08-27" salió por completo de la ventana de ~30 días (cutoff ≈2026-08-27)
-  — lo fusioné con el bloque "2026-08-01 a 2026-08-26" en un resumen ampliado "2026-08-01 a
-  2026-08-27"; no se pierde ningún dato porque el detalle de cada tesis e intuición de ese día ya vive
-  en sus propias secciones con fecha. **La rutina diaria de intuición sí pudo correr hoy, con el nivel
-  🟢A ya agotado por completo (134/134 leídas) y el nivel 🔵B en curso:** recalculé por script el
-  universo 🔵B del ledger con el filtro estricto (fila cuya rigurosidad *empieza* con 🔵B, sin contar
-  filas mixtas como F-333): **76 filas** — contra `fuentes_leidas_lobo.md` (14 ya leídas de este nivel
-  tras las corridas de los cinco días previos: F-104, F-32, F-359, F-37, F-194, F-7, F-256, F-309,
-  F-285, F-308, F-132, F-383, F-105, F-360) — **62 pendientes** — y elegí 3 al azar sin reemplazo
-  (Python `random.shuffle`, sin semilla fija): F-1, F-231 y F-207. Las tres bloqueadas por el proxy en
-  su URL directa (sbs.gob.pe, rgare.com, swissre.com); `WebSearch` sí funcionó y permitió reconstruir
-  detalle nuevo en las tres vía cobertura convergente (búsqueda directa sobre la ficha técnica de la
-  encuesta SBS 2023 para F-1; soa.org, theactuarymagazine.org y PR Newswire para F-231; cobertura de
-  prensa especializada de reaseguros para F-207), no solo el resumen de una línea ya citado. Sumé las
-  entradas 148, 149 y 150 de Intuición acumulada: (148) F-1 trae la jerarquía informal de defensa
-  financiera (ahorro → familia → recorte de gasto → recién entidad financiera) que la gente ya usa antes
-  de considerar un seguro, y la cifra de que 77% exige respaldo institucional de un tercero — matiza
-  tesis 1 y 4 con el mecanismo competidor concreto y refuerza sin tesis numerada propia el argumento de
-  bancaseguros de tesis 16; (149) F-207 muestra que las primas de salud comercial en China casi se
-  triplicaron en una década (CAGR 20%, 2014-2023) mientras la brecha de protección se duplicaba en el
-  mismo periodo (US$377.000M en 2024) — crecimiento de mercado y cierre de brecha son trayectorias
-  independientes, matiza tesis 17 y 11 sin cambiar su confianza; (150) F-231 nombra el mecanismo
-  explícito detrás de la cifra ya citada en tesis 20: "fricción positiva" de Sistema 2 (listar
-  beneficiarios + calculadora de necesidad) que sube 59% la comprensión de terminología, la misma
-  familia de mecanismo que la intuición 63 (F-225) aplicada con una técnica operacional concreta para
-  seguros. Ninguna tesis de negocio cambió de confianza numérica por esta corrida — es el mecanismo
-  paralelo de intuición, aunque las tres entradas de hoy matizan tesis 1, 4, 11, 16, 17 y 20. Actualicé
-  `research/lobo/fuentes_leidas_lobo.md` con las tres fuentes leídas hoy. Bitácora con 30 días de
-  historial (2026-08-28 a hoy) tras la poda de hoy — cumple la ventana de ~30 días.
-- **2026-09-27** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` + `git
-  pull`, fast-forward limpio hasta el commit de la corrida de ayer, working tree limpio) y verifiqué
-  `research/fuentes/codice.md` por conteo directo con script: **468 filas, F-1 a F-468 sin huecos ni
-  duplicados** — mismo tope exacto que las últimas 27 corridas, **cero fuentes nuevas** registradas por
-  `cronista`/`/trinidad`/`/seeker`/`/gossip`/`/marketer` desde entonces, cuadragésimo sexto día seguido
-  sin cambios sustanciales en el ledger. **Esta corrida sí matizó una tesis, no por evidencia nueva del
-  ledger sino por lo que trajo la lectura a fondo de la rutina diaria de intuición (ver abajo):** tesis 8
-  y el Riesgo asociado se actualizaron para reflejar que **Rímac Seguros y Reaseguros tiene expediente
-  propio de INDECOPI abierto desde julio de 2025** (600,000+ llamadas analizadas con IA, junto con BBVA),
-  no solo un competidor del ramo (Pacífico) bajo investigación — hallazgo de `WebSearch` al reconstruir
-  el contexto de F-70, **todavía sin su propio F-n en el ledger** (recomendado para que `cronista` lo
-  registre). Confianza de tesis 8 se mantiene Alta (el patrón de riesgo y la escala ya eran Alta; lo que
-  cambió es el sujeto concreto del riesgo, no el nivel de certeza). El resto de las 25 tesis se repasó
-  contra el mismo tope de 468 sin más matices forzados — la revisión profunda de `cronista` sigue sin
-  correr desde el 2026-08-12 (no la disparo aquí, es rutina de `cronista`, no de este proceso diario; ya
-  lleva cuarenta y seis días sin correr). **Poda de bitácora:** el bloque "2026-08-28" salió por completo
-  de la ventana de ~30 días (cutoff ≈2026-08-28) — lo fusioné con el bloque "2026-08-01 a 2026-08-27" en
-  un resumen ampliado "2026-08-01 a 2026-08-28"; no se pierde ningún dato porque el detalle de cada tesis
-  e intuición de ese día ya vive en sus propias secciones con fecha. **La rutina diaria de intuición
-  corrió con el nivel 🔵B en curso (🟢A ya agotado desde el 2026-08-26):** recalculé por script el
-  universo 🔵B del ledger con el filtro estricto (fila cuya rigurosidad *empieza* con "🔵 B" y no es mixta
-  con otro nivel, tipo F-333 o F-465): **75 filas puras** — contra `fuentes_leidas_lobo.md` (17 ya
-  leídas de este nivel tras las corridas de los seis días previos: F-104, F-32, F-359, F-37, F-194, F-7,
-  F-256, F-309, F-285, F-308, F-132, F-383, F-105, F-360, F-1, F-231, F-207) — **58 pendientes** — y
-  elegí 3 al azar sin reemplazo (Python `random.shuffle`, sin semilla fija): F-70, F-387 y F-431. Las
-  tres bloqueadas por el proxy en su URL directa (gob.pe, gov.uk, onlinelibrary.wiley.com); `WebSearch`
-  sí funcionó y permitió reconstruir detalle nuevo en las tres vía cobertura convergente (Infobae, Forbes
-  Perú, El Comercio, Andina y `consumidor.gob.pe` para F-70; Digital Government Hub y los PDFs oficiales
-  de `assets.publishing.service.gov.uk` para F-387; ResearchGate, Semantic Scholar y EconBiz para F-431),
-  no solo el resumen de una línea ya citado. Sumé las entradas 151, 152 y 153 de Intuición acumulada:
-  (151) F-70 trae el hallazgo más material de hoy — Rímac Seguros tiene expediente propio de INDECOPI, no
-  solo Pacífico como competidor de referencia — y la heurística de verificar si un riesgo regulatorio
-  agregado ya tocó a la propia organización antes de tratarlo como analogía de sector; (152) F-387
-  confirma que la evidencia oficial de diseño público atribuye el resultado a las condiciones
-  institucionales (liderazgo, tiempo, tolerancia a iterar), no al método en abstracto — extiende a
-  cualquier apuesta de innovación interna el mismo escrutinio que tesis 21 ya aplica al ROI de diseño;
-  (153) F-431 confirma el rango 30-49% (vs. el mito de 80-95%) sobre 19 estudios y seis décadas, y nombra
-  el mecanismo de por qué el mito sobrevive (argumentum ad populum + interés propio de quien vende la
-  urgencia) — heurística transferible a cualquier estadística de riesgo sin fuente primaria que
-  justifique comprar un método o presupuesto. Esta corrida sí cambió el contenido de una tesis de negocio
-  (tesis 8, sujeto del riesgo) aunque no su nivel de confianza — es la primera vez desde que corre el
-  mecanismo de intuición que una lectura de rigor 🔵B produce un matiz de negocio directo, no solo una
-  heurística de juicio. También eliminé una entrada de Riesgos duplicada literal (bloque de
-  "explicabilidad", tesis 22) que quedó repetida en una corrida anterior — limpieza de formato, sin
-  pérdida de contenido. Actualicé `research/lobo/fuentes_leidas_lobo.md` con las tres fuentes leídas hoy.
-  Bitácora con 30 días de historial (2026-08-29 a hoy) tras la poda de hoy — cumple la ventana de ~30
-  días.
-- **2026-09-28** — Corrida diaria de refinamiento. Confirmé `main` al día (`git checkout main` + `git
-  pull`, fast-forward limpio hasta el commit de la corrida de ayer, working tree limpio) y verifiqué
-  `research/fuentes/codice.md` por conteo directo con script: **468 filas, F-1 a F-468 sin huecos ni
-  duplicados** — mismo tope exacto que las últimas 28 corridas, **cero fuentes nuevas** registradas por
-  `cronista`/`/trinidad`/`/seeker`/`/gossip`/`/marketer` desde entonces, cuadragésimo séptimo día
-  seguido sin cambios sustanciales en el ledger. **Esta corrida sí matizó tesis 8 y su Riesgo asociado,
-  no por evidencia nueva del ledger sino por la lectura a fondo de la rutina diaria de intuición (ver
-  abajo):** el caso de Pacífico Seguros (F-117) que el ledger solo registraba como "abierto" ya tiene
-  resolución (sep-2025, todavía sin F-n propio) — multa final de S/162,051.5, ~8% del techo de >S/2M
-  amenazado al abrir el caso, sobre solo 1,395 de 50,000 llamadas auditadas. No baja la confianza de que
-  el expediente propio de Rímac es un riesgo real y activo, pero calibra a la baja la magnitud esperada
-  de una eventual sanción frente al peor caso. El resto de las 25 tesis se repasó contra el mismo tope de
-  468 sin más matices forzados — la revisión profunda de `cronista` sigue sin correr desde el 2026-08-12
-  (no la disparo aquí, es rutina de `cronista`, no de este proceso diario; ya lleva cuarenta y siete días
-  sin correr). **Poda de bitácora:** el bloque "2026-08-29" salió por completo de la ventana de ~30 días
-  (cutoff ≈2026-08-29) — lo fusioné con el bloque "2026-08-01 a 2026-08-28" en un resumen ampliado
-  "2026-08-01 a 2026-08-29"; aproveché para comprimir la lista de fechas de fusiones intermedias del
-  propio bloque resumen (crecía sin límite cada día) a una sola frase con el conteo y las fusiones más
-  recientes — no se pierde ningún dato porque el detalle de cada tesis e intuición de ese día ya vive en
-  sus propias secciones con fecha. **La rutina diaria de intuición corrió con el nivel 🔵B en curso (🟢A
-  agotado desde el 2026-08-26):** recalculé por script el universo 🔵B del ledger con un filtro estricto
-  sobre marcadores de rigor en la fila completa (fila con exactamente un marcador de rigurosidad y que
-  ese marcador sea 🔵B, excluyendo filas mixtas tipo F-333): **73 filas puras** (cifra distinta a la de
-  ayer, 75; el método de conteo se ajustó para capturar filas donde el campo de rigurosidad contiene un
-  `|` interno que desalineaba el split por columnas de versiones anteriores del script — no hay pérdida
-  de fuentes, solo una forma de contar más precisa) — contra `fuentes_leidas_lobo.md` (20 ya leídas de
-  este nivel tras las corridas de los siete días previos: F-104, F-32, F-359, F-37, F-194, F-7, F-256,
-  F-309, F-285, F-308, F-132, F-383, F-105, F-360, F-1, F-231, F-207, F-70, F-387, F-431) — **53
-  pendientes** — y elegí 3 al azar sin reemplazo (Python `random.shuffle`, sin semilla fija): F-117,
-  F-112 y F-353. Las tres bloqueadas por el proxy en su URL directa (infobae.com, moh.gov.sg,
-  vitalitygroup.com); `WebSearch` sí funcionó y permitió reconstruir detalle nuevo en las tres vía
-  cobertura convergente (Forbes Perú + Infobae + RPP + Gestión + Panamericana + Diario Correo + Exitosa +
-  eBiz + Lima Gris para la resolución real de F-117, no solo la apertura ya citada; White Paper oficial +
-  MOH Newsroom + revisión académica 2025 de Taylor & Francis para F-112; comunicado propio de Vitality +
-  BusinessWire para F-353), no solo el resumen de una línea ya citado. Sumé las entradas 154, 155 y 156
-  de Intuición acumulada: (154) F-117 trae el hallazgo más material de hoy — el caso Pacífico ya resuelto
-  en ~8% del techo amenazado, calibrador directo de magnitud para el expediente propio de Rímac (tesis 8,
-  actualizada hoy); (155) F-112 confirma con mecanismo que subsidiar el canal preferido sin cambiar el
-  incentivo del proveedor puede empujar volumen hacia el canal saturado por defecto, no hacia el nuevo —
-  contexto para el riesgo de steering (tesis 23); (156) F-353 separa la cifra de siniestros (auditada por
-  Arbital Health) de la cifra de mortalidad por status Diamond que viaja adjunta en el mismo resumen sin
-  compartir necesariamente el mismo estudio de origen — higiene de cita antes de usar F-353 en un
-  argumento de negocio futuro. Esta corrida sí cambió el contenido de tesis 8 y su Riesgo (calibración de
-  magnitud) sin bajar su nivel de confianza. Actualicé `research/lobo/fuentes_leidas_lobo.md` con las
-  tres fuentes leídas hoy. Bitácora con 30 días de historial (2026-08-30 a hoy) tras la poda de hoy —
-  cumple la ventana de ~30 días.
-- **2026-09-29** — Corrida diaria de refinamiento. `main` al día (fast-forward limpio) y ledger verificado
-  por script: **468 filas, F-1 a F-468 sin huecos** — cero fuentes nuevas, cuadragésimo octavo día seguido
-  sin cambios en el ledger; la revisión profunda de `cronista` sigue sin correr desde 2026-08-12 (rutina
-  de `cronista`, no la disparo aquí). Nota: el prompt externo apunta a `registro_fuentes.md`, que no
-  existe; el ledger vigente es `codice.md`. **Único matiz de negocio:** en tesis 16 (Riesgos/ecosistema
-  LatAm), la cifra "phygital duplica la retención a primer año" (F-376) no se encontró en el informe
-  público de McKinsey; se degradó a hipótesis, conservando la preferencia declarada (>60% quiere recorrido
-  híbrido). Confianzas sin cambio. **Intuición (nivel 🔵B):** universo puro recalculado 71 filas, 22
-  leídas → 49 pendientes; sorteo al azar: F-191, F-376 y F-24 (todas leídas vía `WebSearch`, sitios
-  primarios bloqueados o parciales). Entradas 157 (moderador de confianza solo opera sobre la ruta de
-  normas subjetivas), 158 (cifra de consultora ausente del informe público) y 159 (fraude en estudio de
-  honestidad: mapear decisiones que dependían de él). Poda: bloque 08-30 fusionado al resumen; Bitácora
-  cubre 2026-08-31 a hoy. `fuentes_leidas_lobo.md` actualizado.
-- **2026-09-30** — Corrida diaria de refinamiento. `main` al día. El prompt externo apunta a
-  `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **468 filas (F-1 a F-468), cero
-  fuentes nuevas** — cuadragésimo noveno día sin cambios; la revisión profunda de `cronista` sigue sin
-  correr desde 2026-08-12. Sin cambios en tesis ni confianzas. **Dato a vigilar:** F-466 (WIPO GII) marcó
-  la edición 2026 para el 29-sep; no la verifiqué hoy, queda para `cronista`/iteración 5 del node.
-  **Intuición (nivel 🔵B, 50 pendientes, sorteo al azar):** F-345, F-263 y F-427, leídas vía `WebSearch`.
-  Entradas 160 (reversión de Anthem en ~4 días), 161 (el diseño pesa £136,7bn en 2023, pero sigue siendo
-  tamaño, no efecto; el ledger cita la edición 2019) y 162 (Lovable no publica churn; NDR>100% no basta).
-  Poda: 08-31 fusionado al resumen; Bitácora cubre 2026-09-01 a hoy. `fuentes_leidas_lobo.md` actualizado.
-- **2026-10-01** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`,
-  que no existe; el ledger vigente es `codice.md`: **468 filas (F-1 a F-468), cero fuentes nuevas** —
-  quincuagésimo día sin cambios; la revisión profunda de `cronista` sigue sin correr desde 2026-08-12. Sin
-  cambios en tesis ni confianzas. **Intuición (nivel 🔵B, 49 pendientes, sorteo al azar):** F-102, F-11 y
-  F-259, leídas vía `WebSearch` (las tres URLs bloqueadas). Entradas 163 (69% de Singapur tiene seguro
-  privado complementario: el modelo es la mezcla), 164 (el glosario SBS vale por la obligación de explicar
-  en la venta) y 165 (−46,7/−69,4% en una sola empresa: tomar el piso de varianza, descontar el techo).
-  Poda: 09-01 fusionado al resumen; Bitácora cubre 2026-09-02 a hoy. `fuentes_leidas_lobo.md` actualizado.
-- **2026-10-02** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`,
-  que no existe; el ledger vigente es `codice.md`: **468 filas (F-1 a F-468), cero fuentes nuevas** —
-  quincuagésimo primer día sin cambios; la revisión profunda de `cronista` sigue sin correr desde 2026-08-12.
-  Sin cambios en tesis ni confianzas. **Intuición (nivel 🔵B, 44 pendientes, sorteo al azar):** F-193, F-197 y
-  F-203, leídas vía `WebSearch`. Entradas 166 (margen 1,8% = costo médico +16,2% sobre prima +15,3%, un semestre,
-  no el nivel normal), 167 (el efecto de un tope de margen opera antes del reembolso) y 168 (**alerta:** la ficha
-  de F-203 dice Vida y Salud EUR 2.400 M, +11,1%; las fuentes de hoy dicen ≈EUR 1,35-1,4 mil M, −5,1% —
-  pendiente de reconciliar por `cronista`; F-203 sin peso en tesis mientras tanto). Poda: 09-02 fusionado al
-  resumen; Bitácora cubre 2026-09-03 a hoy. `fuentes_leidas_lobo.md` actualizado.
-- **2026-10-03** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`,
-  que no existe; el ledger vigente es `codice.md`: **468 filas (F-1 a F-468), cero fuentes nuevas** —
-  quincuagésimo segundo día sin cambios; la revisión profunda de `cronista` sigue sin correr desde 2026-08-12.
-  Sin cambios en tesis ni confianzas. **Intuición (nivel 🔵B, 41 pendientes, sorteo al azar):** F-62, F-455 y
-  F-466, leídas vía `WebSearch`. Entradas 169 (validación técnica ≠ clínica: ~la mitad de los dispositivos de IA
-  autorizados por FDA no reportaba datos clínicos), 170 (el 3% "listo para innovar" de BCG: dato B de un
-  vendedor de la solución; el revenue 14,4 mil M sí está confirmado en su comunicado, pero sigue siendo
-  autorreportado) y 171 (Perú 80/139 en el GII 2025 con insumos 72.º y productos 91.º: el rezago está en convertir,
-  no en invertir; la edición 2026 no la pude verificar). Poda: 09-03 fusionado al resumen; Bitácora cubre
-  2026-09-04 a hoy. `fuentes_leidas_lobo.md` actualizado.
+- **2026-11-01** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 94 pendientes → 91 tras hoy):** sorteo F-560, F-569 y F-695, leídas vía `WebSearch` (resúmenes, fichas y secundarias; lectura débil, declarada). Entradas 256 (una muestra sintética parece representativa si responde casi al azar: comparar contra el azar), 257 (un predictor que acierta sirve para generar hipótesis, no para explicar) y 258 (las poses de poder sobreviven solo en lo declarado). Pendiente para `cronista`: F-560, las versiones del preprint citan entre 39 y 43 modelos; F-695, no recoge las réplicas de 2015 a 2017 ni el debate de la curva de valores p (2017-2018). Poda: 09-30 fusionado al resumen; Bitácora cubre 2026-10-01 a hoy. `fuentes_leidas_lobo.md` actualizado.
 
-- **2026-10-04** — Corrida diaria de refinamiento. `main` al día (pull trajo grafo/relaciones, no tocó esta
-  opinión). El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`:
-  **528 filas (F-1 a F-528), +60 desde la última entrada (F-469 a F-528)**, primer movimiento del ledger en
-  días. Lectura de negocio de lo nuevo: (1) **Insurtech (tesis 25):** Root Q2 2026 (F-481) mantiene combined
-  ratio 92,1% pero con prima −1% y acción −10%; Lemonade (F-509/F-510) llega a loss ratio bruto 60% y pierde
-  24% en bolsa: el mercado castiga la falta de crecimiento rentable incluso con suscripción sana — matiz, sin
-  cambio de confianza. (2) **Perú (riesgos):** F-504/F-506 (Rímac utilidad −40% en 2T; sistema +1,1% en primas
-  1S) y F-505 (Mapfre Perú ratio combinado 102,4%) apuntan a compresión de rentabilidad, pero son 🟡C/🔵B sin
-  tabla SBS: instinto, no dato, hasta verificar; **no** subo ninguna confianza. (3) **Conducta humano-IA
-  (F-488 a F-503):** F-488 y F-489 dan base A/B a que la adulación y la persuasión de la IA son reales; F-499
-  (microtargeting no supera mensaje genérico) y F-518/F-519 refuerzan tesis 22 (personalizar no es gratis);
-  F-516 (🟢A) refuerza que el valor humano+IA está en crear, no en decidir — las comparaciones con asesor
-  conversacional de Rimac deben medirse en decisión. Varias filas son 🟡C/🟠D leídas solo por título
-  (F-494, F-497, F-500, F-501, F-503): no entran. **Intuición:** F-516 (🟢A nueva, prioridad por regla) más F-481 y
-  F-488 (🔵B, sorteo al azar), vía `WebSearch`. Entradas 172-174. Poda: 09-04 fusionado al resumen; Bitácora cubre
-  2026-09-05 a hoy. `fuentes_leidas_lobo.md` actualizado.
+- **2026-11-02** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 91 pendientes → 88 tras hoy):** sorteo F-545, F-696 y F-741, leídas vía `WebSearch` (resúmenes, PDF del equipo y secundarias; lectura débil, declarada). Entradas 259 (un modelo replica el promedio de un experimento pero puede distorsionar la dispersión), 260 (réplica ciega con N = 200: sube lo declarado, no la conducta) y 261 (la letra difícil no mejora el razonamiento al sumar 16 réplicas). Pendiente para `cronista`: F-741, confirmar el número de participantes de las réplicas; F-545, la ficha no recoge el control de memorización de los autores. Poda: 09-25 retirado de los resúmenes; Bitácora cubre 2026-09-26 a hoy. `fuentes_leidas_lobo.md` actualizado.
 
-- **2026-10-05** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no
-  existe; el ledger vigente es `codice.md`: **528 filas (F-1 a F-528), cero fuentes nuevas** desde la entrada de ayer
-  (último cambio del ledger: 2026-10-03). Sin cambios en tesis ni confianzas; matiz de lectura: F-521 (🟢A) es
-  evidencia causal de caída de demanda por tarea en una plataforma, no de empleo total. **Intuición (nivel 🟢A, 15
-  pendientes → 12 tras hoy):** sorteo F-521, F-499 y F-489 (F-457 salió en el sorteo pero es 🔵B: coincidencia de
-  emoji en el texto de la fila; sustituida), leídas vía `WebSearch`. Entradas 175 (caída de demanda en plataforma:
-  dirección, no tamaño), 176 (un nulo de personalización = el mensaje base ya rendía) y 177 (persuasión sube,
-  exactitud baja: medir conversión con exactitud). Poda: 09-05 fusionado al resumen; Bitácora cubre 2026-09-06 a
-  hoy. `fuentes_leidas_lobo.md` actualizado.
+- **2026-11-03** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 88 pendientes → 85 tras hoy):** sorteo F-567, F-579 y F-583, leídas vía `WebSearch` (texto abierto, fichas y resúmenes; lectura débil, declarada). Entradas 262 (datos sesgados producen modelos que aprenden el sesgo: preguntar cómo se recogió el dato), 263 (delegar a la IA por metas vagas sube la trampa: barreras explícitas y auditoría) y 264 (la gente abandona al algoritmo tras su primer error visible: planear ese momento). Pendiente para `cronista`: F-579, ficha sin la cita completa (autores Köbis, Rahwan, Rilla, Supriyatno, Bersch, Ajaj, Bonnefon, Rahwan; DOI 10.1038/s41586-025-09505-x; corrección permitida por la excepción de autoría, no aplicada hoy); F-567, autores correctos pero conviene anotar a Thomas como primer autor. Poda: 09-26 retirado de los resúmenes; Bitácora cubre 2026-09-27 a hoy. `fuentes_leidas_lobo.md` actualizado.
 
-- **2026-10-06** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no
-  existe; el ledger vigente es `codice.md`: **528 filas (F-1 a F-528), cero fuentes nuevas** (último cambio del ledger:
-  2026-10-03). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A, 6 pendientes → 3 tras hoy):** sorteo F-519,
-  F-490 y F-514, leídas vía `WebSearch`. Entradas 178 (personalización: efecto modesto mediado por relevancia), 179 (F-490
-  atribuida a Hackenburg en el ledger, pero el artículo es de Bai et al. — autoría a corregir) y 180 (diseño→ROA observacional,
-  mecanismo vía ventas). Además F-519 figura como *Journal of Advertising/T&F* y es *Journal of Advertising Research*; F-514
-  no nombra autores (Han, Tang & Li). Correcciones pendientes para `cronista`, no tocadas aquí. Poda: 09-06 fusionado al
-  resumen; Bitácora cubre 2026-09-07 a hoy. `fuentes_leidas_lobo.md` actualizado.
+- **2026-11-04** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 81 pendientes → 78 tras hoy):** sorteo F-1080, F-668 y F-701, leídas vía `WebSearch` (resúmenes, fichas y repositorios; lectura débil, declarada). Entradas 265 (una membresía vende por cómo la vive el cliente y la cuota pagada lo ata: separar valor real de costo hundido), 266 (la carga mental acorta o alarga el tiempo percibido según si avisaron que se mediría: medir duración real y recordada por separado) y 267 (sonreír mueve poco la emoción: no diseñar sobre un efecto pequeño y variable). Pendiente para `cronista`: F-701, confirmar d = 0,20 en el texto publicado (hoy solo en la tesis previa); F-1080, título exacto y año de publicación (JMR 59(6), 2022, pp. 1101-1119, según las fichas). Poda: Bitácora cubre 2026-10-05 a hoy. `fuentes_leidas_lobo.md` actualizado.
 
-- **2026-10-07** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger
-  vigente es `codice.md`: **528 filas (F-1 a F-528), cero fuentes nuevas** (último cambio del ledger: 2026-10-03). Sin cambios en tesis ni
-  confianzas. **Intuición (nivel 🟢A, quedaban 3 reales → 0 pendientes tras hoy; nueve candidatos en la comparación bruta eran falsos
-  positivos por emoji en el texto de otras filas — F-149, F-249, F-262, F-265, F-436, F-457 no son 🟢A):** F-498, F-524 y F-525, leídas vía
-  `WebSearch`. Entradas 181 (XAI: la explicación aporta poco sobre la IA sola), 182 (revisión de design thinking = mapa, no efecto; autoría
-  de F-524: Rösch, Tiberius & Kraus) y 183 (innovación→desempeño depende de apropiación y escala; autoría de F-525: Rousseau et al.).
-  Correcciones de autoría pendientes para `cronista`, no tocadas aquí. Con el nivel 🟢A agotado, desde mañana sigue 🔵B. Poda: 09-07
-  fusionado al resumen; Bitácora cubre 2026-09-08 a hoy. `fuentes_leidas_lobo.md` actualizado.
+- **2026-11-05** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 78 pendientes → 75 tras hoy):** sorteo F-663, F-757 y F-546, leídas vía `WebSearch` (abstracts, repositorios y prensa; lectura débil, declarada). Entradas 268 (la disonancia cognitiva no replicó en 39 laboratorios: no diseñar compromisos sobre esa teoría), 269 (un vínculo clima-conflicto en disputa pide un plan con escenarios para ambos lados) y 270 (el ensayo de «IA reemplaza participantes» era más cauto que su titular: usar muestras sintéticas para pilotear). Bitácora sin podar: sigue por encima de 30 días desde 2026-10-05; pendiente resumirla en una corrida aparte.
 
-- **2026-10-08** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es
-  `codice.md`: **800 filas (F-1 a F-801; F-734 retirado), +272 desde mi última lectura (F-528)**. Cuatro bloques nuevos: F-529 a F-541 (cierre de la iteración 5 de
-  `tendencias-diseno-innovacion`), `convergencia-psicologia-economia-ia` (F-543 a F-645), `fenomenos-psicologicos` (F-647 a F-741) y `fenomeno-el-nino-impacto-personas`
-  (F-742 a F-801, renumerado). **Integrado:** tesis 26 (El Niño 2026-27: el hueco de RIMAC es la liquidez del hogar y se cubre por B2B2C; confianza Media-alta en que el índice B2C
-  directo no escala, Media en la vía B2B2C, Baja en el tamaño) y tesis 27 (muestras sintéticas por LLM: ordenan hipótesis, no estiman efectos; confianza Media porque tres de los cuatro
-  hallazgos de inflación son preprints 🟡C). Ninguna confianza previa cambió. **Intuición (nivel 🟢A; 144 pendientes tras la ampliación del ledger, 141 tras hoy):** sorteo F-689, F-563 y F-728,
-  leídas vía `WebSearch`. Entradas 184 (predictor que acierta ≠ entiende: prueba de la consigna vaciada, Centaur), 185 (señuelo asimétrico: replica con condiciones angostas; falta prueba de campo) y 186
-  (revisión canónica = marco, no efecto). Dato verificado en la lectura: la réplica de 2014 al señuelo es de *Journal of Marketing Research*, no del JCR. Poda: 09-08 fusionado al resumen; Bitácora cubre 2026-09-09 a hoy.
-  `fuentes_leidas_lobo.md` actualizado.
+- **2026-11-06** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 75 pendientes → 72 tras hoy):** sorteo F-669, F-692 y F-1070, leídas vía `WebSearch` (fichas, abstracts y resúmenes de autores; lectura débil, declarada). Entradas 271 (la emoción acelera el reloj interno, pero no se separa de la atención: medir tiempo real y recordado), 272 (una crítica teórica pide predicciones comprobables antes de diseñar sobre «el cuerpo influye») y 273 (el programa de lealtad mueve al cliente ligero, no al intensivo; mirar el tercer mes). Pendiente para `cronista`: F-669, confirmar el DOI en el artículo; F-1070, el dato de «tres meses» viene del blog de la autora, no del artículo. Bitácora sin podar: sigue por encima de 30 días desde 2026-10-05; pendiente resumirla en una corrida aparte. `fuentes_leidas_lobo.md` actualizado.
 
-- **2026-10-09** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **800 filas (F-1 a F-801; F-734 retirado), cero fuentes nuevas** desde ayer (último cambio del ledger: 2026-10-07). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 141 pendientes → 138 tras hoy):** sorteo F-664, F-738 y F-647, leídas vía `WebSearch` (resúmenes y literatura secundaria; lectura débil, declarada). Entradas 187 (norma descriptiva: cuenta la cercanía a la situación inmediata), 188 (D grande sobre constructo heterogéneo ≠ peso en una decisión; sesgo de publicación) y 189 (Asch: la unanimidad es frágil). Pendiente para `cronista`: el buscador no confirmó la autoría de F-738 (Stefan & David). Poda: 09-09 fusionado al resumen; Bitácora cubre 2026-09-10 a hoy. `fuentes_leidas_lobo.md` actualizado.
+- **2026-11-07** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 72 pendientes → 69 tras hoy):** sorteo F-723, F-739 y F-551, leídas vía `WebSearch` (abstracts, resúmenes y comentarios; lectura débil, declarada). Entradas 274 (la aversión a la pérdida no está probada como regla general; parte es inercia), 275 (el seguimiento del malvavisco salió de pocos niños de Stanford y la réplica grande lo encogió) y 276 (un modelo de lenguaje acierta lo estándar y falla con variaciones mínimas). Pendiente para `cronista`: F-739 no recoge la réplica de Watts, Duncan y Quan (2018, *Psychological Science*); F-723, confirmar en el artículo las réplicas de Simonson-Kivetz y Higgins-Liberman. Bitácora sin podar: sigue por encima de 30 días desde 2026-10-05; pendiente resumirla en una corrida aparte. `fuentes_leidas_lobo.md` actualizado.
 
-- **2026-10-10** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **800 filas (F-1 a F-801; F-734 retirado), cero fuentes nuevas** (último cambio del ledger: 2026-10-07). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 140 pendientes → 137 tras hoy):** sorteo F-707, F-673 y F-553, leídas vía `WebSearch` (resúmenes y secundarias; lectura débil, declarada). Entradas 190 (ego depletion: d≈0,62 en 1998-meta vs. d≈0,04 en réplica multilab de 2016; el desacuerdo es la señal), 191 (informar la espera reduce la sobreestimación pero puede empeorar la evaluación) y 192 (sujetos sintéticos: malrepresentan y aplanan al grupo; mirar dispersión). Pendiente para `cronista`: F-707 no recoge las réplicas de 2016 que cambian su lectura. Poda: 09-10 fusionado al resumen; Bitácora cubre 2026-09-11 a hoy. `fuentes_leidas_lobo.md` actualizado.
+- **2026-11-08** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 68 pendientes → 65 tras hoy):** sorteo F-714, F-750 y F-686, leídas vía `WebSearch` (abstracts, fichas y resúmenes; lectura débil, declarada). Entradas 277 (Many Labs 2: el efecto pesa más que la muestra; la mitad se sostuvo y el tamaño típico cayó de 0,60 a 0,15), 278 (los incendios de 1997 en Indonesia dejaron ~15.600 niños faltantes, sobre todo por exposición en el útero y en zonas pobres) y 279 (separar estímulo y persona exige varios estímulos). Pendiente para `cronista`: F-714, la ficha no recoge el 32% de réplicas en dirección contraria ni la caída de d = 0,60 a 0,15; F-686, confirmar en el artículo el rango de estímulos (hasta 14). Bitácora sin podar: sigue por encima de 30 días desde 2026-10-05; pendiente resumirla en una corrida aparte. `fuentes_leidas_lobo.md` actualizado.
 
-- **2026-10-11** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **800 filas (F-1 a F-801; F-734 retirado), cero fuentes nuevas** (último cambio del ledger: 2026-10-07). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 135 pendientes → 132 tras hoy):** sorteo F-711, F-751 y F-753, leídas vía `WebSearch` (resúmenes y fichas; lectura débil, declarada). Entradas 193 (el nulo de réplicas directas pesa más que el estudio original), 194 (tras un desastre la crisis aguda se disipa en ~12 meses: importa el momento del contacto) y 195 (el hogar recorta salud y educación; el seguro vale por lo que evita recortar). F-751 y F-753 apoyan la tesis 26 sin subir su confianza (un evento, un contexto). Poda: 09-11 fusionado al resumen; Bitácora cubre 2026-09-12 a hoy. `fuentes_leidas_lobo.md` actualizado.
+- **2026-11-09** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 65 pendientes → 62 tras hoy):** sorteo F-660, F-540 y F-800, leídas vía `WebSearch` (resúmenes, fichas y comentarios; lectura débil, declarada). Entradas 280 (en conflictos reales grabados por cámaras, casi siempre alguien interviene), 281 (el «70% de cambios fracasa» no tiene respaldo: es un eco de cita) y 282 (el seguro indexado agrícola no se vende solo; pide subsidio, mejor medición y paquete con crédito). Pendiente para `cronista`: F-660, la ficha no recoge el límite de muestra (solo centros urbanos); F-800, confirmar el DOI 10.1146/annurev-resource-100516-053352. Bitácora sin podar: sigue por encima de 30 días desde 2026-10-05; pendiente resumirla en una corrida aparte. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-10** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 62 pendientes → 59 tras hoy):** sorteo F-667, F-722 y F-597, leídas vía `WebSearch` (resúmenes, fichas y metadatos; lectura débil, declarada). Entradas 283 (parte de la ley de Vierordt la produce el protocolo experimental), 284 (la brecha entre pagar y vender sobrevivió a una réplica con entrenamiento) y 285 (las simulaciones con modelos de lenguaje sirven para explorar, no confirmar). Bitácora sin podar: sigue por encima de 30 días; pendiente resumirla en una corrida aparte. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-11** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 58 pendientes → 55 tras hoy, según el recuento contra `fuentes_leidas_lobo.md`):** sorteo F-702, F-737 y F-703, leídas vía `WebSearch` (resúmenes, fichas y atlas de réplicas; lectura débil, declarada). Entradas 286 (sonreír a propósito sube poco la felicidad declarada; el método discreto del lápiz no lo prueba), 287 (elegir el boleto no crea ilusión de control en 17 experimentos con 10.825 personas) y 288 (el portapapeles pesado no sube la importancia percibida: d = 0,03 en la réplica grande). Matiz de negocio, como instinto: las dos razones clásicas para dejar que el cliente «arme su póliza» (ilusión de control y efecto IKEA) son más débiles de lo que se cita; el configurador debe justificarse por conversión medida, no por esos efectos. Pendiente para `cronista`: F-737 no recoge la refutación de Klusowski, Small y Simmons (2021) ni el volumen y páginas (32(2), 311-328, sin confirmar en fuente oficial); F-702, las fichas discrepan en el número de la revista (6(12), pp. 1731-1742, es la más repetida). **Poda hecha:** 10-05 a 10-11 fusionados en un resumen; la Bitácora diaria cubre 2026-10-12 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-12** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 55 pendientes → 52 tras hoy, contando solo las fichas cuya calificación es 🟢A):** sorteo F-674, F-691 y F-572, leídas vía `WebSearch` (resúmenes, prensa y fichas; los sitios de los autores y los repositorios no cargan en esta sesión; lectura débil, declarada). Entradas 289 (una barra de progreso animada acorta la espera percibida; sirve para esperas de segundos, no de días), 290 (que algo se active no prueba que cause el resultado; se prueba quitándolo) y 291 (los sesgos de un modelo de lenguaje caducan con la versión). Matiz de negocio, como instinto: para `lapuerta`, un modelo más nuevo no es por fuerza mejor simulando clientes, porque puede haber dejado de cometer los errores que el cliente real comete; conviene fijar la versión del modelo y volver a calibrar al cambiarla. Pendiente para `cronista`: el DOI de F-674 aparece en una búsqueda como 10.1145/1753326.1753552 y la ficha dice …1753556; sin confirmar en la fuente oficial, no lo toqué. **Poda hecha:** el 10-12 pasó al resumen; la Bitácora diaria cubre 2026-10-13 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-13** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 52 pendientes → 49 tras hoy, contando solo las fichas cuya calificación es 🟢A):** sorteo F-685, F-591 y F-577, leídas vía `WebSearch` (resúmenes, fichas y prensa; los sitios de las revistas y PubMed Central no resuelven en esta sesión; lectura débil, declarada). Entradas 292 (un promedio puede esconder dos grupos estables: mirar la distribución antes de usarlo), 293 (un catálogo de usos de IA es mapa para pilotos, no prueba de ahorro) y 294 (el puntaje de un modelo no dice el mecanismo: puede fallar por cautela o acertar por sesgo). Matiz de negocio, como instinto: al evaluar un agente conversacional, sumar a la prueba de aciertos una prueba de «compromiso», es decir, cuántas veces el agente sabe la respuesta y no la da; ese costo no aparece en las métricas de exactitud. Pendiente para `cronista`: F-591, el autor publicó actualizaciones en 2024 y 2025 que la ficha no recoge; F-685, la ficha no menciona el segundo experimento (ocho estímulos nuevos, +18 puntos con opciones cerradas). **Poda hecha:** el 10-13 pasó al resumen; la Bitácora diaria cubre 2026-10-14 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-14** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 49 pendientes → 46 tras hoy, contando solo las fichas cuya calificación es 🟢A):** sorteo F-748, F-747 y F-564, leídas vía `WebSearch` (resúmenes, fichas y prensa; lectura débil, declarada). Entradas 295 (atar un producto climático solo a las enfermedades donde el vínculo con El Niño está probado), 296 (El Niño 1997-98 duplicó los ingresos de niños por diarrea en Lima, +8% por grado; el costo de salud se mide por día y por grado) y 297 (cambiar la instrucción para ver si un modelo imita la decisión o recuerda el examen). Matiz de negocio, como instinto: dos de las tres lecturas refuerzan la tesis 26 con dato peruano, pero ambas miden salud infantil y costo hospitalario; el hueco grande sigue siendo la liquidez del hogar, que ninguna de las dos mide. Para un piloto de prevención ante El Niño 2026-27, el disparador más barato es el pronóstico de anomalía de temperatura en invierno, no el evento declarado. Pendiente para `cronista`: F-564 tiene autores y título incompletos; las fuentes de prensa dan «Liu, W. y Ding, N., *Can Centaur truly simulate human cognition?*, National Science Open 5, 20250053», con año 2025 o 2026 según la fuente; sin confirmar en la página oficial, no lo toqué. **Poda hecha:** el 10-14 pasó al resumen; la Bitácora diaria cubre 2026-10-15 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-15** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 46 pendientes → 43 tras hoy):** sorteo F-688, F-699 y F-573, leídas vía `WebSearch` (resúmenes, informes de réplica y fichas; lectura débil, declarada). Entradas 298 (un efecto robusto en el promedio puede ser inútil para clasificar personas: pedir fiabilidad test-retest antes de segmentar), 299 (la sonrisa forzada solo funcionó sin cámara: preguntar si un efecto sobrevive cuando el cliente se sabe observado) y 300 (GPT-3.5 muestra anclaje, encuadre y dotación como las personas: auditar al agente de IA con esas trampas). Matiz de negocio, como instinto: segmentar clientes por «sesgos» medidos con una prueba corta es frágil; la variable de sesgo del presente en `lapuerta` merece una pregunta abierta sobre su estabilidad. Pendiente para `cronista`: F-699 no recoge la réplica de 17 laboratorios (Wagenmakers y otros, 2016) ni el estudio de la cámara (Noah, Schul y Mayo, 2018); F-573, confirmar en el artículo publicado el estudio de anclaje. **Poda hecha:** el 10-15 pasó al resumen; la Bitácora diaria cubre 2026-10-16 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-16** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 43 pendientes → 40 tras hoy):** sorteo F-718, F-544 y F-654, leídas vía `WebSearch` (resúmenes, fichas y secundarias; lectura débil, declarada; `arxiv.org` y `ideas.repec.org` no abren desde la sesión). Entradas 301 (la memoria del cliente pesa el peor momento y el cierre, no la duración, aunque el promedio también cuenta), 302 (una muestra sintética imita bien al subgrupo promedio de Estados Unidos; la fidelidad se prueba en cada segmento) y 303 (en Milgram la gente se planta en el primer pedido de parar; en retención, el primer reclamo es el punto de quiebre). Matiz de negocio, como instinto: la validación de `lapuerta` compara marginales; la idea de fidelidad por subgrupo sugiere comparar también relaciones por segmento contra una muestra real. Pendiente para `cronista`: F-718 sin DOI en la ficha (10.1016/j.obhdp.2022.104149, visto en fichas bibliográficas; verificar contra el resumen oficial); F-718 no recoge que el promedio predice igual que el pico y el final. **Poda hecha:** el 10-16 pasó al resumen; la Bitácora diaria cubre 2026-10-17 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-17** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 40 pendientes → 37 tras hoy):** sorteo F-735, F-683 y F-690, leídas vía `WebSearch` (resúmenes, fichas y reseñas; lectura débil, declarada; los PDF de autor y las copias en gwern.net, stafforini.com e isle.hanover.edu no abren desde la sesión). Entradas 304 (la impaciencia medida mezcla desconfianza en el pago, falta de liquidez y preferencia pura; cada una pide una jugada distinta), 305 (la mitad no nota que le cambiaron al interlocutor; al pasar de bot a humano se protege el contexto, no la cara) y 306 (la cognición encarnada son seis tesis con respaldo desigual; la útil para seguros es la de descargar memoria en la pantalla). Matiz de negocio, como instinto: con la entrada 298 ya son dos lecturas que piden revisar la variable de sesgo del presente de `lapuerta`; la pregunta concreta es si conviene separarla en confianza en el pago y liquidez. No cambia ninguna confianza porque es inferencia mía, no evidencia nueva. Pendiente para `cronista`: F-683 no registra el tamaño de muestra (chico, según reseñas) ni la segunda condición con trabajadores de construcción; verificar en el texto completo. **Poda hecha:** el 10-17 pasó al resumen; la Bitácora diaria cubre 2026-10-18 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-18** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 37 pendientes → 34 tras hoy; F-149 y F-457 tienen rigor mixto y quedan fuera del sorteo A):** sorteo F-671, F-1068 y F-651, leídas vía `WebSearch` (resúmenes, fichas, nota de la APA y comentarios; lectura débil, declarada; el texto completo de F-1068 está cerrado). Entradas 307 (lo distinto se siente más largo, pero en milisegundos: no estirar el hallazgo a una espera de días), 308 (el programa de lealtad compra conducta, no actitud: la renovación comprada no repara la desconfianza) y 309 (una réplica cortada en un punto seguro mide un indicador temprano y presta el resto: igual que un piloto que proyecta la venta desde el clic). Matiz de negocio, como instinto: la entrada 308 sugiere que la tesis 28 (lealtad) debería medir recomendación además de renovación; no cambia su confianza porque el meta-análisis ya la sostenía. Pendiente para `cronista`: F-1068 no registra los coautores (vi a O'Rourke en las fichas; el resto lo recuerdo sin verificar) ni que solo había 8 efectos de intención de compra; F-671 no recoge la explicación rival de la contracción de lo repetido (Pariyadath y Eagleman). **Poda hecha:** el 10-18 pasó al resumen; la Bitácora diaria cubre 2026-10-19 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-19** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 34 pendientes → 31 tras hoy):** sorteo F-709, F-574 y F-704, leídas vía `WebSearch` (resúmenes, fichas, notas de prensa y una reseña abierta; lectura débil, declarada; los PDF en psychology.unt.edu y discovery.ucl.ac.uk no abren desde la sesión). Entradas 310 (si los defensores de un efecto diseñan la prueba y da cero, no es palanca de diseño: el agotamiento del ego no justifica acortar formularios; la fatiga declarada sí parece moderar), 311 (un modelo de lenguaje se equivoca de otra forma que una persona: clasificar sus errores antes de usarlo para simular clientes) y 312 (antes de culpar a la muestra, verificar que el efecto exista; las interacciones rasgo-tratamiento son lo primero que se cae). Matiz de negocio, como instinto: la entrada 312 pide cautela con cualquier segmentación que dependa de que un mensaje funcione «solo en cierto tipo de cliente»; toca la tesis 19 sin cambiar su confianza. Pendiente para `cronista`: F-574 no registra las tasas de acierto por modelo (GPT-4 ~69%, Claude 2 55%) ni que la mayoría de errores no fueron sesgos humanos; F-704 no registra cuántos de los diez efectos se replicaron (verificar en el texto completo). **Poda hecha:** el 10-19 pasó al resumen; la Bitácora diaria cubre 2026-10-20 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-20** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 31 pendientes → 28 tras hoy):** sorteo F-1067, F-719 y F-656, leídas vía `WebSearch` (fichas, resúmenes y prensa; lectura débil, declarada). Entradas 313 (un avance regalado acelera la meta si se siente real y se mide en proporción; tras el canje hay que reabrir meta), 314 (la repetición construye simpatía, no comprensión: más avisos no cierran la desconfianza) y 315 (quien no cree el escenario obedece más: una prueba sin nada en juego infla la aceptación). Matiz de negocio, como instinto: la entrada 315 refuerza el límite de la tesis 27 (muestras sintéticas) y el de cualquier piloto que mida aceptación sin consecuencia real; no cambia su confianza porque es inferencia mía. **Corrección al ledger (excepción permanente de metadatos):** F-1067 tenía la revista como «no confirmada»; la ficha de Columbia Business School la confirma: *Journal of Marketing Research* 43(1), 2006, pp. 39-58. La URL sigue marcada como no verificada (cambiarla requiere autorización). Pendiente para `cronista`: F-719 no registra el meta-análisis de Bornstein (1989, r ≈ 0,26); F-656 no registra la réplica crítica «True believers?». **Poda hecha:** el 10-20 pasó al resumen; la Bitácora diaria cubre 2026-10-21 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-21** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 28 pendientes → 25 tras hoy; F-149 y F-457 siguen fuera del sorteo por tener calificación mixta):** sorteo F-1077, F-1072 y F-710, leídas vía `WebSearch` (resúmenes oficiales, catálogos, reseñas y prensa; lectura débil, declarada). Entradas 316 (bajar de nivel a un cliente cuesta más lealtad de la que gana subirlo: diseñar la salida antes que los niveles), 317 (un mensaje push puede subir más el canje que la venta: medir el costo del premio) y 318 (la fama de un estudio mide novedad, no solidez: pedir muestra y réplica antes que el nombre de la revista). Matiz de negocio, como instinto: las entradas 316 y 317 afinan el borde de la tesis 28 (lealtad): un programa bien diseñado incluye cómo se pierde un beneficio y cuánto cuesta el canje que genera; no cambia su confianza Media-baja porque las dos fuentes ya la sostenían. La 316 toca también la tesis 7 (telemática): retirar un descuento por conducta se vive como pérdida. **Correcciones al ledger (excepción permanente de metadatos):** F-1072 llevaba iniciales no verificadas y la revista inferida; el resumen oficial y EconPapers confirman a Suzanne Bies, Bart J. Bronnenberg y Els Gijsbrechts, *International Journal of Research in Marketing* 38(4), 2021, pp. 877-899, DOI 10.1016/j.ijresmar.2021.02.001. F-1077 no tenía volumen ni páginas: *Journal of Marketing* 73(3), 2009, pp. 69-85, DOI 10.1509/jmkg.73.3.69. **Pendiente para `cronista`:** el resumen de F-1072 dice que «los mensajes repetidos pierden efecto o dañan»; el resumen oficial solo reporta efectos positivos en gasto y más fuertes en canje, sin mencionar daño. Corregir el hallazgo requiere autorización. **Poda hecha:** el 10-21 pasó al resumen; la Bitácora diaria cubre 2026-10-22 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-22** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 25 pendientes → 22 tras hoy; F-149 y F-457 siguen fuera del sorteo por tener calificación mixta):** sorteo F-571, F-799 y F-792, leídas vía `WebSearch` (resúmenes, reportes de trabajo y fichas; lectura débil, declarada). Entradas 319 (un modelo de lenguaje más coherente que las personas es mal espejo del cliente, y su coherencia cae al cambiar cómo se dice el precio), 320 (si bajar el precio no masifica, el freno es confianza y liquidez: la oferta de alguien de confianza subió la demanda ~36%) y 321 (el mismo seguro protege comida en el hogar pobre y patrimonio en el menos pobre). Matiz de negocio, como instinto: las entradas 320 y 321 afinan la tesis 26 (El Niño): el canal B2B2C se justifica por confianza y momento de cobro, no solo por costo, y la promesa debe cambiar según qué sacrificaría el hogar. No sube su confianza porque F-799 y F-792 ya la sostenían. La entrada 319 suma un mecanismo a la tesis 27 (muestras sintéticas) sin cambiar su confianza Media. **Pendiente para `cronista`:** F-571 no dice que el modelo probado fue GPT-3.5 Turbo (los resultados caducan con la versión). F-792 dice «sin magnitudes»; los resúmenes NBER dan 96 puntos menos de venta de activos y 49 menos de recorte de comidas (versión 2018), con cifras que cambiaron entre borradores; agregarlas al hallazgo requiere autorización. Metadatos de las tres fichas verificados; no hubo correcciones. **Poda hecha:** el 10-22 pasó al resumen; la Bitácora diaria cubre 2026-10-23 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-23** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 22 pendientes → 19 tras hoy):** sorteo F-598, F-653 y F-575, leídas vía `WebSearch` (resúmenes, PMC, preprints y comentarios críticos; lectura débil, declarada). Entradas 322 (un panel online ya no prueba que respondió una persona: el agente de IA aprueba el 99,8% de los controles de atención), 323 (la obediencia promedio de Milgram fue 43,6%, no 65%, y la movieron ocho rasgos de la situación) y 324 (que un modelo resuelva una prueba de «leer la mente» no prueba que entienda al cliente; probar con casos reformulados). Matiz de negocio, como instinto: la entrada 322 abre un riesgo nuevo para la tesis 27 (muestras sintéticas): el dato humano con que se calibra también puede estar contaminado por agentes. Para `lapuerta` esto favorece el microdato oficial y la conducta propia sobre los paneles abiertos. No cambia la confianza Media porque F-598 prueba factibilidad, no prevalencia. **Pendiente para `cronista`:** F-598 no recoge las críticas que dicen que el estudio prueba factibilidad y no escala (Research Live; APS Observer, con Sulik y Litman); F-575 no registra la crítica de Ullman (2023) aunque el hallazgo la menciona, ni que el 75% está confirmado solo en el preprint; F-653 aclara que el 43,6% es de 21 de las 23 condiciones. Metadatos de las tres fichas verificados; no hubo correcciones. **Poda hecha:** el 10-23 pasó al resumen; la Bitácora diaria cubre 2026-10-24 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-24** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 19 pendientes → 16 tras hoy):** sorteo F-694, F-724 y F-666, leídas vía `WebSearch` (resúmenes oficiales, PMC, preprint y comentarios; lectura débil, declarada). Entradas 325 (la compresa caliente no vuelve generosa a la gente: tres laboratorios, 861 personas, efecto nulo y al revés), 326 (la aversión a la pérdida existe pero se achica con el conocimiento del atributo; pesa más en el novato y en el mayor) y 327 (una espera se juzga contra las esperas previas; la consistencia del servicio pesa más que el récord). Matiz de negocio, como instinto: la entrada 326 queda en disputa con la 274 (inercia como explicación). No toca la confianza de la tesis 14, pero sugiere que el encuadre en pérdidas rinde más en el segmento con baja educación financiera, que en Perú es la mayoría. **Pendiente para `cronista`:** F-694 no recoge la respuesta de Williams ni la réplica bayesiana posterior (Chabris y otros, 2019, DOI 10.1027/1864-9335/a000361), que no está en el ledger; F-724 podría anotar que la muestra de autos es de 360 compradores y que el efecto del conocimiento es por atributo. Metadatos de las tres fichas verificados; no hubo correcciones. **Poda hecha:** el 10-24 pasó al resumen; la Bitácora diaria cubre 2026-10-25 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-25** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 16 pendientes → 13 tras hoy; F-149 y F-457 siguen fuera del sorteo por calificación mixta):** sorteo F-681, F-581 y F-662. F-581 se leyó en el texto del documento de trabajo (lectura media); F-662 y F-681 solo por resúmenes, porque los sitios del texto completo no están permitidos en la red de esta sesión (lectura débil, declarada). Entradas 328 (un pago chico puede hacer creer en lo hecho y uno grande solo compra la conducta, pero el clásico es frágil), 329 (la IA generativa acelera tareas cerradas y el 68% entrega el primer borrador sin editar; medir con el contexto real) y 330 (los principios de agrupamiento visual son sólidos y sus explicaciones viejas no; diseñar con el fenómeno). Matiz de negocio, como instinto: la entrada 329 suma un argumento a la tesis 10 (no sobreclamar precisión): si el usuario pega el borrador sin revisar, la calidad del sistema es la del modelo, y en seguros el error de contenido es el costo. La entrada 330 da a la tesis 12 un mecanismo de percepción. No sube ninguna confianza: son fuentes de otros dominios. **Pendiente para `cronista`:** F-662 debería anotar las exclusiones posteriores al tratamiento y la cifra del grupo de US$20, que difiere entre fuentes secundarias (−0,05 frente a −0,50); F-581 no registra que 68% de los tratados entregó el texto sin editar, el límite de tareas sin contexto ni el seguimiento de adopción (33% frente a 18%); el «n=453» no lo confirmé (la nota del MIT dice «más de 400»). Metadatos de las tres fichas verificados; no hubo correcciones. **Poda hecha:** el 10-25 pasó al resumen; la Bitácora diaria cubre 2026-10-26 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-26** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 13 pendientes → 10 tras hoy):** sorteo F-725, F-1069 y F-712, leídas vía `WebSearch` (resúmenes, PMC, repositorios y prensa; lectura débil, declarada). Entradas 331 (el peso de la pérdida depende del rango de montos que se muestra; la atenuación resiste, la inversión no replicó), 332 (un programa de lealtad mide siete veces menos efecto al corregir que los leales se afilian solos) y 333 (de cien réplicas, la fuerza de la evidencia original y lo sorprendente del resultado predicen qué resiste; el efecto replicado mide la mitad). Matiz de negocio, como instinto: la entrada 332 le da a la tesis 28 (lealtad) su cifra más dura —la mayor parte del efecto aparente es selección—, sin subir su confianza porque no hay prueba en Perú. La 331 suma una cuarta lectura que dice que la aversión a la pérdida cambia de tamaño con el contexto: la tesis 14 no cambia, pero ningún producto debe fijar un coeficiente. **Pendiente para `cronista`:** F-725 debería anotar la crítica de André y de Langhe (2021), la respuesta de los autores y la réplica que no logró la inversión; F-712 podría anotar que la cognitiva replicó cerca del doble que la social y que la fuerza de la evidencia original fue el mejor predictor. Metadatos de las tres fichas verificados (F-725: pp. 7-11, DOI 10.1037/xge0000039; F-1069: DOI 10.1016/j.ijresmar.2006.10.005); no hubo correcciones. **Poda hecha:** el 10-26 pasó al resumen; la Bitácora diaria cubre 2026-10-27 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-27** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 10 pendientes → 7 tras hoy):** sorteo F-715, F-743 y F-1074, leídas vía `WebSearch` (resúmenes, fichas y repositorios; lectura débil, declarada). Entradas 334 (se prefiere más dolor con mejor final, pero la prueba fue con dolor leve y breve), 335 (El Niño resta en unos países, suma en otros y sube precios en casi todos) y 336 (la caducidad de puntos sube la compra solo en el cliente con holgura para responder). Matiz de negocio, como instinto: la 335 apoya la tesis 26 por el canal de precios —al hogar le llega la inflación, no el PBI—, sin subir su confianza; la 336 suma a la tesis 28 que toda regla que presiona segmenta por capacidad de respuesta. **Pendiente para `cronista`:** F-1074 ya tiene título verificado («The Effect of Loyalty Program Expiration Policy on Consumer Behavior», pp. 537-550); F-743 puede anotar volumen 106 y pp. 37-54; F-715 debería decir que el «cerca de 70%» viene de reseñas, no del texto original. **Poda hecha:** el 10-27 pasó al resumen; la Bitácora diaria cubre 2026-10-28 a hoy. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-28** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 7 pendientes → 4 tras hoy):** sorteo F-730, F-726 y F-1078, leídas vía `WebSearch` (resúmenes y fichas; lectura débil, declarada). Entradas 337 (el esfuerzo propio sube el valor solo si la tarea termina), 338 (comparar grupos solo sobre los mismos estímulos; si no, el efecto puede ser de mezcla) y 339 (bajar de nivel destruye más rentabilidad en el mejor cliente, con datos reales de un banco). Matiz de negocio, como instinto: la 339 pasa de intención a conducta real el riesgo de diseño de niveles de la tesis 28, en un sector financiero, sin subir su confianza. **Pendiente para `cronista`:** F-1078 ya tiene autor completo (Woojung Chang), título («The Detrimental Effect of Customer Demotion on Customer Profitability in Hierarchical Loyalty Programs»), pp. 1-26 y DOI 10.15830/amj.2020.22.1.1; F-726 puede anotar que los autores originales aceptaron la crítica de medición en su respuesta. **Poda hecha:** el 10-28 pasó al resumen; la Bitácora diaria cubre 2026-10-29 a hoy. Quedan 4 fuentes 🟢A sin leer (F-680, F-708, F-736, F-742); en uno o dos días se pasa al nivel 🔵B. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-29** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición (nivel 🟢A; 4 pendientes → 1 tras hoy):** sorteo F-708, F-680 y F-736, leídas vía `WebSearch` (resúmenes, PMC y repositorios; lectura débil, declarada). Entradas 340 (el agotamiento del ego da cero en 23 laboratorios y no se rescata con el subgrupo favorable), 341 (el efecto del rojo era grande en los primeros estudios y desaparece al corregir el sesgo de publicación) y 342 (el sesgo del presente pesa más con esfuerzo que con dinero). Matiz de negocio, como instinto: la 342 sugiere que la miopía de la tesis 14 actúa más sobre el trámite que sobre la prima; no sube su confianza, pero apunta a la variable de sesgo del presente de `lapuerta`, que no distingue el tipo de costo. **Pendiente para `cronista`:** F-708 puede anotar la crítica de Baumeister y Vohs y el reanálisis de Sripada y otros (2016), cuyas cifras por subgrupo difieren entre secundarias; F-736 puede anotar el número 636 y el DOI 10.1093/ej/ueaa115 (verificados en RePEc), que hoy figuran como «fascículo no visto». **Poda hecha:** el 10-29 pasó al resumen; la Bitácora diaria cubre 2026-10-30 a hoy. Queda 1 fuente 🟢A sin leer (F-742); mañana se completa con 🔵B. `fuentes_leidas_lobo.md` actualizado.
+
+- **2026-11-30** — Corrida diaria de refinamiento. `main` al día. El prompt apunta a `registro_fuentes.md`, que no existe; el ledger vigente es `codice.md`: **845 filas (F-1 a F-1110; F-734 retirado), cero fuentes nuevas** (sin filas nuevas desde 2026-10-15). Sin cambios en tesis ni confianzas. **Intuición:** se leyó la última fuente 🟢A del ciclo (F-742) y **el nivel 🟢A quedó agotado**; se completó con dos fuentes 🔵B sorteadas entre 87 pendientes (F-517 y F-684; quedan 85). Todo vía `WebSearch` (resúmenes, repositorios y notas de prensa; lectura débil, declarada; los sitios del PDF de F-684 y de la prensa de F-517 no están permitidos en esta sesión). Entradas 343 (El Niño deprime el crecimiento más de cinco años y el Perú quedó más de 10% abajo hacia 2003: presupuestar renovaciones deprimidas, no solo siniestros), 344 (la IA mejora la idea de cada uno y vuelve parecidas las de todos: medir la diversidad del conjunto) y 345 (las cantidades se comparan por proporción: un recargo pesa según la prima de base). Matiz de negocio, como instinto: la 343 le da a la tesis 26 un horizonte —la liquidez del hogar tarda años en recuperarse—, sin subir su confianza porque mide países, no hogares. **Pendiente para `cronista`:** F-742 puede anotar el DOI 10.1126/science.adf2983 y el dato de Perú (>10% menos PBI hacia 2003); F-517 debería aclarar si la ficha corresponde a la ponencia ECCE o al artículo de 2026 en *Behaviour & Information Technology* con el mismo metaanálisis (el repositorio de Tilburg lista ambos); F-684 puede anotar que el estudio comentado es Nieder y Miller (2003; revista por confirmar). No corregí metadatos: no los verifiqué contra el resumen oficial. **Poda hecha:** el 10-30 pasó al resumen; la Bitácora diaria cubre 2026-10-31 a hoy. `fuentes_leidas_lobo.md` actualizado.
