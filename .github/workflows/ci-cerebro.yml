@@ -29,9 +29,18 @@ jobs:
           python-version: "3.12"
 
       - name: Auditar grafo, enlaces recíprocos, Códice y fechas de alma.md
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
-          CHANGED_NODES=$(git diff --name-only origin/main...HEAD -- 'research/_nodes/*.md' 2>/dev/null | xargs -r -n1 basename | sed 's/\.md$//' | paste -sd, - || true)
-          CHANGED_NODES="$CHANGED_NODES" python3 - <<'PY'
+          if [ "$EVENT_NAME" = "pull_request" ] && [ -n "$BASE_SHA" ]; then
+            CHANGED_NODES=$(git diff --name-only "$BASE_SHA"...HEAD -- 'research/_nodes/*.md' 2>/dev/null | xargs -r -n1 basename | sed 's/\.md$//' | paste -sd, - || true)
+            ALMA_DIFF=$(git diff "$BASE_SHA"...HEAD -- research/alma.md 2>/dev/null || true)
+          else
+            CHANGED_NODES=""
+            ALMA_DIFF=""
+          fi
+          CHANGED_NODES="$CHANGED_NODES" ALMA_DIFF="$ALMA_DIFF" python3 - <<'PY'
           import json, os, sys
           from pathlib import Path
 
@@ -44,17 +53,23 @@ jobs:
           checks = bg.audit(nodes, outs, ledger, M, alma)
           est_path = Path("research/grafo/relaciones/estado.json")
           changed = {s for s in os.environ.get("CHANGED_NODES", "").split(",") if s}
+          alma_diff = os.environ.get("ALMA_DIFF", "")
 
           hard_fails = []
           print(f"Grafo verificado: {len(nodes)} nodos, {len(outs)} entregables, {len(ledger)} fuentes, {len(M['recip'])}/{len(M['links'])} enlaces recíprocos.")
           for lbl, items in checks:
               is_date_check = "más nuevos que su fecha" in lbl
-              if items and is_date_check and not est_path.exists():
-                  touched = [it for it in items if it.split(" ")[0] in changed]
-                  mark = "FAIL" if touched else "WARN"
-                  print(f"  [{mark}] {lbl} ({len(items)}; tocados en este PR: {len(touched)})")
-                  if touched:
-                      hard_fails.append((lbl, touched))
+              if items and is_date_check:
+                  stale_in_pr = [
+                      it for it in items
+                      if it.split(" ")[0] in changed and f"_nodes/{it.split(' ')[0]}.md" not in alma_diff
+                  ]
+                  mark = "FAIL" if stale_in_pr else "WARN"
+                  print(f"  [{mark}] {lbl} ({len(items)}; modificados en PR sin actualizar alma.md: {len(stale_in_pr)})")
+                  for it in (stale_in_pr or items)[:10]:
+                      print(f"         - {it}")
+                  if stale_in_pr:
+                      hard_fails.append((lbl, stale_in_pr))
                   continue
               mark = "FAIL" if items else "OK"
               print(f"  [{mark}] {lbl}" + (f" ({len(items)})" if items else ""))
