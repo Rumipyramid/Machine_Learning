@@ -18,7 +18,7 @@
   **~48% desconfía** de las aseguradoras; la principal causa es la **falta de información**.
   ⚠️ *Verificación 2026-10-25: no se localizó la fuente de "23-25% confía" ni de "48% desconfía". Una encuesta de Ipsos
   citada en prensa da solo **14%** de confianza en las aseguradoras [F-1065] (rigor D). Usar estas cifras como orden de
-  magnitud ("una minoría confía") hasta encontrar el estudio original.*
+  magnitud ("una minoría confía") hasta encontrar el estudio original. Actualización 2026-11-30: los estudios gremiales de APESEG sobre el consumidor peruano confirman que la confianza en la aseguradora es el primer factor de elección (43%) y que solo ~20% cierra en digital pese a 76% de cotización online [F-1115], mostrando que encuestas sectoriales de demanda y barómetros generales de instituciones [F-1065] miden universos distintos con el mismo signo minoritario.*
 - **Tenencia:** En Perú solo **~4 de cada 10** personas tienen o tuvieron un seguro pagado en los
   últimos 2 años. El **SOAT** lidera el conocimiento (94%) [F-1] pero solo **~3.3% de los hogares** tiene
   seguro contra desastres naturales [F-5].

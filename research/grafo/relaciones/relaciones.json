@@ -2455,8 +2455,9 @@
    "id": "c_centaur_generaliza",
    "nombre": "Centaur generaliza a historias, estructuras y dominios nuevos (captura la cognición, no la forma de la tarea)",
    "tipo": "afirmacion",
-   "grado": 4,
+   "grado": 5,
    "fuentes": [
+    "F-1113",
     "F-557",
     "F-563",
     "F-564",
@@ -3528,8 +3529,9 @@
    "id": "c_impuesto_margen_ia",
    "nombre": "La IA cobra un impuesto de margen a las herramientas de diseño (H32)",
    "tipo": "afirmacion",
-   "grado": 7,
+   "grado": 8,
    "fuentes": [
+    "F-1111",
     "F-323",
     "F-421",
     "F-470",
@@ -4654,8 +4656,9 @@
    "id": "c_valoracion_ia_justificada",
    "nombre": "El alza de las acciones de IA está fundamentalmente justificada por el crecimiento",
    "tipo": "afirmacion",
-   "grado": 1,
+   "grado": 2,
    "fuentes": [
+    "F-1114",
     "F-212"
    ]
   },
@@ -6337,9 +6340,10 @@
    "id": "confianza_aseguradoras_peru",
    "nombre": "Confianza de los peruanos en las aseguradoras",
    "tipo": "resultado",
-   "grado": 1,
+   "grado": 2,
    "fuentes": [
-    "F-1065"
+    "F-1065",
+    "F-1115"
    ]
   },
   {
@@ -11951,6 +11955,15 @@
    ]
   },
   {
+   "id": "ingresos_nvidia_2026",
+   "nombre": "Ingresos auditados de NVIDIA (US$215,9B en FY2026, +65%; US$115,8B en 3T FY2027, +103,2%)",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1114"
+   ]
+  },
+  {
    "id": "ingresos_suscripcion_grupos_clientes_adobe",
    "nombre": "Ingresos de suscripción de Adobe por grupos de clientes (US$6,39B en Q2 FY2026)",
    "tipo": "resultado",
@@ -13651,6 +13664,15 @@
    "fuentes": [
     "F-470",
     "F-526"
+   ]
+  },
+  {
+   "id": "margen_bruto_figma_q3_2026",
+   "nombre": "Margen bruto de Figma en 3T 2026 (80% GAAP / 82% no-GAAP)",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1111"
    ]
   },
   {
@@ -16578,6 +16600,15 @@
    ]
   },
   {
+   "id": "preferencia_hibrida_seguros_peru",
+   "nombre": "Preferencia híbrida en seguros en Perú (76% cotiza digital, ~20% contrata digital)",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1115"
+   ]
+  },
+  {
    "id": "preferencia_humana_respuestas",
    "nombre": "Preferencias humanas entre respuestas de asistentes",
    "tipo": "constructo",
@@ -16962,8 +16993,10 @@
    "id": "procesos_no_humanos_centaur",
    "nombre": "Centaur produce salidas humanas con procesos no humanos (memoria de 256 dígitos, 1 ms)",
    "tipo": "limitacion",
-   "grado": 2,
+   "grado": 4,
    "fuentes": [
+    "F-1112",
+    "F-1113",
     "F-565"
    ]
   },
@@ -19820,8 +19853,9 @@
    "id": "sobreajuste_memorizacion",
    "nombre": "Sobreajuste: el modelo responde a la forma de la tarea, no a su significado",
    "tipo": "limitacion",
-   "grado": 2,
+   "grado": 3,
    "fuentes": [
+    "F-1112",
     "F-564",
     "F-576"
    ]
@@ -50492,11 +50526,71 @@
    "fuerza": "descriptiva",
    "fecha": "2026-11-30",
    "clase": "efecto"
+  },
+  {
+   "id": "T-2382",
+   "s": "margen_bruto_figma_q3_2026",
+   "p": "respalda",
+   "o": "c_impuesto_margen_ia",
+   "f": "F-1111",
+   "apoyo": "Figma 8-K 3T 2026: ingresos subieron +43% (US$391,4 M) y retención neta siguió en 131%, mientras el margen bruto bajó a 80% GAAP / 82% no-GAAP por inversión en IA.",
+   "lectura": "abstract",
+   "fuerza": "descriptiva",
+   "fecha": "2026-11-30",
+   "clase": "evidencia"
+  },
+  {
+   "id": "T-2383",
+   "s": "procesos_no_humanos_centaur",
+   "p": "tiene_limite",
+   "o": "sobreajuste_memorizacion",
+   "f": "F-1112",
+   "apoyo": "Bowers et al. (PNAS 2026): ajustar varianza correlacional no prueba alineamiento causal; Centaur repite 256 dígitos en memoria serial, violando límites humanos.",
+   "lectura": "abstract",
+   "fuerza": "causal",
+   "fecha": "2026-11-30",
+   "clase": "metodo"
+  },
+  {
+   "id": "T-2384",
+   "s": "c_centaur_generaliza",
+   "p": "respalda",
+   "o": "procesos_no_humanos_centaur",
+   "f": "F-1113",
+   "apoyo": "Bowers et al. (PsyArXiv 2025): simulaciones completas muestran que Centaur opera como juego de rol estadístico sobre plantillas de Psych-101, sin explicar mecanismos.",
+   "lectura": "abstract",
+   "fuerza": "causal",
+   "fecha": "2026-11-30",
+   "clase": "evidencia"
+  },
+  {
+   "id": "T-2385",
+   "s": "ingresos_nvidia_2026",
+   "p": "respalda",
+   "o": "c_valoracion_ia_justificada",
+   "f": "F-1114",
+   "apoyo": "NVIDIA FY2026 y 3T FY2027 (nov-2026): ingresos crecieron +65% (US$215,9B) y +103,2% (US$115,8B) con margen bruto ~74%, confirmando flujos reales en 2026.",
+   "lectura": "abstract",
+   "fuerza": "descriptiva",
+   "fecha": "2026-11-30",
+   "clase": "evidencia"
+  },
+  {
+   "id": "T-2386",
+   "s": "confianza_aseguradoras_peru",
+   "p": "asocia_con",
+   "o": "preferencia_hibrida_seguros_peru",
+   "f": "F-1115",
+   "apoyo": "APESEG (2022-2023): 43% prioriza confianza en la aseguradora al elegir, y aunque 76% cotiza online solo ~20% contrata por vía digital.",
+   "lectura": "abstract",
+   "fuerza": "descriptiva",
+   "fecha": "2026-11-30",
+   "clase": "efecto"
   }
  ],
  "generado": "2026-11-30",
  "cobertura": {
-  "procesadas": 1109,
-  "total": 1109
+  "procesadas": 1114,
+  "total": 1114
  }
 }

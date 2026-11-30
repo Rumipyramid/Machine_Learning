@@ -25,7 +25,7 @@
    "id": "convergencia-psicologia-economia-ia",
    "type": "node",
    "lines": 262,
-   "cites": 121,
+   "cites": 123,
    "design": false
   },
   {
@@ -179,7 +179,7 @@
    "id": "recomendaciones-acciones-2026",
    "type": "node",
    "lines": 72,
-   "cites": 10,
+   "cites": 11,
    "design": false
   },
   {
@@ -193,14 +193,14 @@
    "id": "seguros-comportamiento-mundo-peru",
    "type": "node",
    "lines": 356,
-   "cites": 30,
+   "cites": 31,
    "design": false
   },
   {
    "id": "tendencias-diseno-innovacion",
    "type": "node",
    "lines": 1125,
-   "cites": 274,
+   "cites": 275,
    "design": true
   },
   {
@@ -10227,6 +10227,51 @@
    "autor": "Chocale.cl",
    "anio": "2019",
    "huerfana": false
+  },
+  {
+   "id": "F-1111",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Form 8-K — Third Quarter 2026 Financial Results (4 nov. 2026)",
+   "autor": "Figma, Inc. (SEC)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1112",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Correlations without causation do not support claims of human–LLM alignment (*Proceedings of the National Academy of Sciences*, DOI 10.1073/",
+   "autor": "Bowers, J. S. et al.",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1113",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "On the misuse of LLMs as models of mind: A case study of Centaur (PsyArXiv; DOI 10.31234/osf.io/v9w37_v2)",
+   "autor": "Bowers, J. S.; Puebla, G.; Thorat, S.; Tsetsos, K.; Ludwig, C. J. H.",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1114",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Financial Results for Fiscal 2026 & Third Quarter Fiscal 2027 (nov. 2026)",
+   "autor": "NVIDIA Corp.",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1115",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Pulso del consumidor peruano de seguros de vida / El consumidor de seguros en la región",
+   "autor": "APESEG (Castañeda, G. & Spak, S., 2022; Morales, A. & Ortiz, R., 2023)",
+   "anio": "2023",
+   "huerfana": false
   }
  ],
  "edges": [
@@ -11690,6 +11735,11 @@
   },
   {
    "s": "back-to-basics-presentacion-milagros-2026-07-23.md",
+   "t": "proyecto-back-to-basics-ffvv-vida",
+   "k": "deriva"
+  },
+  {
+   "s": "back-to-basics-presentacion-milagros-2026-07-23.md",
    "t": "seguros-comportamiento-mundo-peru",
    "k": "deriva"
   },
@@ -11701,6 +11751,11 @@
   {
    "s": "guia-triaje-200-usuarios-sinteticos-2026-08-05.md",
    "t": "futuro-asesores-seguros-venta-digital",
+   "k": "deriva"
+  },
+  {
+   "s": "guia-triaje-200-usuarios-sinteticos-2026-08-05.md",
+   "t": "modelo-personas-sinteticas",
    "k": "deriva"
   },
   {
@@ -18592,6 +18647,31 @@
    "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1110",
    "k": "cita"
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
+   "t": "F-1111",
+   "k": "cita"
+  },
+  {
+   "s": "convergencia-psicologia-economia-ia",
+   "t": "F-1112",
+   "k": "cita"
+  },
+  {
+   "s": "convergencia-psicologia-economia-ia",
+   "t": "F-1113",
+   "k": "cita"
+  },
+  {
+   "s": "recomendaciones-acciones-2026",
+   "t": "F-1114",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1115",
+   "k": "cita"
   }
  ],
  "meta": {
@@ -18918,6 +18998,16 @@
      "C": 17,
      "D": 17,
      "E": 2
+    }
+   },
+   {
+    "fecha": "2026-11-30",
+    "nuevas": 5,
+    "acumuladas": 1114,
+    "AB": 5,
+    "rigor": {
+     "A": 3,
+     "B": 2
     }
    }
   ],
@@ -24020,10 +24110,10 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1109,
+    "fuentes": 1114,
     "rigor": {
-     "B": 196,
-     "A": 363,
+     "B": 198,
+     "A": 366,
      "C": 240,
      "D": 249,
      "?": 15,
@@ -24032,8 +24122,8 @@
     "nodes": 31,
     "outputs": 5,
     "wikilinks": 238,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 1079,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1084,
     "diseno": {
      "hyp": {
       "abierta": 16,
@@ -24051,10 +24141,10 @@
      },
      "iterations": 9,
      "lines": 1125,
-     "cites": 452
+     "cites": 453
     },
     "fecha": "2026-11-30",
-    "commit": "cb930bf",
+    "commit": "4e3dc98",
     "fuente": "git"
    }
   ],

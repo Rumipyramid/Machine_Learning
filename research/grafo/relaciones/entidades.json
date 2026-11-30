@@ -6179,6 +6179,11 @@
   "nombre": "Ingresos de Mind Gym (FY2025 £38,6M −14%; FY2026 £29,9M −23%)",
   "tipo": "resultado"
  },
+ "ingresos_nvidia_2026": {
+  "id": "ingresos_nvidia_2026",
+  "nombre": "Ingresos auditados de NVIDIA (US$215,9B en FY2026, +65%; US$115,8B en 3T FY2027, +103,2%)",
+  "tipo": "resultado"
+ },
  "ingresos_suscripcion_grupos_clientes_adobe": {
   "id": "ingresos_suscripcion_grupos_clientes_adobe",
   "nombre": "Ingresos de suscripción de Adobe por grupos de clientes (US$6,39B en Q2 FY2026)",
@@ -7057,6 +7062,11 @@
  "margen_bruto_figma": {
   "id": "margen_bruto_figma",
   "nombre": "Margen bruto de Figma",
+  "tipo": "resultado"
+ },
+ "margen_bruto_figma_q3_2026": {
+  "id": "margen_bruto_figma_q3_2026",
+  "nombre": "Margen bruto de Figma en 3T 2026 (80% GAAP / 82% no-GAAP)",
   "tipo": "resultado"
  },
  "margen_salud_eeuu": {
@@ -8572,6 +8582,11 @@
  "preferencia_guia_humana_seguros": {
   "id": "preferencia_guia_humana_seguros",
   "nombre": "Preferencia por guía profesional humana en decisiones clave de seguros",
+  "tipo": "resultado"
+ },
+ "preferencia_hibrida_seguros_peru": {
+  "id": "preferencia_hibrida_seguros_peru",
+  "nombre": "Preferencia híbrida en seguros en Perú (76% cotiza digital, ~20% contrata digital)",
   "tipo": "resultado"
  },
  "preferencia_humana_respuestas": {
