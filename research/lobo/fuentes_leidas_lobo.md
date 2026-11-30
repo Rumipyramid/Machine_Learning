@@ -360,3 +360,6 @@
 | F-708 | 🟢 A | 2026-11-29 | Intuición 340 — una réplica de 23 laboratorios que da cero no se rescata con el subgrupo favorable; declarar el segmento antes de mirar (resúmenes, PMC y prensa; lectura débil) |
 | F-680 | 🟢 A | 2026-11-29 | Intuición 341 — el efecto que se achica a medida que se acumulan estudios se está desinflando; el color sirve por contraste, no por «activación» (resumen y PMC; lectura débil) |
 | F-736 | 🟢 A | 2026-11-29 | Intuición 342 — el sesgo del presente pesa más con esfuerzo que con dinero; atacar el trámite antes que el precio (resúmenes RePEc/Caltech/CESifo; lectura débil) |
+| F-742 | 🟢 A | 2026-11-30 | Intuición 343 — el costo de un desastre dura más de cinco años; presupuestar renovaciones y cobranza deprimidas, no solo siniestros (resumen y notas de Dartmouth/NSF; lectura débil). Cierra el nivel 🟢A del ciclo |
+| F-517 | 🔵 B | 2026-11-30 | Intuición 344 — la IA mejora la idea individual y homogeniza el conjunto; medir la dispersión de las propuestas (repositorio y resúmenes; lectura débil) |
+| F-684 | 🔵 B | 2026-11-30 | Intuición 345 — las cantidades se comparan por proporción; diseñar recargos y escalas en saltos proporcionales (resúmenes y citas; lectura débil) |
