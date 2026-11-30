@@ -1,0 +1,63 @@
+name: Sincronizar paneles de Mu y del grafo
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "research/alma.md"
+      - "research/_nodes/**"
+      - "research/_outputs/**"
+      - "research/fuentes/codice.md"
+      - "research/lobo/**"
+      - "research/grafo/relaciones/**"
+      - "research/grafo/build_grafo.py"
+      - "research/grafo/mu.py"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-mu-main
+  cancel-in-progress: false
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+
+jobs:
+  regenerar:
+    name: Regenerar ESTADO.md, grafo y panel Mu
+    runs-on: ubuntu-latest
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    steps:
+      - name: Checkout con historial completo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python 3.12 (stdlib)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerar vistas derivadas del grafo y de Mu
+        run: |
+          if [ -f research/grafo/relaciones/relaciones.py ]; then
+            python3 research/grafo/relaciones/relaciones.py render
+          fi
+          python3 research/grafo/build_grafo.py
+          if [ -f research/grafo/mu.py ]; then
+            python3 research/grafo/mu.py
+          fi
+
+      - name: Guardar paneles actualizados si hubo cambios
+        run: |
+          git config user.name "mu-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add research/grafo/
+          if git diff --cached --quiet; then
+            echo "Los paneles de Mu y del grafo ya estaban al día."
+          else
+            git commit -m "chore(mu): regenerar ESTADO.md, grafo y mu.html [skip ci]"
+            git push origin HEAD:main
+          fi

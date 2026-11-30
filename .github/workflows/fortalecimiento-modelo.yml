@@ -11,27 +11,52 @@ permissions:
   contents: write
   pull-requests: write
 
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+
 jobs:
   reporte:
     runs-on: ubuntu-latest
     steps:
+      - name: Verificar configuración de ANTHROPIC_API_KEY
+        id: api_key
+        env:
+          CHECK_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$CHECK_KEY" ]; then
+            echo "has_key=false" >> "$GITHUB_OUTPUT"
+            cat <<'EOF' >> "$GITHUB_STEP_SUMMARY"
+          ### Ciclo quincenal omitido sin error
+
+          El secreto `ANTHROPIC_API_KEY` no está configurado en **Settings → Secrets and variables → Actions**.
+          Configúralo cuando quieras reactivar los reportes quincenales automáticos de `generate_report.py`.
+          EOF
+          else
+            echo "has_key=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Checkout
+        if: steps.api_key.outputs.has_key == 'true'
         uses: actions/checkout@v4
 
       - name: Setup Python
+        if: steps.api_key.outputs.has_key == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Instalar dependencias
+        if: steps.api_key.outputs.has_key == 'true'
         run: pip install --quiet "anthropic>=0.69"
 
       - name: Generar reporte (investigación + propuestas)
+        if: steps.api_key.outputs.has_key == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python research/updates/generate_report.py
 
       - name: Commit del reporte al códice
+        if: steps.api_key.outputs.has_key == 'true'
         run: |
           git config user.name "lapuerta-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -48,7 +73,7 @@ jobs:
       # siguen siendo código reescrito por un LLM sin ojo humano previo -> en vez de
       # pushear directo a main, van en un PR aparte para revisión antes de mergear.
       - name: PR con variables Alta aplicadas al modelo (si hubo)
-        if: always()
+        if: steps.api_key.outputs.has_key == 'true' && always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
