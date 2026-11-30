@@ -12,9 +12,9 @@
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
 | Fuentes en el ledger | 1109 | 🟢A 363 · 🔵B 196 · 🟡C 240 · 🟠D 249 · 🔴E 46 · otras/sin clasificar 15 |
 | Aristas wikilink (node→node) | 238 | recíprocas: 238 de 238 (100%) |
-| Fuentes citadas por ≥1 node | 1071 de 1109 | 97% del ledger; **38 viven solo en el ledger** |
-| Fuentes citadas por ≥2 nodes (transversales) | 222 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1064 de 1109 fuentes (96%) | 2323 relaciones · 126 barridos · detalle en `relaciones/RELACIONES.md` |
+| Fuentes citadas por ≥1 node | 1079 de 1109 | 97% del ledger; **30 viven solo en el ledger** |
+| Fuentes citadas por ≥2 nodes (transversales) | 223 | evidencia reutilizada entre temas |
+| **Grafo semántico** (relaciones extraídas) | 1109 de 1109 fuentes (100%) | 2381 relaciones · 131 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -23,31 +23,31 @@
 |---|---|---|
 | Iteraciones de bitácora | 9 (2026-07-26, 2026-07-29, 2026-08-02, 2026-10-02, 2026-10-12) | cuántas veces se confrontó el node |
 | Tamaño | 1,125 líneas | crecimiento ≠ calidad; ver trazabilidad |
-| Fuentes citadas explícitamente | 444 | F-n individuales dentro del node |
-| …de rigor A/B | 229 (52%) | solidez de la base |
+| Fuentes citadas explícitamente | 452 | F-n individuales dentro del node |
+| …de rigor A/B | 229 (51%) | solidez de la base |
 | Hipótesis vivas | 36: abierta 16 · parcial 14 · respaldada 2 · refutada 4 | tablero §6 |
 | **Falsabilidad ejercida** | 56% (20/36) | hipótesis que ya se movieron de `abierta` |
 | **Tasa de autocorrección** | 20% (4/20) | de las resueltas, cuántas se refutaron: 0% sostenido sería señal de confirmación sesgada |
 | Reglas de criterio | 22 | §7 |
 | **Trazabilidad de reglas** | 100% (22/22) | reglas con ≥1 F-n en su propio párrafo |
 | Escala de madurez §5 | 🟢 16 · 🟡 10 · 🔴 15 · ⚔️ 4 | dónde está el peso de la evidencia |
-| **Huérfanos de cita** | 8 de 181 (4%) | fuentes en los rangos de diseño/innovación (CLAUDE.md) registradas pero **sin cita individual** en el node (pueden estar en un rango 'F-a a F-b' o en otro node) |
+| **Huérfanos de cita** | 0 de 181 (0%) | fuentes en los rangos de diseño/innovación (CLAUDE.md) registradas pero **sin cita individual** en el node (pueden estar en un rango 'F-a a F-b' o en otro node) |
 | …de ellos citados en otro node | 0 | no están perdidos, solo fuera del node de diseño |
 
 **Vecinos por evidencia compartida** (candidatos a conexión; ✅ = ya enlazado por wikilink):
 
 | Node | F-n compartidas | Jaccard | Enlazado |
 |---|---|---|---|
-| `conducta-humano-ia` | 27 | 0.058 | ✅ |
+| `conducta-humano-ia` | 27 | 0.057 | ✅ |
 | `proyecto-back-to-basics-ffvv-vida` | 19 | 0.041 | ✅ |
 | `convergencia-psicologia-economia-ia` | 11 | 0.02 | ✅ |
 | `fenomenos-psicologicos` | 10 | 0.018 | ✅ |
 | `behavioral-design-estado-disciplina` | 9 | 0.02 | ✅ |
-| `evaluacion-calidad-agentes-conversacionales-ia` | 8 | 0.018 | ✅ |
-| `material-visual-venta-consultiva` | 8 | 0.018 | ✅ |
+| `evaluacion-calidad-agentes-conversacionales-ia` | 8 | 0.017 | ✅ |
+| `material-visual-venta-consultiva` | 8 | 0.017 | ✅ |
 | `mecanismos-seguros-salud` | 7 | 0.014 | ✅ |
 | `glosario-seguro-vida-peru` | 4 | 0.009 | ✅ |
-| `seguros-comportamiento-mundo-peru` | 4 | 0.009 | ✅ |
+| `seguros-comportamiento-mundo-peru` | 4 | 0.008 | ✅ |
 | `transicion-venta-fria-a-opt-in` | 4 | 0.008 | ✅ |
 | `glosario-seguro-salud-peru` | 3 | 0.007 | ✅ |
 | `fenomeno-el-nino-impacto-personas` | 2 | 0.004 | ❌ sin enlace |
@@ -149,7 +149,7 @@
 | 2026-11-03 | `b66993f` | 845 | 20 | 5 | 124 | 738 | 2002 | 15 | 20 | 22 |
 | 2026-11-08 | `2b5bc24` | 1064 | 30 | 5 | 230 | 1027 | 1124 | 16 | 20 | 22 |
 | 2026-11-09 | `b36b1e2` | 845 | 20 | 5 | 124 | 738 | 2002 | 15 | 20 | 22 |
-| 2026-11-30 | `5265aed` | 1109 | 31 | 5 | 238 | 1071 | 1125 | 16 | 20 | 22 |
+| 2026-11-30 | `cb930bf` | 1109 | 31 | 5 | 238 | 1079 | 1125 | 16 | 20 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -180,8 +180,8 @@
 
 | Node | Líneas | F-n citadas | A/B | Enlaces ent./sal. | Última modif. visible (git) | alma |
 |---|---|---|---|---|---|---|
-| `tendencias-diseno-innovacion` | 1125 | 266 | 139 | 25/25 | 2026-11-30 | 2026-11-30 v4.1 |
-| `diseno-producto-digital` | 781 | 148 | 60 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
+| `tendencias-diseno-innovacion` | 1125 | 274 | 139 | 25/25 | 2026-11-30 | 2026-11-30 v4.1 |
+| `diseno-producto-digital` | 781 | 149 | 60 | 5/5 | 2026-11-30 | 2026-11-30 v1.0 |
 | `convergencia-psicologia-economia-ia` | 262 | 121 | 51 | 14/14 | 2026-10-25 | 2026-10-25 v1.0 |
 | `fenomenos-psicologicos` | 562 | 115 | 112 | 11/11 | 2026-11-30 | 2026-11-30 v1.0 |
 | `conciencia-cuantica` | 352 | 72 | 36 | 3/3 | 2026-10-10 | 2026-10-10 v1.0 |

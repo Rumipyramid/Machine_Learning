@@ -1,6 +1,6 @@
 # 🧬 Grafo semántico del códice — RELACIONES
 
-*Generado 2026-10-25 por `relaciones.py render`. No editar a mano. Cada relación vive en `triples.jsonl` con fuente F-n, apoyo, nivel de lectura y fuerza.*
+*Generado 2026-11-30 por `relaciones.py render`. No editar a mano. Cada relación vive en `triples.jsonl` con fuente F-n, apoyo, nivel de lectura y fuerza.*
 
 > **Transparencia:** una relación aquí es lo que *una fuente dice*, no un hecho. `lectura=ficha` significa que solo se leyó el resumen del ledger; `abstract` que se leyó el resumen real de la fuente; `completa`, el texto íntegro. Un cruce entre fuentes es una *coincidencia de entidades*, no una prueba de que las fuentes sean compatibles.
 
@@ -8,33 +8,33 @@
 
 | | |
 |---|---|
-| Fuentes procesadas | **1060 de 1060** (100.0%) |
-| …del cerebro de diseño (citadas en el node) | 441 de 441 |
-| …por rigor | A 347/347 · B 193/193 · C 229/229 · D 233/233 · E 43/43 |
-| Barridos | 125 |
-| Entidades | 2231 |
-| Relaciones | 2319 |
-| Nivel de lectura | ficha 1297 · abstract 1013 · completa 9 |
-| Fuerza de las afirmaciones | descriptiva 1343 · observacional 353 · teorica 318 · causal 305 |
+| Fuentes procesadas | **1109 de 1109** (100.0%) |
+| …del cerebro de diseño (citadas en el node) | 452 de 452 |
+| …por rigor | A 363/363 · B 196/196 · C 240/240 · D 249/249 · E 46/46 |
+| Barridos | 131 |
+| Entidades | 2276 |
+| Relaciones | 2381 |
+| Nivel de lectura | abstract 1425 · ficha 947 · completa 9 |
+| Fuerza de las afirmaciones | descriptiva 1372 · observacional 369 · causal 322 · teorica 318 |
 
 ## 2. Relaciones por tipo
 
 | Relación | Clase | n |
 |---|---|---|
-| `tiene_limite` | metodo | 500 |
-| `aumenta` | efecto | 299 |
-| `aplica_a` | estructura | 260 |
-| `asocia_con` | efecto | 230 |
-| `reduce` | efecto | 186 |
-| `respalda` | evidencia | 150 |
-| `es_tipo_de` | estructura | 125 |
-| `parte_de` | estructura | 105 |
-| `mide` | metodo | 102 |
+| `tiene_limite` | metodo | 505 |
+| `aumenta` | efecto | 316 |
+| `aplica_a` | estructura | 262 |
+| `asocia_con` | efecto | 242 |
+| `reduce` | efecto | 192 |
+| `respalda` | evidencia | 152 |
+| `es_tipo_de` | estructura | 129 |
+| `parte_de` | estructura | 108 |
+| `mide` | metodo | 105 |
+| `refuta` | evidencia | 103 |
 | `origina_en` | metodo | 102 |
-| `refuta` | evidencia | 102 |
-| `contradice` | evidencia | 72 |
-| `modera` | efecto | 64 |
-| `media` | efecto | 22 |
+| `contradice` | evidencia | 74 |
+| `modera` | efecto | 67 |
+| `media` | efecto | 24 |
 
 ## 3. Convergencias: entidades sostenidas por ≥2 fuentes
 
@@ -67,6 +67,7 @@
 | Cifra vista solo en fuentes secundarias, sin acceso al documento original | F-129, F-130, F-133, F-186, F-189, F-196, F-1023, F-1025 |
 | Cifra autorreportada por la empresa o su proveedor, no auditada independientemente | F-332, F-350, F-351, F-354, F-371, F-373, F-905, F-907 |
 | Prototipado con IA ('vibe coding') | F-892, F-894, F-895, F-897, F-898, F-899, F-904, F-906 |
+| Programa de lealtad en comercio minorista (retail) | F-1068, F-1069, F-1070, F-1095, F-1100, F-1104, F-1105, F-1107 |
 | Confianza en la IA | F-187, F-242, F-492, F-583, F-614, F-876, F-878 |
 | Sobre-confianza en la IA | F-60, F-244, F-245, F-246, F-502, F-520, F-886 |
 | Cambio de actitud de las personas | F-489, F-490, F-494, F-499, F-542, F-662, F-663 |
@@ -99,8 +100,12 @@
 | Lo digital potencia al agente o intermediario de seguros, no lo reemplaza | F-360, F-361, F-364, F-368, F-369, F-377 |
 | Fuente con interés propio en la conclusión (vende el producto o promueve la teoría) | F-638, F-643, F-644, F-845, F-868, F-870 |
 | Cifra autodeclarada por la propia organización, sin verificación independiente | F-639, F-645, F-858, F-862, F-863, F-866 |
+| Ventas e ingresos por cliente en retail | F-1071, F-1072, F-1075, F-1079, F-1080, F-1096 |
+| Programa Starbucks Rewards (rediseños 2016 y 2026) | F-1088, F-1089, F-1090, F-1095, F-1096, F-1097 |
+| Programas de puntos de retail en Latinoamérica (CMR/Fpuntos, Puntos Cencosud, Monedero) | F-1099, F-1100, F-1101, F-1102, F-1103, F-1110 |
 | El estándar de reporting se degrada donde hay presión de IA (H16) | F-306, F-322, F-428, F-456, F-527 |
 | Adulación de la IA (sycophancy) | F-488, F-495, F-496, F-501, F-604 |
+| Aversión a la pérdida (la función de valor es más empinada para pérdidas) | F-221, F-578, F-724, F-727, F-1077 |
 | Centaur: LLM afinado con Psych-101 (160 experimentos, >60 mil participantes, >10 M de elecciones) | F-557, F-563, F-565, F-599, F-600 |
 | Las respuestas sintéticas con LLM tienen menos varianza que las humanas | F-552, F-553, F-559, F-560, F-571 |
 | Verificador de síntomas electrónico (symptom checker, p. ej. Omaolo) | F-42, F-50, F-51, F-62, F-63 |
@@ -123,6 +128,10 @@
 | Cierre de labs de innovación corporativos (Walmart Store No. 8, IKEA SPACE10, General Mills G-Works, GM Arizona) | F-457, F-463, F-958, F-960, F-962 |
 | Las metas de innovación se anuncian y no se reportan (H30) | F-460, F-529, F-532, F-1057, F-1058 |
 | Capital de riesgo invertido en investigación sintética | F-617, F-619, F-620, F-621, F-622 |
+| Gamificación | F-916, F-1071, F-1082, F-1083, F-1106 |
+| Canje efectivo de recompensas en programas de lealtad | F-1066, F-1072, F-1073, F-1079, F-1107 |
+| Frecuencia de compra del cliente en retail | F-1067, F-1070, F-1073, F-1074, F-1083 |
+| Rechazo y quejas públicas de clientes ante cambios del programa (backlash) | F-1087, F-1088, F-1090, F-1091, F-1092 |
 | Explicabilidad de la IA (explicaciones) | F-242, F-243, F-244, F-246 |
 | Ingresos de Figma Q2 2026 (+48%) | F-303, F-420, F-469, F-527 |
 | ARR de Lovable | F-426, F-427, F-471, F-472 |
@@ -133,7 +142,6 @@
 | Nudges a escala (nudge units) | F-21, F-26, F-968, F-976 |
 | Adopción de la telemedicina en Perú | F-40, F-41, F-48, F-52 |
 | Conductas de salud (dejar de fumar, actividad física, adherencia) | F-99, F-100, F-638, F-1042 |
-| Aversión a la pérdida (la función de valor es más empinada para pérdidas) | F-221, F-578, F-724, F-727 |
 | Carga cognitiva sobre la memoria de trabajo | F-228, F-513, F-668, F-682 |
 | Confianza del consumidor en la aseguradora | F-334, F-335, F-336, F-356 |
 | Centaur generaliza a historias, estructuras y dominios nuevos (captura la cognición, no la forma de la tarea) | F-557, F-563, F-564, F-565 |
@@ -165,6 +173,7 @@
 | Eco de cita: varias vitrinas repiten una misma fuente | F-458, F-528, F-535, F-541 |
 | Startups de investigación sintética (encuestados y gemelos con IA) | F-617, F-619, F-621, F-622 |
 | Lo que crece es la IA como canal de descubrimiento, no las compras hechas por agentes | F-634, F-876, F-878, F-879 |
+| Autoselección de participantes (quienes eligen participar difieren de quienes no) | F-638, F-1069, F-1076, F-1098 |
 | Estimación de analista o base de datos privada, no auditada | F-640, F-864, F-867, F-875 |
 | El estudio de anestesia en ratas (2024) apoya la base cuántica de la conciencia (Orch-OR) | F-838, F-840, F-842, F-843 |
 | Cobertura mediática de 2024 del estudio de microtúbulos y anestesia | F-839, F-840, F-841, F-842 |
@@ -177,6 +186,8 @@
 | Proyección, no medición ex post | F-957, F-967, F-973, F-974 |
 | Laboratorios de innovación pública | F-959, F-960, F-961, F-1052 |
 | Etiquetado frontal de advertencia en alimentos (sellos u octógonos) | F-1005, F-1006, F-1007, F-1008 |
+| Los programas de lealtad de retail aumentan de forma sustancial la compra incremental | F-1068, F-1069, F-1070, F-1076 |
+| Participación y preferencia autorreportada en programas de fidelización | F-1103, F-1104, F-1105, F-1109 |
 | Relación innovación → desempeño | F-238, F-439, F-525 |
 | Éxito de proyectos de innovación | F-239, F-441, F-461 |
 | Desempeño complementario humano-IA | F-243, F-244, F-516 |
@@ -323,6 +334,14 @@
 | Rehabilitación de lotes baldíos (limpieza, corte de pasto o siembra de verde) | F-1014, F-1015, F-1016 |
 | Economía circular (cerrar ciclos de material: reuso, remanufactura, reciclaje) | F-1028, F-1031, F-1040 |
 | Afirmaciones ambientales vagas, engañosas o infundadas (greenwashing) | F-1033, F-1036, F-1037 |
+| Brecha mundial de protección de seguros | F-1062, F-1063, F-1064 |
+| Lealtad conductual del consumidor (recompra y cuota de gasto) | F-1068, F-1076, F-1077 |
+| Estructura y diseño del programa de lealtad e industria | F-1068, F-1101, F-1110 |
+| Cuota de gasto (share of wallet) en cadenas de supermercado | F-1069, F-1093, F-1109 |
+| Insignias digitales (badges) en programas de retail | F-1071, F-1084, F-1085 |
+| Programa de membresía o suscripción de pago en retail | F-1080, F-1081, F-1098 |
+| Las mecánicas de gamificación e insignias elevan las ventas de retail de forma consistente | F-1082, F-1084, F-1108 |
+| Devaluación de puntos o endurecimiento de umbrales de canje | F-1087, F-1089, F-1091 |
 | Efectividad de diseño industrial | F-237, F-997 |
 | Firmas públicas de EE.UU. (n=1.659, 1980-2015) | F-237, F-238 |
 | Susceptibilidad a dark patterns | F-241, F-251 |
@@ -544,6 +563,7 @@
 | Ineficiencia percibida de los servicios de salud | F-38, F-45 |
 | Tiempos de espera para citas en EsSalud | F-45, F-46 |
 | Farmacias y boticas privadas del Perú (30.000+) | F-47, F-49 |
+| InkaFarma + Mifarma (InRetail/Intercorp) | F-49, F-1099 |
 | Código de Protección y Defensa del Consumidor (Perú) | F-72, F-73 |
 | Marketing de permiso (permission marketing) | F-74, F-75 |
 | Programa de referidos (contacto a personas referidas por la empresa o una agencia) | F-76, F-77 |
@@ -610,6 +630,7 @@
 | El insurtech de consumo con IA en suscripción es rentable (tesis única) | F-450, F-451 |
 | Meta de BCP: 10% de nuevos ingresos de innovación disruptiva | F-460, F-529 |
 | Fecha mal atribuida a un evento o meta (falsa señal de tendencia) | F-460, F-467 |
+| Incentivo estructural del emisor: vive de que el tema siga en debate | F-463, F-1108 |
 | Las cifras anglosajonas se importan al español sin su fuente ni descuento (H20) | F-464, F-528 |
 | Contenido no verificado de primera mano (lectura completa bloqueada) | F-464, F-528 |
 | Indicadores visuales de incertidumbre o confianza en salidas de LLM | F-520, F-885 |
@@ -663,6 +684,7 @@
 | Ingresos anualizados de Vercel (~US$340 millones, mar-2026) | F-906, F-907 |
 | Conducta de compra observada | F-911, F-915 |
 | Efecto de largo plazo de un cambio de producto | F-923, F-934 |
+| Comparación entre grupos que se eligieron solos (autoselección) | F-924, F-1097 |
 | Duolingo | F-927, F-928 |
 | Productividad por tarea con IA generativa | F-936, F-938 |
 | Crecimiento de la productividad laboral agregada (G7) | F-937, F-938 |
@@ -695,6 +717,13 @@
 | Industria de la moda y la confección | F-1037, F-1038 |
 | Presupuesto participativo municipal | F-1043, F-1044 |
 | Diseño participativo de sistemas de IA y aprendizaje automático | F-1046, F-1047 |
+| Penetración de seguros en Latinoamérica (3,2% del PBI en 2024) | F-1063, F-1064 |
+| Efecto de progreso dotado (avance inicial artificial hacia la meta) | F-1066, F-1067 |
+| Retención de clientes en programas de retail | F-1067, F-1092 |
+| Bajar de nivel a un cliente en un programa jerárquico (customer demotion) | F-1077, F-1078 |
+| Compra no planificada o por impulso en comercio electrónico | F-1081, F-1085 |
+| Mecánicas de colaboración y reto en compra grupal en línea | F-1086, F-1106 |
+| Precios diferenciados para miembros en supermercados del Reino Unido (Clubcard/Nectar) | F-1093, F-1094 |
 
 ## 4. Tensiones declaradas (`contradice` / `refuta`)
 
@@ -915,7 +944,7 @@
   - Tensión parcial: 68,21% (USIL, antiinflamatorios) frente a ~20% (Infobae 2026); posible diferencia de definición (clase de fármaco vs. automedicación general).
   - *Resolución (2026-10-25):* Las dos cifras son prensa sin método. La encuesta oficial ENSUSALUD 2015 (INEI, vía F-1056) reporta 54,8% de compra sin receta: el ~20% no se sostiene; el 68% es específico de antiinflamatorios. Usar el dato del INEI y su año.
 - **Evaluación en The Lancet del sistema de triage de Babylon Health (2020)** —refuta→ **Los sistemas de triage/diagnóstico con IA rinden igual o mejor que los médicos humanos** (F-50, observacional) · **estado: matizada**
-  - Según The Lancet, Babylon 'no ofreció evidencia convincente de desempeñarse mejor que médicos humanos en ninguna situación realista' y pudo rendir significativamente peor.
+  - Carta en The Lancet: el estudio de Babylon no ofrece evidencia convincente de rendir mejor que los médicos 'en ninguna situación realista'. Podría rendir bastante peor. Se basó en 100 casos simulados, no en pacientes reales.
   - *Resolución (2026-10-11):* F-50 (Lancet) muestra que Babylon no probó superar a médicos en situaciones realistas y pudo rendir peor. Eso refuta a Babylon, no a todo triage con IA: es ausencia de evidencia en un sistema. Revisar el texto completo (la crítica original es de 2018, la ficha dice 2020).
 - **La gente no asegura riesgos de baja probabilidad y alta consecuencia (catástrofes): rompecabezas del subaseguramiento** —contradice→ **La gente sobreasegura eventos de alta probabilidad y baja consecuencia** (F-84, teorica) · **estado: alcance_distinto**
   - Tensión parcial: el seguro de catástrofes, el más racional de tener, es el 'anti-ejemplo' del seguro más comprado, mientras los riesgos menores se sobreaseguran.
@@ -945,7 +974,7 @@
   - Grand View: corretaje global de USD 335.870 M (2025) a USD 695.030 M (2033), CAGR 9,6%, sin señal de declive en ninguna región grande.
   - *Resolución (2026-10-11):* F-190 (Grand View, C) proyecta que el corretaje global crece 9,6% anual hasta 2033. Eso mide tamaño absoluto proyectado (incluye seguros comerciales), no participación frente al canal digital: ambos pueden crecer. No choca con la tesis de desplazamiento. (juicio sobre lectura de ficha)
 - **Varios de los tickers más mencionados tienen fundamentales débiles** —refuta→ **Lo más mencionado en redes es señal de compra** (F-210, descriptiva) · **estado: refutacion_directa**
-  - La propia fuente aclara que 'trending no es lo mismo que señal de compra': algunos de los más mencionados tienen fundamentales débiles pese al ruido.
+  - AltIndex aclara que estar en tendencia es una lectura en tiempo real de dónde se concentra la atención, útil como contexto, y no una recomendación de compra.
   - *Resolución (2026-10-11):* F-210 (AltIndex, C) advierte de forma explícita que 'trending no es señal de compra': varios tickers muy mencionados tienen fundamentales débiles. Es un descargo del propio emisor, no una prueba con retornos; para medir el efecto haría falta comparar retornos de los más mencionados. (juicio sobre lectura de ficha)
 - **El alza de las acciones de IA está fundamentalmente justificada por el crecimiento** —contradice→ **Las acciones de IA están sobrevaluadas, con riesgo de burbuja** (F-212, teorica) · **estado: mecanismo_en_disputa**
   - Goldman Sachs y J.P. Morgan sostienen que el crecimiento está fundamentalmente justificado; otros analistas ven burbuja: divergencia abierta entre bancos grandes.
@@ -990,10 +1019,10 @@
   - El loss ratio de Lemonade pasó de 166% (2017) a 86% (2019) y ~90% (2021-22): años después del IPO seguía sobre 85-90%; digitalizar sin agentes no resolvió la economía del seguro.
   - *Resolución (2026-10-11):* F-361 (deck interno, D, sin fuente primaria): loss ratio de Lemonade 166%→~90% en 2017-22. Muestra que IA sin agentes no lo resolvió entonces; pero F-450 reporta 74% en 2025 y F-189 62% en Q1 2026. Hubo mejora lenta; la tesis no se cumplió, tampoco está cerrada. (juicio sobre lectura de ficha)
 - **Bestow vende su aseguradora directa al consumidor (2024) y pivota a software B2B para aseguradoras** —refuta→ **La venta digital directa de seguro de vida es un modelo de negocio viable** (F-366, descriptiva) · **estado: matizada**
-  - Bestow vendió Bestow Life Insurance Company a Sammons Financial en 2024 y pasó a vender software B2B: abandonó la venta digital directa que la hizo conocida.
+  - Bestow anunció en mayo de 2024 la venta de su aseguradora de vida a Sammons Financial Group, para seguir con su estrategia de software empresarial (SaaS) sin aseguradora propia.
   - *Resolución (2026-10-11):* F-366 (C): Bestow vendió su aseguradora directa y pasó a software B2B. Pero Ethos (F-362) muestra ingresos +52% y margen EBITDA 23% en venta digital de vida. El modelo es viable para algunos, no garantizado; el pivote de Bestow puede ser estratégico. (juicio sobre lectura de ficha)
 - **Adquisición mayoritaria de Singlife por Sumitomo Life (dic-2023, US$1.210M; valuación ~US$3.440M)** —refuta→ **Las aseguradoras digital-first se sostienen como competidoras independientes de las incumbentes** (F-367, descriptiva) · **estado: matizada**
-  - El desenlace mayor de la insignia digital-first de Singapur fue ser absorbida por una aseguradora japonesa tradicional (US$1.210M en dic-2023), no seguir independiente.
+  - Singlife fue absorbida por una aseguradora japonesa tradicional: Sumitomo Life pagó US$1.210M por el 35,5% de TPG y quedó dueña del 100% (mar-2024).
   - *Resolución (2026-10-11):* F-367 (C): Sumitomo Life compró la mayoría de Singlife con valuación de ~US$3.440M. Es un caso, y una compra a alta valuación puede ser salida exitosa, no prueba de inviabilidad. Muestra que no siempre siguen independientes; verificar eco de cita del monto. (juicio sobre lectura de ficha)
 - **Môre Design + IBPAD: IA no Design 2025 (N=823 diseñadores brasileños)** —refuta→ **El ciclo identitario del gremio de diseño llega a Perú/LatAm desfasado o atenuado (H17)** (F-389, descriptiva) · **estado: alcance_distinto**
   - N=823: el 94% de los diseñadores brasileños ya usa IA (vs. 89% del dato anglosajón de Figma) y 66% a diario: no hay desfase.
@@ -1011,7 +1040,7 @@
   - No existe reporte de Gartner con '60% de tareas de diseño con IA', '80%' ni '68%'; sus '60%' reales tratan de otros temas (proyectos de IA, equipos de ingeniería, agentes).
   - *Resolución (2026-10-11):* F-418 (B, búsqueda en gartner.com/newsroom): no existe reporte de Gartner con 60%, 80% o 68% de tareas de diseño con IA. Sus '60%' reales tratan otros temas. La cifra que circula (F-408, escuela que vende un máster) es autoridad prestada. (juicio sobre lectura de ficha)
 - **Declaración oficial de MercadoLibre sobre los despidos de UX (9-ene-2026)** —refuta→ **La IA es la principal causa de los despidos** (F-419, descriptiva) · **estado: alcance_distinto**
-  - Para este caso la empresa niega la atribución a IA: reorganización interna que representó menos del 0,09% de su plantilla de más de 125.000.
+  - La empresa habla de una reorganización para integrar Diseño y Contenido 'aprovechando la tecnología' (menos de 0,09% de la plantilla); no niega explícitamente que la IA influyera.
   - *Resolución (2026-10-11):* F-419 es la negativa de MercadoLibre para un caso puntual, y es parte interesada. La tesis 'la IA es la principal causa de despidos' es agregada: F-283 (empleadores la citan más) frente a F-282 (Gallup: 1% de despedidos la cita). Un caso no zanja el agregado. (juicio sobre lectura de ficha)
 - **Crecimiento de R/GA (+30% H2'25 vs. H1'25; +25% interanual en Q1 2026)** —refuta→ **Crisis estructural del modelo de consultora de diseño** (F-422, descriptiva) · **estado: reconciliada**
   - Primer contraejemplo en tres iteraciones: único crecimiento de doble dígito hallado en consultoras/agencias de diseño. Parcial: R/GA nunca fue consultora de diseño pura.
@@ -1026,13 +1055,13 @@
   - Estudios econométricos 2023-2025: la disrupción insurtech perjudica a las aseguradoras pequeñas, pero es neutra o estimulante en las grandes; no respalda una disrupción generalizada.
   - *Resolución (2026-10-11):* F-446 (estudios econométricos, C): el insurtech daña la competitividad de aseguradoras pequeñas y es neutro o positivo en las grandes. La tesis sobrevive solo para las pequeñas; el tamaño modera. Los autores llaman la evidencia delgada; autoría y N no verificados. (juicio sobre lectura de ficha)
 - **Combined ratio de Lemonade (~139% en 2025)** —refuta→ **El insurtech de consumo con IA en suscripción es rentable (tesis única)** (F-450, descriptiva) · **estado: matizada**
-  - Con el mismo modelo que Root, Lemonade sigue en pérdida técnica: dos empresas del mismo subsector van en direcciones contrarias; la pregunta es bajo qué condiciones funciona.
+  - Llamada de resultados Q4 2025 de Lemonade: pérdida neta de US$22 M y EBITDA ajustado de −US$5 M en el trimestre. La empresa guía EBITDA ajustado positivo recién para el Q4 2026 y todo 2027.
   - *Resolución (2026-10-11):* F-450: Lemonade sigue en pérdida técnica (combined ratio ~139%), mientras Root (F-449, filing SEC) opera rentable con 91,4%. Mismo modelo, resultados opuestos: la rentabilidad depende de condiciones aún no identificadas. Cifra de Lemonade tomada de agregador, 8-K no leído. (juicio sobre lectura de ficha)
 - **Valuación y desempeño de Wefox (de US$4.500M a <US$1.000M)** —refuta→ **El insurtech de consumo con IA en suscripción es rentable (tesis única)** (F-451, descriptiva) · **estado: alcance_distinto**
-  - Wefox, el insurtech privado más valioso de Europa: EBITDA ajustado −€72M sobre €739M de revenue (FY2023), riesgo de insolvencia en 2024 y refinanciamiento de emergencia de €170M en 2025.
+  - Wefox: pérdidas de €141M en 2023 y paquete de €151M en julio de 2025 (€76M capital, €75M refinanciamiento).
   - *Resolución (2026-10-11):* F-451 (C): Wefox perdió €72M de EBITDA sobre €739M y casi quebró. Pero Wefox combinaba distribución con agentes y aseguradora propia; no es claramente 'insurtech de consumo con IA en suscripción' como Root o Lemonade. Verificar su modelo antes de usarlo como contraejemplo. (juicio sobre lectura de ficha)
 - **Innovation Premium de Forbes/HOLT (valor de mercado no explicado por los negocios existentes)** —refuta→ **El ranking de empresas más innovadoras de Forbes anticipa retorno al inversionista** (F-453, descriptiva) · **estado: refutacion_directa**
-  - Los propios autores declaran que el ranking no correlaciona con el retorno real al inversionista y que un precio con expectativas altas puede rendir menos a futuro.
+  - Metodología de Forbes (HOLT): el premio por innovación es la brecha entre el valor de mercado y el valor presente de los negocios existentes. Forbes advierte que sus elegidas no correlacionan con el retorno posterior al inversionista y que ese retorno podría ser bajo.
   - *Resolución (2026-10-11):* F-453: los propios autores del Innovation Premium (Forbes/HOLT) declaran que el ranking no correlaciona con el retorno al inversionista y que expectativas altas pueden rendir menos. El emisor desmiente el uso del ranking como predictor. (juicio sobre lectura de ficha)
 - **Disolución del equipo Responsible Innovation de Meta (sep-2022)** —refuta→ **Meta disolvió su equipo de Responsible Innovation en 2026** (F-467, descriptiva) · **estado: refutacion_directa**
   - Fortune, The Register y PetaPixel reportaron la disolución del equipo Responsible Innovation de Meta el 9 de septiembre de 2022, no en 2026 (no se vio la nota de CNBC ni la de TechTimes).
@@ -1047,58 +1076,58 @@
   - La acción cayó ~16% tras el Q2 2026 y los analistas citan costos y rentabilidad, no demanda: opex US$426,9M, I+D +101,5%, margen operativo no-GAAP de 16% a 10%.
   - *Resolución (2026-10-11):* Coinciden en que la acción de Figma cayó. F-318/F-326 lo atribuyen a disrupción de IA sobre la demanda; F-527/F-470 a costos de IA sobre el margen (NDR 136%, ingresos +48%). Lo resolvería ver en los próximos trimestres si cae la demanda (NDR, clientes nuevos) o solo el margen. (juicio sobre lectura de ficha)
 - **NDR de Figma** —refuta→ **El estándar de reporting se degrada donde hay presión de IA (H16)** (F-527, descriptiva) · **estado: matizada**
-  - En Figma no se activa H16: el Q2 reporta NDR 136% y 15.964 clientes >US$10 mil (+34%) y 1.635 >US$100 mil (+46%).
+  - Comunicado y llamada del Q2 2026: NDR de 136% en clientes de pago con más de US$10 mil de ARR; esos clientes crecieron 34% y los de más de US$100 mil, 46%. La empresa sigue publicando estas métricas.
   - *Resolución (2026-10-11):* La idea de que el reporting se degrada bajo presión de IA se sostiene en Adobe, Accenture y Webflow (F-306, F-428, F-322), pero no es general: Figma sigue publicando NDR y clientes (F-527). Ojo: su NDR excluye el churn (F-303), así que es poco comparable. (juicio sobre lectura de ficha)
 - **Cartera de innovación de Credicorp como % de ingresos ajustados por riesgo (8,1% en el 4T25)** —refuta→ **Las metas de innovación se anuncian y no se reportan (H30)** (F-529, descriptiva) · **estado: refutacion_directa**
   - El reporte del 4T25 (12-feb-2026) dice que la cartera de innovación fue 8,1% de los ingresos ajustados por riesgo, avanzando hacia la meta de 10% en 2026.
   - *Resolución (2026-10-11):* Credicorp reporta cada trimestre ante la SEC su cartera de innovación (5,4% → 7,4% → 8,1% en el 4T25, meta 10% al 2026; F-529). Desmiente que la meta no se reporte (F-460, ya corregida). Pendiente: la fecha de la meta pasó de 2025 a 2026. (juicio sobre lectura de ficha)
 - **Innovation rate de Henkel (participación en ventas de productos recientes; ~30% del grupo en 2017)** —refuta→ **Las metas de innovación se anuncian y no se reportan (H30)** (F-532, descriptiva) · **estado: matizada**
-  - Evidencia débil: la métrica se reporta públicamente (>45% en consumo, 30% en adhesivos), pero meta y cumplimiento no se verificaron.
+  - Henkel publica la métrica en sus informes y fichas para inversionistas (2017). Meta y cumplimiento no se vieron.
   - *Resolución (2026-10-25):* Henkel sí anuncia una meta (30% de ventas de productos de los últimos tres años, F-1058) y reporta tasas por segmento (F-1057). El caso contradice la idea para Henkel; un solo caso no refuta el patrón general.
 - **Una mejor UX puede subir la conversión hasta 400% (Forrester)** —refuta→ **Las estadísticas UX atribuidas a Gartner, Forrester o NN/g no existen como se citan (H23)** (F-535, descriptiva) · **estado: matizada**
   - No todas fallan: 2 de 6 existen como se citan (Gartner 40% agentes, Forrester 400% de conversión); por eso H23 pasa a parcial.
   - *Resolución (2026-10-11):* La idea de que las cifras atribuidas a Gartner o Forrester no existen como se citan vale para 4 de 6 rastreadas (F-535), pero no para todas: el 'hasta 400% de conversión' sí viene de Forrester (dic-2016; F-536). Muestra pequeña de agregadores. (juicio sobre lectura de ficha)
 - **Precisión de la disposición a pagar estimada con LLM** —refuta→ **Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística** (F-547, observacional) · **estado: matizada**
-  - La disposición a pagar estimada con GPT a veces se parece a la humana, pero a menudo es inexacta y a veces tiene el signo errado.
+  - Resumen oficial (SSRN 4395751): la disposición a pagar estimada con LLM a veces es comparable a la de estudios humanos, pero a menudo es inexacta y a veces tiene el signo errado. Los autores la ven como complemento, no reemplazo, de estudios humanos.
   - *Resolución (2026-10-11):* La disposición a pagar estimada con GPT a veces se parece a la humana, pero a menudo falla y hasta invierte el signo (F-547). Solo mejora si se afina con datos humanos previos de la misma categoría: no reemplaza, depende de humanos. Documento de trabajo leído por resumen. (juicio sobre lectura de ficha)
 - **Juego 11-20 (profundidad de razonamiento estratégico)** —refuta→ **Los LLMs reproducen los sesgos y heurísticas de decisión humanos** (F-554, observacional) · **estado: matizada**
-  - En el juego 11-20, casi todos los modelos y técnicas fallan en replicar la distribución humana de profundidad de razonamiento.
+  - Gao, Lee, Burtch y Fazelpour (arXiv 2410.19599) usan el juego 11-20: casi todos los enfoques avanzados no replican la distribución humana de conducta en muchos modelos.
   - *Resolución (2026-10-11):* Los LLMs reproducen algunos sesgos humanos (anclaje, encuadre, dotación; F-573, F-543), cerca de la mitad de las pruebas (F-616), pero no otros: fallan la profundidad estratégica del juego 11-20 (F-554) y sus errores no son humanos (F-574). Depende de la tarea. (juicio sobre lectura de ficha)
 - **Juego 11-20 (profundidad de razonamiento estratégico)** —refuta→ **Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística** (F-554, observacional) · **estado: refutacion_directa**
-  - Advierten tomar precaución al usar LLMs como sustitutos de sujetos humanos.
+  - El resumen concluye que hay que tener cautela al usar LLMs para estudiar conducta humana o como sustitutos y simulaciones de personas.
   - *Resolución (2026-10-11):* Casi todos los modelos fallan al replicar la distribución humana en el juego 11-20, y las fallas cambian con idioma y rol (F-554). Coincide con F-556 y F-558. Límite: es un juego experimental, no una encuesta, y es un preprint leído por resumen. (juicio sobre lectura de ficha)
 - **Modelos ChatGPT-3.5 y 4** —refuta→ **Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística** (F-556, observacional) · **estado: refutacion_directa**
-  - Solo 19,4% de los intervalos contiene el efecto original; peor en raza, género y ética.
+  - Resumen arXiv: solo 19,44% de los intervalos de confianza de GPT-4 contiene el efecto original. La v3 reporta réplica más baja en temas sensibles (raza, género, ética) y concluye que los LLM complementan, no reemplazan, a los sujetos humanos.
   - *Resolución (2026-10-11):* En 154 experimentos replicados con GPT-4, solo 19,4% de los intervalos contiene el efecto original, con 71,6% de falsos significativos y efectos 2-3 veces mayores (F-556). Desmiente su uso para inferencia, aunque acierta la dirección en 76%. Preprint leído por resumen. (juicio sobre lectura de ficha)
 - **El LLM no cambia su respuesta ante redacciones que alteran mucho el significado** —refuta→ **Centaur generaliza a historias, estructuras y dominios nuevos (captura la cognición, no la forma de la tarea)** (F-557, observacional) · **estado: mecanismo_en_disputa**
   - Si el modelo no responde al significado, no captura la cognición sino la forma de la tarea.
   - *Resolución (2026-10-11):* Todos aceptan que Centaur predice bien la conducta (Nature 2025, F-563). Discrepan en si capta cognición o la forma de la tarea: no reacciona a cambios de significado (F-557, F-564). Lo resolvería una prueba preregistrada con enunciados alterados y humanos en paralelo. (juicio sobre lectura de ficha)
 - **El LLM no cambia su respuesta ante redacciones que alteran mucho el significado** —refuta→ **Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística** (F-557, observacional) · **estado: refutacion_directa**
-  - Los LLMs no simulan la psicología humana: piden validar contra humanos en cada aplicación nueva.
+  - Schröder et al. (2025, preprint): los LLMs no simulan la psicología humana; son herramientas útiles pero poco fiables y deben validarse contra respuestas humanas en cada aplicación nueva.
   - *Resolución (2026-10-11):* Los cambios de redacción que alteran el significado mueven la respuesta humana, pero no la del LLM (F-557). Una muestra que no reacciona al contenido no sirve para inferir; coincide con F-552 (Political Analysis). Preprint leído por resumen. (juicio sobre lectura de ficha)
 - **Las respuestas sintéticas inflan 2-4 veces las diferencias entre segmentos** —refuta→ **Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística** (F-558, observacional) · **estado: refutacion_directa**
-  - Ningún LLM supera la línea base a nivel individual.
+  - Resumen oficial: ningún LLM supera a la línea base más fuerte (ajustada con datos humanos) a nivel individual. En valores transculturales todos quedan muy por debajo. Las fallas se repiten en ambos datasets y los 4 modelos.
   - *Resolución (2026-10-11):* Comparado con GSS y WVS en 4 modelos, ningún LLM supera la línea base individual: inflan 2-4 veces las diferencias entre segmentos y eligen mal el segmento la mitad de las veces; un modelo más grande no lo corrige (F-558). Es preprint y la autoría está incompleta. (juicio sobre lectura de ficha)
 - **Gemelos digitales con LLM de personas reales (Twin-2K-500)** —refuta→ **Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística** (F-559, observacional) · **estado: matizada**
-  - Correlación gemelo-humano ≈0,2: capturan diferencias relativas, pero no la predicción individual ni las medias.
+  - Resumen oficial: 19 estudios preregistrados y 164 resultados. Los gemelos, armados con más de 500 respuestas por persona, apenas superan al LLM base y se correlacionan débilmente con las respuestas humanas (r promedio = 0,20).
   - *Resolución (2026-10-11):* Los gemelos digitales captan diferencias relativas, pero no las medias ni la persona individual: correlación ≈0,2, menos varianza, sesgo progresista y peor rendimiento con baja educación (F-559). Sirven para comparar, no para estimar niveles. Preprint con 19 estudios preregistrados. (juicio sobre lectura de ficha)
 - **Flexibilidad analítica: el parecido humano-sintético depende de decisiones del analista** —refuta→ **Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística** (F-561, observacional) · **estado: matizada**
-  - Ninguna configuración es óptima en general.
+  - Resumen oficial (arXiv, publicado en AMPPS): las 252 configuraciones de muestras sintéticas fueron inconsistentes; las que acertaban en una dimensión fallaban en otra. No hay una configuración única que sirva para todo.
   - *Resolución (2026-10-11):* El parecido entre datos humanos y sintéticos va de r=.23 a r=.84 según las decisiones del analista en 252 configuraciones, y ninguna gana siempre (F-561). Solo sirve si se valida contra humanos caso por caso y se fija de antemano. Preprint leído por resumen. (juicio sobre lectura de ficha)
 - **Centaur produce salidas humanas con procesos no humanos (memoria de 256 dígitos, 1 ms)** —refuta→ **Centaur generaliza a historias, estructuras y dominios nuevos (captura la cognición, no la forma de la tarea)** (F-565, teorica) · **estado: mecanismo_en_disputa**
-  - Bowers lo califica de absurdo como modelo de la mente: imita salidas humanas sin procesos humanos.
+  - Nota de la U. de Bristol: el equipo de Bowers halló que la memoria de corto plazo y los tiempos de reacción de Centaur difieren mucho de los humanos; sus procesos son demasiado distintos para informar sobre la cognición humana.
   - *Resolución (2026-10-11):* No se discute que las salidas de Centaur parezcan humanas (F-563). Bowers objeta el proceso: recuerda 256 dígitos y responde en 1 ms (F-565). Lo resolvería ver si Centaur reproduce límites humanos de memoria y tiempos de reacción. Es nota institucional sin publicación verificada. (juicio sobre lectura de ficha)
 - **Alteraciones triviales de una tarea (p. ej., un contenedor transparente)** —refuta→ **Los LLMs tienen teoría de la mente (atribuyen estados mentales)** (F-576, causal) · **estado: mecanismo_en_disputa**
-  - Que alteraciones triviales inviertan el desempeño lleva a Ullman a proponer el escepticismo como hipótesis nula ante la teoría de la mente en LLMs (preprint).
+  - Ullman (2023, preprint): como alteraciones pequeñas invierten los resultados, propone el escepticismo como postura por defecto al evaluar la psicología intuitiva de los modelos; los fallos atípicos pesan más que los promedios altos.
   - *Resolución (2026-10-11):* GPT-4 resuelve tareas de falsa creencia a nivel humano (F-575, F-577; ambas A), pero alteraciones triviales invierten el resultado (F-576, preprint de 2023). La duda es si atribuye estados mentales o encuentra patrones. Lo resolvería perturbar las tareas en modelos actuales, con humanos. (juicio sobre lectura de ficha)
 - **Advertir que la IA es aduladora** —refuta→ **Advertir sobre la adulación reduce la influencia persuasiva de la IA** (F-589, causal) · **estado: refutacion_directa**
-  - La advertencia no reduce la influencia persuasiva de la IA aduladora.
+  - Ninguna de seis intervenciones (3.982 participantes) redujo la persuasión de la IA aduladora: efecto combinado sobre el cambio de actitud g=-0,04.
   - *Resolución (2026-10-11):* Avisar que la IA es aduladora cambia cómo se la percibe, pero no reduce su influencia persuasiva (F-589, n=940 y 650). Lo mismo dice F-500, aparentemente el mismo arXiv 2607.25166 registrado dos veces. Preprint leído por resumen: falta ver el método completo. (juicio sobre lectura de ficha)
 - **Predice el signo del efecto pero no su magnitud** —refuta→ **Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística** (F-590, teorica) · **estado: matizada**
   - Si los sujetos simulados aciertan el signo pero no la magnitud, no sirven para inferencia cuantitativa en lugar de humanos (refutación parcial).
   - *Resolución (2026-10-11):* Los agentes simulados predicen bien la dirección de los efectos, pero no su tamaño (F-590). La idea sobrevive solo como generador de hipótesis, no para inferencia cuantitativa. Coincide con la dirección correcta en 76% que reporta F-556. Documento de trabajo NBER leído por resumen. (juicio sobre lectura de ficha)
 - **Salarios y horas trabajadas** —refuta→ **Los chatbots de IA ya tienen efectos visibles sobre salarios y horas** (F-595, observacional) · **estado: refutacion_directa**
-  - Se descartan efectos de los chatbots sobre salarios u horas mayores a 1%: la productividad por tarea aún no se ve en el mercado laboral.
+  - Resumen oficial (NBER WP 33777, 2025): efectos nulos precisos sobre ingresos y horas registradas, a nivel de trabajador y de lugar de trabajo. Descarta efectos mayores a 2% dos años después (otra versión del trabajo habla de 1%). Se sostiene en usuarios intensivos y adoptantes tempranos.
   - *Resolución (2026-10-11):* Registros administrativos de 25 mil trabajadores daneses descartan efectos de los chatbots mayores a 1% en salarios u horas (F-595). Que la productividad suba por tarea (F-580: +14%) no la contradice. Alcance: Dinamarca y adopción temprana. Documento de trabajo. (juicio sobre lectura de ficha)
 - **Estudiar Centaur para entender la mente es como estudiar una calculadora para entender la suma (Guest)** —contradice→ **Centaur simula la mente humana** (F-599, teorica) · **estado: alcance_distinto**
   - La cobertura del NYT sobre Centaur (jul-2025) ya incluía el escepticismo de Olivia Guest: estudiarlo para entender la mente es como estudiar una calculadora para entender la suma.
@@ -1176,7 +1205,7 @@
   - La FTC sancionó afirmar sin evidencia que la píldora curaba casi todas las dolencias de la edad.
   - *Resolución (2026-10-11):* La FTC cerró un acuerdo de US$660.000 y prohibió decir que la píldora ReJuvenation cura casi todas las dolencias de la edad (F-871, regulador B). Matiz: la FTC sanciona la falta de evidencia, no prueba que el efecto sea imposible. (juicio sobre lectura de ficha)
 - **Alerta sanitaria INVIMA 006-2025 sobre el 'Quantum Resonance Magnetic Analyzer'** —refuta→ **El 'Quantum Resonance Magnetic Analyzer' diagnostica hasta 52 enfermedades** (F-874, descriptiva) · **estado: refutacion_directa**
-  - El analizador, vendido por internet y que promete diagnosticar hasta 52 enfermedades, no tiene registro sanitario y se considera fraudulento.
+  - Según la alerta 006-2025, el aparato se vende en medios digitales, dice diagnosticar hasta 52 enfermedades y se considera fraudulento porque no tiene registro sanitario; el INVIMA no lo evaluó ni aprobó.
   - *Resolución (2026-10-11):* El INVIMA alertó en ene-2025, y repitió en julio, que el analizador cuántico no tiene registro sanitario y lo considera fraudulento (F-874, regulador B). Desmiente que diagnostique 52 enfermedades por falta de respaldo, no por un ensayo propio. (juicio sobre lectura de ficha)
 - **Indicadores visuales de incertidumbre o confianza en salidas de LLM** —refuta→ **Más señales visuales de incertidumbre calibran mejor la confianza en la IA** (F-885, causal) · **estado: refutacion_directa**
   - La incertidumbre por palabra subió el acuerdo con la IA y la de nivel de relación redujo la verificación (N=192, preguntas médicas).
@@ -1193,24 +1222,42 @@
 - **Independencia frente a la mayoría (respuestas correctas pese al grupo)** —contradice→ **Relato de los manuales de Asch como prueba de conformidad** (F-985, descriptiva) · **estado: matizada**
   - Cerca de 2/3 de los ensayos críticos de Asch fueron correctos y solo 6 de 123 personas se conformaron en todos; los manuales enfatizan la conformidad.
   - *Resolución (2026-10-25):* Los datos de Asch muestran conformidad e independencia a la vez (~1/3 y ~2/3 de los ensayos críticos); los manuales enfatizan solo la primera (F-985).
-- **El design thinking es un paquete comercial de consultoras y universidades, no innovación significativa** —contradice→ **La práctica de design thinking de IBM devuelve 301% de retorno en 3 años (Forrester, encargado por IBM)** (F-993, teorica) · **estado: abierta**
+- **El design thinking es un paquete comercial de consultoras y universidades, no innovación significativa** —contradice→ **La práctica de design thinking de IBM devuelve 301% de retorno en 3 años (Forrester, encargado por IBM)** (F-993, teorica) · **estado: mecanismo_en_disputa**
   - Ensayo de opinión: sostiene que el design thinking es un paquete comercial de consultoras y universidades, no innovación significativa; tensión parcial con las cifras de retorno del vendor.
-- **Habitaciones individuales en el hospital** —refuta→ **Las habitaciones individuales reducen las infecciones asociadas a la atención de salud** (F-1013, teorica) · **estado: abierta**
-  - Cuestiona que la evidencia sostenga que las habitaciones individuales reducen infecciones; refutación metodológica, no un estudio primario con resultado contrario.
-- **Efecto rebote de la economía circular (más producción total que anula el beneficio)** —refuta→ **Cerrar ciclos de material reduce por sí solo el impacto ambiental** (F-1028, teorica) · **estado: abierta**
-  - El rebote puede anular, parcial o totalmente, los beneficios ambientales de cerrar ciclos.
-- **Efecto rebote de la economía circular (más producción total que anula el beneficio)** —refuta→ **Cerrar ciclos de material reduce por sí solo el impacto ambiental** (F-1029, observacional) · **estado: abierta**
-  - Con rebote sobre 100% en algunos escenarios, el reuso de celulares puede no reducir el impacto neto.
-- **Evaluación de resultados del codiseño** —refuta→ **El co-diseño mejora la salud o el bienestar de los pacientes** (F-1041, observacional) · **estado: abierta**
-  - Solo 2 proyectos midieron salud o bienestar (un ensayo de 134 personas y una cohorte de 1.933) y apenas 4 de 17 resultados favorecieron al co-diseño: el beneficio clínico no está claro (refutación parcial).
-- **Compra de medicamentos sin receta en Perú (54,8%, ENSUSALUD 2015)** —contradice→ **Uno de cada cinco peruanos (~20%) recurre a la automedicación** (F-1056, descriptiva) · **estado: abierta**
+  - *Resolución (2026-10-25):* Opinión (F-993, E) frente a un estudio pagado por el proveedor (F-989, C): ninguna de las dos es evidencia independiente del retorno. Lo resolvería una evaluación independiente o un experimento con resultados financieros.
+- **Habitaciones individuales en el hospital** —refuta→ **Las habitaciones individuales reducen las infecciones asociadas a la atención de salud** (F-1013, teorica) · **estado: matizada**
+  - Resumen del comentario: sostiene que la evidencia no respalda la conclusión principal de que las habitaciones individuales reducen infecciones, y pide una evaluación epidemiológica rigurosa. Es crítica metodológica, no un estudio con resultado contrario.
+  - *Resolución (2026-10-25):* La crítica es metodológica (F-1013): la evidencia a favor de habitaciones individuales es de baja calidad, no hay un estudio primario que muestre lo contrario. Tratar el beneficio como plausible, no probado.
+- **Efecto rebote de la economía circular (más producción total que anula el beneficio)** —refuta→ **Cerrar ciclos de material reduce por sí solo el impacto ambiental** (F-1028, teorica) · **estado: refutacion_directa**
+  - Según el resumen, ese aumento de producción puede anular parcial o totalmente los beneficios ambientales de cerrar ciclos. Los autores lo llaman rebote de la economía circular.
+  - *Resolución (2026-10-25):* El rebote documentado (F-1028, argumento; F-1029, medición en celulares) muestra que cerrar ciclos no reduce el impacto por sí solo: depende de si desplaza producción nueva.
+- **Efecto rebote de la economía circular (más producción total que anula el beneficio)** —refuta→ **Cerrar ciclos de material reduce por sí solo el impacto ambiental** (F-1029, observacional) · **estado: refutacion_directa**
+  - Los autores estiman que cerca de un tercio del ahorro de emisiones del reuso podría perderse por el rebote, y en algunos escenarios todo (rebote sobre 100%).
+  - *Resolución (2026-10-25):* Medición en reuso de celulares en EE.UU. (F-1029): con rebote sobre 100% en algunos escenarios, el beneficio neto desaparece.
+- **Evaluación de resultados del codiseño** —refuta→ **El co-diseño mejora la salud o el bienestar de los pacientes** (F-1041, observacional) · **estado: matizada**
+  - Resumen oficial: solo 2 de 13 proyectos midieron salud o bienestar, con beneficios pequeños. Solo 4 de 17 resultados favorecieron al co-diseño frente al control. El beneficio clínico sigue sin estar claro.
+  - *Resolución (2026-10-25):* Refutación parcial (F-1041): el co-diseño mejora aceptabilidad y uso, pero solo 2 proyectos midieron salud y 4 de 17 resultados lo favorecieron. No está probado que mejore la salud; tampoco que no.
+- **Compra de medicamentos sin receta en Perú (54,8%, ENSUSALUD 2015)** —contradice→ **Uno de cada cinco peruanos (~20%) recurre a la automedicación** (F-1056, descriptiva) · **estado: matizada**
   - La encuesta oficial ENSUSALUD 2015 reporta 54,8% de compra sin receta, muy por encima del ~20% de automedicación citado en prensa.
-- **Innovation rate de Henkel (participación en ventas de productos recientes; ~30% del grupo en 2017)** —contradice→ **Las metas de innovación se anuncian y no se reportan (H30)** (F-1057, descriptiva) · **estado: abierta**
+  - *Resolución (2026-10-25):* Misma resolución que T-879: la encuesta oficial (54,8% compra sin receta, F-1056) hace inverosímil el ~20%.
+- **Innovation rate de Henkel (participación en ventas de productos recientes; ~30% del grupo en 2017)** —contradice→ **Las metas de innovación se anuncian y no se reportan (H30)** (F-1057, descriptiva) · **estado: matizada**
   - Henkel publica tasas de innovación por segmento (2017: ~30% a ~45%).
-- **Meta de Henkel: 30% de ventas de productos de los últimos tres años** —contradice→ **Las metas de innovación se anuncian y no se reportan (H30)** (F-1058, descriptiva) · **estado: abierta**
+  - *Resolución (2026-10-25):* Misma resolución que T-1615: Henkel reporta tasas de innovación (F-1057); un caso no refuta el patrón general.
+- **Meta de Henkel: 30% de ventas de productos de los últimos tres años** —contradice→ **Las metas de innovación se anuncian y no se reportan (H30)** (F-1058, descriptiva) · **estado: matizada**
   - Henkel anunció una meta explícita: 30% de ventas de productos lanzados en los últimos tres años.
-- **Menor variación entre encuestados sintéticos que entre personas** —contradice→ **Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística** (F-1061, observacional) · **estado: abierta**
+  - *Resolución (2026-10-25):* Misma resolución que T-1615: Henkel anunció una meta explícita (F-1058); un caso no refuta el patrón general.
+- **Menor variación entre encuestados sintéticos que entre personas** —contradice→ **Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística** (F-1061, observacional) · **estado: refutacion_directa**
   - Coinciden ~79% con elecciones de marca reales, pero sobreestiman actitudes positivas y muestran menos variación que las personas.
+  - *Resolución (2026-10-25):* Con menos variación y sesgo positivo frente a personas (F-1061), y lo que ya sostienen las fuentes A del nodo de convergencia, las muestras sintéticas no reemplazan encuestas para inferencia estadística.
+- **Confianza de los peruanos en las aseguradoras** —contradice→ **La confianza plena en aseguradoras en Perú ronda 23-25%** (F-1065, descriptiva) · **estado: sin_verificar**
+  - Una encuesta de Ipsos citada en prensa da solo 14% de confianza en las aseguradoras, por debajo del 23-25% que el cerebro usaba sin fuente.
+  - *Resolución (2026-10-25):* Ni el 23-25% (sin fuente localizada) ni el 14% (Ipsos citado por un ejecutivo en prensa) se vieron en su estudio original. Hace falta el informe de Ipsos o de APESEG. Mientras, decir solo que una minoría confía.
+- **Gamificación** —refuta→ **Las mecánicas de gamificación e insignias elevan las ventas de retail de forma consistente** (F-1082, causal) · **estado: alcance_distinto**
+  - Högberg, Shams & Wästlund (JRCS 2019, RCT en supermercado): la publicidad móvil gamificada tuvo efecto nulo sobre la elección de productos objetivo.
+  - *Resolución (2026-11-30):* En retail no hay efecto universal de la gamificación: funciona con estatus competitivo en un centro comercial asiático (F-1071), pero da nulo en publicidad gamificada en supermercado (F-1082) y en insignias simples de un e-tailer europeo (F-1084). Depende de la mecánica y del contexto.
+- **Insignias digitales (badges) en programas de retail** —contradice→ **Las mecánicas de gamificación e insignias elevan las ventas de retail de forma consistente** (F-1084, observacional) · **estado: alcance_distinto**
+  - Farace et al. (IJM 2025, N=4.896 con PSM): usuarios con y sin insignias no difieren en gasto ni frecuencia; lista de deseos se asoció con menor gasto.
+  - *Resolución (2026-11-30):* En retail no hay efecto universal de la gamificación: funciona con estatus competitivo en un centro comercial asiático (F-1071), pero da nulo en publicidad gamificada en supermercado (F-1082) y en insignias simples de un e-tailer europeo (F-1084). Depende de la mecánica y del contexto.
 
 ## 5. Hubs (entidades más conectadas)
 
@@ -1526,6 +1573,63 @@
 - ✅ **F-391** (2026-10-12, cerrada): Pase de lectura profunda (2026-10-12): La ficha dice que la reestructuración se apoya explícitamente en IA; la empresa habla de integrar diseño y contenido, y el vínculo con la IA lo hacen exempleados y la prensa. Corregir la ficha requiere autorización del usuario.
 - ✅ **F-396** (2026-10-12, cerrada): Pase de lectura profunda (2026-10-12): La ficha da una caída del apoyo directivo de 42% a 32% como dato de zeroheight 2026; esa cifra solo aparece en un blog de terceros, y el material de zeroheight habla de 40% de insatisfacción. Corregir la ficha requiere autorización del usuario.
 - ✅ **F-306** (2026-10-12, cerrada): Pase de lectura profunda (2026-10-12): La URL de la ficha apunta al informe del 1T del año fiscal 2026 de Adobe, pero las cifras citadas son del 2T (otro documento). Corregir la ficha requiere autorización del usuario.
+- ✅ **F-528** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1610: El artículo original de Lyssna (17-12-2025) sí es visible y nombra su estudio: una encuesta a 100 diseñadores. El contenido ya no está solo sin verificar.
+- ✅ **F-404** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1448: El artículo de DZone tiene autor: Dinesh Elumalai (11-12-2025). El extracto visible no muestra los 250 desarrolladores ni las 5 organizaciones.
+- ✅ **F-404** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1450: El blog de DZone no es anónimo: lo firma Dinesh Elumalai (11-12-2025). Sigue sin verse el estudio que cita.
+- ✅ **F-510** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1583: La cobertura financiera atribuye la caída de la acción a una guía de primas más débil de lo esperado y a la presión del mercado, no a la pérdida neta. La caída vista fue de 22,3% a mediodía; no se vio el cierre de -24%.
+- ✅ **F-541** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1624: Startup Genome dice que el 70% de las startups de su base (más de 3.200 en el informe sobre escalamiento prematuro) escaló prematuramente. No dice que sea el 70% de las que fracasan, y la muestra no es la de 650 startups.
+- ✅ **F-450** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1545: La carta Q4 2025 de Lemonade reporta loss ratio bruto de 52% en el trimestre (−11 pp) y 64% en 12 meses (73% un año antes), no 74% con −16 pp. La guía de EBITDA ajustado positivo en Q4 2026 sí coincide. El combined ratio de 139% no se pudo verificar.
+- ✅ **F-302** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1269: ITJobsWatch muestra 459 contratos frente a 234 un año antes (casi el doble) y 467 dos años antes: la serie no muestra estancamiento en la demanda de contratos.
+- ✅ **F-419** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1493: La declaración oficial habla de integrar Diseño y Contenido 'aprovechando la tecnología'; no es una negación explícita de que la IA haya influido.
+- ✅ **F-451** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1547: La prensa hallada reporta pérdidas de €141M en 2023 y un paquete de €151M en julio 2025 (€76M de capital y €75M de refinanciamiento), no €170M; no aparecen los €739M de ingresos ni el EBITDA de −€72M.
+- ✅ **F-526** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1601: No aparece una guía de margen de 86% vs. 90%. El margen bruto no-GAAP reportado del Q2 2026 fue 85% (GAAP 83,7% vs. 88,8% un año antes); el 10-Q sí atribuye a la IA la mayor parte del alza de costos.
+- ✅ **F-526** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1603: El margen del Q2 2026 ya es un resultado reportado (85% no-GAAP; GAAP bajó de 88,8% a 83,7% a/a), no solo una guía.
+- ✅ **F-1009** (2026-10-25, cerrada): El resumen oficial contradice la relación T-2215: El comunicado de Ondo dice que LeakBot reduce el costo de siniestros por agua 'hasta 70%' (promedio 44% en tres países), no ≈70% del costo total; la severidad aparece como 50% en una página y 51% en el whitepaper. La frecuencia −39% sí coincide.
+- ✅ **F-458** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1559: La fuente sí está identificada: el informe Latam Insurtech Journey de Digital Insurance LatAm con apoyo de Mapfre (576 insurtechs, +14%, US$90M en el 1S 2026). Además el 1S 2025 aparece con US$121M.
+- ✅ **F-623** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1755: La Serie B de US$69M (ene-2026) la lideró Ribbit Capital; Sequoia participó, junto con Conviction y Pear VC. No la co-lideró. El ARR 'de ocho cifras' no aparece en lo encontrado.
+- ✅ **F-587** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1671: La versión 1 dice que la voz pareció ayudar al inicio y el beneficio se diluyó con uso alto; la versión 2 vigente (oct-2025) no encuentra efectos significativos de la modalidad (texto vs. voz).
+- ✅ **F-561** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1655: El rango r=.23 a r=.84 (mediana .58) no sale de las 252 configuraciones: corresponde al estudio 2, en 53 de 66 configuraciones con salida usable. Las 252 configuraciones del estudio 1 miden orden de participantes, distribuciones y correlaciones entre escalas.
+- ✅ **F-377** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1384: El comunicado de resultados 2025 de Azos (vía Legismap) habla de más de 11 mil corredores socios en 24 ciudades, no de más de 9.000; Brazil Journal cita R$110.000M de capital asegurado.
+- ✅ **F-614** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1732: El artículo de Digital Transactions de la ficha (ago-2026) cubre otra encuesta (YouGov para ACI Worldwide, 2.080 adultos del R.U., 19% confía en agentes). Las cifras de 55% y 46,5% vienen del informe de Riskified de abril de 2026.
+- ✅ **F-505** (2026-10-25, cerrada): El resumen oficial contradice la relación T-171: La presentación a analistas de Mapfre 3M 2026 da para Perú un ratio combinado de 94,8% en 2026 frente a 102,4% del año anterior (mejora de 7,6 pp). El 102,4% sería la cifra de 2025, no de 2026 (orden de columnas inferido).
+- ✅ **F-372** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1379: La prensa (Emol, La República, Meganoticias) fecha la primera ola de despidos de Betterfly en agosto de 2022 (30 personas), y la de enero de 2023 en cerca de un tercio de la plantilla. Solo El Dínamo dice agosto de 2023. No hay nada sobre presión de inversionistas.
+- ✅ **F-378** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1389: La prensa especializada atribuye el +13,2% del vida individual en el 1S 2025 a un informe de Fenaprevi con datos de Susep, no a CNseg.
+- ✅ **F-493** (2026-10-25, cerrada): El resumen oficial contradice la relación T-138: El resumen (Si et al., Journal of Intelligence 2026) reporta 353 estudiantes, no 666. Halla cuatro perfiles de uso; la motivación predice mejor el pensamiento crítico, y una descarga más profunda se asocia con más dependencia. No reporta la mediación descrita.
+- ✅ **F-343** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1305: Para Cigna, Axios reporta que cerca del 80% de las negaciones apeladas se revirtieron. El 90% de reversión en apelación se atribuye en otras fuentes al algoritmo nH Predict de UnitedHealth.
+- ✅ **F-367** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1362: S&P Global: los US$1.210M (S$1.600M) pagaron la participación de 35,5% de TPG, no una mayoritaria; con la compra previa a Aviva, Sumitomo Life quedó dueña del 100% (completado mar-2024) a una valuación de S$4.600M. La absorción por la incumbente sí se confirma.
+- ✅ **F-351** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1322: El NPS de 66 (y 87 entre hispanohablantes) aparece en la llamada de resultados del 1T 2024, no del 4T 2024; no se vio en el texto del 10-K. El 10-K sí confirma 1,68 M de miembros a dic-2024.
+- ✅ **F-643** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1803: El anuncio de Prolific de sus authenticity checks (beta) que cita el 98,7% se fecha en septiembre de 2025, no en mayo de 2025.
+- ✅ **F-643** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1805: El 98,7% de precisión se refiere a detectar respuestas abiertas escritas con LLM; para agentes de IA Prolific reporta otra prueba interna (100% de precisión). No son la misma medida.
+- ✅ **F-217** (2026-10-25, cerrada): El resumen oficial contradice la relación T-1157: El 3,2% fue la proyección del BCRP de marzo de 2026; el Reporte de Inflación de junio de 2026 la subió a 3,4%. La cifra citada en julio ya estaba desactualizada.
+- ✅ **F-485** (2026-10-25, cerrada): El resumen oficial contradice la relación T-126: El caso no es un rechazo de cobertura: Indecopi (Res. 3228-2025/SPC) sancionó con 5 UIT a cada empresa (Pacífico y RTS Perú) por liquidar la indemnización por debajo del valor real pactado en la póliza.
+- ✅ **F-1066** (2026-11-30, cerrada): Volumen, páginas y DOI no figuraban en codice.md (32(4):504-512, DOI 10.1086/500480).
+  - *Resolución:* 2026-11-30: datos bibliográficos completados en codice.md bajo autorización permanente.
+- ✅ **F-1068** (2026-11-30, cerrada): Lista de autores abreviada como 'Belli, A. et al.' en codice.md.
+  - *Resolución:* 2026-11-30: coautores completados según resumen oficial.
+- ✅ **F-1073** (2026-11-30, cerrada): Coautores (Fok, Bijmolt), título exacto y volumen 31(4):339-355 figuraban como no verificados.
+  - *Resolución:* 2026-11-30: datos bibliográficos completados según resumen oficial.
+- ✅ **F-1074** (2026-11-30, cerrada): Título exacto figuraba como no verificado en codice.md.
+  - *Resolución:* 2026-11-30: título y páginas completados según resumen oficial.
+- ✅ **F-1075** (2026-11-30, cerrada): Título y revista figuraban como no verificados en codice.md.
+  - *Resolución:* 2026-11-30: título y revista completados en codice.md.
+- ✅ **F-1076** (2026-11-30, cerrada): Autores (Meyer-Waarden & Benavent) figuraban como no confirmados en codice.md.
+  - *Resolución:* 2026-11-30: autores, volumen y DOI completados.
+- ✅ **F-1078** (2026-11-30, cerrada): Nombre completo del autor (Woojung Chang) y título exacto figuraban como no verificados.
+  - *Resolución:* 2026-11-30: autor y título exacto completados.
+- ✅ **F-1079** (2026-11-30, cerrada): Autores (Bombaij, Gelper, Dekimpe) y volumen 39(4):1275-1295 figuraban como no verificados.
+  - *Resolución:* 2026-11-30: datos bibliográficos completados.
+- ✅ **F-1080** (2026-11-30, cerrada): Título exacto y volumen JMR 59(6):1101-1119 figuraban como no verificados.
+  - *Resolución:* 2026-11-30: datos bibliográficos completados.
+- ✅ **F-1081** (2026-11-30, cerrada): Nombres de pila y título exacto en PACIS 2023 figuraban como no verificados.
+  - *Resolución:* 2026-11-30: autores y título exacto completados.
+- ✅ **F-1083** (2026-11-30, cerrada): Autores (Qing, Deng, Zhang, Mai) figuraban como no verificados.
+  - *Resolución:* 2026-11-30: autores y volumen completados.
+- ✅ **F-1084** (2026-11-30, cerrada): Autores (Farace, Montaguti, Valentini, Zammit) y revista (Italian Journal of Marketing) no figuraban.
+  - *Resolución:* 2026-11-30: autores, revista y DOI completados.
+- ✅ **F-1085** (2026-11-30, cerrada): Autores (Shao, Zhang, Zhang, Pan) y título exacto en PACIS 2019 no figuraban.
+  - *Resolución:* 2026-11-30: autores y título completados.
+- ✅ **F-1086** (2026-11-30, cerrada): Autores (Ye, Feng, Yang, Yang, Yang) y título exacto en AMCIS 2019 no figuraban.
+  - *Resolución:* 2026-11-30: autores y título completados.
 
 ## 7. Registro de barridos
 
@@ -1656,6 +1760,12 @@
 | 2026-10-25 | F-1026, F-1027, F-1028, F-1029, F-1030, F-1031, F-1032, F-1033, F-1034, F-1035, F-1036, F-1037, F-1038, F-1039, F-1040 | 32 | – | /trinidad 2026-10-25, dominio sostenibilidad, circularidad y sistemas: pase de amplitud a nivel ficha. |
 | 2026-10-25 | F-1041, F-1042, F-1043, F-1044, F-1045, F-1046, F-1047, F-1048, F-1049, F-1050, F-1051, F-1052, F-1053 | 33 | – | /trinidad 2026-10-25, dominio social, participativo y especulativo: pase de amplitud a nivel ficha. |
 | 2026-10-25 | F-1054, F-1055, F-1056, F-1057, F-1058, F-1059, F-1060, F-1061 | 8 | – | Resolución de contradicciones abiertas, 2026-10-25: evidencia nueva vía búsqueda (resúmenes; F-1056 solo por prensa). |
+| 2026-10-25 | F-1062, F-1063, F-1064, F-1065 | 4 | – | Verificación de cifras base del nodo de seguros, 2026-10-25. |
+| 2026-11-30 | F-1066, F-1067, F-1068, F-1069, F-1070, F-1071, F-1072, F-1073, F-1074 | 19 | – | Barrido semántico de lealtad y gamificación en retail (1/5): estudios empíricos F-1066..F-1074 leídos por resumen oficial. |
+| 2026-11-30 | F-1075, F-1076, F-1077, F-1078, F-1079, F-1080, F-1081, F-1082, F-1083, F-1084, F-1085, F-1086 | 15 | – | Barrido semántico de lealtad y gamificación en retail (2/5): estudios empíricos F-1075..F-1086. |
+| 2026-11-30 | F-1087, F-1088, F-1089, F-1090, F-1091, F-1092, F-1093, F-1094 | 8 | – | Barrido semántico de lealtad y gamificación en retail (3/5): pista social y regulatoria F-1087..F-1094. |
+| 2026-11-30 | F-1095, F-1096, F-1097, F-1098, F-1099, F-1100, F-1101, F-1102 | 8 | – | Barrido semántico de lealtad y gamificación en retail (4/5): pista de negocio y casos LatAm F-1095..F-1102. |
+| 2026-11-30 | F-1103, F-1104, F-1105, F-1106, F-1107, F-1108, F-1109, F-1110 | 8 | – | Barrido semántico de lealtad y gamificación en retail (5/5): contexto regional y proveedores F-1103..F-1110. Cobertura 100% alcanzada. |
 
 ---
 *Visor: `relaciones.html` · datos: `relaciones.json` · siguiente lote: `python research/grafo/relaciones/relaciones.py next`*

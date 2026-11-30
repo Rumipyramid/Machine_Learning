@@ -204,7 +204,7 @@ predice que fallará en aprendibilidad.
   "efecto estética" es en realidad *facilidad de procesamiento*, no belleza. El caso Liquid Glass
   de Apple lo valida en el mundo real (F-272): pérdida de contraste y jerarquía degradada, caída de
   calificaciones de accesibilidad, y corrección posterior por la propia Apple.
-- **Accesibilidad dejó de ser argumento de ROI y pasó a ser obligación con sanción**: el European
+- **Accesibilidad dejó de ser argumento de ROI (F-264) y pasó a ser obligación con sanción**: el European
   Accessibility Act es exigible desde el **28 de junio de 2025**, con primeras demandas en Francia
   en noviembre de 2025 (F-265).
 
@@ -297,7 +297,7 @@ Esto es un hallazgo en sí mismo y debe sobrevivir a todas las iteraciones:
 
 1. **"+32% de crecimiento / +56% de retorno al accionista"** — decenas de altavoces (Fast Company,
    Wallpaper*, AMA, blogs de agencia) → **todos citan McKinsey (2018)**, un único reporte sin
-   significancia estadística publicada, sin referencias y sin análisis de sesgo de muestreo (F-266).
+   significancia estadística publicada, sin referencias y sin análisis de sesgo de muestreo (F-266; crítica metodológica en F-273).
    Es **una** pieza de evidencia con ~30 megáfonos.
 2. **"$1 invertido en UX devuelve $100"** — la cadena termina en un reporte de Forrester (2016)
    **tras un muro de pago de ~US$1.495**, que prácticamente ningún citante ha leído (F-268). Hay
@@ -346,7 +346,7 @@ reportes separados.*
 
 **Interfaces conversacionales y generativas (refuerza C9 y C15, H3, H33)**
 - La GUI clásica superó al chatbot en atractivo y satisfacción; el chatbot solo se prefirió ante cambios de plan (*Chat or Tap?*, F-250, 🟢A): contraevidencia al supuesto de que la interfaz conversacional es intrínsecamente mejor.
-- Un sistema de UI generativa/maleable se evaluó con estudio cualitativo y exactitud técnica (91,5%/96,9%) **sin línea base de desempeño del usuario** (F-248, 🟢A): ejemplo de manual de lo que C15 manda preguntar (¿qué se midió?).
+- Un sistema de UI generativa/maleable se evaluó con estudio cualitativo y exactitud técnica (91,5%/96,9%) **sin línea base de desempeño del usuario** (F-248, 🟢A): ejemplo de manual de lo que C15 manda preguntar (¿qué se midió?). Las interfaces de sistemas de IA generativa muestran además fallas sistemáticas de usabilidad, como débil prevención de errores y falta de atajos (F-255).
 - Las explicaciones de IA aportan una ganancia **pequeña** sobre la sola predicción (meta-análisis de 2026, F-498, 🟢A) y la fricción cognitiva reduce la sobre-confianza más que la XAI convencional, con costo de aceptación (F-502, 🔵B): matiza C8 en ambos sentidos. La adulación de los modelos mejora la calificación del usuario mientras degrada su juicio (F-488, 🔵B, preprint): satisfacción no es calidad. *(Detalle en [[conducta-humano-ia|Conducta humano-IA]].)*
 - Base técnica del fenómeno que el gremio llama *sameness* estética: la homogeneización o *mode collapse* de los modelos (F-285, 🟡C: preprint; rigor corregido 2026-10-04).
 
@@ -468,7 +468,7 @@ amargo: **el rol perdió definición y el mercado de entrada se cerró.**
 ### 3.2 Liquid Glass: el caso más limpio de backlash exitoso
 
 Cadena rastreada: WWDC 2025 → iOS 26 (sept-2025) → burla masiva por legibilidad y contraste, con
-post viral ancla en X (F-289) → Apple introduce control "Tinted" en iOS 26.1 (F-291) → iOS 27
+post viral ancla en X (F-289) → Apple ajusta Liquid Glass e introduce el control "Tinted" en iOS 26.1 (F-290, F-291) → iOS 27
 (jun-2026) suma **slider de transparencia** (F-292).
 
 ⭐ **Hallazgo metodológico que vale para todas las iteraciones: la validación más fuerte de toda
@@ -569,14 +569,14 @@ en uno solo.** Confianza alta en (1) y (2) — filings SEC y transacciones confi
 
 ⚠️ **El desacople es el hallazgo, no el crecimiento.** Figma crece *acelerando* y su acción cotiza
 **bajo el precio de IPO**. Causas concurrentes documentadas: vencimiento del lock-up (27-ene-2026),
-lanzamiento de **Claude Design de Anthropic el 17-abr-2026** con caída inmediata de 6-7,7% (F-318), y
+lanzamiento de **Claude Design de Anthropic el 17-abr-2026** con caída inmediata de 6-7,7% y reencuadre competitivo frente a Adobe, Canva y Figma (F-318, F-319), y
 recortes en cadena de precio objetivo. **El mercado no está descontando desempeño: está descontando
 obsolescencia por IA.** El propio S-1 de Figma declara ese riesgo (F-305).
 
 ⚠️ **Degradación del reporting bajo presión**: Adobe **fusionó Digital Media, Digital Experience y
 Publishing en un solo segmento reportable** desde Q1 FY2026 — la pregunta "cómo va Digital Media" ya
 no es respondible con datos públicos. Webflow **dejó de publicar ARR** (último dato duro: $200M de
-2023) e hizo layoffs en mayo 2026 (F-322).
+2023) e hizo layoffs en mayo 2026 (F-322). Incluso el tamaño agregado del mercado de software creativo muestra ~75% de dispersión entre informes comerciales (~$10,5B a $18,36B en 2026, con metodologías propietarias no auditables — F-315).
 
 ### 4.2 Consultoras de diseño: crisis estructural documentada
 
@@ -652,7 +652,7 @@ Esta tabla es el **entregable operativo** del node. Cada iteración la actualiza
 | **La IA está causando el desempleo de diseñadores** | ⚔️ Atribución declarada ≠ causalidad — ⬆️ *iter. 3: ahora también en español (MercadoLibre niega la atribución)* | F-282 vs. F-283, **F-419** |
 | **Mejora percibida > mejora objetiva al usar IA** | 🟢 Documentado (causal, peer-reviewed) **pero de magnitud modesta** ⬆️ *iter. 3* — la brecha existe (~4 pts de auto-estimación sobre ~3 pts de mejora real) y **no llega a los ≥20 pp** que el node predecía | **F-401**, F-402 |
 | **Rediseño expresivo mejora fluidez Y estética a la vez** | 🟢 Documentado (experimental, CHI 2026) ⬆️ *iter. 3* — complica la dicotomía "claridad *contra* ornamento" | **F-403** |
-| **El corpus hispanohablante de tendencias cita evidencia local** | 🔴 **Refutado** *(iter. 3)* — 13/13 cifras atribuidas son de emisores anglosajones interesados; 15/20 piezas no citan **ninguna** fuente | **F-408 a F-411**, F-418 |
+| **El corpus hispanohablante de tendencias cita evidencia local** | 🔴 **Refutado** *(iter. 3)* — 13/13 cifras atribuidas son de emisores anglosajones interesados; 15/20 piezas no citan **ninguna** fuente | **F-408, F-409, F-410, F-411**, F-418 |
 | **"Gartner dice que el 60% de las tareas de diseño…"** | 🔴 Hype — **autoridad prestada**: no existe reporte de Gartner con esas cifras | **F-408 vs. F-418** |
 
 #### 💡 Dominio de innovación *(abierto en la iteración 4)*

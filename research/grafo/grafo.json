@@ -46,7 +46,7 @@
    "id": "diseno-producto-digital",
    "type": "node",
    "lines": 781,
-   "cites": 148,
+   "cites": 149,
    "design": false
   },
   {
@@ -200,7 +200,7 @@
    "id": "tendencias-diseno-innovacion",
    "type": "node",
    "lines": 1125,
-   "cites": 266,
+   "cites": 274,
    "design": true
   },
   {
@@ -2540,7 +2540,7 @@
    "titulo": "Evaluating the Usability and Ethical Implications of GUIs in Generative AI Systems (Computers, MDPI)",
    "autor": "Varios",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-256",
@@ -2621,7 +2621,7 @@
    "titulo": "The Business Case for Digital Accessibility",
    "autor": "W3C Web Accessibility Initiative (WAI), Education and Outreach Working Group (2018; publicado 9-nov-2018). The Business Case for Digital Accessibility. Editora: Sharron Rush. — ⚠️ datos bibliográficos verificados 2026-10-04 contra la fuente oficial (regla permanente); antes: 'W3C Web Accessibility Initiative'",
    "anio": "2018",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-265",
@@ -2702,7 +2702,7 @@
    "titulo": "Critical Analysis: Why McKinsey's \"The Business Value of Design\" Misstates the Value of UX",
    "autor": "Mauro Usability Science",
    "anio": "2023",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-274",
@@ -2855,7 +2855,7 @@
    "titulo": "Apple is tweaking its controversial Liquid Glass design",
    "autor": "TechCrunch",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-291",
@@ -3080,7 +3080,7 @@
    "titulo": "Creative Software Market Size & Share Report",
    "autor": "Grand View Research (y otros vendors de informes)",
    "anio": "2024-2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-316",
@@ -3116,7 +3116,7 @@
    "titulo": "Design tech's hot mess: Claude Design vs. Adobe, Canva, Figma",
    "autor": "Fast Company",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-320",
@@ -3926,7 +3926,7 @@
    "titulo": "Tendencias UX/UI 2026: Diseño web y app que convierte",
    "autor": "Doonamis (agencia de desarrollo web, España)",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-410",
@@ -3962,7 +3962,7 @@
    "titulo": "UX 2026: despidos, IA y la pregunta incómoda… ¿tocó volverse generalista?",
    "autor": "Podcast UX Friends, Ep. 93",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-414",
@@ -9827,7 +9827,7 @@
    "id": "F-1066",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "The Endowed Progress Effect: How Artificial Advancement Increases Effort (revista JCR según fuente secundaria; vol. no verificado)",
+   "titulo": "The Endowed Progress Effect: How Artificial Advancement Increases Effort (*Journal of Consumer Research*, 32(4):504-512; DOI 10.1086/500480)",
    "autor": "Nunes, J. C. & Drèze, X.",
    "anio": "2006",
    "huerfana": false
@@ -9846,7 +9846,7 @@
    "type": "fuente",
    "rigor": "A",
    "titulo": "40 years of loyalty programs: how effective are they? Generalizations from a meta-analysis (J. Acad. Mark. Sci. 50(1):147-173; DOI 10.1007/s",
-   "autor": "Belli, A. et al.",
+   "autor": "Belli, A.; Carrillat, F. A.; Pupovac, L.; Melnyk, V.; Napolova, E. — ⚠️ corregido 2026-11-30 (datos bibliográficos verificados contra el resumen oficial; antes: 'Belli, A. et al.')",
    "anio": "2022",
    "huerfana": false
   },
@@ -9890,8 +9890,8 @@
    "id": "F-1073",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "Estudio sobre canje de recompensas en programa sin caducidad (Int. J. Res. Mark.; título exacto no verificado)",
-   "autor": "Dorotic, M.; Verhoef, P. C. et al. (lista completa no verificada)",
+   "titulo": "Reward redemption effects in a loyalty program when customers choose how much and when to redeem (*International Journal of Research in Mark",
+   "autor": "Dorotic, Matilda; Verhoef, Peter C.; Fok, Dennis; Bijmolt, Tammo H. A. — ⚠️ corregido 2026-11-30 (datos bibliográficos verificados contra el resumen oficial; antes: 'Dorotic, M.; Verhoef, P. C. et al.')",
    "anio": "2014",
    "huerfana": false
   },
@@ -9899,7 +9899,7 @@
    "id": "F-1074",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "Estudio sobre caducidad de puntos (Marketing Letters 28(4); título exacto no verificado)",
+   "titulo": "The effect of loyalty program expiration policy on consumer behavior (*Marketing Letters*, 28(4):537-550; DOI 10.1007/s11002-017-9438-1) — ⚠",
    "autor": "Breugelmans, E. & Liu-Thompkins, Y.",
    "anio": "2017",
    "huerfana": false
@@ -9908,7 +9908,7 @@
    "id": "F-1075",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "Efecto de ventas de un programa de frecuencia de retail (título y revista no verificados; leído solo vía revisión secundaria)",
+   "titulo": "The Current and Future Sales Impact of a Retail Frequency Reward Program (*Journal of Retailing*, 81(4):293-305) — ⚠️ corregido 2026-11-30 (",
    "autor": "Taylor, G. A. & Neslin, S. A.",
    "anio": "2005",
    "huerfana": false
@@ -9917,8 +9917,8 @@
    "id": "F-1076",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "Grocery retail loyalty program effects: self-selection or purchase behavior change? (J. Acad. Mark. Sci.)",
-   "autor": "Autores no confirmados en la búsqueda (atribución de memoria, sin verificar: Meyer-Waarden & Benavent)",
+   "titulo": "Grocery retail loyalty program effects: self-selection or purchase behavior change? (*Journal of the Academy of Marketing Science*, 37(3):34",
+   "autor": "Meyer-Waarden, L. & Benavent, C. — ⚠️ corregido 2026-11-30 (autores verificados contra el resumen oficial; antes: 'Autores no confirmados')",
    "anio": "2009",
    "huerfana": false
   },
@@ -9935,8 +9935,8 @@
    "id": "F-1078",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "Estudio de retiro de estatus en banco minorista de Corea del Sur (Asia Marketing Journal 22(1))",
-   "autor": "Chang (nombre completo no verificado)",
+   "titulo": "The Detrimental Effect of Customer Demotion on Customer Profitability in Hierarchical Loyalty Programs (*Asia Marketing Journal*, 22(1), art",
+   "autor": "Chang, Woojung — ⚠️ corregido 2026-11-30 (nombre verificado contra el resumen oficial; antes: 'Chang')",
    "anio": "2020",
    "huerfana": false
   },
@@ -9944,8 +9944,8 @@
    "id": "F-1079",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "Designing successful temporary loyalty programs: An exploratory study on retailer and country differences (Int. J. Res. Mark.; año inferido ",
-   "autor": "Autores no verificados",
+   "titulo": "Designing successful temporary loyalty programs: An exploratory study on retailer and country differences (*International Journal of Researc",
+   "autor": "Bombaij, Nick J. F.; Gelper, Sarah; Dekimpe, Marnik G. — ⚠️ corregido 2026-11-30 (autores verificados contra el resumen oficial; antes: 'Autores no verificados')",
    "anio": "2022",
    "huerfana": false
   },
@@ -9953,8 +9953,8 @@
    "id": "F-1080",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "Impacto de programas de suscripción en la conducta del cliente (J. Mark. Res.; año 2022/2023 según la fuente)",
-   "autor": "Iyengar, R.; Park, Y.-H.; Yu, Q. (título exacto no verificado)",
+   "titulo": "The Impact of Subscription Programs on Customer Purchases (*Journal of Marketing Research*, 59(6):1101-1119; DOI 10.1177/00222437221080163) ",
+   "autor": "Iyengar, R.; Park, Y.-H.; Yu, Q.",
    "anio": "2022",
    "huerfana": false
   },
@@ -9962,8 +9962,8 @@
    "id": "F-1081",
    "type": "fuente",
    "rigor": "C",
-   "titulo": "Suscripción y conducta de compra en un gran retailer en línea (PACIS 2023; título exacto no verificado)",
-   "autor": "Fang; Wang; Wang; Leung",
+   "titulo": "The Impact of Subscription Programs on Customer Behavior: Evidence from a Mobile Commerce Retailer (*PACIS 2023 Proceedings*, 185) — ⚠️ corr",
+   "autor": "Fang, Cheng; Wang, Le; Wang, Chuang; Leung, Alvin — ⚠️ corregido 2026-11-30 (nombres verificados contra el resumen oficial)",
    "anio": "2023",
    "huerfana": false
   },
@@ -9980,8 +9980,8 @@
    "id": "F-1083",
    "type": "fuente",
    "rigor": "C",
-   "titulo": "Gamified loyalty programs in online grocery retail: A mixed-methods investigation of consumer engagement and behaviour (J. Retail. Consum. S",
-   "autor": "Autores no verificados",
+   "titulo": "Gamified loyalty programs in online grocery retail: A mixed-methods investigation of consumer engagement and behaviour (*Journal of Retailin",
+   "autor": "Qing, Lingli; Deng, Guili; Zhang, Zenglu; Mai, Shunhao — ⚠️ corregido 2026-11-30 (autores verificados contra el resumen oficial; antes: 'Autores no verificados')",
    "anio": "2026",
    "huerfana": false
   },
@@ -9989,8 +9989,8 @@
    "id": "F-1084",
    "type": "fuente",
    "rigor": "C",
-   "titulo": "How does gamification affect customer behavior and revenue?",
-   "autor": "Autores y revista no verificados",
+   "titulo": "How does gamification affect customer behavior and revenue? (*Italian Journal of Marketing*, 2025(4):331-354; DOI 10.1007/s43039-025-00119-9",
+   "autor": "Farace, Stefania; Montaguti, Elisa; Valentini, Sara; Zammit, Alessandra — ⚠️ corregido 2026-11-30 (autores verificados contra el resumen oficial; antes: 'Autores y revista no verificados')",
    "anio": "2025",
    "huerfana": false
   },
@@ -9998,8 +9998,8 @@
    "id": "F-1085",
    "type": "fuente",
    "rigor": "C",
-   "titulo": "Gamificación y compra por impulso en Taobao/Tmall (PACIS 2019)",
-   "autor": "Autores no verificados",
+   "titulo": "Impact of Gamification on Consumers' Online Impulse Purchase: The Mediating Effect of Affect and Social Interaction (*PACIS 2019 Proceedings",
+   "autor": "Shao, Zhen; Zhang, Lin; Zhang, Rui; Pan, Zhengyuan — ⚠️ corregido 2026-11-30 (autores verificados contra el resumen oficial; antes: 'Autores no verificados')",
    "anio": "2019",
    "huerfana": false
   },
@@ -10007,8 +10007,8 @@
    "id": "F-1086",
    "type": "fuente",
    "rigor": "C",
-   "titulo": "Mecánicas de gamificación en compra grupal en línea (AMCIS 2019; Pinduoduo)",
-   "autor": "Autores no verificados",
+   "titulo": "The Influence of Gamification Mechanics on Online Group-buying Participation (*AMCIS 2019 Proceedings*, Virtual Communities, 11) — ⚠️ correg",
+   "autor": "Ye, Qingsong; Feng, Yuanyue; Yang, Pianpian; Yang, Congcong; Yang, Lusi — ⚠️ corregido 2026-11-30 (autores verificados contra el resumen oficial; antes: 'Autores no verificados')",
    "anio": "2019",
    "huerfana": false
   },
@@ -13405,6 +13405,11 @@
   },
   {
    "s": "tendencias-diseno-innovacion",
+   "t": "F-255",
+   "k": "cita"
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
    "t": "F-256",
    "k": "cita"
   },
@@ -13456,6 +13461,11 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "F-263",
+   "k": "cita"
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
+   "t": "F-264",
    "k": "cita"
   },
   {
@@ -13551,6 +13561,11 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "F-272",
+   "k": "cita"
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
+   "t": "F-273",
    "k": "cita"
   },
   {
@@ -13656,6 +13671,11 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "F-289",
+   "k": "cita"
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
+   "t": "F-290",
    "k": "cita"
   },
   {
@@ -13785,6 +13805,11 @@
   },
   {
    "s": "tendencias-diseno-innovacion",
+   "t": "F-315",
+   "k": "cita"
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
    "t": "F-316",
    "k": "cita"
   },
@@ -13806,6 +13831,11 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "F-318",
+   "k": "cita"
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
+   "t": "F-319",
    "k": "cita"
   },
   {
@@ -14399,7 +14429,17 @@
    "k": "cita"
   },
   {
+   "s": "tendencias-diseno-innovacion",
+   "t": "F-409",
+   "k": "cita"
+  },
+  {
    "s": "diseno-producto-digital",
+   "t": "F-410",
+   "k": "cita"
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
    "t": "F-410",
    "k": "cita"
   },
@@ -14421,6 +14461,11 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "F-412",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-413",
    "k": "cita"
   },
   {
@@ -23988,7 +24033,7 @@
     "outputs": 5,
     "wikilinks": 238,
     "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 1071,
+    "fuentes_citadas_en_nodes": 1079,
     "diseno": {
      "hyp": {
       "abierta": 16,
@@ -24006,10 +24051,10 @@
      },
      "iterations": 9,
      "lines": 1125,
-     "cites": 444
+     "cites": 452
     },
     "fecha": "2026-11-30",
-    "commit": "5265aed",
+    "commit": "cb930bf",
     "fuente": "git"
    }
   ],
