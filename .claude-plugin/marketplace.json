@@ -1,15 +1,15 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "rumipyramid-machine-learning",
-  "version": "1.0.0",
-  "description": "Marketplace personal de Alejandro — expone las skills de este repo para instalarlas en cualquier máquina o cuenta de Claude Code, sin depender de este repo estando abierto ni de que la conversación las recuerde.",
+  "version": "2.0.0",
+  "description": "Marketplace personal de Rumipyramid — instala las 22 skills y 3 agentes del segundo cerebro (Mu, Códice, Grafo, Trinidad, La Puerta y Mentes) en cualquier entorno de Claude Code.",
   "owner": {
     "name": "Rumipyramid"
   },
   "plugins": [
     {
       "name": "rumipyramid-skills",
-      "description": "Investigación (seeker/gossiper/marketer/trinidad/contexto-peruano), gestión de proyecto (beholder/actualizar/cronista/codice/many-brains), personas sintéticas de seguros (lapuerta), presentaciones (rimac-slides/presentaciones-rimac) y reportes quincenales (cerrajero).",
+      "description": "Segundo cerebro y panel Mu (mu/razonar-mu/grafo/criterio/sintetizar), investigación (trinidad/seeker/gossiper/marketer/contexto-peruano), gobierno bibliográfico (codice/cronista/actualizar/beholder/many-brains), personas sintéticas (lapuerta/cerrajero), mentes críticas (mentes/edipo2/chacal) y presentaciones (presentaciones-rimac/rimac-slides).",
       "source": "./"
     }
   ]

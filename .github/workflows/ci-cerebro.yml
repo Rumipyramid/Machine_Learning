@@ -1,0 +1,112 @@
+name: Integridad del segundo cerebro y lapuerta
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+
+jobs:
+  verificar:
+    name: Auditoría estructural y calibración
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout con historial completo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python 3.12 (stdlib)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Auditar grafo, enlaces recíprocos, Códice y fechas de alma.md
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ "$EVENT_NAME" = "pull_request" ] && [ -n "$BASE_SHA" ]; then
+            CHANGED_NODES=$(git diff --name-only "$BASE_SHA"...HEAD -- 'research/_nodes/*.md' 2>/dev/null | xargs -r -n1 basename | sed 's/\.md$//' | paste -sd, - || true)
+            ALMA_DIFF=$(git diff "$BASE_SHA"...HEAD -- research/alma.md 2>/dev/null || true)
+          else
+            CHANGED_NODES=""
+            ALMA_DIFF=""
+          fi
+          CHANGED_NODES="$CHANGED_NODES" ALMA_DIFF="$ALMA_DIFF" python3 - <<'PY'
+          import json, os, sys
+          from pathlib import Path
+
+          sys.path.insert(0, "research/grafo")
+          import build_grafo as bg
+
+          nodes, outs, ledger = bg.load_now()
+          M = bg.compute(nodes, outs, ledger)
+          alma = bg.alma_dates()
+          checks = bg.audit(nodes, outs, ledger, M, alma)
+          est_path = Path("research/grafo/relaciones/estado.json")
+          changed = {s for s in os.environ.get("CHANGED_NODES", "").split(",") if s}
+          alma_diff = os.environ.get("ALMA_DIFF", "")
+
+          hard_fails = []
+          print(f"Grafo verificado: {len(nodes)} nodos, {len(outs)} entregables, {len(ledger)} fuentes, {len(M['recip'])}/{len(M['links'])} enlaces recíprocos.")
+          for lbl, items in checks:
+              is_date_check = "más nuevos que su fecha" in lbl
+              if items and is_date_check:
+                  stale_in_pr = [
+                      it for it in items
+                      if it.split(" ")[0] in changed and f"_nodes/{it.split(' ')[0]}.md" not in alma_diff
+                  ]
+                  mark = "FAIL" if stale_in_pr else "WARN"
+                  print(f"  [{mark}] {lbl} ({len(items)}; modificados en PR sin actualizar alma.md: {len(stale_in_pr)})")
+                  for it in (stale_in_pr or items)[:10]:
+                      print(f"         - {it}")
+                  if stale_in_pr:
+                      hard_fails.append((lbl, stale_in_pr))
+                  continue
+              mark = "FAIL" if items else "OK"
+              print(f"  [{mark}] {lbl}" + (f" ({len(items)})" if items else ""))
+              for it in items[:10]:
+                  print(f"         - {it}")
+              if items:
+                  hard_fails.append((lbl, items))
+
+          if hard_fails:
+              sys.exit(1)
+
+          if est_path.exists():
+              est = json.loads(est_path.read_text())
+              open_disc = [d for d in est.get("discrepancias", []) if d.get("estado") != "cerrada"]
+              print(f"  [{'FAIL' if open_disc else 'OK'}] Discrepancias abiertas con el Códice ({len(open_disc)})")
+              if open_disc:
+                  sys.exit(1)
+          PY
+          if [ -f research/grafo/relaciones/relaciones.py ]; then
+            OUT=$(python3 research/grafo/relaciones/relaciones.py check)
+            echo "  Grafo semántico: $OUT"
+            test "$OUT" = "sin problemas"
+          fi
+
+      - name: Validar calibración estadística de usuarios sintéticos (lapuerta)
+        run: python3 research/personas/generador/validate.py --check
+
+      - name: Verificar paridad entre research/personas/generador y .claude/skills/lapuerta
+        run: |
+          cmp -s research/personas/generador/generate_synthetic_users.py .claude/skills/lapuerta/scripts/generate_synthetic_users.py || {
+            echo "ERROR: generate_synthetic_users.py difiere entre research/personas/generador y .claude/skills/lapuerta/scripts"
+            diff -u research/personas/generador/generate_synthetic_users.py .claude/skills/lapuerta/scripts/generate_synthetic_users.py | head -n 40
+            exit 1
+          }
+          cmp -s research/personas/generador/synthetic_user_schema.json .claude/skills/lapuerta/scripts/synthetic_user_schema.json || {
+            echo "ERROR: synthetic_user_schema.json difiere entre research/personas/generador y .claude/skills/lapuerta/scripts"
+            diff -u research/personas/generador/synthetic_user_schema.json .claude/skills/lapuerta/scripts/synthetic_user_schema.json | head -n 40
+            exit 1
+          }
+          echo "Paridad verificada entre la fuente de verdad y la copia autocontenida del skill lapuerta."
