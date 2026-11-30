@@ -1,0 +1,330 @@
+{
+ "fecha": "2026-11-30",
+ "f_ids": [
+  "F-1066",
+  "F-1067",
+  "F-1068",
+  "F-1069",
+  "F-1070",
+  "F-1071",
+  "F-1072",
+  "F-1073",
+  "F-1074"
+ ],
+ "entidades": [
+  {
+   "id": "progreso_dotado",
+   "nombre": "Efecto de progreso dotado (avance inicial artificial hacia la meta)",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "gradiente_meta",
+   "nombre": "Hipótesis del gradiente de meta (aceleración al acercarse al premio)",
+   "tipo": "constructo"
+  },
+  {
+   "id": "canje_recompensas_lealtad",
+   "nombre": "Canje efectivo de recompensas en programas de lealtad",
+   "tipo": "resultado"
+  },
+  {
+   "id": "tiempo_hasta_meta_lealtad",
+   "nombre": "Tiempo entre compras hasta completar la meta del programa",
+   "tipo": "metrica"
+  },
+  {
+   "id": "frecuencia_compra_retail",
+   "nombre": "Frecuencia de compra del cliente en retail",
+   "tipo": "resultado"
+  },
+  {
+   "id": "retencion_clientes_retail",
+   "nombre": "Retención de clientes en programas de retail",
+   "tipo": "resultado"
+  },
+  {
+   "id": "programa_lealtad_retail",
+   "nombre": "Programa de lealtad en comercio minorista (retail)",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "lealtad_conductual_retail",
+   "nombre": "Lealtad conductual del consumidor (recompra y cuota de gasto)",
+   "tipo": "resultado"
+  },
+  {
+   "id": "diseno_programa_lealtad",
+   "nombre": "Estructura y diseño del programa de lealtad e industria",
+   "tipo": "concepto"
+  },
+  {
+   "id": "c_programas_lealtad_elevan_conducta",
+   "nombre": "Los programas de lealtad de retail aumentan de forma sustancial la compra incremental",
+   "tipo": "afirmacion"
+  },
+  {
+   "id": "cuota_billetera_supermercado",
+   "nombre": "Cuota de gasto (share of wallet) en cadenas de supermercado",
+   "tipo": "metrica"
+  },
+  {
+   "id": "intensidad_compra_previa",
+   "nombre": "Nivel previo de compra del cliente (ligero, moderado o intensivo)",
+   "tipo": "concepto"
+  },
+  {
+   "id": "insignias_gamificacion_retail",
+   "nombre": "Insignias digitales (badges) en programas de retail",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "tablas_posiciones_retail",
+   "nombre": "Tablas de posiciones (leaderboards) en retail",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "ventas_retail",
+   "nombre": "Ventas e ingresos por cliente en retail",
+   "tipo": "resultado"
+  },
+  {
+   "id": "persistencia_post_incentivo",
+   "nombre": "Persistencia de compra tras retirar el incentivo",
+   "tipo": "resultado"
+  },
+  {
+   "id": "mensajes_push_lealtad",
+   "nombre": "Mensajes push promocionales en programas de lealtad",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "mensajes_push_repetidos",
+   "nombre": "Envío repetido de notificaciones push (fatiga de mensajes)",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "impulso_por_canje",
+   "nombre": "Impulso de compra inducido por la sola decisión de canjear puntos (redemption momentum)",
+   "tipo": "afirmacion"
+  },
+  {
+   "id": "caducidad_puntos_lealtad",
+   "nombre": "Política de caducidad finita de puntos de lealtad",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "flexibilidad_ajuste_cliente",
+   "nombre": "Capacidad del cliente para ajustar compras (uso alto y multi-tienda)",
+   "tipo": "concepto"
+  },
+  {
+   "id": "c_caducidad_puntos_sube_compras",
+   "nombre": "Imponer vencimiento de puntos acelera las compras antes de la fecha límite",
+   "tipo": "afirmacion"
+  }
+ ],
+ "triples": [
+  {
+   "s": "progreso_dotado",
+   "p": "aumenta",
+   "o": "canje_recompensas_lealtad",
+   "f": "F-1066",
+   "apoyo": "Nunes & Drèze (JCR 2006): en lavado de autos (N=300), dar 2 sellos gratis de 10 frente a 0 de 8 subió el canje de 19% a 34% con igual esfuerzo real.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "progreso_dotado",
+   "p": "reduce",
+   "o": "tiempo_hasta_meta_lealtad",
+   "f": "F-1066",
+   "apoyo": "Nunes & Drèze (2006): reencuadrar la tarea como ya iniciada acelera el ritmo de visitas hasta completar el premio.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "gradiente_meta",
+   "p": "aumenta",
+   "o": "frecuencia_compra_retail",
+   "f": "F-1067",
+   "apoyo": "Kivetz, Urminsky & Zheng (JMR 2006): los miembros aceleran sus compras de café conforme se acercan al umbral de recompensa.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "progreso_dotado",
+   "p": "aumenta",
+   "o": "retencion_clientes_retail",
+   "f": "F-1067",
+   "apoyo": "Kivetz et al. (2006): el progreso ilusorio hacia la meta acelera la compra y eleva la retención del cliente.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "programa_lealtad_retail",
+   "p": "aumenta",
+   "o": "lealtad_conductual_retail",
+   "f": "F-1068",
+   "apoyo": "Belli et al. (JAMS 2022, meta-análisis de 429 efectos): los programas de lealtad elevan más la lealtad conductual que la actitudinal.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "diseno_programa_lealtad",
+   "p": "modera",
+   "o": "c_programas_lealtad_elevan_conducta",
+   "f": "F-1068",
+   "apoyo": "Belli et al. (2022): la efectividad depende sobre todo de la estructura del programa y de la industria, no del método econométrico.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "programa_lealtad_retail",
+   "p": "aumenta",
+   "o": "cuota_billetera_supermercado",
+   "f": "F-1069",
+   "apoyo": "Leenheer et al. (IJRM 2007): en 20 cadenas holandesas, la membresía tiene un efecto positivo pequeño sobre la cuota de gasto.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "c_programas_lealtad_elevan_conducta",
+   "p": "tiene_limite",
+   "o": "autoseleccion_participantes",
+   "f": "F-1069",
+   "apoyo": "Leenheer et al. (2007): al corregir la autoselección con variables instrumentales, el efecto real es 7 veces menor que el ingenuo.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "programa_lealtad_retail",
+   "p": "aumenta",
+   "o": "frecuencia_compra_retail",
+   "f": "F-1070",
+   "apoyo": "Liu (JM 2007): compradores ligeros y moderados aumentan su frecuencia y gasto, sobre todo en los primeros 3 meses.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "intensidad_compra_previa",
+   "p": "modera",
+   "o": "c_programas_lealtad_elevan_conducta",
+   "f": "F-1070",
+   "apoyo": "Liu (2007): los clientes de compra intensiva inicial no elevan su gasto tras afiliarse, aunque reclaman más premios.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "insignias_gamificacion_retail",
+   "p": "aumenta",
+   "o": "ventas_retail",
+   "f": "F-1071",
+   "apoyo": "Ho, Liu & Wang (ISR 2023, RCT de campo): las insignias subieron +21,5% las ventas y las tablas de posiciones +22,5% durante el tratamiento.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "tablas_posiciones_retail",
+   "p": "aumenta",
+   "o": "persistencia_post_incentivo",
+   "f": "F-1071",
+   "apoyo": "Ho, Liu & Wang (2023): al retirar los incentivos, el aumento de ventas de insignias y tablas persistió, mientras el cupón (+31,7%) se desvaneció.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "insignias_gamificacion_retail",
+   "p": "es_tipo_de",
+   "o": "gamificacion",
+   "f": "F-1071",
+   "apoyo": "Ho, Liu & Wang (2023): evalúa insignias digitales y tablas de clasificación como mecánicas centrales de gamificación comercial.",
+   "lectura": "abstract",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "mensajes_push_lealtad",
+   "p": "aumenta",
+   "o": "canje_recompensas_lealtad",
+   "f": "F-1072",
+   "apoyo": "Bies, Bronnenberg & Gijsbrechts (IJRM 2021, RCT N=46.504): gran parte del gasto tras mensajes push proviene del canje de puntos acumulados.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "mensajes_push_repetidos",
+   "p": "reduce",
+   "o": "ventas_retail",
+   "f": "F-1072",
+   "apoyo": "Bies et al. (2021): repetir notificaciones push pierde efecto con rapidez y llega a perjudicar el gasto incremental.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "canje_recompensas_lealtad",
+   "p": "aumenta",
+   "o": "frecuencia_compra_retail",
+   "f": "F-1073",
+   "apoyo": "Dorotic et al. (IJRM 2014, N=3.094, 183 semanas): la sola decisión de canjear eleva las compras antes y después del canje sin caducidad.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "canje_recompensas_lealtad",
+   "p": "respalda",
+   "o": "impulso_por_canje",
+   "f": "F-1073",
+   "apoyo": "Dorotic et al. (2014): propone el impulso por canje (redemption momentum) incluso cuando el miembro canjea solo una fracción de sus puntos.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "caducidad_puntos_lealtad",
+   "p": "aumenta",
+   "o": "frecuencia_compra_retail",
+   "f": "F-1074",
+   "apoyo": "Breugelmans & Liu-Thompkins (Marketing Letters 2017): una política de caducidad finita eleva las compras frente a puntos sin vencimiento.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "flexibilidad_ajuste_cliente",
+   "p": "modera",
+   "o": "c_caducidad_puntos_sube_compras",
+   "f": "F-1074",
+   "apoyo": "Breugelmans & Liu-Thompkins (2017): la caducidad impulsa compras sobre todo en clientes frecuentes y multi-tienda capaces de ajustar su gasto.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  }
+ ],
+ "discrepancias": [
+  {
+   "f": "F-1066",
+   "estado": "cerrada",
+   "detalle": "Volumen, páginas y DOI no figuraban en codice.md (32(4):504-512, DOI 10.1086/500480).",
+   "cierre": "2026-11-30: datos bibliográficos completados en codice.md bajo autorización permanente.",
+   "resolucion": "2026-11-30: datos bibliográficos completados en codice.md bajo autorización permanente."
+  },
+  {
+   "f": "F-1068",
+   "estado": "cerrada",
+   "detalle": "Lista de autores abreviada como 'Belli, A. et al.' en codice.md.",
+   "cierre": "2026-11-30: coautores completados (Carrillat, Pupovac, Melnyk, Napolova) según resumen oficial.",
+   "resolucion": "2026-11-30: coautores completados según resumen oficial."
+  },
+  {
+   "f": "F-1073",
+   "estado": "cerrada",
+   "detalle": "Coautores (Fok, Bijmolt), título exacto y volumen 31(4):339-355 figuraban como no verificados.",
+   "cierre": "2026-11-30: datos bibliográficos completados en codice.md según resumen oficial.",
+   "resolucion": "2026-11-30: datos bibliográficos completados según resumen oficial."
+  },
+  {
+   "f": "F-1074",
+   "estado": "cerrada",
+   "detalle": "Título exacto figuraba como no verificado en codice.md.",
+   "cierre": "2026-11-30: título y páginas (28(4):537-550) completados en codice.md según resumen oficial.",
+   "resolucion": "2026-11-30: título y páginas completados según resumen oficial."
+  }
+ ],
+ "notas": "Barrido semántico de lealtad y gamificación en retail (1/5): estudios empíricos F-1066..F-1074 leídos por resumen oficial."
+}

@@ -4,7 +4,7 @@
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
 > Fecha de elaboración: 2026-06-21
-> Última actualización: 2026-10-07 · Versión: v1.1 (amplía alcance: mercado global por ramo)
+> Última actualización: 2026-10-25 · Versión: v1.1 (amplía alcance: mercado global por ramo)
 
 ---
 
@@ -16,9 +16,12 @@
 - **Confianza:** A nivel global, los seguros son de las industrias **menos confiables** (≈39% de
   los consumidores confía, vs. 50% en bancos). En Perú la confianza plena ronda el **23-25%** y
   **~48% desconfía** de las aseguradoras; la principal causa es la **falta de información**.
+  ⚠️ *Verificación 2026-10-25: no se localizó la fuente de "23-25% confía" ni de "48% desconfía". Una encuesta de Ipsos
+  citada en prensa da solo **14%** de confianza en las aseguradoras [F-1065] (rigor D). Usar estas cifras como orden de
+  magnitud ("una minoría confía") hasta encontrar el estudio original.*
 - **Tenencia:** En Perú solo **~4 de cada 10** personas tienen o tuvieron un seguro pagado en los
-  últimos 2 años. El **SOAT** lidera el conocimiento (94%) pero solo **~3.3% de los hogares** tiene
-  seguro contra desastres naturales.
+  últimos 2 años. El **SOAT** lidera el conocimiento (94%) [F-1] pero solo **~3.3% de los hogares** tiene
+  seguro contra desastres naturales [F-5].
 - **Barreras universales:** precio/asequibilidad, desconfianza, falta de información/educación
   financiera, y **sesgos conductuales** (cortoplacismo, inercia, procrastinación: "lo contrato
   más adelante").
@@ -31,7 +34,8 @@
 
 ### 1.1 Penetración y tamaño de mercado
 - **Latinoamérica:** penetración del **3.2% del PBI** en 2024 (+0.1 pp interanual). El mercado
-  regional creció **5.8%**, alcanzando ~**US$215.1 mil millones** (MAPFRE Economics).
+  regional creció **5.8%**, alcanzando ~**US$215.1 mil millones** (MAPFRE Economics [F-1064]). Marco mundial de
+  penetración y primas por ramo: OCDE, 2025 [F-2].
 - Líderes de penetración en LatAm: Puerto Rico, **Chile (4.6%)**, Uruguay (3.6%), Brasil (3.3%),
   Colombia (3.3%).
 - El ramo **Vida** gana peso: a nivel de mercados maduros y también en Perú representa la mayor
@@ -55,13 +59,13 @@
 - Implicación: el canal digital y la personalización pesan más en segmentos jóvenes.
 
 ### 1.4 Expectativas de valor
-- En una encuesta de **28,765 consumidores en 14 países** (Bain), **~80%** quiere que las
+- En una encuesta de **28,765 consumidores en 14 países** (Bain) [F-4], **~80%** quiere que las
   aseguradoras integren criterios **ESG** (ambientales, sociales y de gobernanza) en su propuesta.
 - **Regla del valor percibido:** si un producto paga en siniestros **<30%** de las primas, al
   cliente le conviene más NO tenerlo → erosiona la confianza y la reputación del sector.
 
 ### 1.5 Brecha de protección (underinsurance)
-- Brecha global estimada en **~US$1.8 billones** (Swiss Re Resilience Index 2024); otras
+- Brecha global estimada en **~US$1.8 billones** para 2022 (Swiss Re, sigma 2/2023 [F-1062]; *corregido 2026-10-25: antes se atribuía al Resilience Index 2024*, que da **US$1,83 billones** [F-1063]); otras
   estimaciones la sitúan en ~£1.4 billones.
 - **2024:** catástrofes (incendios, inundaciones, tormentas, sismos) costaron **US$368 mil
   millones**; el **60%** quedó sin asegurar.
@@ -291,15 +295,25 @@ seguro de auto (protección pura) mezcla categorías económicamente distintas b
 
 - **Mercado: crecimiento 2025 sólido, 2026 en duda.** Primas netas de **S/24.034,6 M a dic-2025 (+8,3%)**, con crecimiento esperado de 8%-9% en 2026 (F-482, F-483). **Pero** una nota de prensa sobre datos de la SBS reporta que el sistema cerró el **1S 2026 con primas netas de S/9.451 M, solo +1,1%**, y utilidad conjunta de S/1.391 M, con la mitad de las compañías con ganancias a la baja (F-506; **2026-10-03**: las cifras fueron corroboradas por una segunda búsqueda independiente —incluida utilidad +7,5% sostenida por ingresos por inversiones (+30%), no por el negocio técnico— pero **la tabla oficial de la SBS no pudo abrirse**: sigue siendo 🟡C, con la reserva de que falta contrastar con la SBS). Si se confirma, la expectativa de 8%-9% (y el "CAGR ~12% 2026-2031" de otros pasajes de este node) estaría muy por encima de lo observado.
 - **Penetración reconciliada.** El indicador oscila **2,0%-2,1%** del PBI: 2,06% a setiembre de 2025 (SBS, F-507), ~2,08% en este node y 2,01% estimado al 2T 2026 (F-483) son compatibles. Una cifra de ~2,5% (región 3,0%) de una fuente no identificada corresponde a otra medida. Densidad ~US$212 por habitante; mezcla de primas: Vida 46,4%, Generales 31,0%, SPP 11,8%, Accidentes y Salud 10,8%; 17 compañías.
-- **Resultados de aseguradoras.** Rímac: utilidad neta de **S/85,8 M en el 2T 2026 vs. S/143,4 M (−40%)** y S/208,3 M en el 1S vs. S/232,8 M (−10,5%) (F-504). Mapfre Perú, 1T 2026: primas −1,7% en euros (+0,9% en soles) y **ratio combinado de 102,4% (+7,6 pp)**, es decir, pérdida técnica (F-505). No se hallaron resultados del 2T de Pacífico ni de Interseguro (los datos disponibles eran de 2023-2024).
+- **Resultados de aseguradoras.** Rímac: utilidad neta de **S/85,8 M en el 2T 2026 vs. S/143,4 M (−40%)** y S/208,3 M en el 1S vs. S/232,8 M (−10,5%) (F-504). Mapfre Perú, 1T 2026: primas −1,7% en euros (+0,9% en soles) y **ratio combinado de 102,4% (+7,6 pp)** según la prensa, es decir, pérdida técnica (F-505). ⚠️ *Verificación 2026-10-25: la presentación a analistas de Mapfre parece dar 94,8% en 2026 frente a 102,4% un año antes, lo que sería una mejora y no una pérdida técnica. Cifra en disputa hasta verificarla.* No se hallaron resultados del 2T de Pacífico ni de Interseguro (los datos disponibles eran de 2023-2024).
 - **Regulación y conducta.** En julio de 2026 la SBS actualizó el Reglamento de Infracciones y Sanciones (Res. 01923-2026): las aseguradoras pueden ser sancionadas, entre otros, por **rechazar solicitudes de cobertura sin fundamento o fuera de plazo** (F-484). ⚠️ *Matiz verificado el 2026-10-03 (resumen dirigido a la norma publicada en El Peruano el 24-jul-2026; el texto no se abrió): no es una infracción nueva sino una **reformulación más exigente**. Antes se sancionaba la falta de sustento o la comunicación tardía; ahora es infracción **grave** no comunicar al asegurado el sustento del rechazo dentro del plazo. La norma también agrega infracciones sobre la solvencia de las inversiones de las aseguradoras y sobre productos con componente de ahorro o inversión.* Indecopi confirmó una multa de S/55.000 a Pacífico y a su perito por aplicar condiciones no pactadas (F-485) y, en la Res. 3683-2026, sancionó a una aseguradora que **no acreditó que el asegurado conocía la exclusión de preexistencias** (F-486).
 - **PL 08488.** Registrado el 27-jul-2024 ("Ley que incorpora a las farmacias y boticas al sistema nacional de salud", tres niveles de complejidad) (F-508). **Estado (actualizado 2026-10-03, vía resumen de vLex; portal del Congreso no abierto):** la Comisión de Salud aprobó el **3 de diciembre (2025) un dictamen conjunto con el PL 2522/2021-CR**, pendiente de pasar a la Comisión Permanente. No se verificó si avanzó después ni qué pasó al cerrar el período legislativo 2021-2026.
 - **Lectura.** (1) La presión regulatoria se concentra en el **momento del reclamo y en la explicación previa de las exclusiones**, donde este node ubica la causa de desconfianza. (2) El mercado peruano estaría **desacelerando con rentabilidad técnica presionada** (Rímac −40% en el 2T; Mapfre con ratio combinado >100%): el "mercado por desarrollar que crece rápido" de §3.1 requiere cautela mientras no se confirme el dato del 1S. (3) Con penetración estancada en ~2%, la brecha con la región no se está cerrando.
 - **No encontrado:** resultados del 2T de Pacífico e Interseguro; las estadísticas de la SBS al 2T 2026 en el documento original; el avance del PL 08488 después del dictamen de diciembre de 2025. **2026-10-03:** la red de este entorno bloquea SBS, SMV, El Peruano y el Congreso; esos documentos solo pueden verificarse si el usuario los aporta.
 - **Lectura a fondo de fundamentos (2026-10-03, resúmenes oficiales):** (1) solo **14%** de los asegurados en EE.UU. entiende coaseguro, copago, deducible y gasto de bolsillo, y **11%** sabe calcular su parte de una cuenta (F-6); (2) en un experimento con **124.000** ahorristas, la mejor divulgación subió el cambio de producto apenas **0,7 puntos** (8,7% → 9,5%), y la causa son **creencias pesimistas** sobre lo que se ganaría (F-9). Para Perú, donde la desconfianza nace de la falta de información, la implicancia es que **explicar más no basta**: hay que cambiar lo que la persona cree que va a ganar o perder.
 
+## Actualización 2026-10-25: por qué conviven el +1,1% y el +8% en primas de 2026
+
+Las dos cifras del primer semestre de 2026 miden cosas distintas. Las **primas de seguros** crecieron 1,1% (S/9.451 M);
+las **primas netas con ajuste de reservas técnicas** crecieron 8% (S/12.385 M). La utilidad del sistema subió 7,5%
+(S/1.391 M), pero 7 de 17 empresas ganaron menos. Lo reporta Gestión con datos de la SBS [F-1054]; falta la tabla
+oficial. Al citar el crecimiento del mercado, decir cuál de las dos medidas se usa.
+
 ## Conexiones
 
+- [[recomendaciones-acciones-2026|Recomendaciones de acciones (julio 2026): qué sostiene cada señal]] — foto fechada (julio 2026) de recomendaciones de acciones, separadas por tipo de evidencia; rescatada del registro de fuentes el 2026-10-25.
+- [[rentabilidad-modelos-seguros|Modelos de seguros rentables: qué está medido]] — qué modelos de seguros son rentables y con qué evidencia (telemática, paramétricos, reaseguro), rescatado del registro de fuentes el 2026-10-25.
+- [[diseno-producto-fisico-industrial|Diseño de producto físico e industrial: qué impacto está medido]] — nodo de dominio del diseño (2026-10-25): sensores que previenen siniestros y etiquetas claras para pólizas (inferencia).
 - [[fenomeno-el-nino-impacto-personas|Fenómeno El Niño: impacto en la vida de las personas]] — caso
   real de la brecha de protección (~3,3% de hogares con seguro de desastres): en el Niño Costero 2017 el seguro cubrió ~7% del daño
   (F-773) y los hogares se recuperaron con donaciones, no con indemnizaciones (F-752); coyuntura 2026-27.
@@ -337,3 +351,5 @@ seguro de auto (protección pura) mezcla categorías económicamente distintas b
 - [[conducta-humano-ia|Conducta humano-IA]] — las hipótesis HC1/HC6 (explicación de la IA al cliente) son las que habría que probar en el contexto regulatorio y de reclamos de §3.9.
 - [[convergencia-psicologia-economia-ia|Convergencia psicología + economía + IA]] — Lemonade (F-636) y Vitality (F-637, F-638) como únicos casos de conducta + IA en seguros con métricas publicadas; ninguno peruano.
 - [[fenomenos-psicologicos|Fenómenos psicológicos clásicos]] — estado real de replicación de las barreras conductuales que este node lista (aversión a la pérdida §5.4, sesgo del presente §5.11).
+- [[proyecto-back-to-basics-ffvv-vida|Proyecto Back to Basics]] — comparten la evidencia sobre sesgos y comprensión de pólizas (F-3, F-6, F-9); ese nodo la baja a la fuerza de ventas de vida individual de RIMAC.
+- [[glosario-seguro-vida-peru|Glosario de seguro de vida en lenguaje claro]] — comparten la evidencia sobre la mala comprensión de los seguros (F-6, F-9); ese nodo la convierte en un glosario de vida para el cliente.

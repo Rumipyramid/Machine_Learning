@@ -1,0 +1,279 @@
+{
+ "fecha": "2026-11-30",
+ "f_ids": [
+  "F-1075",
+  "F-1076",
+  "F-1077",
+  "F-1078",
+  "F-1079",
+  "F-1080",
+  "F-1081",
+  "F-1082",
+  "F-1083",
+  "F-1084",
+  "F-1085",
+  "F-1086"
+ ],
+ "entidades": [
+  {
+   "id": "programa_frecuencia_retail",
+   "nombre": "Programa temporal de recompensa por frecuencia en retail",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "erosion_temporal_lealtad",
+   "nombre": "Erosión del efecto del programa de lealtad a los 6-9 meses",
+   "tipo": "resultado"
+  },
+  {
+   "id": "degradacion_nivel_estatus",
+   "nombre": "Bajar de nivel a un cliente en un programa jerárquico (customer demotion)",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "rentabilidad_cliente",
+   "nombre": "Rentabilidad neta por cliente",
+   "tipo": "metrica"
+  },
+  {
+   "id": "membresia_pago_retail",
+   "nombre": "Programa de membresía o suscripción de pago en retail",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "falacia_costo_hundido_cuota",
+   "nombre": "Efecto de costo hundido por la cuota pagada en la suscripción",
+   "tipo": "constructo"
+  },
+  {
+   "id": "compra_impulso_online",
+   "nombre": "Compra no planificada o por impulso en comercio electrónico",
+   "tipo": "resultado"
+  },
+  {
+   "id": "c_gamificacion_retail_universal",
+   "nombre": "Las mecánicas de gamificación e insignias elevan las ventas de retail de forma consistente",
+   "tipo": "afirmacion"
+  },
+  {
+   "id": "gamificacion_colaborativa_grupal",
+   "nombre": "Mecánicas de colaboración y reto en compra grupal en línea",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "participacion_compra_grupal",
+   "nombre": "Participación del usuario en plataformas de compra grupal",
+   "tipo": "resultado"
+  }
+ ],
+ "triples": [
+  {
+   "s": "programa_frecuencia_retail",
+   "p": "aumenta",
+   "o": "ventas_retail",
+   "f": "F-1075",
+   "apoyo": "Taylor & Neslin (JR 2005, vía revisión secundaria): cuasiexperimento reporta +6% en ventas durante las 8 semanas del programa.",
+   "lectura": "ficha",
+   "fuerza": "causal"
+  },
+  {
+   "s": "c_programas_lealtad_elevan_conducta",
+   "p": "tiene_limite",
+   "o": "autoseleccion_participantes",
+   "f": "F-1076",
+   "apoyo": "Meyer-Waarden & Benavent (JAMS 2009): en supermercados, gran parte del efecto aparente proviene de autoselección de clientes ya leales.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "erosion_temporal_lealtad",
+   "p": "reduce",
+   "o": "lealtad_conductual_retail",
+   "f": "F-1076",
+   "apoyo": "Meyer-Waarden & Benavent (2009): los pequeños cambios conductuales tras afiliarse se erosionan entre los 6 y 9 meses.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "degradacion_nivel_estatus",
+   "p": "reduce",
+   "o": "lealtad_conductual_retail",
+   "f": "F-1077",
+   "apoyo": "Wagner, Hennig-Thurau & Rudolph (JM 2009): retirar el estatus adquirido daña sustancialmente la lealtad futura del cliente.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "aversion_perdida",
+   "p": "media",
+   "o": "degradacion_nivel_estatus",
+   "f": "F-1077",
+   "apoyo": "Wagner et al. (2009): perder un nivel de estatus golpea con asimetría mayor que ganarlo, coherente con aversión a la pérdida.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "degradacion_nivel_estatus",
+   "p": "reduce",
+   "o": "rentabilidad_cliente",
+   "f": "F-1078",
+   "apoyo": "Chang (AMJ 2020): en banca minorista surcoreana, bajar de nivel reduce la rentabilidad, con mayor caída en el nivel superior.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "canje_recompensas_lealtad",
+   "p": "aumenta",
+   "o": "ventas_retail",
+   "f": "F-1079",
+   "apoyo": "Bombaij, Gelper & Dekimpe (IJRM 2022): en programas temporales, quienes canjearon gastaron más (coef. 0,207, p<0,01); sin canje no hubo cambio.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "membresia_pago_retail",
+   "p": "aumenta",
+   "o": "ventas_retail",
+   "f": "F-1080",
+   "apoyo": "Iyengar, Park & Yu (JMR 2022, DiD + bosques causales): la suscripción de pago eleva las compras de forma grande y sostenida.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "falacia_costo_hundido_cuota",
+   "p": "media",
+   "o": "membresia_pago_retail",
+   "f": "F-1080",
+   "apoyo": "Iyengar, Park & Yu (2022): solo ~1/3 del alza de compras viene de beneficios económicos; el resto apunta a costo hundido por la cuota.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "membresia_pago_retail",
+   "p": "aumenta",
+   "o": "compra_impulso_online",
+   "f": "F-1081",
+   "apoyo": "Fang et al. (PACIS 2023, DiD + bosque causal): 80% del incremento neto de compras en suscriptores es por impulso y solo 20% es planificado.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "gamificacion",
+   "p": "refuta",
+   "o": "c_gamificacion_retail_universal",
+   "f": "F-1082",
+   "apoyo": "Högberg, Shams & Wästlund (JRCS 2019, RCT en supermercado): la publicidad móvil gamificada tuvo efecto nulo sobre la elección de productos objetivo.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "gamificacion",
+   "p": "asocia_con",
+   "o": "frecuencia_compra_retail",
+   "f": "F-1083",
+   "apoyo": "Qing et al. (JRCS 2026): en supermercado online, la gamificación se asocia con compromiso e indirectamente (no causal) con frecuencia de compra.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "insignias_gamificacion_retail",
+   "p": "contradice",
+   "o": "c_gamificacion_retail_universal",
+   "f": "F-1084",
+   "apoyo": "Farace et al. (IJM 2025, N=4.896 con PSM): usuarios con y sin insignias no difieren en gasto ni frecuencia; lista de deseos se asoció con menor gasto.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "insignias_gamificacion_retail",
+   "p": "asocia_con",
+   "o": "compra_impulso_online",
+   "f": "F-1085",
+   "apoyo": "Shao et al. (PACIS 2019, N=716 en Taobao/Tmall): recompensas e insignias se asocian con disfrute e interacción social y con compra por impulso.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "gamificacion_colaborativa_grupal",
+   "p": "asocia_con",
+   "o": "participacion_compra_grupal",
+   "f": "F-1086",
+   "apoyo": "Ye et al. (AMCIS 2019, N=227 en Pinduoduo): la colaboración se asocia con vínculo social y diversión; el reto solo se asocia con diversión.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  }
+ ],
+ "discrepancias": [
+  {
+   "f": "F-1075",
+   "estado": "cerrada",
+   "detalle": "Título y revista figuraban como no verificados en codice.md.",
+   "cierre": "2026-11-30: título y revista (Journal of Retailing 81(4):293-305) completados; lectura se mantiene en ficha.",
+   "resolucion": "2026-11-30: título y revista completados en codice.md."
+  },
+  {
+   "f": "F-1076",
+   "estado": "cerrada",
+   "detalle": "Autores (Meyer-Waarden & Benavent) figuraban como no confirmados en codice.md.",
+   "cierre": "2026-11-30: autores, volumen (37(3):345-358) y DOI completados según resumen oficial.",
+   "resolucion": "2026-11-30: autores, volumen y DOI completados."
+  },
+  {
+   "f": "F-1078",
+   "estado": "cerrada",
+   "detalle": "Nombre completo del autor (Woojung Chang) y título exacto figuraban como no verificados.",
+   "cierre": "2026-11-30: autor y título exacto completados según resumen oficial.",
+   "resolucion": "2026-11-30: autor y título exacto completados."
+  },
+  {
+   "f": "F-1079",
+   "estado": "cerrada",
+   "detalle": "Autores (Bombaij, Gelper, Dekimpe) y volumen 39(4):1275-1295 figuraban como no verificados.",
+   "cierre": "2026-11-30: datos bibliográficos completados según resumen oficial.",
+   "resolucion": "2026-11-30: datos bibliográficos completados."
+  },
+  {
+   "f": "F-1080",
+   "estado": "cerrada",
+   "detalle": "Título exacto y volumen JMR 59(6):1101-1119 figuraban como no verificados.",
+   "cierre": "2026-11-30: título, año 2022, volumen y DOI completados según resumen oficial.",
+   "resolucion": "2026-11-30: datos bibliográficos completados."
+  },
+  {
+   "f": "F-1081",
+   "estado": "cerrada",
+   "detalle": "Nombres de pila y título exacto en PACIS 2023 figuraban como no verificados.",
+   "cierre": "2026-11-30: autores y título exacto completados según resumen oficial en AISeL.",
+   "resolucion": "2026-11-30: autores y título exacto completados."
+  },
+  {
+   "f": "F-1083",
+   "estado": "cerrada",
+   "detalle": "Autores (Qing, Deng, Zhang, Mai) figuraban como no verificados.",
+   "cierre": "2026-11-30: autores y volumen 92(C) completados según resumen oficial.",
+   "resolucion": "2026-11-30: autores y volumen completados."
+  },
+  {
+   "f": "F-1084",
+   "estado": "cerrada",
+   "detalle": "Autores (Farace, Montaguti, Valentini, Zammit) y revista (Italian Journal of Marketing) no figuraban.",
+   "cierre": "2026-11-30: autores, revista y DOI 10.1007/s43039-025-00119-9 completados según resumen oficial.",
+   "resolucion": "2026-11-30: autores, revista y DOI completados."
+  },
+  {
+   "f": "F-1085",
+   "estado": "cerrada",
+   "detalle": "Autores (Shao, Zhang, Zhang, Pan) y título exacto en PACIS 2019 no figuraban.",
+   "cierre": "2026-11-30: autores y título completados según resumen oficial en AISeL.",
+   "resolucion": "2026-11-30: autores y título completados."
+  },
+  {
+   "f": "F-1086",
+   "estado": "cerrada",
+   "detalle": "Autores (Ye, Feng, Yang, Yang, Yang) y título exacto en AMCIS 2019 no figuraban.",
+   "cierre": "2026-11-30: autores y título completados según resumen oficial en AISeL.",
+   "resolucion": "2026-11-30: autores y título completados."
+  }
+ ],
+ "notas": "Barrido semántico de lealtad y gamificación en retail (2/5): estudios empíricos F-1075..F-1086."
+}

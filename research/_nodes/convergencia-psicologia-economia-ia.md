@@ -1,7 +1,7 @@
 # Convergencia psicología + economía + IA: qué se está juntando, qué funciona y qué es humo
 
 > Documento de investigación **acumulativo**. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-03 · Última actualización: 2026-10-04 · Versión: **v1.0 (iteración 1, `/trinidad`: empírica + social + negocio)**
+> Fecha de elaboración: 2026-10-03 · Última actualización: 2026-10-25 · Versión: **v1.0 (iteración 1, `/trinidad`: empírica + social + negocio)**
 > Origen: pedido del usuario: *"investigación profunda de cómo están acercándose la psicología, la economía y la IA"*.
 > Fuentes en `research/fuentes/codice.md`: **nuevas F-543 a F-645** (empírica F-543 a F-598 · social F-599 a F-616 · negocio F-617 a F-645) · ya existentes que se reusan: F-16, F-17, F-20, F-21, F-24, F-25, F-27, F-29, F-257, F-488, F-489, F-495, F-499, F-542.
 > Pregunta permanente: **¿en qué se están fundiendo la psicología, la economía y la IA, qué de eso tiene evidencia y qué implica para un equipo que diseña conducta en seguros y usa usuarios sintéticos (`lapuerta`)?**
@@ -142,6 +142,7 @@ Validez = resultados publicados y verificables. Casi todo lo de esta pista es **
 ### 4.3 Comercio agéntico
 - **Pronósticos:** US$1 billón "orquestado" en EE.UU. al 2030 (F-630); el mismo tipo de analista predice que >40% de los proyectos agénticos se cancelará en 2027 (F-631).
 - **Realidad:** OpenAI retiró su botón de compra a los ~6 meses, con conversión reportada <1% (F-632, solo prensa); 89% de comercios se prepara pero solo 3% de transacciones es agéntica (F-633, fuente única). Lo que sí crece es la IA como **canal de descubrimiento**: +693% de tráfico referido con 31% más conversión (F-634). Las reglas de acceso de los agentes siguen en litigio (F-635).
+- **Viajes, 2026:** solo el 16% de los viajeros de EE.UU. ha usado una IA para reservar algo y la mitad la dejaría reservar, aunque el 71% sí la usa para buscar ideas (F-876, encuesta de McKinsey y Skift). Otra encuesta, de Expedia, da un 8% de comodidad con reservas hechas por IA (F-879, solo prensa). Es el mismo patrón en otro sector: descubrimiento sí, compra delegada todavía no ([[conducta-humano-ia]] §2.11).
 
 ### 4.4 Conducta + IA en servicios financieros y seguros
 - **Lemonade:** loss ratio bruto de 60% en el 2T 2026 (67% un año antes), prima en vigor +32% (F-636, filing leído vía extracto). Crece y mejora, pero **el filing no atribuye la mejora a la IA**.
@@ -233,8 +234,19 @@ Estados: `abierta` · `parcial` · `respaldada` · `refutada`.
 - **Pista de negocio:** se agotó el cupo de búsquedas antes de cubrir Betterfly, Vitality en LatAm y Pacífico. Las cifras de filings (F-636, F-642) vienen de extractos. La cifra de EBITDA de Lemonade del extracto es inconsistente y no se usa.
 - **Sin dominio de seguros:** ninguna fuente prueba la convergencia en decisiones de seguros.
 
+## Actualización 2026-10-25: dos piezas más sobre encuestados sintéticos
+
+- **Coinciden en lo grueso, fallan en la variación.** Un instituto de investigación de mercado halló que los encuestados
+  sintéticos coincidieron con las elecciones de marca reales cerca de 79% de las veces, pero sobreestimaron las actitudes
+  positivas hacia marcas conocidas y variaron menos que las personas [F-1061] (rigor C). Es el mismo patrón que ya muestran
+  las fuentes académicas de este nodo.
+- **El fallo electoral de Aaru no prueba que lo sintético sea peor.** En 2024 Aaru dio ventaja a Harris y ganó Trump, pero
+  pronosticadores tradicionales también la favorecían; no hay una comparación independiente del error [F-1060] (prensa, D).
+
 ## Conexiones
 
+- [[recomendaciones-acciones-2026|Recomendaciones de acciones (julio 2026): qué sostiene cada señal]] — foto fechada (julio 2026) de recomendaciones de acciones, separadas por tipo de evidencia; rescatada del registro de fuentes el 2026-10-25.
+- [[rentabilidad-modelos-seguros|Modelos de seguros rentables: qué está medido]] — qué modelos de seguros son rentables y con qué evidencia (telemática, paramétricos, reaseguro), rescatado del registro de fuentes el 2026-10-25.
 - [[conducta-humano-ia|Conducta humano-IA]] — este node le pasa la persuasión electoral (F-585), la reducción de creencias conspirativas (F-586), la compañía (F-587, F-588) y la advertencia que no inmuniza (F-589); aquel conserva el criterio sobre confianza, adulación y descarga cognitiva.
 - [[behavioral-design-estado-disciplina|Behavioral design: estado de la disciplina y del mercado]] — la agenda "AI Behavioral Science" (F-27) que allí se esbozó aquí se desarrolla con evidencia; la crisis del nudge (F-17, F-21) y los fraudes (F-24, F-615) explican por qué la disciplina migra hacia la IA y los datos.
 - [[modelo-personas-sinteticas|Modelo de personas sintéticas (lapuerta)]] — §6 evalúa qué fallas documentadas de las muestras sintéticas afectan al modelo y propone PE1-PE3 como pruebas.
@@ -242,3 +254,8 @@ Estados: `abierta` · `parcial` · `respaldada` · `refutada`.
 - [[tendencias-diseno-innovacion|Tendencias en diseño e innovación]] — los usuarios sintéticos en UX (F-604) y la IA como canal de descubrimiento (F-634) son tendencias que allí se confrontan; la regla de "medir conducta, no autoinforme" aplica igual.
 - [[seguros-comportamiento-mundo-peru|Comportamiento, percepción y valoración frente a seguros (Mundo vs. Perú)]] — Lemonade (F-636) y Vitality (F-637, F-638) son los únicos casos de conducta + IA en seguros con métricas; falta el caso peruano.
 - [[fenomenos-psicologicos|Fenómenos psicológicos clásicos]] — el estado de replicación en humanos de los efectos que los LLM "replican" (F-545 reprodujo Milgram); su PF4 prueba si un LLM también reproduce los efectos que en humanos no replicaron.
+- [[conciencia-cuantica|Conciencia cuántica]] — distingue la *quantum cognition* (probabilidad cuántica para modelar juicios, F-827 a F-829), que pertenece a esta convergencia, de las teorías físicas del cerebro cuántico.
+- [[proyecto-back-to-basics-ffvv-vida|Proyecto Back to Basics]] — comparten la evidencia sobre el tamaño real de los nudges (F-16, F-21) y el caso Lemonade (F-29); ese nodo advierte qué no se puede probar con personas sintéticas.
+- [[mecanismos-seguros-salud|Mecanismos de seguros de salud: presión actual y modelos que la navegan]] — ese nodo explica los modelos de salud que premian conductas (el programa Vitality de Discovery) y el desempeño de Lemonade que aquí se discuten como negocio de IA; ambos advierten que muchas de esas cifras las reporta la propia empresa.
+- [[futuro-asesores-seguros-venta-digital|¿Desaparecerán los asesores de seguros? Automatización, venta 100% digital y el rol del intermediario]] — ese nodo discute si la venta digital y la IA reemplazan al asesor de seguros; comparten la evidencia de que la gente desconfía del juicio de los algoritmos y el caso Lemonade.
+- [[material-visual-venta-consultiva|Material visual en la venta consultiva: qué reduce la incertidumbre y facilita la elección]] — ese nodo trata cuántas opciones mostrar y cómo se juzga el precio en la venta consultiva; aquí se estudia lo mismo cuando quien compra es un agente de IA.

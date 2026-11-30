@@ -1,0 +1,83 @@
+# Examen de calidad de Mu — resultados
+
+> Generado por `research/grafo/examen/examen.py` (no editar a mano). Preguntas en `preguntas.json`.
+> Recuperación = si Mu encuentra el nodo y las fuentes correctas. Respuestas = si lo que responde contiene las ideas
+> clave, evita afirmaciones prohibidas, no inventa códigos de fuente y cita fuentes clave (0-100).
+
+## Historial
+
+| Fecha | Tipo | Etiqueta | Resultado |
+|---|---|---|---|
+| 2026-10-25 | recuperacion | línea base | nodo correcto 100% · fuente clave 92% |
+| 2026-10-25 | recuperacion | raíces: plurales y gerundios | nodo correcto 100% · fuente clave 100% |
+| 2026-10-25 | recuperacion | nodo de diseño dividido + 5 dominios + seguimiento corto | nodo correcto 100% · fuente clave 100% |
+| 2026-10-25 | respuestas | antes (línea base; la pregunta anterior se arrastraba a la búsqueda) | puntaje medio 92 · 0 con fuentes inventadas · 0 con afirmaciones prohibidas · 3 con respaldo firme |
+| 2026-10-25 | respuestas | después: nodo dividido, 5 dominios, seguimiento corto, raíces | puntaje medio 95 · 0 con fuentes inventadas · 0 con afirmaciones prohibidas · 2 con respaldo firme |
+| 2026-10-25 | recuperacion | peso por solidez de las fuentes del fragmento | nodo correcto 100% · fuente clave 100% |
+| 2026-10-25 | recuperacion | sinónimos (LLM, sintéticos) + peso por solidez | nodo correcto 100% · fuente clave 100% |
+| 2026-10-25 | recuperacion | lectura profunda 52% + cifras de seguros verificadas | nodo correcto 100% · fuente clave 100% |
+| 2026-10-25 | recuperacion | nivel 6: lectura 60%, fichas corregidas | nodo correcto 100% · fuente clave 100% |
+| 2026-10-25 | recuperacion | pensar en dos pasos (plan + redacción) | nodo correcto 100% · fuente clave 100% |
+| 2026-10-25 | respuestas | pensar en dos pasos (plan + redacción) | puntaje medio 98 · 0 con fuentes inventadas · 0 con afirmaciones prohibidas · 3 con respaldo firme |
+| 2026-10-27 | recuperacion | juicio acumulado en preguntas de prioridad + 4 preguntas nuevas | nodo correcto 100% · fuente clave 100% |
+| 2026-10-27 | recuperacion | juicio acumulado (secciones de síntesis y criterio) | nodo correcto 100% · fuente clave 100% |
+| 2026-10-27 | recuperacion | juicio acumulado también en comparaciones | nodo correcto 100% · fuente clave 100% |
+| 2026-10-27 | respuestas | dos pasos + juicio acumulado (24 preguntas) | puntaje medio 98 · 0 con fuentes inventadas · 0 con afirmaciones prohibidas · 5 con respaldo firme |
+
+## Última corrida de recuperacion (2026-10-27)
+
+| Pregunta | Nodo correcto | Fuente clave | Nodos recuperados |
+|---|---|---|---|
+| Q01 | sí | sí | fenomenos-psicologicos, tendencias-diseno-innovacion, diseno-servicios-politicas-salud |
+| Q02 | sí | sí | fenomenos-psicologicos |
+| Q03 | sí | sí | fenomenos-psicologicos |
+| Q04 | sí | sí | convergencia-psicologia-economia-ia, behavioral-design-estado-disciplina, diseno-servicios-politicas-salud |
+| Q05 | sí | sí | conducta-humano-ia, convergencia-psicologia-economia-ia, evaluacion-calidad-agentes-conversacionales-ia |
+| Q06 | sí | — | seguros-comportamiento-mundo-peru, venta-vida-digital-hibrida-latam |
+| Q07 | sí | — | seguros-comportamiento-mundo-peru, modelo-salud-ia-farmacias-peru, tendencias-diseno-innovacion |
+| Q08 | sí | sí | fenomeno-el-nino-impacto-personas, seguros-comportamiento-mundo-peru |
+| Q09 | sí | — | fenomeno-el-nino-impacto-personas |
+| Q10 | sí | sí | conciencia-cuantica |
+| Q11 | sí | sí | diseno-producto-digital, seguros-comportamiento-mundo-peru, diseno-servicios-politicas-salud |
+| Q12 | sí | sí | conducta-humano-ia, convergencia-psicologia-economia-ia |
+| Q13 | sí | sí | convergencia-psicologia-economia-ia, fenomenos-psicologicos, evaluacion-calidad-agentes-conversacionales-ia |
+| Q14 | sí | sí | modelo-salud-ia-farmacias-peru |
+| Q15 | sí | sí | mecanismos-seguros-salud, venta-vida-digital-hibrida-latam, convergencia-psicologia-economia-ia |
+| Q16 | sí | — | transicion-venta-fria-a-opt-in, proyecto-back-to-basics-ffvv-vida |
+| Q17 | sí | — | diseno-espacios-ciudad |
+| Q18 | sí | — | tendencias-diseno-innovacion, diseno-producto-fisico-industrial, diseno-servicios-politicas-salud |
+| Q19 | sí | — | modelo-salud-ia-farmacias-peru, diseno-producto-fisico-industrial |
+| Q20 | sí | sí | seguros-comportamiento-mundo-peru, mecanismos-seguros-salud, fenomeno-el-nino-impacto-personas |
+| Q21 | sí | — | diseno-estrategico-organizacional, diseno-producto-fisico-industrial, diseno-servicios-politicas-salud |
+| Q22 | sí | sí | convergencia-psicologia-economia-ia, rentabilidad-modelos-seguros, matriz-productos-vida-rimac |
+| Q23 | sí | — | transicion-venta-fria-a-opt-in, diseno-servicios-politicas-salud, tendencias-diseno-innovacion |
+| Q24 | sí | sí | conducta-humano-ia, convergencia-psicologia-economia-ia, evaluacion-calidad-agentes-conversacionales-ia |
+
+## Última corrida de respuestas (2026-10-27)
+
+| Pregunta | Puntaje | Ideas | Respaldo | Problemas |
+|---|---|---|---|---|
+| Q01 | 100 | 4/4 | parcial | — |
+| Q02 | 100 | 3/3 | firme | — |
+| Q03 | 100 | 2/2 | parcial | — |
+| Q04 | 100 | 3/3 | firme | — |
+| Q05 | 100 | 3/3 | parcial | — |
+| Q06 | 100 | 2/2 | parcial | — |
+| Q07 | 100 | 3/3 | parcial | — |
+| Q08 | 100 | 1/1 | parcial | — |
+| Q09 | 100 | 2/2 | firme | — |
+| Q10 | 75 | 1/2 | firme | faltan: (orch/penrose/hameroff) |
+| Q11 | 100 | 3/3 | parcial | — |
+| Q12 | 100 | 2/2 | firme | — |
+| Q13 | 100 | 2/2 | parcial | — |
+| Q14 | 100 | 2/2 | parcial | — |
+| Q15 | 100 | 2/2 | parcial | — |
+| Q16 | 75 | 1/2 | parcial | faltan: (confianza/desconfianza/datos) |
+| Q17 | 100 | 1/1 | parcial | — |
+| Q18 | 100 | 2/2 | parcial | — |
+| Q19 | 100 | 1/1 | parcial | — |
+| Q20 | 100 | 2/2 | parcial | — |
+| Q21 | 100 | 3/3 | parcial | — |
+| Q22 | 100 | 3/3 | parcial | — |
+| Q23 | 100 | 3/3 | parcial | — |
+| Q24 | 100 | 3/3 | parcial | — |

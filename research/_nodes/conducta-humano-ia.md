@@ -1,9 +1,9 @@
 # Conducta humano-IA: cómo la IA cambia lo que la gente decide, cree y deja de pensar
 
 > Documento de investigación **acumulativo**. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-02 · Última actualización: 2026-10-04 · Versión: **v1.1 (iteración 2; lectura a fondo de persuasión 2026-10-03)**
+> Fecha de elaboración: 2026-10-02 · Última actualización: 2026-10-12 · Versión: **v1.1 (iteración 2; lectura a fondo de persuasión 2026-10-03)**
 > Origen: auditoría del Chacal (2026-10-02, apunte: *"la evidencia humano-IA está repartida entre el node conductual y el de diseño"*) + `/trinidad` empírica. **Iteración 2 añade las pistas social y de negocio/legal (§2.8-2.9) y la primera búsqueda adversarial sobre las reglas (§2.10); ambas siguen siendo delgadas (ver §7).**
-> Fuentes en `research/fuentes/codice.md`: ya existentes F-16 a F-27, F-242 a F-246, F-254, F-257, F-401, F-442, F-474 · nuevas: iteración 1 F-488 a F-494 · iteración 2 F-495 a F-503 · lectura a fondo 2026-10-03: F-542.
+> Fuentes en `research/fuentes/codice.md`: ya existentes F-16 a F-27, F-242 a F-246, F-254, F-257, F-401, F-442, F-474 · nuevas: iteración 1 F-488 a F-494 · iteración 2 F-495 a F-503 · lectura a fondo 2026-10-03: F-542 · integración 2026-10-11 (informe de viajes de McKinsey y Skift): F-876 a F-879.
 > Pregunta permanente: **¿qué evidencia hay de que la IA cambia la conducta y el juicio de las personas, y cómo debe diseñarse (y auditarse) con eso en mente?**
 
 ---
@@ -68,6 +68,23 @@ La adulación pasó a ser un riesgo de producto y de consumidor: *Raine v. OpenA
 | RP4 (persuasión concentrada en susceptibles) | microtargeting sin ventaja | **Resuelta como alcance distinto (2026-10-03).** La tensión se había armado con una cifra mal atribuida. Personalizar ayuda en **debate interactivo contra humanos** (F-542, +81%), pero no en **un mensaje único frente a uno genérico** (F-499: 8.587 personas, p=0,23; en 2 de 4 temas el genérico ganó, según el código publicado). La **concentración por rasgos psicológicos** (F-491) es otra pregunta, y solo tiene un preprint |
 | RP5 (la fricción es herramienta con costo) | fricción que se vuelve en contra | **Sobrevive con matiz.** F-502 (ACM): reduce la sobre-confianza más que la XAI, pero los usuarios la disliked |
 
+### 2.11 Delegar en la IA: investigar sí, comprar no (viajes, 2026)
+La gente usa la IA para informarse, pero todavía no la deja cerrar la compra. El dato más reciente viene de viajes. Un informe de McKinsey y Skift Research (sep-2026) combinó una encuesta a más de 1.000 viajeros de EE.UU. con un diario de 211 sesiones reales de búsqueda y reserva. Encontró que el 71% está cómodo con que la IA le proponga ideas, pero solo la mitad la dejaría reservar un vuelo u hotel, y solo el 16% la ha usado para reservar algo (F-876, encuesta de consultora; cifras vistas en su resumen y en prensa, no en el texto completo). Una encuesta de Expedia da un 8% de comodidad con reservas hechas por IA (F-879, solo prensa). Las dos fuentes apuntan en la misma dirección que el nodo de convergencia en comercio agéntico: crece el descubrimiento, no la compra delegada ([[convergencia-psicologia-economia-ia]] §4.3).
+
+El mismo informe deja dos lecciones de diseño:
+- **Más opciones no aceleran la decisión.** El 60% dice que la IA le muestra opciones más rápido, pero esas opciones extra alargan la elección (F-876). No conviene leerlo como "sobrecarga de opciones": ese efecto casi desaparece en promedio (F-119).
+- **El "impuesto de reinicio".** Cuando un sistema no recuerda al cliente entre canales, o dentro del mismo canal, lo obliga a empezar de nuevo justo al comprar (F-876; presentado en el Skift Global Forum, F-877). El recorrido ya no es un embudo sino una "órbita": unos 65 puntos de contacto antes de reservar, y el 78% sigue investigando después. El gráfico del recorrido en órbitas y lo que cambia para el diseño están en [[tendencias-diseno-innovacion]] §13.10 (F-880).
+
+**Para seguros (inferencia, no evidencia).** En viajes, una compra frecuente y fácil de deshacer, solo la mitad dejaría que la IA cierre. En seguros, una compra rara, compleja y de largo plazo, la delegación debería ser igual o menor. La IA serviría para informar y comparar, y el cierre seguiría pidiendo una persona o una confirmación explícita. Queda como idea en prueba (HC11).
+
+### 2.12 La IA en las finanzas personales: lo que dicen los reguladores (OCDE, 2023-2026)
+La OCDE ve la IA como una nueva puerta de entrada a la información financiera del consumidor, con más riesgos de los que hoy se supervisan bien. Un informe de 2026 encontró que la gente ya usa la IA para informarse, educarse y pedir consejo sobre su dinero. Eso amplía el acceso, pero trae sesgo, respuestas inventadas, influencia comercial, riesgos de privacidad y exclusión. Su efecto sobre el bienestar financiero de largo plazo todavía no se conoce (F-941).
+- **Las reglas existen; aplicarlas es lo difícil.** Según la OCDE, las normas financieras vigentes bastan en general. El problema es aplicarlas a modelos opacos, a la dependencia de proveedores externos y a agentes que actúan sin supervisión humana constante (F-942).
+- **En las entidades reguladas, la IA generativa todavía está detrás del mostrador.** Una encuesta a 49 jurisdicciones encontró que se usa sobre todo para eficiencia interna y pruebas, no de cara al cliente (F-943). Un marco previo advierte que su uso sin humano en el circuito podría crear riesgos nuevos (F-944).
+- **Un lenguaje común para los errores.** La OCDE distingue el "incidente de IA", un daño que ya ocurrió, del "peligro de IA", un daño posible (F-945). Sirve para clasificar las fallas de un asistente de seguros antes de que lleguen al regulador.
+
+**Para seguros (inferencia, no evidencia).** Esto refuerza lo que el nodo ya sabía de viajes (§2.11): el cliente usará la IA para informarse antes de hablar con la aseguradora. La consecuencia de diseño es que la aseguradora compite también con la respuesta que el cliente ya trae de un chatbot general, que puede estar equivocada o sesgada. Ninguna fuente de la OCDE mide esto en seguros ni en Perú.
+
 ## 3. ⚖️ Escala de madurez de evidencia
 
 | Afirmación | Estado | Base |
@@ -102,6 +119,7 @@ Estados: `abierta` · `parcial` · `respaldada` · `refutada`.
 | **HC8** | La personalización con IA reduce la conversión cuando se percibe intrusiva | `abierta` — F-254 (ficha) | Réplica con medida de intrusividad por nivel |
 | **HC9** | La adulación de los chatbots ya es tratada como riesgo de consumidor por reguladores y tribunales | `parcial` *(nueva, iter. 2)* — F-496: demandas, carta de 42 fiscales y acuerdos; **sin fallos** | Primera sentencia o regulación específica sobre adulación |
 | **HC10** | Las intervenciones individuales contra la adulación reducen su atractivo pero no su capacidad de persuadir | `abierta` *(nueva)* — solo el título de F-500 | Lectura del paper y réplica |
+| **HC11** | En seguros, los clientes usarán la IA para informarse y comparar, pero dejarán que contrate por ellos igual o menos que en viajes (como máximo la mitad declarada y 16% de uso real) | `abierta` *(nueva, 2026-10-11)* — solo evidencia de viajes (F-876, F-879) | Encuesta a clientes peruanos que separe "usarla para comparar" de "dejar que contrate", más el uso real medido en el canal digital |
 
 ## 5. 🧭 Reglas de criterio
 
@@ -121,6 +139,9 @@ Estados: `abierta` · `parcial` · `respaldada` · `refutada`.
 | 1 | 2026-10-02 | Creación del node: consolidar evidencia dispersa + barrido empírico de adulación, persuasión y descarga cognitiva | **Creación.** 7 fuentes (F-488 a F-494) y 8 hipótesis (HC1-HC8) | Pistas social y de negocio; adversarial sobre RP1-RP5 |
 | 2 | 2026-10-02 | Pistas social y de negocio/legal + búsqueda adversarial de RP1-RP5 | 9 fuentes (F-495 a F-503). **HC1 → parcial; HC3 reformulada** (en disputa F-491 vs. F-499); **HC9 y HC10 nuevas**; **RP2 → CH1 y RP5 → CH2** (reglas del node); RP1 y RP3 reformuladas; RP4 en disputa. Las 16 fuentes nuevas entraron al grafo semántico | Leer a texto completo F-488, F-491, F-494, F-500, F-501; pista social real (foros) más allá del caso GPT-4o; fuentes de seguros sobre IA conversacional |
 | 2b | 2026-10-03 | Lectura a fondo de los tres estudios de persuasión (resúmenes oficiales; texto completo bloqueado) | **F-488 publicado en *Science*** → HC2 a `parcial`. **F-491 tenía autoría y cifras de otro estudio:** el +81,7% es de Salvi et al. (F-542, nuevo). La disputa RP4 se resuelve como alcance distinto. Fichas F-488 y F-491 corregidas en el ledger con autorización | Réplica independiente de la adulación en contexto financiero; leer completos F-491 y F-542 cuando la red lo permita |
+| 3 | 2026-10-11 | Integración de un informe de McKinsey y Skift sobre viajes (pedido del usuario) | §2.11 nueva (delegar en la IA: investigar sí, comprar no) e idea en prueba HC11; fuentes F-876 a F-879 | Leer el PDF completo (bloqueado desde el entorno) y verificar las cifras de IA; buscar un dato equivalente en seguros |
+| 4 | 2026-10-12 | Integración de la serie de la OCDE sobre IA (pedido del usuario) | §2.12 nueva (la IA en las finanzas personales y su supervisión); fuentes F-941 a F-945 | Leer los informes completos; buscar datos de uso de IA para decisiones financieras en Perú (SBS) |
+
 
 ## 7. Limitaciones
 - **Pista social:** un caso (GPT-4o) y un portal sin verificar; no hay lectura sistemática de foros ni de la conversación de usuarios sobre adulación o persuasión.
@@ -132,6 +153,8 @@ Estados: `abierta` · `parcial` · `respaldada` · `refutada`.
 
 ## Conexiones
 
+- [[rentabilidad-modelos-seguros|Modelos de seguros rentables: qué está medido]] — qué modelos de seguros son rentables y con qué evidencia (telemática, paramétricos, reaseguro), rescatado del registro de fuentes el 2026-10-25.
+- [[diseno-producto-digital|Diseño de producto digital: confrontaciones de hipótesis y evidencia de conversión]] — nodo de dominio del diseño (2026-10-25): la iteración 5 cruza sus hallazgos de confianza y adulación de la IA.
 - [[behavioral-design-estado-disciplina|Behavioral design: estado de la disciplina y del mercado]] — fuente del contexto (crisis del nudge, megastudies, *s-frame*, "AI Behavioral Science"); este node asume esa base y reúne la evidencia humano-IA que allí estaba solo esbozada.
 - [[tendencias-diseno-innovacion|Tendencias en diseño e innovación]] — su §2.2 (explicabilidad, sobre-confianza) y las reglas C8/C11 son el antecedente directo de §2.1-2.2; la evidencia de generative UI (preferencia vs. soporte funcional) ilustra RP3.
 - [[evaluacion-calidad-agentes-conversacionales-ia|Evaluación de calidad de agentes conversacionales de IA]] — la adulación (F-488) es un problema de calidad que ese node debería medir: satisfacción alta con juicio degradado.
@@ -139,3 +162,5 @@ Estados: `abierta` · `parcial` · `respaldada` · `refutada`.
 - [[seguros-comportamiento-mundo-peru|Comportamiento, percepción y valoración frente a seguros (Mundo vs. Perú)]] — la presión regulatoria sobre explicación previa y reclamos (§3.9) es el contexto donde HC1/HC6 tendrían que probarse.
 - [[convergencia-psicologia-economia-ia|Convergencia psicología + economía + IA]] — el marco más amplio en que se inscribe este node (cinco frentes); aporta lo nuevo de 2025-2026 en persuasión (F-585, F-586, F-589) y compañía (F-587, F-588).
 - [[fenomenos-psicologicos|Fenómenos psicológicos clásicos]] — obediencia a la autoridad (§2.2) y fluidez de procesamiento (§5.7) como base psicológica de la sobre-confianza en respuestas de IA con tono experto.
+- [[proyecto-back-to-basics-ffvv-vida|Proyecto Back to Basics]] — comparten la evidencia de que los nudges rinden mucho menos a escala que en el laboratorio (F-16, F-21) y el experimento de seguro por uso (F-23); útil si el proyecto suma herramientas de IA para el asesor.
+- [[material-visual-venta-consultiva|Material visual en la venta consultiva: qué reduce la incertidumbre y facilita la elección]] — ese nodo aplica la evidencia sobre cuántas opciones mostrar (la sobrecarga de elección casi no existe en promedio, F-119) a las tablas de planes de la venta consultiva.

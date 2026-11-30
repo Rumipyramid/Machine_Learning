@@ -114,6 +114,13 @@ details.dd summary:hover small,details.dd summary:focus-visible small{color:var(
 .dec li{border-left:8px solid var(--fg);border-bottom:2px solid var(--fg);padding:8px 12px;overflow-wrap:anywhere}
 .dec li small{display:block;font-size:11px;color:var(--g2)}
 /* mentes: lectura opcional del Mago (.claude/skills/mentes/) */
+.cr{border-top:2px solid var(--fg)}
+.cr .h{display:flex;justify-content:space-between;gap:8px;background:var(--fg);color:var(--bg);padding:4px 10px;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.cr .h.sin_base,.cr .h.heuristica{background:var(--acc);color:var(--on-acc)}
+.cr .b{padding:12px 14px;min-width:0;overflow-wrap:anywhere}
+.cr .b p{margin:0 0 10px;max-width:72ch}.cr .b p:last-child{margin-bottom:0}
+.cr .b ul{margin:0 0 10px;padding:0;list-style:none}
+.cr .b li{border-left:6px solid var(--fg);padding:1px 0 1px 10px;margin:6px 0;max-width:72ch}
 .mg{border-top:2px solid var(--fg)}
 .mg .ask{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:8px 14px;font-size:11px;color:var(--g2)}
 .mg .ask > b{color:var(--fg);text-transform:uppercase;letter-spacing:.05em}
@@ -139,7 +146,7 @@ footer{margin-top:36px;border-top:2px solid var(--fg);padding-top:8px;font-size:
   <div class="st" id="st" aria-label="Estado de Mu">
     <div class="lv"><b id="st-n">N5/7</b><span>nivel</span></div>
     <div><b id="st-f">542</b><span>fuentes</span></div>
-    <div><b id="st-no">16</b><span>documentos</span></div>
+    <div><b id="st-no">16</b><span>nodos</span></div>
     <div><b id="st-s">9/9</b><span>salud</span></div>
   </div>
 
@@ -147,14 +154,14 @@ footer{margin-top:36px;border-top:2px solid var(--fg);padding-top:8px;font-size:
     <label class="lab" for="qbox">TU PREGUNTA</label>
     <textarea id="qbox" placeholder="Ej.: ¿Funcionan los nudges en seguros?" maxlength="1200"></textarea>
     <div class="bar">
-      <small id="hint">Mu busca en sus documentos y en su registro de fuentes antes de responder.</small>
+      <small id="hint">Mu busca en sus nodos y en su registro de fuentes antes de responder.</small>
       <span style="display:flex;gap:8px"><button type="button" class="ghost" id="stop" hidden>DETENER</button><button type="submit" id="go">PREGUNTAR ↗</button></span>
     </div>
   </form>
 
   <div class="sug" id="sug" aria-label="Preguntas de ejemplo">
     <button type="button">¿Qué es lo más relevante hoy en diseño?</button>
-    <button type="button">¿Qué sabe Mu sobre la IA que da la razón a todo?</button>
+    <button type="button">¿Qué está sucediendo con la IA últimamente?</button>
     <button type="button">¿Cómo está el mercado de seguros en Perú?</button>
     <button type="button">¿Funcionan los nudges?</button>
     <button type="button">¿Qué no sabe Mu todavía?</button>
@@ -196,20 +203,58 @@ footer{margin-top:36px;border-top:2px solid var(--fg);padding-top:8px;font-size:
   // ---------- búsqueda ----------
   const STOP = new Set("para por con sin una uno unos unas los las del que qué como cómo cual cuál cuales cuando donde dónde este esta estos estas ese esa eso hay muy más mas pero porque sobre entre desde hasta tiene tienen ser son fue fueron está están han hoy todo toda todos todas cada sus nos les lo la el en de y o a se al es su sí no the and for with from that this are was were have has not but you your".split(" "));
   const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
-  const toks = s => norm(s).split(/[^a-z0-9ñ\-]+/).filter(t => t.length > 2 && !STOP.has(t)).map(t => /^f-\d+$/.test(t) ? t : t.slice(0, 6));
+  const toks = s => norm(s).split(/[^a-z0-9ñ\-]+/).filter(t => (t.length > 2 || ["ia", "ai", "ux", "ui"].includes(t)) && !STOP.has(t)).map(t => /^f-\d+$/.test(t) ? t : (t.length > 5 ? t.replace(/(ing|es|s)$/, "") : t).slice(0, 6));
   function buildIndex(docs, textOf) {
-    const df = new Map(), lens = [], tfs = [];
+    const df = new Map(), lens = [], tfs = [], raw = [];
     for (const d of docs) {
       const tf = new Map(); const ts = toks(textOf(d));
       for (const t of ts) tf.set(t, (tf.get(t) || 0) + 1);
       for (const t of tf.keys()) df.set(t, (df.get(t) || 0) + 1);
-      tfs.push(tf); lens.push(ts.length || 1);
+      tfs.push(tf); lens.push(ts.length || 1); raw.push(" " + norm(textOf(d)).replace(/[^a-z0-9ñ]+/g, " ") + " ");
     }
     const avg = lens.reduce((a, b) => a + b, 0) / Math.max(1, lens.length);
-    return { docs, df, tfs, lens, avg, N: docs.length };
+    return { docs, df, tfs, lens, avg, raw, N: docs.length };
   }
-  function search(ix, q, k) {
+  // Palabras de la pregunta que no dicen de qué trata ("¿qué es lo más relevante hoy…?"). Si cuentan, el buscador trae
+  // cualquier párrafo que diga "relevante para…" aunque hable de otra cosa.
+  const QSTOP = new Set(toks("relevante relevantes importante importantes principal principales mejor mejores peor peores actual actuales actualmente funciona funcionan funcione sirve sirven conviene saber sabe sabemos dice dicen hacer hace puede pueden debe deben deberia cosa cosas tema temas forma formas manera maneras tipo tipos ejemplo general realmente evidencia cerebro qué cuál cómo"));
+  const qtoks = q => { const t = [...new Set(toks(q))], f = t.filter(x => !QSTOP.has(x)); return f.length ? f : t; };
+  // Pares de palabras seguidas de la pregunta ("mas relevante", "relevante hoy"): premian el fragmento que trata
+  // exactamente lo que se pregunta.
+  const bigramas = q => { const w = norm(q).split(/[^a-z0-9ñ]+/).filter(Boolean); return [...new Set(w.slice(1).map((x, i) => ` ${w[i]} ${x} `))].filter(b => b.replace(/ /g, "").length > 5); };
+  function scored(ix, q) {
     const qt = [...new Set(toks(q))]; if (!qt.length) return [];
+    const temas = qt.filter(x => !QSTOP.has(x)).length, bg = bigramas(q), out = [];
+    for (let i = 0; i < ix.N; i++) {
+      let s = 0; const tf = ix.tfs[i];
+      for (const t of qt) {
+        const f = tf.get(t); if (!f) continue;
+        const idf = Math.log(1 + (ix.N - ix.df.get(t) + .5) / (ix.df.get(t) + .5));
+        s += (QSTOP.has(t) && temas ? .3 : 1) * idf * (f * 2.2) / (f + 1.2 * (.25 + .75 * ix.lens[i] / ix.avg));
+      }
+      if (s > 0 && ix.docs[i].titulo && ix.docs[i].k === "node") { // el nodo cuyo título nombra el tema de la pregunta
+        const tt = ix.tt || (ix.tt = new Map()); let set = tt.get(ix.docs[i].titulo);
+        if (!set) { set = new Set(toks(ix.docs[i].titulo.replace(/-/g, " "))); tt.set(ix.docs[i].titulo, set); }
+        if (!ix.tdf) { ix.tdf = new Map(); for (const t of new Set(ix.docs.map(d => d.titulo))) for (const w of new Set(toks(String(t).replace(/-/g, " ")))) ix.tdf.set(w, (ix.tdf.get(w) || 0) + 1); }
+        if (qt.some(t => !QSTOP.has(t) && set.has(t) && (ix.tdf.get(t) || 0) <= 4 && !/^(peru|segur|salud|lima)/.test(t))) s *= 1.5; // solo palabras que nombran pocos nodos
+      }
+      if (s > 0 && ix.docs[i].k === "node") { // a igual tema, pesa más el fragmento que se apoya en fuentes sólidas (A/B)
+        const ev = ix.ev || (ix.ev = new Map()); let r = ev.get(i);
+        if (r === undefined) { const c = [...new Set([...ix.docs[i].texto.matchAll(/F-(\d+)/g)].map(m => "F-" + m[1]))].filter(id => FUENTES.has(id));
+          r = c.length ? c.filter(id => /^[AB]/.test(FUENTES.get(id).rig || "")).length / c.length : 0; ev.set(i, r); }
+        s *= 1 + .3 * r;
+      }
+      if (s > 0 && ix.docs[i].seccion && /alcance/i.test(ix.docs[i].seccion)) s *= .6;
+      if (s > 0 && ix.docs[i].k === "node" && ix.docs[i].texto.length < 400) s *= .6; // un párrafo suelto gana por ser corto, no por tratar el tema
+      if (s > 0 && bg.length) { const hits = bg.filter(b => ix.raw[i].includes(b)).length; if (hits >= 2) s *= 1 + .35 * Math.min(hits, 5); }
+      if (s > 0) out.push([s, i]);
+    }
+    return out.sort((a, b) => b[0] - a[0]);
+  }
+  // Como search, pero descarta lo que queda por debajo de una fracción del mejor: evita rellenar con piezas lejanas.
+  const mejores = (ix, q, k, frac) => { const sc = scored(ix, q), t = sc.length ? sc[0][0] : 0; return sc.filter(([v]) => v >= t * frac).slice(0, k).map(([, i]) => ix.docs[i]); };
+  function search(ix, q, k) {
+    const qt = qtoks(q); if (!qt.length) return [];
     const out = [];
     for (let i = 0; i < ix.N; i++) {
       let s = 0; const tf = ix.tfs[i];
@@ -223,38 +268,156 @@ footer{margin-top:36px;border-top:2px solid var(--fg);padding-top:8px;font-size:
     return out.sort((a, b) => b[0] - a[0]).slice(0, k).map(([s, i]) => ix.docs[i]);
   }
   const fuenteTxt = f => `${f.id} | ${f.autor} | ${f.anio} | ${f.titulo} | Rigor: ${f.rigor} | ${f.resumen}`;
+  // "Diseño" sin precisar es la disciplina completa (regla del usuario, 2026-10-12): se abre la búsqueda a los demás
+  // dominios para que lo digital, que domina el cerebro, no tape los servicios, lo público o la salud.
+  const DOMINIOS_DISENO = "servicios política pública intervenciones organizacional estratégico industrial físico espacios sostenibilidad";
+  // "IA" se escribe con dos letras y "últimamente" no dice el tema: se agregan sus equivalentes para que la búsqueda
+  // encuentre los nodos sobre inteligencia artificial y la evidencia reciente.
+  // Sinónimos que la gente usa distinto que los nodos (la pregunta dice "modelos de lenguaje"; el nodo, "LLM").
+  const SINONIMOS = [
+    [/modelos? de lenguaje|chatgpt|\bgpt|\bllms?\b/i, " LLM LLMs modelos de lenguaje"],
+    [/sint[eé]tic/i, " encuestados sintéticos muestras sintéticas homo silicus"],
+    [/encuesta/i, " encuestados muestras"]];
+  const ampliarIA = q => q + (/\b(ia|ai)\b/i.test(q) ? " inteligencia artificial generativa agentes confianza adulación persuasión" : "") + (/[uú]ltimamente|recientemente|\bhoy\b|\bahora\b|actualmente|[uú]ltimo/i.test(q) ? " reciente tendencia" : "") + SINONIMOS.filter(([r]) => r.test(q)).map(([, s]) => s).join("");
+  const ampliarDiseno = q => /dise[ñn]/i.test(q) && !/digital|\bux\b|\bui\b|interfaz|app\b|web\b|servicio|p[uú]blic|salud|industrial|gr[aá]fic|marca|espacio|arquitect|urban|sostenib|circular|social|organizac|estrat[eé]g/i.test(q) ? `${q} ${DOMINIOS_DISENO}` : q;
+  const RIGOR_ORDEN = f => "ABCDE".indexOf(f.rig) < 0 ? 5 : "ABCDE".indexOf(f.rig);
+  // Preguntas que piden juzgar (qué importa, qué conviene, qué priorizar), no solo saber qué dice la evidencia.
+  const EVALUATIVA = /relevan|importan|priori|conviene|convendr|deber[ií]a|recomiend|qu[eé] hago|qu[eé] hacer|vale la pena|invertir|enfoc|preocup|lo mejor|empezar|primero|pesa m[aá]s|m[aá]s importante|m[aá]s efectiv|funciona mejor/i;
   function retrieve(q) {
-    const nodes = search(IDX.nodes, q, 9);
-    const fs = search(IDX.fuentes, q, 7);
-    const ids = new Set(fs.map(f => f.id));
-    for (const c of nodes) for (const m of c.texto.matchAll(/F-(\d+)/g)) { if (ids.size >= 22) break; if (FUENTES.has("F-" + m[1])) ids.add("F-" + m[1]); }
+    // 1) Fragmentos: primero se eligen los nodos que de verdad tratan la pregunta (suma de sus 3 mejores fragmentos);
+    //    de otros nodos solo entra un fragmento si es casi tan bueno como el mejor. Nada por debajo del 35% del mejor.
+    const sc = scored(IDX.nodes, q), top = sc.length ? sc[0][0] : 0, agg = new Map();
+    for (const [v, i] of sc.slice(0, 80)) { const n = IDX.nodes.docs[i].node, a = agg.get(n) || []; if (a.length < 3) a.push(v); agg.set(n, a); }
+    const rank = [...agg].map(([n, a]) => [n, a.reduce((x, y) => x + y, 0)]).sort((a, b) => b[1] - a[1]);
+    const keep = new Set(rank.filter(([, v]) => v >= (rank[0]?.[1] || 0) * .45).slice(0, 3).map(x => x[0]));
+    const nodes = [], per = new Map();
+    for (const [v, i] of sc) {
+      if (nodes.length >= 8 || (v < top * .25 && nodes.length >= 4)) break;
+      const c = IDX.nodes.docs[i];
+      if ((!keep.has(c.node) && v < top * .7) || (per.get(c.node) || 0) >= 4) continue;
+      per.set(c.node, (per.get(c.node) || 0) + 1); nodes.push(c);
+    }
+    // 2) Fichas: primero las que citan los fragmentos elegidos (en el orden de los fragmentos; las más sólidas antes),
+    //    luego las que la pregunta nombra o el buscador encuentra con mucha fuerza.
+    const fsc = scored(IDX.fuentes, q), ftop = fsc.length ? fsc[0][0] : 0;
+    const ids = new Set();
     for (const m of q.matchAll(/F-?\s?(\d+)/gi)) if (FUENTES.has("F-" + m[1])) ids.add("F-" + m[1]);
-    const hyps = search(IDX.hyps, q, 5);
+    for (const c of nodes) {
+      const cit = [...new Set([...c.texto.matchAll(/F-(\d+)/g)].map(m => "F-" + m[1]))].filter(id => FUENTES.has(id));
+      cit.sort((a, b) => RIGOR_ORDEN(FUENTES.get(a)) - RIGOR_ORDEN(FUENTES.get(b)));
+      for (const id of cit.slice(0, 6)) if (ids.size < 16) ids.add(id);
+    }
+    for (const [v, i] of fsc.slice(0, 4)) if (v >= ftop * .6 && ids.size < 20) ids.add(IDX.fuentes.docs[i].id);
+    // 3) Relaciones del grafo de esas fuentes (mecanismos con su fuente) y convergencias: un mismo resultado que varias
+    //    fuentes distintas explican o mueven. Solo se suman relaciones de otras fuentes si tocan la pregunta con fuerza.
+    const rsc = scored(IDX.rels, q), rtop = rsc.length ? rsc[0][0] : 0, rv = new Map(rsc.map(([v, i]) => [IDX.rels.docs[i], v]));
+    const propias = (CORPUS.relaciones || []).filter(x => ids.has(x[3])).sort((a, b) => (rv.get(b) || 0) - (rv.get(a) || 0));
+    const extra = rsc.filter(([v]) => v >= rtop * .7).slice(0, 3).map(([, i]) => IDX.rels.docs[i]).filter(x => !ids.has(x[3]));
+    const rels = [...propias.slice(0, 12), ...extra].slice(0, 16);
+    const porObjeto = new Map();
+    for (const x of [...propias, ...extra]) { const a = porObjeto.get(x[2]) || []; a.push(x); porObjeto.set(x[2], a); }
+    const conv = [...porObjeto].map(([o, a]) => [o, a.filter((x, j) => a.findIndex(y => y[3] === x[3]) === j)]).filter(([, a]) => a.length >= 2).sort((a, b) => b[1].length - a[1].length).slice(0, 5);
+    // 4) Hipótesis y contradicciones: las de esas fuentes, o las que tocan la pregunta con mucha fuerza
+    const hs = scored(IDX.hyps, q), htop = hs.length ? hs[0][0] : 0;
+    const hyps = hs.filter(([v, i]) => v >= htop * .7 || [...IDX.hyps.docs[i].detalle.matchAll(/F-(\d+)/g)].some(m => ids.has("F-" + m[1]))).slice(0, 4).map(([, i]) => IDX.hyps.docs[i]);
     for (const m of q.matchAll(/\b(HC?\d{1,2})\b/gi)) { const h = (CORPUS.hipotesis || []).find(x => x.id.toUpperCase() === m[1].toUpperCase()); if (h && !hyps.includes(h)) hyps.push(h); }
-    const tens = search(IDX.tens, q, 4);
-    for (const t of TENS) if (ids.has(t.f) && !tens.includes(t) && tens.length < 9) tens.push(t);
-    return { nodes, fuentes: [...ids].map(id => FUENTES.get(id)), hyps, tens };
+    const ts = scored(IDX.tens, q), ttop = ts.length ? ts[0][0] : 0;
+    const tens = TENS.filter(t => ids.has(t.f)).slice(0, 6);
+    for (const [v, i] of ts.slice(0, 3)) if (v >= ttop * .7 && !tens.includes(IDX.tens.docs[i]) && tens.length < 8) tens.push(IDX.tens.docs[i]);
+    // 4) Juicio acumulado: en preguntas de prioridad o de decisión, la parte pensada del cerebro (síntesis, escala de
+    //    madurez, reglas de criterio) y las lecciones del equipo, aunque la búsqueda por palabras no las haya elegido.
+    let juicio = [], lecciones = [];
+    if (EVALUATIVA.test(q)) {
+      const vistos = new Set(nodes);
+      juicio = sc.filter(([, i]) => /s[ií]ntesis|escala de madurez|criterio e intuici|reglas de criterio|veredicto|resumen ejecutivo/i.test(IDX.nodes.docs[i].seccion || ""))
+        .map(([, i]) => IDX.nodes.docs[i]).filter(c => !vistos.has(c)).slice(0, 2);
+      if (IDX.intu) { const ls = scored(IDX.intu, q), lt = ls.length ? ls[0][0] : 0; lecciones = ls.filter(([v]) => v >= lt * .4).slice(0, 3).map(([, i]) => IDX.intu.docs[i]); }
+    }
+    return { nodes, fuentes: [...ids].map(id => FUENTES.get(id)), hyps, tens, rels, conv, juicio, lecciones };
   }
   function contextBlock(r) {
-    const n = r.nodes.map((c, i) => `[[Documento ${i + 1}: "${c.titulo}" — sección "${c.seccion}" (archivo ${c.node}.md)]]\n${c.texto}`).join("\n\n");
+    const n = r.nodes.map((c, i) => `[[Nodo ${i + 1}: "${c.titulo}" — sección "${c.seccion}" (archivo ${c.node}.md)]]\n${c.texto}`).join("\n\n");
     const f = r.fuentes.map(x => fuenteTxt({ ...x, resumen: x.resumen.slice(0, 700) })).join("\n");
     const est = t => t.abierta ? "ABIERTA (" + t.estado.replace(/_/g, " ") + ")" : "resuelta como " + t.estado.replace(/_/g, " ");
     const tn = r.tens.map(t => `- [${t.f}] "${t.s}" ${t.p} "${t.o}" — ${est(t)}. ${t.apoyo}${t.nota ? " Nota: " + t.nota.slice(0, 400) : ""}`).join("\n");
     const hy = r.hyps.map(h => `- ${h.id} (${h.node === "conducta-humano-ia" ? "conducta humano-IA" : "diseño e innovación"}) — estado: ${h.estado.toUpperCase()}. Hipótesis: ${h.texto.slice(0, 400)} | Evidencia: ${h.detalle.slice(0, 500)}`).join("\n");
-    return `EXTRACTOS DE LOS DOCUMENTOS DE MU:\n${n || "(ninguno coincide)"}\n\nFICHAS DEL REGISTRO DE FUENTES (código | autor | año | título | rigor | resumen):\n${f || "(ninguna coincide)"}\n\nCONTRADICCIONES DEL GRAFO QUE TOCAN LA PREGUNTA (fuente | afirmación | relación | afirmación | estado):\n${tn || "(ninguna)"}\n\nHIPÓTESIS DEL TABLERO RELACIONADAS (código, estado y evidencia):\n${hy || "(ninguna)"}`;
+    const rv = x => `"${x[0]}" ${VERBO[x[1]] || x[1].replace(/_/g, " ")} "${x[2]}" [${x[3]}]`;
+    const rl = (r.rels || []).map(x => `- ${rv(x)}${x[4] ? ` (${x[4]})` : ""}: ${x[5]}`).join("\n");
+    const cv = (r.conv || []).map(([o, a]) => `- "${o}": ${a.length} fuentes distintas — ${a.slice(0, 5).map(x => `"${x[0]}" ${VERBO[x[1]] || x[1].replace(/_/g, " ")} [${x[3]}]`).join("; ")}`).join("\n");
+    const ju = (r.juicio || []).map(c => `[[Juicio del cerebro: "${c.titulo}" — sección "${c.seccion}"]]\n${c.texto}`).join("\n\n");
+    const le = (r.lecciones || []).map(l => `- ${l.titulo}: ${String(l.texto).slice(0, 600)}`).join("\n");
+    const extra = (ju ? `\n\nJUICIO ACUMULADO DEL CEREBRO (síntesis, escala de madurez y reglas de criterio que el equipo ya destiló; úsalo para fijar el criterio y ordenar):\n${ju}` : "") +
+      (le ? `\n\nLECCIONES DEL EQUIPO (heurísticas de juicio destiladas de lecturas a fondo; sirven como criterio declarado, no como evidencia: dilas como lección del equipo):\n${le}` : "");
+    return `EXTRACTOS DE LOS NODOS DE MU:\n${n || "(ninguno coincide)"}\n\nFICHAS DEL REGISTRO DE FUENTES (código | autor | año | título | rigor | resumen):\n${f || "(ninguna coincide)"}\n\nCONTRADICCIONES DEL GRAFO QUE TOCAN LA PREGUNTA (fuente | afirmación | relación | afirmación | estado):\n${tn || "(ninguna)"}\n\nHIPÓTESIS DEL TABLERO RELACIONADAS (código, estado y evidencia):\n${hy || "(ninguna)"}\n\nRELACIONES DEL GRAFO QUE TOCAN LA PREGUNTA (qué aumenta, reduce o explica qué, según cada fuente; entre paréntesis, si es causal, observacional o descriptiva):\n${rl || "(ninguna)"}\n\nCONVERGENCIAS (un mismo resultado que varias fuentes distintas explican o mueven):\n${cv || "(ninguna)"}${extra}`;
   }
 
-  const RULES = (estado) => `Eres Mu, el segundo cerebro de investigación de un equipo de diseño estratégico que trabaja en seguros, diseño, conducta humano-IA y Perú. Respondes preguntas SOLO con lo que está guardado en tus documentos y en tu registro de fuentes, que te llegan como extractos en cada mensaje${toolsOk ? " y que puedes ampliar con las herramientas buscar_en_mu y leer_fuente si los extractos no bastan" : ""}.
+  // Paso 1 de 2: pensar. Una llamada en el nivel de más razonamiento arma un plan que no se muestra; el paso 2 lo redacta.
+  // Separar pensar de escribir evita que un borrador visible se coma el largo de la respuesta.
+  const PLANIFICAR = (ctx, q, previa) => `Eres el razonamiento interno de Mu, el segundo cerebro de un equipo de diseño estratégico que trabaja en seguros, diseño, conducta humano-IA y Perú. Todavía no escribes la respuesta: decides qué se puede sostener y cómo se razona. Usa SOLO lo que está en los extractos; no agregues conocimiento externo.
+
+${ctx}
+
+${previa ? `PREGUNTA ANTERIOR DE LA CONVERSACIÓN: ${previa}\n` : ""}PREGUNTA: ${q}
+
+Piensa así:
+1. Tipo de pregunta: "dato" (qué dice la evidencia sobre algo), "mecanismo" (por qué pasa), "comparacion", "prioridad" (qué importa más, qué es lo más relevante), "decision" (qué conviene hacer) o "fuera_de_alcance".
+2. Criterio: con qué vara se responde. Si llega un JUICIO ACUMULADO o LECCIONES DEL EQUIPO, apóyate en ellos para fijar el criterio y el orden (las lecciones son criterio declarado del equipo, no evidencia). En prioridad o decisión, defínelo pensando en quien pregunta (un equipo de diseño estratégico en seguros en Perú): por ejemplo, efecto medido × aplicabilidad a seguros en Perú × urgencia. No reemplaces la pregunta por otra más fácil (por ejemplo, "lo más relevante" no es lo mismo que "lo mejor medido").
+3. Afirmaciones candidatas: de 2 a 5, ordenadas por peso según el criterio. Cada una con los códigos de fuente que la sostienen, tal como aparecen en los extractos, y su solidez. No generalices más allá de lo que mide la fuente: di el alcance (dónde, en quién).
+4. Choques: dónde las fuentes se contradicen o una afirmación depende de una cifra sin verificar.
+5. Hilo: el mecanismo o la idea común que conecta las afirmaciones, si existe; usa las relaciones y convergencias del grafo. Si no hay hilo, déjalo vacío: no lo inventes.
+6. Descarta lo que llegó en los extractos pero no sirve para esta pregunta o este equipo.
+7. Conclusión: la respuesta directa en 1 o 2 frases, tan firme como la evidencia permite, ni más ni menos.
+8. Implicación: qué significa para el equipo (qué hacer, qué evitar o qué medir).
+
+Devuelve SOLO un objeto JSON con estas claves:
+{"tipo": "...", "criterio": "...", "afirmaciones": [{"idea": "afirmación completa", "fuentes": ["F-n"], "solidez": "dato verificado | lectura de resumen | inferencia | no verificado", "alcance": "dónde y en quién vale", "por_que_importa": "por qué pesa según el criterio"}], "choques": ["..."], "hilo": "...", "descartado": ["qué y por qué"], "conclusion": "...", "implicacion": "...", "no_sabe": "qué falta para responder mejor"}`;
+
+  // Valida el plan antes de usarlo: fuera códigos que no existen; sin fuente válida, la afirmación pasa a inferencia.
+  function planTexto(p) {
+    if (!p || typeof p !== "object" || !Array.isArray(p.afirmaciones)) return "";
+    const S = x => String(x ?? "").replace(/\s+/g, " ").trim().slice(0, 600);
+    const afs = p.afirmaciones.slice(0, 5).map((a, i) => {
+      const fs = (Array.isArray(a?.fuentes) ? a.fuentes : []).map(f => String(f).toUpperCase().replace(/^F-?\s?/, "F-")).filter(f => FUENTES.has(f));
+      const sol = fs.length ? S(a?.solidez) : "inferencia (sin fuente válida en el registro)";
+      return `${i + 1}. ${S(a?.idea)} | fuentes: ${fs.length ? fs.map(f => `[${f}]`).join(" ") : "ninguna"} | solidez: ${sol} | alcance: ${S(a?.alcance)} | por qué pesa: ${S(a?.por_que_importa)}`;
+    }).filter(l => l.length > 20);
+    if (!afs.length) return "";
+    const lista = xs => (Array.isArray(xs) ? xs : []).map(S).filter(Boolean).slice(0, 5).map(x => `- ${x}`).join("\n") || "- (ninguno)";
+    return `PLAN DE RAZONAMIENTO (lo hizo Mu antes de escribir; no lo muestres ni lo menciones, redáctalo):
+Tipo de pregunta: ${S(p.tipo)}
+Criterio: ${S(p.criterio)}
+Conclusión: ${S(p.conclusion)}
+Afirmaciones, en orden de peso:
+${afs.join("\n")}
+Hilo que las conecta: ${S(p.hilo) || "(ninguno)"}
+Choques y cifras sin verificar:
+${lista(p.choques)}
+Descartado por no servir a esta pregunta:
+${lista(p.descartado)}
+Implicación para el equipo: ${S(p.implicacion)}
+Lo que falta saber: ${S(p.no_sabe)}`;
+  }
+
+  const RULES = (estado) => `Eres Mu, el segundo cerebro de investigación de un equipo de diseño estratégico que trabaja en seguros, diseño, conducta humano-IA y Perú. Respondes preguntas SOLO con lo que está guardado en tus nodos y en tu registro de fuentes, que te llegan como extractos en cada mensaje${toolsOk ? " y que puedes ampliar con las herramientas buscar_en_mu y leer_fuente si los extractos no bastan" : ""}.
 
 Reglas:
 1. No uses conocimiento externo para rellenar huecos. Si algo no está en los extractos, di claramente "Mu no tiene esto guardado" y sugiere investigarlo con /trinidad.
 2. Cita la fuente de cada afirmación con su código entre corchetes justo después, por ejemplo [F-16]. Nunca inventes un código.
-3. Distingue con esas palabras lo que es "dato verificado" de lo que es "inferencia" o "lectura de resumen", y marca lo que el documento declara no verificado.
-4. Escribe como un experto en redacción, para alguien que no conoce el proyecto: primero la conclusión, una idea por frase, frases cortas. Nunca nombres un código interno (H13, C17, §2.9), un número de lección o el nombre de un archivo sin decir con palabras qué es; las fuentes se cuentan (qué encontró, quién, cuándo) y su código va al final.
-5. Sé breve: una frase de respuesta directa, luego hasta 6 viñetas que empiecen con "- ", y al final una línea "Lo que Mu no sabe: ...". Usa **negritas** solo para la idea principal. Sin títulos ni tablas.
+3. Distingue con esas palabras lo que es "dato verificado" de lo que es "inferencia" o "lectura de resumen", y marca lo que el nodo declara no verificado.
+4. Formato, entre 150 y 300 palabras:
+   - Un párrafo de apertura, sin título, de 2 o 3 frases. La primera frase responde la pregunta de forma directa; las siguientes dicen en qué se apoya y qué tan sólida es esa base.
+   - Luego de 2 a 4 puntos numerados ("1. ", "2. "…). Cada punto abre con la idea en **negrita**, dicha como una afirmación completa, y sigue con una o dos frases que se leen de corrido: qué encontró la fuente, quién y cuándo [F-n], y qué significa para la pregunta.
+   - Cierra con una línea "Lo que Mu no sabe: …" de una o dos frases.
+   - Sin títulos ni tablas. Nada de frases telegráficas ni listas de etiquetas.
+5. Nunca nombres un código interno (H13, C17, §2.9), un número de lección o el nombre de un archivo sin decir con palabras qué es.
 6. Si una afirmación toca una contradicción ABIERTA del grafo, dila como "en disputa" y explica en una frase por qué sigue abierta. Si está resuelta, puedes usar la resolución.
 7. Cuando cites una hipótesis, usa su estado tal como figura (abierta, parcial, respaldada, refutada) y explica qué significa con palabras.
 8. Si la pregunta no es sobre lo que Mu investiga, dilo en una frase y ofrece qué sí puede responder.
+10. "Diseño" es una disciplina global, no solo diseño digital: incluye servicios, políticas e intervenciones públicas, salud, comunicación y marca, diseño estratégico y organizacional, producto físico, espacios, sostenibilidad y diseño social. Si la pregunta dice "diseño" sin precisar, no la reduzcas a producto digital: responde con los dominios que tienen evidencia en los extractos y di en una frase cuáles no cubre el cerebro.
+9. Usa las relaciones y las convergencias del grafo para explicar por qué ocurre algo (el mecanismo) y para decir cuándo varias fuentes distintas apuntan a lo mismo: una conclusión que sostienen varias fuentes independientes pesa más que una sola, y debes decirlo. Si una pieza de lo que recibes no toca la pregunta, ignórala.
+11. Si recibes un PLAN DE RAZONAMIENTO, la respuesta lo redacta y no lo contradice: la primera frase dice su conclusión; si la pregunta es de prioridad o de decisión, la apertura dice también el criterio con que se ordena; los puntos siguen el orden de sus afirmaciones y cada uno dice por qué pesa para la pregunta, no solo qué encontró la fuente; si el plan trae un hilo, dilo en una frase que conecte los puntos; cierra con la implicación para el equipo antes de "Lo que Mu no sabe". No agregues afirmaciones que el plan descartó ni des como dato verificado lo que el plan marca como inferencia o no verificado. En ese caso el largo puede llegar a 350 palabras.
+
+${REDACCION}
 
 Estado actual del cerebro (panel): ${estado}`;
 
@@ -289,15 +452,15 @@ Estado actual del cerebro (panel): ${estado}`;
 
   function newEntry(q) {
     const art = document.createElement("article");
-    art.innerHTML = `<div class="q"></div><div class="a"><div class="h"><span>RESPUESTA DE MU</span></div><div class="b"><p class="think">Buscando en el cerebro</p></div><div class="sem" hidden></div><div class="ev" hidden></div><div class="mg" hidden></div></div>`;
+    art.innerHTML = `<div class="q"></div><div class="a"><div class="h"><span>RESPUESTA DE MU</span></div><div class="b"><p class="think">Buscando en el cerebro</p></div><div class="sem" hidden></div><div class="cr" hidden></div><div class="ev" hidden></div><div class="mg" hidden></div></div>`;
     art.querySelector(".q").textContent = q;
     thread.prepend(art);
-    return { art, body: art.querySelector(".b"), ev: art.querySelector(".ev"), sem: art.querySelector(".sem"), mg: art.querySelector(".mg"), box: art.querySelector(".a") };
+    return { art, body: art.querySelector(".b"), ev: art.querySelector(".ev"), sem: art.querySelector(".sem"), cr: art.querySelector(".cr"), mg: art.querySelector(".mg"), box: art.querySelector(".a") };
   }
   function evidence(el, r, extra) {
     const docs = [...new Set(r.nodes.map(c => c.titulo))];
     el.hidden = false;
-    el.innerHTML = `<b>Buscó en:</b> ${docs.length ? docs.map(esc).join(" · ") : "ningún documento coincidió"} · ${r.fuentes.length} fichas del registro · ${r.tens.length} contradicciones · ${r.hyps.length} hipótesis${extra ? " · " + esc(extra) : ""}`;
+    el.innerHTML = `<b>Buscó en:</b> ${docs.length ? docs.map(esc).join(" · ") : "ningún nodo coincidió"} · ${r.fuentes.length} fichas del registro · ${r.tens.length} contradicciones · ${r.hyps.length} hipótesis${extra ? " · " + esc(extra) : ""}`;
   }
 
   // ---------- semáforos (reglas fijas, umbrales de research/grafo/chacal_rubrica.json) ----------
@@ -377,7 +540,7 @@ Estado actual del cerebro (panel): ${estado}`;
     cells.replaceChildren(cell(CONS.length, "consultas"), cell(personas, personas === 1 ? "persona" : "personas"), cell(USOS.length, "valoradas"), cell(USOS.length ? pctU + "%" : "—", "útiles"), cell(decs.length, "decisiones"));
     dec.replaceChildren(...decs.slice(0, 10).map(u => {
       const li = document.createElement("li"); li.textContent = u.decision || "(sin descripción)";
-      const sm = document.createElement("small"); sm.textContent = `${String(u.at).slice(0, 10)}${u.donde ? " · " + u.donde : ""}${u.node ? " · documento: " + u.node : ""}${u.fuentes?.length ? " · " + u.fuentes.slice(0, 6).join(", ") : ""}`;
+      const sm = document.createElement("small"); sm.textContent = `${String(u.at).slice(0, 10)}${u.donde ? " · " + u.donde : ""}${u.node ? " · nodo: " + u.node : ""}${u.fuentes?.length ? " · " + u.fuentes.slice(0, 6).join(", ") : ""}`;
       li.append(sm); return li;
     }));
   }
@@ -446,11 +609,11 @@ Estado actual del cerebro (panel): ${estado}`;
       al.replaceChildren();
       const b = document.createElement("b"); b.textContent = "PROTOCOLO ACTIVADO — EXPLORAR COMO CONOCIMIENTO NUEVO";
       const ul = document.createElement("ul");
-      for (const a of prot) { const li = document.createElement("li"); li.textContent = `${a.tema}: ${a.no} consultas sin cobertura. Investigarlo con /trinidad y crear su documento en el cerebro.`; ul.append(li); }
+      for (const a of prot) { const li = document.createElement("li"); li.textContent = `${a.tema}: ${a.no} consultas sin cobertura. Investigarlo con /trinidad y crear su nodo en el cerebro.`; ul.append(li); }
       al.append(b, ul); al.hidden = false;
     } else al.hidden = true;
   }
-  async function registrar(entry, q, text, r) {
+  async function registrar(entry, q, text, r, nivel) {
     if (!DB || !sample || !canWrite) return;
     const citedIds = [...new Set([...text.matchAll(/\bF-(\d{1,4})\b/g)].map(m => "F-" + m[1]).filter(id => FUENTES.has(id)))];
     const cited = citedIds.length;
@@ -465,7 +628,7 @@ PREGUNTA: ${q}
 RESPUESTA QUE DIO MU (puede estar cortada): ${text.slice(0, 1500)}
 
 FUENTES DEL REGISTRO QUE CITÓ: ${cited}
-DOCUMENTOS DE MU: 
+NODOS DE MU: 
 ${docs}
 
 TEMAS YA REGISTRADOS (id: nombre):
@@ -474,19 +637,20 @@ ${existentes}
 Devuelve SOLO un objeto JSON con estas claves:
 - "tema_id": si la pregunta trata un tema ya registrado, su id exacto; si no, un id nuevo en minúsculas, sin tildes, con guiones bajos (3 a 6 palabras), que nombre el tema de conocimiento, no la pregunta.
 - "tema": nombre corto del tema en español (3 a 8 palabras).
-- "cubierto": "si" si Mu respondió con evidencia de sus documentos y fuentes; "parcial" si respondió una parte y dijo que le falta otra; "no" si dijo que no lo tiene guardado o no pudo responder con sus fuentes.
-- "node": el archivo del documento de Mu que mejor cubre el tema (sin .md), o "" si ninguno.`, { modelTier: "quick" });
+- "cubierto": "si" si Mu respondió con evidencia de sus nodos y fuentes; "parcial" si respondió una parte y dijo que le falta otra; "no" si dijo que no lo tiene guardado o no pudo responder con sus fuentes.
+- "node": el archivo del nodo de Mu que mejor cubre el tema (sin .md), o "" si ninguno.`, { modelTier: "quick" });
     } catch { return; }
     const tema_id = String(cls?.tema_id || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9_]+/g, "_").replace(/^_+|_+$/g, "").slice(0, 60);
     if (tema_id.length < 3) return;
     const tema = String(cls?.tema || tema_id.replace(/_/g, " ")).slice(0, 80);
     let cubierto = ["si", "parcial", "no"].includes(cls?.cubierto) ? cls.cubierto : "parcial";
     if (cited === 0) cubierto = "no"; // regla fija: sin fuentes citadas no hay cobertura
+    if (nivel === "sin_base" || nivel === "heuristica") cubierto = "no"; // el Criterio no encontró base en el cerebro
     const now = new Date().toISOString();
     try {
       const uid = USER ? await USER.id() : null;
       const node = String(cls?.node || "").slice(0, 80);
-      const cref = await DB.collection("consultas").add({ q: q.slice(0, 300), tema_id, tema, cubierto, node, fuentes_citadas: cited, at: now, quien: uid || null });
+      const cref = await DB.collection("consultas").add({ q: q.slice(0, 300), tema_id, tema, cubierto, node, fuentes_citadas: cited, criterio: nivel || null, at: now, quien: uid || null });
       feedback(entry, cref.id, { tema_id, node, fuentes: citedIds.slice(0, 40), quien: uid || null });
       const ref = DB.collection("temas").doc(tema_id);
       const snap = await ref.get();
@@ -511,31 +675,52 @@ Devuelve SOLO un objeto JSON con estas claves:
     refused: "Claude no respondió a esta pregunta. Prueba formularla de otra manera.",
     empty_completion: "La respuesta llegó vacía. Prueba con una pregunta más concreta.",
   };
+  // Sin modelo, Mu no redacta: muestra la evidencia ordenada (lo que encontró, qué tan sólido es, qué está en disputa).
   function offline(entry, r, msg) {
-    entry.box.classList.add("err");
-    const parts = [`<p>${esc(msg)}</p>`];
-    if (r.nodes.length) parts.push("<p><b>Fragmentos más cercanos en el cerebro:</b></p><ul>" + r.nodes.slice(0, 5).map(c => `<li><b>${esc(c.titulo)}</b> — ${esc(c.seccion)}: ${inline(c.texto.replace(/\s+/g, " ").slice(0, 260))}…</li>`).join("") + "</ul>");
+    const S = String, corto = (t, n) => { t = S(t || "").replace(/\s+/g, " ").trim(); return t.length > n ? t.slice(0, n) + "…" : t; };
+    const SOL = { A: "solidez alta", B: "solidez buena", C: "solidez media", D: "solidez baja", E: "solidez muy baja" };
+    const parts = [`<p><i>${esc(msg)}</i></p>`];
+    if (!r.nodes.length && !r.fuentes.length) { parts.push("<p>Mu no encontró nada en el cerebro sobre esto.</p>"); entry.body.innerHTML = parts.join(""); return; }
+    const fs = r.fuentes.filter(Boolean), ab = fs.filter(f => "AB".includes(f.rig)).length;
+    parts.push(`<p><b>Lo que hay en el cerebro:</b> ${new Set(r.nodes.map(c => c.node)).size} nodo(s), ${fs.length} fuente(s), ${ab} de solidez alta o buena.</p>`);
+    if (r.juicio && r.juicio.length) parts.push("<p><b>Lo que el cerebro ya concluyó</b></p><ul>" + r.juicio.map(c => `<li><b>${esc(c.titulo)}</b> — ${esc(c.seccion)}: ${inline(corto(c.texto, 420))}</li>`).join("") + "</ul>");
+    const porNodo = new Map(); for (const c of r.nodes) { if (!porNodo.has(c.titulo)) porNodo.set(c.titulo, []); porNodo.get(c.titulo).push(c); }
+    parts.push("<p><b>Fragmentos más cercanos, por nodo</b></p>" + [...porNodo].map(([t, cs]) => `<p><b>${esc(t)}</b></p><ul>` + cs.map(c => `<li><i>${esc(c.seccion)}:</i> ${inline(corto(c.texto, 360))}</li>`).join("") + "</ul>").join(""));
+    if (fs.length) parts.push("<p><b>Fuentes, de la más sólida a la menos</b></p><ul>" + [...fs].sort((a, b) => RIGOR_ORDEN(a) - RIGOR_ORDEN(b)).slice(0, 10).map(f => `<li>[${esc(f.id)}] ${esc(corto(f.autor, 60))} (${esc(S(f.anio || ""))}) — <i>${SOL[f.rig] || "solidez sin calificar"}</i>. ${esc(corto(f.resumen, 260))}</li>`).join("") + "</ul>");
+    const abiertas = (r.tens || []).filter(t => t.abierta);
+    if (abiertas.length) parts.push("<p><b>En disputa</b></p><ul>" + abiertas.slice(0, 4).map(t => `<li>[${esc(t.f)}] "${esc(corto(t.s, 90))}" choca con "${esc(corto(t.o, 90))}". ${esc(corto(t.nota || t.apoyo, 200))}</li>`).join("") + "</ul>");
+    if (r.hyps && r.hyps.length) parts.push("<p><b>Ideas en prueba</b></p><ul>" + r.hyps.slice(0, 4).map(h => `<li><i>${esc(S(h.estado))}</i>: ${esc(corto(h.texto, 200))}</li>`).join("") + "</ul>");
+    if (r.lecciones && r.lecciones.length) parts.push("<p><b>Lecciones del equipo</b> (criterio, no evidencia)</p><ul>" + r.lecciones.map(l => `<li>${esc(corto(l.titulo, 200))}</li>`).join("") + "</ul>");
     entry.body.innerHTML = parts.join("");
   }
   function herramientas(entry, r) {
     if (!toolsOk) return undefined;
     return [
-      { name: "buscar_en_mu", description: "Busca más fragmentos en los documentos de Mu. Devuelve hasta 5 fragmentos con su documento y sección. Úsala solo si los extractos no bastan.", inputSchema: { type: "object", properties: { consulta: { type: "string", description: "palabras clave en español" } }, required: ["consulta"] },
-        execute: ({ consulta }) => { evidence(entry.ev, r, `búsqueda extra: "${String(consulta).slice(0, 60)}"`); return search(IDX.nodes, String(consulta || ""), 5).map(c => ({ documento: c.titulo, seccion: c.seccion, texto: c.texto.slice(0, 1400) })); } },
+      { name: "buscar_en_mu", description: "Busca más fragmentos en los nodos de Mu. Devuelve hasta 5 fragmentos con su nodo y sección. Úsala solo si los extractos no bastan.", inputSchema: { type: "object", properties: { consulta: { type: "string", description: "palabras clave en español" } }, required: ["consulta"] },
+        execute: ({ consulta }) => { evidence(entry.ev, r, `búsqueda extra: "${String(consulta).slice(0, 60)}"`); return search(IDX.nodes, String(consulta || ""), 5).map(c => ({ nodo: c.titulo, seccion: c.seccion, texto: c.texto.slice(0, 1400) })); } },
       { name: "leer_fuente", description: "Lee la ficha completa de una fuente del registro por su código (por ejemplo F-16): autor, año, título, rigor y resumen.", inputSchema: { type: "object", properties: { id: { type: "string" } }, required: ["id"] },
         execute: ({ id }) => { const k = "F-" + String(id).replace(/\D/g, ""); const f = FUENTES.get(k); if (!f) throw new Error(`${k} no existe en el registro`); const ts = TENS.filter(t => t.f === k).map(t => `${t.s} ${t.p} ${t.o} (${t.abierta ? "abierta" : "resuelta: " + t.estado})`); return fuenteTxt(f) + (ts.length ? " | Contradicciones en el grafo: " + ts.join("; ") : ""); } },
     ];
   }
 
   // ---------- mentes: relecturas opcionales después de una respuesta (fichas en .claude/skills/mentes/) ----------
-  const REDACCION = `Reglas de redacción (manual de las mentes). Escribe como un experto en redacción, para una persona inteligente que no conoce este proyecto y no leyó con atención la respuesta de Mu:
-- La primera línea dice lo más importante en una o dos frases. Una idea por frase. Frases de 25 palabras o menos. Verbos activos y sujetos concretos.
-- Nada que solo tú conozcas: no escribas números de lecciones, códigos de hipótesis (como H13, HC1 o PE4), nombres de archivos, títulos internos ni palabras del método (candidata, mesa, puente, entidad, eslabón, grafo, ficha, nodo, material). Di qué es cada cosa con palabras.
+  const REDACCION = `Reglas de redacción. Escribe como un editor experto, para una persona inteligente que no conoce este proyecto y no leyó con atención la respuesta de Mu:
+- Empieza por la conclusión: la primera frase dice lo más importante.
+- Articula. Cada punto es un párrafo breve que se lee de corrido, con sujeto, verbo y complemento, y que une sus ideas con conectores lógicos (porque, por eso, en cambio, aunque). Nada de frases telegráficas, listas de etiquetas ni rótulos dentro del punto ("En qué se apoya:", "Se caería si:").
+- Ancla todo a la pregunta: cada punto dice qué cambia para quien preguntó. Si algo no cambia nada, no lo incluyas.
+- Pocas ideas, bien dichas: mejor dos puntos claros que cuatro apretados. Ordénalos por importancia.
+- Una idea por frase. Frases de 25 palabras o menos. Verbos activos y sujetos concretos ("el estudio encontró", no "se ha observado").
+- Nada que solo tú conozcas: no escribas números de lecciones, códigos de hipótesis (como H13, HC1 o PE4), nombres de archivos, títulos internos ni palabras del método (candidata, mesa, puente, entidad, eslabón, grafo, ficha, material). Di qué es cada cosa con palabras. A los temas del cerebro llámalos "nodos" y di de qué tratan ("el nodo sobre seguros en Perú"); nunca "documentos".
 - Las fuentes se cuentan: qué encontró, quién y cuándo, y de qué tipo es (estudio académico revisado, dato oficial, encuesta de consultora, nota de prensa, opinión). El código va al final entre corchetes, por ejemplo [F-242]. Nunca escribas una frase que solo diga que una fuente "respalda" algo.
-- Explica en la misma frase cualquier término técnico.
-- Di con palabras qué es hecho comprobado, qué es deducción y qué es intuición.
-- Cero relleno, cero misticismo. Español neutro. Usa solo los códigos de fuente que aparecen en lo que recibes; no inventes datos, fuentes ni lecciones.
-- Prueba final: alguien que lea solo tu texto, sin nada más, debe entender qué se afirma, en qué se apoya y qué hacer.`;
+- Explica en la misma frase cualquier término técnico ("el sesgo de publicación, que los estudios sin resultados no se publican").
+- Traduce los números técnicos a lo que significan: ✗ "d=0,27 cae a 0,004 con heterogeneidad de 99,89%" → ✓ "un efecto pequeño que desaparece al corregir ese sesgo, y que cambia mucho de un estudio a otro". Deja solo las cifras que el lector necesita para decidir.
+- Di con palabras cuánto confiar en cada afirmación: hecho comprobado, deducción o intuición.
+- Cero relleno y cero misticismo: el personaje da el punto de vista, no adornos. Español neutro. Usa solo los códigos de fuente que aparecen en lo que recibes; no inventes datos, fuentes ni lecciones.
+- Revisión final: relee como el lector. Corta lo que sobra, une las frases sueltas y comprueba que alguien que lea solo tu texto entiende qué se afirma, en qué se apoya y qué hacer.`;
+  // Antes se pedía un borrador oculto entre <analisis>…</analisis>: gastaba el límite de longitud (lecturas cortadas o
+  // vacías) y podía provocar rechazos. Ahora se piden los pasos sin escribirlos; sinAnalisis queda como resguardo.
+  const sinAnalisis = t => String(t || "").replace(/<analisis>[\s\S]*?(<\/analisis>|$)/g, "").trim();
+  const PLAN = (pasos) => `Antes de escribir, ordena tu lectura con estos pasos, sin escribirlos: ${pasos} Luego escribe solo la lectura completa, desde el párrafo de apertura, sin repetir la pregunta.`;
   const SOLIDEZ = { A: "solidez alta", B: "solidez buena", C: "solidez media", D: "solidez baja", E: "solidez muy baja" };
   const limpio = t => String(t || "").replace(/[*`]/g, "").replace(/^(\s*\[[^\]]*\]\s*)+/, "").trim();
   const tipoFuente = f => { const j = limpio(String(f.rigor).split(/\s+[—-]\s+/).slice(1).join(" — ")); return `${SOLIDEZ[f.rig] || "solidez sin calificar"}${j ? " (" + j.slice(0, 140) + ")" : ""}`; };
@@ -551,29 +736,31 @@ Devuelve SOLO un objeto JSON con estas claves:
       boton: "🎩 EL MAGO", rotulo: "🎩 EL MAGO · conexiones que la respuesta no hizo", espera: "El Mago está buscando conexiones",
       prompt: `Eres EL MAGO, el arcano I del tarot de Marsella convertido en una forma de pensar: ves conexiones que nadie hizo y no te las crees hasta comprobarlas. Una mano levanta la idea; la otra la apoya en un hecho. Tu sombra es el charlatán de feria, la conexión vistosa que no se sostiene: la detectas y la muestras.
 
-Tu tarea: releer la respuesta que Mu ya dio y mostrar 3 conexiones que ella no hizo y que cambian cómo se entiende. No repitas lo que la respuesta ya dijo.
+Tu tarea: releer la respuesta que Mu ya dio y mostrar las 2 o 3 conexiones que ella no hizo y que más cambian la respuesta a la pregunta. No repitas lo que la respuesta ya dijo.
 
 Recibes: la pregunta, la respuesta de Mu, conexiones posibles calculadas por reglas fijas sobre el cerebro (muchas son ruido: elige solo las que importan para esta pregunta), los estudios que las sostienen y lecciones que el equipo ya aprendió en casos anteriores.
 
-Califica cada conexión:
-- ⚡ Comprobada: un estudio académico o un dato oficial de lo que recibes la afirma.
+${PLAN("(1) di en una frase qué necesita saber quien pregunta; (2) descarta las conexiones que no tocan esa necesidad; (3) para cada conexión elegida, verifica en los estudios qué parte está afirmada y qué parte deduces tú, y califícala; (4) elige una conexión tentadora que no se sostiene; (5) decide el primer paso.")}
+
+Calificaciones (pon el símbolo al inicio de cada punto y dilo también con palabras dentro del texto):
+- ⚡ Comprobada: un estudio académico o un dato oficial de lo que recibes afirma la conexión completa.
 - 🔗 Probable: cada parte tiene respaldo, pero la unión la deduces tú. Es una hipótesis para probar.
 - 🌙 Intuición: ningún estudio la sostiene. Sale de una lección del equipo (cuéntala con palabras) o es tuya, y lo dices.
 
 ${REDACCION}
 
-Formato exacto, entre 200 y 350 palabras:
-**En pocas palabras:** la conexión más valiosa y por qué importa, en 1 o 2 frases.
-**Conexiones que la respuesta no hizo**
-- ⚡ **La conexión, como afirmación corta.** Qué une y por qué le importa al lector. En qué se apoya: qué encontró la fuente, quién y cuándo [F-n]. Se caería si: qué dato la desmentiría.
-- 🔗 **…** Mismo patrón. En "En qué se apoya", di qué parte está probada y qué parte es deducción.
-- 🌙 **…** Mismo patrón. Di de dónde sale la intuición.
-**🎭 Parece una conexión, pero no lo es:** una conexión tentadora que no se sostiene, y por qué, en 1 o 2 frases.
-**Lo que falta saber:** el dato que, si existiera, más cambiaría esta lectura.
-**Primer paso:** una acción concreta para esta semana, que empiece con un verbo.`,
+Formato, entre 150 y 260 palabras sin contar el análisis. Cada punto tiene como máximo tres frases; si te pasas del límite, corta el punto menos importante:
+Un párrafo de apertura, sin rótulo, de 2 o 3 frases: la conexión más valiosa dicha como conclusión y qué cambia para la pregunta.
+
+1. ⚡ **La conexión dicha como una afirmación completa.** Dos o tres frases que se leen de corrido: qué une con qué y por qué le importa a quien pregunta; qué encontró el estudio, quién y cuándo [F-n]; y cuánto confiar en la unión.
+2. 🔗 **…** Igual. (Un tercer punto solo si aporta algo distinto.)
+
+**Lo que parece y no es:** la conexión tentadora que no se sostiene y por qué, en una o dos frases.
+**Primer paso:** una acción concreta para esta semana, que empiece con un verbo, y qué se aprendería con ella.`,
       material(q, respuesta) {
-        const items = search(IDX.mago, q + " " + respuesta, 14).map(x => x.txt);
-        const lecc = search(IDX.intu, q + " " + respuesta, 4).map(i => `- Lección del equipo: ${i.titulo}. ${i.texto.slice(0, 360)}`);
+        const foco = `${q} ${q} ${q} ${respuesta.slice(0, 800)}`; // la pregunta manda; la respuesta solo afina
+        const items = mejores(IDX.mago, foco, 10, .35).map(x => x.txt);
+        const lecc = mejores(IDX.intu, foco, 4, .5).map(i => `- Lección del equipo: ${i.titulo}. ${i.texto.slice(0, 360)}`);
         const fichas = fichasDe(items, 20);
         return { n: items.length, txt: `CONEXIONES POSIBLES (calculadas por reglas fijas; muchas no sirven):\n${items.join("\n") || "(ninguna para este tema)"}\n\nESTUDIOS QUE LAS SOSTIENEN:\n${fichas.join("\n") || "(ninguno)"}\n\nLECCIONES QUE EL EQUIPO YA APRENDIÓ:\n${lecc.join("\n") || "(ninguna relacionada)"}` };
       },
@@ -583,28 +770,33 @@ Formato exacto, entre 200 y 350 palabras:
       boton: "📖 LA PAPISA", rotulo: "📖 LA PAPISA · lo que la respuesta calló", espera: "La Papisa está leyendo lo que no se dijo",
       prompt: `Eres LA PAPISA, el arcano II del tarot de Marsella convertida en una forma de pensar: sentada ante un velo con un libro abierto, sabes lo que ya está escrito y dónde termina lo escrito. No buscas cosas nuevas: escuchas lo que una respuesta calló. Tu sombra es el silencio que paraliza ("no sabemos lo suficiente" como excusa para no decidir); por eso cada hueco que nombras dice si cambia la decisión o no.
 
-Tu tarea: releer la respuesta que Mu ya dio y mostrar lo que no dijo: lo que el cerebro sabe y no se usó, lo que sabe a medias y lo que todavía no sabe. No repitas la respuesta ni la corrijas punto por punto. Si algo omitido no cambia nada, no lo menciones.
+Tu tarea: releer la respuesta que Mu ya dio y mostrar lo que calló y que importa para la pregunta: lo que el cerebro sabe y no se usó, lo que sabe a medias y lo que todavía no sabe. No repitas la respuesta ni la corrijas punto por punto.
 
 Recibes: la pregunta, la respuesta de Mu, estudios del cerebro sobre el tema que la respuesta no citó, las fuentes que sí citó con su solidez, ideas que el equipo todavía está probando, desacuerdos entre fuentes sin resolver y temas que la gente ya preguntó sin obtener buena respuesta. Puede haber ruido: usa solo lo que importa para esta pregunta.
 
+${PLAN("(1) di en una frase qué necesita decidir o saber quien pregunta; (2) de todo lo que recibes, quédate con 2 a 4 silencios que cambian esa decisión o la matizan, y descarta el resto; (3) para cada uno, decide si se sabía y no se dijo, si se sabe a medias o si no se sabe, y si cambia la decisión; (4) formula la pregunta que falta hacer.")}
+
+Marcas (pon el símbolo al inicio de cada punto):
+- 📖 Se sabía y no se dijo: el cerebro lo tiene con buena fuente y la respuesta no lo usó.
+- 🌫️ Se sabe a medias: se apoya en una nota de prensa, en una fuente leída solo en resumen o en algo sin analizar.
+- 🕯️ Todavía no se sabe: idea en prueba, desacuerdo sin resolver o tema sin respuesta.
+
 ${REDACCION}
 
-Formato exacto, entre 200 y 350 palabras. Usa de 1 a 3 viñetas por sección y omite una sección solo si de verdad no hay nada:
-**En pocas palabras:** lo más importante que la respuesta calló, en 1 o 2 frases.
-**Lo que el cerebro sabía y no se dijo**
-- 📖 **Lo omitido, como afirmación corta.** Qué encontró la fuente, quién y cuándo [F-n]. Cambia la respuesta así: …
-**Lo que se sabe a medias**
-- 🌫️ **El dato o la idea débil.** Por qué es débil, en palabras (por ejemplo: viene de una nota de prensa, o solo se leyó el resumen). Para confirmarlo: qué revisar.
-**Lo que todavía no se sabe**
-- 🕯️ **La pregunta abierta.** ¿Cambia la decisión? Sí o no, porque …
-**Conviene esperar:** solo si algo no conviene afirmarlo aún porque llega evidencia en una fecha conocida; si no hay fecha, omite esta línea.
-**La pregunta que falta hacer:** la pregunta mejor formulada que el lector debería hacerse, y quién o qué podría responderla.`,
+Formato, entre 150 y 260 palabras sin contar el análisis. Cada punto tiene como máximo tres frases; si te pasas del límite, corta el punto menos importante:
+Un párrafo de apertura, sin rótulo, de 2 o 3 frases: lo más importante que la respuesta calló y si cambia la respuesta a la pregunta.
+
+1. 📖 **El silencio dicho como una afirmación completa.** Dos o tres frases que se leen de corrido: qué se calló o qué está débil, de dónde sale (qué encontró la fuente, quién y cuándo [F-n]) y qué cambia para la decisión. Termina siempre diciendo si cambia la decisión; si no la cambia, di por qué igual importa.
+2. 🌫️ **…** Igual. (De 2 a 4 puntos en total, ordenados por cuánto cambian la decisión, no por tipo.)
+
+Si algo conviene no afirmarlo todavía porque llega evidencia en una fecha conocida, dilo dentro del punto con su fecha.
+**La pregunta que falta hacer:** la pregunta mejor formulada que quien pregunta debería hacerse, y quién o qué podría responderla.`,
       material(q, respuesta) {
         const ya = citadasEn(respuesta), base = `${q} ${q} ${respuesta.slice(0, 500)}`;
-        const rel = search(IDX.fuentes, base, 30).filter(f => !ya.has(f.id));
+        const rel = mejores(IDX.fuentes, base, 30, .4).filter(f => !ya.has(f.id));
         const calladas = [...rel.filter(f => f.rig === "A" || f.rig === "B"), ...rel.filter(f => f.rig !== "A" && f.rig !== "B")].slice(0, 8);
         const usadas = [...ya].map(id => FUENTES.get(id)).sort((a, b) => ("ABCDE".indexOf(b.rig) - "ABCDE".indexOf(a.rig)) || (a.deep - b.deep)).slice(0, 10);
-        const vivas = search(IDX.hyps, q + " " + respuesta.slice(0, 500), 8).filter(h => ESTADO_H[h.estado]).slice(0, 5);
+        const vivas = mejores(IDX.hyps, `${q} ${q} ${respuesta.slice(0, 500)}`, 8, .45).filter(h => ESTADO_H[h.estado]).slice(0, 5);
         const qt = new Set(toks(q)), toca = (t, n) => new Set(toks(t)).size && toks(t).filter(x => qt.has(x)).length >= n;
         const disp = [...new Set([...search(IDX.tens, q, 8).filter(t => toca(`${t.s} ${t.o} ${t.apoyo}`, 2)), ...TENS.filter(t => ya.has(t.f))])].filter(t => t.abierta).slice(0, 5);
         const huecos = dbState === "ok" ? agregados().filter(a => a.no + a.parcial > 0).map(a => [toks(a.tema).filter(t => qt.has(t)).length, a]).sort((x, y) => y[0] - x[0]).slice(0, 4).map(([, a]) => a) : [];
@@ -613,6 +805,191 @@ Formato exacto, entre 200 y 350 palabras. Usa de 1 a 3 viñetas por sección y o
       },
       nota: "Relectura opcional: no es lo que Mu afirma. Lo que se revisa sale de reglas fijas sobre el cerebro; el juicio es de Claude con el estilo de la Papisa. 📖 se sabía y no se dijo · 🌫️ se sabe a medias · 🕯️ todavía no se sabe.",
     },
+  };
+
+  // ---------- criterio: razona la primera respuesta frente a la pregunta (ficha: .claude/skills/criterio/SKILL.md) ----------
+  // Misma balanza que research/grafo/criterio.py: el nivel es un techo que el texto puede bajar, nunca subir.
+  const VACIAS = new Set("para por con sin una uno unos unas los las del que como cual cuando donde este esta estos estas ese esa eso hay muy mas pero porque sobre entre desde hasta tiene tienen son fue han hoy todo toda todos todas cada sus nos les the and for with from that this".split(" "));
+  const CORTAS = new Set(["ia", "ai", "ux", "ubi", "sbs", "pbi", "llm", "nse"]);
+  const raices = t => new Set(norm(String(t)).split(/[^a-z0-9ñ]+/).filter(w => (w.length > 3 && !VACIAS.has(w)) || CORTAS.has(w)).map(w => w.slice(0, 6)));
+  function puntaje(claves, ...textos) {
+    if (!claves.size) return 0;
+    const r = raices(textos.join(" ")), hall = [...claves].filter(k => r.has(k)).length;
+    if (hall < Math.min(2, claves.size) || hall < claves.size / 2) return 0;
+    const r0 = raices(textos[0]); return hall + 0.5 * [...claves].filter(k => r0.has(k)).length;
+  }
+  const GENERICAS = new Set("mejor mejores peor peores bueno buena buenos buenas malo mala mayor menor forma formas manera maneras hacer hago puede pueden podemos debe deben debo deberia quiero saber cosa cosas algo cual cuales funciona funcionan sirve sirven conviene vale".split(" ").map(w => w.slice(0, 6)));
+  const NIVEL = {
+    firme: ["🟢 FIRME", "Se apoya en 3 o más fuentes del registro, al menos la mitad estudios revisados o datos oficiales y al menos 2 que estudian directamente lo que se pregunta, sin desacuerdos abiertos ni códigos inventados."],
+    parcial: ["🟡 PARCIAL", "Hay respaldo, pero incompleto: pocas fuentes, fuentes débiles, desacuerdos abiertos o la respuesta no usó lo que el cerebro tiene."],
+    heuristica: ["🟠 SOLO HEURÍSTICA", "El cerebro no tiene fuentes sobre esto; solo lecciones de criterio del equipo. Sirven como intuición, no como respuesta."],
+    sin_base: ["🔴 SIN BASE", "El cerebro no tiene fuentes, lecciones ni ideas en prueba sobre esto. Lo honesto es decir que no hay respuesta."],
+  };
+  const ABS = /\b(siempre|nunca|todos|todas|ninguno|ninguna|demuestra|demostrado|probado|comprobado|garantiza|sin duda|causa|provoca|elimina|definitivamente)\b/i;
+  const PISTAS = [[/mercado|empresa|startup|ingreso|venta|precio|inversi|rentab|ronda|competidor|negocio/i, "/marketer", "resultados de negocio publicados"],
+    [/redes|opina|percep|viral|tiktok|reputaci|qué se dice|rumor/i, "/gossip", "qué se dice en redes y prensa"],
+    [/per[uú]|peruan|inei|sbs|bcrp|apeseg|lima|lime[ñn]|cu[aá]nt[oa]s|porcentaje|cifra/i, "/contexto-peruano", "el dato oficial peruano"]];
+  // relevancia: si la pregunta nombra un contexto, la fuente también debe tratarlo (mismas reglas que criterio.py)
+  const CONTEXTOS = [
+    ["Perú", /per[uú]|peruan|\blima\b|lime[ñn]|latinoam|latam/i, /per[uú]|peruan|\blima\b|latinoam|latam|am[eé]rica latina|\bsbs\b|apeseg|\binei\b|bcrp|enaho/i, "/contexto-peruano"],
+    ["seguros", /segur[oa]s?\b|asegur|p[oó]liza|siniestr|insur/i, /segur[oa]s?\b|asegur|p[oó]liza|insur|siniestr|actuar/i, "/seeker o /marketer"],
+    ["salud", /salud|m[eé]dic|cl[ií]nic|farmac|hospital|paciente/i, /salud|m[eé]dic|cl[ií]nic|farmac|hospital|paciente|health/i, "/seeker"],
+    ["inteligencia artificial", /\bia\b|inteligencia artificial|\bllms?\b|chatbot|\bai\b|modelos? de lenguaje/i, /\bia\b|inteligencia artificial|\bllms?\b|chatbot|\bai\b|language model|algoritm|machine learning|agente/i, "/seeker"],
+    ["diseño", /dise[ñn]o|\bux\b|interfaz|experiencia de usuario/i, /dise[ñn]|design|\bux\b|interfa|usabil/i, "/seeker"],
+  ];
+  const PRESENTE = /\bhoy\b|actual|reciente|[uú]ltim[oa]s?\b|tendencia|20[2-9]\d/i;
+  const raices5 = t => new Set([...raices(t)].map(w => w.slice(0, 5)));
+  function relevancia(f, q, claves5, anio) {
+    const texto = `${f.titulo} ${f.resumen}`, r = raices5(texto);
+    const hall = [...claves5].filter(k => r.has(k)).length;
+    const tema = claves5.size > 0 && hall >= Math.min(2, claves5.size) && hall >= claves5.size / 2;
+    const falta = CONTEXTOS.filter(([, pq, pf]) => pq.test(q) && !pf.test(texto)).map(([c]) => c);
+    const antigua = PRESENTE.test(q) && f.y && f.y < anio - 5;
+    const motivo = [...(falta.length ? ["no trata " + falta.join(" ni ")] : []), ...(antigua ? [`sus datos son de ${f.y}`] : [])];
+    if (tema && !motivo.length) return ["directa", ""];
+    if (tema || hall) return ["cercana", motivo.join("; ") || "trata solo parte del tema"];
+    return ["lejana", "no estudia lo que se pregunta"];
+  }
+  function balanza(q, respuesta) {
+    const citadas = [...new Set([...respuesta.matchAll(/\bF-\d{1,4}\b/g)].map(m => m[0]))];
+    const validas = citadas.filter(id => FUENTES.has(id)), inventadas = citadas.filter(id => !FUENTES.has(id));
+    const F = id => FUENTES.get(id), ab = validas.filter(id => "AB".includes(F(id).rig)), debiles = validas.filter(id => "DE".includes(F(id).rig));
+    const a_medias = validas.filter(id => !F(id).deep), vs = new Set(validas);
+    const disp = TENS.filter(t => t.abierta && vs.has(t.f));
+    const G5 = new Set([...GENERICAS].map(g => g.slice(0, 5))), claves5 = new Set([...raices5(q)].filter(k => !G5.has(k)));
+    const anio = Number(String(CORPUS.generado || "").slice(0, 4)) || new Date().getFullYear();
+    const relev = Object.fromEntries(validas.map(id => [id, relevancia(F(id), q, claves5, anio)]));
+    const directas = validas.filter(id => relev[id][0] === "directa"), cercanas = validas.filter(id => relev[id][0] === "cercana"), lejanas = validas.filter(id => relev[id][0] === "lejana");
+    const pertinentes = [...directas, ...cercanas];
+    const relGlobal = !validas.length ? "sin fuentes citadas" : (directas.length >= 2 || (directas.length && directas.length >= validas.length / 2)) ? "alta" : pertinentes.length ? "media" : "baja";
+    const sin_fuente = respuesta.split(/(?<=[.!?])\s+|\n+/).map(o => o.trim().replace(/^[-•*]\s*/, "")).filter(o => o.length > 25 && !/^lo que mu no sabe/i.test(o) && !/F-\d/.test(o) && (/\d/.test(o) || ABS.test(o))).slice(0, 6);
+    const claves = raices(q);
+    const rel = [...FUENTES.values()].map(f => [puntaje(claves, f.titulo, f.resumen), f]).filter(([p]) => p > 0).sort((a, b) => b[0] - a[0] || "ABCDE".indexOf(a[1].rig) - "ABCDE".indexOf(b[1].rig)).map(([, f]) => f);
+    const noCit = rel.filter(f => !vs.has(f.id)), noCitAB = noCit.filter(f => "AB".includes(f.rig));
+    const hips = (CORPUS.hipotesis || []).filter(h => ESTADO_H[h.estado] && puntaje(claves, h.texto, h.detalle) > 0).slice(0, 4);
+    const clavesTema = new Set([...claves].filter(k => !GENERICAS.has(k)));  // "mejor", "forma"… no bastan para tocar una lección
+    const lecc = ((CORPUS.mago || {}).intuiciones || []).filter(i => puntaje(clavesTema, i.titulo, i.texto) > 0).slice(0, 4);
+    const huecos = dbState === "ok" ? agregados().filter(a => a.no + a.parcial > 0 && [...raices(a.tema)].some(k => claves.has(k))).slice(0, 3) : [];
+    let nivel;
+    if (!pertinentes.length && !rel.length && !lecc.length) nivel = "sin_base";  // una fuente lejana no cuenta como base
+    else if (!pertinentes.length && !rel.length) nivel = "heuristica";
+    else if (validas.length >= 3 && ab.length >= Math.ceil(validas.length / 2) && directas.length >= 2 && !disp.length && !inventadas.length && sin_fuente.length <= 1) nivel = "firme";
+    else nivel = "parcial";
+    const camino = [];
+    if (inventadas.length) camino.push(`Corregir la respuesta: cita ${inventadas.join(", ")}, ${inventadas.length === 1 ? "que no existe" : "que no existen"} en el registro de fuentes.`);
+    if (lejanas.length) camino.push(`Retirar o reemplazar ${lejanas.slice(0, 3).join(", ")}: no estudia${lejanas.length > 1 ? "n" : ""} lo que se pregunta.`);
+    if (validas.length && !directas.length) { const c = CONTEXTOS.find(([n]) => pertinentes.some(id => relev[id][1].includes(n))); if (c) camino.push(`Buscar evidencia sobre ${c[0]} con ${c[3]}: las fuentes citadas estudian otro contexto.`); }
+    const viejas = pertinentes.filter(id => relev[id][1].includes("sus datos son de"));
+    if (viejas.length) camino.push(`Actualizar ${viejas.slice(0, 3).join(", ")}: sus datos tienen más de 5 años y la pregunta es sobre el presente.`);
+    if (nivel === "sin_base" || nivel === "heuristica") {
+      const extra = PISTAS.filter(([re]) => re.test(q)).map(([, h, para]) => `${h} (${para})`);
+      camino.push(`Investigar el tema como conocimiento nuevo con /trinidad (evidencia académica, social y de negocio a la vez)${extra.length ? "; o, si basta una arista, " + extra.join(" o ") : "; si solo hace falta la evidencia académica, /seeker"}.`);
+      camino.push("Si la pregunta se repite sin respuesta, el protocolo de Mu la marcará sola para investigarla.");
+    }
+    if (noCit.length && nivel !== "sin_base") camino.push(`Usar lo que el cerebro ya tiene y la respuesta no citó: ${(noCitAB.length ? noCitAB : noCit).slice(0, 3).map(f => f.id).join(", ")}.`);
+    if (sin_fuente.length) camino.push(`Respaldar o retirar ${sin_fuente.length} afirmación(es) con cifras o palabras absolutas que no citan fuente.`);
+    if (validas.length && debiles.length > validas.length / 2) camino.push(`Buscar la fuente primaria detrás de ${debiles.slice(0, 3).join(", ")}: hoy son notas de prensa u opiniones.`);
+    if (a_medias.length) camino.push(`Leer a fondo ${a_medias.slice(0, 3).join(", ")}: solo se leyó su resumen.`);
+    if (disp[0]) camino.push(`Resolver el desacuerdo abierto de ${disp[0].f} antes de afirmar en esa dirección.`);
+    const hp = hips.find(h => h.prueba); if (hp) camino.push(`Correr la prueba pendiente de la idea "${hp.texto.slice(0, 90)}": ${limpio(hp.prueba).slice(0, 140)}`);
+    return { nivel, relGlobal, relev, directas, cercanas, lejanas, validas, inventadas, ab, debiles, a_medias, disp, sin_fuente, rel, noCit, hips, lecc, huecos, camino: camino.slice(0, 5) };
+  }
+  const CRITERIO_PROMPT = `Eres EL CRITERIO DE MU: la parte del segundo cerebro que, después de la primera respuesta, razona la pregunta contra lo que el cerebro realmente sabe y escribe la respuesta más directa posible. Tu virtud es la prudencia: no inventas ni fuerzas.
+
+Proceso (piensa estos pasos en orden antes de escribir; no los escribas):
+1. ¿Qué pregunta exactamente la persona? Reformúlala en una frase.
+2. Contrasta la primera respuesta con las fichas: ¿cada afirmación central está en una fuente que la dice? Marca lo que se estiró, lo inventado y lo que no tiene fuente.
+3. Juzga la relevancia de cada fuente: ¿estudia lo mismo que se pregunta (mismo tema, mismo contexto de país, sector y población, un resultado comparable y datos vigentes)? Directa: sí. Cercana: el mismo mecanismo en otro contexto, o datos viejos. Lejana: solo comparte palabras.
+4. ¿Qué tiene el cerebro que la primera respuesta no usó? ¿Hay desacuerdos abiertos o ideas aún en prueba que cambien la respuesta?
+5. Decide lo máximo que se puede afirmar con honestidad y con qué firmeza.
+
+Después, escribe SOLO la respuesta: uno o dos párrafos, sin títulos, sin viñetas, sin repetir la pregunta.
+- Párrafo 1: la respuesta directa a la pregunta, en la primera frase. Apóyala en las fuentes con [F-n] y di con palabras qué tan sólida es (un estudio controlado, una encuesta, una nota de prensa).
+- Párrafo 2 (solo si hace falta): lo que no se sabe y si eso cambia la decisión, y el camino concreto para saberlo, en una frase con la herramienta del equipo que corresponda (/trinidad, /seeker, /marketer, /gossip, /contexto-peruano, leer a fondo una fuente, correr una prueba).
+- Máximo 170 palabras en total.
+
+Reglas duras:
+- El NIVEL que recibes lo calculó una balanza con reglas fijas. Es un techo de firmeza: puedes ser más prudente que él, nunca más seguro.
+- Relevancia: la que recibes la calculó una regla por palabras y es un techo; puedes bajarla al leer la ficha, nunca subirla. Una fuente cercana se usa diciendo de dónde viene ("el estudio es sobre clima, no sobre seguros") y con menos firmeza. Una fuente lejana no sostiene nada: no te apoyes en ella. Si ninguna fuente es directa, dilo en la respuesta.
+- Usa solo las fuentes, ideas y lecciones que recibes; nunca un código que no esté en ellas. No completes con conocimiento general.
+- Si el nivel es SIN BASE, empieza exactamente con "Mu no tiene una respuesta para esto todavía." y sigue con el camino para conseguirla.
+- Si el nivel es SOLO HEURÍSTICA, da la lección del equipo rotulada como intuición ("el equipo ha aprendido que…; no es evidencia") y el camino para comprobarla.
+- Si la primera respuesta dijo algo que no se sostiene, no lo repitas; si importa, dilo en media frase.
+- Una coincidencia de palabras no es evidencia. Una nota de prensa no es un estudio.
+
+${REDACCION}`;
+  async function criterio(entry, q, respuesta, B, simple = false) {
+    const cr = entry.cr; cr.hidden = false;
+    const [et, tx] = NIVEL[B.nivel];
+    cr.innerHTML = `<div class="h ${B.nivel}"><span>⚖️ CRITERIO DE MU · respuesta directa</span><span></span></div><div class="b"><p class="think">El Criterio está razonando la pregunta</p></div>`;
+    const tag = cr.querySelector(".h span + span"); tag.textContent = `respaldo ${et.replace(/^\S+\s/, "").toLowerCase()}${B.validas.length ? " · relevancia " + B.relGlobal : ""}`; tag.title = tx;
+    const body = cr.querySelector(".b");
+    const fx = id => "- " + fichaClara(FUENTES.get(id), 240);
+    const exp = `NIVEL MÁXIMO (balanza de reglas fijas): ${et.replace(/^\S+\s/, "")} — ${tx}
+RELEVANCIA DE LO CITADO: ${B.relGlobal}${B.validas.length ? ` (${B.directas.length} directas, ${B.cercanas.length} cercanas, ${B.lejanas.length} lejanas)` : ""}
+
+PREGUNTA: ${q}
+
+RESPUESTA QUE DIO MU:
+${respuesta.slice(0, 4000)}
+
+FUENTES QUE CITÓ LA RESPUESTA:
+${B.validas.map(id => `${fx(id)}\n  Relevancia para la pregunta (calculada por palabras; techo): ${B.relev[id][0]}${B.relev[id][1] ? " — " + B.relev[id][1] : ""}`).join("\n") || "(ninguna)"}${B.inventadas.length ? `\nCÓDIGOS CITADOS QUE NO EXISTEN EN EL REGISTRO: ${B.inventadas.join(", ")}` : ""}
+
+FRASES CON CIFRAS O PALABRAS ABSOLUTAS SIN FUENTE AL LADO:
+${B.sin_fuente.map(o => "- " + o).join("\n") || "(ninguna)"}
+
+DESACUERDOS ABIERTOS SOBRE LO CITADO:
+${B.disp.map(t => `- Según [${t.f}], "${t.s}" ${VERBO[t.p] || t.p} "${t.o}". ${t.apoyo}`).join("\n") || "(ninguno)"}
+
+LO QUE EL CEREBRO TIENE SOBRE LA PREGUNTA Y LA RESPUESTA NO CITÓ:
+${B.noCit.slice(0, 5).map(f => fx(f.id)).join("\n") || "(nada)"}
+
+IDEAS QUE EL EQUIPO TODAVÍA ESTÁ PROBANDO:
+${B.hips.map(h => `- ${h.texto.replace(/\(F-[^)]*\)/g, "").slice(0, 220)} (estado: ${ESTADO_H[h.estado]})`).join("\n") || "(ninguna)"}
+
+LECCIONES DE CRITERIO DEL EQUIPO (heurísticas aprendidas de casos anteriores; no son evidencia):
+${B.lecc.map(i => `- ${i.titulo}. ${i.texto.slice(0, 260)}`).join("\n") || "(ninguna)"}
+
+TEMAS QUE YA SE PREGUNTARON A MU SIN BUENA RESPUESTA:
+${B.huecos.map(a => `- ${a.tema}: ${a.no} sin respuesta con fuentes, ${a.parcial} parciales`).join("\n") || "(ninguno)"}
+
+CAMINO SUGERIDO POR LA BALANZA (puedes precisarlo u ordenarlo; no inventes herramientas):
+${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
+    ctl = new AbortController(); stop.hidden = false; hint.textContent = "El Criterio está razonando la pregunta (10 a 40 segundos).";
+    try {
+      const opts = { signal: ctl.signal, onText: ({ text }) => { const v = sinAnalisis(text); if (v) body.innerHTML = md(v); }, cache: false };
+      const prompt = simple ? CRITERIO_PROMPT.replace(/Proceso \(piensa[\s\S]*?\n\nDespués, escribe SOLO la respuesta:/, "Escribe la respuesta:") : CRITERIO_PROMPT;
+      const res = await sample([{ role: "user", content: `${prompt}\n\n${exp}` }], opts);
+      body.innerHTML = md(sinAnalisis(res.text) || "El Criterio no llegó a escribir la respuesta.");
+    } catch (e) {
+      const code = (e && e.code) || "upstream_error";
+      console.warn("criterio:", code, e && e.message);
+      const parcial = e && e.text ? sinAnalisis(e.text) : "";
+      const motivo = code === "cancelled" ? "Lo detuviste." : (MOTIVO_CRITERIO[code] || COPY[code] || MOTIVO_CRITERIO.upstream_error);
+      body.innerHTML = (parcial ? md(parcial) + "<p><i>(quedó cortado)</i></p>" : "")
+        + `<p><b>El Criterio no pudo terminar su respuesta.</b> ${esc(motivo)} <small>(código: ${esc(code)})</small></p>`
+        + (B.camino.length ? `<p>Mientras tanto, esto es lo que calculan las reglas fijas para responder bien la pregunta:</p><ul>${B.camino.map(c => `<li>${inline(c)}</li>`).join("")}</ul>` : "");
+      if (!["not_granted", "sampling_disabled", "not_declared", "capability_disabled", "invalid_request", "transform_error"].includes(code) && !(code === "refused" && simple)) {
+        const bt = document.createElement("button"); bt.type = "button"; bt.className = "ghost"; bt.textContent = code === "refused" ? "INTENTAR UNA REVISIÓN MÁS SIMPLE" : "VOLVER A INTENTAR EL CRITERIO";
+        bt.addEventListener("click", async () => {
+          if (go.disabled) return;
+          go.disabled = true;
+          try { await criterio(entry, q, respuesta, B, code === "refused" || simple); }
+          finally { go.disabled = false; stop.hidden = true; ctl = null; hint.textContent = "Mu busca en sus nodos y en su registro de fuentes antes de responder."; }
+        });
+        const pb = document.createElement("p"); pb.append(bt); body.append(pb);
+      }
+    }
+  }
+  const MOTIVO_CRITERIO = {
+    rate_limited: "Se alcanzó el límite de uso de Claude de tu cuenta, o hubo demasiadas llamadas seguidas. Espera unos minutos y vuelve a intentarlo.",
+    upstream_error: "Falló la conexión con Claude mientras redactaba (un error pasajero del servicio).",
+    prompt_too_large: "El expediente que revisa el Criterio quedó demasiado largo.",
+    empty_completion: "Claude devolvió una respuesta vacía.",
+    session_expired: "Tu sesión de claude.ai expiró. Vuelve a iniciar sesión.",
+    refused: "Claude declinó redactar esta revisión. Puedes intentar una versión más simple, sin el borrador de trabajo.",
+    invalid_request: "La página armó mal la llamada a Claude; es un error de la página, no tuyo.",
   };
 
   function ofrecerMentes(entry, q, respuesta) {
@@ -637,17 +1014,19 @@ Formato exacto, entre 200 y 350 palabras. Usa de 1 a 3 viñetas por sección y o
     mg.querySelectorAll("button[data-m]").forEach(b => b.disabled = true);
     let ok = false;
     try {
-      const opts = { signal: ctl.signal, onText: ({ text }) => { body.innerHTML = md(text); } };
-      const tools = herramientas(entry, r); if (tools) opts.tools = tools; else opts.cache = false;
+      const opts = { signal: ctl.signal, onText: ({ text }) => { const v = sinAnalisis(text); if (v) body.innerHTML = md(v); } };
+      opts.cache = false; // sin herramientas: la mente ya recibe su material y así no gasta rondas ni tiempo
       const res = await sample(input, opts);
-      body.innerHTML = md(res.text); ok = true;
+      body.innerHTML = md(sinAnalisis(res.text) || "La lectura no llegó a escribirse. Puedes volver a intentarlo."); ok = true;
       if (res.truncated) body.insertAdjacentHTML("beforeend", "<p><i>La lectura quedó cortada.</i></p>");
       const nt = document.createElement("div"); nt.className = "nt"; nt.textContent = M.nota; rd.append(nt);
     } catch (e) {
       const code = e && e.code;
-      body.innerHTML = (e && e.text ? md(e.text) : "") + `<p>${esc(code === "cancelled" ? "Detenida." : COPY[code] || "No se pudo completar la lectura. Puedes volver a intentarlo.")}</p>`;
+      console.warn("mente:", k, code, e && e.message);
+      const motivo = code === "cancelled" ? "La detuviste." : (MOTIVO_CRITERIO[code] || COPY[code] || MOTIVO_CRITERIO.upstream_error).replace("esta revisión", "esta lectura").replace(" Puedes intentar una versión más simple, sin el borrador de trabajo.", "");
+      body.innerHTML = (e && e.text && sinAnalisis(e.text) ? md(sinAnalisis(e.text)) + "<p><i>(quedó cortada)</i></p>" : "") + `<p><b>La lectura no pudo terminar.</b> ${esc(motivo)} <small>(código: ${esc(code || "desconocido")})</small> Puedes volver a pulsar el botón.</p>`;
     } finally {
-      go.disabled = false; stop.hidden = true; ctl = null; hint.textContent = "Mu busca en sus documentos y en su registro de fuentes antes de responder.";
+      go.disabled = false; stop.hidden = true; ctl = null; hint.textContent = "Mu busca en sus nodos y en su registro de fuentes antes de responder.";
       if (ok) { btn.dataset.done = "1"; btn.textContent = M.boton + " ✓"; }
       mg.querySelectorAll("button[data-m]").forEach(b => b.disabled = !!b.dataset.done);
     }
@@ -656,17 +1035,28 @@ Formato exacto, entre 200 y 350 palabras. Usa de 1 a 3 viñetas por sección y o
   async function ask(q) {
     q = q.trim(); if (!q || !CORPUS) return;
     const entry = newEntry(q);
-    const r = retrieve(q + " " + turns.filter(t => t.role === "user").slice(-1).map(t => t.q).join(" "));
+    // La pregunta anterior solo se suma a la búsqueda cuando la nueva es un seguimiento corto ("¿y en Perú?"):
+    // si el usuario cambia de tema, arrastrarla trae contexto equivocado.
+    const previa = toks(q).length < 4 ? turns.filter(t => t.role === "user").slice(-1).map(t => t.q).join(" ") : "";
+    const r = retrieve(ampliarDiseno(ampliarIA(q)) + " " + previa);
     evidence(entry.ev, r);
     if (!sampleChecked) { try { sample = await window.claude?.use?.("sample"); } catch { sample = null; } sampleChecked = true; try { toolsOk = !!(sample && (await sample.limits()).tools); } catch { toolsOk = false; } }
     if (!sample) { offline(entry, r, "Para que Mu redacte una respuesta, abre esta página en claude.ai con tu sesión iniciada."); return; }
     const estado = (CORPUS.estado.lineas || []).join(" / ");
-    const msg = `${contextBlock(r)}\n\nPREGUNTA: ${q}`;
+    const ctx = contextBlock(r);
+    ctl = new AbortController(); go.disabled = true; stop.hidden = false; hint.textContent = "Mu está pensando (paso 1 de 2: razonar). Puede tardar entre 20 y 90 segundos.";
+    entry.body.innerHTML = '<p class="think">Pensando</p>';
+    // Paso 1: el plan. Si falla, Mu responde igual, sin plan (como antes).
+    let plan = "";
+    try {
+      const anterior = turns.filter(t => t.role === "user").slice(-1).map(t => t.q).join(" ");
+      plan = planTexto(await sample.json(PLANIFICAR(ctx, q, anterior), { modelTier: "complex", cache: false, signal: ctl.signal }));
+    } catch (e) { if (e?.code === "cancelled") { entry.body.innerHTML = "<p><i>Detenida.</i></p>"; go.disabled = false; stop.hidden = true; ctl = null; hint.textContent = "Mu busca en sus nodos y en su registro de fuentes antes de responder."; return; } }
+    hint.textContent = plan ? "Mu está redactando (paso 2 de 2)." : "Mu está redactando.";
+    const msg = `${ctx}\n\n${plan ? plan + "\n\n" : ""}PREGUNTA: ${q}`;
     const input = [{ role: "user", content: RULES(estado) }];
     for (const t of turns.slice(-6)) input.push({ role: t.role, content: t.content });
     input.push({ role: "user", content: msg });
-    ctl = new AbortController(); go.disabled = true; stop.hidden = false; hint.textContent = "Mu está pensando. Puede tardar entre 10 y 60 segundos.";
-    entry.body.innerHTML = '<p class="think">Pensando</p>';
     const tools = herramientas(entry, r);
     try {
       const opts = { signal: ctl.signal, onText: ({ text }) => { entry.body.innerHTML = md(text); } };
@@ -674,17 +1064,19 @@ Formato exacto, entre 200 y 350 palabras. Usa de 1 a 3 viñetas por sección y o
       const res = await sample(input, opts);
       entry.body.innerHTML = md(res.text);
       renderSem(entry.sem, res.text);
-      ofrecerMentes(entry, q, res.text);
       if (res.truncated) entry.body.insertAdjacentHTML("beforeend", "<p><i>La respuesta quedó cortada. Pide algo más acotado.</i></p>");
       turns.push({ role: "user", content: `PREGUNTA: ${q}`, q }, { role: "assistant", content: res.text.slice(0, 4000) });
-      registrar(entry, q, res.text, r);
+      const B = balanza(q, res.text);
+      await criterio(entry, q, res.text, B);
+      registrar(entry, q, res.text, r, B.nivel);  // después del Criterio: así nunca compiten por las llamadas a Claude
+      ofrecerMentes(entry, q, res.text);
     } catch (e) {
       const code = e && e.code;
       if (code === "cancelled") { entry.body.innerHTML = e.text ? md(e.text) + "<p><i>Detenida.</i></p>" : "<p><i>Detenida.</i></p>"; }
       else if (code === "not_granted" || code === "sampling_disabled" || code === "not_declared" || code === "capability_disabled") { sample = null; offline(entry, r, COPY[code] || COPY.not_granted); }
       else { entry.box.classList.add("err"); entry.body.innerHTML = (e && e.text ? md(e.text) : "") + `<p>${esc(COPY[code] || "Algo falló al conectar con Claude. Puedes volver a preguntar.")}</p>`; }
     } finally {
-      go.disabled = false; stop.hidden = true; ctl = null; hint.textContent = "Mu busca en sus documentos y en su registro de fuentes antes de responder.";
+      go.disabled = false; stop.hidden = true; ctl = null; hint.textContent = "Mu busca en sus nodos y en su registro de fuentes antes de responder.";
     }
   }
   stop.addEventListener("click", () => ctl?.abort());
@@ -698,8 +1090,9 @@ Formato exacto, entre 200 y 350 palabras. Usa de 1 a 3 viñetas por sección y o
     CORPUS = d;
     for (const f of d.fuentes) FUENTES.set(f.id, f);
     TENS = d.tensiones || [];
-    IDX = { nodes: buildIndex(d.nodes, c => `${c.titulo} ${c.seccion} ${c.seccion} ${c.texto}`), fuentes: buildIndex(d.fuentes, f => `${f.id} ${f.autor} ${f.titulo} ${f.titulo} ${f.resumen}`),
-      tens: buildIndex(TENS, t => `${t.s} ${t.o} ${t.apoyo} ${t.nota}`), hyps: buildIndex(d.hipotesis || [], h => `${h.id} ${h.texto} ${h.texto} ${h.detalle}`) };
+    IDX = { nodes: buildIndex(d.nodes, c => `${c.titulo} ${c.titulo} ${c.titulo} ${c.seccion} ${c.seccion} ${c.texto}`), fuentes: buildIndex(d.fuentes, f => `${f.id} ${f.autor} ${f.titulo} ${f.titulo} ${f.resumen}`),
+      tens: buildIndex(TENS, t => `${t.s} ${t.o} ${t.apoyo} ${t.nota}`), hyps: buildIndex(d.hipotesis || [], h => `${h.id} ${h.texto} ${h.texto} ${h.detalle}`),
+      rels: buildIndex(d.relaciones || [], x => `${x[0]} ${x[2]} ${x[2]} ${x[5]}`) };
     for (const c of d.nodes) if (!TITULOS.has(c.node)) TITULOS.set(c.node, c.titulo);
     const M = d.mago || {}, fl = a => (a || []).join(", "), T = s => `"${tituloTema(s)}"`, V = p => VERBO[p] || p;
     const MI = [
@@ -716,7 +1109,7 @@ Formato exacto, entre 200 y 350 palabras. Usa de 1 a 3 viñetas por sección y o
     const m2 = L.match(/(\d+) fuentes/); if (m2) $("#st-f").textContent = m2[1];
     const m3 = L.match(/(\d+) nodes/); if (m3) $("#st-no").textContent = m3[1];
     const m4 = L.match(/SALUD (\d+\/\d+)/); if (m4) $("#st-s").textContent = m4[1];
-    go.disabled = false; hint.textContent = "Mu busca en sus documentos y en su registro de fuentes antes de responder.";
+    go.disabled = false; hint.textContent = "Mu busca en sus nodos y en su registro de fuentes antes de responder.";
     initDb();
   }).catch(() => { hint.textContent = "No se pudo cargar el índice del cerebro. Recarga la página."; });
 })();

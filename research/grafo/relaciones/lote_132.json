@@ -1,0 +1,96 @@
+{
+ "fecha": "2026-11-30",
+ "f_ids": [
+  "F-1103",
+  "F-1104",
+  "F-1105",
+  "F-1106",
+  "F-1107",
+  "F-1108",
+  "F-1109",
+  "F-1110"
+ ],
+ "entidades": [
+  {
+   "id": "participacion_declarada_lealtad",
+   "nombre": "Participación y preferencia autorreportada en programas de fidelización",
+   "tipo": "metrica"
+  }
+ ],
+ "triples": [
+  {
+   "s": "participacion_declarada_lealtad",
+   "p": "mide",
+   "o": "programas_puntos_retail_latam",
+   "f": "F-1103",
+   "apoyo": "Nielsen vía CERET (2016): 69% de encuestados chilenos declara mayor propensión de recompra y preferencia por descuentos directos (percepción, no conducta).",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "participacion_declarada_lealtad",
+   "p": "asocia_con",
+   "o": "programa_lealtad_retail",
+   "f": "F-1104",
+   "apoyo": "Euromonitor (2024): más de 50% en Medio Oriente y África prefiere descuentos y productos gratis; participación grocery 70% en Sudáfrica vs ~47% global.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "participacion_declarada_lealtad",
+   "p": "aplica_a",
+   "o": "programa_lealtad_retail",
+   "f": "F-1105",
+   "apoyo": "Nielsen / Business Report (2017): 84% de encuestados sudafricanos declara pertenecer a un programa (66% global), sin medición causal.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "gamificacion_colaborativa_grupal",
+   "p": "es_tipo_de",
+   "o": "gamificacion",
+   "f": "F-1106",
+   "apoyo": "ChinaTalk (2021): documenta cualitativamente las tareas diarias gamificadas de Pinduoduo como mecanismo de retención y adquisición de bajo costo.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "canje_recompensas_lealtad",
+   "p": "asocia_con",
+   "o": "programa_lealtad_retail",
+   "f": "F-1107",
+   "apoyo": "Chain Drug Review (2013): reporta ~55% de canje de ExtraBucks en CVS frente a pocos canjes iniciales en Walgreens, sin aislar efecto incremental.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "c_gamificacion_retail_universal",
+   "p": "tiene_limite",
+   "o": "incentivo_estructural_emisor",
+   "f": "F-1108",
+   "apoyo": "Open Loyalty (2025): proveedor comercial afirma +44% de uso diario de app en KFC por rachas y retos sin publicar diseño ni fuente verificable.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "participacion_declarada_lealtad",
+   "p": "asocia_con",
+   "o": "cuota_billetera_supermercado",
+   "f": "F-1109",
+   "apoyo": "CVA Solutions vía ESM (2018): ~24% participa en programas de supermercado en Brasil (Pão de Açúcar 67,6%), sin aislar efecto sobre ventas.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "programas_puntos_retail_latam",
+   "p": "asocia_con",
+   "o": "diseno_programa_lealtad",
+   "f": "F-1110",
+   "apoyo": "Chocale.cl (2019): Tottus abrió acumulación de CMR Puntos a todo medio de pago a menor tasa (1 punto por $600 CLP), sin evaluación publicada.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  }
+ ],
+ "discrepancias": [],
+ "notas": "Barrido semántico de lealtad y gamificación en retail (5/5): contexto regional y proveedores F-1103..F-1110. Cobertura 100% alcanzada."
+}

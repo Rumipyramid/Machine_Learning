@@ -1,0 +1,116 @@
+{
+ "fecha": "2026-11-30",
+ "f_ids": [
+  "F-1087",
+  "F-1088",
+  "F-1089",
+  "F-1090",
+  "F-1091",
+  "F-1092",
+  "F-1093",
+  "F-1094"
+ ],
+ "entidades": [
+  {
+   "id": "devaluacion_puntos_recompensas",
+   "nombre": "Devaluación de puntos o endurecimiento de umbrales de canje",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "rechazo_clientes_programa_lealtad",
+   "nombre": "Rechazo y quejas públicas de clientes ante cambios del programa (backlash)",
+   "tipo": "resultado"
+  },
+  {
+   "id": "starbucks_rewards",
+   "nombre": "Programa Starbucks Rewards (rediseños 2016 y 2026)",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "precios_exclusivos_miembros_uk",
+   "nombre": "Precios diferenciados para miembros en supermercados del Reino Unido (Clubcard/Nectar)",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "c_precios_miembros_enganosos_uk",
+   "nombre": "Los supermercados inflan precios regulares para simular descuentos de fidelización",
+   "tipo": "afirmacion"
+  }
+ ],
+ "triples": [
+  {
+   "s": "devaluacion_puntos_recompensas",
+   "p": "aumenta",
+   "o": "rechazo_clientes_programa_lealtad",
+   "f": "F-1087",
+   "apoyo": "The Takeout (2026): reacción negativa de clientes al rediseño de Starbucks Rewards (Green/Gold/Reserve), percibido como pérdida de valor para ocasionales.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "starbucks_rewards",
+   "p": "asocia_con",
+   "o": "rechazo_clientes_programa_lealtad",
+   "f": "F-1088",
+   "apoyo": "Slickdeals (2026): usuarios veteranos reportan que los topes de US$6/10/16 por premio eliminan el incentivo para precargar saldo en la app.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "devaluacion_puntos_recompensas",
+   "p": "parte_de",
+   "o": "starbucks_rewards",
+   "f": "F-1089",
+   "apoyo": "One Mile at a Time (2026): estima que el nivel base de Starbucks pierde al menos 25% de potencial de acumulación y solo el nivel alto gana.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "starbucks_rewards",
+   "p": "aumenta",
+   "o": "rechazo_clientes_programa_lealtad",
+   "f": "F-1090",
+   "apoyo": "Fast Casual / Motley Fool (2016): pasar de estrellas por visita a estrellas por dólar perjudicó a compradores de ticket bajo y causó rechazo.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "devaluacion_puntos_recompensas",
+   "p": "asocia_con",
+   "o": "rechazo_clientes_programa_lealtad",
+   "f": "F-1091",
+   "apoyo": "Canadian Press (2016): subir un premio de $75 de 34.000 a 40.000 puntos sin aviso claro en Shoppers Drug Mart detonó protestas de usuarios.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "rechazo_clientes_programa_lealtad",
+   "p": "reduce",
+   "o": "retencion_clientes_retail",
+   "f": "F-1092",
+   "apoyo": "Canadian Grocer (2016): tras el rechazo de consumidores a cambios en Air Miles, cadenas como Metro evaluaron abandonar la coalición.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "precios_exclusivos_miembros_uk",
+   "p": "asocia_con",
+   "o": "cuota_billetera_supermercado",
+   "f": "F-1093",
+   "apoyo": "Decision Marketing sobre CMA (2024): ~80% de ventas de Tesco pasa por Clubcard (~21 M de hogares); la CMA no halló engaño generalizado.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "precios_exclusivos_miembros_uk",
+   "p": "respalda",
+   "o": "c_precios_miembros_enganosos_uk",
+   "f": "F-1094",
+   "apoyo": "City A.M. sobre Which? (2024): en 141 productos seguidos por 6 meses, ~29% estuvo en su precio regular menos de la mitad del tiempo.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  }
+ ],
+ "discrepancias": [],
+ "notas": "Barrido semántico de lealtad y gamificación en retail (3/5): pista social y regulatoria F-1087..F-1094."
+}

@@ -1035,6 +1035,1248 @@
    "triples": 10,
    "sin_aporte": [],
    "notas": "El Niño · tensiones entre fuentes que en la integración previa se registraron por error como discrepancias ledger↔fuente (el ledger reporta fielmente cada fuente y ya las advierte)."
+  },
+  {
+   "fecha": "2026-10-10",
+   "f_ids": [
+    "F-802",
+    "F-803",
+    "F-804",
+    "F-805",
+    "F-806",
+    "F-807",
+    "F-808",
+    "F-809",
+    "F-810"
+   ],
+   "triples": 14,
+   "sin_aporte": [],
+   "notas": "Conciencia cuántica (/trinidad, 2026-10-10), pista empírica: fuentes verificadas contra resumen o ficha oficial vía búsqueda (WebFetch, PubMed y Crossref bloqueados; sin texto completo)."
+  },
+  {
+   "fecha": "2026-10-10",
+   "f_ids": [
+    "F-811",
+    "F-812",
+    "F-813",
+    "F-814",
+    "F-815",
+    "F-816",
+    "F-817",
+    "F-818",
+    "F-819"
+   ],
+   "triples": 12,
+   "sin_aporte": [],
+   "notas": "Conciencia cuántica (/trinidad, 2026-10-10), pista empírica: fuentes verificadas contra resumen o ficha oficial vía búsqueda (WebFetch, PubMed y Crossref bloqueados; sin texto completo)."
+  },
+  {
+   "fecha": "2026-10-10",
+   "f_ids": [
+    "F-820",
+    "F-821",
+    "F-822",
+    "F-823",
+    "F-824",
+    "F-825",
+    "F-826",
+    "F-827",
+    "F-828"
+   ],
+   "triples": 9,
+   "sin_aporte": [],
+   "notas": "Conciencia cuántica (/trinidad, 2026-10-10), pista empírica: fuentes verificadas contra resumen o ficha oficial vía búsqueda (WebFetch, PubMed y Crossref bloqueados; sin texto completo)."
+  },
+  {
+   "fecha": "2026-10-10",
+   "f_ids": [
+    "F-829",
+    "F-830",
+    "F-831",
+    "F-832",
+    "F-833",
+    "F-834",
+    "F-835",
+    "F-836",
+    "F-837"
+   ],
+   "triples": 13,
+   "sin_aporte": [],
+   "notas": "Conciencia cuántica (/trinidad, 2026-10-10), pista empírica: fuentes verificadas contra resumen o ficha oficial vía búsqueda (WebFetch, PubMed y Crossref bloqueados; sin texto completo)."
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-1",
+    "F-5",
+    "F-12",
+    "F-13",
+    "F-14",
+    "F-15",
+    "F-25",
+    "F-30"
+   ],
+   "triples": 25,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-31",
+    "F-34",
+    "F-35",
+    "F-38",
+    "F-39",
+    "F-45",
+    "F-46",
+    "F-47"
+   ],
+   "triples": 31,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo.  Notas: F-31: El catálogo tiene crecimiento_prima_root (prima devengada −1%); esta ficha reporta primas brutas emitidas US$387M vs. 332M en 2024. Métrica y período distintos: no se fusionan. | F-35: Tensión declarada con F-38 (68,21% vs. ~20%). | F-38: Tensión declarada con F-35 (ver c_automedicacion_68 contradice c_automedicacion_20)."
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-48",
+    "F-49",
+    "F-50",
+    "F-51",
+    "F-52",
+    "F-62",
+    "F-68",
+    "F-70"
+   ],
+   "triples": 26,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-71",
+    "F-72",
+    "F-73",
+    "F-74",
+    "F-75",
+    "F-76",
+    "F-77",
+    "F-78"
+   ],
+   "triples": 23,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-79",
+    "F-81",
+    "F-82",
+    "F-84",
+    "F-85",
+    "F-86",
+    "F-87",
+    "F-88"
+   ],
+   "triples": 24,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-95",
+    "F-96",
+    "F-98",
+    "F-99",
+    "F-101",
+    "F-108",
+    "F-113",
+    "F-114"
+   ],
+   "triples": 26,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-116",
+    "F-117",
+    "F-126",
+    "F-127",
+    "F-128",
+    "F-129",
+    "F-130",
+    "F-132"
+   ],
+   "triples": 22,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-133",
+    "F-134",
+    "F-135",
+    "F-136",
+    "F-137",
+    "F-139",
+    "F-140",
+    "F-146"
+   ],
+   "triples": 22,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-149",
+    "F-152",
+    "F-155",
+    "F-157",
+    "F-160",
+    "F-162",
+    "F-165",
+    "F-166"
+   ],
+   "triples": 22,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-167",
+    "F-168",
+    "F-171",
+    "F-172",
+    "F-173",
+    "F-174",
+    "F-177",
+    "F-179"
+   ],
+   "triples": 21,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-182",
+    "F-185",
+    "F-186",
+    "F-187",
+    "F-188",
+    "F-189",
+    "F-190",
+    "F-192"
+   ],
+   "triples": 21,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-196",
+    "F-201",
+    "F-202",
+    "F-204",
+    "F-205",
+    "F-206",
+    "F-207",
+    "F-208"
+   ],
+   "triples": 24,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-209",
+    "F-210",
+    "F-211",
+    "F-212",
+    "F-213",
+    "F-214",
+    "F-215",
+    "F-216"
+   ],
+   "triples": 24,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-217",
+    "F-227",
+    "F-233",
+    "F-234",
+    "F-235",
+    "F-249",
+    "F-255",
+    "F-260"
+   ],
+   "triples": 27,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-261",
+    "F-268",
+    "F-269",
+    "F-270",
+    "F-271",
+    "F-273",
+    "F-274",
+    "F-275"
+   ],
+   "triples": 26,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-276",
+    "F-277",
+    "F-278",
+    "F-279",
+    "F-281",
+    "F-284",
+    "F-286",
+    "F-287"
+   ],
+   "triples": 24,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-288",
+    "F-289",
+    "F-290",
+    "F-291",
+    "F-292",
+    "F-293",
+    "F-294",
+    "F-296"
+   ],
+   "triples": 20,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-297",
+    "F-298",
+    "F-299",
+    "F-300",
+    "F-301",
+    "F-302",
+    "F-313",
+    "F-314"
+   ],
+   "triples": 23,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-315",
+    "F-319",
+    "F-322",
+    "F-325",
+    "F-326",
+    "F-327",
+    "F-328",
+    "F-329"
+   ],
+   "triples": 21,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo.  Notas: F-329: Autoría y año no verificables: ScienceDirect bloqueó el acceso."
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-332",
+    "F-342",
+    "F-343",
+    "F-344",
+    "F-346",
+    "F-347",
+    "F-348",
+    "F-350"
+   ],
+   "triples": 24,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-351",
+    "F-354",
+    "F-355",
+    "F-356",
+    "F-358",
+    "F-360",
+    "F-361",
+    "F-362"
+   ],
+   "triples": 27,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-363",
+    "F-364",
+    "F-365",
+    "F-366",
+    "F-367",
+    "F-368",
+    "F-369",
+    "F-370"
+   ],
+   "triples": 26,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-371",
+    "F-372",
+    "F-373",
+    "F-377",
+    "F-378",
+    "F-379",
+    "F-380",
+    "F-385"
+   ],
+   "triples": 29,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo.  Notas: F-379: La ficha advierte que la comparación interanual no cuadra con el año de corte; la nota no tiene fecha (s.f.)."
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-388",
+    "F-389",
+    "F-390",
+    "F-391",
+    "F-392",
+    "F-393",
+    "F-394",
+    "F-395"
+   ],
+   "triples": 24,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo.  Notas: F-388: La ficha mantiene la cifra 4,3/1,2 min en el resumen pese a la corrección que la invalida como dato duro; solo el fenómeno cualitativo queda en pie. | F-391: F-419 (desmentido oficial) convierte este caso en contestado; la ficha F-391 no lo menciona."
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-396",
+    "F-397",
+    "F-398",
+    "F-399",
+    "F-400",
+    "F-402",
+    "F-404",
+    "F-405"
+   ],
+   "triples": 26,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-406",
+    "F-408",
+    "F-409",
+    "F-410",
+    "F-411",
+    "F-412",
+    "F-413",
+    "F-414"
+   ],
+   "triples": 25,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-415",
+    "F-416",
+    "F-417",
+    "F-418",
+    "F-419",
+    "F-421",
+    "F-422",
+    "F-423"
+   ],
+   "triples": 25,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-424",
+    "F-425",
+    "F-426",
+    "F-427",
+    "F-435",
+    "F-438",
+    "F-439",
+    "F-440"
+   ],
+   "triples": 28,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-443",
+    "F-444",
+    "F-445",
+    "F-446",
+    "F-450",
+    "F-451",
+    "F-453",
+    "F-455"
+   ],
+   "triples": 22,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo.  Notas: F-450: 'contradice' se usa entre dos resultados (combined ratios) y no entre afirmaciones; si el validador lo exige estricto, reemplazar por la relación refuta ya incluida. | F-453: Fuente no leída directamente (403); sostenida en snippets. | F-455: La limitación 'fuente_unica_microsoft' (dato de una sola organización) se reutiliza por analogía; su nombre alude a Microsoft. Si se prefiere, crear una limitación genérica de autorreporte."
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-456",
+    "F-457",
+    "F-458",
+    "F-459",
+    "F-460",
+    "F-462",
+    "F-463",
+    "F-464"
+   ],
+   "triples": 22,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo.  Notas: F-457: El tercer triple usa 'proyeccion_no_medicion' de forma imprecisa (la limitación real es de recencia); se puede eliminar si se prefiere. | F-460: La ficha mantiene la frase original ('las metas se anuncian y no se reportan') junto a la corrección del 2026-10-03 que la refuta; el último triple refleja la versión original y debería leerse junto al de F-529."
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-467",
+    "F-468",
+    "F-479",
+    "F-510",
+    "F-511",
+    "F-512",
+    "F-513",
+    "F-520"
+   ],
+   "triples": 23,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo.  Notas: F-479: ID reservado sin fuente propia; los triples documentan solo el redireccionamiento a F-198. | F-512: Fuente D (blogs de proveedores de auditoría); las resoluciones no se abrieron."
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-522",
+    "F-526",
+    "F-527",
+    "F-528",
+    "F-529",
+    "F-532",
+    "F-535",
+    "F-536"
+   ],
+   "triples": 23,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo.  Notas: F-529: Matiza F-460: la meta que F-460 fechaba en 2025 aparece como 2026 en los reportes."
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-541",
+    "F-543",
+    "F-547",
+    "F-549",
+    "F-550",
+    "F-554",
+    "F-556",
+    "F-557"
+   ],
+   "triples": 26,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo.  Notas: F-541: 'fracaso_producto_nuevo' se usa como el resultado más cercano a 'fracaso de startup'; no hay entidad específica de fracaso de startups en el catálogo. | F-550: Publicación en Nature reportada por cobertura secundaria; no verificada."
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-558",
+    "F-559",
+    "F-561",
+    "F-562",
+    "F-565",
+    "F-570",
+    "F-576",
+    "F-578"
+   ],
+   "triples": 22,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo.  Notas: F-561: El tercer triple es una lectura teórica (el riesgo de elegir a posteriori); la ficha solo habla de 'amenaza de la flexibilidad analítica'. | F-565: Nota institucional; el venue del análisis no está verificado."
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-587",
+    "F-588",
+    "F-589",
+    "F-590",
+    "F-592",
+    "F-593",
+    "F-594",
+    "F-595"
+   ],
+   "triples": 25,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-599",
+    "F-600",
+    "F-601",
+    "F-602",
+    "F-603",
+    "F-604",
+    "F-605",
+    "F-606"
+   ],
+   "triples": 19,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-607",
+    "F-608",
+    "F-609",
+    "F-610",
+    "F-611",
+    "F-612",
+    "F-613",
+    "F-614"
+   ],
+   "triples": 20,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-615",
+    "F-616",
+    "F-617",
+    "F-618",
+    "F-619",
+    "F-620",
+    "F-621",
+    "F-622"
+   ],
+   "triples": 21,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-623",
+    "F-624",
+    "F-625",
+    "F-626",
+    "F-627",
+    "F-628",
+    "F-630",
+    "F-632"
+   ],
+   "triples": 27,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-633",
+    "F-634",
+    "F-635",
+    "F-638",
+    "F-639",
+    "F-640",
+    "F-643",
+    "F-644"
+   ],
+   "triples": 28,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-645",
+    "F-838",
+    "F-839",
+    "F-840",
+    "F-841",
+    "F-842",
+    "F-843",
+    "F-844"
+   ],
+   "triples": 22,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-845",
+    "F-846",
+    "F-847",
+    "F-848",
+    "F-849",
+    "F-850",
+    "F-851",
+    "F-852"
+   ],
+   "triples": 25,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-853",
+    "F-854",
+    "F-855",
+    "F-856",
+    "F-857",
+    "F-858",
+    "F-859",
+    "F-860"
+   ],
+   "triples": 22,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-861",
+    "F-862",
+    "F-863",
+    "F-864",
+    "F-865",
+    "F-866",
+    "F-867",
+    "F-868"
+   ],
+   "triples": 24,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-869",
+    "F-870",
+    "F-871",
+    "F-872",
+    "F-873",
+    "F-874",
+    "F-875"
+   ],
+   "triples": 22,
+   "sin_aporte": [],
+   "notas": "Pase de amplitud para densificar el grafo (2026-10-11): relaciones extraídas de la ficha del registro (lectura \"ficha\"), reutilizando entidades existentes cuando el concepto era el mismo. "
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-876",
+    "F-877",
+    "F-878",
+    "F-879"
+   ],
+   "triples": 14,
+   "sin_aporte": [],
+   "notas": "Integración a pedido del usuario: informe de McKinsey y Skift sobre el viajero (sep-2026) y su cobertura. Leído vía resumen, tabla de contenidos y prensa (el PDF y las páginas no se pudieron abrir desde el entorno): lectura 'abstract'. Las cifras de delegación en la IA varían entre medios."
+  },
+  {
+   "fecha": "2026-10-11",
+   "f_ids": [
+    "F-880"
+   ],
+   "triples": 8,
+   "sin_aporte": [],
+   "notas": "Aporte del usuario: gráfico 'Representative orbital booking journey' (McKinsey y Skift, sep-2026), leído completo desde la imagen. Fuente cualitativa de un solo sector."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f_ids": [
+    "F-520",
+    "F-881",
+    "F-882",
+    "F-883",
+    "F-884",
+    "F-885",
+    "F-886",
+    "F-887",
+    "F-888",
+    "F-889",
+    "F-890",
+    "F-891",
+    "F-892",
+    "F-893",
+    "F-894",
+    "F-895",
+    "F-896",
+    "F-897",
+    "F-898",
+    "F-899",
+    "F-900",
+    "F-901",
+    "F-902",
+    "F-903",
+    "F-904",
+    "F-905",
+    "F-906",
+    "F-907",
+    "F-908",
+    "F-909"
+   ],
+   "triples": 36,
+   "sin_aporte": [],
+   "notas": "Iteración 6 del nodo de diseño (/trinidad 2026-10-12): diseño de producto digital y de servicios. Leído vía resúmenes (lectura 'abstract'). Incluye la lectura a fondo del resumen oficial de F-520."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f_ids": [
+    "F-910",
+    "F-911",
+    "F-912",
+    "F-913",
+    "F-914",
+    "F-915",
+    "F-916",
+    "F-917",
+    "F-918",
+    "F-919",
+    "F-920",
+    "F-921",
+    "F-922",
+    "F-923",
+    "F-924",
+    "F-925",
+    "F-926",
+    "F-927",
+    "F-928",
+    "F-929",
+    "F-930",
+    "F-931",
+    "F-932",
+    "F-933",
+    "F-934",
+    "F-935",
+    "F-519",
+    "F-21"
+   ],
+   "triples": 28,
+   "sin_aporte": [],
+   "notas": "Iteración 7 del nodo de diseño (/trinidad 2026-10-12): ¿qué tendencia de diseño tiene efecto medido en conversión o retención? Leído vía resúmenes (lectura 'abstract'). F-21 se usa como fuente de un límite sobre los defaults. Incluye la lectura a fondo del resumen de F-519; su desacuerdo con la ficha está en estado.json."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f_ids": [
+    "F-936",
+    "F-937",
+    "F-938",
+    "F-939",
+    "F-940",
+    "F-941",
+    "F-942",
+    "F-943",
+    "F-944",
+    "F-945",
+    "F-946"
+   ],
+   "triples": 14,
+   "sin_aporte": [],
+   "notas": "Serie OECD Artificial Intelligence Papers (pedido del usuario, 2026-10-12). Leído vía resúmenes y blog oficial (lectura 'abstract'); la página de la serie no abre desde el entorno."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f_ids": [
+    "F-947",
+    "F-948",
+    "F-949",
+    "F-950",
+    "F-951",
+    "F-952",
+    "F-953",
+    "F-954",
+    "F-955",
+    "F-956",
+    "F-957",
+    "F-958",
+    "F-959",
+    "F-960",
+    "F-961",
+    "F-962",
+    "F-963",
+    "F-964",
+    "F-965",
+    "F-966",
+    "F-967",
+    "F-968",
+    "F-969",
+    "F-970",
+    "F-971",
+    "F-972",
+    "F-973",
+    "F-974",
+    "F-975",
+    "F-976",
+    "F-977"
+   ],
+   "triples": 34,
+   "sin_aporte": [],
+   "notas": "Iteración 9 del nodo de diseño (/trinidad 2026-10-12): diseño de servicios, políticas públicas y salud. Leído vía resúmenes (lectura 'abstract')."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f_ids": [
+    "F-947"
+   ],
+   "triples": 1,
+   "sin_aporte": [],
+   "notas": "Completa el lote 117: relación del recordatorio genérico (F-947)."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f_ids": [
+    "F-242",
+    "F-243",
+    "F-249",
+    "F-259",
+    "F-260",
+    "F-261",
+    "F-265",
+    "F-268",
+    "F-269",
+    "F-270",
+    "F-271",
+    "F-284",
+    "F-303",
+    "F-304",
+    "F-305",
+    "F-306",
+    "F-307",
+    "F-308",
+    "F-309",
+    "F-313",
+    "F-314",
+    "F-356",
+    "F-380",
+    "F-381",
+    "F-384",
+    "F-386",
+    "F-388",
+    "F-391",
+    "F-396",
+    "F-398",
+    "F-399",
+    "F-400",
+    "F-401",
+    "F-420",
+    "F-428",
+    "F-429",
+    "F-430",
+    "F-432",
+    "F-433",
+    "F-434",
+    "F-442",
+    "F-449",
+    "F-457",
+    "F-467",
+    "F-469",
+    "F-481",
+    "F-492",
+    "F-529"
+   ],
+   "triples": 90,
+   "sin_aporte": [],
+   "notas": "Pase de lectura profunda 2026-10-12: relaciones nuevas sacadas del resumen oficial de cada fuente (vía búsqueda; no se abrieron páginas)."
+  },
+  {
+   "fecha": "2026-10-25",
+   "f_ids": [
+    "F-978",
+    "F-979",
+    "F-980",
+    "F-981",
+    "F-982",
+    "F-983",
+    "F-984",
+    "F-985"
+   ],
+   "triples": 12,
+   "sin_aporte": [],
+   "notas": "/seeker 2026-10-25: contraste adversarial de la regla pico-final y del paradigma de Asch (resúmenes oficiales o fuentes secundarias vía búsqueda)."
+  },
+  {
+   "fecha": "2026-10-25",
+   "f_ids": [
+    "F-986",
+    "F-987",
+    "F-988",
+    "F-989",
+    "F-990",
+    "F-991",
+    "F-992",
+    "F-993",
+    "F-994",
+    "F-995",
+    "F-996"
+   ],
+   "triples": 29,
+   "sin_aporte": [],
+   "notas": "/trinidad 2026-10-25, dominio diseño estratégico y organizacional: pase de amplitud a nivel ficha."
+  },
+  {
+   "fecha": "2026-10-25",
+   "f_ids": [
+    "F-997",
+    "F-998",
+    "F-999",
+    "F-1000",
+    "F-1001",
+    "F-1002",
+    "F-1003",
+    "F-1004",
+    "F-1005",
+    "F-1006",
+    "F-1007",
+    "F-1008",
+    "F-1009",
+    "F-1010"
+   ],
+   "triples": 28,
+   "sin_aporte": [],
+   "notas": "/trinidad 2026-10-25, dominio producto físico e industrial: pase de amplitud a nivel ficha."
+  },
+  {
+   "fecha": "2026-10-25",
+   "f_ids": [
+    "F-1011",
+    "F-1012",
+    "F-1013",
+    "F-1014",
+    "F-1015",
+    "F-1016",
+    "F-1017",
+    "F-1018",
+    "F-1019",
+    "F-1020",
+    "F-1021",
+    "F-1022",
+    "F-1023",
+    "F-1024",
+    "F-1025"
+   ],
+   "triples": 28,
+   "sin_aporte": [],
+   "notas": "/trinidad 2026-10-25, dominio espacios, arquitectura y ciudad: pase de amplitud a nivel ficha."
+  },
+  {
+   "fecha": "2026-10-25",
+   "f_ids": [
+    "F-1026",
+    "F-1027",
+    "F-1028",
+    "F-1029",
+    "F-1030",
+    "F-1031",
+    "F-1032",
+    "F-1033",
+    "F-1034",
+    "F-1035",
+    "F-1036",
+    "F-1037",
+    "F-1038",
+    "F-1039",
+    "F-1040"
+   ],
+   "triples": 32,
+   "sin_aporte": [],
+   "notas": "/trinidad 2026-10-25, dominio sostenibilidad, circularidad y sistemas: pase de amplitud a nivel ficha."
+  },
+  {
+   "fecha": "2026-10-25",
+   "f_ids": [
+    "F-1041",
+    "F-1042",
+    "F-1043",
+    "F-1044",
+    "F-1045",
+    "F-1046",
+    "F-1047",
+    "F-1048",
+    "F-1049",
+    "F-1050",
+    "F-1051",
+    "F-1052",
+    "F-1053"
+   ],
+   "triples": 33,
+   "sin_aporte": [],
+   "notas": "/trinidad 2026-10-25, dominio social, participativo y especulativo: pase de amplitud a nivel ficha."
+  },
+  {
+   "fecha": "2026-10-25",
+   "f_ids": [
+    "F-1054",
+    "F-1055",
+    "F-1056",
+    "F-1057",
+    "F-1058",
+    "F-1059",
+    "F-1060",
+    "F-1061"
+   ],
+   "triples": 8,
+   "sin_aporte": [],
+   "notas": "Resolución de contradicciones abiertas, 2026-10-25: evidencia nueva vía búsqueda (resúmenes; F-1056 solo por prensa)."
+  },
+  {
+   "fecha": "2026-10-25",
+   "f_ids": [
+    "F-1062",
+    "F-1063",
+    "F-1064",
+    "F-1065"
+   ],
+   "triples": 4,
+   "sin_aporte": [],
+   "notas": "Verificación de cifras base del nodo de seguros, 2026-10-25."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f_ids": [
+    "F-1066",
+    "F-1067",
+    "F-1068",
+    "F-1069",
+    "F-1070",
+    "F-1071",
+    "F-1072",
+    "F-1073",
+    "F-1074"
+   ],
+   "triples": 19,
+   "sin_aporte": [],
+   "notas": "Barrido semántico de lealtad y gamificación en retail (1/5): estudios empíricos F-1066..F-1074 leídos por resumen oficial."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f_ids": [
+    "F-1075",
+    "F-1076",
+    "F-1077",
+    "F-1078",
+    "F-1079",
+    "F-1080",
+    "F-1081",
+    "F-1082",
+    "F-1083",
+    "F-1084",
+    "F-1085",
+    "F-1086"
+   ],
+   "triples": 15,
+   "sin_aporte": [],
+   "notas": "Barrido semántico de lealtad y gamificación en retail (2/5): estudios empíricos F-1075..F-1086."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f_ids": [
+    "F-1087",
+    "F-1088",
+    "F-1089",
+    "F-1090",
+    "F-1091",
+    "F-1092",
+    "F-1093",
+    "F-1094"
+   ],
+   "triples": 8,
+   "sin_aporte": [],
+   "notas": "Barrido semántico de lealtad y gamificación en retail (3/5): pista social y regulatoria F-1087..F-1094."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f_ids": [
+    "F-1095",
+    "F-1096",
+    "F-1097",
+    "F-1098",
+    "F-1099",
+    "F-1100",
+    "F-1101",
+    "F-1102"
+   ],
+   "triples": 8,
+   "sin_aporte": [],
+   "notas": "Barrido semántico de lealtad y gamificación en retail (4/5): pista de negocio y casos LatAm F-1095..F-1102."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f_ids": [
+    "F-1103",
+    "F-1104",
+    "F-1105",
+    "F-1106",
+    "F-1107",
+    "F-1108",
+    "F-1109",
+    "F-1110"
+   ],
+   "triples": 8,
+   "sin_aporte": [],
+   "notas": "Barrido semántico de lealtad y gamificación en retail (5/5): contexto regional y proveedores F-1103..F-1110. Cobertura 100% alcanzada."
   }
  ],
  "discrepancias": [
@@ -2038,6 +3280,427 @@
    "detalle": "Año 's.f.': publicado el 25-oct-2023.",
    "estado": "cerrada",
    "resolucion": "Cerrada: datos bibliográficos corregidos en el ledger el 2026-10-04 (regla permanente)."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f": "F-519",
+   "estado": "cerrada",
+   "detalle": "Lectura a fondo del resumen (2026-10-12): la ruta por intrusividad percibida NO fue significativa (la ficha dice que es 'menor'); el efecto global es pequeño (d≈0,16, vía resumen de la ARF); incluye intenciones conductuales además de actitudes; no mide conversión observada. Corregir el hallazgo de la ficha requiere autorización del usuario.",
+   "cierre": "2026-10-12: hallazgo de la ficha reescrito con autorización del usuario."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f": "F-401",
+   "estado": "cerrada",
+   "detalle": "Pase de lectura profunda (2026-10-12): La ficha concluye que la brecha percepción-realidad es de ~1 punto y da N=452 para los dos estudios; el resumen habla de una sobreestimación de 4 puntos y de N=246 (estudio 1) y N=452 (estudio 2). Corregir la ficha requiere autorización del usuario.",
+   "cierre": "2026-10-12: ficha corregida con autorización del usuario."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f": "F-449",
+   "estado": "cerrada",
+   "detalle": "Pase de lectura profunda (2026-10-12): La ficha da a Root un combined ratio de 91,4% e ingreso neto trimestral de US$35,9M; lo publicado da 98,2% para 2025 (102,1% en el 3T25, con pérdida de ~US$5M) e ingreso neto anual de US$40,3M (US$30,9M fue 2024). Corregir la ficha requiere autorización del usuario.",
+   "cierre": "2026-10-12: ficha corregida con autorización del usuario."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f": "F-270",
+   "estado": "cerrada",
+   "detalle": "Pase de lectura profunda (2026-10-12): La ficha da N=294; el informe 2026 de zeroheight encuestó a 147 profesionales, y el 84% citado es del informe 2025. Corregir la ficha requiere autorización del usuario.",
+   "cierre": "2026-10-12: ficha corregida con autorización del usuario."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f": "F-434",
+   "estado": "cerrada",
+   "detalle": "Pase de lectura profunda (2026-10-12): La ficha describe el patrón como 'mediado, no directo'; el resumen habla de moderación por contexto y método, no de mediación. Corregir la ficha requiere autorización del usuario.",
+   "cierre": "2026-10-12: ficha corregida con autorización del usuario."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f": "F-314",
+   "estado": "cerrada",
+   "detalle": "Pase de lectura profunda (2026-10-12): La ficha atribuye a este informe una encuesta (N≈2.000; 46% ve más oportunidades con IA frente a 30%); el resumen describe un análisis de datos del BLS y O*NET de nueve ocupaciones, sin esa encuesta. Corregir la ficha requiere autorización del usuario.",
+   "cierre": "2026-10-12: ficha corregida con autorización del usuario."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f": "F-386",
+   "estado": "cerrada",
+   "detalle": "Pase de lectura profunda (2026-10-12): La ficha presenta como hallazgo un reencuadre de la usabilidad; la fuente es una convocatoria de taller, sin resultados publicados. Corregir la ficha requiere autorización del usuario.",
+   "cierre": "2026-10-12: ficha corregida con autorización del usuario."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f": "F-399",
+   "estado": "cerrada",
+   "detalle": "Pase de lectura profunda (2026-10-12): La ficha describe 4 condiciones en una fase de arena; el resumen describe 600 pares juzgados por 20 participantes, comparaciones con un evaluador preentrenado y un estudio en línea con 12 usuarios. Corregir la ficha requiere autorización del usuario.",
+   "cierre": "2026-10-12: ficha corregida con autorización del usuario."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f": "F-391",
+   "estado": "cerrada",
+   "detalle": "Pase de lectura profunda (2026-10-12): La ficha dice que la reestructuración se apoya explícitamente en IA; la empresa habla de integrar diseño y contenido, y el vínculo con la IA lo hacen exempleados y la prensa. Corregir la ficha requiere autorización del usuario.",
+   "cierre": "2026-10-12: ficha corregida con autorización del usuario."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f": "F-396",
+   "estado": "cerrada",
+   "detalle": "Pase de lectura profunda (2026-10-12): La ficha da una caída del apoyo directivo de 42% a 32% como dato de zeroheight 2026; esa cifra solo aparece en un blog de terceros, y el material de zeroheight habla de 40% de insatisfacción. Corregir la ficha requiere autorización del usuario.",
+   "cierre": "2026-10-12: ficha corregida con autorización del usuario."
+  },
+  {
+   "fecha": "2026-10-12",
+   "f": "F-306",
+   "estado": "cerrada",
+   "detalle": "Pase de lectura profunda (2026-10-12): La URL de la ficha apunta al informe del 1T del año fiscal 2026 de Adobe, pero las cifras citadas son del 2T (otro documento). Corregir la ficha requiere autorización del usuario.",
+   "cierre": "2026-10-12: ficha corregida con autorización del usuario."
+  },
+  {
+   "f": "F-528",
+   "triple": "T-1610",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1610: El artículo original de Lyssna (17-12-2025) sí es visible y nombra su estudio: una encuesta a 100 diseñadores. El contenido ya no está solo sin verificar.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación del grafo reescrita."
+  },
+  {
+   "f": "F-404",
+   "triple": "T-1448",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1448: El artículo de DZone tiene autor: Dinesh Elumalai (11-12-2025). El extracto visible no muestra los 250 desarrolladores ni las 5 organizaciones.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: dato bibliográfico (autoría o fuente primaria) corregido en la ficha sin preguntar, por la regla permanente de datos bibliográficos verificados."
+  },
+  {
+   "f": "F-404",
+   "triple": "T-1450",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1450: El blog de DZone no es anónimo: lo firma Dinesh Elumalai (11-12-2025). Sigue sin verse el estudio que cita.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: dato bibliográfico (autoría o fuente primaria) corregido en la ficha sin preguntar, por la regla permanente de datos bibliográficos verificados."
+  },
+  {
+   "f": "F-510",
+   "triple": "T-1583",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1583: La cobertura financiera atribuye la caída de la acción a una guía de primas más débil de lo esperado y a la presión del mercado, no a la pérdida neta. La caída vista fue de 22,3% a mediodía; no se vio el cierre de -24%.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación del grafo reescrita."
+  },
+  {
+   "f": "F-541",
+   "triple": "T-1624",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1624: Startup Genome dice que el 70% de las startups de su base (más de 3.200 en el informe sobre escalamiento prematuro) escaló prematuramente. No dice que sea el 70% de las que fracasan, y la muestra no es la de 650 startups.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación del grafo reescrita."
+  },
+  {
+   "f": "F-450",
+   "triple": "T-1545",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1545: La carta Q4 2025 de Lemonade reporta loss ratio bruto de 52% en el trimestre (−11 pp) y 64% en 12 meses (73% un año antes), no 74% con −16 pp. La guía de EBITDA ajustado positivo en Q4 2026 sí coincide. El combined ratio de 139% no se pudo verificar.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación del grafo reescrita."
+  },
+  {
+   "f": "F-302",
+   "triple": "T-1269",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1269: ITJobsWatch muestra 459 contratos frente a 234 un año antes (casi el doble) y 467 dos años antes: la serie no muestra estancamiento en la demanda de contratos.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación del grafo reescrita."
+  },
+  {
+   "f": "F-419",
+   "triple": "T-1493",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1493: La declaración oficial habla de integrar Diseño y Contenido 'aprovechando la tecnología'; no es una negación explícita de que la IA haya influido.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación del grafo reescrita."
+  },
+  {
+   "f": "F-451",
+   "triple": "T-1547",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1547: La prensa hallada reporta pérdidas de €141M en 2023 y un paquete de €151M en julio 2025 (€76M de capital y €75M de refinanciamiento), no €170M; no aparecen los €739M de ingresos ni el EBITDA de −€72M.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación del grafo reescrita."
+  },
+  {
+   "f": "F-526",
+   "triple": "T-1601",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1601: No aparece una guía de margen de 86% vs. 90%. El margen bruto no-GAAP reportado del Q2 2026 fue 85% (GAAP 83,7% vs. 88,8% un año antes); el 10-Q sí atribuye a la IA la mayor parte del alza de costos.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación del grafo reescrita."
+  },
+  {
+   "f": "F-526",
+   "triple": "T-1603",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1603: El margen del Q2 2026 ya es un resultado reportado (85% no-GAAP; GAAP bajó de 88,8% a 83,7% a/a), no solo una guía.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación del grafo reescrita."
+  },
+  {
+   "f": "F-1009",
+   "triple": "T-2215",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-2215: El comunicado de Ondo dice que LeakBot reduce el costo de siniestros por agua 'hasta 70%' (promedio 44% en tres países), no ≈70% del costo total; la severidad aparece como 50% en una página y 51% en el whitepaper. La frecuencia −39% sí coincide.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación del grafo reescrita."
+  },
+  {
+   "f": "F-458",
+   "triple": "T-1559",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1559: La fuente sí está identificada: el informe Latam Insurtech Journey de Digital Insurance LatAm con apoyo de Mapfre (576 insurtechs, +14%, US$90M en el 1S 2026). Además el 1S 2025 aparece con US$121M.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: dato bibliográfico (autoría o fuente primaria) corregido en la ficha sin preguntar, por la regla permanente de datos bibliográficos verificados."
+  },
+  {
+   "f": "F-623",
+   "triple": "T-1755",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1755: La Serie B de US$69M (ene-2026) la lideró Ribbit Capital; Sequoia participó, junto con Conviction y Pear VC. No la co-lideró. El ARR 'de ocho cifras' no aparece en lo encontrado.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial (F-505 queda marcada como cifra en disputa)."
+  },
+  {
+   "f": "F-587",
+   "triple": "T-1671",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1671: La versión 1 dice que la voz pareció ayudar al inicio y el beneficio se diluyó con uso alto; la versión 2 vigente (oct-2025) no encuentra efectos significativos de la modalidad (texto vs. voz).",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial (F-505 queda marcada como cifra en disputa)."
+  },
+  {
+   "f": "F-561",
+   "triple": "T-1655",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1655: El rango r=.23 a r=.84 (mediana .58) no sale de las 252 configuraciones: corresponde al estudio 2, en 53 de 66 configuraciones con salida usable. Las 252 configuraciones del estudio 1 miden orden de participantes, distribuciones y correlaciones entre escalas.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial (F-505 queda marcada como cifra en disputa)."
+  },
+  {
+   "f": "F-377",
+   "triple": "T-1384",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1384: El comunicado de resultados 2025 de Azos (vía Legismap) habla de más de 11 mil corredores socios en 24 ciudades, no de más de 9.000; Brazil Journal cita R$110.000M de capital asegurado.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial (F-505 queda marcada como cifra en disputa)."
+  },
+  {
+   "f": "F-614",
+   "triple": "T-1732",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1732: El artículo de Digital Transactions de la ficha (ago-2026) cubre otra encuesta (YouGov para ACI Worldwide, 2.080 adultos del R.U., 19% confía en agentes). Las cifras de 55% y 46,5% vienen del informe de Riskified de abril de 2026.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial (F-505 queda marcada como cifra en disputa)."
+  },
+  {
+   "f": "F-505",
+   "triple": "T-171",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-171: La presentación a analistas de Mapfre 3M 2026 da para Perú un ratio combinado de 94,8% en 2026 frente a 102,4% del año anterior (mejora de 7,6 pp). El 102,4% sería la cifra de 2025, no de 2026 (orden de columnas inferido).",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial (F-505 queda marcada como cifra en disputa)."
+  },
+  {
+   "f": "F-372",
+   "triple": "T-1379",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1379: La prensa (Emol, La República, Meganoticias) fecha la primera ola de despidos de Betterfly en agosto de 2022 (30 personas), y la de enero de 2023 en cerca de un tercio de la plantilla. Solo El Dínamo dice agosto de 2023. No hay nada sobre presión de inversionistas.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación reescrita."
+  },
+  {
+   "f": "F-378",
+   "triple": "T-1389",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1389: La prensa especializada atribuye el +13,2% del vida individual en el 1S 2025 a un informe de Fenaprevi con datos de Susep, no a CNseg.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación reescrita."
+  },
+  {
+   "f": "F-493",
+   "triple": "T-138",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-138: El resumen (Si et al., Journal of Intelligence 2026) reporta 353 estudiantes, no 666. Halla cuatro perfiles de uso; la motivación predice mejor el pensamiento crítico, y una descarga más profunda se asocia con más dependencia. No reporta la mediación descrita.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación reescrita."
+  },
+  {
+   "f": "F-343",
+   "triple": "T-1305",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1305: Para Cigna, Axios reporta que cerca del 80% de las negaciones apeladas se revirtieron. El 90% de reversión en apelación se atribuye en otras fuentes al algoritmo nH Predict de UnitedHealth.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación reescrita."
+  },
+  {
+   "f": "F-367",
+   "triple": "T-1362",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1362: S&P Global: los US$1.210M (S$1.600M) pagaron la participación de 35,5% de TPG, no una mayoritaria; con la compra previa a Aviva, Sumitomo Life quedó dueña del 100% (completado mar-2024) a una valuación de S$4.600M. La absorción por la incumbente sí se confirma.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación reescrita."
+  },
+  {
+   "f": "F-351",
+   "triple": "T-1322",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1322: El NPS de 66 (y 87 entre hispanohablantes) aparece en la llamada de resultados del 1T 2024, no del 4T 2024; no se vio en el texto del 10-K. El 10-K sí confirma 1,68 M de miembros a dic-2024.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación reescrita."
+  },
+  {
+   "f": "F-643",
+   "triple": "T-1803",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1803: El anuncio de Prolific de sus authenticity checks (beta) que cita el 98,7% se fecha en septiembre de 2025, no en mayo de 2025.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación reescrita."
+  },
+  {
+   "f": "F-643",
+   "triple": "T-1805",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1805: El 98,7% de precisión se refiere a detectar respuestas abiertas escritas con LLM; para agentes de IA Prolific reporta otra prueba interna (100% de precisión). No son la misma medida.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación reescrita."
+  },
+  {
+   "f": "F-217",
+   "triple": "T-1157",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-1157: El 3,2% fue la proyección del BCRP de marzo de 2026; el Reporte de Inflación de junio de 2026 la subió a 3,4%. La cifra citada en julio ya estaba desactualizada.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación reescrita."
+  },
+  {
+   "f": "F-485",
+   "triple": "T-126",
+   "estado": "cerrada",
+   "detalle": "El resumen oficial contradice la relación T-126: El caso no es un rechazo de cobertura: Indecopi (Res. 3228-2025/SPC) sancionó con 5 UIT a cada empresa (Pacífico y RTS Perú) por liquidar la indemnización por debajo del valor real pactado en la póliza.",
+   "fecha": "2026-10-25",
+   "cierre": "2026-10-25: ficha corregida con autorización del usuario según el resumen oficial; relación reescrita."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f": "F-1066",
+   "estado": "cerrada",
+   "detalle": "Volumen, páginas y DOI no figuraban en codice.md (32(4):504-512, DOI 10.1086/500480).",
+   "cierre": "2026-11-30: datos bibliográficos completados en codice.md bajo autorización permanente.",
+   "resolucion": "2026-11-30: datos bibliográficos completados en codice.md bajo autorización permanente."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f": "F-1068",
+   "estado": "cerrada",
+   "detalle": "Lista de autores abreviada como 'Belli, A. et al.' en codice.md.",
+   "cierre": "2026-11-30: coautores completados (Carrillat, Pupovac, Melnyk, Napolova) según resumen oficial.",
+   "resolucion": "2026-11-30: coautores completados según resumen oficial."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f": "F-1073",
+   "estado": "cerrada",
+   "detalle": "Coautores (Fok, Bijmolt), título exacto y volumen 31(4):339-355 figuraban como no verificados.",
+   "cierre": "2026-11-30: datos bibliográficos completados en codice.md según resumen oficial.",
+   "resolucion": "2026-11-30: datos bibliográficos completados según resumen oficial."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f": "F-1074",
+   "estado": "cerrada",
+   "detalle": "Título exacto figuraba como no verificado en codice.md.",
+   "cierre": "2026-11-30: título y páginas (28(4):537-550) completados en codice.md según resumen oficial.",
+   "resolucion": "2026-11-30: título y páginas completados según resumen oficial."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f": "F-1075",
+   "estado": "cerrada",
+   "detalle": "Título y revista figuraban como no verificados en codice.md.",
+   "cierre": "2026-11-30: título y revista (Journal of Retailing 81(4):293-305) completados; lectura se mantiene en ficha.",
+   "resolucion": "2026-11-30: título y revista completados en codice.md."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f": "F-1076",
+   "estado": "cerrada",
+   "detalle": "Autores (Meyer-Waarden & Benavent) figuraban como no confirmados en codice.md.",
+   "cierre": "2026-11-30: autores, volumen (37(3):345-358) y DOI completados según resumen oficial.",
+   "resolucion": "2026-11-30: autores, volumen y DOI completados."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f": "F-1078",
+   "estado": "cerrada",
+   "detalle": "Nombre completo del autor (Woojung Chang) y título exacto figuraban como no verificados.",
+   "cierre": "2026-11-30: autor y título exacto completados según resumen oficial.",
+   "resolucion": "2026-11-30: autor y título exacto completados."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f": "F-1079",
+   "estado": "cerrada",
+   "detalle": "Autores (Bombaij, Gelper, Dekimpe) y volumen 39(4):1275-1295 figuraban como no verificados.",
+   "cierre": "2026-11-30: datos bibliográficos completados según resumen oficial.",
+   "resolucion": "2026-11-30: datos bibliográficos completados."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f": "F-1080",
+   "estado": "cerrada",
+   "detalle": "Título exacto y volumen JMR 59(6):1101-1119 figuraban como no verificados.",
+   "cierre": "2026-11-30: título, año 2022, volumen y DOI completados según resumen oficial.",
+   "resolucion": "2026-11-30: datos bibliográficos completados."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f": "F-1081",
+   "estado": "cerrada",
+   "detalle": "Nombres de pila y título exacto en PACIS 2023 figuraban como no verificados.",
+   "cierre": "2026-11-30: autores y título exacto completados según resumen oficial en AISeL.",
+   "resolucion": "2026-11-30: autores y título exacto completados."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f": "F-1083",
+   "estado": "cerrada",
+   "detalle": "Autores (Qing, Deng, Zhang, Mai) figuraban como no verificados.",
+   "cierre": "2026-11-30: autores y volumen 92(C) completados según resumen oficial.",
+   "resolucion": "2026-11-30: autores y volumen completados."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f": "F-1084",
+   "estado": "cerrada",
+   "detalle": "Autores (Farace, Montaguti, Valentini, Zammit) y revista (Italian Journal of Marketing) no figuraban.",
+   "cierre": "2026-11-30: autores, revista y DOI 10.1007/s43039-025-00119-9 completados según resumen oficial.",
+   "resolucion": "2026-11-30: autores, revista y DOI completados."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f": "F-1085",
+   "estado": "cerrada",
+   "detalle": "Autores (Shao, Zhang, Zhang, Pan) y título exacto en PACIS 2019 no figuraban.",
+   "cierre": "2026-11-30: autores y título completados según resumen oficial en AISeL.",
+   "resolucion": "2026-11-30: autores y título completados."
+  },
+  {
+   "fecha": "2026-11-30",
+   "f": "F-1086",
+   "estado": "cerrada",
+   "detalle": "Autores (Ye, Feng, Yang, Yang, Yang) y título exacto en AMCIS 2019 no figuraban.",
+   "cierre": "2026-11-30: autores y título completados según resumen oficial en AISeL.",
+   "resolucion": "2026-11-30: autores y título completados."
   }
  ],
  "resoluciones": [
@@ -2127,9 +3790,9 @@
   },
   {
    "triple": "T-173",
-   "estado": "sin_verificar",
-   "fecha": "2026-10-03",
-   "nota": "Verificación 2026-10-03: una segunda búsqueda independiente reproduce +1,1% (S/9.451 M), utilidad S/1.391 M (+7,5%), penetración 2,01% y densidad US$212, lo que apunta a que la cifra viene de un reporte con datos de la SBS; pero gestion.pe, sbs.gob.pe y PCR están bloqueados y la tabla oficial no se abrió. Sigue sin_verificar hasta contrastar con la SBS (el usuario puede aportar el PDF/boletín del 2T 2026). La tesis de mercado peruano ya lleva la reserva."
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-25",
+   "nota": "Miden cosas distintas: +1,1% son primas de seguros (S/9.451 M); las primas netas con ajuste de reservas crecieron 8% (S/12.385 M) según Gestión con datos de la SBS (F-1054). Falta la tabla oficial de la SBS."
   },
   {
    "triple": "T-179",
@@ -2385,9 +4048,9 @@
   },
   {
    "triple": "T-790",
-   "estado": "sin_verificar",
-   "fecha": "2026-10-07",
-   "nota": "Probable diferencia de base (APESEG con necesidades de reconstrucción; INDECI/OPS con pérdidas). No se abrió ninguna fuente primaria: no citar el 7% sin la advertencia."
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-25",
+   "nota": "La cifra alta se acerca a la base de reconstrucción: el plan oficial sumaba S/25.655 M, ~4% del PBI (F-1055), que es inversión planificada, no pérdidas. La de INDECI/OPS mide pérdidas. No se vio la fuente primaria de APESEG: citar cada cifra con su base."
   },
   {
    "triple": "T-793",
@@ -2400,6 +4063,1085 @@
    "estado": "refutacion_directa",
    "fecha": "2026-10-07",
    "nota": "El paramétrico ENSO de La Positiva de 2010 (F-775, F-798) refuta que el seguro de café de 2026 sea el primero del país."
+  },
+  {
+   "triple": "T-807",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-10",
+   "nota": "Cálculo, no medición: Tegmark (F-808) da 10^-13 a 10^-20 s frente a 10^-3 s de la dinámica neural. La réplica (F-809) lo sube a 10^-5–10^-4 s, aún insuficiente. Refuta la computación cuántica cerebral sostenida en el modelo de Tegmark; no excluye efectos cuánticos breves."
+  },
+  {
+   "triple": "T-810",
+   "estado": "mecanismo_en_disputa",
+   "fecha": "2026-10-10",
+   "nota": "Hagan et al. (F-809), escrita por defensores de Orch-OR, propone blindaje por agua ordenada y capa de Debye; es un mecanismo propuesto, no medido. Sigue la disputa sobre qué sistema físico modelar."
+  },
+  {
+   "triple": "T-812",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-10",
+   "nota": "Experimento con datos (F-811, Gran Sasso): sin radiación espontánea, se descarta la versión sin parámetros del colapso Diósi-Penrose. Según McQueen (F-813), deja en pie otras variantes."
+  },
+  {
+   "triple": "T-813",
+   "estado": "matizada",
+   "fecha": "2026-10-10",
+   "nota": "Derakhshani et al. (F-812) aplican el límite a Orch-OR con el colapso más simple: 'altamente improbable'. McQueen (F-813) responde que esa variante no era la que defendía Penrose. Se podó una rama, no el árbol."
+  },
+  {
+   "triple": "T-819",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-10",
+   "nota": "Babcock et al. (F-816) miden efectos cuánticos colectivos a temperatura ambiente, pero no coherencia funcional que procese información ni duración relevante para la cognición. Matiza el 'demasiado caliente', no rebate el cálculo de tiempos de Tegmark."
+  },
+  {
+   "triple": "T-830",
+   "estado": "mecanismo_en_disputa",
+   "fecha": "2026-10-10",
+   "nota": "Schwartz, Stapp y Beauregard (F-826) sostienen que el efecto Zenón no es suprimido por la decoherencia; los críticos lo disputan. Es una propuesta teórica sin prueba experimental."
+  },
+  {
+   "triple": "T-835",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-10",
+   "nota": "Prueba adversarial preregistrada (F-830, n=256): no apareció la sincronización posterior sostenida que IIT predecía. Desafía una predicción central, no toda la teoría."
+  },
+  {
+   "triple": "T-836",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-10",
+   "nota": "Misma prueba (F-830): no apareció la 'ignición' prefrontal al final del estímulo que predecía GNWT. Ninguna de las dos teorías salió indemne."
+  },
+  {
+   "triple": "T-837",
+   "estado": "mecanismo_en_disputa",
+   "fecha": "2026-10-10",
+   "nota": "Disputa sobre criterios de cientificidad: los 124 firmantes (F-831) dicen que IIT es incomprobable; sus defensores responden que hay predicciones testeables (Cogitate, F-830). No es una refutación empírica."
+  },
+  {
+   "triple": "T-841",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-10",
+   "nota": "Ensayo de Koch y Hepp (F-834), sin datos propios, convergente con Tegmark (F-808) y Litt et al. (F-835): la decoherencia impide computación cuántica en funciones superiores. Peso de argumento, no de experimento."
+  },
+  {
+   "triple": "T-843",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-10",
+   "nota": "Chalmers (F-836) critica que lo cuántico no explica la experiencia (problema difícil); no niega que pueda haber física cuántica en el cerebro. Él mismo explora después un colapso causado por la conciencia (F-837)."
+  },
+  {
+   "triple": "T-879",
+   "estado": "matizada",
+   "fecha": "2026-10-25",
+   "nota": "Las dos cifras son prensa sin método. La encuesta oficial ENSUSALUD 2015 (INEI, vía F-1056) reporta 54,8% de compra sin receta: el ~20% no se sostiene; el 68% es específico de antiinflamatorios. Usar el dato del INEI y su año."
+  },
+  {
+   "triple": "T-909",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-50 (Lancet) muestra que Babylon no probó superar a médicos en situaciones realistas y pudo rendir peor. Eso refuta a Babylon, no a todo triage con IA: es ausencia de evidencia en un sistema. Revisar el texto completo (la crítica original es de 2018, la ficha dice 2020)."
+  },
+  {
+   "triple": "T-962",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-11",
+   "nota": "Ambas afirmaciones vienen de F-84 (Kunreuther) y forman el mismo rompecabezas: se subasegura lo raro y catastrófico y se sobreasegura lo frecuente y pequeño. Hablan de tipos de riesgo distintos; no chocan. F-5 (3,3% de hogares con seguro de desastres) respalda la primera. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-974",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-87 (revisado por pares) liga envejecimiento, crónicas y costo; F-88 (encuesta WTW a aseguradoras) pone la tecnología como motor n.º 1 de la inflación médica anual. 'Vivir más cuesta más' sobrevive, pero no es lo que más empuja la tendencia de costo según las aseguradoras. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1056",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "F-157: MQM es un estándar de calidad de traducción (sus 7 dimensiones son de traducción). No se extendió como escala a LLMs o chatbots; lo que se adoptó es su lógica de anotar errores por severidad. Corrección hecha tras pregunta del usuario. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1089",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-182 (Bain, C): 92% investiga vida online pero 75% quiere guía humana al decidir. Lo digital desplaza la búsqueda, no la decisión. El desplazamiento sí se ve en productos simples (F-136, auto en EE.UU.); en vida no se sostiene. Encuesta propia no auditable. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1090",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-185 (prensa D): en Corea las primas de vida 100% online cayeron 33,6% en diez años. Contradice el desplazamiento en vida, en un mercado muy digital. F-136 lo respalda solo en auto de EE.UU.: la tesis vale para productos simples, no para vida. Falta la fuente primaria coreana. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1091",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-185 (prensa D): los agentes retienen 48,25% de las primas de vida en Corea en 2025. El desplazamiento no ocurre en vida; F-136 solo lo muestra en auto de EE.UU. La tesis sobrevive acotada a productos simples. Falta el dato del regulador coreano. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1092",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-186 (prensa D sobre informe KPMG/ZhongAn): en China el insurtech creció 20 veces, pero agentes y bancaseguros suman más de 90% de primas de vida. Lo digital crece sin desplazar en vida; F-136 sí muestra desplazamiento en auto de EE.UU. No se leyó el informe original. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1101",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-189 (prensa D): Lemonade no espera rentabilidad GAAP hasta 2027. Refuta la tesis para el caso emblema, pero Root (F-449, filing SEC) ya es rentable en suscripción. 'Lo digital ya es rentable' depende de la empresa; no es regla. Filing de Lemonade no leído. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1103",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-11",
+   "nota": "F-190 (Grand View, C) proyecta que el corretaje global crece 9,6% anual hasta 2033. Eso mide tamaño absoluto proyectado (incluye seguros comerciales), no participación frente al canal digital: ambos pueden crecer. No choca con la tesis de desplazamiento. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1138",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "F-210 (AltIndex, C) advierte de forma explícita que 'trending no es señal de compra': varios tickers muy mencionados tienen fundamentales débiles. Es un descargo del propio emisor, no una prueba con retornos; para medir el efecto haría falta comparar retornos de los más mencionados. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1143",
+   "estado": "mecanismo_en_disputa",
+   "fecha": "2026-10-11",
+   "nota": "F-212 (prensa D) recoge que Goldman y J.P. Morgan ven el alza justificada por crecimiento y otros ven burbuja (S&P 23x, NVIDIA >30x ventas). Coinciden en que los precios subieron; discrepan en el porqué. Lo resolvería comparar las utilidades reales 2026-27 con las implícitas en los múltiplos. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1144",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-212 (sobrevaluación por múltiplos altos) no niega la demanda de infraestructura de IA que sustenta los picks de F-208 (Forbes/Zacks); cuestiona el precio de entrada. La 'oportunidad 2026' sobrevive solo condicionada a la valuación. Ambas fuentes son prensa D. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1156",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-216 (UBS vía prensa, C): producción de cobre peruana estancada cuatro años. Pero el mismo informe proyecta precio alto y F-213/F-215 muestran retornos y utilidades récord de mineras. La perspectiva minera sobrevive por precio, no por volumen. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1160",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "F-227: la 'regla del 10x' viene del libro motivacional de Cardone (2011) y trata de poner metas y esfuerzo 10 veces mayores. No es un sesgo cognitivo ni tiene que ver con poner el precio en contexto. La estrategia C.7 del Playbook está mal categorizada. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1208",
+   "estado": "inferencia_del_node",
+   "fecha": "2026-10-11",
+   "nota": "F-275 (Escobar 2018) propone otra ontología del diseño: el diseño fabrica el mundo. Es una crítica teórica al solucionismo, no evidencia de que el diseño no resuelva problemas. Llamarlo 'refuta' es construcción del nodo; es un desacuerdo de marco, no de hechos. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1215",
+   "estado": "inferencia_del_node",
+   "fecha": "2026-10-11",
+   "nota": "F-277 (Pater 2021) dice que el diseño anticonsumista se reapropia para el crecimiento; no habla de ROI. El choque con el '100:1' lo armó el nodo. El 100:1 ya cae por otra vía: F-268 muestra que su cadena de cita está rota. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1216",
+   "estado": "inferencia_del_node",
+   "fecha": "2026-10-11",
+   "nota": "F-278 (Fry 2020, defuturing) es una tesis filosófica: el diseño consume futuro. Critica el solucionismo pero no aporta datos que lo desmientan. El 'refuta' lo construyó el nodo; es un desacuerdo de marco, como con Escobar (F-275). (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1221",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-279 (reportes de vendedores, E) presenta el diseño espacial como tendencia 2026 y a la vez admite que solo ~5% de diseñadores construye para plataformas espaciales. Es tendencia de discurso, no de práctica. La fuente se registró como objeto de estudio, no como evidencia. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1226",
+   "estado": "matizada",
+   "fecha": "2026-10-25",
+   "nota": "Estudio primario verificado (F-1059, preprint): las acusaciones crecieron más de diez veces y funcionan como vigilancia de pertenencia. No mide si el contenido acusado era de IA, así que matiza la idea de que identifican IA, no la refuta."
+  },
+  {
+   "triple": "T-1261",
+   "estado": "sin_verificar",
+   "fecha": "2026-10-11",
+   "nota": "F-299 son réplicas de opinión (E) contra una predicción de Nielsen, también opinión. Ninguna de las dos posiciones tiene datos. Haría falta medir en el tiempo cuánto del proceso UX manual se reemplaza con IA en equipos reales. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1265",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-300 (ensayo E) y F-296 muestran que 'el UX ha muerto' es un ciclo recurrente. Los datos del BLS (F-308 +2% gráfico; F-309 +7% digital) apoyan 'evoluciona, no muere', pero con presión en diseño gráfico. Que el ciclo se repita no prueba que esta vez sea igual. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1276",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-11",
+   "nota": "F-314 (Adobe, C, emisor interesado) mide percepción de creativos de tres países (46% ve más oportunidades). F-308 (BLS) proyecta empleo de diseñadores gráficos en EE.UU. (+2%). Distinta población, país y variable; además +2% sigue siendo crecimiento. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1336",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-358 (prensa C): Babylon cayó porque el pagador (Centene) no renovó, no por rechazo del paciente. Muestra que la precisión no basta, pero Babylon tampoco probó precisión (F-50), así que no aísla el caso de una IA validada. La tesis cae como regla suficiente. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1341",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-361 (deck interno, D, sin fuente primaria): loss ratio de Lemonade 166%→~90% en 2017-22. Muestra que IA sin agentes no lo resolvió entonces; pero F-450 reporta 74% en 2025 y F-189 62% en Q1 2026. Hubo mejora lenta; la tesis no se cumplió, tampoco está cerrada. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1359",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-366 (C): Bestow vendió su aseguradora directa y pasó a software B2B. Pero Ethos (F-362) muestra ingresos +52% y margen EBITDA 23% en venta digital de vida. El modelo es viable para algunos, no garantizado; el pivote de Bestow puede ser estratégico. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1362",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-367 (C): Sumitomo Life compró la mayoría de Singlife con valuación de ~US$3.440M. Es un caso, y una compra a alta valuación puede ser salida exitosa, no prueba de inviabilidad. Muestra que no siempre siguen independientes; verificar eco de cita del monto. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1407",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-11",
+   "nota": "F-389 (B) mide adopción de IA en 823 diseñadores brasileños (94%). H17 trata del ciclo identitario del gremio (discurso, crisis de rol) en Perú/LatAm. Uso de herramientas no es ciclo identitario, y Brasil no es Perú. No la refuta de frente. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1414",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-391 (C): MercadoLibre desvinculó 119 personas de UX integrando diseño y contenido. Pero la empresa niega la causa IA y dice que fue <0,09% de su plantilla (F-419); ex-empleados dicen lo contrario. La conducta existe; su lectura como compresión por IA está en disputa. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1419",
+   "estado": "mecanismo_en_disputa",
+   "fecha": "2026-10-11",
+   "nota": "Ambos lados ven poco ruido del service design. F-393 (Aricò, D) lo lee como crisis de la práctica; F-394/F-395 (comunidad en Lima, SDN activa) como madurez. Lo resolverían datos de empleo, avisos de trabajo y presupuestos de service design en el tiempo. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1483",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-11",
+   "nota": "F-416 (C): ~1.000 despidos en Livspace (India), con diseño incluido. H17 habla de Perú/LatAm; India es otro mercado, el dato no aísla cuánto fue diseño ni si la causa fue IA. Sirve como patrón en emergentes, no como refutación de H17. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1489",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "F-418 (B, búsqueda en gartner.com/newsroom): no existe reporte de Gartner con 60%, 80% o 68% de tareas de diseño con IA. Sus '60%' reales tratan otros temas. La cifra que circula (F-408, escuela que vende un máster) es autoridad prestada. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1493",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-11",
+   "nota": "F-419 es la negativa de MercadoLibre para un caso puntual, y es parte interesada. La tesis 'la IA es la principal causa de despidos' es agregada: F-283 (empleadores la citan más) frente a F-282 (Gallup: 1% de despedidos la cita). Un caso no zanja el agregado. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1498",
+   "estado": "reconciliada",
+   "fecha": "2026-10-11",
+   "nota": "F-422 (D, autorreportado): R/GA crece 25-30%, pero la nota lo atribuye a un pivote a IA y consolidación, y R/GA nunca fue consultora de diseño pura. La cláusula de escape de H15 lo une: crece quien se vuelve implementador de IA; la crisis del modelo puro (F-307, F-317, F-325) sigue. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1502",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "F-423 (Maze, D) llama al '$1→$100' el benchmark estándar de 2026: la cifra desmontada (F-268) no fue reemplazada, sigue dominante. Junto con F-425, contradice la idea de rotación de cifras. Son pocos ejemplos de vendedores, no un conteo sistemático. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1508",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "F-425 (vendedor, D) usa en 2026 el 135% de la calculadora de Smashing (2022), que era un modelo y no una medición. No hubo reemplazo ni corrección: contradice la rotación de cifras de H22. Junto con F-423, son ejemplos, no un conteo sistemático. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1542",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-446 (estudios econométricos, C): el insurtech daña la competitividad de aseguradoras pequeñas y es neutro o positivo en las grandes. La tesis sobrevive solo para las pequeñas; el tamaño modera. Los autores llaman la evidencia delgada; autoría y N no verificados. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1546",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "F-450: Lemonade sigue en pérdida técnica (combined ratio ~139%), mientras Root (F-449, filing SEC) opera rentable con 91,4%. Mismo modelo, resultados opuestos: la rentabilidad depende de condiciones aún no identificadas. Cifra de Lemonade tomada de agregador, 8-K no leído. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1547",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-11",
+   "nota": "F-451 (C): Wefox perdió €72M de EBITDA sobre €739M y casi quebró. Pero Wefox combinaba distribución con agentes y aseguradora propia; no es claramente 'insurtech de consumo con IA en suscripción' como Root o Lemonade. Verificar su modelo antes de usarlo como contraejemplo. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1549",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "F-453: los propios autores del Innovation Premium (Forbes/HOLT) declaran que el ranking no correlaciona con el retorno al inversionista y que expectativas altas pueden rendir menos. El emisor desmiente el uso del ranking como predictor. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1577",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "F-467 (B, verificado en TechTimes, Fortune y CNBC): Meta disolvió su equipo de Responsible Innovation en septiembre de 2022, no en 2026. El error venía de un resumen automático de buscador. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1594",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-11",
+   "nota": "F-513 (B, N=62) compara interfaces estáticas generadas por IA contra diseño humano: más carga y menos facilidad. F-476 compara generative UI contra una línea base determinista débil en una sola sesión. Distinto comparador y distinto artefacto; no chocan de frente. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1597",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "F-520 (B, experimento preregistrado N=495): los indicadores visuales de confianza mejoraron la sensibilidad subjetiva, pero aumentaron el acuerdo con salidas incorrectas. Más señales no calibran mejor. Leído por resumen; la generalidad depende de las tareas del estudio. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1604",
+   "estado": "mecanismo_en_disputa",
+   "fecha": "2026-10-11",
+   "nota": "Coinciden en que la acción de Figma cayó. F-318/F-326 lo atribuyen a disrupción de IA sobre la demanda; F-527/F-470 a costos de IA sobre el margen (NDR 136%, ingresos +48%). Lo resolvería ver en los próximos trimestres si cae la demanda (NDR, clientes nuevos) o solo el margen. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1607",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "La idea de que el reporting se degrada bajo presión de IA se sostiene en Adobe, Accenture y Webflow (F-306, F-428, F-322), pero no es general: Figma sigue publicando NDR y clientes (F-527). Ojo: su NDR excluye el churn (F-303), así que es poco comparable. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1611",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "Credicorp reporta cada trimestre ante la SEC su cartera de innovación (5,4% → 7,4% → 8,1% en el 4T25, meta 10% al 2026; F-529). Desmiente que la meta no se reporte (F-460, ya corregida). Pendiente: la fecha de la meta pasó de 2025 a 2026. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1615",
+   "estado": "matizada",
+   "fecha": "2026-10-25",
+   "nota": "Henkel sí anuncia una meta (30% de ventas de productos de los últimos tres años, F-1058) y reporta tasas por segmento (F-1057). El caso contradice la idea para Henkel; un solo caso no refuta el patrón general."
+  },
+  {
+   "triple": "T-1617",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "La idea de que las cifras atribuidas a Gartner o Forrester no existen como se citan vale para 4 de 6 rastreadas (F-535), pero no para todas: el 'hasta 400% de conversión' sí viene de Forrester (dic-2016; F-536). Muestra pequeña de agregadores. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1628",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "La disposición a pagar estimada con GPT a veces se parece a la humana, pero a menudo falla y hasta invierte el signo (F-547). Solo mejora si se afina con datos humanos previos de la misma categoría: no reemplaza, depende de humanos. Documento de trabajo leído por resumen. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1638",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "Los LLMs reproducen algunos sesgos humanos (anclaje, encuadre, dotación; F-573, F-543), cerca de la mitad de las pruebas (F-616), pero no otros: fallan la profundidad estratégica del juego 11-20 (F-554) y sus errores no son humanos (F-574). Depende de la tarea. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1640",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "Casi todos los modelos fallan al replicar la distribución humana en el juego 11-20, y las fallas cambian con idioma y rol (F-554). Coincide con F-556 y F-558. Límite: es un juego experimental, no una encuesta, y es un preprint leído por resumen. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1643",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "En 154 experimentos replicados con GPT-4, solo 19,4% de los intervalos contiene el efecto original, con 71,6% de falsos significativos y efectos 2-3 veces mayores (F-556). Desmiente su uso para inferencia, aunque acierta la dirección en 76%. Preprint leído por resumen. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1646",
+   "estado": "mecanismo_en_disputa",
+   "fecha": "2026-10-11",
+   "nota": "Todos aceptan que Centaur predice bien la conducta (Nature 2025, F-563). Discrepan en si capta cognición o la forma de la tarea: no reacciona a cambios de significado (F-557, F-564). Lo resolvería una prueba preregistrada con enunciados alterados y humanos en paralelo. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1647",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "Los cambios de redacción que alteran el significado mueven la respuesta humana, pero no la del LLM (F-557). Una muestra que no reacciona al contenido no sirve para inferir; coincide con F-552 (Political Analysis). Preprint leído por resumen. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1649",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "Comparado con GSS y WVS en 4 modelos, ningún LLM supera la línea base individual: inflan 2-4 veces las diferencias entre segmentos y eligen mal el segmento la mitad de las veces; un modelo más grande no lo corrige (F-558). Es preprint y la autoría está incompleta. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1652",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "Los gemelos digitales captan diferencias relativas, pero no las medias ni la persona individual: correlación ≈0,2, menos varianza, sesgo progresista y peor rendimiento con baja educación (F-559). Sirven para comparar, no para estimar niveles. Preprint con 19 estudios preregistrados. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1656",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "El parecido entre datos humanos y sintéticos va de r=.23 a r=.84 según las decisiones del analista en 252 configuraciones, y ninguna gana siempre (F-561). Solo sirve si se valida contra humanos caso por caso y se fija de antemano. Preprint leído por resumen. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1660",
+   "estado": "mecanismo_en_disputa",
+   "fecha": "2026-10-11",
+   "nota": "No se discute que las salidas de Centaur parezcan humanas (F-563). Bowers objeta el proceso: recuerda 256 dígitos y responde en 1 ms (F-565). Lo resolvería ver si Centaur reproduce límites humanos de memoria y tiempos de reacción. Es nota institucional sin publicación verificada. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1665",
+   "estado": "mecanismo_en_disputa",
+   "fecha": "2026-10-11",
+   "nota": "GPT-4 resuelve tareas de falsa creencia a nivel humano (F-575, F-577; ambas A), pero alteraciones triviales invierten el resultado (F-576, preprint de 2023). La duda es si atribuye estados mentales o encuentra patrones. Lo resolvería perturbar las tareas en modelos actuales, con humanos. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1678",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "Avisar que la IA es aduladora cambia cómo se la percibe, pero no reduce su influencia persuasiva (F-589, n=940 y 650). Lo mismo dice F-500, aparentemente el mismo arXiv 2607.25166 registrado dos veces. Preprint leído por resumen: falta ver el método completo. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1682",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "Los agentes simulados predicen bien la dirección de los efectos, pero no su tamaño (F-590). La idea sobrevive solo como generador de hipótesis, no para inferencia cuantitativa. Coincide con la dirección correcta en 76% que reporta F-556. Documento de trabajo NBER leído por resumen. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1693",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "Registros administrativos de 25 mil trabajadores daneses descartan efectos de los chatbots mayores a 1% en salarios u horas (F-595). Que la productividad suba por tarea (F-580: +14%) no la contradice. Alcance: Dinamarca y adopción temprana. Documento de trabajo. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1695",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-11",
+   "nota": "Los autores sostienen que Centaur predice la conducta humana (F-600, F-563). Guest objeta que eso no explica la mente, como una calculadora no explica la suma (F-599). Hablan de predecir y de explicar: ambas cosas pueden ser ciertas, como ya anota el límite de F-600. Fuente D. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1699",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-11",
+   "nota": "Silver no mide precisión: define que una encuesta exige personas reales y llama 'modelos' a las sintéticas (F-601, opinión E). Es una objeción normativa. La refutación estadística de reemplazarlas viene de otras fuentes (F-556, F-558), no de esta. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1703",
+   "estado": "matizada",
+   "fecha": "2026-10-25",
+   "nota": "La etiqueta de \"homeopatía\" es retórica sin datos; la tensión de fondo la sostienen fuentes con datos (F-1061 y las del nodo de convergencia): los sintéticos no reemplazan encuestas para inferencia."
+  },
+  {
+   "triple": "T-1708",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-11",
+   "nota": "NN/g comparó usuarios sintéticos con tres estudios reales de UX y los encontró superficiales y aduladores (F-604, vía blog). Evalúa profundidad cualitativa, no inferencia estadística. Va en la misma dirección que F-556, pero mide otra cosa. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1709",
+   "estado": "matizada",
+   "fecha": "2026-10-25",
+   "nota": "El estudio de Prolific sigue sin verificarse, pero la conclusión de fondo la sostienen fuentes independientes: menor variación y sesgo positivo de los sintéticos (F-1061) y las fuentes A del nodo de convergencia."
+  },
+  {
+   "triple": "T-1720",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-11",
+   "nota": "Los usuarios rechazaron la adulación extrema: OpenAI retiró la actualización de abril de 2025 en 4 días (F-495). Pero pidieron volver a un modelo 'cálido' (#keep4o, F-609, prensa D). Calidez no es adulación, y el grupo que protesta no es el promedio de usuarios. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1742",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "Aaru tiene ingresos reales, pero un ARR menor a US$10M frente a una valoración titular de US$1.000M (F-617). El negocio existe, pero los ingresos no validan la valoración. La fuente es prensa con informantes anónimos (D). (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1757",
+   "estado": "inferencia_del_node",
+   "fecha": "2026-10-11",
+   "nota": "Listen Labs muestra tracción en entrevistas con personas reales moderadas por IA (F-623), pero no mide los ingresos de los encuestados sintéticos. La comparación ('lo más probado es lo asistido') la armó el texto, no una fuente. El choque con el reemplazo sintético es indirecto. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1767",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "Frente a 3.000 personas reales, dos proveedores sintéticos dieron precios 16% más altos y rompieron el orden lógico de precios en 68% de los casos (32,8% mezclando datos reales; F-627). Límite: consultora competidora con método no auditado. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1771",
+   "estado": "matizada",
+   "fecha": "2026-10-25",
+   "nota": "Los pronosticadores tradicionales también favorecían a Harris (F-1060). Dos fallos no muestran que lo sintético sea peor; la tensión de fondo (no reemplazan encuestas para inferencia) la sostienen otras fuentes."
+  },
+  {
+   "triple": "T-1781",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-11",
+   "nota": "Una conversión menor a 1% de Instant Checkout en sus primeros meses (F-632, cifra solo de prensa) no puede refutar una proyección al 2030 (F-630). Esa proyección además cuenta el ingreso 'orquestado' por agentes, no las compras que hacen. Es una señal, no un choque. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1782",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "Que 3% de las transacciones involucre agentes confirma que ya hay compras reales, pero marginales frente al 89% de comercios que se prepara (F-633). El relato de Visa y Mastercard (F-613) exagera la escala. Fuente única con método desconocido. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1788",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-11",
+   "nota": "Adobe mide tráfico referido desde asistentes de IA (+693% en Navidad 2025; F-634), no compras ejecutadas por agentes. No dice nada de si estas existen. El dato que sí las mide es el 3% de F-633. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1826",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "El estudio de 2024 muestra que un fármaco que estabiliza microtúbulos retrasa la anestesia, pero no mide nada cuántico: ese encuadre es del autor y de la nota de prensa (F-838, F-840). El foro (F-843, E) solo lo repite. Sobrevive 'consistente con un rol de los microtúbulos'. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1835",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "Aaronson (F-846, blog E) rechaza el argumento gödeliano de Penrose, igual que Chalmers en 1995 (F-804): supone una mente consistente que no se puede demostrar. Es un debate de argumentos, no de datos. Penrose no lo concede, pero la objeción es la estándar. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1836",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "La decoherencia descarta el cómputo cuántico en microtúbulos a escala neural: 10^-13 s según Tegmark (F-808) y 10^-4 s aun corregido (F-809), frente a milisegundos. Siguen abiertos los espines protegidos de Fisher (F-821) y los efectos colectivos (F-816), sin prueba de que procesen información. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1841",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "La etiqueta 'pseudociencia' no se sostiene tal cual: la IIT hizo predicciones que Cogitate puso a prueba (F-830), y Seth, Koch y Chalmers la rechazan (F-847). Sobrevive una crítica menor: sus tesis centrales serían incomprobables (F-831). La disputa por la etiqueta sigue. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1846",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "El paper de Cogitate (Nature 2025, F-830) no halló la sincronía sostenida en corteza posterior que la IIT predecía. Eso pone en duda predicciones concretas, no toda la teoría ('sin ganador', F-851). La nota del MPI (F-849, D) solo transmite el resultado. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1847",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "Cogitate halló contenido consciente en corteza prefrontal, pero no la 'ignición' al final del estímulo que predecía la teoría del espacio de trabajo global (F-830). Desafía una predicción, no toda la teoría. La nota del MPI (F-849, D) repite el paper. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1851",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "Es el mismo resultado de Cogitate (F-830): falla la predicción de 'ignición' al final del estímulo, pero sí hay contenido en corteza prefrontal. La nota de Birmingham (F-850) es una de varias copias del comunicado del consorcio: no suma evidencia independiente. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1852",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "El explicador (F-851, D) resume bien a Cogitate (F-830): ninguna teoría ganó. A la IIT le falló la predicción de sincronía posterior, pero no quedó falsada entera. Es la misma fuente primaria contada otra vez. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1865",
+   "estado": "matizada",
+   "fecha": "2026-10-11",
+   "nota": "La tendencia de que los desmentidos circulan menos (F-846) admite excepciones: el Minsal desmintió la 'sanación cuántica' con cobertura comparable al anuncio (F-855). Es un solo caso y no hay métrica de circulación. Faltaría medir el alcance de ambos. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1881",
+   "estado": "sin_verificar",
+   "fecha": "2026-10-11",
+   "nota": "Nirvanic dice ser 'self-funded' en unas FAQ sin fecha. Dealroom lista una ronda Early VC de nov-2024 sin monto ni inversionistas, y Crunchbase no muestra nada (F-862). Ninguna fuente es firme. Faltaría un registro societario o una declaración fechada. (juicio sobre lectura de ficha) | 2026-10-25: nueva búsqueda sin resultados sobre la empresa; sigue abierta."
+  },
+  {
+   "triple": "T-1907",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-11",
+   "nota": "El filing ante la SEC fija el pago al cierre: hasta US$5M en efectivo y acciones más US$3M de earnout (F-869). Los US$20M del comprador son un 'valor anticipado' a cinco años con regalías (F-870, D). Miden cosas distintas; el comunicado infla el titular. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1910",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "La FTC cerró un acuerdo de US$660.000 y prohibió decir que la píldora ReJuvenation cura casi todas las dolencias de la edad (F-871, regulador B). Matiz: la FTC sanciona la falta de evidencia, no prueba que el efecto sea imposible. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1919",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-11",
+   "nota": "El INVIMA alertó en ene-2025, y repitió en julio, que el analizador cuántico no tiene registro sanitario y lo considera fraudulento (F-874, regulador B). Desmiente que diagnostique 52 enfermedades por falta de respaldo, no por un ensayo propio. (juicio sobre lectura de ficha)"
+  },
+  {
+   "triple": "T-1954",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-12",
+   "nota": "Converge con F-520 (Ojewale et al. 2026, preregistrado): más señales de incertidumbre no calibran la confianza; en F-885 la incertidumbre por palabra sube el acuerdo con la IA. Tareas distintas, no réplica; juicio sobre resúmenes."
+  },
+  {
+   "triple": "T-1993",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-12",
+   "nota": "Réplica con potencia ~2.000 veces mayor (Kohavi et al., preprint 2025): efecto ~100 veces menor y compatible con cero frente al +55% original (n=919 visitas). Juicio sobre el resumen."
+  },
+  {
+   "triple": "T-2042",
+   "estado": "alcance_distinto",
+   "fecha": "2026-10-12",
+   "nota": "Los cierres citados (MindLab, Lab CDMX, MinTIC) son de 2018-2021 y de otros países; LabGob Chile sigue activo en 2025. No hay ola de cierres actual demostrada: son casos distintos, no una refutación. Juicio sobre notas institucionales y prensa."
+  },
+  {
+   "triple": "T-2160",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-25",
+   "nota": "Réplica casi sin conformidad (F-984) y meta-análisis que muestra variación por cultura y época (F-648): la conformidad de Asch no es universal ni estable."
+  },
+  {
+   "triple": "T-2161",
+   "estado": "matizada",
+   "fecha": "2026-10-25",
+   "nota": "Los datos de Asch muestran conformidad e independencia a la vez (~1/3 y ~2/3 de los ensayos críticos); los manuales enfatizan solo la primera (F-985)."
+  },
+  {
+   "triple": "T-2182",
+   "estado": "mecanismo_en_disputa",
+   "fecha": "2026-10-25",
+   "nota": "Opinión (F-993, E) frente a un estudio pagado por el proveedor (F-989, C): ninguna de las dos es evidencia independiente del retorno. Lo resolvería una evaluación independiente o un experimento con resultados financieros."
+  },
+  {
+   "triple": "T-2224",
+   "estado": "matizada",
+   "fecha": "2026-10-25",
+   "nota": "La crítica es metodológica (F-1013): la evidencia a favor de habitaciones individuales es de baja calidad, no hay un estudio primario que muestre lo contrario. Tratar el beneficio como plausible, no probado."
+  },
+  {
+   "triple": "T-2252",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-25",
+   "nota": "El rebote documentado (F-1028, argumento; F-1029, medición en celulares) muestra que cerrar ciclos no reduce el impacto por sí solo: depende de si desplaza producción nueva."
+  },
+  {
+   "triple": "T-2254",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-25",
+   "nota": "Medición en reuso de celulares en EE.UU. (F-1029): con rebote sobre 100% en algunos escenarios, el beneficio neto desaparece."
+  },
+  {
+   "triple": "T-2281",
+   "estado": "matizada",
+   "fecha": "2026-10-25",
+   "nota": "Refutación parcial (F-1041): el co-diseño mejora aceptabilidad y uso, pero solo 2 proyectos midieron salud y 4 de 17 resultados lo favorecieron. No está probado que mejore la salud; tampoco que no."
+  },
+  {
+   "triple": "T-2314",
+   "estado": "matizada",
+   "fecha": "2026-10-25",
+   "nota": "Misma resolución que T-879: la encuesta oficial (54,8% compra sin receta, F-1056) hace inverosímil el ~20%."
+  },
+  {
+   "triple": "T-2315",
+   "estado": "matizada",
+   "fecha": "2026-10-25",
+   "nota": "Misma resolución que T-1615: Henkel reporta tasas de innovación (F-1057); un caso no refuta el patrón general."
+  },
+  {
+   "triple": "T-2316",
+   "estado": "matizada",
+   "fecha": "2026-10-25",
+   "nota": "Misma resolución que T-1615: Henkel anunció una meta explícita (F-1058); un caso no refuta el patrón general."
+  },
+  {
+   "triple": "T-2319",
+   "estado": "refutacion_directa",
+   "fecha": "2026-10-25",
+   "nota": "Con menos variación y sesgo positivo frente a personas (F-1061), y lo que ya sostienen las fuentes A del nodo de convergencia, las muestras sintéticas no reemplazan encuestas para inferencia estadística."
+  },
+  {
+   "triple": "T-2323",
+   "estado": "sin_verificar",
+   "fecha": "2026-10-25",
+   "nota": "Ni el 23-25% (sin fuente localizada) ni el 14% (Ipsos citado por un ejecutivo en prensa) se vieron en su estudio original. Hace falta el informe de Ipsos o de APESEG. Mientras, decir solo que una minoría confía."
+  },
+  {
+   "triple": "T-2353",
+   "estado": "alcance_distinto",
+   "fecha": "2026-11-30",
+   "nota": "En retail no hay efecto universal de la gamificación: funciona con estatus competitivo en un centro comercial asiático (F-1071), pero da nulo en publicidad gamificada en supermercado (F-1082) y en insignias simples de un e-tailer europeo (F-1084). Depende de la mecánica y del contexto."
+  },
+  {
+   "triple": "T-2355",
+   "estado": "alcance_distinto",
+   "fecha": "2026-11-30",
+   "nota": "En retail no hay efecto universal de la gamificación: funciona con estatus competitivo en un centro comercial asiático (F-1071), pero da nulo en publicidad gamificada en supermercado (F-1082) y en insignias simples de un e-tailer europeo (F-1084). Depende de la mecánica y del contexto."
+  }
+ ],
+ "pases": [
+  {
+   "archivo": "pase_023.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 37,
+   "contradichas": 3,
+   "fuentes": [
+    "F-1002",
+    "F-1014",
+    "F-1026",
+    "F-1043",
+    "F-996",
+    "F-1032",
+    "F-1047",
+    "F-402",
+    "F-435",
+    "F-471",
+    "F-536",
+    "F-1021",
+    "F-1052",
+    "F-296",
+    "F-328",
+    "F-410",
+    "F-460",
+    "F-528",
+    "F-1022",
+    "F-1038",
+    "F-404",
+    "F-445",
+    "F-993",
+    "F-278",
+    "F-41"
+   ]
+  },
+  {
+   "archivo": "pase_024.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 25,
+   "contradichas": 2,
+   "fuentes": [
+    "F-987",
+    "F-1003",
+    "F-1015",
+    "F-1027",
+    "F-997",
+    "F-1033",
+    "F-1048",
+    "F-406",
+    "F-510",
+    "F-634",
+    "F-1024",
+    "F-297",
+    "F-412",
+    "F-453",
+    "F-541",
+    "F-1039",
+    "F-1050",
+    "F-405",
+    "F-50",
+    "F-87"
+   ]
+  },
+  {
+   "archivo": "pase_025.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 35,
+   "contradichas": 2,
+   "fuentes": [
+    "F-988",
+    "F-1004",
+    "F-1016",
+    "F-1028",
+    "F-1007",
+    "F-1040",
+    "F-1051",
+    "F-416",
+    "F-450",
+    "F-511",
+    "F-986",
+    "F-1031",
+    "F-302",
+    "F-392",
+    "F-992",
+    "F-1025",
+    "F-1053",
+    "F-300",
+    "F-411",
+    "F-274",
+    "F-443"
+   ]
+  },
+  {
+   "archivo": "pase_026.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 27,
+   "contradichas": 4,
+   "fuentes": [
+    "F-1005",
+    "F-1017",
+    "F-1029",
+    "F-1011",
+    "F-1044",
+    "F-419",
+    "F-451",
+    "F-526",
+    "F-998",
+    "F-1034",
+    "F-291",
+    "F-417",
+    "F-439",
+    "F-994",
+    "F-1030",
+    "F-279",
+    "F-275",
+    "F-54"
+   ]
+  },
+  {
+   "archivo": "pase_027.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 26,
+   "contradichas": 0,
+   "fuentes": [
+    "F-1000",
+    "F-1006",
+    "F-1019",
+    "F-1041",
+    "F-990",
+    "F-1013",
+    "F-1045",
+    "F-527",
+    "F-1008",
+    "F-1036",
+    "F-292",
+    "F-325",
+    "F-455",
+    "F-995",
+    "F-276",
+    "F-55",
+    "F-180"
+   ]
+  },
+  {
+   "archivo": "pase_028.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 35,
+   "contradichas": 2,
+   "fuentes": [
+    "F-1001",
+    "F-1012",
+    "F-1020",
+    "F-1042",
+    "F-991",
+    "F-1018",
+    "F-1046",
+    "F-532",
+    "F-1009",
+    "F-294",
+    "F-395",
+    "F-423",
+    "F-458",
+    "F-1010",
+    "F-1037",
+    "F-289",
+    "F-397",
+    "F-277",
+    "F-40",
+    "F-198"
+   ]
+  },
+  {
+   "archivo": "pase_029.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 25,
+   "contradichas": 1,
+   "fuentes": [
+    "F-652",
+    "F-53",
+    "F-594",
+    "F-543",
+    "F-558",
+    "F-578",
+    "F-623",
+    "F-639",
+    "F-450",
+    "F-869",
+    "F-871",
+    "F-360",
+    "F-346",
+    "F-804",
+    "F-210"
+   ]
+  },
+  {
+   "archivo": "pase_030.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 8,
+   "contradichas": 1,
+   "fuentes": [
+    "F-595",
+    "F-559",
+    "F-587",
+    "F-547"
+   ]
+  },
+  {
+   "archivo": "pase_031.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 10,
+   "contradichas": 1,
+   "fuentes": [
+    "F-549",
+    "F-561",
+    "F-588",
+    "F-612"
+   ]
+  },
+  {
+   "archivo": "pase_032.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 23,
+   "contradichas": 2,
+   "fuentes": [
+    "F-674",
+    "F-817",
+    "F-172",
+    "F-874",
+    "F-84",
+    "F-362",
+    "F-377",
+    "F-495",
+    "F-550",
+    "F-562",
+    "F-589",
+    "F-614",
+    "F-626",
+    "F-644"
+   ]
+  },
+  {
+   "archivo": "pase_033.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 13,
+   "contradichas": 1,
+   "fuentes": [
+    "F-994",
+    "F-505",
+    "F-554",
+    "F-826",
+    "F-315",
+    "F-364",
+    "F-496",
+    "F-565",
+    "F-590",
+    "F-618",
+    "F-627",
+    "F-645"
+   ]
+  },
+  {
+   "archivo": "pase_034.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 8,
+   "contradichas": 0,
+   "fuentes": [
+    "F-556",
+    "F-592",
+    "F-570",
+    "F-704"
+   ]
+  },
+  {
+   "archivo": "pase_035.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 6,
+   "contradichas": 0,
+   "fuentes": [
+    "F-576",
+    "F-557",
+    "F-593"
+   ]
+  },
+  {
+   "archivo": "pase_036.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 14,
+   "contradichas": 1,
+   "fuentes": [
+    "F-297",
+    "F-117",
+    "F-370",
+    "F-412",
+    "F-132",
+    "F-77",
+    "F-372",
+    "F-404",
+    "F-500",
+    "F-501",
+    "F-278",
+    "F-661"
+   ]
+  },
+  {
+   "archivo": "pase_037.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 14,
+   "contradichas": 3,
+   "fuentes": [
+    "F-55",
+    "F-378",
+    "F-493",
+    "F-87",
+    "F-494",
+    "F-827",
+    "F-343",
+    "F-619",
+    "F-792",
+    "F-865",
+    "F-344",
+    "F-620"
+   ]
+  },
+  {
+   "archivo": "pase_038.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 20,
+   "contradichas": 1,
+   "fuentes": [
+    "F-624",
+    "F-671",
+    "F-216",
+    "F-625",
+    "F-68",
+    "F-13",
+    "F-366",
+    "F-630",
+    "F-367",
+    "F-638"
+   ]
+  },
+  {
+   "archivo": "pase_039.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 18,
+   "contradichas": 5,
+   "fuentes": [
+    "F-872",
+    "F-351",
+    "F-640",
+    "F-12",
+    "F-873",
+    "F-358",
+    "F-643",
+    "F-802",
+    "F-217",
+    "F-128",
+    "F-485",
+    "F-803"
+   ]
+  },
+  {
+   "archivo": "pase_040.json",
+   "fecha": "2026-10-25",
+   "actualizadas": 10,
+   "contradichas": 0,
+   "fuentes": [
+    "F-1062",
+    "F-1064",
+    "F-858",
+    "F-859",
+    "F-864",
+    "F-867",
+    "F-875",
+    "F-1063"
+   ]
   }
  ]
 }

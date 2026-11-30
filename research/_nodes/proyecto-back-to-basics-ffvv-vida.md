@@ -257,7 +257,7 @@ historia, perfiles, firma; Nivel 2: redes completas, banco de contenido) · Play
 (storytelling de asesoría + materiales simplificados: flyer, brochure, cartaplan) · Estrategia de
 contacto (validada con Legal/Cumplimiento/CUA — ver §3; plantillas WhatsApp y correo) ·
 **Universidad Vida** (programa nuevo, no mencionado antes en este node: onboarding con práctica
-espaciada desde el día 1 — ver también "Despliegue" más abajo).
+espaciada desde el día 1 — la práctica espaciada supera a la concentrada según un meta-análisis de 317 experimentos [F-218]; ver también "Despliegue" más abajo).
 
 **Backlog estructurado de siguientes pasos (agregado 2026-07-27, vía deck low-fi, láminas 15-16
 — más específico y accionable que las "16 palancas sin priorizar" ya documentadas arriba):**
@@ -927,6 +927,7 @@ Marketing).
 
 ## Conexiones
 
+- [[diseno-producto-digital|Diseño de producto digital: confrontaciones de hipótesis y evidencia de conversión]] — nodo de dominio del diseño (2026-10-25): la iteración 5 corrige cifras que ese proyecto usaba para su piloto.
 - [[matriz-productos-vida-rimac|Matriz de productos Vida RIMAC — catálogo y coberturas]] —
   catálogo de qué cubre y cuánto cuesta cada producto real (VFP, Plan Vida Flexible, Vida
   Contigo, Vida Temporal Total); insumo directo del Bloque 4 del Playbook del Asesor (§4 de ese
@@ -973,3 +974,10 @@ Marketing).
   reglas C1 y C2 (argumentar por **mecanismo**, no por multiplicador; prometer **acumulación**, no
   transformación) aplican directamente a cómo se sustenta ante el VP el valor del rediseño de la
   experiencia de venta.
+- [[fenomenos-psicologicos|Fenómenos psicológicos clásicos: qué sobrevive a la replicación]] — los efectos psicológicos en que se apoya el playbook del asesor (encuadre, aversión a la pérdida, prueba social; F-220 a F-226) tienen en ese nodo su estado de replicación: revisar cuáles se sostienen antes de entrenar con ellos.
+- [[conducta-humano-ia|Conducta humano-IA: cómo la IA cambia lo que la gente decide, cree y deja de pensar]] — comparten la evidencia sobre el tamaño real de los nudges (F-16, F-21); ese nodo agrega cómo la gente confía (o confía de más) en recomendaciones automáticas, clave si el asesor trabaja con IA.
+- [[glosario-seguro-salud-peru|Glosario de seguro de salud en Perú]] — comparten la advertencia sobre los límites de explicar mejor un seguro (F-6, F-9, F-10); ese nodo la aplica a un glosario de salud en lenguaje claro.
+- [[seguros-comportamiento-mundo-peru|Comportamiento, percepción y valoración de las personas frente a los seguros]] — comparten la evidencia sobre los sesgos que frenan la compra de seguros y la mala comprensión de las pólizas (F-3, F-6, F-9); ese nodo da el contexto de confianza y tenencia en Perú.
+- [[convergencia-psicologia-economia-ia|Convergencia psicología + economía + IA: qué se está juntando, qué funciona y qué es humo]] — comparten la evidencia sobre nudges a escala (F-16, F-21) y el caso Lemonade (F-29); ese nodo es la referencia si el proyecto quiere probar mensajes con usuarios sintéticos antes de un piloto.
+- [[mecanismos-seguros-salud|Mecanismos de seguros de salud: presión actual y modelos que la navegan]] — ese nodo explica los mecanismos de seguros que premian conductas (telemática, incentivos de salud) y el desempeño real de Lemonade que este proyecto cita.
+- [[venta-vida-digital-hibrida-latam|Venta de seguros de vida en LATAM: modelo digital vs. híbrido vs. tradicional, y cómo performa cada uno]] — ese nodo muestra que en América Latina lo digital potencia al asesor de vida en vez de reemplazarlo, con una distribución multicanal liderada por personas.

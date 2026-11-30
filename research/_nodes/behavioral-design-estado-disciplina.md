@@ -1,7 +1,7 @@
 # Behavioral design: estado de la disciplina y del mercado
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-07-12 · Última actualización: 2026-10-04 · Versión: v1.1
+> Fecha de elaboración: 2026-07-12 · Última actualización: 2026-10-12 · Versión: v1.1
 > (migrado desde `research/behavioral_design_360.md` a Many Brains, sin cambios de fondo)
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio)
 > Pregunta: **¿cómo le va al behavioral design como disciplina y mercado, y qué se
@@ -170,6 +170,9 @@ siga vendiendo "el nudge universal" está una década atrás.
 
 ---
 
+### Actualización 2026-10-12: simplificar trámites en el sector público
+Nueva evidencia sobre intervenciones públicas (detalle en el nodo de diseño e innovación, §17). Simplificar una carta subió 11% la inscripción en un seguro de salud subsidiado en EE.UU., más que cualquier recordatorio (F-947). En cambio, seis experimentos con cartas para cobrar un crédito tributario no tuvieron efecto (F-949). En Lima, un experimento con cartas de impuesto predial encontró que el recordatorio simple y la norma social aumentaron el pago (F-955). La lección para seguros: simplificar la comunicación es lo más probado, pero no vence el freno del precio.
+
 ## 📱 Pista social/mediática (gossiper)
 
 **Nivel de instalación:** 🌡️ **Circulando** — el behavioral design no es tema viral masivo;
@@ -293,6 +296,10 @@ chicos, ROI alto por costo marginal ~0) — útil para fijar expectativas con st
 
 ## Conexiones
 
+- [[rentabilidad-modelos-seguros|Modelos de seguros rentables: qué está medido]] — qué modelos de seguros son rentables y con qué evidencia (telemática, paramétricos, reaseguro), rescatado del registro de fuentes el 2026-10-25.
+- [[diseno-servicios-politicas-salud|Diseño de servicios, políticas públicas y salud: qué impacto está medido]] — nodo de dominio del diseño (2026-10-25): simplificación de trámites y ciencias conductuales en el sector público.
+- [[diseno-estrategico-organizacional|Diseño estratégico y organizacional: qué impacto está medido]] — nodo de dominio del diseño (2026-10-25): madurez de una disciplina vecina que también sobrevendió su efecto.
+- [[diseno-producto-fisico-industrial|Diseño de producto físico e industrial: qué impacto está medido]] — nodo de dominio del diseño (2026-10-25): los octógonos de advertencia son una intervención conductual con efecto medido.
 - [[seguros-comportamiento-mundo-peru|Comportamiento, percepción y valoración frente a
   seguros (Mundo vs. Perú)]] — el caso Vitality y la brecha de confianza en seguros que
   describe ese node son parte de la evidencia de negocio de este.
@@ -317,4 +324,4 @@ chicos, ROI alto por costo marginal ~0) — útil para fijar expectativas con st
 - [[conducta-humano-ia|Conducta humano-IA]] — reúne y amplía la evidencia sobre cómo la IA cambia el juicio y la conducta (adulación, persuasión, descarga cognitiva, sobre-confianza) que este node solo esboza en la parte de "integrar IA".
 - [[convergencia-psicologia-economia-ia|Convergencia psicología + economía + IA]] — desarrolla con evidencia la frontera "AI Behavioral Science" (F-27) que este node identificó: sujetos sintéticos y sus fallas, ML que genera hipótesis, y la contracción de la consultoría conductual (F-629).
 - [[fenomenos-psicologicos|Fenómenos psicológicos clásicos: qué sobrevive a la replicación]] — capa de base: estado de replicación de los efectos de laboratorio (anclaje, encuadre, aversión a la pérdida, priming, agotamiento del ego) que los nudges aplicados de este node presuponen.
-- [[lealtad-gamificacion-recompensas-retail|Gamificación, recompensas y lealtad en retail]] — aplicación concreta a retail: casi no hay experimentos aleatorizados; el mejor resultado de gamificación viene de un solo experimento (F-807) y persiste tras retirarlo.
+- [[lealtad-gamificacion-recompensas-retail|Gamificación, recompensas y lealtad en retail]] — aplicación concreta a retail: casi no hay experimentos aleatorizados; el mejor resultado de gamificación viene de un solo experimento (F-1071) y persiste tras retirarlo.

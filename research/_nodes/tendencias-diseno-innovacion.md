@@ -4,7 +4,7 @@
 > 📌 *Este node se llamaba `tendencias-diseno.md` hasta el 2026-08-02, cuando el alcance se amplió
 > de **diseño** a **diseño e innovación** (ver §0). Las iteraciones 1 a 3 (§1 a §11) cubren solo la
 > mitad de diseño; la mitad de innovación arranca en §12.*
-> Fecha de elaboración: 2026-07-26 · Última actualización: 2026-10-04 · Versión: **v4.1 (iteración 5; 5f sin cambio estructural)**
+> Fecha de elaboración: 2026-07-26 · Última actualización: 2026-10-25 · Versión: **v5.0 (2026-10-25: el nodo pasa a ser índice y criterio común; las iteraciones 2 a 9 se movieron a nodos de dominio, ver §10-17; iteración 10 abre cinco dominios nuevos)**
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio)
 > Pregunta permanente: **¿qué tendencias de diseño y de innovación tienen impacto tangible
 > demostrado y cuáles son propuestas todavía sin respaldo?**
@@ -42,8 +42,8 @@ Este node cubre **dos dominios hermanos, no uno**:
 
 | Dominio | Qué entra | Dónde vive |
 |---|---|---|
-| 🎨 **Diseño** | Producto/UX, interfaces con IA, design systems, service design, estética y visual, valor del diseño y su crítica | §1 a §11 (iteraciones 1-3) |
-| 💡 **Innovación** | Gestión de la innovación (I+D, ambidestreza, stage-gate, open innovation), innovación corporativa e *innovation labs*, difusión y adopción, medición y ROI de la innovación, insurtech | §12 en adelante (desde la iteración 4) |
+| 🎨 **Diseño** | Producto/UX, interfaces con IA, design systems, service design, estética y visual, valor del diseño y su crítica | §1 a §9 aquí; iteraciones 2-9 en nodos de dominio (§10-17) |
+| 💡 **Innovación** | Gestión de la innovación (I+D, ambidestreza, stage-gate, open innovation), innovación corporativa e *innovation labs*, difusión y adopción, medición y ROI de la innovación, insurtech | [[innovacion-evidencia]] (iteraciones 4 y 8) |
 
 **Por qué se amplió y por qué en el mismo node, no en uno nuevo.** No es una anexión oportunista:
 las dos disciplinas comparten la **estructura del problema** que este node investiga desde su
@@ -64,6 +64,26 @@ iteración a partir de la 4 debe:
    Marcar en §7 qué reglas ya se probaron en ambos dominios y cuáles siguen siendo solo de diseño.
 3. **No promediar los dominios.** Si el patrón se sostiene en diseño y falla en innovación, eso es un
    hallazgo — no se resuelve con una conclusión intermedia.
+
+### Qué entendemos por "diseño" (regla del usuario, 2026-10-12)
+"Diseño" es una disciplina global, no un sinónimo de diseño digital. Cuando alguien pregunta por diseño sin precisar, la
+pregunta abarca todos estos dominios, y la respuesta debe decir cuáles tienen evidencia en el cerebro y cuáles no.
+
+| Dominio | Qué incluye | Cobertura en el cerebro (2026-10-25) |
+|---|---|---|
+| Producto digital e interfaces | UX/UI, interfaces con IA, design systems, conversión | 🟢 fuerte (§1-§9 y [[diseno-producto-digital]]) |
+| Servicios y experiencia | Recorridos, diseño de servicios, atención, siniestros | 🟡 parcial ([[diseno-servicios-politicas-salud]]; §10.2 y §13.10 en [[diseno-producto-digital]]) |
+| Políticas e intervenciones públicas | Ciencias conductuales aplicadas, trámites, GovTech, laboratorios públicos | 🟡 parcial ([[diseno-servicios-politicas-salud]]; nodo de behavioral design) |
+| Salud | Diseño centrado en las personas en salud, diseño de planes y redes | 🟡 parcial ([[diseno-servicios-politicas-salud]]; nodos de salud) |
+| Comunicación, marca y visual | Identidad, lenguaje claro, estética | 🟡 parcial (estética e IA; lenguaje claro en otros nodos) |
+| Estratégico y organizacional | Diseño como función de negocio, liderazgo y madurez de diseño, diseño de modelos de negocio | 🟡 parcial ([[diseno-estrategico-organizacional]], 2026-10-25: casi todo correlacional o de consultoras) |
+| Producto físico e industrial | Diseño industrial, empaque, objetos | 🟡 parcial ([[diseno-producto-fisico-industrial]], 2026-10-25: empaque y seguridad con efecto medido) |
+| Espacios, arquitectura y ciudad | Diseño de espacios, retail físico, urbanismo | 🟡 parcial ([[diseno-espacios-ciudad]], 2026-10-25: espacio público con experimentos; oficinas y sucursales poco medidas) |
+| Sostenibilidad, circularidad y sistemas | Ecodiseño, economía circular, diseño sistémico y de transición | 🟡 parcial ([[diseno-sostenibilidad-circularidad]], 2026-10-25: norma de ecodiseño medida; circularidad con efecto rebote) |
+| Social, participativo y especulativo | Co-diseño, diseño social, diseño de futuros | 🟡 parcial ([[diseno-social-participativo]], 2026-10-25: efecto pequeño del co-diseño; futuros sin impacto medido) |
+
+**Regla para cada corrida y cada respuesta:** no reducir "diseño" a lo digital. Si una corrida solo trae evidencia de
+producto digital, declara qué dominios quedaron fuera. Si una respuesta se apoya en un solo dominio, lo dice.
 
 ⚠️ **Nota operativa para futuras sesiones:** el prompt de la rutina programada todavía dice
 "tendencias en diseño". **Este node manda sobre ese prompt**: el alcance vigente es el de esta
@@ -184,7 +204,7 @@ predice que fallará en aprendibilidad.
   "efecto estética" es en realidad *facilidad de procesamiento*, no belleza. El caso Liquid Glass
   de Apple lo valida en el mundo real (F-272): pérdida de contraste y jerarquía degradada, caída de
   calificaciones de accesibilidad, y corrección posterior por la propia Apple.
-- **Accesibilidad dejó de ser argumento de ROI y pasó a ser obligación con sanción**: el European
+- **Accesibilidad dejó de ser argumento de ROI (F-264) y pasó a ser obligación con sanción**: el European
   Accessibility Act es exigible desde el **28 de junio de 2025**, con primeras demandas en Francia
   en noviembre de 2025 (F-265).
 
@@ -238,8 +258,9 @@ contraintuitivos:
   **menor variabilidad de desempeño** (F-259). *El hallazgo de reducción de variabilidad es más
   creíble y más interesante que el de velocidad.*
 - **Contrapeso**: la industria reporta lo contrario de lo que promociona — la satisfacción con el
-  buy-in **cayó de 42% a 32% interanual** y Gartner ubica a los design systems deslizándose al
-  valle de la desilusión (zeroheight, 2025 — F-270). **La promesa de eficiencia coexiste con una
+  apoyo directivo deja insatisfecho a ~40% de los equipos (zeroheight, 2025 — F-270; la cifra de una caída de 42% a 32% que
+  circula solo aparece en un blog de terceros, F-396) y Gartner ubica a los design systems deslizándose al
+  valle de la desilusión. **La promesa de eficiencia coexiste con una
   crisis documentada de adopción y mantenimiento.**
 
 ### 2.4 Registro teórico/crítico
@@ -276,7 +297,7 @@ Esto es un hallazgo en sí mismo y debe sobrevivir a todas las iteraciones:
 
 1. **"+32% de crecimiento / +56% de retorno al accionista"** — decenas de altavoces (Fast Company,
    Wallpaper*, AMA, blogs de agencia) → **todos citan McKinsey (2018)**, un único reporte sin
-   significancia estadística publicada, sin referencias y sin análisis de sesgo de muestreo (F-266).
+   significancia estadística publicada, sin referencias y sin análisis de sesgo de muestreo (F-266; crítica metodológica en F-273).
    Es **una** pieza de evidencia con ~30 megáfonos.
 2. **"$1 invertido en UX devuelve $100"** — la cadena termina en un reporte de Forrester (2016)
    **tras un muro de pago de ~US$1.495**, que prácticamente ningún citante ha leído (F-268). Hay
@@ -325,7 +346,7 @@ reportes separados.*
 
 **Interfaces conversacionales y generativas (refuerza C9 y C15, H3, H33)**
 - La GUI clásica superó al chatbot en atractivo y satisfacción; el chatbot solo se prefirió ante cambios de plan (*Chat or Tap?*, F-250, 🟢A): contraevidencia al supuesto de que la interfaz conversacional es intrínsecamente mejor.
-- Un sistema de UI generativa/maleable se evaluó con estudio cualitativo y exactitud técnica (91,5%/96,9%) **sin línea base de desempeño del usuario** (F-248, 🟢A): ejemplo de manual de lo que C15 manda preguntar (¿qué se midió?).
+- Un sistema de UI generativa/maleable se evaluó con estudio cualitativo y exactitud técnica (91,5%/96,9%) **sin línea base de desempeño del usuario** (F-248, 🟢A): ejemplo de manual de lo que C15 manda preguntar (¿qué se midió?). Las interfaces de sistemas de IA generativa muestran además fallas sistemáticas de usabilidad, como débil prevención de errores y falta de atajos (F-255).
 - Las explicaciones de IA aportan una ganancia **pequeña** sobre la sola predicción (meta-análisis de 2026, F-498, 🟢A) y la fricción cognitiva reduce la sobre-confianza más que la XAI convencional, con costo de aceptación (F-502, 🔵B): matiza C8 en ambos sentidos. La adulación de los modelos mejora la calificación del usuario mientras degrada su juicio (F-488, 🔵B, preprint): satisfacción no es calidad. *(Detalle en [[conducta-humano-ia|Conducta humano-IA]].)*
 - Base técnica del fenómeno que el gremio llama *sameness* estética: la homogeneización o *mode collapse* de los modelos (F-285, 🟡C: preprint; rigor corregido 2026-10-04).
 
@@ -447,7 +468,7 @@ amargo: **el rol perdió definición y el mercado de entrada se cerró.**
 ### 3.2 Liquid Glass: el caso más limpio de backlash exitoso
 
 Cadena rastreada: WWDC 2025 → iOS 26 (sept-2025) → burla masiva por legibilidad y contraste, con
-post viral ancla en X (F-289) → Apple introduce control "Tinted" en iOS 26.1 (F-291) → iOS 27
+post viral ancla en X (F-289) → Apple ajusta Liquid Glass e introduce el control "Tinted" en iOS 26.1 (F-290, F-291) → iOS 27
 (jun-2026) suma **slider de transparencia** (F-292).
 
 ⭐ **Hallazgo metodológico que vale para todas las iteraciones: la validación más fuerte de toda
@@ -548,14 +569,14 @@ en uno solo.** Confianza alta en (1) y (2) — filings SEC y transacciones confi
 
 ⚠️ **El desacople es el hallazgo, no el crecimiento.** Figma crece *acelerando* y su acción cotiza
 **bajo el precio de IPO**. Causas concurrentes documentadas: vencimiento del lock-up (27-ene-2026),
-lanzamiento de **Claude Design de Anthropic el 17-abr-2026** con caída inmediata de 6-7,7% (F-318), y
+lanzamiento de **Claude Design de Anthropic el 17-abr-2026** con caída inmediata de 6-7,7% y reencuadre competitivo frente a Adobe, Canva y Figma (F-318, F-319), y
 recortes en cadena de precio objetivo. **El mercado no está descontando desempeño: está descontando
 obsolescencia por IA.** El propio S-1 de Figma declara ese riesgo (F-305).
 
 ⚠️ **Degradación del reporting bajo presión**: Adobe **fusionó Digital Media, Digital Experience y
 Publishing en un solo segmento reportable** desde Q1 FY2026 — la pregunta "cómo va Digital Media" ya
 no es respondible con datos públicos. Webflow **dejó de publicar ARR** (último dato duro: $200M de
-2023) e hizo layoffs en mayo 2026 (F-322).
+2023) e hizo layoffs en mayo 2026 (F-322). Incluso el tamaño agregado del mercado de software creativo muestra ~75% de dispersión entre informes comerciales (~$10,5B a $18,36B en 2026, con metodologías propietarias no auditables — F-315).
 
 ### 4.2 Consultoras de diseño: crisis estructural documentada
 
@@ -631,7 +652,7 @@ Esta tabla es el **entregable operativo** del node. Cada iteración la actualiza
 | **La IA está causando el desempleo de diseñadores** | ⚔️ Atribución declarada ≠ causalidad — ⬆️ *iter. 3: ahora también en español (MercadoLibre niega la atribución)* | F-282 vs. F-283, **F-419** |
 | **Mejora percibida > mejora objetiva al usar IA** | 🟢 Documentado (causal, peer-reviewed) **pero de magnitud modesta** ⬆️ *iter. 3* — la brecha existe (~4 pts de auto-estimación sobre ~3 pts de mejora real) y **no llega a los ≥20 pp** que el node predecía | **F-401**, F-402 |
 | **Rediseño expresivo mejora fluidez Y estética a la vez** | 🟢 Documentado (experimental, CHI 2026) ⬆️ *iter. 3* — complica la dicotomía "claridad *contra* ornamento" | **F-403** |
-| **El corpus hispanohablante de tendencias cita evidencia local** | 🔴 **Refutado** *(iter. 3)* — 13/13 cifras atribuidas son de emisores anglosajones interesados; 15/20 piezas no citan **ninguna** fuente | **F-408 a F-411**, F-418 |
+| **El corpus hispanohablante de tendencias cita evidencia local** | 🔴 **Refutado** *(iter. 3)* — 13/13 cifras atribuidas son de emisores anglosajones interesados; 15/20 piezas no citan **ninguna** fuente | **F-408, F-409, F-410, F-411**, F-418 |
 | **"Gartner dice que el 60% de las tareas de diseño…"** | 🔴 Hype — **autoridad prestada**: no existe reporte de Gartner con esas cifras | **F-408 vs. F-418** |
 
 #### 💡 Dominio de innovación *(abierto en la iteración 4)*
@@ -642,7 +663,7 @@ Esta tabla es el **entregable operativo** del node. Cada iteración la actualiza
 | **Predictores de éxito de nuevos productos** | 🟢 Documentado (meta-análisis, 24 predictores) | **F-433** |
 | **La tasa real de fracaso de productos nuevos es 25-49%, no 80-95%** | 🟢 Documentado (19 estudios + 83.719 SKU reales) | **F-431, F-432** |
 | **UBI/telemática cambia la conducta real de manejo** | 🟢 **Documentado (causal, RCT preregistrado, N=1.449)** — la mejor evidencia de todo el node | **F-442** |
-| **Un insurtech puede ser rentable en suscripción** | 🟢 Documentado (auditado: combined ratio 91,4%) — ⚠️ pero **no generalizable**: mismo modelo, resultado opuesto en Lemonade | **F-449 vs. F-450** |
+| **Un insurtech puede ser rentable en suscripción** | 🟢 Documentado (filing: combined ratio neto 98,2% en 2025, aunque 102,1% en el 3T25; corregido 2026-10-12) — ⚠️ pero **no generalizable**: mismo modelo, resultado opuesto en Lemonade | **F-449 vs. F-450** |
 | **Cierre de la función interna de innovación (labs + CVC)** | 🟢 Documentado (6 casos fechados) — ⚠️ atribución en disputa y conducta mayormente 2023-2025 | **F-447, F-448, F-457** |
 | **Ambidestreza organizacional → desempeño** | 🟡 Parcial — mediado/moderado, igual que el design thinking | **F-434** |
 | **Open innovation → desempeño (20 años después)** | 🟡 Parcial — sesgo de publicación admitido por su propio autor | **F-435** |
@@ -743,13 +764,14 @@ Estados: `abierta` · `respaldada` · `refutada` · `parcial`.
 |---|---|---|---|
 | **H27** | **El huérfano de cita es el modo dominante de las cifras de *fracaso***, así como el eco de cita lo es de las cifras de *éxito*. Predicción: las cifras que justifican **invertir** en una disciplina colapsan en una fuente única mala pero rastreable; las que justifican **desconfiar** de ella no colapsan en ninguna | ⬇️ **`refutada`** *(iter. 5i, 2026-10-03)* — se aplicó el criterio de la fila a una muestra nueva de 5 cifras de fracaso muy citadas del mismo dominio (innovación y transformación). **Las 5 llegan a un documento identificable**: '70% del cambio fracasa' → Beer & Nohria 2000, sin datos (F-540); '85% de los proyectos de IA' → predicción de Gartner mal transcrita (F-538); '90% de las startups' → premisa del Startup Genome Report (F-541); '<30% de las transformaciones' → encuesta de McKinsey (F-537); '95% de los pilotos de IA generativa' → MIT NANDA (F-539). Tasa de trazabilidad 5/5, la misma que la familia de éxito (5/5): **se cumple la condición de refutación**. Sumando los 3 huérfanos de F-444, el huérfano es **3 de 8 (38%), no el modo dominante**. Lo que sí se observa es que las cifras de fracaso **colapsan en una fuente única mala igual que las de éxito**: el eco de cita no distingue el signo. ⚠️ Muestra elegida por notoriedad, no aleatoria. Con otro criterio de lectura (sumar la muestra original y exigir tasas iguales) quedaría `parcial`; se elige `refutada` porque la muestra nueva es la prueba que la fila pedía y empata | Tomar N cifras de fracaso y N de éxito del mismo dominio e intentar rastrear cada una. Se refuta si ambas familias tienen la misma tasa de trazabilidad |
 | **H28** | **La crisis le ocurre al eslabón que no puede fusionarse.** En diseño colapsó el proveedor externo (consultoras) y sobrevivió la función interna; en innovación colapsa la función interna (labs, CVC) y sobrevive el proveedor externo **fusionándose** dentro de una matriz mayor. Predicción: lo que determina la supervivencia no es el valor entregado sino la **capacidad de absorción en una oferta más grande** | `abierta` — respaldo inicial: BCG X, McKinsey Business Building y Doblin by Deloitte siguen operando **fusionadas** (F-456) mientras Walmart, IKEA, General Mills, Munich Re y PayPal cierran función interna (F-447, F-448, F-457). ⚠️ Con dos descuentos: la conducta es mayoritariamente 2023-2025 (C5) y las causas están en disputa (C21) | Buscar un caso de función interna que sobreviva fusionándose, o de proveedor externo puro que crezca sin fusionarse. Se refuta si la supervivencia se explica mejor por desempeño que por absorbibilidad |
-| **H29** | **En insurtech el signo no es la pregunta: la condición lo es.** Con la misma clase de evidencia auditada y el mismo modelo declarado, Root es rentable en suscripción (combined ratio 91,4%) y Lemonade no (~139%). Predicción: la variable que los separa **no es la tecnología ni la IA**, sino la disciplina de suscripción y la selección de riesgo | ⬆️ `parcial` *(iter. 5b, 2026-10-02)* — **la condición se movió a favor de la tesis y la matiza**: Lemonade pasó a un loss ratio bruto de **60%** (7 pp por desarrollo favorable) con prima en vigor **+32,5%**, pero sigue con **pérdida neta de US$43 M** (F-509), y la acción cayó 24% el día del reporte (F-510); Root, rentable con combined ratio de 92,1% pero con prima −1% (F-481). La disciplina de suscripción mejora la siniestralidad (Lemonade), pero **la rentabilidad total depende además de gastos y de crecer sin quemar caja**: no es una sola variable | Comparar la evolución de loss ratio de ambas controlando por mix de producto y antigüedad de cohorte. Se refuta si la diferencia se explica por la capa tecnológica |
+| **H29** | **En insurtech el signo no es la pregunta: la condición lo es.** Con la misma clase de evidencia auditada y el mismo modelo declarado, Root es rentable en suscripción en el año (combined ratio neto 98,2% en 2025, con un trimestre por encima de 100%) y Lemonade no (~139%). Predicción: la variable que los separa **no es la tecnología ni la IA**, sino la disciplina de suscripción y la selección de riesgo | ⬆️ `parcial` *(iter. 5b, 2026-10-02)* — **la condición se movió a favor de la tesis y la matiza**: Lemonade pasó a un loss ratio bruto de **60%** (7 pp por desarrollo favorable) con prima en vigor **+32,5%**, pero sigue con **pérdida neta de US$43 M** (F-509), y la acción cayó 24% el día del reporte (F-510); Root, rentable con combined ratio de 92,1% pero con prima −1% (F-481). La disciplina de suscripción mejora la siniestralidad (Lemonade), pero **la rentabilidad total depende además de gastos y de crecer sin quemar caja**: no es una sola variable | Comparar la evolución de loss ratio de ambas controlando por mix de producto y antigüedad de cohorte. Se refuta si la diferencia se explica por la capa tecnológica |
 | **H30** | **Las metas de innovación se anuncian y no se reportan.** Predicción: la mayoría de las metas públicas de innovación (tipo "X% de ingresos de productos nuevos hacia el año N") **no tiene reporte público de cumplimiento**, y cuando lo tiene, no se cumplió | ⬇️ **`refutada`** *(iter. 5i, 2026-10-03)* — se aplicó el criterio de la propia fila a 5 metas públicas de innovación: **las 5 tienen reporte público** y el cumplimiento es mixto. **Credicorp/BCP reporta la cartera de innovación cada trimestre** (8,1% de ingresos ajustados por riesgo en el 4T25, meta 10% hacia 2026; F-529), lo que desmiente el caso testigo de F-460; **DSM fijó 20% y reportó 21%** (F-530, cumplida); **Croda reporta NPP desde hace una década** (35% en 2024, F-531); Henkel reporta su *innovation rate* (F-532, débil); 3M reporta y no cumple (F-454). ⚠️ **Muestra de N=5 no aleatoria**: son empresas que ya se sabía que publican la métrica, lo que sesga a favor del reporte. Una muestra aleatoria podría reabrirla. Lo que queda en pie es el caso 3M: una métrica puede circular mientras su creador la incumple (C17) | Tomar N metas públicas de innovación con fecha ya vencida y buscar su reporte de cumplimiento. Se refuta si la mayoría reporta |
 | **H31** | **En innovación lo importado es el marco, no la cifra.** A diferencia del corpus hispanohablante de diseño (H20: 100% de cifras de emisores anglosajones interesados), en innovación el vocabulario crítico se naturalizó en español hace **seis años** (desde dic-2020) — lo que cambia la pregunta de *"¿citan sin descuento?"* a *"¿generaron estudio propio o solo adoptaron el término?"* | `abierta` — **no auditada por bloqueo**, no por hallazgo: los cuatro intentos de lectura completa en español devolvieron 403 (F-464). ⚠️ **No debe leerse como confirmación ni refutación de H20 en el dominio de innovación** | Auditar N piezas hispanohablantes sobre innovación corporativa y clasificar si citan evidencia con muestra propia local o solo reproducen el marco |
 | **H32** | **La IA no destruye la demanda de las herramientas de diseño: les cobra un impuesto de margen.** El castigo bursátil a Figma refleja el costo de inferencia sobre el margen bruto, no pérdida de ingresos | `abierta` *(iter. 5)* — hija de H13. Ingresos +48% y NDR 136% (F-469) conviven con caída de ~17% por costos de IA (F-470). *(2026-10-03, iter. 5f)*: la guía del Q3 apunta a margen bruto **~86% vs. 90%** por costos de IA (F-526, 🟡C, **guía, no resultado**) — primer indicio contable a favor; **mecanismo declarado pendiente con fecha: se resuelve con el margen bruto reportado del Q3 (≈ nov-2026)**, no antes | Margen bruto GAAP de Figma en Q3 2026 (nov-2026) y trayectoria de los créditos de IA: si el margen se recupera con escala, H32 pierde; si sigue cayendo con ingresos al alza, se refuerza |
 | **H33** | **Los estudios de generative UI que ganan en usabilidad percibida la miden en sesión única y con una línea base débil; los que miran fidelidad de implementación encuentran brechas grandes** | `abierta` *(iter. 5)* — F-476 (Google; SUS 84 vs. 54, línea base 'Pobre') vs. F-475 (Design Theater: ~25% de justificaciones no implementadas, 34% en lo funcional) | Replicación independiente con ≥5 sesiones, línea base diseñada por humanos y medición de tiempo de tarea (también falsaría H3) |
 | **H34** | **La caída causal de demanda por IA se concentra en tareas de producción de imagen en plataformas freelance, no en el empleo de diseñadores en general** | `abierta` *(nueva, iter. 5e)* — F-521 (DiD, −17% en publicaciones de creación de imágenes) vs. F-308 (BLS: +2% en diseñadores gráficos 2024-2034) | Estudio con datos de empleo asalariado (no solo plataformas) y por seniority; o proyecciones del BLS 2025-2035 que revisen el signo |
 | **H35** | **El campo no corrige: acumula** *(reformulación de H22, abierta en la iter. 5i)*. Una cifra de ROI de diseño desmontada públicamente **no pierde circulación medible** de un semestre al siguiente: sigue apareciendo en piezas nuevas con la misma atribución | `abierta` *(iter. 5i)* — respaldo de origen en la iter. 3 (las cinco cifras desmontadas siguen vivas, F-423, F-425); C17 ya la usa como regla. Falta la medición semestral que la vuelva falsable | Contar apariciones nuevas de "$1→$100", "DVI 211%/228%" y "135%" en piezas publicadas en 2026-S1 vs. 2026-S2 con la misma consulta. **Se refuta si alguna cifra desmontada cae >50% en circulación** |
+| **H36** | **Diseñar el recorrido como órbitas mejora la conversión frente a un embudo lineal.** Predicción: un recorrido con memoria entre canales y una etapa post-compra diseñada convierte más y pierde menos clientes en el reingreso que uno pensado como embudo | `abierta` *(nueva, addendum 5j, 2026-10-11)* — solo evidencia cualitativa de viajes (F-880, diario de 211 sesiones) y la cifra de 78% de búsqueda post-reserva (F-876) | Prueba A/B en un flujo digital de seguros: con memoria entre canales y seguimiento post-compra frente al flujo actual; medir abandono en el reingreso y conversión |
 
 ---
 
@@ -948,6 +970,11 @@ Una regla solo asciende aquí cuando sobrevivió al menos a una búsqueda advers
 | 5g | 2026-10-03 | ⚔️ **Búsqueda adversarial contra las hipótesis respaldadas** (objetivo declarado: subir la autocorrección, hoy 6%) | **Resultado honesto: 0 refutaciones nuevas, 1 degradación.** H13 pasa de `respaldada` a `parcial` (F-527: el mercado castiga costos y rentabilidad, no disrupción). H20 resiste (no se halló estudio hispanohablante con muestra propia). H16 no se activa (Q2 reportó NDR). H15 y H10 sin datos nuevos. Además se corrigió el lector del tablero: 'parcial — respaldada por F-n' (H4, H12) se contaba como respaldada. | Replicar H20/H25 con muestreo sistemático; el margen bruto del Q3 de Figma (nov-2026) |
 | 5h | 2026-10-03 | 🔁 **Intento de réplica sistemática de H20 y H25** (las dos hipótesis que más pueden caer) | **No se pudo ejecutar; ningún estado cambia.** Protocolo: reunir ≥30 piezas en español/portugués sobre 'tendencias de diseño 2026' con 5 búsquedas distintas, abrir cada una y contar (a) cifras con fuente nombrada, (b) cifras sin fuente, (c) origen del emisor. Resultado: se recolectaron ~15 piezas candidatas pero **8 de 8 aperturas fallaron** (todos los dominios editoriales hispanos/lusos estaban bloqueados por la red del entorno), así que no hay conteo. Lo único observable por resumen: las cifras 73% / 93% / 54% aparecen idénticas en piezas en español, portugués e inglés sin estudio nombrado (F-528, 🟠D) — coherente con H20, **no una prueba**. No se intentó sortear el bloqueo. | Pasar las piezas como texto o PDF (≥30), o una lista de URLs legibles; con eso la réplica se corre en una sesión y puede refutar H20/H25 |
 | 5i | 2026-10-03 | ⚔️ **Confrontar hipótesis abiertas con su propio criterio de refutación** (objetivo declarado: autocorrección ≥20%; regla: registrar el resultado sea cual sea) | **H22 → `refutada`** (corrección contable: 'Reformulada' estaba fuera del vocabulario; la reformulación se abre como **H35**). **H30 → `refutada`**: 5/5 metas públicas de innovación reportan (Credicorp 8,1% hacia meta 10% en 2026, DSM 21% vs. 20%, Croda, Henkel, 3M); el caso testigo de F-460 estaba mal. **H23 → `parcial`**: 4 de 6 cifras rastreables atribuidas a autoridades no existen como se citan; domina la mala atribución. **H27 → `refutada`**: 5/5 cifras de fracaso rastreables a un documento identificable (malo), igual que las de éxito; el eco de cita no distingue el signo. Autocorrección **1/17 → 4/20 (20%)**, con una refutación contable y dos de muestra no aleatoria. F-529 a F-541 | (a) **réplica con muestra aleatoria de H30 y H27**: si cualquiera vuelve, la autocorrección cae a 16% y debe registrarse; (b) **H30 con muestra aleatoria** (metas anunciadas en prensa, no empresas que ya reportan) para ver si la refutación aguanta; (c) **H35 se mide en 2026-S2** contra 2026-S1; (d) corregir F-460 en el ledger si el usuario lo autoriza |
+| 5j | 2026-10-11 | 🧭 **Aporte del usuario:** gráfico del recorrido en órbitas (McKinsey y Skift, viajes, sep-2026) | §13.10 nueva; F-880 (gráfico leído completo) y F-876 (informe, por resumen); hipótesis H36 nueva | Buscar un estudio equivalente en seguros; leer el PDF completo del informe |
+| 6 | 2026-10-12 | 🔁 **Pregunta acotada por el Criterio:** ¿qué es lo más relevante hoy en diseño de producto digital y de servicios? (`/trinidad`, tres pistas en paralelo) + lectura a fondo de F-520 | §14 nueva; 29 fuentes (F-881 a F-909); F-520 con autoría y revista completas; H32 suma apoyo (costo de IA en Canva y Wix) | Leer textos completos (tamaños de efecto de F-520); medir validación en redes; buscar un cuasi-experimento de service design |
+| 7 | 2026-10-12 | 🔁 **Pregunta acotada por el Criterio:** ¿qué tendencia de diseño tiene efecto medido en conversión o retención? (`/trinidad`) + lectura a fondo de F-519 | §15 nueva; 26 fuentes (F-910 a F-935); F-519 con DOI; desacuerdo abierto sobre su hallazgo (la ruta por intrusión no fue significativa; mide intención, no conversión) | Leer textos completos (tamaños de efecto); buscar evidencia de seguros; ficha de F-519 corregida con autorización del usuario (2026-10-12) |
+| 8 | 2026-10-12 | 💡 **Aporte del usuario:** serie "OECD Artificial Intelligence Papers" | §16 nueva; F-936 a F-940 (productividad, trabajo y agentes); la serie confirma ganancias por tarea y modestas en el agregado | Leer los PDF completos; buscar la parte de la serie sobre adopción en pymes y América Latina |
+| 9 | 2026-10-12 | 🔁 **Pedido del usuario:** otros dominios del diseño con impacto actual: servicios, políticas públicas y salud (`/trinidad`) | §17 nueva; 31 fuentes (F-947 a F-977); evidencia causal en simplificación de trámites, incluido un experimento en Lima | Ver la magnitud del experimento de Lima; buscar evaluaciones causales de diseño de servicios en aseguradoras; verificar el NPS de Rimac en su memoria |
 
 ---
 
@@ -975,939 +1002,29 @@ Una regla solo asciende aquí cuando sobrevivió al menos a una búsqueda advers
 
 ---
 
-## 10. 🔁 Iteración 2 (2026-07-29) — confrontación de las hipótesis heredadas
+## 10-17. Secciones movidas a nodos de dominio (2026-10-25)
 
-Corrida de `/trinidad` con mandato explícito de **confrontar antes que buscar novedad**. Los cinco
-pendientes que dejó la iteración 1 se atacaron uno por uno. Las tres pistas se mantienen separadas.
+El nodo creció a más de 2.200 líneas. Para que se pueda mantener y buscar, las iteraciones 2 a 9 pasaron a nodos de
+dominio con su numeración original. Este nodo queda como índice y criterio común del diseño: alcance (§0), síntesis y
+escala de madurez (§5), hipótesis (§6), reglas (§7) y bitácora (§8).
 
-**Resumen de la corrida en una frase por pista:**
-
-- 🔬 **Empírica**: la evidencia de generative UI **por fin llegó**, y dice exactamente lo que la
-  teoría de 2004 predecía — gusta en la primera sesión y falla en todo lo que sostiene el uso
-  repetido.
-- 📱 **Social**: la hipótesis del desfase latinoamericano **era falsa**, y su refutación vino de
-  conducta corporativa, no de conversación.
-- 📈 **Negocio**: el ROI del diseño **no se corrigió, se recicló** — cayó el 671% y ocupó su lugar
-  un 135% igual de modelado.
-
-### 10.1 🔬 Generative UI: la evidencia llegó y se partió en dos mitades limpias
-
-La iteración 1 clasificó la generative UI como 🔴 *propuesta sin respaldo independiente* y lo fundó
-en literatura de hace 20 años (Findlater & McGrenere, F-247). En estos meses aparecieron **siete
-piezas nuevas**, y el resultado no es que la clasificación estuviera mal: es que ahora se puede
-partir el claim en dos, y cada mitad tiene un veredicto distinto.
-
-**Mitad que gana — "gusta más":**
-
-- El paper insignia (F-380, Leviathan/Valevski, Google) muestra preferencia humana abrumadora frente
-  a la salida markdown de un LLM. ⚠️ Tres descuentos que el titular no lleva: es **preprint sin
-  revisión por pares**, la línea base es **texto plano** (un rival deliberadamente débil), y **sus
-  propios autores admiten que los resultados son peores que los de expertos humanos**, "al menos
-  comparables en el 50% de los casos". Un 50% de empate contra un humano se está comunicando como
-  una victoria.
-- La versión peer-reviewed existe y es más seria: hasta **72% de preferencia** sobre interfaces
-  conversacionales en tareas densas en información (F-381, Findings of ACL 2026). Sigue siendo
-  **preferencia declarada en sesión única**.
-
-**Mitad que pierde — "funciona mejor":**
-
-- **138 pantallas** generadas por Figma, Banani y Stitch, evaluadas contra las 10 heurísticas de
-  Nielsen (F-382, CHI 2026): baja tasa de soporte justo en **H5 prevención de errores, H7 eficiencia
-  de uso, H9 recuperación de errores y H10 ayuda/documentación**. Es decir, **falla precisamente en
-  los atributos que solo importan cuando el usuario vuelve** — y brilla en los que se juzgan de un
-  vistazo. Esa es la firma exacta de un artefacto optimizado para la primera impresión.
-- Una revisión sistemática (F-384) mide el defecto de base: **prompts idénticos producen interfaces
-  sustancialmente distintas, incluso entre ejecuciones repetidas de la misma herramienta**. La
-  inconsistencia **no es inmadurez del modelo: es una propiedad del paradigma**.
-- La comunidad HCI produjo contrapeso publicado, no solo tuits: un position paper explícito
-  *Against Generative UI* (F-383), el traslado del marco de deuda técnica oculta a las interfaces
-  maleables (F-385), y un reencuadre útil de Microsoft Research (F-386): con generative UI **el
-  objeto de usabilidad deja de ser la interfaz y pasa a ser el generador**.
-
-⭐ **Lo que esto le hace a H3.** La hipótesis predecía: *gana en preferencia en la sesión 1, pierde
-en tiempo de tarea y aprendibilidad a lo largo de ≥5 sesiones.* La primera mitad está **confirmada**.
-La segunda no está confirmada — pero sus dos precondiciones causales (inconsistencia entre
-ejecuciones, ausencia de andamiaje de error y ayuda) **ya están medidas**. H3 pasa a `parcial`.
-
-⚠️ **Y el hallazgo negativo que vale tanto como los positivos:** tras dos iteraciones buscándolo,
-**sigue sin existir un solo estudio longitudinal independiente de generative UI**. Toda la evidencia
-favorable la producen los fabricantes y mide una sola sesión. Los autores de F-382 lo declaran ellos
-mismos como limitación. **Un paradigma se está adoptando con evidencia que, por construcción, no
-puede detectar su modo de falla principal.**
-
-### 10.2 🔬📱 Service design: no está en silencio, está en otra tribuna — y en crisis según los suyos
-
-La iteración 1 registró un hallazgo negativo (🧊: el service design no aparece en la conversación
-social) y lo dejó como H18 con una lectura optimista: *silencio = madurez*. La pasada propia
-encuentra las dos mitades, y la optimista **no gana**.
-
-**A favor de "existe y está institucionalizado":**
-
-- El gobierno británico comisionó y publicó una **revisión de evidencia sobre diseño público**
-  (PDER, F-387): tres revisiones de literatura por un equipo académico interdisciplinario más un
-  banco de casos, con evidencia sobre outcomes (efectividad, innovación, eficiencia) y sobre
-  barreras institucionales (liderazgo, capacidad, financiamiento, oportunidad de iterar). ⚠️ Con un
-  detalle que la vuelve menos útil de lo que parece: **se redactó entre sept-2023 y mar-2024 y se
-  publicó en jul-2025** — su corpus es **anterior a la IA generativa**.
-- La infraestructura sigue viva: SDN (2004), conferencia global 2026, y una edición de *Touchpoint*
-  titulada precisamente "From AI to Synthetic Services" (F-395).
-- **Y hay tribuna local**: existe una comunidad de service design en **Lima desde junio de 2017**,
-  activa en 2026 con su Jam de 48 horas (dentro del Global Service Jam simultáneo en 85 ciudades) y
-  sesiones periódicas (F-394). Directamente relevante para el proyecto: **el service design en Perú
-  no hay que fundarlo, hay que encontrarlo.**
-
-**En contra de "es madurez":**
-
-- Búsqueda adversarial explícita: una figura reconocida *dentro* de la disciplina describe el campo
-  en "una verdadera **crisis de la práctica**" (F-393), atribuida a que las organizaciones
-  invirtieron en diseño durante el crecimiento **sin posicionar los equipos ni demostrar valor**, y
-  a que el design thinking no cumplió su promesa. Es el mismo diagnóstico que la pista de negocio de
-  la iteración 1 encontró en las consultoras (IDEO −67%, Veryday cerrada, R/GA a PE).
-- **No existen métricas públicas de membresía de SDN** ni de presupuesto de service design en
-  organizaciones. Se buscaron y no aparecieron: H18 **no se puede cerrar con dato duro en ninguna
-  dirección**.
-
-⭐ **Veredicto honesto:** *silencio social ≠ irrelevancia* queda **respaldado**. *Silencio social =
-madurez* queda **sin respaldo, y con contraevidencia interna**. La lectura que sobrevive es la
-tercera: el service design tiene instituciones, evidencia y comunidad, pero **no tiene un relato con
-el que participar de la conversación identitaria del gremio** — y por eso es invisible justo en el
-momento en que el gremio decide quién es. H18 → `parcial`.
-
-### 10.3 📈 Design systems y productividad: una cifra reciclada y un mecanismo que reconcilia
-
-**Lo que no apareció (y se buscó):** ninguna replicación independiente del efecto de un design
-system sobre el tiempo de desarrollo. **H6 sigue abierta tras dos iteraciones de búsqueda.**
-
-**Lo que sí apareció:**
-
-- **Quinta cadena de eco de cita.** El "**135% de ROI**" que circula en 2026 no es un estudio: es una
-  **calculadora** publicada en 2022 (F-397) que modela US$646.000 → US$1.517.400 de ahorro estimado
-  a cinco años, alimentada con cifras autorreportadas por la industria. Nadie ejecutó y midió.
-  ⭐ **El patrón importa más que la cifra**: cuando el 671% se desmontó, la industria **no dejó de
-  citar cifras — cambió de cifra**. De ahí sale H22 y la regla C17.
-- **Dato de supervivencia**, que es más informativo que cualquier ROI: la satisfacción con el buy-in
-  cae de 42% a 32% interanual y **solo ~40% de los design systems sigue activo pasados 18 meses**
-  (F-396). ⚠️ Fuente con interés del emisor directo (vende la herramienta) — lo que hace *más*
-  creíble el dato negativo, no menos.
-- ⭐ **El hallazgo más valioso de la corrida para el resto del proyecto: el impuesto de
-  verificación.** La iteración 1 dejó abierta la divergencia ⚔️ entre METR (−19% de velocidad real
-  en devs expertos) y el preprint de IA alineada a design system (−46/−69% de time-to-delivery), y
-  aventuró a mano que la diferencia estaba en la madurez del código base. Ahora eso tiene nombre y
-  cifras (F-388): **~4,3 minutos de verificación por sugerencia para un senior vs. ~1,2 para un
-  junior, escalando con la madurez del código base hasta exceder el ahorro de generación**; juniors
-  ganan 30-40% pero con atrofia de habilidad. **Los dos estudios no se contradicen: miden extremos
-  opuestos de la misma curva.** ⚠️ Preprint sin revisión por pares — es la mejor explicación
-  disponible, no un hecho establecido (H19).
-
-### 10.4 📱 El barrido en español y portugués: H17 refutada, y lo que quedó vale más
-
-La iteración 1 declaró su sesgo anglosajón como limitación crítica y apostó a H17: *el ciclo
-identitario del gremio llega a LatAm desfasado, atenuado, o el mercado local ni participa.*
-**Es falso en las tres formas.**
-
-- **Adopción: LatAm va por delante, no por detrás.** El estudio brasileño (F-389, Môre + IBPAD,
-  **N=823 profesionales**, nov-2025) reporta **94% de adopción de IA** entre diseñadores brasileños
-  y 66% de uso diario — **por encima del 89% anglosajón** (F-280). Es, además, **la única evidencia
-  local con muestra propia** hallada en toda la corrida.
-- **Conducta: la compresión del rol ya se ejecutó en la región.** MercadoLibre —la empresa
-  latinoamericana más valiosa en bolsa— desvinculó **119 personas del área de UX** (32 en Argentina)
-  en una reestructuración que **integra explícitamente los roles de diseño y contenido** apoyándose
-  en IA; los perfiles más golpeados fueron **UX writers y especialistas de contenido** (F-391).
-  ⭐ Aplicando C6 (contar conducta, no volumen): esto pesa más que todo el discurso anglosajón sobre
-  "el fin del UX designer" junto, porque **es una decisión corporativa fechada y documentada, no una
-  queja de LinkedIn**.
-  ⚠️ **Corregido en la iteración 3 — leer junto con §11.6 y C21.** MercadoLibre **desmintió
-  oficialmente** la atribución a IA: declaró que fue una "reorganización interna para integrar
-  Diseño y Contenido" y que representó "menos del 0,09% de su plantilla de más de 125.000
-  empleados" (F-419), mientras ex-empleados sostienen que parte de su trabajo era entrenar los
-  sistemas que los reemplazaron. **El despido es un hecho; la causa está en disputa.** Deja de ser
-  "conducta corporativa limpia" y pasa a ser **caso contestado**, con el mismo descuento por
-  *scapegoating* que la iteración 1 aplicó al mercado anglosajón (F-282). **La refutación de H17 se
-  sostiene igual**, pero sobre otras patas: el estudio brasileño con muestra propia (F-389) y ahora
-  también Livspace en India (F-416). La ironía es que la iteración 1 registró que el daño se concentraba en
-  juniors; aquí el rol eliminado es **una especialización entera**.
-- **Discurso: existe, y es traducción.** El vocabulario anti-slop, la "fatiga visual post-IA" y el
-  neo-brutalismo circulan en medios masivos en español (F-390), y el debate identitario tiene sus
-  propios podcasts en español. Pero el material **cita cifras anglosajonas de emisores interesados**
-  —el 89% de Figma reaparece en prensa argentina y en escuelas españolas— **sin el descuento que la
-  propia fuente exige** (C4).
-
-⭐ **Lo que quedó vivo es mejor que la hipótesis refutada.** La distinción útil no es *anglosajón vs.
-LatAm* sino **conducta local vs. marco importado** (H20): la región **genera datos y decisiones
-propias** y **consume interpretación traducida**. Y de ahí sale el hallazgo más accionable para el
-proyecto: en Brasil, **60% de los diseñadores usa IA en cuentas personales sin lineamiento
-corporativo y solo 14% recibió capacitación de la empresa** (F-389). **El problema no es adopción,
-es gobernanza** (H21) — lo cual, en un negocio asegurador donde el dato del cliente es sensible por
-definición, no es un detalle de RRHH.
-
-⚠️ **Nota de honestidad sobre este barrido:** el dato duro local es **brasileño y argentino**. Para
-**Perú** solo se hallaron portales de empleo y una comunidad de service design (F-394): **no se
-encontró ningún estudio peruano con muestra propia** sobre diseñadores e IA. El sesgo geográfico se
-redujo, no se eliminó.
-
-### 10.5 📈 Figma antes del 5 de agosto: H13 sigue en pie y se resuelve en una semana
-
-Al 13-jul-2026 FIG cotizaba ~**US$23,57**, con rango de 52 semanas de **US$16,60 a US$142,92** —
-**~−83/−84% desde el pico y todavía bajo el precio de IPO (US$33)** — mientras el consenso de
-analistas apunta a US$30,56 a 12 meses, con 5 compras y **0 ventas** (F-398). El desacople que la
-iteración 1 identificó **se mantiene intacto**: 46% de crecimiento interanual y NDR de 139% (el más
-alto en más de dos años) conviviendo con una acción por debajo de su precio de salida.
-
-**H13 se resuelve el 5 de agosto de 2026** (reporte Q2) y en los 90 días siguientes. La condición
-está fijada de antemano: *si Figma reporta ≥40% de crecimiento y la acción no recupera sobre US$33,
-el mercado descuenta disrupción por IA, no ejecución.* La iteración 3 debe leerlo y cerrarla.
-
-### 10.6 Limitaciones de la iteración 2
-
-- ⚠️ **Ninguna de las 19 fuentes nuevas se leyó en texto completo.** El proxy devolvió **403 en
-  todos los intentos de lectura directa**: arXiv, ACM Digital Library, MDPI, gov.uk, IBPAD, Xataka.
-  Todo el §10 está construido sobre **abstracts y snippets de búsqueda**. Consecuencias concretas:
-  no se verificaron tamaños de muestra ni métodos línea por línea; **las cifras del PDER, del estudio
-  brasileño y de la revisión sistemática de consistencia deben revalidarse antes de publicarse en un
-  entregable**. Es la misma limitación de la iteración 1 y **no mejoró**: asumirla como estructural
-  del entorno, no como mala suerte.
-- **Autoría no verificada** en 6 de las 19 fuentes nuevas (F-381 a F-386, F-388): citadas por título,
-  venue y URL, sin inventar nombres.
-- **El barrido hispanohablante no alcanzó a Perú con dato propio** (ver §10.4).
-- **H18 quedó sin dato duro**: no hay métricas públicas de membresía ni de presupuesto de service
-  design. Se buscaron.
-- **La pista social sigue midiéndose por frecuencia y no por validación**: sin acceso a X ni Reddit,
-  no se pudieron contar reacciones ni leer hilos de primera mano. La compensación deliberada de esta
-  iteración fue **apoyarse en conducta observable** (despidos de MercadoLibre, eventos con fecha de
-  Service Design Lima, control de transparencia de Apple en la iteración 1) en vez de en volumen —
-  lo cual es más sólido, pero mide otra cosa.
-- **H16 (degradación del reporting) no se pudo avanzar** en esta corrida.
-
----
-
-## 11. 🔁 Iteración 3 (2026-08-02) — la iteración en que el node se auditó a sí mismo
-
-Corrida de `/trinidad` con el mismo mandato de **confrontar antes que buscar novedad**. Las tres
-pistas se mantienen separadas. La corrida terminó siendo, sobre todo, un ejercicio de honestidad
-hacia adentro: el mejor hallazgo de la iteración anterior no sobrevivió a la regla que el propio
-node aplica a los demás.
-
-**Resumen de la corrida en una frase por pista:**
-
-- 🔬 **Empírica**: el mecanismo que la iteración 2 celebró **no tiene fuente** — y las dos ausencias
-  que el node arrastra (longitudinal de generative UI, replicación de design systems) llegaron a su
-  tercera confirmación consecutiva.
-- 📱 **Social**: la sospecha sobre el corpus hispanohablante era correcta y **se quedó corta** — no
-  solo cita lo anglosajón interesado, cita autoridades que no dijeron lo que se les atribuye.
-- 📈 **Negocio**: el ROI del diseño **no rota, acumula** — las cinco cifras desmontadas siguen vivas
-  en paralelo, ninguna retirada; y H13 llega a su fecha de vencimiento con la condición más limpia
-  que ha tenido.
-
-### 11.1 🔬 Tercera ausencia consecutiva: H3 y H6
-
-**Generative UI (H3).** Tres búsquedas dirigidas ("longitudinal", "multi-session", "between-subjects
-≥5 sesiones") y ningún estudio que califique. Lo más cercano: F-399, que compara cuatro condiciones
-en horizonte corto (no repite tarea con la misma persona), y F-400 (ACM DIS 2025, N=37, journaling
-de una semana), que es **formativo y cualitativo** — produce datos ricos sobre cómo los
-profesionales usan la herramienta, pero **no compara generative UI contra UI estática en tiempo de
-tarea ni en aprendibilidad**, que es lo único que movería la hipótesis.
-
-**Design systems (H6).** Ninguna replicación independiente, por tercera vez. Lo que sí cambió es el
-estatus del estudio existente: **F-259 dejó de ser preprint y fue aceptado en SBES 2026** (venue con
-arbitraje por pares de la SBC). Sube el rigor del estudio; **no sube su generalizabilidad** — misma
-muestra, misma empresa, sin devs externos. ⭐ *El campo institucionaliza el mismo estudio en vez de
-replicarlo*, mientras sigue publicando calculadoras: F-425 usa el 135% de 2022 como método vigente
-para "medir el ROI de un design system en 2026".
-
-⚠️ **Lo que estas dos ausencias ya son.** Tres barridos independientes, con términos distintos, en
-tres momentos distintos, y cero resultados en ambos casos. Eso deja de ser azar de búsqueda y pasa a
-ser una **propiedad del campo**: se están adoptando dos paradigmas (interfaces generadas, design
-systems como palanca de productividad) con una base de evidencia que, por construcción, no puede
-detectar su modo de falla principal. Aplicando C7, la ausencia es el hallazgo — y a la tercera, es
-un hallazgo sólido.
-
-### 11.2 🔬⚠️ El impuesto de verificación: el node se desmonta a sí mismo
-
-**Este es el hallazgo central de la iteración 3, y es una corrección.**
-
-La iteración 2 cerró celebrando que la divergencia ⚔️ de productividad con IA —METR (−19% de
-velocidad real en devs expertos) vs. preprint DS-aware (−46/−69% de time-to-delivery)— por fin tenía
-un mecanismo reconciliador con nombre y cifras: el **impuesto de verificación**, ~4,3 min por
-sugerencia para seniors vs. ~1,2 para juniors, escalando con la madurez del código base.
-
-**Esa cifra no tiene fuente primaria rastreable.** El rastreo la encuentra repetida casi palabra por
-palabra en Sonar, Faros AI, Augment Code, Entrepreneur y mariothomas.com; el punto más profundo
-alcanzable es un artículo de **DZone** (F-404) que dice literalmente *"in a recent study of 250
-developers across five organizations…"* **sin nombrar autor, institución ni enlazar el estudio**. No
-existe paper, preprint ni informe con ese N y esas cifras. Y el preprint que el node citaba como
-mecanismo (F-388) resultó ser de **autor único** y de naturaleza **sintética** — un marco teórico
-que cita cifras de terceros, **no un experimento propio con muestra declarada**.
-
-⭐ **Por qué importa más que la cifra.** Es la **sexta cadena de eco de cita** del node (§2.5) y la
-primera que estaba *adentro*. Las cinco anteriores eran ajenas: el node las cazó aplicando C3 y C17.
-Esta entró sin resistencia, y la razón es específica y generalizable: **cerraba una herida abierta**.
-Resolvía una contradicción que el node arrastraba desde la iteración 1, y esa condición —no lo
-espectacular de la cifra— es lo que bajó la guardia. De ahí sale **C20** y la hipótesis **H24**, que
-predice que los próximos errores del node volverán a concentrarse en hallazgos reconciliadores.
-
-**Qué queda en pie y qué se cae.**
-
-| Afirmación | Estado tras la iteración 3 |
-|---|---|
-| La IA desplaza esfuerzo de generación hacia verificación | ✅ **Se sostiene** — telemetría independiente con N grande: **+98% de PRs y +91% de tiempo de revisión** (F-406) |
-| La magnitud es 4,3 min (senior) vs. 1,2 min (junior) | ❌ **Se cae** — sin fuente primaria (F-404) |
-| El impuesto crece monótonamente con la seniority | ❌ **Se rompe** — F-407 (400 revisores, 11.429 revisiones): la aprobación **sube +14,5 pp** a través de deciles de exposición; **más experiencia acumulada → menos escrutinio**, no más |
-| Existe un experimento que manipule madurez del código base como factor | ❌ **No existe** — todo lo disponible es yuxtaposición narrativa post-hoc de estudios distintos |
-
-⚠️ **Alerta de blindaje.** Existe un preprint riguroso titulado *The Verification Tax: Fundamental
-Limits of AI Auditing in the Rare-Error Regime* (F-405), que es un **paper teórico-estadístico sobre
-límites de auditoría de calibración de modelos** y **no tiene ninguna relación** con tiempos de
-revisión de código. Se registra explícitamente porque una búsqueda futura por "verification tax"
-lo devolverá y **podría prestarle su autoridad a una cifra que no la tiene** — que es exactamente el
-mecanismo de C19.
-
-De la inversión del signo (más exposición → menos escrutinio) sale **H26**, que si se sostiene
-cambia el diseño de cualquier control de calidad sobre trabajo asistido por IA: **el riesgo no está
-en el novato que no sabe revisar, sino en el veterano que ya se acostumbró.**
-
-### 11.3 🔬 H5: llegó el estudio que pedía, y la hipótesis acierta el signo pero falla la escala
-
-H5 predecía que en cualquier estudio que midiera **a la vez** desempeño objetivo y percibido, la
-mejora subjetiva excedería a la objetiva en **≥20 pp**. Era "la hipótesis de mayor valor
-destructivo" del node.
-
-Apareció el estudio del tipo exacto que pedía, y es la mejor fuente nueva de esta iteración:
-**F-401** (*Computers in Human Behavior*, vol. 175, peer-reviewed, Study 1 + réplica interna,
-**N=452**). Con asistencia de IA, el desempeño objetivo en razonamiento lógico sube **~3 puntos**
-sobre la norma poblacional y la auto-estimación sube **~4 puntos**. **La brecha existe y va en la
-dirección predicha, pero es de un solo dígito — no de ≥20 pp.** Hallazgo adicional notable: el
-efecto Dunning-Kruger **desaparece** con uso de IA — la herramienta nivela el desempeño real sin
-corregir la sobreestimación.
-
-**F-402** replica el diseño ideal (objetivo + percibido + fisiológico: rúbrica, NASA-TLX, EEG,
-eye-tracking, EDA, HRV) en dominio de código, multisitio: con IA, razón θ/α de EEG más baja y
-parpadeo más alto, consistente con **menor compromiso cognitivo al delegar**.
-
-⭐ **Lo honesto es decir que el node se pasó de rosca.** El umbral de ≥20 pp era una apuesta, no una
-predicción fundada, y venía de la brecha de ~39 puntos del RCT de METR (C11) — un caso extremo
-tratado como si fuera el caso típico. **C11 sigue en pie** (desconfiar del autorreporte de
-productividad), pero su magnitud debe leerse como techo, no como norma. H5 pasa a `parcial` con el
-umbral marcado para reformulación. Sigue sin existir la medición en el dominio propio: **ningún
-estudio mide objetivo y percibido en design systems o madurez de diseño**.
-
-### 11.4 🔬 H7: la dicotomía puede estar mal planteada
-
-**F-403** (CHI 2026, peer-reviewed, N=48, 10 apps, Material 3 vs. Material 3 Expressive) encuentra
-fijación visual correcta **33% más rápida**, tarea **20% más rápida** **y** calificaciones más
-positivas. Es decir: el rediseño mejoró **fluidez y estética a la vez**.
-
-No es el experimento que H7 pide (aislar las dos variables), pero es informativo de otro modo:
-sugiere que en sistemas de diseño maduros **fluidez y atractivo no suelen ser un trade-off**. La
-formulación "fluidez *contra* ornamento" describe bien un caso de falla conocido (Liquid Glass,
-F-272, donde el ornamento se comió el contraste) y mal el caso general. **C12 no se toca** —la
-evidencia de que buena parte del "efecto estética" es fluidez de procesamiento sigue firme (F-249)—
-pero **H7 necesita reformularse antes de seguir buscándola**: la pregunta útil no es *¿cuál gana?*
-sino *¿en qué condiciones se sacrifica una por la otra?*
-
-### 11.5 📱 La auditoría hispanohablante: H20 al 100%, y algo peor que el sesgo del emisor
-
-La iteración 2 dejó H20 como su hipótesis más prometedora: *la conducta es local, el marco es
-importado*, con la predicción de que **>70%** de las cifras citadas en piezas hispanohablantes de
-tendencias 2026 vendrían de emisores anglosajones con interés comercial.
-
-**Auditoría de ~20 piezas en español y portugués. Resultado: 13/13 cifras con atribución (100%)
-provienen de emisores anglosajones con interés comercial directo** — Gartner, Forrester, Baymard,
-Google, Designer Fund, Adobe, Canva, Pinterest. **Cero** piezas citaron un estudio, encuesta o dato
-con muestra propia en español o portugués. **H20 pasa a `respaldada`, con la predicción superada.**
-
-| Cifra citada | Emisor atribuido | Interés comercial | Nota |
-|---|---|---|---|
-| "+60% de tareas de diseño con IA para 2026" | Gartner | vende investigación | ⚠️ **no rastreable** (F-418) |
-| "+80% de productos con IA generativa en la capa de interfaz" | Gartner | ídem | ⚠️ **no rastreable** |
-| "68% de empresas con design systems asistidos por IA" | Gartner | ídem | ⚠️ **no rastreable** |
-| "$1 en UX devuelve $100" | Forrester | reporte tras paywall | ya desmontada en iter. 1 (F-268) |
-| "~70% de abandono de carrito por usabilidad" | Baymard | vende informes por suscripción | — |
-| Adopción de IA 54% (2025) → 91% (2026) | Designer Fund (VC) | tesis de inversión | F-410 |
-| Claude 78% vs. ChatGPT 65% entre diseñadores | Designer Fund | ídem | F-410 |
-| "Cansancio de la perfección IA" como tendencia | Pinterest, Canva, Adobe | venden generación con IA | F-411 |
-| "+30% de búsquedas de texturas realistas" | Canva | sobre su propia base | no auditable |
-
-⭐ **Y el hallazgo que no estaba en la hipótesis: tres de esas cifras se atribuyen a un Gartner que
-nunca las publicó.** La búsqueda del reporte primario (F-418) encontró predicciones reales de
-Gartner con "60%", pero sobre **temas distintos** (abandono de proyectos de IA, equipos de
-ingeniería más pequeños, adopción de agentes) — **ninguna sobre tareas de diseño**. Esto es un fallo
-de un orden peor que el sesgo del emisor: contra el emisor interesado sirve descontar (C4); contra
-la **autoridad prestada** descontar no alcanza, porque no hay nada que descontar. De ahí salen
-**C19** y **H23**.
-
-⚠️ **Matiz honesto que corrige el titular hacia abajo.** De las ~20 piezas, **solo 5 anclan sus
-afirmaciones a alguna cifra con fuente nombrada**. Las otras **15 (75%) no citan absolutamente
-nada** — ni bueno ni malo: afirman tendencias ("el minimalismo sigue ganando fuerza", "la tipografía
-audaz rompe normas") sin ningún aparato de evidencia. **El problema del corpus regional no es solo
-importar el marco: es que tres cuartas partes no fingen siquiera tener una fuente.** De ahí sale
-**H25**, que probablemente determina más el nivel de la conversación regional que H20 misma.
-
-### 11.6 📱 El eje se normaliza — y el caso testigo se disputa
-
-**Lo que cambió en el eje dominante.** La iteración 2 encontró el gremio en modo ansioso-defensivo.
-La iteración 3 encuentra el mismo eje 🔥 pero con dos movimientos:
-
-1. **Normalización institucional.** Figma Config 2026 (23-25 jun, +8.000 asistentes) integró la IA
-   como *default*, no como amenaza: **Figma Make** (con Claude), **Figma Motion**, 20+ herramientas
-   de imagen (F-412). El registro pasó de *"¿nos va a reemplazar?"* a *"así se trabaja ahora"*. Es
-   un eje nuevo en la tabla de §3.
-2. **Anticuerpo del propio ciclo.** El discurso "el diseño ha muerto" sigue caliente, pero **ya
-   genera su propia refutación desde adentro**: múltiples piezas de 2026 lo llaman "el truco de
-   engagement más viejo del mundo" y documentan que se repite cada pocos años (F-415). La
-   iteración 1 estableció que el ciclo es **estacional** (C5); la iteración 3 muestra que **la
-   comunidad lo nombra activamente como manipulación retórica**, no solo que se repita.
-
-**Y la corrección adversarial más importante de la pista social: MercadoLibre desmintió.** La
-iteración 2 usó los 119 despidos de UX como **el ejemplo más limpio de C6** ("contar conducta, no
-volumen") para refutar H17. La búsqueda adversarial de esta iteración encontró el desmentido
-oficial: la empresa declara que fue una "**reorganización interna para integrar Diseño y
-Contenido**" y que representó "**menos del 0,09% de su plantilla** de más de 125.000 empleados"
-(F-419); ex-empleados sostienen que parte de su trabajo era entrenar los sistemas que los
-reemplazaron.
-
-⭐ **El despido es un hecho; la causa está en disputa — y era la causa la que hacía el argumento.**
-Es el mismo patrón de *scapegoating* que Gallup documentó en el mercado anglosajón (F-282), ahora en
-español y en la dirección opuesta: allá las empresas **atribuían** despidos a la IA para justificarse,
-aquí la empresa **niega** la atribución para no cargar con el costo reputacional. En ambos casos la
-declaración corporativa está interesada. De ahí sale **C21**.
-
-**La refutación de H17 se sostiene igual**, pero sobre otras patas: el estudio brasileño con muestra
-propia (F-389, N=823) y ahora también **Livspace en India** (~1.000 despidos, ~12% de la plantilla,
-funciones de diseño incluidas — F-416), que amplía el patrón de compresión del rol a un tercer
-mercado emergente. ⚠️ Con una ironía que refuerza H20: **la conducta es india, la cobertura es solo
-en inglés.**
-
-### 11.7 📱 Seniority, y el negocio de los dos bandos
-
-**H10 pasa a `parcial`** con la primera evidencia segmentada por seniority en tres iteraciones. No es
-cuantitativa, pero viene de una plataforma con **verificación de identidad corporativa** (Blind,
-F-414), lo que la hace más creíble que un hilo anónimo: seniors describen el mercado como *"pésimo
-si eres junior o recién graduado; si eres senior o superior, no es ideal pero está cerca de lo
-normal"*. Consistente con F-280/F-301, ahora con testimonio por nivel en vez de encuesta agregada.
-Sigue sin existir la encuesta segmentada por años de experiencia **con N reportado**.
-
-**H11 pasa a `parcial`, y se amplía.** Auditoría de n≈8 piezas del ciclo "UX is dead": **~60-70%
-tiene incentivo comercial identificable** en el formato o el publisher — bootcamp, Substack de pago,
-YouTube monetizado, agencia de contenido (F-415). Proporción aproximada sobre muestra de
-conveniencia, declarada como tal.
-
-⭐ **Lo que no estaba en la hipótesis: el discurso que *corrige* el pánico también tiene modelo de
-negocio.** Varias de las piezas que dicen "dejen de decir que el diseño murió" son ellas mismas
-newsletters o bootcamps que necesitan tráfico. **El descuento por incentivo (C4) aplica a los dos
-bandos, no solo al alarmista** — y eso significa que el volumen del debate identitario, en cualquier
-dirección, es una medida pobre del estado real del oficio.
-
-**H9 sigue `abierta`.** No apareció medición nueva específica de diseñadores. Sí un patrón análogo en
-población general española que refuerza el mecanismo: **49% rechaza o expresa preocupación** por la
-IA a inicios de 2026 mientras **82% ya la usa** para trabajar mejor (F-417). Es analogía de refuerzo,
-no confirmación: mide otra población.
-
-**H21 sigue `abierta`, y por tercera vez en blanco.** No existe (o no es alcanzable) un estudio
-peruano ni hispanoamericano con muestra propia sobre *shadow AI* en diseño/producto. Lo más cercano:
-EY reporta que 70% de grandes empresas peruanas subirá presupuesto de IA (n=250 directivos) — pero
-eso mide **adopción organizacional, no uso sin lineamiento**. ⭐ **Recomendación operativa: dejar de
-barrer genéricamente.** Tres iteraciones con términos distintos y cero resultados no distinguen "no
-existe" de "existe tras un muro que el proxy no cruza". Para moverla hace falta una fuente primaria
-distinta: contacto con una asociación de diseño peruana, o que el propio proyecto corra la medición
-interna. **Sigue siendo la hipótesis más accionable para el contexto Rimac** — un negocio asegurador
-donde el dato del cliente es sensible por definición no puede tener 60% de uso de IA en cuentas
-personales sin saberlo.
-
-### 11.8 📈 Figma en la víspera: H13 llega a su fecha con la condición más limpia que ha tenido
-
-**H13 se resuelve el 5 de agosto de 2026** — tres días después de esta corrida. Estado al corte:
-
-| Dato | Valor | Corte |
+| Secciones | Ahora en | Qué contienen |
 |---|---|---|
-| Precio de cierre FIG | **US$24,30** (bajo el IPO de $33) | 31-jul-2026 (viernes) |
-| Precio objetivo promedio | **~$40 (mar) → $31-33 (fin de jul)** ⚠️ dispersión real entre compiladores ($30,56 / $32,67 / $36,11) | jul-2026 |
-| Recomendaciones | **Primera venta** entre 16 casas (antes 0 ventas) | 19-jul-2026 |
-| Guidance oficial Q2'26 | **$348-350M, ~40% YoY** | dado en el call de Q1 |
-| Paid customers Q1'26 | ~690.000, **+54% YoY** | 31-mar-2026 |
+| §10, §11, §13, §14, §15 | [[diseno-producto-digital]] | Confrontación de hipótesis (iteraciones 2, 3 y 5), lo más relevante en producto digital (6) y efecto medido en conversión y retención (7) |
+| §12, §16 | [[innovacion-evidencia]] | Apertura del dominio de innovación (4) y la serie de la OCDE sobre IA, productividad y trabajo (8) |
+| §17 | [[diseno-servicios-politicas-salud]] | Servicios, políticas públicas y salud (9) |
+| — | [[diseno-estrategico-organizacional]] | Nuevo (10): diseño como función de negocio y madurez de diseño |
+| — | [[diseno-producto-fisico-industrial]] | Nuevo (10): diseño industrial, empaque y producto físico |
+| — | [[diseno-espacios-ciudad]] | Nuevo (10): espacios, arquitectura y ciudad |
+| — | [[diseno-sostenibilidad-circularidad]] | Nuevo (10): ecodiseño, circularidad y sistemas |
+| — | [[diseno-social-participativo]] | Nuevo (10): co-diseño, diseño social y de futuros |
+
+Cuando una hipótesis o regla de este nodo cite "§11.3" u otra sección movida, el texto está en el nodo de la tabla.
 
-⭐ **Con el guidance oficial en la mano la prueba queda perfectamente limpia**: *si el reporte del
-5-ago cumple o supera $348-350M (~40% de crecimiento) y la acción aun así no recupera sobre US$33,
-el mercado descuenta disrupción por IA, no ejecución.* La iteración 4 debe leerlo y cerrarla — es la
-única hipótesis del tablero con fecha de vencimiento, y ya venció.
-
-**Señal nueva y más fuerte que en la iteración 2**: la aparición de la primera recomendación de venta
-y la caída sostenida del precio objetivo indican que el consenso se está moviendo de "comprar con
-cautela" a un reparto más poblado de *holds*. Movimiento en ambas direcciones: BofA reinstauró Buy
-$30 (tesis: "la IA es más *tailwind* que *headwind*"), **RBC cortó a $22** tras Config 2026
-cuestionando el margen operativo no-GAAP guiado de solo **~9% por gasto en cómputo de IA** — es
-decir, el escepticismo ya no es solo sobre la demanda, es sobre **la economía unitaria de responder
-con IA** (F-421).
-
-⭐ **Y el evento corporativo que le da cuerpo al descuento**: el CPO de Anthropic **renunció a la
-junta de Figma el 16-abr-2026**, el mismo día en que trascendió que el siguiente modelo incluiría
-herramientas de diseño competidoras; al día siguiente se lanzó **Claude Design**, con **+1M de
-usuarios en su primera semana** (F-429). La caída de 6-7,7% que el node ya tenía registrada (F-318)
-tiene detrás un hecho fechado y divulgado a la SEC, no solo un sentimiento de mercado.
-
-**H16 sigue `parcial`, sin movimiento nuevo en Figma**: el Q1'26 reportó NDR (139%) y todos los
-tramos de paid customers. Pero la tendencia gana un tercer caso fuera de Figma: **Accenture no
-reporta Song como segmento SEC** (F-428), lo que vuelve "¿Song crece?" **estructuralmente no
-respondible con datos públicos** — el mismo mecanismo que la fusión de segmentos de Adobe. Y Webflow
-sumó un **segundo layoff (~20% de la plantilla, may-2026)** sin publicar ARR desde 2023.
-
-### 11.9 📈 El ROI del diseño no rota: acumula. Y H15 recibe su primer contraejemplo
-
-**H22 predecía que esta iteración encontraría una cifra nueva ocupando el lugar del "ROI del
-diseño". No la encontró — y lo que encontró es peor.** Las cinco cifras ya desmontadas **siguen
-todas vivas, circulando en paralelo**, cada una en su nicho de contenido, sin corrección alguna:
-
-- **"$1 → $100" de Forrester (2016, tras paywall)**: descrito textualmente en 2026 como **"el
-  benchmark estándar para justificar presupuestos de diseño"** (F-423).
-- **Nueva capa de conflación**: el "83% de aumento de conversión por 10% de inversión en UX"
-  atribuido a Nielsen y el "$1 ahorra $10 en desarrollo y $100 en mantenimiento" atribuido a
-  Clare-Marie Karat — **ambas de origen anterior al año 2000**, recirculando sin fecha en contenido
-  de 2026 (F-424). **Confirma la sospecha de la iteración 1**: el "100x de UX" conflaciona una regla
-  de ingeniería de software con un ROI de inversión en diseño.
-- **McKinsey +32/+56 pp (2018)**: sigue siendo la cifra, y en al menos un caso aparece **mal fechada
-  como "McKinsey 2026"** — la cadena de eco no se corrige, **empeora en precisión**.
-- **DMI Design Value Index**: circulan **228% y 211% mezclados como si fueran el mismo estudio**
-  (son ediciones distintas, 2013 y 2016); **no existe edición posterior a 2016**. Diez años citando
-  un índice que dejó de publicarse.
-- **135% de design systems**: la calculadora de 2022 (F-397) sigue siendo la cifra que un vendor usa
-  para "medir el ROI de un design system en 2026" (F-425).
-
-⭐ **Ningún divulgador retiró ninguna cifra tras el cuestionamiento.** Eso reformula H22 y corrige
-**C17**: la hipótesis de la *rotación* era demasiado generosa con el campo — suponía que responde a
-la refutación cambiando de argumento. **No responde en absoluto: acumula.** (Nota metodológica
-honesta: la rotación 671%→135% fue un evento de *años*; cuatro días entre corridas no dan margen
-temporal para observar una nueva. La reformulación propone medir **semestre a semestre**.)
-
-**H15 pasa a `parcial` con su primer contraejemplo en tres iteraciones**: **R/GA reporta +30% H2'25
-vs. H1'25 y +25% YoY en Q1 2026** (F-422) — el único crecimiento de doble dígito hallado en el
-universo de consultoras/agencias de diseño desde que existe el node. ⚠️ Con tres descuentos que lo
-dejan **dentro de la cláusula de escape que la propia hipótesis preveía**: es autorreportado (empresa
-privada, sin filing auditable), R/GA **nunca fue consultora de diseño puro** (agencia
-digital/publicitaria con práctica de diseño), y la propia nota enmarca el giro como **pivote a IA y
-consolidación**, no como recuperación del modelo. La predicción central sigue sin refutarse: **tras
-tres iteraciones no ha aparecido ninguna consultora de diseño pura con crecimiento auditado**.
-
-**H14 sigue `abierta`, con la evidencia adversarial más fuerte de la corrida.** La ronda de Lovable a
-$13,2B **seguía sin cerrar** al 2-ago-2026 (F-426); el ARR autorreportado subió de ~$400M a ~$500M
-con 146 empleados. Pero lo más informativo es una **conducta, no una cifra**: preguntada de forma
-directa, **Lovable se negó a compartir su tasa de churn y su split mensual/anual** (F-427). No es que
-el dato no exista — la empresa decidió no publicarlo. Barclays estima **tráfico −40% desde el pico** y
-una valuación implícita de **$1,8B**, entre 3x y 7x por debajo de la narrativa de ronda. La compañía
-sostiene NDR >100%, y un analista independiente señala la falla que el node ya anticipó: **NDR >100%
-es compatible con churn masivo si los que quedan gastan mucho más.**
-
-### 11.10 Limitaciones de la iteración 3
-
-- ⚠️ **Tercera iteración consecutiva sin leer un solo texto completo.** El proxy devolvió **403 en
-  todos los intentos** de lectura directa, en las tres pistas: arXiv, ACM DL, ScienceDirect,
-  gartner.com, sec.gov, x.com, reddit.com y la mayoría de los sitios hispanohablantes auditados.
-  Todo el §11 está construido sobre **abstracts y snippets de búsqueda**. ⭐ **Conclusión operativa
-  que la iteración 4 debe asumir: esto es estructural del entorno, no mala suerte.** Deja de tener
-  sentido declararlo como limitación cada corrida; hay que **diseñar el barrido asumiéndolo** —
-  priorizar hallazgos negativos y rastreos de cadena de cita (que sí funcionan con snippets) sobre
-  verificaciones de método que exigen el PDF.
-- **Autoría no verificada** en F-399, F-400 y F-404 (DZone no declara autor). Las cifras de F-420,
-  F-421 y F-428 se recuperaron **indirectamente vía prensa financiera**, no leyendo el filing:
-  **revalidar contra EDGAR antes de publicarlas en un entregable**, igual que en las iteraciones 1
-  y 2.
-- **No se confirmó contra el programa oficial** que SBES 2026 haya aceptado y publicado el estudio de
-  design systems (F-259): la evidencia es un resumen de búsqueda, no el *proceedings*.
-- **Muestra de conveniencia en las dos auditorías clave**: H20 (N≈20 piezas, 13 cifras) y H11 (n≈8
-  amplificadores) se recogieron por búsqueda, no por muestreo sistemático. El 100% y el ~60-70% son
-  válidos **para el corpus auditado**, no generalizables sin sesgo de qué indexa el buscador.
-- **No se pudo cerrar el rastreo de la cifra 4,3/1,2 min hasta el fondo absoluto**: sin leer el PDF
-  de F-388 y el de DZone en texto completo, no se puede descartar que ambos compartan una fuente
-  común más arriba en la cadena. Se reporta el límite alcanzable, no se cierra la pregunta — pero el
-  límite alcanzable ya es suficiente para no usar la cifra.
-- **H21 sigue sin resolverse por ausencia, no por negación** — tercera vez.
-- **La pista social sigue midiéndose por frecuencia y no por validación**: sin acceso a X ni Reddit
-  no se pudieron contar reacciones. La compensación deliberada de esta iteración fue apoyarse en
-  **conducta observable** (Config 2026, despidos de Livspace, la negativa de Lovable a publicar
-  churn) y en **plataformas con identidad verificada** (Blind) en vez de en volumen.
-
----
-
-## 12. 💡 Iteración 4 (2026-08-02) — apertura del dominio de innovación
-
-Primera corrida sobre la **mitad nueva** del node (§0). Mandato distinto al de las iteraciones 2 y 3:
-no confrontar hipótesis existentes, sino **probar si la tesis central del node —construida entera
-con evidencia de diseño— se transfiere a un segundo dominio**. Es la prueba más exigente que el node
-ha enfrentado, porque si no se transfiere, lo que hay en §1-§11 no es un hallazgo sobre cómo se
-fabrica la evidencia en las disciplinas del valor: es un hallazgo sobre el diseño y nada más.
-
-**Resumen de la corrida en una frase por pista:**
-
-- 🔬 **Empírica**: la tesis se transfiere **y se agrava** — en innovación las cifras estrella no
-  colapsan en una fuente opaca, **no llegan a ninguna fuente**.
-- 📱 **Social**: **no hay crisis gemela** — la del diseño es personal y aguda, la de innovación es
-  institucional y crónica, y lleva siete años sin picos.
-- 📈 **Negocio**: la crisis **sí se replica, pero le ocurre a otro actor** — no a las consultoras
-  (que sobrevivieron fusionándose), sino a la **función interna**: labs y venture corporativo.
-
-⭐ **Veredicto de transferencia: la tesis del node sobrevive el cambio de dominio, con una excepción
-que la mejora.** El valor es real, pequeño y mediado en los dos campos; el multiplicador es falso en
-los dos; la evidencia la produce quien la vende en los dos. Lo que **no** se transfiere es la
-debilidad probatoria: **en un punto decisivo, innovación tiene mejor evidencia que diseño.**
-
-### 12.1 🔬 El mecanismo se transfiere: real, pequeño y mediado
-
-| Afirmación | Nivel | Base |
-|---|---|---|
-| I+D → productividad de la firma | 🟢 Documentado | **F-430** — meta-regresión peer-reviewed sobre **1.253 estimaciones de 65 estudios**: elasticidad ≈ **0,05**, retorno ≈ **16%**. Los autores subrayan que es **menor y más heterogéneo** que lo que reportaban revisiones previas |
-| Predictores de éxito de nuevos productos | 🟢 Documentado | **F-433** — meta-análisis de 24 predictores: ventaja del producto, potencial de mercado, ajuste a la necesidad, calidad del predesarrollo, recursos dedicados |
-| Ambidestreza organizacional → desempeño | 🟡 Parcial, sobrevendido | **F-434** — positiva pero **fuertemente moderada** por contexto y método; exploración y explotación **por separado** predicen más que la combinación |
-| Open innovation → desempeño, 20 años después | 🟡 Parcial | **F-435** — el propio Chesbrough admite que hay "muchos más estudios de éxitos que de fracasos" |
-| Curva en S de difusión (Rogers) | 🟡 Parcial | Sostiene en agregados; falla del lado de la oferta (caso Uber); la mayoría de estudios opera 5 de 6 atributos y omite reinvención |
-
-⭐ **El paralelo es casi literal.** F-430 es a innovación lo que F-238 es a diseño: la mejor
-evidencia disponible del vínculo disciplina→desempeño, observacional, positiva y **modesta**. Y
-F-434 reproduce el hallazgo más fino del node de diseño: igual que el design thinking funciona
-**mediado por empoderamiento psicológico** y no como método superior (F-239), la ambidestreza
-funciona por sus componentes y no por la síntesis que le da nombre. **En los dos dominios, el
-constructo estrella opera por vías distintas de las que su nombre sugiere.**
-
-### 12.2 🔬 La disciplina se autocorrige — algo que el diseño todavía no hizo
-
-Aquí innovación **supera** a diseño, y conviene decirlo sin adornos.
-
-- **El mito del "80-95% de los productos nuevos fracasan" está refutado por los propios datos del
-  campo.** F-431 (peer-reviewed, revisión de **19 estudios empíricos 1945-2004**) sitúa la tasa real
-  en **30-49%**, y su título nombra el mecanismo del error: *argumentum ad populum* e interés propio.
-  F-432 lo confirma con **83.719 SKU reales** (31 categorías, 2002-2009): **25% de fracaso al año 1,
-  ~40% a los dos años**. Y el origen del mito no es un paper: se rastrea a un **comentario de aula**
-  de Christensen.
-- **La teoría canónica del dominio fue probada contra sus propios casos fundacionales.** F-436
-  encuestó a 79 expertos sobre los **77 casos** que Christensen usó para construir la teoría de la
-  disrupción: solo el **9%** cumple los cuatro elementos a la vez, y solo el **62%** vio caer al
-  incumbente. ⚠️ Con un descuento que hay que declarar: **MIT Sloan Management Review no es una
-  revista arbitrada**, es de práctica gerencial — la prueba es fuerte en diseño, débil en venue.
-  F-437 (este sí peer-reviewed) es la respuesta del propio campo, y **admite** que la literatura
-  posterior rara vez confrontó la teoría en sus términos.
-- **La literatura seria sobre fracaso no respalda las cifras de fracaso que circulan.** F-441
-  (revisión sistemática de 53 artículos) establece "aprender del fracaso" como subcampo, pero **no
-  fija ninguna tasa base**. No las contradice: sencillamente no las dice.
-
-⭐ **Comparación incómoda para el node.** En tres iteraciones, la literatura del valor del diseño
-**no produjo nada equivalente**: nadie testeó el design thinking contra sus casos de origen, y la
-autocrítica más fuerte la firmó Norman sobre sí mismo (F-274). En innovación, la refutación viene de
-**terceros y con datos de mercado**. **La disciplina que más se acusa de "teatro" tiene mejores
-anticuerpos internos que la que se acusa de estar mal medida.**
-
-### 12.3 🔬📈 El eco de cita se transfiere — y aparece un defecto peor: el huérfano de cita
-
-Las cinco cadenas de eco de §2.5 tienen gemelas exactas en innovación:
-
-| # | Cifra de innovación | Colapsa en | Gemela en diseño |
-|---|---|---|---|
-| 1 | **"70-20-10" + "el 70% del retorno viene del 10% transformacional"** | Un artículo de HBR de 2012 escrito por **socios de Monitor Group**, sin N ni muestra publicados; **cero réplicas independientes en 12+ años** (F-438) | "$1 → $100" de Forrester (F-268) |
-| 2 | **"2,4x mejor desempeño financiero" con ≥5 de 8 "esenciales"** | Un reporte de **McKinsey** con base propietaria (175-183 empresas), correlacional, **sin significancia publicada** (F-439) | McKinsey +32/+56 pp (F-266) — **mismo emisor, mismo artefacto, otra disciplina** |
-| 3 | **"Diez Tipos de Innovación" → mejor desempeño** | Framework propietario "validado" por un estudio interno de "2.000+ innovaciones" **nunca publicado** (F-440) | Modelo de madurez de InVision (F-271) |
-| 4 | **"24% de éxito ad hoc vs. 63-78% con Stage-Gate"** | Citada **solo por los dos vendedores del método** (F-445) | "47% más rápido" de Sparkbox (F-269) |
-| 5 | **Forbes "Innovation Premium"** | **El propio emisor declara en su metodología que el ranking NO correlaciona con el retorno al inversionista** — y se sigue citando igual (F-453) | Design Value Index del DMI (F-267) |
-
-⭐ **La n.º 5 es la demostración más limpia de C17 fuera del diseño.** En el DVI, el sesgo de
-look-ahead lo detectó una auditoría externa. Aquí **no hizo falta auditar nada: el emisor lo publicó
-él mismo**, y la cifra siguió circulando sin perder un gramo de autoridad. *El campo no corrige:
-acumula* — y ahora está probado en dos dominios.
-
-**Y el hallazgo nuevo, que obliga a extender el vocabulario del node: el huérfano de cita.**
-
-Las tres cifras de **fracaso** que sostienen el discurso de la innovación —"el 90% de los innovation
-labs fracasa", "el 70-90% del intraemprendimiento fracasa, según Harvard", "el 80-95% de los
-productos nuevos fracasa"— **no colapsan en una fuente única mala: no colapsan en ninguna** (F-444).
-Circulan atribuidas genéricamente a "Harvard", "McKinsey" o "Capgemini" **sin enlace a documento
-alguno**; el "90% de los labs" se rastrea a un supuesto informe de Capgemini con **año inconsistente
-entre fuentes secundarias (2016 vs. 2017)** y sin original localizable.
-
-⭐ **Por qué esto es peor que un eco de cita, y por qué merece regla propia (C22).** Una cadena de
-eco termina en una fuente identificable: se puede leer, criticar su método y desactivarla —es lo que
-el node hizo cinco veces. **Un huérfano de cita no termina en ninguna parte**, así que no admite
-refutación metodológica: solo se lo puede declarar inexistente. Y eso lo hace **más resistente**,
-porque no hay un documento defectuoso que exhibir. La defensa cambia: contra el eco, *leé el
-estudio*; contra el huérfano, **exigí que exista**.
-
-⚠️ *Nota de simetría, para no ser injustos con la disciplina:* el "80-95%" es huérfano **y está
-refutado** por F-431 y F-432. Es decir, en innovación el huérfano convive con la evidencia que lo
-desmiente, y aun así gana la circulación. Eso no habla mal de la investigación de innovación —
-habla mal del canal por el que la industria consume evidencia, que es exactamente la tesis del node.
-
-### 12.4 📈🔬 Insurtech: donde innovación tiene mejor evidencia que diseño
-
-Esta subsección es la más accionable para el proyecto, y contiene el hallazgo que **invierte** una
-carencia arrastrada durante tres iteraciones.
-
-**⭐ El RCT que el node buscó en diseño y nunca encontró existe en seguros.** F-442 es un
-**experimento de campo nacional preregistrado** (NCT06101251), peer-reviewed, **N=1.449**, cuatro
-brazos, 6 semanas de línea base + 12 de intervención, que mide el efecto de programas de seguro
-basado en uso (UBI/telemática) sobre la conducta real de manejo: **−11 a −13% en exceso de
-velocidad, −16 a −21% en frenado brusco, −16 a −25% en aceleración brusca**.
-
-Aplicando C15 (*¿esto es un dato de gusto, de desempeño o de consecuencia?*): esto es **consecuencia
-conductual medida experimentalmente**. En tres iteraciones, la evidencia favorable en diseño fue casi
-siempre preferencia declarada en sesión única. **Aquí hay una innovación de seguros con evidencia
-causal de primer nivel.** ⚠️ Un descuento honesto: **no se verificó el conflicto de interés del
-financiador** — si lo pagó una aseguradora o una plataforma de telemática, C4 aplica igual.
-
-**El contraejemplo auditado que el node nunca consiguió en diseño.** §4.3 cierra con un hallazgo
-negativo que sobrevivió tres iteraciones: *no se encontró ni un solo caso donde una empresa pública
-atribuya un lift a un rediseño en un documento auditado.* En innovación aparece **a la primera**:
-
-| Empresa | Métrica | Valor | Evidencia |
-|---|---|---|---|
-| **Root Inc.** (NASDAQ: ROOT) | Combined ratio | **91,4%** (<100 = rentable en suscripción) | 🟢 Filing SEC (F-449) |
-| Root Inc. | Resultado | Net income Q3 US$35,9M · FY US$30,9M · giro de −US$101,3M (2023) a +US$78,5M operativo | 🟢 Filing SEC |
-| **Lemonade** (NYSE: LMND) | Combined ratio | **~139%** — todavía con pérdida técnica | 🟡 Agregador sobre datos SEC (F-450) |
-| Lemonade | Gross loss ratio TTM | 74% (mejora de 16 pp interanual); EBITDA ajustado positivo guiado recién a Q4 2026 | Carta a accionistas |
-| **Wefox** | Valuación | US$4.500M (2021) → **<US$1.000M**; EBITDA ajustado −€72M sobre €739M de revenue | 🟡 Prensa financiera (F-451) |
-| **Next Insurance** | Adquisición | **US$2.600M** por Munich Re/ERGO (jul-2025) — ⚠️ es *exit*, no rentabilidad propia | 🔵 Comunicado conjunto (F-452) |
-
-⭐ **La lectura correcta no es "el insurtech funciona" ni "el insurtech fracasó".** Root y Lemonade
-son el mismo subsector, el mismo modelo declarado y la **misma clase de evidencia auditada**, y van
-en direcciones opuestas. La pregunta útil —igual que con C16 para la IA— **no es el signo, es la
-condición**: ¿qué distingue a un Root de un Lemonade? Eso es lo que una iteración futura debe atacar
-(H29).
-
-**El dato peruano, y su silencio.** Los labs corporativos peruanos (BCP **CIX**, Pacífico "La
-Cápsula", Credicorp Capital Lab, red de Intercorp) **siguen activos en 2025**, sin señal pública de
-cierre — lo que contradice localmente la ola documentada en EE.UU. y Europa (F-460). ⚠️ Con dos
-reservas fuertes: las fuentes tienen conflicto de interés (una es un *case study* del proveedor), y
-**no existe ningún dato de retorno auditado**. Además, **BCP declaró en 2022 la meta de que el 10% de
-sus nuevos ingresos viniera de innovación disruptiva hacia 2025, y no se halló ninguna verificación
-pública de si se cumplió.** ⭐ Leído junto a 3M —que **inventó** el índice de vitalidad de nuevos
-productos con meta de 30% y hoy está en **10-11%** (F-454)—, el patrón a vigilar es: **las metas de
-innovación se anuncian y no se reportan** (H30). ⚠️ *Iter. 5i: H30 quedó **refutada** y este caso estaba mal. Credicorp reporta el avance cada trimestre (8,1% en el 4T25, meta 10% hacia 2026; F-529). Ver §13.9.*
-
-Y el único dato peruano plenamente verificable del barrido va en dirección incómoda: **Perú cayó al
-puesto 80 de 139 del Índice Global de Innovación 2025**, retrocediendo cinco posiciones (F-466). No
-contradice lógicamente que los labs sigan abiertos —miden cosas distintas— pero la tensión se
-registra sin resolverla. **La edición 2026 sale el 29-sep-2026: es una fecha de falsación natural
-para la iteración 5.**
-
-⚠️ Sobre el ecosistema regional: 536 → 576 insurtechs y financiamiento de US$199M (2025) a US$90M
-(1S 2026) es **conteo y funding, no desempeño** (F-458, además con eco de cita: cuatro vitrinas de un
-mismo agregado). **No se halló ningún insurtech peruano o latinoamericano con combined ratio o loss
-ratio auditado.** Hallazgo negativo declarado.
-
-### 12.5 🔬 Registro teórico/crítico: el gemelo de Escobar y Pater
-
-F-443 (*The Innovation Delusion*, Vinsel & Russell, 2020) sostiene que el *innovation-speak* es una
-**ideología que devalúa sistemáticamente el mantenimiento**, que es donde ocurre la mayor parte del
-trabajo que sostiene el valor. No aporta evidencia empírica propia y **no es peer-reviewed** (trade
-press) — su función es la misma que la de Escobar y Costanza-Chock en §2.4: no probar, sino cambiar
-cómo se lee lo demás.
-
-⭐ **Y el paralelo con Pater (F-277) es el más filoso.** Allí: las estrategias anticonsumistas del
-diseño son reapropiadas para servir al crecimiento. Aquí: la crítica al "teatro de la innovación" es
-reapropiada por **consultoras de innovación que publican su defensa** (F-462). **En los dos dominios,
-la crítica interna se convierte en producto.**
-
-### 12.6 📈 La crisis se replica, pero le ocurre a otro actor
-
-Este es el hallazgo donde la analogía con diseño **casi** funciona y su desajuste es informativo.
-
-**Lo que sí colapsa: la función interna.**
-
-| Qué | Cuándo | Escala |
-|---|---|---|
-| **Munich Re Ventures** (CVC) | anuncio oct-2025, cierre a mediados de 2026 | **US$1.200M**, una década operando |
-| **PayPal Ventures** (CVC) | jun-2026 | **US$850M** desde 2016; headcount de >10 a **2** |
-| Walmart **Store No. 8** (lab) | 2024 | ~300 personas reubicadas, 7 años de vida |
-| IKEA **SPACE10** (lab) | 2023-24 | ~10 años de operación |
-| General Mills **G-Works** (lab) | mar-2025 | ~40 personas; **no alcanzó su meta de US$100M en 5 años** |
-| GM **Arizona IT Innovation Center** | ago-2023 | ~940 empleos (WARN notice, 🟢 A) |
-
-Se suman cierres de CVC en Brasil (Oxygea/Cencosud, Braskem, Gerdau Next) y Fidelity International.
-
-⚠️ **Dos descuentos obligatorios, ambos por reglas del node.** (a) **C21 — la atribución se disputa**:
-PayPal aclara que **no cerró por mal desempeño** (el fondo aportó +10 centavos por acción en Q4 2025)
-sino por foco de capital, e **IKEA enmarcó el cierre de SPACE10 como éxito de misión cumplida**, no
-como fracaso del modelo. El evento es un hecho; la causa la declara la parte interesada. (b) **C5 —
-recencia**: casi toda esta conducta es de **2023-2025**, no de 2026. Es tendencia de mediano plazo,
-**no un pico del año en curso**.
-
-**Lo que NO colapsa: la consultoría — y ese desajuste es el hallazgo.**
-
-En diseño, cuatro señales convergentes hundieron el modelo de **venta de servicios** (IDEO −67%,
-Veryday cerrada, R/GA a private equity, Song absorbida). En innovación, las unidades equivalentes
-**siguen vivas**: BCG Digital Ventures **se fusionó** en BCG X (no cerró), McKinsey Leap se renombró
-McKinsey Business Building, Doblin opera como "Doblin by Deloitte" (F-456). Y BCG reporta **US$14,4B,
-+7%, 22.º año consecutivo de crecimiento** (F-455) — ⚠️ autorreportado, empresa privada sin filing.
-
-⭐ **La conclusión honesta: la crisis es igual de real pero le pasa a otro eslabón de la cadena.** En
-diseño murió el **proveedor externo**; en innovación muere la **función interna**, mientras el
-proveedor externo sobrevive **fusionándose**. Y hay una consecuencia que refuerza una hipótesis
-vieja: **ninguna de las tres publica revenue segmentado de su unidad de innovación** (F-456) —
-exactamente el mecanismo de Accenture Song (F-428). **H16 (el reporting se degrada donde hay presión)
-gana su primera confirmación fuera del dominio del diseño.**
-
-**⚔️ Y una divergencia que el node no resuelve.** Mientras se cierran CVC individuales de gran
-tamaño, la **actividad agregada de venture corporativo está en récord histórico**: 3.068
-inversionistas corporativos activos y 68% del valor global de deals de IA en 2025 (F-465). Es
-estructuralmente **la misma divergencia que Figma** (crece 46% y cotiza bajo su precio de IPO): el
-agregado y el caso individual apuntan en direcciones opuestas, y ninguna lectura sola es honesta.
-
-⚠️ Sobre quién vende innovación hoy, la evidencia es la más débil del barrido: el mercado de
-*innovation management software* (US$1,25B → US$3,5B proyectado) viene de estimadores **sin
-metodología pública**, y las cifras de los *venture studios* ("Serie A en 25,2 meses vs. 56", "65% de
-IRR") son **autorreportadas por los propios operadores del modelo evaluado** (F-459) — misma anatomía
-que el "47% más rápido" de Sparkbox.
-
-### 12.7 📱 No hay crisis gemela: una es personal y aguda, la otra institucional y crónica
-
-La expectativa razonable era encontrar en innovación el equivalente del eje 🔥 **IA × identidad
-profesional**. **No existe.**
-
-| Eje | 🎨 Diseño | 💡 Innovación |
-|---|---|---|
-| Objeto en duda | **El profesional** ("¿me reemplazan a mí?") | **La función** ("¿debe existir un lab separado?") |
-| Temperatura 2026 | 🔥 aguda, repica con cada lanzamiento de modelo | 🌡️ crónica, **sin pico identificable en 2026** |
-| Vocabulario clave | "AI slop" (~2023-24), **con taxonomía propia en desarrollo** | "Innovation theater" (**2019**), estable, **sin taxonomía derivada** |
-| Rol en extinción | "El fin del UX designer" compite en paridad con "transformación" | "Chief Innovation Officer ha muerto" **no está instalado**: domina *transformación de rol* |
-
-**"Innovation theater"** lo acuñó Steve Blank en HBR en **octubre de 2019** (F-461) y lleva siete
-años circulando sin disputa de autoría. Es **más viejo y más estable** que "AI slop", pero se quedó
-en un término único con una lista de ejemplos (hackathons, *shark tanks*, labs con pizarras
-inteligentes) — nunca desarrolló el catálogo memético que en diseño fue la señal más fuerte de
-instalación gremial.
-
-⭐ **La brecha discurso-negocio sí se transfiere, y en su versión ampliada.** La iteración 3 amplió
-H11 al descubrir que *también quien corrige el pánico vive de la audiencia*. En innovación se
-confirma en cuatro capas: **Blank**, que acuñó el término, vende la metodología que funciona como
-antídoto (F-461); **Mile Zero**, consultora de innovación, publicó "In Defense of Innovation Theater"
-en nov-2025, y un vendedor de metodología propietaria la reamplificó (F-462); e **InnoLead**, el medio
-que cubre si los labs funcionan o fracasan, opera con **membresías desde US$695/año** — su modelo de
-negocio depende de que la pregunta **siga abierta**, no de que se resuelva (F-463).
-
-**El registro hispanohablante quedó sin auditar, y el matiz importa.** Los cuatro intentos de lectura
-completa en español devolvieron 403. Lo verificable sin texto completo cambia la pregunta en vez de
-responderla: a diferencia del corpus de diseño —donde el **100% de las cifras** eran importadas—
-aquí lo que se naturalizó es **el marco conceptual mismo**, y lleva **seis años de tránsito local**
-(desde dic-2020, F-464). ⚠️ **No debe inferirse ni confirmación ni refutación de H20 en innovación**:
-la pregunta correcta pasa a ser *¿generaron estudio propio o solo adoptaron el vocabulario?* (H31).
-
-Para **Perú**, hallazgo negativo: **no se encontró discurso de "teatro de la innovación" ni de
-"muerte de los labs" en medios peruanos**. No se puede distinguir si el vocabulario no llegó o si no
-se pudo indexar.
-
-⚠️ **Higiene de fecha (C5), con un caso capturado a tiempo:** un resumen de buscador atribuyó a 2026
-la disolución del equipo *Responsible Innovation* de Meta; la verificación mostró que es de
-**septiembre de 2022** (F-467). Es el mismo error que la iteración 3 encontró con el "McKinsey 2026"
-que en realidad es de 2018 — **en dos iteraciones seguidas, un evento viejo estuvo a punto de
-reportarse como pico del año en curso.**
-
-### 12.8 Limitaciones de la iteración 4
-
-- ⚠️ **Cuarta iteración consecutiva sin leer un solo texto completo.** 403 en arXiv, ScienceDirect,
-  ResearchGate, hbr.org, mckinsey.com, forbes.com, sec.gov y los cuatro sitios en español. Cifras
-  clave sostenidas en snippets: la metodología de McKinsey (F-439), el artículo original de
-  Nagji & Tuff (F-438), la declaración de no-correlación de Forbes/HOLT (F-453), el texto completo
-  de F-434, y los filings de Root y Lemonade. **Revalidar contra EDGAR y contra el documento
-  primario antes de publicar cualquiera de estas cifras en un entregable.**
-- **Autoría no verificada** en F-442 (el RCT de UBI — se tiene el registro NCT y el venue, no el
-  equipo) y en F-446. **No se verificó el conflicto de interés del financiador de F-442**, que es
-  material dado que es el hallazgo más fuerte de la corrida.
-- **La cifra actual del NPVI de 3M (10-11%) viene de un blog agregador**, no del 10-K. Es un dato
-  llamativo y por eso mismo hay que tratarlo con C3 hasta contrastarlo.
-- **No se auditó el corpus hispanohablante de innovación** (§12.7) — H31 queda abierta por bloqueo,
-  no por hallazgo.
-- **No se cuantificó el rol de Chief Innovation Officer**: LinkedIn Economic Graph no lo desagrega.
-  Hallazgo negativo declarado, no omisión.
-- **La conducta de cierres es mayoritariamente 2023-2025**, no 2026 — se reporta como tendencia de
-  mediano plazo.
-- **Innovación en seguros amerita corrida propia.** Esta iteración la tocó por dos ángulos (el RCT de
-  UBI y el contraste Root/Lemonade) y ambos resultaron de los hallazgos más fuertes del node. El
-  ángulo de negocio del insurtech —market share, unit economics, retención— quedó fuera.
-- **Las 21 reglas de §7 siguen sin probarse una por una en innovación.** Esta corrida confirmó C4,
-  C5, C6, C7, C15, C17 y C21 en el dominio nuevo, y abrió C22. **Las demás siguen siendo reglas de
-  diseño hasta que se verifiquen** (§0, punto 2).
-
----
-
-## 13. 🔁 Iteración 5 (2026-10-02) — confrontación de vencimientos
-
-*Mandato: confrontar, no buscar novedad. Lectura vía `WebSearch` de resúmenes y snippets; **ningún documento primario se abrió íntegro** (los 8-K, el blog de METR y los arXiv aparecen en resultados, pero las cifras proceden de resúmenes que los citan).*
-
-### 13.1 📈 H13: se cumplió la condición, pero por una razón distinta
-- **Negocio.** Figma reportó el 5-ago-2026 ingresos de US$370,1M (**+48%**, tercer trimestre acelerando), NDR 136% y guía anual elevada a US$1.463-1.467M (F-469). La acción cayó ~17% tras el reporte y cerró a US$24,99 el 13-ago (F-470): **no** recuperó los US$33.
-- **Lectura.** La letra de H13 queda `respaldada`. Pero la prensa atribuye la caída al **costo de IA sobre el margen bruto** (primer trimestre completo de créditos de IA), que no es el "descuento por disrupción de la demanda" que H13 predecía. Por eso se abre **H32** (impuesto de margen) en vez de cerrar la discusión.
-- **Cautela.** El cierre del 13-ago viene de un agregador; no se verificó el precio de hoy.
-
-### 13.2 📈📱 H14: señales cruzadas
-- **Negocio.** Ronda de US$400M a US$13,3B (12-ago; F-471). ARR autorreportado ~US$500M (jun) y ~US$600M (24-sep; F-472): crecimiento sostenido. Pero tráfico −40% desde el pico, sin churn ni cohortes, NDR >100% alegado sin desglose.
-- **Social (débil).** Un hilo de analista en X insiste en que el churn no publicado es la cifra clave (F-473, 🔴E). Es conversación, no evidencia.
-- **Veredicto.** `abierta`. La prueba real (ARR a 12 meses de la ronda) no vence antes de ago-2027.
-
-### 13.3 🔬 H19/METR: sigue sin resolverse
-METR estima −18% (IC −38% a +9%) en devs que repiten y −4% (IC −15% a +9%) en devs nuevos, y **cambia el diseño del estudio porque el sesgo de selección vuelve difíciles de interpretar los datos** (F-474). Ambos intervalos incluyen el cero: el −19% de 2025 ya no es una cifra que se pueda citar sola. El conflicto con el estudio de design systems (−46% a −69%) queda **abierto**.
-
-### 13.4 🔬 Generative UI (H3, H6, H33)
-- F-476 (Google, 72 participantes): SUS 84 vs. 54 a favor de la interfaz adaptativa. **No mide uso repetido** y el control sale 'Pobre', lo que sugiere una línea base débil; el emisor tiene interés. Es la mitad "gusta más", ya documentada en §5.
-- F-475 (*Design Theater*, preprint): ~25% de las justificaciones de diseño no se implementan, 34% en lo funcional. Refuerza que la interfaz generada y su discurso de diseño pueden divergir.
-- **H3 y H6** no se mueven: nadie publicó el estudio de uso repetido ni la replicación independiente de design systems.
-
-### 13.5 📈 H15 (consultoras de diseño): sin novedad verificable
-La búsqueda devolvió solo notas de 2023 sobre IDEO. **No hay evidencia nueva** en esta iteración: el estado se conserva y se declara el hueco.
-
-### 13.6 🔬 Auditoría hacia adentro (C20): F-442 se sostiene, con un matiz
-- **Verificado:** es un RCT preregistrado (NCT06101251), N=1.449, publicado en *Accident Analysis & Prevention* (feb-2026), con reducciones relativas de 11-13% en exceso de velocidad, 16-21% en frenadas bruscas y 16-25% en aceleraciones, mantenidas en el seguimiento.
-- **Matiz que el node sobreestimaba:** es un programa de UBI **simulado** (mensajes semanales e incentivo de hasta US$100, reclutamiento por redes sociales), no un seguro con prima real. La fila de §5 que dice "cambia la conducta **real** de manejo" debe leerse como **conducta de manejo medida por telemática**, no como efecto sobre siniestros ni sobre precio. Esto pesa para cualquier argumento de pricing con UBI en seguros peruanos.
-
-### 13.7 Limitaciones de la iteración 5
-- Cifras bursátiles y de ARR vienen de resúmenes y de prensa/blogs; el 8-K, el blog de METR y los arXiv no se abrieron íntegros.
-- **La pista social es la más débil**: no se leyeron foros de diseñadores ni X/Reddit con volumen; solo un hilo (F-473) y cobertura de prensa.
-- H15 quedó sin evidencia nueva y H3/H6 sin movimiento; no se buscó contraevidencia adicional sobre H32 más allá de la prensa.
-
-### 13.8 🔁 Addendum 5b (2026-10-02) — H29 confrontada con el 2T de Lemonade
-*Lectura vía `WebSearch` de resúmenes; la carta a accionistas no se abrió íntegra.* El 2T 2026 de Lemonade muestra un **loss ratio bruto de 60%** (con 7 pp de desarrollo favorable; ≈67% subyacente) frente al ~139% de combined ratio con el que el node la comparó en la iteración 4, prima en vigor **+32,5%** y **pérdida neta de US$43 M** (F-509); la acción cayó 24% el día del reporte (F-510). Root, en cambio, es rentable (combined ratio de 92,1%) pero sin crecimiento (F-481). **Lectura:** la hipótesis sale parcialmente respaldada —la siniestralidad es mejorable con disciplina— y parcialmente matizada: ninguna de las dos empresas combina rentabilidad y crecimiento; "disciplina de suscripción" explica la brecha de siniestralidad, no la de rentabilidad total.
-
----
-
-### 13.9 ⚔️ Addendum 5i (2026-10-03) — confrontar hipótesis abiertas con su propio criterio de refutación
-*Objetivo declarado: cerrar la brecha de autocorrección (6%, umbral de N5 = 20%). Para no convertir la
-meta en sesgo, la regla de la corrida fue: **solo se confrontan hipótesis cuyo criterio de refutación ya
-estaba escrito en la fila, y se registra el resultado sea cual sea.** Lectura vía resúmenes de
-`WebSearch`; Wiley, Gestión, hubo-home y replicationindex bloqueados por la red.*
-
-- **H22 → `refutada` (corrección contable, no evidencia nueva).** En la iter. 3 la predicción literal
-  (la industria *sustituye* la cifra desmontada por otra) no se cumplió y la fila quedó en
-  "🔄 Reformulada", un estado fuera del vocabulario del tablero que la sacaba de la cuenta de refutadas.
-  Lo correcto es declararla refutada y abrir la reformulación como hipótesis propia: **H35** ("el campo
-  no corrige: acumula"), con una prueba semestral que la vuelva falsable.
-- **H30 → `refutada`.** El criterio de la fila era "se refuta si la mayoría reporta". En 5 metas
-  públicas de innovación, **las 5 reportan**: Credicorp/BCP cada trimestre (8,1% en el 4T25, meta
-  10% hacia 2026; F-529), DSM (meta 20%, reportó 21%; F-530), Croda (NPP 35% en 2024; F-531),
-  Henkel (F-532, débil) y 3M (F-454). ⚠️ **El caso testigo peruano estaba mal:** F-460 decía que no
-  había verificación pública del avance de BCP, y la hay en sus reportes a la SEC. La meta, además,
-  figura como 2026 y no como 2025. ⚠️ **Sesgo de la prueba:** la muestra es de empresas que ya se sabía
-  que publican la métrica. Una muestra aleatoria de metas anunciadas en prensa podría dar otro
-  resultado, y esa sería la forma de reabrirla.
-- **H23 → `parcial` (resiste).** Se rastrearon 9 cifras atribuidas a autoridades en listas de
-  estadísticas UX 2026 (F-535). De las 6 rastreables, **4 no existen como se citan** y 2 sí
-  (F-533, F-536). El hallazgo más útil es el mecanismo: no domina la invención pura sino la
-  **mala atribución de cifras reales**. El "+83% de conversión" es de NN/g (F-534) y circula como
-  de la IDF; el "80% de productos con personalización IA" mezcla dos predicciones reales de Gartner.
-  Refuerza C19 sin ascenderla todavía (N=6).
-
-- **H27 → `refutada`.** El criterio de la fila era "se refuta si ambas familias tienen la misma tasa
-  de trazabilidad". En una muestra nueva de 5 cifras de fracaso muy citadas, **las 5 llegan a un
-  documento identificable** (F-537 a F-541), igual que las 5 de éxito. El huérfano queda en 3 de 8
-  (38%) contando los de F-444: no es el modo dominante. El hallazgo que queda es más incómodo y más
-  general: **las cifras de fracaso colapsan en una fuente única mala igual que las de éxito**. El "70%
-  del cambio" es Beer & Nohria sin datos (desmontado por Hughes, F-540). El "85% de la IA" es una
-  predicción de sesgo de Gartner leída como medición de fracaso (F-538). El "90% de startups" es la
-  premisa, no el hallazgo, del Startup Genome Report (F-541). El eco de cita no distingue el signo.
-  ⚠️ **Juicio declarado:** la muestra es por notoriedad, no aleatoria. Si se suma la muestra original
-  y se exige igualdad estricta de tasas (62% vs. 100%), quedaría `parcial`.
-
-**Saldo:** 3 refutaciones (H22, H30, H27), 1 hipótesis que resiste (H23) y 1 nueva (H35). La
-autocorrección del tablero pasa de 1/17 a **4/20 (20%)**, justo en el umbral de N5. **Advertencia
-contra leer esto como logro:** una de las refutaciones es contable (H22) y dos dependen de muestras
-no aleatorias (H30, H27). El umbral se cruzó con evidencia real pero delgada. Una réplica con muestra
-aleatoria de cualquiera de las dos lo devolvería a 16%, y así debe registrarse si ocurre.
-
----
 
 ## Conexiones
 
+- **Nodos de dominio del diseño (2026-10-25):** [[diseno-producto-digital]] · [[innovacion-evidencia]] · [[diseno-servicios-politicas-salud]] · [[diseno-estrategico-organizacional]] · [[diseno-producto-fisico-industrial]] · [[diseno-espacios-ciudad]] · [[diseno-sostenibilidad-circularidad]] · [[diseno-social-participativo]] — este nodo es su índice y criterio común.
 - [[behavioral-design-estado-disciplina|Behavioral design: estado de la disciplina y del mercado]] —
   node hermano y precedente metodológico directo: allí la crisis del nudge por sesgo de publicación,
   aquí la crisis del ROI del diseño por eco de cita. **El mismo patrón en dos disciplinas vecinas:
@@ -1970,7 +1087,7 @@ aleatoria de cualquiera de las dos lo devolvería a 16%, y así debe registrarse
   promesa del insurtech de su efecto medido. ⚠️ Con el descuento de C4: **no se verificó quién
   financió el estudio**.
 - [[mecanismos-seguros-salud|Mecanismos de seguros de salud]] — el contraste **Root (combined ratio
-  91,4%, rentable en suscripción) vs. Lemonade (~139%, todavía en pérdida técnica)** con la misma
+  neto 98,2% en 2025, rentable en suscripción por poco) vs. Lemonade (~139%, todavía en pérdida técnica)** con la misma
   clase de evidencia auditada (F-449, F-450) es el caso testigo de que **la innovación en seguros no
   se evalúa por su capa tecnológica sino por su disciplina de suscripción** (H29). Aplica al análisis
   de qué modelos navegan bien la presión de costo.
@@ -1998,4 +1115,10 @@ aleatoria de cualquiera de las dos lo devolvería a 16%, y así debe registrarse
 - [[conducta-humano-ia|Conducta humano-IA]] — consolida y extiende la evidencia de su §2.2 (explicabilidad, sobre-confianza) con adulación, persuasión y descarga cognitiva, y mantiene allí las reglas RP1-RP5 derivadas de C8/C11.
 - [[convergencia-psicologia-economia-ia|Convergencia psicología + economía + IA]] — confronta la tendencia de usuarios sintéticos en UX con la literatura (refutada para magnitudes y segmentos, útil para dirección) y documenta la IA como canal de descubrimiento de compras (F-634).
 - [[fenomenos-psicologicos|Fenómenos psicológicos clásicos]] — capa contra la que confrontar la psicología del color (el efecto del rojo no replicó, F-680) y las "leyes" de UX que circulan en el gremio.
+- [[transicion-venta-fria-a-opt-in|Transición de venta fría a venta opt-in: cómo lo hacen las organizaciones]] — comparten la evidencia sobre pedir datos de a poco (pie en la puerta, F-141 a F-143) y la paradoja de la privacidad (F-144); ese nodo la aplica a pasar de la venta en frío al permiso del cliente.
+- [[glosario-seguro-vida-peru|Glosario de seguro de vida en lenguaje claro]] — comparten la evidencia sobre los límites de la divulgación y la simplificación en seguros (F-6, F-9, F-10, F-231); ese nodo la aplica a un glosario de cliente de seguro de vida.
+- [[glosario-seguro-salud-peru|Glosario de seguro de salud en Perú]] — comparten la evidencia sobre los límites de la divulgación (F-6, F-9, F-10); ese nodo la aplica a un glosario de seguro de salud.
+- [[modelo-salud-ia-farmacias-peru|Modelo de cobertura de salud: triage con IA + farmacias + atención humana (Perú)]] — comparten la evidencia sobre el sesgo de automatización (F-60, F-61); ese nodo la aplica al triage con IA en farmacias, donde un error del sistema aceptado sin revisar tiene costo clínico.
+- [[venta-vida-digital-hibrida-latam|Venta de seguros de vida en LATAM: modelo digital vs. híbrido vs. tradicional, y cómo performa cada uno]] — ese nodo mide cómo va la venta de seguros de vida digital e híbrida en América Latina; comparten la evidencia sobre insurtech de la región e incentivos de salud.
+- [[futuro-asesores-seguros-venta-digital|¿Desaparecerán los asesores de seguros? Automatización, venta 100% digital y el rol del intermediario]] — ese nodo discute el futuro del asesor de seguros frente a la venta digital, con la misma evidencia sobre confianza en la IA y el caso Lemonade.
 - [[lealtad-gamificacion-recompensas-retail|Gamificación, recompensas y lealtad en retail]] — caso de impacto declarado vs. demostrado: las cifras de empresas (Starbucks, Prime) son correlación; la evidencia independiente es modesta.
