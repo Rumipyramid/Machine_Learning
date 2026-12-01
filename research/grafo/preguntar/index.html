@@ -245,6 +245,7 @@ footer{margin-top:36px;border-top:2px solid var(--fg);padding-top:8px;font-size:
         s *= 1 + .3 * r;
       }
       if (s > 0 && ix.docs[i].seccion && /alcance/i.test(ix.docs[i].seccion)) s *= .6;
+      if (s > 0 && ix.docs[i].seccion && /secciones movidas|bit[aá]cora/i.test(ix.docs[i].seccion)) s *= .2;
       if (s > 0 && ix.docs[i].k === "node" && ix.docs[i].texto.length < 400) s *= .6; // un párrafo suelto gana por ser corto, no por tratar el tema
       if (s > 0 && bg.length) { const hits = bg.filter(b => ix.raw[i].includes(b)).length; if (hits >= 2) s *= 1 + .35 * Math.min(hits, 5); }
       if (s > 0) out.push([s, i]);

@@ -1,37 +1,44 @@
 #!/usr/bin/env python3
-"""Mu en un Raspberry Pi: sirve "Pregúntale a Mu" en la red de la casa y conserva todo lo posible sin internet.
+"""Mu en un Raspberry Pi o servidor local: sirve "Pregúntale a Mu" y conecta modelos de razonamiento y redacción.
 
-Tres modos, elegidos solos en cada pregunta:
-  1. Con internet y clave de Anthropic → Claude redacta y razona (la versión más potente).
-  2. Sin internet, con un modelo local (Ollama) instalado → el modelo local redacta (más lento y menos fino).
-  3. Sin ninguno → Mu muestra la evidencia ordenada, sin redactar.
-La búsqueda, el Criterio por reglas, el registro de temas y el "¿Te sirvió?" funcionan siempre: corren en el Pi.
-
-La clave vive en el Pi (variable de entorno), nunca en el navegador. Solo stdlib.
+Cuatro modos, elegidos solos en cada pregunta:
+  1. Con internet y clave de Google Gemini (GEMINI_API_KEY) → Gemini razona (thinkingLevel) y redacta.
+  2. Con internet y clave de Anthropic (ANTHROPIC_API_KEY)  → Claude razona y redacta.
+  3. Sin clave en la nube, con modelo local (Ollama)        → el modelo local redacta (más lento y menos fino).
+  4. Sin ninguno                                            → Mu muestra la evidencia ordenada, sin redactar.
+La búsqueda, el Criterio por reglas, el registro de temas y el "¿Te sirvió?" funcionan siempre.
 
 Variables de entorno (todas opcionales):
-  ANTHROPIC_API_KEY   clave de la API de Anthropic
+  GEMINI_API_KEY      clave de la API de Google AI Studio (AIza...)
+  MU_GEMINI_MODELO    modelo de Gemini (por defecto gemini-4-hydrogen)
+  MU_GEMINI_URL       solo para pruebas: otra URL base de Gemini
+  ANTHROPIC_API_KEY   clave de la API de Anthropic (sk-ant-...)
   MU_MODELO           modelo de Claude (por defecto claude-opus-5-5)
+  MU_ANTHROPIC_URL    solo para pruebas: otra URL base de Anthropic
+  MU_PROVEEDOR        forzar proveedor si hay ambas claves: "gemini" o "claude"
   MU_OLLAMA           URL de Ollama (por defecto http://127.0.0.1:11434)
   MU_MODELO_LOCAL     modelo local de Ollama (por defecto llama3.2:3b)
   MU_PUERTO           puerto (por defecto 8080)
   MU_DATOS            carpeta de datos locales (por defecto ~/.local/share/mu-pi)
-  MU_ANTHROPIC_URL    solo para pruebas: otra URL base de la API
 """
 import http.client, json, os, socket, threading, time, uuid
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import quote, urlparse
 
 RAIZ = Path(__file__).resolve().parent.parent
 PREG = RAIZ / "research/grafo/preguntar"
+CLAVE_GEMINI = os.environ.get("GEMINI_API_KEY", "").strip()
+MODELO_GEMINI = os.environ.get("MU_GEMINI_MODELO", "gemini-4-hydrogen")
+API_GEMINI = urlparse(os.environ.get("MU_GEMINI_URL", "https://generativelanguage.googleapis.com"))
 CLAVE = os.environ.get("ANTHROPIC_API_KEY", "").strip()
 MODELO = os.environ.get("MU_MODELO", "claude-opus-5-5")
+API = urlparse(os.environ.get("MU_ANTHROPIC_URL", "https://api.anthropic.com"))
+PREF = os.environ.get("MU_PROVEEDOR", "").strip().lower()
 OLLAMA = os.environ.get("MU_OLLAMA", "http://127.0.0.1:11434").rstrip("/")
 MODELO_LOCAL = os.environ.get("MU_MODELO_LOCAL", "llama3.2:3b")
 PUERTO = int(os.environ.get("MU_PUERTO", "8080"))
 DATOS = Path(os.environ.get("MU_DATOS", Path.home() / ".local/share/mu-pi"))
-API = urlparse(os.environ.get("MU_ANTHROPIC_URL", "https://api.anthropic.com"))
 COLECCIONES = {"consultas", "temas", "usos"}
 _lock = threading.Lock()
 _cache = {}
@@ -50,12 +57,27 @@ def estado():
     ahora = time.time()
     if _cache.get("t", 0) > ahora - 30:
         return _cache["e"]
-    internet = _alcanzable(API.hostname, API.port or (443 if API.scheme == "https" else 80))
+    net_gem = bool(CLAVE_GEMINI) and _alcanzable(API_GEMINI.hostname, API_GEMINI.port or (443 if API_GEMINI.scheme == "https" else 80))
+    net_ant = bool(CLAVE) and _alcanzable(API.hostname, API.port or (443 if API.scheme == "https" else 80))
     o = urlparse(OLLAMA)
     local = _alcanzable(o.hostname, o.port or 11434, 0.5)
-    modo = "claude" if (internet and CLAVE) else "local" if local else "ninguno"
-    e = {"internet": internet, "clave": bool(CLAVE), "local": local, "modo": modo,
-         "modelo": MODELO if modo == "claude" else MODELO_LOCAL if modo == "local" else ""}
+    if PREF == "claude" and net_ant:
+        modo, mod = "claude", MODELO
+    elif net_gem:
+        modo, mod = "gemini", MODELO_GEMINI
+    elif net_ant:
+        modo, mod = "claude", MODELO
+    elif local:
+        modo, mod = "local", MODELO_LOCAL
+    else:
+        modo, mod = "ninguno", ""
+    e = {
+        "internet": net_gem or net_ant,
+        "clave": bool(CLAVE_GEMINI or CLAVE),
+        "local": local,
+        "modo": modo,
+        "modelo": mod,
+    }
     _cache.update(t=ahora, e=e)
     return e
 
@@ -98,7 +120,7 @@ def pagina():
     src = (PREG / "index.html").read_text(encoding="utf-8")
     for a, b in [("sampleChecked = true;", "sampleChecked = !!sample;"),
                  ('"Para que Mu redacte una respuesta, abre esta página en claude.ai con tu sesión iniciada."',
-                  '"Sin internet y sin modelo local: Mu muestra la evidencia sin redactar."'),
+                  '"Sin clave configurada y sin modelo local: Mu muestra la evidencia sin redactar."'),
                  ('sampling_disabled: "Claude no está disponible para esta cuenta. Mu solo puede mostrarte los fragmentos que encontró."',
                   'sampling_disabled: "No se pudo usar el modelo (sin internet, clave no válida o modelo local apagado). Mu muestra la evidencia sin redactar."')]:
         if a not in src:
@@ -115,25 +137,32 @@ class H(BaseHTTPRequestHandler):
     def log_message(self, fmt, *a):
         pass
 
-    def _enviar(self, code, cuerpo, tipo="application/json; charset=utf-8"):
+    def _enviar(self, code, cuerpo, tipo="application/json; charset=utf-8", solo_cabecera=False):
         b = cuerpo if isinstance(cuerpo, bytes) else (cuerpo if isinstance(cuerpo, str) else json.dumps(cuerpo, ensure_ascii=False)).encode("utf-8")
         self.send_response(code)
         self.send_header("content-type", tipo)
         self.send_header("content-length", str(len(b)))
         self.end_headers()
-        self.wfile.write(b)
+        if not solo_cabecera:
+            self.wfile.write(b)
 
-    def do_GET(self):
+    def _servir_get(self, solo_cabecera=False):
         ruta = urlparse(self.path).path
         if ruta in ("/", "/index.html"):
-            return self._enviar(200, pagina(), "text/html; charset=utf-8")
+            return self._enviar(200, pagina(), "text/html; charset=utf-8", solo_cabecera)
         if ruta == "/mu-corpus.json":
-            return self._enviar(200, (PREG / "mu-corpus.json").read_bytes())
+            return self._enviar(200, (PREG / "mu-corpus.json").read_bytes(), solo_cabecera=solo_cabecera)
         if ruta == "/panel":
-            return self._enviar(200, (RAIZ / "research/grafo/mu.html").read_bytes(), "text/html; charset=utf-8")
+            return self._enviar(200, (RAIZ / "research/grafo/mu.html").read_bytes(), "text/html; charset=utf-8", solo_cabecera)
         if ruta == "/api/estado":
-            return self._enviar(200, estado())
-        self._enviar(404, {"error": "no existe"})
+            return self._enviar(200, estado(), solo_cabecera=solo_cabecera)
+        self._enviar(404, {"error": "no existe"}, solo_cabecera=solo_cabecera)
+
+    def do_HEAD(self):
+        self._servir_get(solo_cabecera=True)
+
+    def do_GET(self):
+        self._servir_get(solo_cabecera=False)
 
     def do_POST(self):
         ruta = urlparse(self.path).path
@@ -148,17 +177,75 @@ class H(BaseHTTPRequestHandler):
                 return self._enviar(400, {"code": "invalid_argument", "message": str(e)})
         if ruta == "/api/llm":
             e = estado()
+            if e["modo"] == "gemini":
+                return self._gemini(body)
             if e["modo"] == "claude":
                 return self._claude(body)
             if e["modo"] == "local":
                 return self._local(body)
-            return self._enviar(503, {"code": "sampling_disabled", "message": "Sin internet y sin modelo local"})
+            return self._enviar(503, {"code": "sampling_disabled", "message": "Sin clave de API y sin modelo local"})
         self._enviar(404, {"error": "no existe"})
 
     def _cabecera_stream(self):
         self.send_response(200)
         self.send_header("content-type", "text/event-stream; charset=utf-8")
         self.end_headers()
+
+    def _gemini(self, body):
+        tier = body.get("tier")
+        level = "high" if tier == "complex" else "low" if tier == "quick" else "medium"
+        contents = []
+        for m in body.get("messages", []):
+            role = "model" if m.get("role") == "assistant" else "user"
+            txt = str(m.get("content", ""))
+            if contents and contents[-1]["role"] == role:
+                contents[-1]["parts"].append({"text": txt})
+            else:
+                contents.append({"role": role, "parts": [{"text": txt}]})
+        gen_cfg = {"maxOutputTokens": 16384, "thinkingConfig": {"thinkingLevel": level}}
+        if body.get("jsonMode"):
+            gen_cfg["responseMimeType"] = "application/json"
+        req = {"contents": contents, "generationConfig": gen_cfg}
+        Con = http.client.HTTPSConnection if API_GEMINI.scheme == "https" else http.client.HTTPConnection
+        try:
+            c = Con(API_GEMINI.hostname, API_GEMINI.port, timeout=600)
+            c.request(
+                "POST",
+                f"/v1beta/models/{quote(MODELO_GEMINI, safe='')}:streamGenerateContent?alt=sse",
+                json.dumps(req),
+                {"content-type": "application/json", "x-goog-api-key": CLAVE_GEMINI},
+            )
+            r = c.getresponse()
+        except OSError:
+            _cache.clear()
+            return self._enviar(503, {"code": "sampling_disabled", "message": "Se perdió la conexión con Gemini"})
+        if r.status != 200:
+            det = r.read()[:300].decode("utf-8", "replace")
+            code = "sampling_disabled" if r.status in (400, 401, 403) and "KEY" in det.upper() else "rate_limited" if r.status == 429 else "api_error"
+            return self._enviar(502, {"code": code, "message": f"Gemini respondió {r.status}: {det}"})
+        self._cabecera_stream()
+        try:
+            for raw in r:
+                linea = raw.decode("utf-8", "replace").strip()
+                if not linea.startswith("data:"):
+                    continue
+                try:
+                    ev = json.loads(linea[5:])
+                except ValueError:
+                    continue
+                cand = (ev.get("candidates") or [None])[0] or {}
+                for part in (cand.get("content") or {}).get("parts") or []:
+                    if not part.get("thought") and part.get("text"):
+                        d = {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": part["text"]}}
+                        self.wfile.write(f"data: {json.dumps(d, ensure_ascii=False)}\n\n".encode("utf-8"))
+                        self.wfile.flush()
+                fin = cand.get("finishReason")
+                if fin:
+                    stop = "max_tokens" if fin == "MAX_TOKENS" else "refusal" if fin in ("SAFETY", "RECITATION", "PROHIBITED_CONTENT", "BLOCKLIST") else "end_turn"
+                    self.wfile.write(f'data: {{"type":"message_delta","delta":{{"stop_reason":"{stop}"}}}}\n\n'.encode("utf-8"))
+                    self.wfile.flush()
+        except (BrokenPipeError, ConnectionResetError):
+            pass
 
     def _claude(self, body):
         tier = body.get("tier")
@@ -227,7 +314,7 @@ def main():
         raise SystemExit("Falta el cerebro: corre primero python3 research/grafo/preguntar/build_corpus.py")
     DATOS.mkdir(parents=True, exist_ok=True)
     e = estado()
-    print(f"Mu en http://0.0.0.0:{PUERTO} · modo ahora: {e['modo']} · datos en {DATOS}", flush=True)
+    print(f"Mu en http://0.0.0.0:{PUERTO} · modo ahora: {e['modo']} ({e['modelo'] or 'sin modelo'}) · datos en {DATOS}", flush=True)
     ThreadingHTTPServer(("0.0.0.0", PUERTO), H).serve_forever()
 
 

@@ -2,8 +2,8 @@
 
 > Simulación de la *Guía de preguntas* (facilitadores) sobre una población sintética de
 > **200 peruanos de 18 a 65 años, NSE A, B y C**, generada con el modelo `lapuerta`
-> (semilla 42, reproducible).
-> Fecha: 2026-08-05 · Proyecto `Rumipyramid/Machine_Learning`.
+> (semilla 42, reproducible). Construido sobre: [[modelo-salud-ia-farmacias-peru]], [[modelo-personas-sinteticas]], [[futuro-asesores-seguros-venta-digital]].
+> Fecha original: 2026-08-05 · **Actualizado: 2026-11-30** (incorpora corrección de `F-59` sobre diseño escalonado, contraste con ENSUSALUD `F-1056` y límites empíricos de paneles sintéticos `F-1061`) · Proyecto `Rumipyramid/Machine_Learning`.
 > Script: `simulate_guia_triaje.py` · CSV con los 200 perfiles y sus respuestas:
 > `guia_triaje_200_usuarios.csv`.
 
@@ -45,8 +45,7 @@ recorrido a texto/capturas, puedo correr también las 8 preguntas restantes sobr
 **Qué es esto y qué no es.** `lapuerta` genera perfiles sintéticos cuyas *marginales*
 reproducen datos reales del consumidor peruano de seguros (SBS, APESEG, APEIM, ENAHO). Sirve
 para **prototipar, explorar hipótesis y estresar un guion de entrevista antes de campo** — no
-sustituye entrevistas reales ni prueba relaciones causales. Ninguna de estas 200 personas
-existe.
+sustituye entrevistas reales ni prueba relaciones causales (evidencia independiente muestra además que los encuestados sintéticos comprimen la variación real y sobreestiman actitudes favorables frente a marcas conocidas — F-1061). Ninguna de estas 200 personas existe.
 
 **Tres decisiones declaradas que afectan la lectura:**
 
@@ -62,13 +61,7 @@ existe.
    participación de mercado de salud privada verificado en el ledger del proyecto, así que la
    distribución entre RIMAC / Pacífico / Mapfre / La Positiva / Sanitas **no debe citarse**.
 
-**Calibración de la sección de conducta.** Las proporciones de "Punto de partida" no las
-inventé: están ancladas en la investigación propia del proyecto
-(`research/_nodes/modelo-salud-ia-farmacias-peru.md` §1.1-§1.4, fuentes F-35, F-36, F-38,
-F-39, F-48). Una primera versión de las reglas produjo 80.3% de automedicación —**fuera** del
-rango documentado (20-68%) y con segmentos saturados en 100%— así que comprimí los
-coeficientes y amplié el ruido hasta que la marginal cayera dentro del rango. El resultado
-final (63.6%) sí está dentro. Dejo constancia porque el número inicial habría sido engañoso.
+**Calibración de la sección de conducta y diseño de evaluación posterior.** Las proporciones de "Punto de partida" están ancladas en `research/_nodes/modelo-salud-ia-farmacias-peru.md` (§1.1-§1.4, fuentes F-35, F-36, F-38, F-39, F-48 y F-1056). Una primera versión de las reglas produjo 80.3% de automedicación —**fuera** del rango documentado— así que comprimí los coeficientes hasta obtener **63.6%**, consistente con la Encuesta Nacional de Satisfacción de Usuarios en Salud del INEI (54.8% compró medicamentos sin receta, F-1056, que descarta el piso antiguo de ~20%). *Nota para el piloto posterior en farmacias:* al pasar de entrevistas a evaluación experimental del servicio (`modelo-salud-ia-farmacias-peru.md` §4), evitar asumir que un ensayo por conglomerados escalonado (*stepped-wedge*) es más seguro o ético por defecto: Hemming & Taljaard (F-58) advierten mayor riesgo de sesgo por tendencias seculares frente al diseño paralelo, y la ficha F-59 corresponde a un resumen de congreso sobre pros y contras operativos (Dreischulte et al., 2013), no a una ventaja ética demostrada.
 
 ---
 
@@ -161,7 +154,7 @@ en adulto mayor).
 | Fui a una consulta médica formal | 9.8% | 17 |
 
 > ### **63.6% resolvió sin ver a un médico** (110 de 173)
-> Dentro del rango 20-68% documentado en `modelo-salud-ia-farmacias-peru.md` §1.1.
+> Alineado con el 54.8% de compra sin receta en ENSUSALUD (F-1056) y el techo del 68% documentado en `modelo-salud-ia-farmacias-peru.md` §1.1.
 
 **¿Por qué lo abordaste así?**
 

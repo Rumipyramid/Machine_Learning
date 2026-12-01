@@ -4,9 +4,10 @@ Mu vive en el Pi y se usa desde cualquier navegador de la casa (celular, laptop)
 
 | Situación | Quién redacta | Calidad |
 |---|---|---|
-| Hay internet y clave de la API | Claude (Opus 5.5 por defecto), en dos pasos: plan y redacción | La versión completa |
-| Sin internet, con modelo local instalado | Un modelo pequeño en el propio Pi (Llama 3.2 3B por defecto) | Más lento (1-3 minutos) y menos fino; puede citar mal |
-| Sin internet y sin modelo local | Nadie: Mu muestra la evidencia ordenada | Fragmentos por nodo, fuentes por solidez, disputas, lecciones |
+| Hay internet y `GEMINI_API_KEY` | Google Gemini (`gemini-4-hydrogen` por defecto), en dos pasos: plan (`thinkingLevel: high`) y redacción | La versión completa (con capa gratuita en Google AI Studio) |
+| Hay internet y `ANTHROPIC_API_KEY` | Claude (`claude-opus-5-5` por defecto), en dos pasos: plan y redacción | La versión completa |
+| Sin clave en la nube, con modelo local instalado | Un modelo pequeño en el propio Pi (Llama 3.2 3B por defecto) | Más lento (1-3 minutos) y menos fino; puede citar mal |
+| Sin clave y sin modelo local | Nadie: Mu muestra la evidencia ordenada | Fragmentos por nodo, fuentes por solidez, disputas, lecciones |
 
 **Siempre funcionan, con o sin internet:** la búsqueda en el cerebro, la balanza del Criterio por reglas, el registro de temas y el "¿Te sirvió?". Se guardan en el Pi (`~/.local/share/mu-pi/`). El panel del cerebro está en `http://<pi>:8080/panel`.
 
@@ -14,7 +15,7 @@ Mu vive en el Pi y se usa desde cualquier navegador de la casa (celular, laptop)
 
 - Raspberry Pi 4 o 5 con Raspberry Pi OS de 64 bits. Sin modelo local basta con 2 GB de RAM.
 - Para el modelo local: Pi 5 con 8 GB y unos 3 GB libres en la tarjeta.
-- Una clave de la API de Anthropic (console.anthropic.com). Cada pregunta hace 3-4 llamadas con varios miles de palabras de evidencia cada una; mira el costo real de las primeras preguntas en la consola antes de usarlo mucho. Sonnet 5.5 sale más barato (`MU_MODELO=claude-sonnet-5-5`).
+- Una clave de Google AI Studio (`GEMINI_API_KEY`, disponible gratis en aistudio.google.com/apikey; modelos `gemini-4-hydrogen`, `gemini-3.8-flash`, `gemini-4-neon` o `gemini-4-carbon` vía `MU_GEMINI_MODELO`) o una clave de la API de Anthropic (`ANTHROPIC_API_KEY`, console.anthropic.com; `MU_MODELO=claude-sonnet-5-5` sale más barato). Cada pregunta hace 3-4 llamadas con varios miles de palabras de evidencia.
 
 ## Instalar
 

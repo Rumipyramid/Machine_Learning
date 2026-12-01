@@ -8,25 +8,25 @@
 
 | | |
 |---|---|
-| Fuentes procesadas | **1109 de 1109** (100.0%) |
-| …del cerebro de diseño (citadas en el node) | 452 de 452 |
-| …por rigor | A 363/363 · B 196/196 · C 240/240 · D 249/249 · E 46/46 |
-| Barridos | 131 |
-| Entidades | 2276 |
-| Relaciones | 2381 |
-| Nivel de lectura | abstract 1425 · ficha 947 · completa 9 |
-| Fuerza de las afirmaciones | descriptiva 1372 · observacional 369 · causal 322 · teorica 318 |
+| Fuentes procesadas | **1114 de 1114** (100.0%) |
+| …del cerebro de diseño (citadas en el node) | 453 de 453 |
+| …por rigor | A 366/366 · B 198/198 · C 240/240 · D 249/249 · E 46/46 |
+| Barridos | 132 |
+| Entidades | 2279 |
+| Relaciones | 2386 |
+| Nivel de lectura | abstract 1430 · ficha 947 · completa 9 |
+| Fuerza de las afirmaciones | descriptiva 1375 · observacional 369 · causal 324 · teorica 318 |
 
 ## 2. Relaciones por tipo
 
 | Relación | Clase | n |
 |---|---|---|
-| `tiene_limite` | metodo | 505 |
+| `tiene_limite` | metodo | 506 |
 | `aumenta` | efecto | 316 |
 | `aplica_a` | estructura | 262 |
-| `asocia_con` | efecto | 242 |
+| `asocia_con` | efecto | 243 |
 | `reduce` | efecto | 192 |
-| `respalda` | evidencia | 152 |
+| `respalda` | evidencia | 155 |
 | `es_tipo_de` | estructura | 129 |
 | `parte_de` | estructura | 108 |
 | `mide` | metodo | 105 |
@@ -70,6 +70,7 @@
 | Programa de lealtad en comercio minorista (retail) | F-1068, F-1069, F-1070, F-1095, F-1100, F-1104, F-1105, F-1107 |
 | Confianza en la IA | F-187, F-242, F-492, F-583, F-614, F-876, F-878 |
 | Sobre-confianza en la IA | F-60, F-244, F-245, F-246, F-502, F-520, F-886 |
+| La IA cobra un impuesto de margen a las herramientas de diseño (H32) | F-323, F-421, F-470, F-526, F-902, F-903, F-1111 |
 | Cambio de actitud de las personas | F-489, F-490, F-494, F-499, F-542, F-662, F-663 |
 | Selección adversa (selección de riesgos) | F-82, F-91, F-92, F-96, F-103, F-162, F-207 |
 | Intermediarios de seguros independientes (brokers y agentes) | F-137, F-180, F-190, F-359, F-364, F-370, F-375 |
@@ -85,7 +86,6 @@
 | Diseño efectivo → mejor desempeño de la firma | F-237, F-238, F-266, F-267, F-273, F-514 |
 | Dark patterns | F-241, F-511, F-588, F-881, F-882, F-884 |
 | Costo de IA / inferencia | F-323, F-470, F-526, F-527, F-902, F-903 |
-| La IA cobra un impuesto de margen a las herramientas de diseño (H32) | F-323, F-421, F-470, F-526, F-902, F-903 |
 | UBI / seguro basado en telemática | F-19, F-23, F-162, F-167, F-442, F-449 |
 | Crisis estructural del modelo de consultora de diseño | F-307, F-316, F-317, F-325, F-422, F-992 |
 | Persuasión conversacional por IA | F-489, F-490, F-585, F-586, F-589, F-607 |
@@ -107,6 +107,7 @@
 | Adulación de la IA (sycophancy) | F-488, F-495, F-496, F-501, F-604 |
 | Aversión a la pérdida (la función de valor es más empinada para pérdidas) | F-221, F-578, F-724, F-727, F-1077 |
 | Centaur: LLM afinado con Psych-101 (160 experimentos, >60 mil participantes, >10 M de elecciones) | F-557, F-563, F-565, F-599, F-600 |
+| Centaur generaliza a historias, estructuras y dominios nuevos (captura la cognición, no la forma de la tarea) | F-557, F-563, F-564, F-565, F-1113 |
 | Las respuestas sintéticas con LLM tienen menos varianza que las humanas | F-552, F-553, F-559, F-560, F-571 |
 | Verificador de síntomas electrónico (symptom checker, p. ej. Omaolo) | F-42, F-50, F-51, F-62, F-63 |
 | Ajuste / igualación de riesgo entre aseguradoras | F-92, F-95, F-96, F-97, F-103 |
@@ -144,7 +145,6 @@
 | Conductas de salud (dejar de fumar, actividad física, adherencia) | F-99, F-100, F-638, F-1042 |
 | Carga cognitiva sobre la memoria de trabajo | F-228, F-513, F-668, F-682 |
 | Confianza del consumidor en la aseguradora | F-334, F-335, F-336, F-356 |
-| Centaur generaliza a historias, estructuras y dominios nuevos (captura la cognición, no la forma de la tarea) | F-557, F-563, F-564, F-565 |
 | ML + interpretación humana para generar hipótesis conductuales | F-566, F-567, F-569, F-570 |
 | Experiencia y habilidad previa del trabajador | F-580, F-582, F-584, F-936 |
 | Loss ratio bruto de Lemonade (60% en el 2T 2026; 67% un año antes) | F-189, F-509, F-510, F-636 |
@@ -222,6 +222,7 @@
 | Disposición a comprar | F-176, F-253, F-518 |
 | Efecto dotación (se pide más por vender que lo que se paga por comprar) | F-223, F-573, F-721 |
 | Opción por defecto (default) | F-21, F-337, F-910 |
+| Sobreajuste: el modelo responde a la forma de la tarea, no a su significado | F-564, F-576, F-1112 |
 | Sensibilidad a la redacción del prompt e inestabilidad en el tiempo | F-551, F-552, F-554 |
 | Retrato erróneo y aplanamiento de grupos demográficos por el LLM | F-549, F-553, F-604 |
 | Tamaño y competencia lingüística de los modelos de lenguaje | F-558, F-572, F-575 |
@@ -308,6 +309,7 @@
 | Opinión o testimonio sin método ni muestra | F-393, F-413, F-414 |
 | Dato sobre base o estudio propietario no auditable | F-411, F-439, F-440 |
 | Labs de innovación corporativos | F-457, F-460, F-468 |
+| Centaur produce salidas humanas con procesos no humanos (memoria de 256 dígitos, 1 ms) | F-565, F-1112, F-1113 |
 | Encuestas electorales y políticas | F-601, F-602, F-628 |
 | Conflicto de interés de la fuente (competidor o vendedor de la alternativa) | F-603, F-605, F-627 |
 | El comercio agéntico ya opera con compras reales | F-613, F-633, F-634 |
@@ -419,7 +421,6 @@
 | Evaluación de resultados del codiseño | F-252, F-1041 |
 | Información insuficiente para juzgar a la aseguradora | F-334, F-336 |
 | Predicción de la conducta de participantes no vistos en experimentos | F-563, F-566 |
-| Sobreajuste: el modelo responde a la forma de la tarea, no a su significado | F-564, F-576 |
 | Hipótesis nuevas e interpretables sobre decisiones humanas | F-569, F-570 |
 | Combinación humano-IA frente al mejor de los dos por separado | F-516, F-936 |
 | Resultados individuales y organizacionales de un proyecto de design thinking | F-524, F-989 |
@@ -589,6 +590,7 @@
 | Recomendaciones editoriales de acciones en prensa financiera de consumo | F-208, F-209 |
 | Las acciones de infraestructura de IA son la oportunidad de inversión de 2026 | F-208, F-212 |
 | Recomendación sin filing ni dato de desempeño auditado | F-208, F-209 |
+| El alza de las acciones de IA está fundamentalmente justificada por el crecimiento | F-212, F-1114 |
 | Contenido no verificado de primera mano (acceso bloqueado) | F-235, F-293 |
 | UX agéntica (principios de interacción humano-agente de IA) | F-261, F-891 |
 | Forrester: The Six Steps For Justifying Better UX (dic-2016) | F-268, F-536 |
@@ -718,6 +720,7 @@
 | Presupuesto participativo municipal | F-1043, F-1044 |
 | Diseño participativo de sistemas de IA y aprendizaje automático | F-1046, F-1047 |
 | Penetración de seguros en Latinoamérica (3,2% del PBI en 2024) | F-1063, F-1064 |
+| Confianza de los peruanos en las aseguradoras | F-1065, F-1115 |
 | Efecto de progreso dotado (avance inicial artificial hacia la meta) | F-1066, F-1067 |
 | Retención de clientes en programas de retail | F-1067, F-1092 |
 | Bajar de nivel a un cliente en un programa jerárquico (customer demotion) | F-1077, F-1078 |
@@ -739,9 +742,9 @@
 - **Las explicaciones rara vez producen desempeño complementario** —contradice→ **Las explicaciones mejoran la decisión humano-IA** (F-244, causal) · **estado: reconciliada**
   - Con una IA de precisión comparable a la humana hubo mejora complementaria por la IA, pero las explicaciones no la aumentaron (tres conjuntos de datos).
   - *Resolución (2026-10-02):* El moderador es el costo-beneficio de involucrarse (dificultad de la tarea). F-244: tareas de sentido común, sin ventaja de las explicaciones frente a mostrar la confianza. F-246: las explicaciones reducen la sobre-confianza solo en la tarea difícil de un laberinto. Resultados distintos (precisión de equipo vs. sobre-confianza) y tareas distintas, no una contradicción.
-- **La IA cobra un impuesto de margen a las herramientas de diseño (H32)** —contradice→ **El mercado descuenta disrupción de IA sobre la demanda (H13)** (F-470, teorica) · **estado: mecanismo_en_disputa**
+- **La IA cobra un impuesto de margen a las herramientas de diseño (H32)** —contradice→ **El mercado descuenta disrupción de IA sobre la demanda (H13)** (F-470, teorica) · **estado: reconciliada**
   - Explicación alternativa del mecanismo (no del resultado): la caída se atribuye al costo de IA sobre el margen, no a una pérdida de demanda. La atribución es lectura de prensa.
-  - *Resolución (2026-10-03):* No contradice el resultado de H13 (se cumplió), sino su mecanismo: costo de IA sobre el margen vs. descuento por disrupción de la demanda. Se resuelve con el margen bruto del Q3 (nov-2026); hoy la atribución es lectura de prensa. | 2026-10-03: la guía del Q3 apunta a margen bruto ~86% vs. 90% por costos de IA (F-526, guía no resultado). Declarado pendiente con fecha: se resuelve con el margen bruto reportado del Q3 (≈ nov-2026); no es resoluble leyendo más.
+  - *Resolución (2026-11-30):* El formulario 8-K del 3T 2026 (F-1111, nov-2026) resolvió el hito pendiente: ingresos +43% (US$391,4 M) y retención neta de 131% descartan caída de demanda, mientras el margen bruto bajó a 80% GAAP / 82% no-GAAP por inversión en IA.
 - **La justificación de diseño generada no coincide con lo implementado** —contradice→ **Generative UI gana en usabilidad percibida** (F-475, teorica) · **estado: alcance_distinto**
   - Tensión de alcance, no de resultado: F-475 mide fidelidad de implementación; F-476 mide usabilidad percibida en una sesión.
   - *Resolución (2026-10-02):* Miden cosas distintas: fidelidad entre justificación e implementación (F-475, preprint) vs. usabilidad percibida en sesión única (F-476, emisor interesado). Ninguna prueba uso repetido; se mantiene H33 abierta.
@@ -787,9 +790,9 @@
 - **Meta-análisis de sobrecarga de elección de Scheibehenne et al. (JCR 2010)** —refuta→ **Más opciones empeoran la decisión de forma general** (F-119, causal) · **estado: matizada**
   - No se halló ninguna condición suficiente para la sobrecarga; con preferencias claras, más opciones es mejor. El efecto general no se sostiene.
   - *Resolución (2026-10-03):* La versión general ('más opciones empeoran la decisión') queda refutada: el meta-análisis de 50 experimentos da un efecto medio cercano a cero (F-119). Sobrevive una versión condicional: la sobrecarga aparece con surtidos complejos, tareas difíciles, preferencias inciertas o meta de ahorrar esfuerzo (F-120). El estudio de las mermeladas (F-121) es un caso de campo dentro de esas condiciones, no una ley general.
-- **Sobreajuste: el modelo responde a la forma de la tarea, no a su significado** —contradice→ **Centaur generaliza a historias, estructuras y dominios nuevos (captura la cognición, no la forma de la tarea)** (F-564, descriptiva) · **estado: mecanismo_en_disputa**
+- **Sobreajuste: el modelo responde a la forma de la tarea, no a su significado** —contradice→ **Centaur generaliza a historias, estructuras y dominios nuevos (captura la cognición, no la forma de la tarea)** (F-564, descriptiva) · **estado: alcance_distinto**
   - NSO 2026 (Zhejiang), vía cobertura de prensa: al reemplazar el enunciado por 'Please choose option A', Centaur siguió eligiendo las respuestas del conjunto original; responde a la forma de la tarea, no al significado.
-  - *Resolución (2026-10-03):* Centaur (F-563, Nature) muestra predicción y generalización a historias, estructuras y dominios nuevos; la prueba de Zhejiang (F-564, NSO, leída solo vía prensa) muestra que ante 'elige la opción A' sigue dando las respuestas originales, es decir, que parte del desempeño puede ser memorización de la forma de la tarea. No se resuelve leyendo resúmenes: haría falta una réplica independiente con tareas de significado alterado (PE4 del node de convergencia).
+  - *Resolución (2026-11-30):* Con el estudio completo (F-1113) y el artículo arbitrado en PNAS (F-1112), se separa predicción de mecanismo: Centaur generaliza estadísticamente dentro del formato de Psych-101 (F-563), pero responde a la forma de la plantilla y falla ante manipulaciones de significado (F-564).
 - **Sensibilidad a la redacción del prompt e inestabilidad en el tiempo** —refuta→ **Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística** (F-552, observacional) · **estado: refutacion_directa**
   - Political Analysis 2024: el muestreo con ChatGPT no es fiable para inferencia; la distribución cambia con cambios menores de redacción y el mismo prompt da resultados distintos en 3 meses.
   - *Resolución (2026-10-03):* Bisbee et al. (F-552, Political Analysis) prueban directamente el uso de ChatGPT como reemplazo de la ANES: medias parecidas, pero menos variación, coeficientes de regresión distintos, sensibilidad a la redacción e inestabilidad en 3 meses. Concluyen que no sirve para inferencia estadística. La afirmación refutada es la versión fuerte (reemplazo para inferencia); el uso exploratorio queda fuera de esta refutación.
@@ -820,9 +823,9 @@
 - **La conformidad tipo Asch varía por cultura y época (mayor en culturas colectivistas, en baja en EE.UU.)** —contradice→ **La conformidad de Asch es un rasgo universal y estable en el tiempo** (F-648, observacional) · **estado: matizada**
   - Bond & Smith 1996: la conformidad varía por cultura y en estudios de EE.UU. declinó desde los años 50; no es una constante universal.
   - *Resolución (2026-10-04):* Asch (F-647) replica en promedio (~1/3 de ensayos conformes; F-649 33% en 2023), pero Bond & Smith (F-648) muestran que no es constante: varía por cultura y declinó en EE.UU. El efecto existe; su magnitud depende del contexto.
-- **La obediencia en Milgram nace de identificarse con la causa de la autoridad (seguidismo comprometido)** —contradice→ **Milgram demuestra obediencia ciega/pasiva a la autoridad** (F-655, teorica) · **estado: mecanismo_en_disputa**
+- **La obediencia en Milgram nace de identificarse con la causa de la autoridad (seguidismo comprometido)** —contradice→ **Milgram demuestra obediencia ciega/pasiva a la autoridad** (F-655, teorica) · **estado: matizada**
   - Haslam et al. 2015: las respuestas de archivo muestran participantes comprometidos con una causa, no autómatas; proponen seguidismo comprometido en vez de obediencia pasiva.
-  - *Resolución (2026-10-04):* La conducta obediente se reproduce (F-651, F-652); lo que se disputa es la explicación: 'estado agéntico' (obediencia ciega) vs. seguidismo comprometido con una causa (F-655), con la amenaza de la incredulidad de los participantes (F-656).
+  - *Resolución (2026-11-30):* La tasa conductual de obediencia se replica (F-651, F-652), pero los archivos primarios (F-655) y el análisis de escepticismo de los sujetos (F-656) descartan la lectura única de 'obediencia ciega': operan presión situacional, identificación con la causa científica y grados distintos de creencia.
 - **En el SPE los guardias recibieron instrucciones y hubo fuertes características de demanda** —contradice→ **Asignar un rol de poder (guardia) basta por sí solo para producir crueldad** (F-657, descriptiva) · **estado: refutacion_directa**
   - Le Texier 2019: datos sesgados e incompletos, guardias instruidos y participantes poco inmersos; el SPE no respalda que el rol por sí solo genere crueldad.
   - *Resolución (2026-10-04):* Evidencia de archivo (Le Texier, F-657): guardias instruidos, datos sesgados e incompletos. Cae la interpretación 'el rol por sí solo produce crueldad'; no hay réplica que la sostenga.
@@ -841,12 +844,12 @@
 - **Meta-análisis Gnambs 2020 (efecto del rojo en desempeño)** —refuta→ **Ver el color rojo antes de una prueba empeora el desempeño** (F-680, causal) · **estado: refutacion_directa**
   - Gnambs 2020 (meta-análisis, 67 efectos): anagramas d = −0,06, conocimiento d = −0,04; corrigiendo sesgo de publicación no queda evidencia del efecto del rojo.
   - *Resolución (2026-10-04):* Meta-análisis de 67 efectos (F-680): d ≈ −0,06 y −0,04, sin evidencia tras corregir sesgo de publicación. El efecto grande de Elliot et al. (F-679) no se sostiene.
-- **Cognición encarnada/fundamentada (grounded cognition): el pensamiento usa el cuerpo y los sistemas sensoriomotores** —contradice→ **La cognición es cómputo sobre símbolos abstractos (amodales), independiente de la percepción y la acción** (F-689, teorica) · **estado: mecanismo_en_disputa**
+- **Cognición encarnada/fundamentada (grounded cognition): el pensamiento usa el cuerpo y los sistemas sensoriomotores** —contradice→ **La cognición es cómputo sobre símbolos abstractos (amodales), independiente de la percepción y la acción** (F-689, teorica) · **estado: matizada**
   - Barsalou 2008 rechaza la visión tradicional de la cognición como cómputo sobre símbolos amodales en un sistema modular separado de percepción y acción.
-  - *Resolución (2026-10-04):* Debate teórico abierto: Barsalou (F-689) defiende cognición fundamentada en sistemas modales; Mahon & Caramazza (F-691) y Goldinger et al. (F-692) sostienen que la activación sensoriomotora no prueba la encarnación.
-- **Fundamentación por interacción: conceptos abstractos que se enriquecen con información sensoriomotora** —contradice→ **Cognición encarnada/fundamentada (grounded cognition): el pensamiento usa el cuerpo y los sistemas sensoriomotores** (F-691, teorica) · **estado: mecanismo_en_disputa**
+  - *Resolución (2026-11-30):* La evidencia neuropsicológica y de replicación del nodo (F-691, F-692 y fallos de réplica del priming corporal) descarta tanto el simbolismo amodal aislado como la encarnación radical pura, convergiendo en conceptos que interactúan con sistemas sensoriomotores sin reducirse a ellos.
+- **Fundamentación por interacción: conceptos abstractos que se enriquecen con información sensoriomotora** —contradice→ **Cognición encarnada/fundamentada (grounded cognition): el pensamiento usa el cuerpo y los sistemas sensoriomotores** (F-691, teorica) · **estado: matizada**
   - Mahon y Caramazza 2008 sostienen que la forma fuerte de la hipótesis encarnada choca con la evidencia neuropsicológica y proponen conceptos abstractos 'instanciados' por lo sensoriomotor.
-  - *Resolución (2026-10-04):* Misma disputa teórica que T-621 vista desde el lado crítico: Mahon & Caramazza (F-691) proponen conceptos abstractos 'enriquecidos' por interacción con los sistemas sensoriales. Sin cierre empírico.
+  - *Resolución (2026-11-30):* Resuelta en par con T-621: la evidencia neuropsicológica (F-691, F-692) refuta solo la versión fuerte de encarnación estricta y es compatible con representaciones conceptuales enriquecidas por interacción sensoriomotora.
 - **El calor físico breve no aumenta la elección prosocial (réplica, N = 861)** —refuta→ **Sentir calor físico aumenta la calidez interpersonal y la conducta prosocial (Williams y Bargh 2008)** (F-694, causal) · **estado: refutacion_directa**
   - Lynott et al. 2014: tres réplicas de alto poder del estudio 2 de Williams y Bargh; sin efecto en ningún laboratorio ni en conjunto (N = 861).
   - *Resolución (2026-10-04):* Tres réplicas de alto poder (F-694, N=861) sin efecto en ningún laboratorio: la calidez física no cambia la conducta prosocial como reportó F-693.
@@ -874,9 +877,9 @@
 - **El efecto Macbeth no aparece en réplicas directas de mayor poder (Earp et al. 2014)** —refuta→ **Una amenaza moral aumenta el deseo de limpiarse físicamente (efecto Macbeth)** (F-711, causal) · **estado: refutacion_directa**
   - Earp et al. 2014: varias réplicas directas del estudio 2 con materiales originales, muestras de distintos países y más poder; ninguna detectó el efecto.
   - *Resolución (2026-10-04):* Réplicas directas con materiales originales y más poder (F-711): ninguna detectó el efecto Macbeth.
-- **La brecha WTA-WTP persiste aun con controles de malentendidos** —contradice→ **La brecha entre lo que se pide por vender (WTA) y lo que se paga por comprar (WTP) es un artefacto del procedimiento** (F-722, causal) · **estado: mecanismo_en_disputa**
+- **La brecha WTA-WTP persiste aun con controles de malentendidos** —contradice→ **La brecha entre lo que se pide por vender (WTA) y lo que se paga por comprar (WTP) es un artefacto del procedimiento** (F-722, causal) · **estado: matizada**
   - Fehr, Hakimov & Kübler 2015: replicando los controles de Plott & Zeiler (entrenamiento, práctica BDM), la brecha WTA-WTP por una taza persistió. Tensión total con la tesis del artefacto.
-  - *Resolución (2026-10-04):* Plott & Zeiler (F-721) 'apagan' la brecha con controles de procedimiento; Fehr et al. (F-722) repiten esos controles y la brecha persiste. Se discute si es preferencia real o artefacto de medición.
+  - *Resolución (2026-11-30):* Al aplicar controles de procedimiento, la brecha WTA-WTP desaparece en ciertas loterías (F-721) pero persiste en bienes físicos como tazas (F-722) y varía con el contexto de elicitación (F-716 a F-720): no es mero artefacto universal ni parámetro fijo.
 - **En balance, las pérdidas no tienen más impacto que las ganancias** —contradice→ **Las pérdidas pesan más que las ganancias equivalentes como principio general** (F-723, teorica) · **estado: matizada**
   - Gal & Rucker 2018 (revisión): la evidencia no respalda que las pérdidas, en balance, tengan más impacto que ganancias equivalentes. Tensión total con el principio general.
   - *Resolución (2026-10-04):* Gal & Rucker (F-723) niegan la generalidad, pero el meta-análisis de 607 estimaciones (F-727) da λ ≈ 1,96 y Mrkva et al. (F-724) la encuentran con moderadores (edad, conocimiento). Existe en promedio, varía por persona y contexto.
@@ -895,9 +898,9 @@
 - **El efecto macro de El Niño es heterogéneo: algunos países crecen** —contradice→ **El Niño deprime el crecimiento económico por años** (F-743, observacional) · **estado: alcance_distinto**
   - Tensión parcial: el efecto macro es heterogéneo y en algunos países positivo, frente a la pérdida global persistente de F-742.
   - *Resolución (2026-10-07):* F-742 mide la pérdida global agregada y persistente; F-743 la respuesta de corto plazo país por país (hay ganadores). No se contradicen en el resultado: miden cosas distintas.
-- **El Niño aumenta la probabilidad de conflicto civil** —contradice→ **El daño lo determina la vulnerabilidad previa, no solo el clima ('no hay desastres naturales')** (F-757, observacional) · **estado: mecanismo_en_disputa**
+- **El Niño aumenta la probabilidad de conflicto civil** —contradice→ **El daño lo determina la vulnerabilidad previa, no solo el clima ('no hay desastres naturales')** (F-757, observacional) · **estado: matizada**
   - Buhaug: el vínculo clima-conflicto no es robusto; la política pesa más. Tensión con la lectura causal climática (en disputa).
-  - *Resolución (2026-10-07):* Hsiang et al. (F-756) hallan la asociación ENSO-conflicto; Buhaug (F-757) y el IPCC AR5 sostienen que no es robusta y que pesa más la política. El debate sigue abierto.
+  - *Resolución (2026-11-30):* Tal como sintetiza el nodo de El Niño junto con el IPCC AR5, el choque climático actúa como multiplicador de riesgo condicional a la vulnerabilidad política e institucional previa (F-756, F-757), no como causa mecánica aislada.
 - **El daño físico del Niño Costero 2017 fue de US$9.200 M (APESEG)** —contradice→ **El daño del Niño Costero 2017 fue de ~US$3.100 M, 1,6% del PBI (INDECI/OPS)** (F-773, descriptiva) · **estado: alcance_distinto**
   - Bases de daño incompatibles: con US$3.100 M lo pagado+reservado sería ~35% del daño, no 7%. La de APESEG probablemente incluye necesidades de reconstrucción (sin verificar).
   - *Resolución (2026-10-25):* La cifra alta se acerca a la base de reconstrucción: el plan oficial sumaba S/25.655 M, ~4% del PBI (F-1055), que es inversión planificada, no pérdidas. La de INDECI/OPS mide pérdidas. No se vio la fuente primaria de APESEG: citar cada cifra con su base.
@@ -910,9 +913,9 @@
 - **Decoherencia cuántica en el cerebro caliente y húmedo** —refuta→ **Hipótesis del cerebro como computadora cuántica** (F-808, teorica) · **estado: refutacion_directa**
   - Tegmark (2000) estima decoherencia en 10^-13 a 10^-20 s frente a 10^-3 a 10^-1 s de la dinámica neural: la coherencia se pierde mucho antes de que pueda influir en la cognición.
   - *Resolución (2026-10-10):* Cálculo, no medición: Tegmark (F-808) da 10^-13 a 10^-20 s frente a 10^-3 s de la dinámica neural. La réplica (F-809) lo sube a 10^-5–10^-4 s, aún insuficiente. Refuta la computación cuántica cerebral sostenida en el modelo de Tegmark; no excluye efectos cuánticos breves.
-- **Orch-OR: reducción objetiva orquestada en microtúbulos (Penrose-Hameroff)** —contradice→ **Decoherencia cuántica en el cerebro caliente y húmedo** (F-809, teorica) · **estado: mecanismo_en_disputa**
+- **Orch-OR: reducción objetiva orquestada en microtúbulos (Penrose-Hameroff)** —contradice→ **Decoherencia cuántica en el cerebro caliente y húmedo** (F-809, teorica) · **estado: matizada**
   - Hagan et al. (2002) argumentan que el agua ordenada y una capa de Debye de contraiones protegerían la coherencia en microtúbulos; mecanismo propuesto, no medido.
-  - *Resolución (2026-10-10):* Hagan et al. (F-809), escrita por defensores de Orch-OR, propone blindaje por agua ordenada y capa de Debye; es un mecanismo propuesto, no medido. Sigue la disputa sobre qué sistema físico modelar.
+  - *Resolución (2026-11-30):* Ambos lados aportan cálculos teóricos sobre modelos físicos distintos (10^-13 s en F-808 frente a 10^-4 s en F-809, cuestionado en F-810) sin medición directa en tejido cerebral vivo; la coherencia funcional a escala neural permanece no probada.
 - **Radiación espontánea predicha por modelos de colapso** —refuta→ **Reducción objetiva: colapso de la función de onda inducido por la gravedad (Diósi-Penrose)** (F-811, observacional) · **estado: refutacion_directa**
   - Donadi et al. (2020, Nature Physics) no detectan la radiación predicha bajo el Gran Sasso: descartan la versión sin parámetros del colapso Diósi-Penrose; cota ~3 órdenes mayor que las previas.
   - *Resolución (2026-10-10):* Experimento con datos (F-811, Gran Sasso): sin radiación espontánea, se descarta la versión sin parámetros del colapso Diósi-Penrose. Según McQueen (F-813), deja en pie otras variantes.
@@ -922,18 +925,18 @@
 - **Superradiancia UV en redes de triptófano de microtúbulos** —contradice→ **Decoherencia cuántica en el cerebro caliente y húmedo** (F-816, observacional) · **estado: alcance_distinto**
   - Babcock et al. (2024) hallan efectos cuánticos colectivos persistentes en equilibrio térmico, lo que matiza el 'demasiado caliente y húmedo'; pero no muestran que sirvan para procesar información.
   - *Resolución (2026-10-10):* Babcock et al. (F-816) miden efectos cuánticos colectivos a temperatura ambiente, pero no coherencia funcional que procese información ni duración relevante para la cognición. Matiza el 'demasiado caliente', no rebate el cálculo de tiempos de Tegmark.
-- **Efecto Zenón cuántico como vía de acción de la mente sobre el cerebro (Stapp)** —contradice→ **Decoherencia cuántica en el cerebro caliente y húmedo** (F-826, teorica) · **estado: mecanismo_en_disputa**
+- **Efecto Zenón cuántico como vía de acción de la mente sobre el cerebro (Stapp)** —contradice→ **Decoherencia cuántica en el cerebro caliente y húmedo** (F-826, teorica) · **estado: matizada**
   - Schwartz, Stapp y Beauregard (2005, Phil Trans R Soc B 360:1309) afirman que el efecto Zenón cuántico no es suprimido por la decoherencia; críticos lo disputan.
-  - *Resolución (2026-10-10):* Schwartz, Stapp y Beauregard (F-826) sostienen que el efecto Zenón no es suprimido por la decoherencia; los críticos lo disputan. Es una propuesta teórica sin prueba experimental.
+  - *Resolución (2026-11-30):* Propuesta teórica de sus propios autores (F-826) sin experimento neurobiológico independiente que supere las restricciones de decoherencia (F-808, F-835): en el corpus se clasifica como conjetura teórica sin respaldo empírico.
 - **Colaboración adversarial preregistrada entre teorías rivales** —contradice→ **Teoría de la información integrada (IIT)** (F-830, observacional) · **estado: refutacion_directa**
   - Cogitate (2025, Nature 642:133; n=256): no se halló la sincronización sostenida en corteza posterior que IIT predecía.
   - *Resolución (2026-10-10):* Prueba adversarial preregistrada (F-830, n=256): no apareció la sincronización posterior sostenida que IIT predecía. Desafía una predicción central, no toda la teoría.
 - **Colaboración adversarial preregistrada entre teorías rivales** —contradice→ **Teoría del espacio de trabajo neuronal global (GNWT)** (F-830, observacional) · **estado: refutacion_directa**
   - Cogitate (2025): hubo contenido consciente en corteza prefrontal, pero no la 'ignición' al final del estímulo que predecía GNWT.
   - *Resolución (2026-10-10):* Misma prueba (F-830): no apareció la 'ignición' prefrontal al final del estímulo que predecía GNWT. Ninguna de las dos teorías salió indemne.
-- **Criterio de cientificidad / comprobabilidad de una teoría de la conciencia** —contradice→ **Teoría de la información integrada (IIT)** (F-831, teorica) · **estado: mecanismo_en_disputa**
+- **Criterio de cientificidad / comprobabilidad de una teoría de la conciencia** —contradice→ **Teoría de la información integrada (IIT)** (F-831, teorica) · **estado: alcance_distinto**
   - IIT-Concerned (2025, Nat Neurosci 28:689), heredero de la carta de 124 firmantes de 2023, sostiene que las tesis centrales de IIT son incomprobables incluso en principio.
-  - *Resolución (2026-10-10):* Disputa sobre criterios de cientificidad: los 124 firmantes (F-831) dicen que IIT es incomprobable; sus defensores responden que hay predicciones testeables (Cogitate, F-830). No es una refutación empírica.
+  - *Resolución (2026-11-30):* La colaboración adversarial Cogitate en Nature (F-830, N=256) demostró que las predicciones neurales derivadas de IIT sí son empíricamente contrastables (y varias fallaron), mientras la crítica de incomprobabilidad (F-831) aplica a sus axiomas metafísicos de panpsiquismo.
 - **Decoherencia cuántica en el cerebro caliente y húmedo** —refuta→ **Hipótesis del cerebro como computadora cuántica** (F-834, teorica) · **estado: refutacion_directa**
   - Koch y Hepp (2006, Nature 440:611) consideran la decoherencia cerebral demasiado fuerte para computación cuántica; solo la detección de pocos fotones en el ojo usa cuántica de forma clara.
   - *Resolución (2026-10-10):* Ensayo de Koch y Hepp (F-834), sin datos propios, convergente con Tegmark (F-808) y Litt et al. (F-835): la decoherencia impide computación cuántica en funciones superiores. Peso de argumento, no de experimento.
@@ -976,9 +979,9 @@
 - **Varios de los tickers más mencionados tienen fundamentales débiles** —refuta→ **Lo más mencionado en redes es señal de compra** (F-210, descriptiva) · **estado: refutacion_directa**
   - AltIndex aclara que estar en tendencia es una lectura en tiempo real de dónde se concentra la atención, útil como contexto, y no una recomendación de compra.
   - *Resolución (2026-10-11):* F-210 (AltIndex, C) advierte de forma explícita que 'trending no es señal de compra': varios tickers muy mencionados tienen fundamentales débiles. Es un descargo del propio emisor, no una prueba con retornos; para medir el efecto haría falta comparar retornos de los más mencionados. (juicio sobre lectura de ficha)
-- **El alza de las acciones de IA está fundamentalmente justificada por el crecimiento** —contradice→ **Las acciones de IA están sobrevaluadas, con riesgo de burbuja** (F-212, teorica) · **estado: mecanismo_en_disputa**
+- **El alza de las acciones de IA está fundamentalmente justificada por el crecimiento** —contradice→ **Las acciones de IA están sobrevaluadas, con riesgo de burbuja** (F-212, teorica) · **estado: alcance_distinto**
   - Goldman Sachs y J.P. Morgan sostienen que el crecimiento está fundamentalmente justificado; otros analistas ven burbuja: divergencia abierta entre bancos grandes.
-  - *Resolución (2026-10-11):* F-212 (prensa D) recoge que Goldman y J.P. Morgan ven el alza justificada por crecimiento y otros ven burbuja (S&P 23x, NVIDIA >30x ventas). Coinciden en que los precios subieron; discrepan en el porqué. Lo resolvería comparar las utilidades reales 2026-27 con las implícitas en los múltiplos. (juicio sobre lectura de ficha)
+  - *Resolución (2026-11-30):* Los reportes auditados de 2026 (F-1114: ingresos de NVIDIA +65% en FY2026 a US$215,9B y +103,2% en 3T FY2027 a US$115,8B) confirman flujos reales en el presente, mientras la tesis de burbuja evalúa la sostenibilidad futura de los múltiplos: juzgan horizontes distintos.
 - **Las acciones de IA están sobrevaluadas, con riesgo de burbuja** —contradice→ **Las acciones de infraestructura de IA son la oportunidad de inversión de 2026** (F-212, teorica) · **estado: matizada**
   - Contraevidencia directa al entusiasmo por picks de IA: señal de sobrevaluación en semiconductores y múltiplos altos (tensión parcial: no niega la demanda, sí el precio).
   - *Resolución (2026-10-11):* F-212 (sobrevaluación por múltiplos altos) no niega la demanda de infraestructura de IA que sustenta los picks de F-208 (Forbes/Zacks); cuestiona el precio de entrada. La 'oportunidad 2026' sobrevive solo condicionada a la valuación. Ambas fuentes son prensa D. (juicio sobre lectura de ficha)
@@ -1003,9 +1006,9 @@
 - **Análisis de 25 millones de comentarios sobre acusaciones de 'AI slop' (vía unite.ai)** —refuta→ **Las acusaciones de 'AI slop' identifican contenido hecho con IA** (F-284, observacional) · **estado: matizada**
   - Los rasgos de prosa que distinguen texto de IA no predicen qué texto humano es acusado de ser IA; las acusaciones operan como control social de la autenticidad, no como detección.
   - *Resolución (2026-10-25):* Estudio primario verificado (F-1059, preprint): las acusaciones crecieron más de diez veces y funcionan como vigilancia de pertenencia. No mide si el contenido acusado era de IA, así que matiza la idea de que identifican IA, no la refuta.
-- **Réplicas gremiales independientes contra Jakob Nielsen** —refuta→ **La IA invalidará el proceso manual de diseño UX (Nielsen)** (F-299, teorica) · **estado: sin_verificar**
+- **Réplicas gremiales independientes contra Jakob Nielsen** —refuta→ **La IA invalidará el proceso manual de diseño UX (Nielsen)** (F-299, teorica) · **estado: matizada**
   - Réplicas en Agory, UX Collective y Bootcamp califican de 'espectacularmente equivocada' la tesis de Nielsen de que la IA invalidará el diseño UX manual. Es opinión gremial, no evidencia empírica.
-  - *Resolución (2026-10-11):* F-299 son réplicas de opinión (E) contra una predicción de Nielsen, también opinión. Ninguna de las dos posiciones tiene datos. Haría falta medir en el tiempo cuánto del proceso UX manual se reemplaza con IA en equipos reales. (juicio sobre lectura de ficha)
+  - *Resolución (2026-11-30):* Ambas piezas son opinión (E), pero la evidencia empírica del corpus acota los dos extremos: la IA reduce ~17-21% tareas puntuales de producción freelance (F-521), sin eliminar el diseño digital (+7% proyectado por BLS, F-309) ni igualar sin supervisión la usabilidad humana (F-513, F-516).
 - **El ciclo 'el diseño ha muerto' es recurrente y estacional: el UX evoluciona, no muere** —contradice→ **El diseño/UX ha muerto por la IA** (F-300, teorica) · **estado: matizada**
   - Berumen Castro: cada pocos años la industria declara muerto al UX y luego descubre que estaba evolucionando. El ciclo es estructural (contradicción total).
   - *Resolución (2026-10-11):* F-300 (ensayo E) y F-296 muestran que 'el UX ha muerto' es un ciclo recurrente. Los datos del BLS (F-308 +2% gráfico; F-309 +7% digital) apoyan 'evoluciona, no muere', pero con presión en diseño gráfico. Que el ciclo se repita no prueba que esta vez sea igual. (juicio sobre lectura de ficha)
@@ -1030,9 +1033,9 @@
 - **Desvinculación de 119 personas del área de UX de MercadoLibre en LatAm** —refuta→ **El ciclo identitario del gremio de diseño llega a Perú/LatAm desfasado o atenuado (H17)** (F-391, descriptiva) · **estado: matizada**
   - Es el equivalente latinoamericano del fenómeno anglosajón de compresión del rol, como decisión corporativa documentada; evidencia central de la refutación de H17.
   - *Resolución (2026-10-11):* F-391 (C): MercadoLibre desvinculó 119 personas de UX integrando diseño y contenido. Pero la empresa niega la causa IA y dice que fue <0,09% de su plantilla (F-419); ex-empleados dicen lo contrario. La conducta existe; su lectura como compresión por IA está en disputa. (juicio sobre lectura de ficha)
-- **Aricò (Design Mavericks): Service Design, What's Next?** —refuta→ **El silencio del service design es señal de madurez, no de irrelevancia (H18)** (F-393, teorica) · **estado: mecanismo_en_disputa**
+- **Aricò (Design Mavericks): Service Design, What's Next?** —refuta→ **El silencio del service design es señal de madurez, no de irrelevancia (H18)** (F-393, teorica) · **estado: alcance_distinto**
   - Una voz de autoridad del service design describe el campo en 'crisis de la práctica': impide leer su silencio social como madurez sin más (refutación parcial).
-  - *Resolución (2026-10-11):* Ambos lados ven poco ruido del service design. F-393 (Aricò, D) lo lee como crisis de la práctica; F-394/F-395 (comunidad en Lima, SDN activa) como madurez. Lo resolverían datos de empleo, avisos de trabajo y presupuestos de service design en el tiempo. (juicio sobre lectura de ficha)
+  - *Resolución (2026-11-30):* Los datos laborales verificados en F-302 (contratos de Service Design en Reino Unido casi duplicados en un año, de 234 a 459) descartan extinción comercial; la crítica de Aricò (F-393) describe una crisis de identidad y de débil evaluación de impacto (F-252, F-1041), no de demanda.
 - **Despidos en Livspace, India (~1.000 personas, ~12% de la plantilla, incluye diseño)** —refuta→ **El ciclo identitario del gremio de diseño llega a Perú/LatAm desfasado o atenuado (H17)** (F-416, descriptiva) · **estado: alcance_distinto**
   - Amplía a economías emergentes, junto a MercadoLibre, el patrón de compresión del rol vía IA: no hay mercado al margen.
   - *Resolución (2026-10-11):* F-416 (C): ~1.000 despidos en Livspace (India), con diseño incluido. H17 habla de Perú/LatAm; India es otro mercado, el dato no aísla cuánto fue diseño ni si la causa fue IA. Sirve como patrón en emergentes, no como refutación de H17. (juicio sobre lectura de ficha)
@@ -1072,9 +1075,9 @@
 - **Indicadores visuales de incertidumbre o confianza en salidas de LLM** —refuta→ **Más señales visuales de incertidumbre calibran mejor la confianza en la IA** (F-520, causal) · **estado: refutacion_directa**
   - Mejoraron la sensibilidad subjetiva a la precisión, pero no calibraron la conducta: más señales no calibran mejor la confianza.
   - *Resolución (2026-10-11):* F-520 (B, experimento preregistrado N=495): los indicadores visuales de confianza mejoraron la sensibilidad subjetiva, pero aumentaron el acuerdo con salidas incorrectas. Más señales no calibran mejor. Leído por resumen; la generalidad depende de las tareas del estudio. (juicio sobre lectura de ficha)
-- **Precio de la acción de Figma (FIG)** —refuta→ **El mercado descuenta disrupción de IA sobre la demanda (H13)** (F-527, descriptiva) · **estado: mecanismo_en_disputa**
+- **Precio de la acción de Figma (FIG)** —refuta→ **El mercado descuenta disrupción de IA sobre la demanda (H13)** (F-527, descriptiva) · **estado: refutacion_directa**
   - La acción cayó ~16% tras el Q2 2026 y los analistas citan costos y rentabilidad, no demanda: opex US$426,9M, I+D +101,5%, margen operativo no-GAAP de 16% a 10%.
-  - *Resolución (2026-10-11):* Coinciden en que la acción de Figma cayó. F-318/F-326 lo atribuyen a disrupción de IA sobre la demanda; F-527/F-470 a costos de IA sobre el margen (NDR 136%, ingresos +48%). Lo resolvería ver en los próximos trimestres si cae la demanda (NDR, clientes nuevos) o solo el margen. (juicio sobre lectura de ficha)
+  - *Resolución (2026-11-30):* Confirmado por los resultados del 3T 2026 (F-1111): el crecimiento de ingresos (+43%) y clientes >US$100k ARR se mantuvo sólido y la presión provino de márgenes y costos de IA (80% GAAP / 82% no-GAAP), no de pérdida de demanda.
 - **NDR de Figma** —refuta→ **El estándar de reporting se degrada donde hay presión de IA (H16)** (F-527, descriptiva) · **estado: matizada**
   - Comunicado y llamada del Q2 2026: NDR de 136% en clientes de pago con más de US$10 mil de ARR; esos clientes crecieron 34% y los de más de US$100 mil, 46%. La empresa sigue publicando estas métricas.
   - *Resolución (2026-10-11):* La idea de que el reporting se degrada bajo presión de IA se sostiene en Adobe, Accenture y Webflow (F-306, F-428, F-322), pero no es general: Figma sigue publicando NDR y clientes (F-527). Ojo: su NDR excluye el churn (F-303), así que es poco comparable. (juicio sobre lectura de ficha)
@@ -1099,9 +1102,9 @@
 - **Modelos ChatGPT-3.5 y 4** —refuta→ **Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística** (F-556, observacional) · **estado: refutacion_directa**
   - Resumen arXiv: solo 19,44% de los intervalos de confianza de GPT-4 contiene el efecto original. La v3 reporta réplica más baja en temas sensibles (raza, género, ética) y concluye que los LLM complementan, no reemplazan, a los sujetos humanos.
   - *Resolución (2026-10-11):* En 154 experimentos replicados con GPT-4, solo 19,4% de los intervalos contiene el efecto original, con 71,6% de falsos significativos y efectos 2-3 veces mayores (F-556). Desmiente su uso para inferencia, aunque acierta la dirección en 76%. Preprint leído por resumen. (juicio sobre lectura de ficha)
-- **El LLM no cambia su respuesta ante redacciones que alteran mucho el significado** —refuta→ **Centaur generaliza a historias, estructuras y dominios nuevos (captura la cognición, no la forma de la tarea)** (F-557, observacional) · **estado: mecanismo_en_disputa**
+- **El LLM no cambia su respuesta ante redacciones que alteran mucho el significado** —refuta→ **Centaur generaliza a historias, estructuras y dominios nuevos (captura la cognición, no la forma de la tarea)** (F-557, observacional) · **estado: alcance_distinto**
   - Si el modelo no responde al significado, no captura la cognición sino la forma de la tarea.
-  - *Resolución (2026-10-11):* Todos aceptan que Centaur predice bien la conducta (Nature 2025, F-563). Discrepan en si capta cognición o la forma de la tarea: no reacciona a cambios de significado (F-557, F-564). Lo resolvería una prueba preregistrada con enunciados alterados y humanos en paralelo. (juicio sobre lectura de ficha)
+  - *Resolución (2026-11-30):* Bowers et al. en PNAS (F-1112) y PsyArXiv (F-1113) confirman que el alto ajuste predictivo en ensayos retenidos (F-563) coexiste con insensibilidad al significado alterado (F-557): sirve como predictor estadístico, no como teoría explicativa de la cognición.
 - **El LLM no cambia su respuesta ante redacciones que alteran mucho el significado** —refuta→ **Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística** (F-557, observacional) · **estado: refutacion_directa**
   - Schröder et al. (2025, preprint): los LLMs no simulan la psicología humana; son herramientas útiles pero poco fiables y deben validarse contra respuestas humanas en cada aplicación nueva.
   - *Resolución (2026-10-11):* Los cambios de redacción que alteran el significado mueven la respuesta humana, pero no la del LLM (F-557). Una muestra que no reacciona al contenido no sirve para inferir; coincide con F-552 (Political Analysis). Preprint leído por resumen. (juicio sobre lectura de ficha)
@@ -1114,12 +1117,12 @@
 - **Flexibilidad analítica: el parecido humano-sintético depende de decisiones del analista** —refuta→ **Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística** (F-561, observacional) · **estado: matizada**
   - Resumen oficial (arXiv, publicado en AMPPS): las 252 configuraciones de muestras sintéticas fueron inconsistentes; las que acertaban en una dimensión fallaban en otra. No hay una configuración única que sirva para todo.
   - *Resolución (2026-10-11):* El parecido entre datos humanos y sintéticos va de r=.23 a r=.84 según las decisiones del analista en 252 configuraciones, y ninguna gana siempre (F-561). Solo sirve si se valida contra humanos caso por caso y se fija de antemano. Preprint leído por resumen. (juicio sobre lectura de ficha)
-- **Centaur produce salidas humanas con procesos no humanos (memoria de 256 dígitos, 1 ms)** —refuta→ **Centaur generaliza a historias, estructuras y dominios nuevos (captura la cognición, no la forma de la tarea)** (F-565, teorica) · **estado: mecanismo_en_disputa**
+- **Centaur produce salidas humanas con procesos no humanos (memoria de 256 dígitos, 1 ms)** —refuta→ **Centaur generaliza a historias, estructuras y dominios nuevos (captura la cognición, no la forma de la tarea)** (F-565, teorica) · **estado: refutacion_directa**
   - Nota de la U. de Bristol: el equipo de Bowers halló que la memoria de corto plazo y los tiempos de reacción de Centaur difieren mucho de los humanos; sus procesos son demasiado distintos para informar sobre la cognición humana.
-  - *Resolución (2026-10-11):* No se discute que las salidas de Centaur parezcan humanas (F-563). Bowers objeta el proceso: recuerda 256 dígitos y responde en 1 ms (F-565). Lo resolvería ver si Centaur reproduce límites humanos de memoria y tiempos de reacción. Es nota institucional sin publicación verificada. (juicio sobre lectura de ficha)
-- **Alteraciones triviales de una tarea (p. ej., un contenedor transparente)** —refuta→ **Los LLMs tienen teoría de la mente (atribuyen estados mentales)** (F-576, causal) · **estado: mecanismo_en_disputa**
+  - *Resolución (2026-11-30):* La nota institucional (F-565) quedó respaldada por preimpresión completa (F-1113) y publicación arbitrada en PNAS (F-1112): repetir 256 dígitos sin límite de memoria humana demuestra que Centaur no modela los procesos cognitivos humanos.
+- **Alteraciones triviales de una tarea (p. ej., un contenedor transparente)** —refuta→ **Los LLMs tienen teoría de la mente (atribuyen estados mentales)** (F-576, causal) · **estado: alcance_distinto**
   - Ullman (2023, preprint): como alteraciones pequeñas invierten los resultados, propone el escepticismo como postura por defecto al evaluar la psicología intuitiva de los modelos; los fallos atípicos pesan más que los promedios altos.
-  - *Resolución (2026-10-11):* GPT-4 resuelve tareas de falsa creencia a nivel humano (F-575, F-577; ambas A), pero alteraciones triviales invierten el resultado (F-576, preprint de 2023). La duda es si atribuye estados mentales o encuentra patrones. Lo resolvería perturbar las tareas en modelos actuales, con humanos. (juicio sobre lectura de ficha)
+  - *Resolución (2026-11-30):* Los modelos resuelven baterías estándar de falsa creencia a nivel humano (F-575, F-577), pero fallan ante perturbaciones triviales de control (F-576): exhiben competencia funcional sobre patrones de texto, no atribución robusta de estados mentales.
 - **Advertir que la IA es aduladora** —refuta→ **Advertir sobre la adulación reduce la influencia persuasiva de la IA** (F-589, causal) · **estado: refutacion_directa**
   - Ninguna de seis intervenciones (3.982 participantes) redujo la persuasión de la IA aduladora: efecto combinado sobre el cambio de actitud g=-0,04.
   - *Resolución (2026-10-11):* Avisar que la IA es aduladora cambia cómo se la percibe, pero no reduce su influencia persuasiva (F-589, n=940 y 650). Lo mismo dice F-500, aparentemente el mismo arXiv 2607.25166 registrado dos veces. Preprint leído por resumen: falta ver el método completo. (juicio sobre lectura de ficha)
@@ -1195,9 +1198,9 @@
 - **Aclaración del Minsal de Chile sobre la 'sanación cuántica' (2024)** —refuta→ **Los desmentidos circulan mucho menos que los titulares que corrigen** (F-855, descriptiva) · **estado: matizada**
   - Caso raro (contraejemplo parcial): el desmentido institucional circuló tanto como el anuncio.
   - *Resolución (2026-10-11):* La tendencia de que los desmentidos circulan menos (F-846) admite excepciones: el Minsal desmintió la 'sanación cuántica' con cobertura comparable al anuncio (F-855). Es un solo caso y no hay métrica de circulación. Faltaría medir el alcance de ambos. (juicio sobre lectura de ficha)
-- **Declaración de autofinanciamiento de Nirvanic ('self-funded')** —refuta→ **Nirvanic levantó una ronda Early VC en nov-2024 (Dealroom)** (F-862, descriptiva) · **estado: sin_verificar**
+- **Declaración de autofinanciamiento de Nirvanic ('self-funded')** —refuta→ **Nirvanic levantó una ronda Early VC en nov-2024 (Dealroom)** (F-862, descriptiva) · **estado: matizada**
   - Nirvanic declara estar 'self-funded' y Crunchbase no muestra financiamiento: no hay ronda verificada.
-  - *Resolución (2026-10-11):* Nirvanic dice ser 'self-funded' en unas FAQ sin fecha. Dealroom lista una ronda Early VC de nov-2024 sin monto ni inversionistas, y Crunchbase no muestra nada (F-862). Ninguna fuente es firme. Faltaría un registro societario o una declaración fechada. (juicio sobre lectura de ficha) | 2026-10-25: nueva búsqueda sin resultados sobre la empresa; sigue abierta.
+  - *Resolución (2026-11-30):* Sin registro societario público ni ronda en Crunchbase (F-862), un rótulo sin monto en un agregador comercial (Dealroom) no acredita financiamiento institucional: prevalece tratar a Nirvanic como empresa sin inversión de riesgo verificada.
 - **La compra de Chopra Global tiene un 'valor anticipado' de US$20 M a cinco años** —contradice→ **La compra de Chopra Global fue por hasta US$5 M en efectivo + acciones y hasta US$3 M de earnout (filing SEC)** (F-870, descriptiva) · **estado: alcance_distinto**
   - Tensión parcial: el comunicado habla de US$20 M; el filing, de hasta US$5 M en efectivo + acciones de una empresa con duda de continuidad.
   - *Resolución (2026-10-11):* El filing ante la SEC fija el pago al cierre: hasta US$5M en efectivo y acciones más US$3M de earnout (F-869). Los US$20M del comprador son un 'valor anticipado' a cinco años con regalías (F-870, D). Miden cosas distintas; el comunicado infla el titular. (juicio sobre lectura de ficha)
@@ -1222,9 +1225,9 @@
 - **Independencia frente a la mayoría (respuestas correctas pese al grupo)** —contradice→ **Relato de los manuales de Asch como prueba de conformidad** (F-985, descriptiva) · **estado: matizada**
   - Cerca de 2/3 de los ensayos críticos de Asch fueron correctos y solo 6 de 123 personas se conformaron en todos; los manuales enfatizan la conformidad.
   - *Resolución (2026-10-25):* Los datos de Asch muestran conformidad e independencia a la vez (~1/3 y ~2/3 de los ensayos críticos); los manuales enfatizan solo la primera (F-985).
-- **El design thinking es un paquete comercial de consultoras y universidades, no innovación significativa** —contradice→ **La práctica de design thinking de IBM devuelve 301% de retorno en 3 años (Forrester, encargado por IBM)** (F-993, teorica) · **estado: mecanismo_en_disputa**
+- **El design thinking es un paquete comercial de consultoras y universidades, no innovación significativa** —contradice→ **La práctica de design thinking de IBM devuelve 301% de retorno en 3 años (Forrester, encargado por IBM)** (F-993, teorica) · **estado: matizada**
   - Ensayo de opinión: sostiene que el design thinking es un paquete comercial de consultoras y universidades, no innovación significativa; tensión parcial con las cifras de retorno del vendor.
-  - *Resolución (2026-10-25):* Opinión (F-993, E) frente a un estudio pagado por el proveedor (F-989, C): ninguna de las dos es evidencia independiente del retorno. Lo resolvería una evaluación independiente o un experimento con resultados financieros.
+  - *Resolución (2026-11-30):* Ni el ensayo de opinión (F-993, E) ni la consultoría encargada por el propio proveedor (F-989, C) miden retorno causal independiente; la revisión sistemática de 164 estudios (F-524) respalda mejoras de proceso y comprensión situada, no multiplicadores financieros garantizados.
 - **Habitaciones individuales en el hospital** —refuta→ **Las habitaciones individuales reducen las infecciones asociadas a la atención de salud** (F-1013, teorica) · **estado: matizada**
   - Resumen del comentario: sostiene que la evidencia no respalda la conclusión principal de que las habitaciones individuales reducen infecciones, y pide una evaluación epidemiológica rigurosa. Es crítica metodológica, no un estudio con resultado contrario.
   - *Resolución (2026-10-25):* La crítica es metodológica (F-1013): la evidencia a favor de habitaciones individuales es de baja calidad, no hay un estudio primario que muestre lo contrario. Tratar el beneficio como plausible, no probado.
@@ -1249,9 +1252,9 @@
 - **Menor variación entre encuestados sintéticos que entre personas** —contradice→ **Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística** (F-1061, observacional) · **estado: refutacion_directa**
   - Coinciden ~79% con elecciones de marca reales, pero sobreestiman actitudes positivas y muestran menos variación que las personas.
   - *Resolución (2026-10-25):* Con menos variación y sesgo positivo frente a personas (F-1061), y lo que ya sostienen las fuentes A del nodo de convergencia, las muestras sintéticas no reemplazan encuestas para inferencia estadística.
-- **Confianza de los peruanos en las aseguradoras** —contradice→ **La confianza plena en aseguradoras en Perú ronda 23-25%** (F-1065, descriptiva) · **estado: sin_verificar**
+- **Confianza de los peruanos en las aseguradoras** —contradice→ **La confianza plena en aseguradoras en Perú ronda 23-25%** (F-1065, descriptiva) · **estado: alcance_distinto**
   - Una encuesta de Ipsos citada en prensa da solo 14% de confianza en las aseguradoras, por debajo del 23-25% que el cerebro usaba sin fuente.
-  - *Resolución (2026-10-25):* Ni el 23-25% (sin fuente localizada) ni el 14% (Ipsos citado por un ejecutivo en prensa) se vieron en su estudio original. Hace falta el informe de Ipsos o de APESEG. Mientras, decir solo que una minoría confía.
+  - *Resolución (2026-11-30):* Miden constructos y muestras distintas: estudios sectoriales del consumidor asegurador (APESEG, F-1115) evalúan vínculo y elección dentro de la categoría, mientras el 14% de Ipsos en prensa (F-1065) sale de un barómetro general de instituciones; ambos coinciden en confianza minoritaria.
 - **Gamificación** —refuta→ **Las mecánicas de gamificación e insignias elevan las ventas de retail de forma consistente** (F-1082, causal) · **estado: alcance_distinto**
   - Högberg, Shams & Wästlund (JRCS 2019, RCT en supermercado): la publicidad móvil gamificada tuvo efecto nulo sobre la elección de productos objetivo.
   - *Resolución (2026-11-30):* En retail no hay efecto universal de la gamificación: funciona con estatus competitivo en un centro comercial asiático (F-1071), pero da nulo en publicidad gamificada en supermercado (F-1082) y en insignias simples de un e-tailer europeo (F-1084). Depende de la mecánica y del contexto.
@@ -1766,6 +1769,7 @@
 | 2026-11-30 | F-1087, F-1088, F-1089, F-1090, F-1091, F-1092, F-1093, F-1094 | 8 | – | Barrido semántico de lealtad y gamificación en retail (3/5): pista social y regulatoria F-1087..F-1094. |
 | 2026-11-30 | F-1095, F-1096, F-1097, F-1098, F-1099, F-1100, F-1101, F-1102 | 8 | – | Barrido semántico de lealtad y gamificación en retail (4/5): pista de negocio y casos LatAm F-1095..F-1102. |
 | 2026-11-30 | F-1103, F-1104, F-1105, F-1106, F-1107, F-1108, F-1109, F-1110 | 8 | – | Barrido semántico de lealtad y gamificación en retail (5/5): contexto regional y proveedores F-1103..F-1110. Cobertura 100% alcanzada. |
+| 2026-11-30 | F-1111, F-1112, F-1113, F-1114, F-1115 | 5 | – | Resolución de contradicciones abiertas del grafo (2026-11-30): F-1111 a F-1115. |
 
 ---
 *Visor: `relaciones.html` · datos: `relaciones.json` · siguiente lote: `python research/grafo/relaciones/relaciones.py next`*
