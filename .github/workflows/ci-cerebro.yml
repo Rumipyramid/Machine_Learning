@@ -110,3 +110,6 @@ jobs:
             exit 1
           }
           echo "Paridad verificada entre la fuente de verdad y la copia autocontenida del skill lapuerta."
+
+      - name: Probar el motor automático de Mu (cascada de modelos sin clave)
+        run: node research/grafo/preguntar/prueba_motor.cjs research/grafo/preguntar/motor.js
