@@ -1,6 +1,6 @@
 # 🕸️ Grafo del segundo cerebro — ESTADO
 
-*Generado: 2026-11-30 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
+*Generado: 2026-12-01 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
 
 > **Transparencia:** cada cifra de este reporte sale de contar archivos del repo. Lo que no se puede medir está listado en §7. Un número alto aquí significa *más material y mejor enlazado*, **no** que el conocimiento sea *verdadero* ni que haya tenido impacto fuera del repo.
 
@@ -150,7 +150,7 @@
 | 2026-11-03 | `b66993f` | 845 | 20 | 5 | 124 | 738 | 2002 | 15 | 20 | 22 |
 | 2026-11-08 | `2b5bc24` | 1064 | 30 | 5 | 230 | 1027 | 1124 | 16 | 20 | 22 |
 | 2026-11-09 | `b36b1e2` | 845 | 20 | 5 | 124 | 738 | 2002 | 15 | 20 | 22 |
-| 2026-11-30 | `4e3dc98` | 1114 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
+| 2026-11-30 | `2f4b099` | 1114 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
