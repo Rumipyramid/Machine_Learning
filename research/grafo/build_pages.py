@@ -361,16 +361,17 @@ def main():
 
     tools = []
 
-    # 1. Mu de bolsillo (si existe en la rama, p. ej. tras integrar funny-hamilton)
-    bolsillo_src = HERE / "preguntar" / "mu-bolsillo.html"
-    if bolsillo_src.exists():
-        shutil.copy2(bolsillo_src, out_dir / "bolsillo.html")
+    # 1. Pregúntale a Mu — Versión completa (index.html + mu-corpus.json + herramientas agénticas + Backlog e Impacto N7)
+    web_py = HERE / "preguntar" / "build_web.py"
+    corpus_json = HERE / "preguntar" / "mu-corpus.json"
+    if web_py.exists() and corpus_json.exists():
+        run_step([py, web_py, "--out", out_dir / "preguntar"])
         tools.append({
-            "title": "Pregúntale a Mu (Bolsillo)",
-            "tag": "CONSULTA · CORPUS EMBEBIDO",
-            "desc": "Buscador y razonador sobre toda la evidencia guardada. Funciona sin red para consultar fuentes y redacta respuestas si conectas tu clave de API en el navegador.",
-            "href": "bolsillo.html",
-            "cta": "PREGUNTAR A MU",
+            "title": "Pregúntale a Mu (Completo)",
+            "tag": "CONSOLA COMPLETA · GRAFO + HERRAMIENTAS + N7",
+            "desc": "Versión completa conectada a mu-corpus.json con 2 saltos de grafo, herramientas agénticas activas (buscar_en_mu, leer_fuente), Backlog de Temas, Protocolo e Impacto Medido.",
+            "href": "preguntar/index.html",
+            "cta": "ABRIR MU COMPLETO",
             "hot": True,
         })
 
@@ -379,11 +380,23 @@ def main():
         shutil.copy2(HERE / "mu.html", out_dir / "mu.html")
         tools.append({
             "title": "Panel Mu",
-            "tag": "TABLERO · SVG SIN JS",
-            "desc": "Indicadores crudos de nivel de madurez, salud estructural, falsabilidad de hipótesis, riqueza del códice, evolución y mapas por tema.",
+            "tag": "TABLERO · 10 SECCIONES",
+            "desc": "Indicadores crudos de nivel de inteligencia (N6/7), salud estructural, falsabilidad, riqueza del códice, evolución y mapas radiales por tema.",
             "href": "mu.html",
             "cta": "ABRIR PANEL",
-            "hot": not bolsillo_src.exists(),
+            "hot": not (web_py.exists() and corpus_json.exists()),
+        })
+
+    # 3. Mu de bolsillo (edición descargable en un solo archivo para uso sin conexión)
+    bolsillo_src = HERE / "preguntar" / "mu-bolsillo.html"
+    if bolsillo_src.exists():
+        shutil.copy2(bolsillo_src, out_dir / "bolsillo.html")
+        tools.append({
+            "title": "Mu de bolsillo (Sin red)",
+            "tag": "ARCHIVO ÚNICO · DESCARGABLE",
+            "desc": "Edición autónoma en un solo archivo HTML con el corpus embebido para guardar en el teléfono o consultar en modo avión.",
+            "href": "bolsillo.html",
+            "cta": "ABRIR BOLSILLO",
         })
 
     # 3. Visor del grafo
