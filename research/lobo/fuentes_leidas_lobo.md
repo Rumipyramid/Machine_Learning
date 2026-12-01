@@ -363,3 +363,6 @@
 | F-742 | 🟢 A | 2026-11-30 | Intuición 343 — el costo de un desastre dura más de cinco años; presupuestar renovaciones y cobranza deprimidas, no solo siniestros (resumen y notas de Dartmouth/NSF; lectura débil). Cierra el nivel 🟢A del ciclo |
 | F-517 | 🔵 B | 2026-11-30 | Intuición 344 — la IA mejora la idea individual y homogeniza el conjunto; medir la dispersión de las propuestas (repositorio y resúmenes; lectura débil) |
 | F-684 | 🔵 B | 2026-11-30 | Intuición 345 — las cantidades se comparan por proporción; diseñar recargos y escalas en saltos proporcionales (resúmenes y citas; lectura débil) |
+| F-138 | 🔵 B | 2026-12-01 | Intuición 346 — el consentimiento comercial se retira a mitad de la llamada; bloquear el número antes de colgar (prensa y resúmenes; lectura débil) |
+| F-441 | 🔵 B | 2026-12-01 | Intuición 347 — una revisión sobre el fracaso no respalda la cifra de fracaso que circula; pedir la página del número (ficha RePEc y citas; lectura débil) |
+| F-784 | 🔵 B | 2026-12-01 | Intuición 348 — un plan de prevención para empresas cuida la cartera, no al hogar; separar negocio de reputación (presentación parcial y prensa; lectura débil) |
