@@ -366,3 +366,6 @@
 | F-138 | 🔵 B | 2026-12-01 | Intuición 346 — el consentimiento comercial se retira a mitad de la llamada; bloquear el número antes de colgar (prensa y resúmenes; lectura débil) |
 | F-441 | 🔵 B | 2026-12-01 | Intuición 347 — una revisión sobre el fracaso no respalda la cifra de fracaso que circula; pedir la página del número (ficha RePEc y citas; lectura débil) |
 | F-784 | 🔵 B | 2026-12-01 | Intuición 348 — un plan de prevención para empresas cuida la cartera, no al hogar; separar negocio de reputación (presentación parcial y prensa; lectura débil) |
+| F-938 | 🔵 B | 2026-12-02 | Intuición 349 — una brecha entre países no dice quién gana dentro del rezagado; separar capacidad de adoptar de ganancia por adoptar (resúmenes RePEc/LUISS; lectura débil) |
+| F-217 | 🔵 B | 2026-12-02 | Intuición 350 — una proyección oficial caduca; buscar la última revisión y qué componente la movió (prensa sobre el Reporte de Inflación de junio de 2026; lectura débil) |
+| F-452 | 🔵 B | 2026-12-02 | Intuición 351 — el precio de un exit mide la apuesta del comprador; compararlo con la valuación pico y la utilidad prometida (comunicados y prensa; lectura débil) |
