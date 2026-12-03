@@ -369,3 +369,6 @@
 | F-938 | 🔵 B | 2026-12-02 | Intuición 349 — una brecha entre países no dice quién gana dentro del rezagado; separar capacidad de adoptar de ganancia por adoptar (resúmenes RePEc/LUISS; lectura débil) |
 | F-217 | 🔵 B | 2026-12-02 | Intuición 350 — una proyección oficial caduca; buscar la última revisión y qué componente la movió (prensa sobre el Reporte de Inflación de junio de 2026; lectura débil) |
 | F-452 | 🔵 B | 2026-12-02 | Intuición 351 — el precio de un exit mide la apuesta del comprador; compararlo con la valuación pico y la utilidad prometida (comunicados y prensa; lectura débil) |
+| F-480 | 🔵 B | 2026-12-03 | Intuición 352 — un salto de utilidad de un trimestre sobre el peor año mide la base; compararlo con el año anterior y el promedio de cinco años (resúmenes NAIC y S&P Global; lectura débil) |
+| F-1032 | 🔵 B | 2026-12-03 | Intuición 353 — un ahorro contra contrafactual calculado por quien dictó la regla es autoevaluación; pedir la medición independiente (nota de la Comisión, Consejo y BEUC; lectura débil) |
+| F-996 | 🔵 B | 2026-12-03 | Intuición 354 — el diseño estratégico en Perú tiene un problema de poder antes que de método; atar cada proyecto a la métrica de quien decide (resultados del repositorio de Palermo; lectura débil) |
