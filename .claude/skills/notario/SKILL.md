@@ -29,8 +29,11 @@ RR. HH. o con otra empresa) con hechos ordenados, no con indignación.
   3. Verifica con los permisos del archivo que el único acceso sea el del dueño. Si aparece otra
      persona o un enlace público, avisa al usuario en el acto.
   Nunca uses artefactos, Claude Docs, la base de Mu ni el repo para esto: solo el Drive personal.
-- **Restaurar en una sesión nueva:** descarga los respaldos del caso de esa carpeta al scratchpad y
-  corre `expediente.py importar <completo> <incremental1> <incremental2> …` (en orden; lo posterior
+- **Índice y versión consolidada:** en cada avance importante, regenera un «Expediente — <tema> (consolidado al
+  <fecha>)» y un respaldo completo (`exportar <caso>`), y actualiza el documento «LEEME — Índice del expediente» de la
+  carpeta, que separa lo vigente de lo histórico. Cuando el usuario pida su expediente, empieza por ese índice.
+- **Restaurar en una sesión nueva:** descarga el respaldo completo más reciente (o el completo y los
+  incrementales posteriores) de esa carpeta al scratchpad y corre `expediente.py importar <completo> <incremental1> …` (en orden; lo posterior
   reemplaza a lo anterior); luego `render`.
 - No se copian documentos confidenciales de la empresa a cuentas personales. Del archivo de trabajo
   basta registrar el **metadato** (nombre, fecha de creación, autor de cada versión, quién lo compartió
