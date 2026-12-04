@@ -372,3 +372,6 @@
 | F-480 | 🔵 B | 2026-12-03 | Intuición 352 — un salto de utilidad de un trimestre sobre el peor año mide la base; compararlo con el año anterior y el promedio de cinco años (resúmenes NAIC y S&P Global; lectura débil) |
 | F-1032 | 🔵 B | 2026-12-03 | Intuición 353 — un ahorro contra contrafactual calculado por quien dictó la regla es autoevaluación; pedir la medición independiente (nota de la Comisión, Consejo y BEUC; lectura débil) |
 | F-996 | 🔵 B | 2026-12-03 | Intuición 354 — el diseño estratégico en Perú tiene un problema de poder antes que de método; atar cada proyecto a la métrica de quien decide (resultados del repositorio de Palermo; lectura débil) |
+| F-265 | 🔵 B | 2026-12-04 | Intuición 355 — quien hace cumplir primero una ley nueva es el demandante organizado y la primera sanción es una orden de corregir; preguntar quién demandaría y por qué canal (blogs de proveedores; lectura débil) |
+| F-763 | 🔵 B | 2026-12-04 | Intuición 356 — la cifra de daño de un desastre depende de la fecha de corte y de quién la calcula; mostrar el rango y separar daño por producto (Congreso, CIP y prensa; lectura débil) |
+| F-374 | 🔵 B | 2026-12-04 | Intuición 357 — un ecosistema que crece 117% sobre su peor año sigue siendo chico y la mitad son proveedores; elegir socios por integración, no por ronda (MAPFRE y prensa sectorial; lectura débil) |
