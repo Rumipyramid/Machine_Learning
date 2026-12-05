@@ -375,3 +375,6 @@
 | F-265 | 🔵 B | 2026-12-04 | Intuición 355 — quien hace cumplir primero una ley nueva es el demandante organizado y la primera sanción es una orden de corregir; preguntar quién demandaría y por qué canal (blogs de proveedores; lectura débil) |
 | F-763 | 🔵 B | 2026-12-04 | Intuición 356 — la cifra de daño de un desastre depende de la fecha de corte y de quién la calcula; mostrar el rango y separar daño por producto (Congreso, CIP y prensa; lectura débil) |
 | F-374 | 🔵 B | 2026-12-04 | Intuición 357 — un ecosistema que crece 117% sobre su peor año sigue siendo chico y la mitad son proveedores; elegir socios por integración, no por ronda (MAPFRE y prensa sectorial; lectura débil) |
+| F-1011 | 🔵 B | 2026-12-05 | Intuición 358 — una disciplina entera descansa en un estudio de 46 pacientes; ver si lo posterior probó lo mismo o un pariente (PubMed, resúmenes y revisión HERD 2024; lectura débil) |
+| F-48 | 🔵 B | 2026-12-05 | Intuición 359 — un conteo oficial de atenciones mide oferta registrada, no demanda; pedir definición y fecha de corte (gob.pe y El Peruano vía búsqueda; lectura débil) |
+| F-482 | 🔵 B | 2026-12-05 | Intuición 360 — dos tasas de crecimiento del mismo mercado suelen medir ventanas distintas; alinear la base (informes Moody's/PCR vía Interseguro y prensa; lectura débil) |
