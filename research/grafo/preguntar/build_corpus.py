@@ -264,12 +264,30 @@ def mago_mesa():
             cur = {"n": int(h.group(1)), "titulo": re.sub(r"[*`]", "", h.group(2)).strip(), "texto": ""}
             (tesis_lobo if modo == "tesis" else intu).append(cur)
         elif cur is not None:
-            tope = 900 if modo == "tesis" else 700
+            tope = 900
             if len(cur["texto"]) < tope:
                 cur["texto"] = (cur["texto"] + " " + re.sub(r"[*`]", "", line.strip())).strip()[:tope]
+    # Desde 2026-12-05 la sección guarda 24 heurísticas madre; sus casos viven en research/lobo/intuiciones_casos.md.
+    # Texto de cada lección = enunciado + cómo se usa (sin las viñetas de casos y fuentes) + títulos de sus casos,
+    # para que la búsqueda por palabras encuentre la madre desde el ejemplo concreto.
+    try:
+        sys.path.insert(0, str(LOBO.parent))
+        import lobo as _lobo
+        casos = _lobo.casos()
+    except Exception:
+        casos = []
     for i in intu:
         i["titulo"] = re.sub(r"[*`]", "", i["titulo"])
+        i["texto"] = re.sub(r"\s-\s(Casos|Fuentes más sólidas|Solidez|Último caso)\b.*$", "", i["texto"])
         i["texto"] = re.sub(r"^Lectura profunda de (F-\d+)\s*\([^)]*\)\.?\s*", r"Base: \1. ", i["texto"])
+        propios = [c for c in casos if c["madre"] == i["n"]]
+        if propios:
+            fu = sorted({f for c in propios for f in c["fuentes"]})
+            i["texto"] += " Casos: " + "; ".join(re.sub(r"[*`]", "", c["titulo"]) for c in propios)
+            i["texto"] += " Fuentes de los casos: " + ", ".join("F-%d" % f for f in fu[:12]) + "."
+            i["provisional"] = not sum(c["lectura"] == "completa" for c in propios) >= 2
+            i["casos"] = [{"t": re.sub(r"[*`]", "", c["titulo"]), "f": ["F-%d" % f for f in c["fuentes"][:2]],
+                           "l": c["lectura"]} for c in propios]
     return {
         "puentes": m["puentes"],
         "entidades": m["entidades"][:200],

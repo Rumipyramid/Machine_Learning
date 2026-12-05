@@ -49,8 +49,9 @@ Bóveda persistente que Claude Code carga al iniciar cualquier sesión sobre
 | `research/fuentes/codice.md` | Ledger de evidencia: resumen, rigurosidad, autor y año | Lo mantiene el skill `cronista`; se consulta con `/codice` |
 | `research/grafo/` | **Grafologización** del segundo cerebro: `build_grafo.py` → `ESTADO.md` (estado, evolución, enriquecimiento, auditoría), `grafo.json`, `grafo.html` (visor), `historial.jsonl` | Determinista, solo stdlib; `python research/grafo/build_grafo.py`; definiciones en `METRICAS.md`; skill `/grafo`. Nunca edita nodes/ledger. **Grafo semántico** incremental en `research/grafo/relaciones/` (lotes de 5 fuentes → `RELACIONES.md`, `relaciones.html`) |
 | `research/yopersona/perfil.md` | Nodo de conocimiento: perfil profesional del usuario (CV) | Fuente de verdad para cartas de presentación, CVs adaptados y asesoría de carrera |
-| `research/lobo/opinion_experto.md` | Opinión de negocio acumulada de "El Lobo" | Tesis + 🧠 Intuición acumulada (heurísticas de decisión) + Bitácora; refinada diariamente contra `cronista` — ver regla de lectura profunda diaria más abajo |
+| `research/lobo/opinion_experto.md` | Opinión de negocio acumulada de "El Lobo" | Tesis (con retos) + Oportunidades + Riesgos + 🧠 24 heurísticas madre (generadas por `lobo.py madres`) + Bitácora corta; ver el proceso diario más abajo |
 | `research/lobo/fuentes_leidas_lobo.md` | Registro de qué fuentes ya leyó a fondo El Lobo para intuición | Evita repetir lectura; independiente del `revision_profunda.md` de `cronista` (ver sección abajo) |
+| `research/lobo/lobo.py` · `retos.md` · `predicciones.md` · `intuiciones_casos.md` · `madres.json` · `pendientes_cronista.md` · `PROMPT_RUTINA.md` | Mecanismo de corrección de El Lobo (2026-12-05) | `lobo.py estado/reto/sorteo/madres/cerrar`; retos diarios a sus tesis, predicciones con vencimiento y calibración, 360 casos de lectura agrupados en 24 heurísticas madre, cola de avisos para `cronista`, prompt de la rutina |
 | `.claude/skills/lapuerta/` | Skill `/lapuerta`: generar + simular usuarios sintéticos | Autocontenido (incluye generador, ipf, validate, simulate_rules) |
 | `.claude/skills/cerrajero/` | Skill `/cerrajero`: barrido incremental (grupos de 5) de literatura 🟢A del códice para el modelo `lapuerta` | Nunca aplica solo — memoria en `research/updates/cerrajero_barrido_estado.json`, siempre pregunta antes de tocar el modelo |
 | `.claude/skills/edipo2/` | Skill `/edipo2`: oráculo personal (I Ching + astros sobre Lima + tarot de Marsella en clave junguiana) cruzado con lo que se sabe del usuario | Autocontenido (solo stdlib); efemérides calculadas en local; no persiste lecturas salvo pedido explícito |
@@ -259,27 +260,42 @@ variables al modelo `lapuerta`.
 <!-- LAPUERTA_REPORTS_END -->
 
 ### 📌 Proceso diario: opinión de negocio de "El Lobo"
-Proceso automatizado (fuera de `.claude/skills/`, disparado por una tarea programada a nivel de
-cuenta, no por un cron de este repo) que cada día actualiza `research/lobo/opinion_experto.md`:
-compara `research/fuentes/codice.md` contra la última entrada de la Bitácora, integra evidencia
-nueva a las tesis vigentes, y cierra con una entrada fechada. Regla fija, léase como parte del
-proceso diario aunque el prompt externo que dispara la tarea no la repita cada vez (esto es lo que
-sí persiste entre corridas — cada corrida es una sesión nueva sin memoria de las anteriores):
+Proceso automatizado (fuera de `.claude/skills/`, disparado por una tarea programada a nivel de cuenta, no por un cron
+de este repo) que cada día mantiene `research/lobo/opinion_experto.md`. Cada corrida es una sesión nueva sin memoria:
+esta regla manda sobre el prompt externo si difieren. **Rediseño del 2026-12-05 (pedido del usuario):** El Lobo debe
+poder equivocarse y corregirse, no solo acumular. Prompt vigente para pegar en la tarea: `research/lobo/PROMPT_RUTINA.md`
+(el antiguo apuntaba a `registro_fuentes.md`, que no existe: el ledger es `research/fuentes/codice.md`).
 
-- **Lectura profunda diaria para intuición (regla añadida 2026-08-06).** Cada corrida, El Lobo
-  selecciona **3 fuentes** del ledger que él mismo **aún no haya leído a fondo** —registro propio
-  en `research/lobo/fuentes_leidas_lobo.md`, independiente del `research/fuentes/revision_profunda.md`
-  de `cronista` (ese es cada ~3 días, 5 fuentes, orden por ID más antiguo, y su salida son matices a
-  tesis/nodes; este es diario, 3 fuentes, y su salida es una heurística de juicio, no una tesis de
-  negocio específica). **Orden de selección:** agotar primero todo 🟢A (al azar, sin reemplazo,
-  dentro del nivel); una vez agotado, seguir con 🔵B, luego 🟡C, 🟠D, 🔴E; al agotar todos los
-  niveles, reiniciar el ciclo. Lee cada fuente **a fondo** (no solo el resumen de una línea) y
-  destila una entrada en la sección **"🧠 Intuición acumulada"** de `opinion_experto.md`: no repite
-  el formato de tesis (evidencia → confianza → oportunidad/riesgo de negocio puntual), sino una
-  lección o heurística de decisión/juicio transferible a evaluaciones futuras — puede o no conectar
-  con una tesis ya vigente. Actualiza `fuentes_leidas_lobo.md` con lo leído ese día. Si en un día
-  dado no hay 3 fuentes nuevas disponibles en el nivel de rigor actual (poco probable dado el tamaño
-  del ledger), completar con el nivel siguiente en la misma corrida, nunca saltarse el paso.
+1. **`python research/lobo/lobo.py estado`** primero: dice si el ledger cambió desde la última corrida (foto en
+   `research/lobo/ultimo_ledger.json`), qué predicciones vencieron y cuántos pendientes para `cronista` siguen abiertos.
+   **Las tesis solo se revisan si el ledger cambió.**
+2. **Reto diario** (`lobo.py reto`): una tesis por día, buscando a propósito evidencia en contra (ledger primero, web
+   después). Resultado en `research/lobo/retos.md`; si cae, la confianza baja o la tesis se reformula. Las fuentes
+   nuevas se registran en el ledger con el formato de `cronista`.
+3. **Predicciones** (`research/lobo/predicciones.md`): con probabilidad (10%-90%), fecha de vencimiento y forma de
+   verificación. Se resuelven al vencer (acertó, falló o anulada); nunca se editan abiertas. `estado` calcula la
+   calibración (Brier). Todo reto que cambie una tesis deja al menos una predicción.
+4. **Lectura diaria de 3 fuentes** (`lobo.py sorteo`): una que sostiene una tesis de confianza media o baja, una de un
+   tema del backlog de Mu con cobertura parcial o nula, y una al azar por rigor (agotar 🟢A, luego 🔵B, 🟡C, 🟠D, 🔴E;
+   reiniciar al agotar). El conteo es por emoji: hasta el 2026-12-04 no veía las fichas «🟢 A» con espacio y dio el nivel
+   A por agotado con 65 pendientes. Antes de buscar en la web, mirar `research/fuentes/textos/`.
+5. **Cada lectura es un caso** al final de `research/lobo/intuiciones_casos.md`, con `- **Heurística madre:** N` y
+   `- **Lectura:** completa|débil`. Una lectura por búsqueda, resumen, fichas o prensa es **débil** y el caso queda
+   provisional (al 2026-12-05: 357 de 360 casos débiles, ninguno completo). Los casos alimentan las **24 heurísticas
+   madre** (`research/lobo/madres.json`); la sección "🧠 Intuición acumulada" de `opinion_experto.md` se regenera con
+   `lobo.py madres` y no se edita a mano. Una madre es *firme* con al menos dos casos de lectura completa. Si un caso no
+   cabe en ninguna madre, se propone una nueva en vez de forzarlo. `fuentes_leidas_lobo.md` sigue siendo el registro
+   de lo leído.
+6. **Pendientes para `cronista`** (DOI, autor, réplica o cifra que la ficha no recoge) van como fila `abierto` en
+   `research/lobo/pendientes_cronista.md`, nunca en la Bitácora; El Lobo no corrige el ledger. Los consume la revisión
+   profunda de `cronista`.
+7. **Bitácora corta:** una línea (tres como máximo) por corrida en los últimos ~30 días; lo más viejo, un resumen
+   mensual de cinco líneas como máximo.
+8. Al final, `lobo.py cerrar` (foto del ledger), commit «Lobo: refinamiento diario de opinión (YYYY-MM-DD)» y push a
+   `main`, sin pull request.
+
+Mu lee a El Lobo: `build_corpus.py` lleva las tesis y las heurísticas madre con sus casos, y "Pregúntale a Mu" entrega
+cada lección con su caso más cercano a la pregunta (marcado como provisional si se leyó solo por resumen).
 
 ### 📌 Criterio de Mu (`/criterio`, razonar la primera respuesta)
 Regla del usuario (2026-10-11): toda respuesta de Mu termina con el **Criterio**: uno o dos párrafos con la respuesta

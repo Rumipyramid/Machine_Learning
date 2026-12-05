@@ -133,7 +133,13 @@ def lobo_state():
     leidas = {int(n) for n in re.findall(r"(?m)^\| F-(\d+) \|", p.read_text())} if p.exists() else set()
     ops = (RES / "lobo/opinion_experto.md").read_text() if (RES / "lobo/opinion_experto.md").exists() else ""
     return {"fuentes_leidas": len(leidas), "leidas": leidas,
-            "intuiciones": len(re.findall(r"(?m)^### \d+\. ", ops.split("## 🧠 Intuición acumulada")[-1].split("## 📔")[0])) if "## 🧠" in ops else 0,
+            # desde 2026-12-05: los casos viven en intuiciones_casos.md y la sección guarda las heurísticas madre
+            "intuiciones": len(re.findall(r"(?m)^### \d+\. ", (RES / "lobo/intuiciones_casos.md").read_text()))
+            if (RES / "lobo/intuiciones_casos.md").exists() else
+            (len(re.findall(r"(?m)^### \d+\. ", ops.split("## 🧠 Intuición acumulada")[-1].split("## 📔")[0])) if "## 🧠" in ops else 0),
+            "completas": len(re.findall(r"\*\*Lectura:\*\* completa", (RES / "lobo/intuiciones_casos.md").read_text()))
+            if (RES / "lobo/intuiciones_casos.md").exists() else 0,
+            "madres": len(re.findall(r"(?m)^### \d+\. ", ops.split("## 🧠 Intuición acumulada")[-1].split("## 📔")[0])) if "## 🧠" in ops else 0,
             "tesis": len(re.findall(r"(?m)^### \d+\. ", ops.split("## 🎯")[1].split("## 💰")[0])) if "## 🎯" in ops else 0}
 
 
@@ -354,7 +360,7 @@ def report(nodes, outs, ledger, M, hist, tl, lobo, alma):
         w(f"| M4 Falsabilidad ejercida (diseño) | {pct(sum(des['hyp'].values())-des['hyp'].get('abierta',0), sum(des['hyp'].values()))} | el node confronta, no solo acumula | que las pruebas fueran rigurosas |")
         w(f"| M5 Trazabilidad de reglas (diseño) | {pct(des['rules_cited'],des['rules'])} | las reglas se apoyan en fuentes | que la fuente sea la correcta |")
         w(f"| M6 Integración (diseño↔resto) | {sum(1 for j in M['jacc'] if j['enlazado_dir'])}/{len(M['jacc'])} nodes enlazados; {sum(1 for j in M['jacc'] if j['compartidas']>0)} comparten evidencia | el diseño informa a los demás temas | uso real por personas |")
-    w(f"| M7 Lectura profunda (Lobo) | {lobo['fuentes_leidas']} fuentes leídas a fondo = {pct(lobo['fuentes_leidas'],len(ledger))} del ledger; {lobo['intuiciones']} intuiciones | el cerebro se relee, no solo crece | que las intuiciones sean correctas |")
+    w(f"| M7 Lectura profunda (Lobo) | {lobo['fuentes_leidas']} fuentes leídas = {pct(lobo['fuentes_leidas'],len(ledger))} del ledger ({lobo['completas']} con texto completo); {lobo['intuiciones']} casos en {lobo['madres']} heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |")
     _imp = json.loads((ROOT / "research" / "grafo" / "impacto.json").read_text()) if (ROOT / "research" / "grafo" / "impacto.json").exists() else {"metricas": {}}
     _im = _imp["metricas"]
     w(f"| M8 Uso externo (`impacto.json`) | {_im.get('consultas_reales',0)} preguntas · {_im.get('personas',0)} personas · {_im.get('valoradas',0)} valoradas ({_im.get('util_pct',0)}% útiles) · {_im.get('decisiones',0)} decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |\n")

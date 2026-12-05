@@ -377,7 +377,14 @@ footer{margin-top:36px;border-top:2px solid var(--fg);padding-top:8px;font-size:
     for (const tl of tesisLobo) for (const id of extraerFids(tl.texto).slice(0, 3)) if (ids.size < 28) ids.add(id);
 
     const reglas = IDX.reglas ? mejores(IDX.reglas, q, 3, 0.48) : [];
-    const lecciones = IDX.intu ? mejores(IDX.intu, q, 3, 0.45) : [];
+    // Lecciones del equipo: El Lobo guarda heurísticas madre y, dentro de cada una, los casos concretos que la sostienen.
+    // Se busca primero por caso (más específico) y se entrega la madre con su caso más cercano a la pregunta.
+    const lecciones = [];
+    if (IDX.casos) for (const c of mejores(IDX.casos, q, 8, 0.5)) {
+      if (lecciones.length >= 3 || lecciones.some(l => l.n === c.m)) continue;
+      const m = (IDX.intu.docs || []).find(d => d.n === c.m); if (m) lecciones.push({ ...m, ejemplo: c });
+    }
+    if (IDX.intu) for (const m of mejores(IDX.intu, q, 3, 0.45)) if (lecciones.length < 3 && !lecciones.some(l => l.n === m.n)) lecciones.push(m);
 
     return { nodes, salto2: [...nodosSalto2], fuentes: [...ids].map(id => FUENTES.get(id)).filter(Boolean), hyps, tens, rels, conv, juicio, puentes, tesisLobo, reglas, lecciones };
   }
@@ -430,7 +437,8 @@ footer{margin-top:36px;border-top:2px solid var(--fg);padding-top:8px;font-size:
     const tl = (r.tesisLobo || []).map(t => `- ${t.titulo}: ${String(t.texto).slice(0, 700)}`).join("\n");
     const rg = (r.reglas || []).map(x => `- ${x.titulo}${x.texto ? ": " + x.texto.slice(0, 360) : ""}${x.fuentes?.length ? ` (${x.fuentes.join(", ")})` : ""}`).join("\n");
     const ju = (r.juicio || []).map(c => `[[Síntesis del nodo "${c.titulo}" — "${c.seccion}"]]\n${c.texto}`).join("\n\n");
-    const le = (r.lecciones || []).map(l => `- ${l.titulo}: ${String(l.texto).slice(0, 520)}`).join("\n");
+    const le = (r.lecciones || []).map(l => `- ${l.titulo}: ${String(l.texto).split(" Casos: ")[0].slice(0, 520)}` +
+      (l.ejemplo ? ` Caso cercano: ${l.ejemplo.t}${l.ejemplo.f && l.ejemplo.f.length ? ` (${l.ejemplo.f.join(", ")})` : ""}${l.ejemplo.l === "débil" ? " [caso leído solo por resumen: provisional]" : ""}.` : "")).join("\n");
     const extra =
       (pu ? `\n\nPUENTES Y CADENAS ENTRE NODOS DEL GRAFO (conexiones estructurales entre dominios; verifica en las fichas qué parte está probada y cuál es eslabón inferido):\n${pu}` : "") +
       (tl ? `\n\nTESIS CRUZADAS DE NEGOCIO Y CONDUCTA (síntesis con topes explícitos de alcance):\n${tl}` : "") +
@@ -1257,6 +1265,7 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     ];
     IDX.mago = buildIndex(MI, x => x.k);
     IDX.intu = buildIndex(M.intuiciones || [], i => `${i.titulo} ${i.titulo} ${i.texto}`);
+    IDX.casos = buildIndex((M.intuiciones || []).flatMap(i => (i.casos || []).map(c => ({ ...c, m: i.n }))), c => c.t);
     IDX.tesisLobo = buildIndex(M.tesis_lobo || [], tl => `${tl.titulo} ${tl.titulo} ${tl.texto}`);
     $("#gen").textContent = d.generado;
     const L = (d.estado.lineas || []).join(" ");

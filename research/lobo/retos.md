@@ -1,0 +1,47 @@
+# 🥊 Retos de El Lobo a sus propias tesis
+
+> Cada día El Lobo reta **una** tesis: busca a propósito la evidencia en contra (primero en el ledger, luego
+> en la web) y anota el resultado. Si la tesis cae, baja su confianza o se reformula en
+> `opinion_experto.md`; si se sostiene, queda la fecha. `python research/lobo/lobo.py reto` dice cuál toca:
+> primero las nunca retadas, de mayor confianza y actualización más vieja; después, la de reto más viejo.
+> Un experto que nunca baja una confianza no está aprendiendo. Iniciado el 2026-12-05.
+
+| Tesis | Título corto | Último reto | Resultado |
+|---|---|---|---|
+| 1 | La divulgación ("explicar mejor") es una palanca de conversión débil | — | — |
+| 2 | El coaseguro variable es el cuello de botella de comprensión #1 en seguros de salud | — | — |
+| 3 | El problema de comprensión es estructural, no generacional | — | — |
+| 4 | La brecha de aseguramiento sísmico en Perú es una categoría de producto casi vacía | — | — |
+| 5 | ESG como diferenciador de marca | — | — |
+| 6 | La era del "nudge de catálogo" terminó | — | — |
+| 7 | El diseño de producto embebido (s-frame) gana sobre el nudge cosmético (i-frame) | — | — |
+| 8 | El riesgo regulatorio por contacto comercial no consentido en seguros peruanos ya no es te | — | — |
+| 9 | El modelo farmacia-frente-primario + triage IA + derivación tiene tracción estatal y de in | — | — |
+| 10 | El punto de fracaso más probable de un triage con IA no es la tecnología | — | — |
+| 11 | El ciclo de rentabilidad del seguro global ya pasó su pico y el reaseguro se ablanda | 2026-12-05 | **Cae en parte:** el pico de rentabilidad ya pasó y el reaseguro se ablanda (F-1116 a F-1118, 🟠D). La jugada se sostiene al revés: comprar capacidad barata. Confianza baja a Baja/Media. |
+| 12 | "Menos opciones convierte más" es folklore de UX, no un efecto confiable | — | — |
+| 13 | La divulgación progresiva de datos convierte mejor | — | — |
+| 14 | La subaseguración tiene dos mecanismos conductuales específicos y accionables | — | — |
+| 15 | Una cifra headline de retorno en % no es solo una elección de diseño | — | — |
+| 16 | El asesor de seguros no desaparece con la venta digital | — | — |
+| 17 | La rentabilidad real del seguro de salud no viene de suscribir riesgo | — | — |
+| 18 | El playbook de venta de RIMAC mezclaba una técnica real de persuasión conductual con una h | — | — |
+| 19 | Perfilar por motivación, no por demografía, ya no es solo elegancia de diseño | — | — |
+| 20 | En vida individual, el freno más caro no es la incomprensión del producto | — | — |
+| 21 | El "valor del diseño" que sostiene cualquier caso de negocio interno debe argumentarse por | — | — |
+| 22 | La personalización con IA puede reducir la conversión en vez de aumentarla cuando el dato  | — | — |
+| 23 | El steering hacia un canal de atención más barato (triaje remoto/telesalud) sí ahorra cost | — | — |
+| 24 | La interfaz generada dinámicamente por IA ("generative UI") ya tiene evidencia real | — | — |
+| 25 | La rentabilidad del insurtech no depende del canal digital ni de la IA | — | — |
+| 26 | Ante El Niño 2026-27 el hueco de RIMAC no está en los activos corporativos sino en la liqu | — | — |
+| 27 | Las muestras sintéticas generadas por LLM sirven para ordenar hipótesis, no para estimar e | — | — |
+| 28 | En lealtad y gamificación retail, lo que mueve la compra es el programa bien diseñado, no  | — | — |
+
+## Registro
+
+- **2026-12-05 · tesis 11 (ciclo de rentabilidad global).** Contraevidencia buscada: tarifas de reaseguro y
+  perspectiva de las calificadoras para 2027. Encontrado: primas netas del reaseguro de daños −6% en el 1S 2026 y
+  perspectiva «en deterioro» de Fitch (F-1116); bajas esperadas de tarifas de catástrofe de al menos 10% (KBW, F-1117)
+  y de 7,5% a 15% (encuesta de Moody's, F-1118). Veredicto: el dato que sostenía la tesis venció; la jugada (lanzar
+  el paramétrico ahora) se sostiene por la razón contraria, porque comprar reaseguro sale más barato. Confianza:
+  Media-Alta → Baja en el diagnóstico del ciclo y Media en la jugada reformulada. Predicción asociada: P1.

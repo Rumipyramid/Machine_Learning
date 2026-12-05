@@ -9,6 +9,11 @@
 > reestructurar nada. Orden de selección: rigurosidad del ledger (🟢A primero,
 > luego 🔵B, 🟡C, 🟠D, 🔴E) y, dentro del mismo nivel, ID más antiguo primero; una
 > vez revisadas todas al menos una vez, se relee empezando por la más antigua.
+>
+> **Cola de El Lobo (desde 2026-12-05):** antes de elegir las 5 fuentes, cerrar las filas `abierto` más viejas de
+> `research/lobo/pendientes_cronista.md` (hasta 5 por corrida): verificar cada aviso contra la fuente y marcarlo
+> `aplicado`, `descartado` o `requiere autorización`, con una nota. Autor, año, revista, volumen y DOI se corrigen sin
+> preguntar si se verificaron contra el resumen oficial; cifras, hallazgos, rigor o URL solo con permiso del usuario.
 
 | F-n | Última revisión profunda | Nota |
 |---|---|---|

@@ -159,3 +159,7 @@ Cuando crees el archivo por primera vez, úsalo exactamente con esta estructura:
   registrada y marcada como tal es más útil que un dato sin origen.
 - Mantén el ledger **sincronizado con `CLAUDE.md`**: si el archivo cambia de ruta,
   actualiza el mapa de archivos del códice.
+- **Avisos de El Lobo.** Lo que El Lobo nota al leer una fuente y que la ficha no recoge llega como fila `abierto` en
+  `research/lobo/pendientes_cronista.md`. La revisión profunda (`research/fuentes/revision_profunda.md`) cierra hasta
+  5 por corrida, empezando por las más viejas: `aplicado`, `descartado` o `requiere autorización` (cifras, hallazgos,
+  rigor o URL), con una nota.

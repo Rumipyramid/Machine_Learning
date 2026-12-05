@@ -1,21 +1,27 @@
 # 🧠 Registro de lectura profunda del Lobo — tracking
 
-> Rutina diaria (parte del proceso diario de refinamiento de `research/lobo/opinion_experto.md`,
-> regla documentada en `CLAUDE.md` §"Proceso diario: opinión de negocio de 'El Lobo'"): cada día,
-> El Lobo selecciona 3 fuentes del ledger de `cronista` (`research/fuentes/codice.md`) que él mismo
-> aún no ha leído a fondo, con este orden de selección: agota primero todo el nivel 🟢A (al azar,
-> sin reemplazo, dentro del nivel), luego 🔵B, luego 🟡C, 🟠D y 🔴E; al agotar los cinco niveles,
-> reinicia el ciclo. Lee cada fuente a fondo (no solo el resumen de una línea que registró
-> `cronista` al citarla) y con eso escribe una entrada en la sección "🧠 Intuición acumulada" de
-> `opinion_experto.md`: no una tesis de negocio específica (eso lo hace la revisión profunda de
-> `cronista`, cada ~3 días, salida en `research/fuentes/revision_profunda.md`), sino una heurística
-> o lección de juicio/decisión transferible a evaluaciones futuras.
+> Rutina diaria de El Lobo (regla en `CLAUDE.md` §"Proceso diario: opinión de negocio de 'El Lobo'"): cada día lee
+> 3 fuentes del ledger (`research/fuentes/codice.md`) que todavía no leyó, y cada lectura deja un **caso** en
+> `research/lobo/intuiciones_casos.md` asignado a una de las heurísticas madre de `opinion_experto.md`.
 >
-> **Independiente del mecanismo de `cronista`:** selección aleatoria diaria vs. ID más antiguo cada
-> ~3 días; salida en heurísticas de intuición vs. matices de tesis/nodes. Ambos pueden leer la misma
-> fuente sin conflicto — el ángulo de análisis es distinto. Iniciado: 2026-08-06.
+> **Selección (desde 2026-12-05):** `python research/lobo/lobo.py sorteo` propone las tres:
+> 1. una fuente que sostiene una tesis de confianza media o baja (la lectura puede subirla o tumbarla);
+> 2. una fuente sobre un tema del backlog de Mu con cobertura parcial o nula (`research/garaje/backlog_temas.md`);
+> 3. una al azar dentro del nivel de rigor vigente (agotar 🟢A, luego 🔵B, 🟡C, 🟠D y 🔴E; al agotar todos, reiniciar).
+>
+> Hasta el 2026-12-04 las tres salían al azar por rigor. El conteo de pendientes de las corridas de noviembre no
+> veía las fichas escritas «🟢 A» (con espacio): el 11-30 se dio por agotado el nivel A cuando quedaban 65 sin leer.
+> `lobo.py` cuenta por el emoji y corrige eso.
+>
+> **Solidez de la lectura:** antes de buscar en la web, mirar si hay texto completo en `research/fuentes/textos/`.
+> Si la fuente solo se pudo ver por búsqueda, resumen, fichas o prensa, el caso se marca `Lectura: débil` y cuenta
+> como provisional. Desde el 2026-12-05 cada fila nueva cierra con «· lectura completa» o «· lectura débil»; las
+> filas anteriores fueron casi todas débiles (357 de 360 casos; detalle en cada caso).
+>
+> Independiente de la revisión profunda de `cronista` (`research/fuentes/revision_profunda.md`, cada ~3 días): ambas
+> pueden leer la misma fuente; el ángulo es distinto. Iniciado: 2026-08-06.
 
-| F-n | Rigurosidad | Leído por Lobo el | Heurística que aportó (ver detalle en `opinion_experto.md` § Intuición acumulada) |
+| F-n | Rigurosidad | Leído por Lobo el | Caso que aportó (detalle en `intuiciones_casos.md`; numeración de casos = antigua «Intuición N») |
 |---|---|---|---|
 | F-82 | 🟢 A | 2026-08-06 | Intuición 1 — correr el test de selección adversa antes de lanzar cualquier producto nuevo |
 | F-107 | 🟢 A | 2026-08-06 | Intuición 2 — separar "bueno para quien participa" de "bueno para el sistema/población" |
