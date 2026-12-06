@@ -10272,6 +10272,33 @@
    "autor": "APESEG (Castañeda, G. & Spak, S., 2022; Morales, A. & Ortiz, R., 2023)",
    "anio": "2023",
    "huerfana": false
+  },
+  {
+   "id": "F-1116",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Global reinsurance outlook 2027: 'deteriorating' sector outlook; P/C reinsurance net premiums written fall 6% in H1 2026",
+   "autor": "Fitch Ratings (vía Business Insurance e Insurance Business)",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1117",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Property cat XoL reinsurance rates expected to fall by at least 10% at 1.1.2027",
+   "autor": "KBW (Keefe, Bruyette & Woods) (vía Reinsurance News)",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1118",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Property reinsurance prices most likely to fall 7.5% to 15% in 2027",
+   "autor": "Moody's Ratings (encuesta a compradores y vendedores de reaseguro, vía Artemis e Insurance Business)",
+   "anio": "2026",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -18675,7 +18702,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-05",
+  "generado": "2026-12-06",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -19008,6 +19035,15 @@
     "rigor": {
      "A": 3,
      "B": 2
+    }
+   },
+   {
+    "fecha": "2026-12-05",
+    "nuevas": 3,
+    "acumuladas": 1117,
+    "AB": 0,
+    "rigor": {
+     "D": 3
     }
    }
   ],
@@ -24300,12 +24336,12 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1114,
+    "fuentes": 1117,
     "rigor": {
      "B": 198,
      "A": 366,
      "C": 240,
-     "D": 249,
+     "D": 252,
      "?": 15,
      "E": 46
     },
@@ -24334,7 +24370,45 @@
      "cites": 453
     },
     "fecha": "2026-12-05",
-    "commit": "ff58d17",
+    "commit": "16f064d",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1117,
+    "rigor": {
+     "B": 198,
+     "A": 366,
+     "C": 240,
+     "D": 252,
+     "?": 15,
+     "E": 46
+    },
+    "nodes": 31,
+    "outputs": 5,
+    "wikilinks": 238,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1084,
+    "diseno": {
+     "hyp": {
+      "abierta": 16,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 9,
+     "lines": 1125,
+     "cites": 453
+    },
+    "fecha": "2026-12-06",
+    "commit": "0704210",
     "fuente": "git"
    }
   ],
