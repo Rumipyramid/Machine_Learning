@@ -10299,6 +10299,24 @@
    "autor": "Moody's Ratings (encuesta a compradores y vendedores de reaseguro, vía Artemis e Insurance Business)",
    "anio": "2026",
    "huerfana": true
+  },
+  {
+   "id": "F-1119",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Choose to Lose: Health Plan Choices from a Menu with Dominated Options (*Quarterly Journal of Economics*, 132(3):1319-1372; DOI 10.1093/qje/",
+   "autor": "Bhargava, S.; Loewenstein, G.; Sydnor, J.",
+   "anio": "2017",
+   "huerfana": true
+  },
+  {
+   "id": "F-1120",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Complex Medicare Advantage Choices May Overwhelm Seniors — Especially Those with Impaired Decision Making (*Health Affairs*, 30(9))",
+   "autor": "McWilliams, J. M.; Afendulis, C. C.; McGuire, T. G.; Landon, B. E. (autores según resúmenes; lista no verificada)",
+   "anio": "2011",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -19045,6 +19063,15 @@
     "rigor": {
      "D": 3
     }
+   },
+   {
+    "fecha": "2026-12-06",
+    "nuevas": 2,
+    "acumuladas": 1119,
+    "AB": 2,
+    "rigor": {
+     "A": 2
+    }
    }
   ],
   "hist": [
@@ -24374,10 +24401,10 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1117,
+    "fuentes": 1119,
     "rigor": {
      "B": 198,
-     "A": 366,
+     "A": 368,
      "C": 240,
      "D": 252,
      "?": 15,
@@ -24408,7 +24435,7 @@
      "cites": 453
     },
     "fecha": "2026-12-06",
-    "commit": "0704210",
+    "commit": "f2dcd8b",
     "fuente": "git"
    }
   ],
