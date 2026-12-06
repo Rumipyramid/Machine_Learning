@@ -19,7 +19,7 @@
 | 9 | El modelo farmacia-frente-primario + triage IA + derivación tiene tracción estatal y de in | — | — |
 | 10 | El punto de fracaso más probable de un triage con IA no es la tecnología | — | — |
 | 11 | El ciclo de rentabilidad del seguro global ya pasó su pico y el reaseguro se ablanda | 2026-12-05 | **Cae en parte:** el pico de rentabilidad ya pasó y el reaseguro se ablanda (F-1116 a F-1118, 🟠D). La jugada se sostiene al revés: comprar capacidad barata. Confianza baja a Baja/Media. |
-| 12 | "Menos opciones convierte más" es folklore de UX, no un efecto confiable | — | — |
+| 12 | "Menos opciones convierte más" es folklore de UX, no un efecto confiable | 2026-12-06 | **Cae en parte:** en seguros sí hay techo de opciones (Medicare Advantage, >30 planes, F-1120) y los planes dominados cuestan 24% de prima (F-1119). La jugada (estructurar la comparación) se sostiene y suma podar lo dominado. Confianza Alta → Media en el diagnóstico. |
 | 13 | La divulgación progresiva de datos convierte mejor | — | — |
 | 14 | La subaseguración tiene dos mecanismos conductuales específicos y accionables | — | — |
 | 15 | Una cifra headline de retorno en % no es solo una elección de diseño | — | — |
@@ -45,3 +45,12 @@
   y de 7,5% a 15% (encuesta de Moody's, F-1118). Veredicto: el dato que sostenía la tesis venció; la jugada (lanzar
   el paramétrico ahora) se sostiene por la razón contraria, porque comprar reaseguro sale más barato. Confianza:
   Media-Alta → Baja en el diagnóstico del ciclo y Media en la jugada reformulada. Predicción asociada: P1.
+
+- **2026-12-06 · tesis 12 (sobrecarga de opciones).** Contraevidencia buscada: estudios de sobrecarga en elección de
+  seguros de salud, el caso más parecido al de Rimac. En el ledger, el meta-análisis de Chernev (F-120) ya decía que el
+  efecto existe cuando las opciones son complejas y la preferencia es difusa. En la web: en Medicare Advantage la
+  inscripción cae con más de 30 planes, sobre todo en personas con deterioro cognitivo (F-1120); en planes de salud de
+  un empleador, la mayoría eligió planes dominados y pagó 24% de más, y la causa principal fue no entender el seguro,
+  no el tamaño del menú (F-1119). Veredicto: el titular «menos opciones es folklore» era demasiado fuerte para seguros;
+  la jugada se sostiene y se completa (primero hacer entendible la comparación, después quitar lo dominado). Confianza:
+  Alta → Media en el diagnóstico, Alta en la jugada. Predicción asociada: P9.

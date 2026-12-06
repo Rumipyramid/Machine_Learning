@@ -91,3 +91,7 @@
 | 2026-12-05 | F-48 | F-48 puede anotar que el comunicado de febrero de 2026 da más de 9 millones de atenciones y 3.072 establecimientos, que la fecha de la resolución es 27 o 30 de marzo según la página y que el «7 de cada 10» no tiene fuente localizada | abierto |  |
 | 2026-12-05 | F-482 | F-482 puede anotar el +8,8% anualizado a marzo de 2026 (APESEG, vía prensa) frente al +1,1% del 1S de F-506 | abierto |  |
 | 2026-12-05 | F-1011 | F-1011 puede anotar que el seguimiento de 1993 (160 pacientes, al azar) usó fotos, no ventanas, y que no hay réplica directa | abierto |  |
+| 2026-12-06 | F-988 | F-988 puede anotar la réplica verificada: Camuffo, Gambardella, Messinese, Novelli, Paolucci y Spina (2024), *Strategic Management Journal* 45(6):1209-1237, DOI 10.1002/smj.3580, 759 empresas en 4 ensayos | abierto |  |
+| 2026-12-06 | F-1114 | F-1114 puede anotar el cierre del trimestre (25-oct-2026), centros de datos US$107.600 M (~93%), margen GAAP 74,8% y guía de US$130.000 M para el 4T | abierto |  |
+| 2026-12-06 | F-4 | F-4 puede anotar que el informe no da disposición a pagar por ESG; la cifra más cercana es >40% de millennials que pagaría por vida con prevención | abierto |  |
+| 2026-12-06 | F-1120 | F-1120 debe verificar autores, volumen y páginas contra el artículo de *Health Affairs* (las cifras vienen de resúmenes) | abierto |  |

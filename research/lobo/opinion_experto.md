@@ -422,20 +422,21 @@ catástrofe en el segundo semestre endurezca otra vez el mercado.
   que se apoya en prensa (D) y en la lectura de negocio, no en una fuente A o B.
 - **Actualizado:** 2026-12-05 (reto)
 
-### 12. "Menos opciones convierte más" es folklore de UX, no un efecto confiable — la palanca real es estructurar la comparación, no podar el catálogo
-El meta-análisis que agrega 50 estudios de choice overload da un efecto promedio
-prácticamente cero; el estudio clásico de las mermeladas que originó la narrativa
-no replica de forma consistente. Lo que sí tiene evidencia sólida y específica
-del ramo seguros: las ayudas de decisión visuales (icon arrays, formato de
-frecuencia "3 de 100" en vez de porcentaje) mejoran comprensión de riesgo en
-segmentos de baja numeracidad — exactamente el segmento peruano de baja
-educación financiera que ya modela `lapuerta`.
-- **Evidencia:** F-119 (🟢A, meta-análisis ~efecto cero), F-121 (🟢A, el
-  estudio original no replica bien), F-122 (🟢A, decision aids mejoran
-  conocimiento/reducen conflicto decisional), F-123 (🟢A, icon arrays en baja
-  numeracidad), F-124 (🔵B, seguros específicamente)
-- **Confianza:** Alta
-- **Actualizado:** 2026-07-20
+### 12. "Menos opciones convierte más" no es una ley general, pero en seguros sí hay un techo — la palanca principal es que el cliente entienda la comparación, y la segunda es quitar opciones dominadas
+**Reformulada el 2026-12-06 tras su primer reto.** En promedio, el efecto de sobrecarga es casi cero (meta-análisis de
+50 estudios, F-119) y el estudio de las mermeladas no replica bien (F-121). Pero el efecto aparece cuando las opciones
+son complejas y difíciles de comparar y el cliente no tiene clara su preferencia (F-120): justo el caso del seguro. En
+Medicare Advantage, la inscripción cae cuando hay más de 30 planes, sobre todo en personas con deterioro cognitivo
+(F-1120). Y en planes de salud que solo difieren en deducible y prima, la mayoría elige planes dominados y paga 24% de
+más; la causa principal no es el tamaño del menú sino que no entiende el seguro (F-1119). Jugada: primero hacer
+entendible la comparación (ayudas visuales, frecuencias "3 de 100", F-122 a F-124); después podar las opciones que
+ninguna persona racional debería elegir. Podar por podar no rinde; podar lo dominado, sí.
+- **Evidencia:** F-119 (🟢A, efecto promedio ~cero), F-120 (🟢A, moderadores: complejidad y preferencia difusa),
+  F-121 (🟢A, el original no replica bien), F-1120 (🟢A, techo de ~30 planes en Medicare Advantage; leído por
+  resúmenes), F-1119 (🟢A, planes dominados por incomprensión), F-122 (🟢A), F-123 (🟢A), F-124 (🔵B, seguros)
+- **Confianza:** Alta en la jugada (estructurar la comparación); Media en "el tamaño del menú no importa", que en
+  seguros resultó falso por encima de un umbral alto
+- **Actualizado:** 2026-12-06 (reto 1)
 
 ### 13. La divulgación progresiva de datos convierte mejor — y funciona incluso sin cambiar la actitud real del cliente hacia su privacidad
 Dos estudios A recientes confirman el mecanismo exacto: secuenciar los campos de
@@ -1248,11 +1249,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 360 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 363 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 357 débiles,
+> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 360 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1267,10 +1268,10 @@ Muchos clásicos de la psicología se encogen o desaparecen cuando varios labora
 ### 2. El promedio esconde: pedir el desglose antes de creer la cifra
 Un efecto promedio puede mezclar segmentos que se mueven en direcciones opuestas, un resultado malo con varios neutros o dimensiones que no se mueven juntas. Si la heterogeneidad es muy alta, no hay un efecto común que promediar: el contexto pesa más que la cifra.
 **Cómo se usa:** Pedir el desglose por segmento, por resultado y por dimensión antes de usar el número.
-- **Casos (19):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298
+- **Casos (20):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363
 - **Fuentes más sólidas:** F-18 (A), F-23 (A), F-42 (A), F-43 (A), F-178 (A), F-219 (A)
-- **Solidez:** provisional — 0 de 19 casos con lectura completa
-- **Último caso:** 298 (2026-11-15)
+- **Solidez:** provisional — 0 de 20 casos con lectura completa
+- **Último caso:** 363 (2026-12-06)
 
 ### 3. Seguir el número hasta la página donde vive
 Los resúmenes de una línea, incluido el propio ledger, a veces invierten el veredicto, juntan dos estudios bajo una URL, atribuyen mal al autor o repiten cifras que no están en la fuente, como el «70% de los cambios fracasa» o el «duplica la retención». Un mito puede sobrevivir décadas a su refutación si a alguien le conviene.
@@ -1307,10 +1308,10 @@ Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua
 ### 7. Quien publica la cifra tiene un interés: rebajarla, no descartarla
 Un resultado auditado por obligación vale más que una cifra que la empresa publica sobre sí misma. El riesgo que una empresa confiesa en su prospecto suele ser honesto. El ahorro calculado por quien dictó la regla es autoevaluación, y el precio de una venta mide la apuesta del comprador, no el desempeño del activo.
 **Cómo se usa:** Separar el dato del incentivo de quien lo publica y buscar la medición de un tercero.
-- **Casos (9):** 74, 75, 108, 114, 135, 136, 170, 293, 353
+- **Casos (10):** 74, 75, 108, 114, 135, 136, 170, 293, 353, 361
 - **Fuentes más sólidas:** F-115 (A), F-305 (A), F-306 (A), F-429 (A), F-591 (A), F-104 (B)
-- **Solidez:** provisional — 0 de 9 casos con lectura completa
-- **Último caso:** 353 (2026-12-03)
+- **Solidez:** provisional — 0 de 10 casos con lectura completa
+- **Último caso:** 361 (2026-12-06)
 
 ### 8. Un marco, un mapa o una revisión no son un efecto
 Los marcos con nombre propio (CFIR, design thinking, cognición encarnada), las revisiones bibliométricas y las teorías canónicas ordenan un campo, pero no prueban que algo funcione. Muchos ya tienen su literatura de malentendidos o una teoría rival que les ganó en una prueba directa.
@@ -1443,10 +1444,10 @@ Las cifras de retorno del diseño que más circulan no tienen fuente primaria. L
 ### 24. Probar si funciona y si se puede implementar, a la vez y antes de escalar
 Un piloto mide efectividad e implementación desde el primer día, y justifica por qué no usó el diseño más riguroso. Una validación pasada no es permanente. Un efecto chico vale la pena si el canal cuesta casi cero, y una réplica que se detiene temprano mide un indicador, no el resultado final.
 **Cómo se usa:** Antes del piloto, escribir qué resultado lo mata, qué resultado lo escala y cuándo se repite la prueba.
-- **Casos (10):** 10, 11, 23, 53, 72, 120, 122, 132, 145, 309
+- **Casos (11):** 10, 11, 23, 53, 72, 120, 122, 132, 145, 309, 362
 - **Fuentes más sólidas:** F-21 (A), F-54 (A), F-55 (A), F-56 (A), F-58 (A), F-110 (A)
-- **Solidez:** provisional — 0 de 10 casos con lectura completa
-- **Último caso:** 309 (2026-11-18)
+- **Solidez:** provisional — 0 de 11 casos con lectura completa
+- **Último caso:** 362 (2026-12-06)
 
 ## 📔 Bitácora
 
@@ -1482,3 +1483,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
   madres quedan provisionales; (5) 80 avisos para `cronista` pasan a `pendientes_cronista.md`; (6) prompt nuevo de
   la rutina en `PROMPT_RUTINA.md`; (7) esta bitácora pasa de unas 250 líneas a resúmenes mensuales. Las entradas
   diarias del 11-05 al 11-30 quedan dentro del resumen de noviembre (sus casos están en `intuiciones_casos.md`).
+- **2026-12-06** — Sin fuentes nuevas al empezar. Reto a la tesis 12 (sobrecarga de opciones): **cae en parte**; en
+  seguros hay techo (>30 planes) y los planes dominados cuestan caro (entran F-1119 y F-1120); se reformula y baja a
+  Media en el diagnóstico; predicción P9. Casos 361-363 (F-4, F-988, F-1114).

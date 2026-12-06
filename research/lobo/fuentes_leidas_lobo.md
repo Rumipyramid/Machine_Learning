@@ -384,3 +384,6 @@
 | F-1011 | 🔵 B | 2026-12-05 | Intuición 358 — una disciplina entera descansa en un estudio de 46 pacientes; ver si lo posterior probó lo mismo o un pariente (PubMed, resúmenes y revisión HERD 2024; lectura débil) |
 | F-48 | 🔵 B | 2026-12-05 | Intuición 359 — un conteo oficial de atenciones mide oferta registrada, no demanda; pedir definición y fecha de corte (gob.pe y El Peruano vía búsqueda; lectura débil) |
 | F-482 | 🔵 B | 2026-12-05 | Intuición 360 — dos tasas de crecimiento del mismo mercado suelen medir ventanas distintas; alinear la base (informes Moody's/PCR vía Interseguro y prensa; lectura débil) |
+| F-4 | 🟡 C | 2026-12-06 | Intuición 361 — «quiero que haga X» es preferencia sin precio; buscar la pregunta de pago antes de vender el atributo (página y comunicados de Bain; lectura débil) |
+| F-988 | 🟢 A | 2026-12-06 | Intuición 362 — lo que replica de la experimentación es el filtro de ideas malas, no el acelerador; réplica del mismo grupo con 759 empresas (EconPapers y repositorios; lectura débil) |
+| F-1114 | 🟢 A | 2026-12-06 | Intuición 363 — 93% de ingresos en centros de datos: el crecimiento del proveedor es el gasto de otros; leer el desglose por cliente (comunicado de NVIDIA y prensa; lectura débil) |
