@@ -95,3 +95,7 @@
 | 2026-12-06 | F-1114 | F-1114 puede anotar el cierre del trimestre (25-oct-2026), centros de datos US$107.600 M (~93%), margen GAAP 74,8% y guía de US$130.000 M para el 4T | abierto |  |
 | 2026-12-06 | F-4 | F-4 puede anotar que el informe no da disposición a pagar por ESG; la cifra más cercana es >40% de millennials que pagaría por vida con prevención | abierto |  |
 | 2026-12-06 | F-1120 | F-1120 debe verificar autores, volumen y páginas contra el artículo de *Health Affairs* (las cifras vienen de resúmenes) | abierto |  |
+| 2026-12-07 | F-33 | F-33 puede anotar que la meta 2026 subió a €6.600 M el 23-oct-2026 (9 meses: €5.667 M; 3T: €1.742 M) | abierto |  |
+| 2026-12-07 | F-987 | F-987 puede completar el título («Design centrality, design investments and innovation performance: an empirical analysis of European firms») y el DOI 10.1093/icc/dtz046 | abierto |  |
+| 2026-12-07 | F-916 | F-916 debe verificar g=0,25 en conducta contra el texto completo (la búsqueda solo confirmó cognitivo 0,49 y motivacional 0,36) | abierto |  |
+| 2026-12-07 | F-1122, F-1123, F-1124 | Verificar volumen y páginas (anotados de memoria del registro bibliográfico) y la cifra r≈−0,13 de F-1122 en el artículo | abierto |  |

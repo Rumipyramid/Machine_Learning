@@ -20,7 +20,7 @@
 | 10 | El punto de fracaso más probable de un triage con IA no es la tecnología | — | — |
 | 11 | El ciclo de rentabilidad del seguro global ya pasó su pico y el reaseguro se ablanda | 2026-12-05 | **Cae en parte:** el pico de rentabilidad ya pasó y el reaseguro se ablanda (F-1116 a F-1118, 🟠D). La jugada se sostiene al revés: comprar capacidad barata. Confianza baja a Baja/Media. |
 | 12 | "Menos opciones convierte más" es folklore de UX, no un efecto confiable | 2026-12-06 | **Cae en parte:** en seguros sí hay techo de opciones (Medicare Advantage, >30 planes, F-1120) y los planes dominados cuestan 24% de prima (F-1119). La jugada (estructurar la comparación) se sostiene y suma podar lo dominado. Confianza Alta → Media en el diagnóstico. |
-| 13 | La divulgación progresiva de datos convierte mejor | — | — |
+| 13 | La divulgación progresiva de datos convierte mejor | 2026-12-07 | **Cae en parte:** el pie en la puerta es un efecto chico e inconsistente (F-1121), la preocupación por la privacidad sí predice algo (F-1122, F-1123) y ante pedidos sensibles la gente falsea datos (F-1124). La jugada se sostiene si mide veracidad, no solo llenado. Confianza Alta → Media. |
 | 14 | La subaseguración tiene dos mecanismos conductuales específicos y accionables | — | — |
 | 15 | Una cifra headline de retorno en % no es solo una elección de diseño | — | — |
 | 16 | El asesor de seguros no desaparece con la venta digital | — | — |
@@ -54,3 +54,12 @@
   no el tamaño del menú (F-1119). Veredicto: el titular «menos opciones es folklore» era demasiado fuerte para seguros;
   la jugada se sostiene y se completa (primero hacer entendible la comparación, después quitar lo dominado). Confianza:
   Alta → Media en el diagnóstico, Alta en la jugada. Predicción asociada: P9.
+
+- **2026-12-07 · tesis 13 (divulgación progresiva de datos).** Contraevidencia buscada: tamaño y réplica del pie en
+  la puerta, metaanálisis de la paradoja de la privacidad y calidad del dato entregado. En el ledger no había nada en
+  contra. En la web: la revisión de Burger (1999) da un efecto pequeño y muchos estudios sin efecto o con efecto
+  contrario (F-1121); el metaanálisis de Baruh y colegas (37 estudios) halla que la preocupación sí reduce algo la
+  divulgación (F-1122), y Dienlin y Sun discuten el método del metaanálisis que concluía lo contrario (F-1123); la
+  gente falsea u omite datos según su tipo y sensibilidad (F-1124). Veredicto: la tesis medía éxito por volumen de
+  datos; para tarificar importa la veracidad, y la evidencia de falsificación la deja sin medir. Confianza: Alta →
+  Media en la conversión, Baja en la utilidad del dato sin verificación. Predicción asociada: P10.

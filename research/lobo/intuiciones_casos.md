@@ -6462,3 +6462,30 @@ F-1114 (NVIDIA, resultados del tercer trimestre del año fiscal 2027, cerrado el
 - **Conexión razonada, no forzada:** suma al riesgo de la IA como costo variable (registrado el 12-01 con F-1111 y F-1114): la capacidad sigue cara y concentrada. Como instinto, no es tesis de inversión. No cambia ninguna confianza.
 - **Heurística madre:** 2 (El promedio esconde: pedir el desglose antes de creer la cifra)
 - **Lectura:** débil
+
+### 364. Utilidad récord y precios en baja conviven: la utilidad del año mira atrás y la renovación mira adelante
+F-33 (Munich Re, resultados 2025 y metas 2026, febrero de 2026). La meta de 2026 era una utilidad de €6.300 millones. El 23 de octubre de 2026 la subió a €6.600 millones: lleva €5.667 millones a septiembre (+9,5%), con un tercer trimestre de €1.742 millones, siniestros grandes por debajo de lo presupuestado y buen resultado de inversiones. El mismo trimestre, el ledger registra que las tarifas de catástrofe bajarán entre 7,5% y 15% en las renovaciones de 2027 (F-1117, F-1118). La empresa condiciona su guía a que las pérdidas grandes sigan normales.
+**Heurística:** un año sin catástrofes grandes infla la utilidad del reasegurador justo cuando los precios empiezan a ceder; la utilidad récord es la causa de la baja de precios, no su desmentido. Para leer el ciclo, mirar la renovación de enero, no el informe anual.
+- **Fuente:** F-33 (🔵B según el ledger; comunicado oficial de resultados)
+- **Leído a fondo:** 2026-12-07 (`WebSearch`; comunicados de Munich Re del 23 de octubre y del 12 de noviembre de 2026 y prensa especializada; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la tesis 11 reformulada (el pico de rentabilidad ya pasó y el reaseguro se ablanda): ganancias altas en 2026 y precios a la baja en 2027 encajan. No cambia ninguna confianza.
+- **Heurística madre:** 19 (La utilidad de un trimestre dice dónde está el ciclo, no cuánto dura)
+- **Lectura:** débil
+
+### 365. Invertir en diseño solo paga cuando es intenso y central: un gasto ocasional no se ve en las ventas
+F-987 (Montresor y Vezzani, *Industrial and Corporate Change* 29(2):351-374, 2020; título completo: «Design centrality, design investments and innovation performance»). Con más de 12.000 empresas europeas de la encuesta Innobarometer 2015, que el diseño sea central en la empresa (no un retoque estético) se asocia con más probabilidad de innovar y más ventas por productos nuevos. La inversión en diseño por sí sola importa menos: las ventas por innovación solo suben en las empresas que invierten mucho. Es un corte transversal, sin contrafactual.
+**Heurística:** el diseño no rinde por dosis sino por posición. Pedir presupuesto de diseño sin cambiar dónde decide el diseño compra poco; la relación con ventas aparece arriba de un umbral, y aun así puede ser que las empresas que ya innovan son las que ponen al diseño al centro.
+- **Fuente:** F-987 (🟢A según el ledger; revista arbitrada, encuesta transversal)
+- **Leído a fondo:** 2026-12-07 (`WebSearch`; fichas de IDEAS/EconPapers, repositorio de la Universidad de Trento y documento de trabajo del JRC de 2017; texto completo no abierto; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la tesis 21 (el valor del diseño se argumenta por mecanismo y por poder): la variable que pesa es el poder del diseño en la empresa. Responde en parte el tema del backlog de Mu sobre relevancia actual del diseño estratégico. No cambia ninguna confianza.
+- **Heurística madre:** 23 (El valor del diseño y la innovación se argumenta por mecanismo y por poder, no por multiplicador)
+- **Lectura:** débil
+
+### 366. En gamificación, el efecto sobre lo que la gente hace es el más chico y el menos estable: no vender puntos como motor de conducta
+F-916 (Sailer y Homner, *Educational Psychology Review* 32:77-112, 2020). En aprendizaje, la gamificación tiene efectos pequeños en lo cognitivo (g=0,49; 19 estudios) y en la motivación (g=0,36; 16 estudios); el efecto en conducta es el menor (g=0,25 según el ledger; la búsqueda no lo confirmó) y pierde fuerza al quedarse con los estudios rigurosos. Lo que más ayudó a la conducta fue la ficción de juego y combinar competencia con colaboración. El contexto es educativo, no comercial.
+**Heurística:** cuanto más cerca del resultado de negocio (conducta), más chico el efecto del juego. Si se usa gamificación, que lleve historia y lazo social, no solo puntos e insignias, y medirla en la conducta, no en la motivación declarada.
+- **Fuente:** F-916 (🟢A según el ledger; metaanálisis arbitrado)
+- **Leído a fondo:** 2026-12-07 (`WebSearch`; resumen en Springer y repositorio de la Universidad de Augsburgo; el PDF abierto no se leyó; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la tesis 28 (en lealtad mueve el programa bien diseñado, no el juego). No cambia ninguna confianza.
+- **Heurística madre:** 1 (Un efecto famoso no es un parámetro: antes de diseñar sobre él, buscar la réplica grande)
+- **Lectura:** débil

@@ -387,3 +387,6 @@
 | F-4 | 🟡 C | 2026-12-06 | Intuición 361 — «quiero que haga X» es preferencia sin precio; buscar la pregunta de pago antes de vender el atributo (página y comunicados de Bain; lectura débil) |
 | F-988 | 🟢 A | 2026-12-06 | Intuición 362 — lo que replica de la experimentación es el filtro de ideas malas, no el acelerador; réplica del mismo grupo con 759 empresas (EconPapers y repositorios; lectura débil) |
 | F-1114 | 🟢 A | 2026-12-06 | Intuición 363 — 93% de ingresos en centros de datos: el crecimiento del proveedor es el gasto de otros; leer el desglose por cliente (comunicado de NVIDIA y prensa; lectura débil) |
+| F-33 | 🔵 B | 2026-12-07 | Intuición 364 — utilidad récord y precios en baja conviven; la renovación mira adelante (comunicados de Munich Re oct-nov 2026; lectura débil) |
+| F-987 | 🟢 A | 2026-12-07 | Intuición 365 — el diseño rinde por posición, no por dosis; solo la inversión intensa se ve en ventas (IDEAS, Trento y JRC; lectura débil) |
+| F-916 | 🟢 A | 2026-12-07 | Intuición 366 — el efecto de la gamificación sobre la conducta es el más chico y frágil (resumen en Springer; lectura débil) |

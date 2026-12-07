@@ -438,7 +438,7 @@ ninguna persona racional debería elegir. Podar por podar no rinde; podar lo dom
   seguros resultó falso por encima de un umbral alto
 - **Actualizado:** 2026-12-06 (reto 1)
 
-### 13. La divulgación progresiva de datos convierte mejor — y funciona incluso sin cambiar la actitud real del cliente hacia su privacidad
+### 13. La divulgación progresiva de datos convierte mejor — y funciona incluso sin cambiar la actitud real del cliente hacia su privacidad (matizada el 2026-12-07: más datos no es mejores datos)
 Dos estudios A recientes confirman el mecanismo exacto: secuenciar los campos de
 un formulario de menos a más sensibles (y repartirlos en varias pantallas)
 aumenta cuánto divulga la persona; pedir datos repetidamente aumenta la
@@ -450,13 +450,27 @@ real). Jugada directa para el onboarding de `disposicion_compartir_datos_pricing
 (variable ya calibrada en `lapuerta` v1.3) y para cualquier flujo de
 consentimiento de telemática/UBI: pedir en pasos progresivos anclados a marca de
 confianza, no en un formulario legal único.
+**Reto del 2026-12-07 (cae en parte):** el mecanismo existe, pero es chico y frágil. La técnica
+del pie en la puerta tiene un efecto pequeño en las revisiones (r de 0,09 a 0,17) y muchos
+estudios no lo encuentran (F-1121). La paradoja de la privacidad está en disputa: en 37
+estudios la preocupación sí predice algo menos de divulgación, aunque poco (F-1122), y la
+lectura de que «la actitud no importa» se cuestionó por su método (F-1123). Lo más caro para
+un asegurador: ante pedidos sensibles o excesivos la gente **inventa o calla datos** (F-1124).
+Pedir en pasos puede subir el volumen de datos y bajar su veracidad, y en pricing un dato falso
+es peor que un dato faltante. Jugada reformulada: pedir en pasos ligados a la marca, sí, pero
+medir la veracidad (contraste con fuentes verificables o telemetría), no solo la tasa de
+llenado.
 - **Evidencia:** F-142 (🟢A, secuenciar campos aumenta divulgación), F-143 (🟢A,
   repetición aumenta divulgación sin cambiar actitud), F-144 (🟢A, paradoja de la
-  privacidad, canónico), F-141 (🟢A, foot-in-the-door original)
-- **Confianza:** Alta en el mecanismo; **riesgo ético explícito** — el mismo
-  mecanismo que convierte mejor puede leerse como manipulador si se abusa, no es
-  carta libre para maximizar divulgación sin límite.
-- **Actualizado:** 2026-07-20
+  privacidad, canónico), F-141 (🟢A, foot-in-the-door original); en contra o con
+  matiz: F-1121 (🟢A, efecto pequeño e inconsistente), F-1122 (🟢A, la preocupación
+  sí predice algo), F-1123 (🟢A, crítica a la lectura fuerte de la paradoja), F-1124
+  (🟢A, falsificar y callar datos)
+- **Confianza:** Alta → **Media** en que convierte (más datos declarados); **Baja** en
+  que produzca datos útiles para tarificar sin verificación. **Riesgo ético
+  explícito** — el mismo mecanismo que convierte mejor puede leerse como manipulador
+  si se abusa, no es carta libre para maximizar divulgación sin límite.
+- **Actualizado:** 2026-12-07
 
 ### 14. La subaseguración tiene dos mecanismos conductuales específicos y accionables — miopía y narrow framing — que la educación financiera genérica no ataca
 Un survey académico de 2021 (revisado a fondo el 2026-07-21) descompone
@@ -1249,21 +1263,21 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 363 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 366 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 360 débiles,
+> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 363 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
 ### 1. Un efecto famoso no es un parámetro: antes de diseñar sobre él, buscar la réplica grande
 Muchos clásicos de la psicología se encogen o desaparecen cuando varios laboratorios los repiten con protocolo fijo: el priming, la fuerza de voluntad que se agota, el color rojo, las poses de poder, la disonancia. La fama mide novedad, no solidez. Los dos mejores predictores baratos de que un efecto resista son la fuerza de la evidencia original y qué tan poco sorprendente era.
 **Cómo se usa:** ¿Hay una réplica con varios laboratorios o preregistrada? Si dio cero, el efecto no entra al diseño; si dio la mitad, se usa la mitad.
-- **Casos (33):** 31, 81, 111, 159, 190, 193, 201, 203, 209, 211, 219, 222, 223, 225, 248, 258, 260, 261, 267, 268, 275, 277, 286, 287, 288, 310, 312, 318, 325, 333, 340, 341, 358
+- **Casos (34):** 31, 81, 111, 159, 190, 193, 201, 203, 209, 211, 219, 222, 223, 225, 248, 258, 260, 261, 267, 268, 275, 277, 286, 287, 288, 310, 312, 318, 325, 333, 340, 341, 358, 366
 - **Fuentes más sólidas:** F-17 (A), F-119 (A), F-430 (A), F-657 (A), F-663 (A), F-679 (A)
-- **Solidez:** provisional — 0 de 33 casos con lectura completa
-- **Último caso:** 358 (2026-12-05)
+- **Solidez:** provisional — 0 de 34 casos con lectura completa
+- **Último caso:** 366 (2026-12-07)
 
 ### 2. El promedio esconde: pedir el desglose antes de creer la cifra
 Un efecto promedio puede mezclar segmentos que se mueven en direcciones opuestas, un resultado malo con varios neutros o dimensiones que no se mueven juntas. Si la heterogeneidad es muy alta, no hay un efecto común que promediar: el contexto pesa más que la cifra.
@@ -1404,10 +1418,10 @@ Dar elección, fijar precio, cobertura o red de proveedores atrae a unos cliente
 ### 19. La utilidad de un trimestre dice dónde está el ciclo, no cuánto dura
 Un combined ratio sano, un salto de utilidad o el crecimiento de un segmento pueden ser ciclo, mezcla de productos o una partida de una sola vez. La disciplina de suscripción compra tiempo, no valuación, y la dilución o el churn no publicado desmienten titulares de crecimiento.
 **Cómo se usa:** Comparar contra el año anterior y el promedio de cinco, abrir la línea que generó el número y pedir la cohorte.
-- **Casos (10):** 14, 33, 39, 43, 77, 162, 166, 172, 351, 352
-- **Fuentes más sólidas:** F-198 (A), F-303 (A), F-304 (A), F-428 (A), F-449 (A), F-193 (B)
-- **Solidez:** provisional — 0 de 10 casos con lectura completa
-- **Último caso:** 352 (2026-12-03)
+- **Casos (11):** 14, 33, 39, 43, 77, 162, 166, 172, 351, 352, 364
+- **Fuentes más sólidas:** F-198 (A), F-303 (A), F-304 (A), F-428 (A), F-449 (A), F-33 (B)
+- **Solidez:** provisional — 0 de 11 casos con lectura completa
+- **Último caso:** 364 (2026-12-07)
 
 ### 20. El ahorro depende del incentivo del proveedor, no del canal
 Mover volumen a un canal barato puede ser fricción disfrazada de éxito. El intermediario financia funciones de mercado, la decisión de seguros grandes la toma el hogar, y la infraestructura no sirve sin el personal que la opera.
@@ -1436,10 +1450,10 @@ Un expediente tiene una multa amenazada y otra resuelta, y la brecha suele ser e
 ### 23. El valor del diseño y la innovación se argumenta por mecanismo y por poder, no por multiplicador
 Las cifras de retorno del diseño que más circulan no tienen fuente primaria. La correlación entre diseño y desempeño es observacional, la tasa de fracaso de productos nuevos no es 90%, e innovar rinde según la apropiación y la escala. En el Perú, el primer problema del diseño estratégico es estar en la mesa donde se decide.
 **Cómo se usa:** Atar cada proyecto a la métrica de quien decide y a un mecanismo verificable.
-- **Casos (8):** 30, 92, 141, 161, 171, 183, 349, 354
-- **Fuentes más sólidas:** F-252 (A), F-432 (A), F-466 (A), F-525 (A), F-263 (B), F-309 (B)
-- **Solidez:** provisional — 0 de 8 casos con lectura completa
-- **Último caso:** 354 (2026-12-03)
+- **Casos (9):** 30, 92, 141, 161, 171, 183, 349, 354, 365
+- **Fuentes más sólidas:** F-252 (A), F-432 (A), F-466 (A), F-525 (A), F-987 (A), F-263 (B)
+- **Solidez:** provisional — 0 de 9 casos con lectura completa
+- **Último caso:** 365 (2026-12-07)
 
 ### 24. Probar si funciona y si se puede implementar, a la vez y antes de escalar
 Un piloto mide efectividad e implementación desde el primer día, y justifica por qué no usó el diseño más riguroso. Una validación pasada no es permanente. Un efecto chico vale la pena si el canal cuesta casi cero, y una réplica que se detiene temprano mide un indicador, no el resultado final.
@@ -1486,3 +1500,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-06** — Sin fuentes nuevas al empezar. Reto a la tesis 12 (sobrecarga de opciones): **cae en parte**; en
   seguros hay techo (>30 planes) y los planes dominados cuestan caro (entran F-1119 y F-1120); se reformula y baja a
   Media en el diagnóstico; predicción P9. Casos 361-363 (F-4, F-988, F-1114).
+- **2026-12-07** — Sin fuentes nuevas al empezar. Reto a la tesis 13 (divulgación progresiva): **cae en parte**;
+  el efecto es chico y la gente falsea datos sensibles (entran F-1121 a F-1124); baja a Media y suma medir la
+  veracidad; predicción P10. Casos 364-366 (F-33, F-987, F-916).
