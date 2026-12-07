@@ -10317,6 +10317,42 @@
    "autor": "McWilliams, J. M.; Afendulis, C. C.; McGuire, T. G.; Landon, B. E. (autores según resúmenes; lista no verificada)",
    "anio": "2011",
    "huerfana": true
+  },
+  {
+   "id": "F-1121",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Foot-in-the-Door Compliance Procedure: A Multiple-Process Analysis and Review (*Personality and Social Psychology Review*, 3(4):303-325)",
+   "autor": "Burger, J. M.",
+   "anio": "1999",
+   "huerfana": true
+  },
+  {
+   "id": "F-1122",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Online Privacy Concerns and Privacy Management: A Meta-Analytical Review (*Journal of Communication*, 67(1):26-53)",
+   "autor": "Baruh, L.; Secinti, E.; Cemalcilar, Z.",
+   "anio": "2017",
+   "huerfana": true
+  },
+  {
+   "id": "F-1123",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Does the Privacy Paradox Exist? Comment on Yu et al.'s (2020) Meta-Analysis (*Meta-Psychology*, 5)",
+   "autor": "Dienlin, T.; Sun, Y.",
+   "anio": "2021",
+   "huerfana": true
+  },
+  {
+   "id": "F-1124",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Falsifying and withholding: exploring individuals' contextual privacy-related decision-making (*Information & Management*, 56(5):696-717)",
+   "autor": "Lancelot Miltgen, C.; Smith, H. J.",
+   "anio": "2019",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -18720,7 +18756,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-06",
+  "generado": "2026-12-07",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -19071,6 +19107,15 @@
     "AB": 2,
     "rigor": {
      "A": 2
+    }
+   },
+   {
+    "fecha": "2026-12-07",
+    "nuevas": 4,
+    "acumuladas": 1123,
+    "AB": 4,
+    "rigor": {
+     "A": 4
     }
    }
   ],
@@ -24435,7 +24480,45 @@
      "cites": 453
     },
     "fecha": "2026-12-06",
-    "commit": "f2dcd8b",
+    "commit": "7cfee77",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1123,
+    "rigor": {
+     "B": 198,
+     "A": 372,
+     "C": 240,
+     "D": 252,
+     "?": 15,
+     "E": 46
+    },
+    "nodes": 31,
+    "outputs": 5,
+    "wikilinks": 238,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1084,
+    "diseno": {
+     "hyp": {
+      "abierta": 16,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 9,
+     "lines": 1125,
+     "cites": 453
+    },
+    "fecha": "2026-12-07",
+    "commit": "cb38f79",
     "fuente": "git"
    }
   ],
