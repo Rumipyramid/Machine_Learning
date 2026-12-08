@@ -10353,6 +10353,33 @@
    "autor": "Lancelot Miltgen, C.; Smith, H. J.",
    "anio": "2019",
    "huerfana": true
+  },
+  {
+   "id": "F-1125",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Comparison Friction: Experimental Evidence from Medicare Drug Plans (*Quarterly Journal of Economics*, 127(1):199-235)",
+   "autor": "Kling, J. R.; Mullainathan, S.; Shafir, E.; Vermeulen, L. C.; Wrobel, M. V.",
+   "anio": "2012",
+   "huerfana": true
+  },
+  {
+   "id": "F-1126",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Information Disclosure, Cognitive Biases, and Payday Borrowing (*Journal of Finance*, 66(6):1865-1893)",
+   "autor": "Bertrand, M.; Morse, A.",
+   "anio": "2011",
+   "huerfana": true
+  },
+  {
+   "id": "F-1127",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Are Information Disclosures Effective? Evidence from the Credit Card Market (*American Economic Journal: Economic Policy*, 9(1):277-307) · D",
+   "autor": "Seira, E.; Elizondo, A.; Laguna-Müggenburg, E.",
+   "anio": "2017",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -18756,7 +18783,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-07",
+  "generado": "2026-12-08",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -19116,6 +19143,15 @@
     "AB": 4,
     "rigor": {
      "A": 4
+    }
+   },
+   {
+    "fecha": "2026-12-08",
+    "nuevas": 3,
+    "acumuladas": 1126,
+    "AB": 3,
+    "rigor": {
+     "A": 3
     }
    }
   ],
@@ -24518,7 +24554,45 @@
      "cites": 453
     },
     "fecha": "2026-12-07",
-    "commit": "cb38f79",
+    "commit": "5bd2912",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1126,
+    "rigor": {
+     "B": 198,
+     "A": 375,
+     "C": 240,
+     "D": 252,
+     "?": 15,
+     "E": 46
+    },
+    "nodes": 31,
+    "outputs": 5,
+    "wikilinks": 238,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1084,
+    "diseno": {
+     "hyp": {
+      "abierta": 16,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 9,
+     "lines": 1125,
+     "cites": 453
+    },
+    "fecha": "2026-12-08",
+    "commit": "838e755",
     "fuente": "git"
    }
   ],
