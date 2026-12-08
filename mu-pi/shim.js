@@ -9,7 +9,7 @@
     const messages = (typeof input === "string" ? [{ role: "user", content: input }] : input)
       .map(t => ({ role: t.role === "assistant" ? "assistant" : "user", content: String(t.content) }));
     let res;
-    try { res = await post("/api/llm", { messages, tier: opts.modelTier || "default" }, opts.signal); }
+    try { res = await post("/api/llm", { messages, tier: opts.modelTier || "default", jsonMode: !!opts.jsonMode }, opts.signal); }
     catch (e) { if (e && e.name === "AbortError") throw fallo("cancelled", "Detenida"); throw fallo("sampling_disabled", "El Pi no responde"); }
     if (!res.ok) { const j = await res.json().catch(() => ({})); refrescar(); throw fallo(j.code || "api_error", j.message || "Error"); }
     const rd = res.body.getReader(), dec = new TextDecoder();
@@ -38,7 +38,7 @@
   }
   const sample = (input, opts) => llamar(input, opts);
   sample.json = async (input, opts) => {
-    const { text } = await llamar(input, opts);
+    const { text } = await llamar(input, { ...(opts || {}), jsonMode: true });
     const t = text.replace(/```(?:json)?/g, ""), a = t.indexOf("{"), b = t.lastIndexOf("}");
     try { return JSON.parse(t.slice(a, b + 1)); } catch { throw fallo("invalid_json", "La respuesta no era JSON", text); }
   };
@@ -78,7 +78,7 @@
   // Aviso de modo arriba de la página.
   function pintar() {
     let b = document.getElementById("mu-pi"); if (!b) return;
-    const t = { claude: `Con internet: redacta Claude (${ESTADO.modelo}).`, local: `Sin internet: redacta el modelo local (${ESTADO.modelo}), más lento y menos fino.`, ninguno: "Sin internet y sin modelo local: Mu muestra la evidencia sin redactar." };
+    const t = { gemini: `Con internet: razona y redacta Gemini (${ESTADO.modelo}).`, claude: `Con internet: redacta Claude (${ESTADO.modelo}).`, local: `Sin internet: redacta el modelo local (${ESTADO.modelo}), más lento y menos fino.`, ninguno: "Sin internet y sin modelo local: Mu muestra la evidencia sin redactar." };
     b.textContent = "MU EN EL PI · " + (t[ESTADO.modo] || t.ninguno) + " · ";
     const a = document.createElement("a"); a.href = "/panel"; a.textContent = "panel del cerebro"; b.append(a);
   }

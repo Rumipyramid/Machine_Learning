@@ -558,3 +558,4 @@ Lo que sigue es **inferencia** a partir de los 44 fenómenos; cada patrón cita 
 - [[modelo-personas-sinteticas|Modelo de personas sintéticas (lapuerta)]] — RF6 y PF6: sesgos como rangos.
 - [[conciencia-cuantica|Conciencia cuántica]] — caso aplicado de la regla RF1/RF2: un hallazgo de un solo laboratorio (F-814) amplificado por prensa como si estuviera establecido; mismo patrón que los efectos 🔴 de esta capa.
 - [[proyecto-back-to-basics-ffvv-vida|Proyecto Back to Basics]] — los clásicos de heurísticas, encuadre, efecto dotación e influencia social (F-220 a F-226) que ese proyecto usa en el playbook del asesor tienen aquí su estado de replicación; consultarlo antes de convertirlos en guion de venta.
+- [[lealtad-gamificacion-recompensas-retail|Gamificación, recompensas y lealtad en retail]] — dónde se aplican la aversión a la pérdida (caducidad, niveles) y el progreso dotado en programas de lealtad, y qué demuestra el campo.

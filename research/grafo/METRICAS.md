@@ -18,7 +18,7 @@ estimaciones: si una cifra no sale de contar algo, no está aquí. Resultado act
 | M4b Autocorrección (diseño) | `refutada` / resueltas | 0% sostenido = sospecha de sesgo de confirmación | que un % alto sea bueno |
 | M5 Trazabilidad de reglas (diseño) | reglas `Cn` con ≥1 F-n en su párrafo / reglas | reglas con base explícita | que la base sea correcta |
 | M6 Integración (diseño↔resto) | nodes enlazados al de diseño; F-n compartidas (Jaccard) | si el cerebro de diseño informa a los demás | uso real por personas |
-| M7 Lectura profunda | fuentes en `lobo/fuentes_leidas_lobo.md` / ledger | el cerebro se relee, no solo crece | exactitud de las intuiciones |
+| M7 Lectura profunda | fuentes en `lobo/fuentes_leidas_lobo.md` / ledger; aparte, cuántos casos de `lobo/intuiciones_casos.md` tienen lectura completa | el cerebro se relee, no solo crece | exactitud de las intuiciones; una lectura por búsqueda o resumen cuenta pero es débil |
 | Huérfanos de cita | F-n dentro de los rangos de diseño/innovación (CLAUDE.md) sin cita individual en el node | cosecha no integrada | pérdida (pueden estar en un rango "F-a a F-b") |
 
 ## Evolución

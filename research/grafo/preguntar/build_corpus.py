@@ -1,15 +1,19 @@
 """Genera mu-corpus.json para la página "Pregúntale a Mu" (research/grafo/preguntar/index.html).
 
 Solo stdlib. Parte los nodes de research/_nodes/ por secciones (## / ###) en fragmentos de hasta ~1.800
-caracteres, toma cada fila del ledger (research/fuentes/codice.md) como una ficha F-n anotada con rigor, año y
-lectura en el grafo, y agrega contradicciones del grafo con su estado, los tableros de hipótesis, los umbrales del
-Chacal (chacal_rubrica.json) y el estado del panel (salida de research/grafo/mu.py). La página busca en estos fragmentos y se los pasa a Claude.
-También agrega la mesa completa del Mago (research/grafo/mago.py) y las heurísticas de "🧠 Intuición acumulada" de
-El Lobo, que usa el botón opcional "Lectura del Mago" (mentes, .claude/skills/mentes/).
+caracteres (descartando cabeceras puramente administrativas), extrae la tesis ejecutiva de los 31 nodos,
+indexa las hipótesis y reglas operativas de todos los nodos, anota cada fila del ledger (codice.md) con rigor,
+año, lectura en el grafo y nodos que la citan (para saltos de 2 niveles entre dominios), y suma la mesa completa
+del Mago (mago.py) más las Tesis vigentes y la Intuición acumulada de El Lobo (opinion_experto.md).
 
-Uso: python research/grafo/preguntar/build_corpus.py
+Uso: python3 research/grafo/preguntar/build_corpus.py
 """
-import json, re, subprocess, sys, datetime as dt
+import datetime as dt
+import json
+import re
+import subprocess
+import sys
+from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -18,19 +22,68 @@ RUBRICA = ROOT / "research" / "grafo" / "chacal_rubrica.json"
 LOBO = ROOT / "research" / "lobo" / "opinion_experto.md"
 sys.path.insert(0, str(ROOT / "research" / "grafo"))
 import mago  # noqa: E402  (misma carpeta que chacal.py y mu.py)
+
 # Mismo criterio que research/grafo/chacal.py: estos estados de resolución NO cuentan como resueltos
 ABIERTAS = {"en_disputa", "sin_verificar", "mecanismo_en_disputa"}
 NODES = ROOT / "research" / "_nodes"
 LEDGER = ROOT / "research" / "fuentes" / "codice.md"
 OUT = Path(__file__).resolve().parent / "mu-corpus.json"
 MAX = 1800
-# Secciones que son índice o registro, no conocimiento: meterlas al buscador solo agrega ruido a las respuestas.
-OMITIR = re.compile(r"^(Conexiones\b|🔁 Cómo se usa|.*Bitácora)", re.I)
+# Secciones que son índice, traslado administrativo o registro, no conocimiento sustantivo
+OMITIR = re.compile(
+    r"^(Conexiones\b|🔁 Cómo se usa|.*Bitácora|10-17\.\s*Secciones movidas|Cómo se sigue alimentando|Dónde vive cada pieza)",
+    re.I,
+)
+FREF = re.compile(r"\bF-(\d{1,4})\b(?![\s–-]*a[\s–-]*F-\d)")
 
 
 def node_title(text, stem):
     m = re.search(r"^# (.+)$", text, re.M)
     return m.group(1).strip() if m else stem
+
+
+def _es_solo_metadato(body):
+    """Detecta bloques iniciales que solo traen citas '>' de fecha/versión/origen sin hallazgos."""
+    lineas = [
+        l.strip()
+        for l in body.splitlines()
+        if l.strip() and not l.strip().startswith(("#", ">", "---", "*Origen:"))
+    ]
+    return len(" ".join(lineas)) < 45
+
+
+def tesis_nodo(stem, text):
+    """Extrae un resumen ejecutivo de 1 a 2 frases por cada uno de los 31 nodos para dar contexto a sus fragmentos."""
+    secs = re.split(r"(?m)^#{2,3}\s+", text)
+    patrones = (
+        r"resumen ejecutivo|tl;dr|s[ií]ntesis|veredicto|qu[eé] cambia|respaldado vs|"
+        r"patrones transversales|por qu[eé] .* no basta|el mecanismo se transfiere|"
+        r"alcance|qu[eé] es\b|playbook vs"
+    )
+    for pref in (True, False):
+        for s in secs[1:]:
+            lines = s.splitlines()
+            head = lines[0].strip() if lines else ""
+            if pref and not re.search(patrones, head, re.I):
+                continue
+            if OMITIR.match(head):
+                continue
+            limpias = [
+                l.strip()
+                for l in lines[1:]
+                if l.strip()
+                and not l.strip().startswith(("|", ">", "---", "*Origen:", "Esta tabla es"))
+            ]
+            cuerpo = re.sub(r"\s+", " ", re.sub(r"[*`]", "", " ".join(limpias))).strip()
+            if len(cuerpo) >= 60:
+                return cuerpo[:340]
+    limpias = [
+        l.strip()
+        for l in secs[0].splitlines()
+        if l.strip() and not l.strip().startswith(("#", ">", "---", "|", "*Origen:"))
+    ]
+    cuerpo = re.sub(r"\s+", " ", re.sub(r"[*`]", "", " ".join(limpias))).strip()
+    return cuerpo[:340] if cuerpo else node_title(text, stem)
 
 
 def split_node(stem, text):
@@ -47,8 +100,10 @@ def split_node(stem, text):
     if buf:
         parts.append((head, "\n".join(buf).strip()))
     chunks = []
-    for head, body in parts:
+    for idx, (head, body) in enumerate(parts):
         if not body or OMITIR.match(head):
+            continue
+        if idx == 0 and head == title and _es_solo_metadato(body):
             continue
         while body:
             if len(body) <= MAX:
@@ -69,8 +124,18 @@ def ledger_rows():
         c = [x.strip() for x in line.strip().strip("|").split(" | ")]
         if len(c) < 9:
             continue
-        rows.append({"k": "fuente", "id": c[0], "autor": c[1], "anio": c[2], "titulo": c[3], "rigor": c[4],
-                     "resumen": c[5], "uso": c[6], "url": c[7], "registrado": c[8]})
+        rows.append({
+            "k": "fuente",
+            "id": c[0],
+            "autor": c[1],
+            "anio": c[2],
+            "titulo": c[3],
+            "rigor": c[4],
+            "resumen": c[5],
+            "uso": c[6],
+            "url": c[7],
+            "registrado": c[8],
+        })
     return rows
 
 
@@ -82,6 +147,16 @@ def year(s):
 def rigor(s):
     m = re.search(r"\b([A-E])\b", s or "")
     return m.group(1) if m else "?"
+
+
+def nodos_por_fuente():
+    """Mapa F-n -> lista ordenada de nodos que la citan explícitamente en research/_nodes/."""
+    mapa = defaultdict(set)
+    for p in sorted(NODES.glob("*.md")):
+        txt = p.read_text(encoding="utf-8")
+        for num in FREF.findall(txt):
+            mapa[f"F-{int(num)}"].add(p.stem)
+    return {k: sorted(v) for k, v in mapa.items()}
 
 
 def grafo(fuentes):
@@ -101,57 +176,126 @@ def grafo(fuentes):
             continue
         r = res.get(t["id"], {})
         e = r.get("estado", "sin_resolver")
-        tens.append({"id": t["id"], "f": t["f"], "s": nombre(t["s"]), "p": t["p"], "o": nombre(t["o"]),
-                     "apoyo": t["apoyo"], "estado": e, "nota": r.get("nota", ""),
-                     "abierta": e == "sin_resolver" or e in ABIERTAS})
+        tens.append({
+            "id": t["id"],
+            "f": t["f"],
+            "s": nombre(t["s"]),
+            "p": t["p"],
+            "o": nombre(t["o"]),
+            "apoyo": t["apoyo"],
+            "estado": e,
+            "nota": r.get("nota", ""),
+            "abierta": e == "sin_resolver" or e in ABIERTAS,
+        })
+    por_fuente = nodos_por_fuente()
     for f in fuentes:
         f["rig"] = rigor(f["rigor"])
         f["y"] = year(f["anio"])
         f["sem"] = f["id"] in sem
         f["deep"] = bool(lec.get(f["id"], {"ficha"}) - {"ficha"})
+        f["nodos"] = por_fuente.get(f["id"], [])
     disc = [{"f": d["f"], "detalle": d["detalle"]} for d in est["discrepancias"] if d.get("estado") != "cerrada"]
     return tens, disc
 
 
 def hipotesis():
-    """Filas de los tableros de hipótesis (H de diseño, HC de conducta humano-IA, PE de convergencia psico-econ-IA, PF de fenómenos psicológicos)."""
+    """Filas de los tableros de hipótesis en todos los nodos de research/_nodes/."""
     out = []
-    for stem in ("tendencias-diseno-innovacion", "conducta-humano-ia", "convergencia-psicologia-economia-ia", "fenomenos-psicologicos", "conciencia-cuantica"):
-        text = (NODES / f"{stem}.md").read_text(encoding="utf-8")
+    for p in sorted(NODES.glob("*.md")):
+        stem = p.stem
+        text = p.read_text(encoding="utf-8")
         for l in text.splitlines():
-            m = re.match(r"\|\s*\*\*((?:HC?|PE|PF|CQ)\d+)\*\*\s*\|(.*?)\|(.*?)\|(.*?)\|", l)
+            m = re.match(r"\|\s*\*\*([A-Z]{1,3}\d+)\*\*\s*\|(.*?)\|(.*?)\|(.*?)\|", l)
             if not m:
                 continue
             st = m.group(3)
             pos = {k: st[:140].find(k) for k in ("refutada", "respaldada", "parcial", "abierta") if k in st[:140]}
-            out.append({"id": m.group(1), "node": stem, "texto": re.sub(r"\*\*", "", m.group(2)).strip(),
-                        "estado": min(pos, key=pos.get) if pos else "otra",
-                        "detalle": re.sub(r"\*\*", "", st).strip()[:900],
-                        "prueba": re.sub(r"\*\*", "", m.group(4)).strip()[:300]})
+            out.append({
+                "id": m.group(1),
+                "node": stem,
+                "texto": re.sub(r"\*\*", "", m.group(2)).strip(),
+                "estado": min(pos, key=pos.get) if pos else "otra",
+                "detalle": re.sub(r"\*\*", "", st).strip()[:900],
+                "prueba": re.sub(r"\*\*", "", m.group(4)).strip()[:300],
+            })
+    return out
+
+
+def reglas_operativas():
+    """Reglas explícitas de decisión destiladas en los nodos (ej. C1..C22, CH1..CH3, RF1..RF6)."""
+    out = []
+    for p in sorted(NODES.glob("*.md")):
+        txt = p.read_text(encoding="utf-8")
+        bloques = re.split(r"(?m)^-\s+\*\*([A-Z]{1,3}\d+)\s+[—–-]\s+", txt)
+        for i in range(1, len(bloques), 2):
+            codigo = bloques[i].strip()
+            resto = bloques[i + 1].split("\n\n")[0].strip()
+            partes = resto.split("**", 1)
+            titulo = re.sub(r"[*`]", "", partes[0]).strip()
+            detalle = re.sub(r"\s+", " ", re.sub(r"[*`]", "", partes[1] if len(partes) > 1 else "")).strip()[:550]
+            fuentes = [f"F-{int(n)}" for n in dict.fromkeys(FREF.findall(resto))][:8]
+            out.append({
+                "id": codigo,
+                "node": p.stem,
+                "titulo": titulo,
+                "texto": detalle,
+                "fuentes": fuentes,
+            })
     return out
 
 
 def mago_mesa():
-    """Mesa completa del Mago (sin filtrar: la página filtra por la pregunta) + intuiciones de El Lobo."""
+    """Mesa completa del Mago + Tesis vigentes e Intuición acumulada de El Lobo."""
     m = mago.mesa("", None)
-    intu, sec, cur = [], False, None
+    intu, tesis_lobo, modo, cur = [], [], None, None
     for line in LOBO.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
-            sec = "Intuición acumulada" in line
+            if "Tesis vigentes" in line:
+                modo, cur = "tesis", None
+            elif "Intuición acumulada" in line:
+                modo, cur = "intu", None
+            else:
+                modo, cur = None, None
             continue
-        if not sec:
+        if not modo:
             continue
         h = re.match(r"^### (\d+)\. (.+)$", line)
         if h:
-            cur = {"n": int(h.group(1)), "titulo": re.sub(r"\*\*", "", h.group(2)).strip(), "texto": ""}
-            intu.append(cur)
-        elif cur is not None and len(cur["texto"]) < 700:
-            cur["texto"] = (cur["texto"] + " " + re.sub(r"[*`]", "", line.strip())).strip()[:700]
-    for i in intu:  # la página no muestra notas internas ("Lectura profunda de F-n (… citado en el ledger …)")
+            cur = {"n": int(h.group(1)), "titulo": re.sub(r"[*`]", "", h.group(2)).strip(), "texto": ""}
+            (tesis_lobo if modo == "tesis" else intu).append(cur)
+        elif cur is not None:
+            tope = 900
+            if len(cur["texto"]) < tope:
+                cur["texto"] = (cur["texto"] + " " + re.sub(r"[*`]", "", line.strip())).strip()[:tope]
+    # Desde 2026-12-05 la sección guarda 24 heurísticas madre; sus casos viven en research/lobo/intuiciones_casos.md.
+    # Texto de cada lección = enunciado + cómo se usa (sin las viñetas de casos y fuentes) + títulos de sus casos,
+    # para que la búsqueda por palabras encuentre la madre desde el ejemplo concreto.
+    try:
+        sys.path.insert(0, str(LOBO.parent))
+        import lobo as _lobo
+        casos = _lobo.casos()
+    except Exception:
+        casos = []
+    for i in intu:
         i["titulo"] = re.sub(r"[*`]", "", i["titulo"])
+        i["texto"] = re.sub(r"\s-\s(Casos|Fuentes más sólidas|Solidez|Último caso)\b.*$", "", i["texto"])
         i["texto"] = re.sub(r"^Lectura profunda de (F-\d+)\s*\([^)]*\)\.?\s*", r"Base: \1. ", i["texto"])
-    return {"puentes": m["puentes"], "entidades": m["entidades"][:200], "tensiones": m["tensiones"],
-            "cadenas": m["cadenas"][:200], "intuiciones": intu}
+        propios = [c for c in casos if c["madre"] == i["n"]]
+        if propios:
+            fu = sorted({f for c in propios for f in c["fuentes"]})
+            i["texto"] += " Casos: " + "; ".join(re.sub(r"[*`]", "", c["titulo"]) for c in propios)
+            i["texto"] += " Fuentes de los casos: " + ", ".join("F-%d" % f for f in fu[:12]) + "."
+            i["provisional"] = not sum(c["lectura"] == "completa" for c in propios) >= 2
+            i["casos"] = [{"t": re.sub(r"[*`]", "", c["titulo"]), "f": ["F-%d" % f for f in c["fuentes"][:2]],
+                           "l": c["lectura"]} for c in propios]
+    return {
+        "puentes": m["puentes"],
+        "entidades": m["entidades"][:200],
+        "tensiones": m["tensiones"],
+        "cadenas": m["cadenas"][:200],
+        "intuiciones": intu,
+        "tesis_lobo": tesis_lobo,
+    }
 
 
 def relaciones():
@@ -169,8 +313,13 @@ def relaciones():
 
 def estado():
     try:
-        out = subprocess.run([sys.executable, str(ROOT / "research" / "grafo" / "mu.py")], capture_output=True,
-                             text=True, cwd=ROOT, timeout=120).stdout
+        out = subprocess.run(
+            [sys.executable, str(ROOT / "research" / "grafo" / "mu.py")],
+            capture_output=True,
+            text=True,
+            cwd=ROOT,
+            timeout=120,
+        ).stdout
     except Exception:
         return {}
     lines = [l for l in out.splitlines() if l and not l.startswith("panel:")]
@@ -178,22 +327,38 @@ def estado():
 
 
 def main():
-    chunks = []
+    chunks, tesis = [], {}
     for p in sorted(NODES.glob("*.md")):
-        chunks += split_node(p.stem, p.read_text(encoding="utf-8"))
+        raw = p.read_text(encoding="utf-8")
+        tesis[p.stem] = tesis_nodo(p.stem, raw)
+        chunks += split_node(p.stem, raw)
     fuentes = ledger_rows()
     tens, disc = grafo(fuentes)
     rub = json.loads(RUBRICA.read_text(encoding="utf-8"))["dimensiones"]
-    data = {"generado": dt.date.today().isoformat(), "estado": estado(), "nodes": chunks, "fuentes": fuentes,
-            "tensiones": tens, "discrepancias": disc, "hipotesis": hipotesis(), "mago": mago_mesa(),
-            "relaciones": relaciones(),
-            "rubrica": {k: {"def": v["def"], "verde": v["verde"], "amarillo": v["amarillo"]} for k, v in rub.items()}}
+    data = {
+        "generado": dt.date.today().isoformat(),
+        "estado": estado(),
+        "tesis_nodos": tesis,
+        "nodes": chunks,
+        "fuentes": fuentes,
+        "tensiones": tens,
+        "discrepancias": disc,
+        "hipotesis": hipotesis(),
+        "reglas": reglas_operativas(),
+        "mago": mago_mesa(),
+        "relaciones": relaciones(),
+        "rubrica": {k: {"def": v["def"], "verde": v["verde"], "amarillo": v["amarillo"]} for k, v in rub.items()},
+    }
     OUT.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"ok: {len(chunks)} fragmentos de {len(list(NODES.glob('*.md')))} nodes, {len(fuentes)} fuentes, "
-          f"{len(tens)} contradicciones ({sum(t['abierta'] for t in tens)} abiertas), {len(data['hipotesis'])} hipótesis, "
-          f"mesa del Mago {sum(len(v) for k, v in data['mago'].items() if k != 'intuiciones')} candidatos + "
-          f"{len(data['mago']['intuiciones'])} intuiciones, {len(data['relaciones'])} relaciones, "
-          f"{OUT.stat().st_size // 1024} KB → {OUT.relative_to(ROOT)}")
+    cand = sum(len(v) for k, v in data["mago"].items() if k not in ("intuiciones", "tesis_lobo"))
+    print(
+        f"ok: {len(chunks)} fragmentos de {len(tesis)} nodes (con tesis), {len(fuentes)} fuentes, "
+        f"{len(tens)} contradicciones ({sum(t['abierta'] for t in tens)} abiertas), "
+        f"{len(data['hipotesis'])} hipótesis, {len(data['reglas'])} reglas operativas, "
+        f"mesa del Mago {cand} candidatos + {len(data['mago']['tesis_lobo'])} tesis del Lobo + "
+        f"{len(data['mago']['intuiciones'])} intuiciones, {len(data['relaciones'])} relaciones, "
+        f"{OUT.stat().st_size // 1024} KB → {OUT.relative_to(ROOT)}"
+    )
 
 
 if __name__ == "__main__":

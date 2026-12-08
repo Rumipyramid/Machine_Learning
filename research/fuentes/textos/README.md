@@ -17,6 +17,11 @@ funciona la búsqueda web, no la lectura de páginas ni de PDFs. Esta carpeta y 
    `www.sciencedirect.com`, `dl.acm.org`, `onlinelibrary.wiley.com`, `www.science.org`, `www.mdpi.com`,
    `www.frontiersin.org`, `journals.plos.org`, `aclanthology.org`, `proceedings.mlr.press`, `www.oecd.org`.
 
+   Para la lectura diaria de El Lobo, que hoy falla por bloqueo sobre todo con fuentes peruanas y de negocio
+   (2026-12-05), sumar también: `www.gob.pe`, `cdn.www.gob.pe`, `www.sbs.gob.pe`, `www.bcrp.gob.pe`, `www.inei.gob.pe`,
+   `www.indecopi.gob.pe`, `elperuano.pe`, `www.apeseg.org.pe`, `moodyslocal.com.pe`, `gestion.pe`, `www.sec.gov`,
+   `www.nber.org`, `ideas.repec.org`, `www.wrrc.arizona.edu` y `events.moodys.com`.
+
 ## Qué pasa después de leer una fuente completa
 
 - Se contrasta la ficha con el texto. Autor, año, revista o DOI se corrigen sin preguntar (y se anota). Cifras,

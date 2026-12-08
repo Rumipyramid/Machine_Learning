@@ -8,13 +8,13 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 30 | 9,727 líneas |
+| Nodes (`_nodes/`) | 31 | 9,997 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1131 | 🟢A 363 · 🔵B 205 · 🟡C 257 · 🟠D 244 · 🔴E 47 · otras/sin clasificar 15 |
-| Aristas wikilink (node→node) | 230 | recíprocas: 230 de 230 (100%) |
-| Fuentes citadas por ≥1 node | 1094 de 1131 | 97% del ledger; **37 viven solo en el ledger** |
-| Fuentes citadas por ≥2 nodes (transversales) | 226 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1064 de 1131 fuentes (94%) | 2323 relaciones · 126 barridos · detalle en `relaciones/RELACIONES.md` |
+| Fuentes en el ledger | 1193 | 🟢A 391 · 🔵B 208 · 🟡C 267 · 🟠D 262 · 🔴E 50 · otras/sin clasificar 15 |
+| Aristas wikilink (node→node) | 238 | recíprocas: 238 de 238 (100%) |
+| Fuentes citadas por ≥1 node | 1151 de 1193 | 96% del ledger; **42 viven solo en el ledger** |
+| Fuentes citadas por ≥2 nodes (transversales) | 228 | evidencia reutilizada entre temas |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1193 fuentes (93%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -22,29 +22,29 @@
 | Indicador | Valor | Cómo leerlo |
 |---|---|---|
 | Iteraciones de bitácora | 9 (2026-07-26, 2026-07-29, 2026-08-02, 2026-10-02, 2026-10-12) | cuántas veces se confrontó el node |
-| Tamaño | 1,124 líneas | crecimiento ≠ calidad; ver trazabilidad |
-| Fuentes citadas explícitamente | 469 | F-n individuales dentro del node |
-| …de rigor A/B | 235 (50%) | solidez de la base |
+| Tamaño | 1,125 líneas | crecimiento ≠ calidad; ver trazabilidad |
+| Fuentes citadas explícitamente | 478 | F-n individuales dentro del node |
+| …de rigor A/B | 236 (49%) | solidez de la base |
 | Hipótesis vivas | 36: abierta 16 · parcial 14 · respaldada 2 · refutada 4 | tablero §6 |
 | **Falsabilidad ejercida** | 56% (20/36) | hipótesis que ya se movieron de `abierta` |
 | **Tasa de autocorrección** | 20% (4/20) | de las resueltas, cuántas se refutaron: 0% sostenido sería señal de confirmación sesgada |
 | Reglas de criterio | 22 | §7 |
 | **Trazabilidad de reglas** | 100% (22/22) | reglas con ≥1 F-n en su propio párrafo |
 | Escala de madurez §5 | 🟢 16 · 🟡 10 · 🔴 15 · ⚔️ 4 | dónde está el peso de la evidencia |
-| **Huérfanos de cita** | 8 de 181 (4%) | fuentes en los rangos de diseño/innovación (CLAUDE.md) registradas pero **sin cita individual** en el node (pueden estar en un rango 'F-a a F-b' o en otro node) |
+| **Huérfanos de cita** | 0 de 181 (0%) | fuentes en los rangos de diseño/innovación (CLAUDE.md) registradas pero **sin cita individual** en el node (pueden estar en un rango 'F-a a F-b' o en otro node) |
 | …de ellos citados en otro node | 0 | no están perdidos, solo fuera del node de diseño |
 
 **Vecinos por evidencia compartida** (candidatos a conexión; ✅ = ya enlazado por wikilink):
 
 | Node | F-n compartidas | Jaccard | Enlazado |
 |---|---|---|---|
-| `conducta-humano-ia` | 27 | 0.051 | ✅ |
+| `conducta-humano-ia` | 27 | 0.05 | ✅ |
 | `proyecto-back-to-basics-ffvv-vida` | 19 | 0.039 | ✅ |
 | `convergencia-psicologia-economia-ia` | 11 | 0.019 | ✅ |
 | `fenomenos-psicologicos` | 10 | 0.017 | ✅ |
 | `behavioral-design-estado-disciplina` | 9 | 0.019 | ✅ |
-| `evaluacion-calidad-agentes-conversacionales-ia` | 8 | 0.017 | ✅ |
-| `material-visual-venta-consultiva` | 8 | 0.017 | ✅ |
+| `evaluacion-calidad-agentes-conversacionales-ia` | 8 | 0.016 | ✅ |
+| `material-visual-venta-consultiva` | 8 | 0.016 | ✅ |
 | `mecanismos-seguros-salud` | 7 | 0.013 | ✅ |
 | `seguros-comportamiento-mundo-peru` | 5 | 0.01 | ✅ |
 | `glosario-seguro-vida-peru` | 4 | 0.008 | ✅ |
@@ -54,6 +54,7 @@
 | `modelo-salud-ia-farmacias-peru` | 2 | 0.004 | ✅ |
 | `conciencia-cuantica` | 0 | 0.0 | ❌ sin enlace |
 | `futuro-asesores-seguros-venta-digital` | 0 | 0.0 | ✅ |
+| `lealtad-gamificacion-recompensas-retail` | 0 | 0.0 | ✅ |
 | `matriz-productos-vida-rimac` | 0 | 0.0 | ❌ sin enlace |
 | `modelo-personas-sinteticas` | 0 | 0.0 | ✅ |
 | `recomendaciones-acciones-2026` | 0 | 0.0 | ❌ sin enlace |
@@ -92,8 +93,13 @@
 | 2026-10-10 | 74 | 874 | 36 | ██████████████████ |
 | 2026-10-11 | 5 | 879 | 0 | █ |
 | 2026-10-12 | 97 | 976 | 43 | ████████████████████████ |
-| 2026-10-25 | 88 | 1064 | 52 | ██████████████████████ |
-| 2026-12-08 | 67 | 1131 | 26 | █████████████████ |
+| 2026-10-15 | 45 | 1021 | 17 | ███████████ |
+| 2026-10-25 | 88 | 1109 | 52 | ██████████████████████ |
+| 2026-11-30 | 5 | 1114 | 5 | █ |
+| 2026-12-05 | 3 | 1117 | 0 | █ |
+| 2026-12-06 | 2 | 1119 | 2 | █ |
+| 2026-12-07 | 4 | 1123 | 4 | █ |
+| 2026-12-08 | 70 | 1193 | 29 | ██████████████████ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -140,7 +146,7 @@
 | 2026-10-11 | `614bf74` | 879 | 20 | 5 | 142 | 770 | 2033 | 16 | 20 | 22 |
 | 2026-10-12 | `90d0074` | 976 | 20 | 5 | 158 | 870 | 2215 | 16 | 20 | 22 |
 | 2026-10-25 | `f258445` | 1064 | 30 | 5 | 230 | 1027 | 1124 | 16 | 20 | 22 |
-| 2026-12-08 | `264d05e` | 1131 | 30 | 5 | 230 | 1094 | 1124 | 16 | 20 | 22 |
+| 2026-12-08 | `9ebdf91` | 1131 | 30 | 5 | 230 | 1094 | 1124 | 16 | 20 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -149,12 +155,12 @@
 | Métrica | Valor | Qué dice | Qué NO dice |
 |---|---|---|---|
 | M1 Base sólida (A+B / ledger) | 50% | proporción de evidencia primaria/oficial | no que el hallazgo sea cierto |
-| M2 Cobertura de citación | 97% | cuánto del ledger sostiene algún node | un node puede citar mal |
+| M2 Cobertura de citación | 96% | cuánto del ledger sostiene algún node | un node puede citar mal |
 | M3 Reciprocidad de enlaces | 100% | cumplimiento de la regla 5 de `alma.md` | calidad del enlace |
 | M4 Falsabilidad ejercida (diseño) | 56% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
-| M6 Integración (diseño↔resto) | 16/21 nodes enlazados; 14 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
-| M7 Lectura profunda (Lobo) | 196 fuentes leídas a fondo = 17% del ledger; 195 intuiciones | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
+| M6 Integración (diseño↔resto) | 17/22 nodes enlazados; 14 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
+| M7 Lectura profunda (Lobo) | 370 fuentes leídas = 31% del ledger (0 con texto completo); 369 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
 | M8 Uso externo (`impacto.json`) | 44 preguntas · 1 personas · 1 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
 ## 5. Auditoría de integridad (fallas reales, sin maquillar)
@@ -164,27 +170,28 @@
 - ✅ Wikilinks **rotos** (destino inexistente): **0**
 - ✅ Nodes **aislados** (sin enlaces): **0**
 - ✅ Nodes **ausentes** de la tabla de `alma.md`: **0**
-- ⚠️ Nodes **más nuevos que su fecha en `alma.md`** (solo se juzga si el último commit es posterior al inicio del historial visible, 2023-04-26; antes es indeterminable): **1** — tendencias-diseno-innovacion (alma 2026-10-25 < git 2026-12-08)
+- ⚠️ Nodes **más nuevos que su fecha en `alma.md`** (solo se juzga si el último commit es posterior al inicio del historial visible, 2023-04-26; antes es indeterminable): **1** — tendencias-diseno-innovacion (alma 2026-11-30 < git 2026-12-08)
 - ✅ Outputs que **no citan ningún node** (viola regla 4): **0**
 
 ## 6. Tabla por node
 
 | Node | Líneas | F-n citadas | A/B | Enlaces ent./sal. | Última modif. visible (git) | alma |
 |---|---|---|---|---|---|---|
-| `tendencias-diseno-innovacion` | 1124 | 267 | 140 | 24/24 | 2026-12-08 | 2026-10-25 v4.1 |
-| `diseno-producto-digital` | 781 | 148 | 60 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
-| `convergencia-psicologia-economia-ia` | 262 | 121 | 51 | 14/14 | 2026-10-25 | 2026-10-25 v1.0 |
-| `fenomenos-psicologicos` | 561 | 115 | 112 | 10/10 | 2026-10-25 | 2026-10-25 v1.0 |
+| `tendencias-diseno-innovacion` | 1125 | 276 | 141 | 25/25 | 2026-12-08 | 2026-11-30 v4.1 |
+| `diseno-producto-digital` | 781 | 149 | 60 | 5/5 | 2026-10-25 | 2026-11-30 v1.0 |
+| `convergencia-psicologia-economia-ia` | 262 | 123 | 53 | 14/14 | 2026-10-25 | 2026-11-30 v1.0 |
+| `fenomenos-psicologicos` | 562 | 115 | 112 | 11/11 | 2026-10-25 | 2026-11-30 v1.0 |
 | `conducta-humano-ia` | 281 | 90 | 50 | 11/11 | 2026-12-08 | 2026-12-08 v1.1 |
 | `conciencia-cuantica` | 352 | 72 | 36 | 3/3 | 2026-10-10 | 2026-10-10 v1.0 |
 | `fenomeno-el-nino-impacto-personas` | 413 | 59 | 32 | 6/6 | 2026-10-25 | 2026-10-25 v1.1 |
-| `mecanismos-seguros-salud` | 358 | 57 | 35 | 12/12 | 2026-10-25 | 2026-10-25 v1.2 |
+| `mecanismos-seguros-salud` | 359 | 57 | 35 | 13/13 | 2026-10-25 | 2026-11-30 v1.2 |
 | `innovacion-evidencia` | 329 | 55 | 22 | 2/2 | 2026-10-25 | 2026-10-25 v1.0 |
 | `modelo-salud-ia-farmacias-peru` | 674 | 47 | 28 | 7/7 | 2026-10-25 | 2026-10-25 v1.0 |
 | `diseno-estrategico-organizacional` | 136 | 44 | 14 | 3/3 | 2026-12-08 | 2026-12-08 v1.0 |
+| `lealtad-gamificacion-recompensas-retail` | 222 | 44 | 17 | 4/4 | n/d | 2026-11-30 v1.0 |
 | `diseno-servicios-politicas-salud` | 57 | 41 | 22 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
-| `proyecto-back-to-basics-ffvv-vida` | 940 | 34 | 30 | 15/15 | 2026-10-25 | 2026-10-25 v1.4 |
-| `seguros-comportamiento-mundo-peru` | 359 | 34 | 17 | 20/20 | 2026-12-08 | 2026-12-08 v1.1 |
+| `seguros-comportamiento-mundo-peru` | 359 | 35 | 18 | 20/20 | 2026-12-08 | 2026-12-08 v1.1 |
+| `proyecto-back-to-basics-ffvv-vida` | 984 | 34 | 30 | 15/15 | 2026-10-25 | 2026-11-30 v1.4 |
 | `transicion-venta-fria-a-opt-in` | 415 | 31 | 12 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
 | `futuro-asesores-seguros-venta-digital` | 392 | 23 | 2 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |
 | `rentabilidad-modelos-seguros` | 86 | 19 | 4 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |
@@ -194,8 +201,8 @@
 | `diseno-producto-fisico-industrial` | 52 | 15 | 10 | 4/4 | 2026-10-25 | 2026-10-25 v1.0 |
 | `diseno-sostenibilidad-circularidad` | 58 | 15 | 7 | 4/4 | 2026-10-25 | 2026-10-25 v1.0 |
 | `diseno-social-participativo` | 59 | 14 | 9 | 3/3 | 2026-10-25 | 2026-10-25 v1.0 |
-| `behavioral-design-estado-disciplina` | 327 | 12 | 11 | 13/13 | 2026-10-25 | 2026-10-25 v1.1 |
-| `recomendaciones-acciones-2026` | 72 | 10 | 1 | 3/3 | 2026-10-25 | 2026-10-25 v1.0 |
+| `behavioral-design-estado-disciplina` | 328 | 13 | 12 | 14/14 | 2026-10-25 | 2026-11-30 v1.1 |
+| `recomendaciones-acciones-2026` | 72 | 11 | 2 | 3/3 | 2026-10-25 | 2026-11-30 v1.0 |
 | `glosario-seguro-vida-peru` | 218 | 8 | 4 | 5/5 | 2026-10-11 | 2026-10-11 v1.0 |
 | `venta-vida-digital-hibrida-latam` | 236 | 8 | 4 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
 | `glosario-seguro-salud-peru` | 198 | 6 | 5 | 6/6 | 2026-10-11 | 2026-10-11 v1.0 |

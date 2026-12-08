@@ -1259,6 +1259,11 @@
   "nombre": "Las acciones de IA están sobrevaluadas, con riesgo de burbuja",
   "tipo": "afirmacion"
  },
+ "c_caducidad_puntos_sube_compras": {
+  "id": "c_caducidad_puntos_sube_compras",
+  "nombre": "Imponer vencimiento de puntos acelera las compras antes de la fecha límite",
+  "tipo": "afirmacion"
+ },
  "c_cafe_primer_parametrico": {
   "id": "c_cafe_primer_parametrico",
   "nombre": "'Café Seguro Perú' es el primer seguro paramétrico del país",
@@ -1719,6 +1724,11 @@
   "nombre": "85-90% de fracaso de experimentos en Bing, Google Ads, Netflix, Airbnb",
   "tipo": "afirmacion"
  },
+ "c_gamificacion_retail_universal": {
+  "id": "c_gamificacion_retail_universal",
+  "nombre": "Las mecánicas de gamificación e insignias elevan las ventas de retail de forma consistente",
+  "tipo": "afirmacion"
+ },
  "c_gartner_60_tareas_diseno": {
   "id": "c_gartner_60_tareas_diseno",
   "nombre": "Según Gartner, +60% de las tareas de diseño se resolverán con IA para 2026",
@@ -2134,6 +2144,11 @@
   "nombre": "La compra de Chopra Global fue por hasta US$5 M en efectivo + acciones y hasta US$3 M de earnout (filing SEC)",
   "tipo": "afirmacion"
  },
+ "c_precios_miembros_enganosos_uk": {
+  "id": "c_precios_miembros_enganosos_uk",
+  "nombre": "Los supermercados inflan precios regulares para simular descuentos de fidelización",
+  "tipo": "afirmacion"
+ },
  "c_preferencia_adulacion": {
   "id": "c_preferencia_adulacion",
   "nombre": "Los usuarios prefieren la IA aduladora",
@@ -2152,6 +2167,11 @@
  "c_proceso_diseno_murio": {
   "id": "c_proceso_diseno_murio",
   "nombre": "El proceso de diseño tradicional murió con la IA",
+  "tipo": "afirmacion"
+ },
+ "c_programas_lealtad_elevan_conducta": {
+  "id": "c_programas_lealtad_elevan_conducta",
+  "nombre": "Los programas de lealtad de retail aumentan de forma sustancial la compra incremental",
   "tipo": "afirmacion"
  },
  "c_proxies_vulnerabilidad_debiles": {
@@ -2444,6 +2464,11 @@
   "nombre": "Todos los grupos de consumidores son susceptibles",
   "tipo": "afirmacion"
  },
+ "caducidad_puntos_lealtad": {
+  "id": "caducidad_puntos_lealtad",
+  "nombre": "Política de caducidad finita de puntos de lealtad",
+  "tipo": "intervencion"
+ },
  "cajetilla_generica_advertencias": {
   "id": "cajetilla_generica_advertencias",
   "nombre": "Cajetilla genérica de cigarrillos con advertencias gráficas más grandes (Australia)",
@@ -2567,6 +2592,11 @@
  "cancelacion_proyectos_ia_agentica": {
   "id": "cancelacion_proyectos_ia_agentica",
   "nombre": "Cancelación de proyectos de IA agéntica (predicción >40% a 2027)",
+  "tipo": "resultado"
+ },
+ "canje_recompensas_lealtad": {
+  "id": "canje_recompensas_lealtad",
+  "nombre": "Canje efectivo de recompensas en programas de lealtad",
   "tipo": "resultado"
  },
  "canva_arr": {
@@ -3102,6 +3132,11 @@
  "compra_impulsiva": {
   "id": "compra_impulsiva",
   "nombre": "Compra impulsiva en tiendas online",
+  "tipo": "resultado"
+ },
+ "compra_impulso_online": {
+  "id": "compra_impulso_online",
+  "nombre": "Compra no planificada o por impulso en comercio electrónico",
   "tipo": "resultado"
  },
  "compra_sin_receta_ensusalud_2015": {
@@ -3739,6 +3774,11 @@
   "nombre": "Cumplimiento tributario (pago de impuestos)",
   "tipo": "resultado"
  },
+ "cuota_billetera_supermercado": {
+  "id": "cuota_billetera_supermercado",
+  "nombre": "Cuota de gasto (share of wallet) en cadenas de supermercado",
+  "tipo": "metrica"
+ },
  "cuq": {
   "id": "cuq",
   "nombre": "Chatbot Usability Questionnaire (CUQ, 16 ítems, 0-100)",
@@ -3838,6 +3878,11 @@
   "id": "defuturing",
   "nombre": "Defuturing: el diseño consume futuro (Fry)",
   "tipo": "concepto"
+ },
+ "degradacion_nivel_estatus": {
+  "id": "degradacion_nivel_estatus",
+  "nombre": "Bajar de nivel a un cliente en un programa jerárquico (customer demotion)",
+  "tipo": "intervencion"
  },
  "delegacion_ia_metas": {
   "id": "delegacion_ia_metas",
@@ -4124,6 +4169,11 @@
   "nombre": "Deuda técnica oculta de las interfaces generativas y maleables",
   "tipo": "concepto"
  },
+ "devaluacion_puntos_recompensas": {
+  "id": "devaluacion_puntos_recompensas",
+  "nombre": "Devaluación de puntos o endurecimiento de umbrales de canje",
+  "tipo": "intervencion"
+ },
  "diario_reservas_skift_2026": {
   "id": "diario_reservas_skift_2026",
   "nombre": "Estudio de diario de reservas de Skift Research (jul-2026; 211 sesiones en 4 etapas)",
@@ -4248,6 +4298,11 @@
   "id": "diseno_participativo_ia",
   "nombre": "Diseño participativo de sistemas de IA y aprendizaje automático",
   "tipo": "intervencion"
+ },
+ "diseno_programa_lealtad": {
+  "id": "diseno_programa_lealtad",
+  "nombre": "Estructura y diseño del programa de lealtad e industria",
+  "tipo": "concepto"
  },
  "diseno_publico": {
   "id": "diseno_publico",
@@ -4754,6 +4809,11 @@
   "nombre": "Erica, asistente virtual de Bank of America",
   "tipo": "intervencion"
  },
+ "erosion_temporal_lealtad": {
+  "id": "erosion_temporal_lealtad",
+  "nombre": "Erosión del efecto del programa de lealtad a los 6-9 meses",
+  "tipo": "resultado"
+ },
  "error_fecha_evento": {
   "id": "error_fecha_evento",
   "nombre": "Fecha mal atribuida a un evento o meta (falsa señal de tendencia)",
@@ -5149,6 +5209,11 @@
   "nombre": "Experiencia, estilo cognitivo, actitudes del usuario y diseño del sistema",
   "tipo": "concepto"
  },
+ "falacia_costo_hundido_cuota": {
+  "id": "falacia_costo_hundido_cuota",
+  "nombre": "Efecto de costo hundido por la cuota pagada en la suscripción",
+  "tipo": "constructo"
+ },
  "falla_diseno_dispositivo": {
   "id": "falla_diseno_dispositivo",
   "nombre": "Fallas de diseño del aparato o de su software en dispositivos médicos",
@@ -5289,6 +5354,11 @@
   "nombre": "Fiscalización de Indecopi con IA (Whisper) sobre ~7 millones de audios de llamadas comerciales",
   "tipo": "intervencion"
  },
+ "flexibilidad_ajuste_cliente": {
+  "id": "flexibilidad_ajuste_cliente",
+  "nombre": "Capacidad del cliente para ajustar compras (uso alto y multi-tienda)",
+  "tipo": "concepto"
+ },
  "flexibilidad_analitica_llm": {
   "id": "flexibilidad_analitica_llm",
   "nombre": "Flexibilidad analítica: el parecido humano-sintético depende de decisiones del analista",
@@ -5384,6 +5454,11 @@
   "nombre": "Fraude en encuestas online (30-40% de las respuestas, según la industria)",
   "tipo": "resultado"
  },
+ "frecuencia_compra_retail": {
+  "id": "frecuencia_compra_retail",
+  "nombre": "Frecuencia de compra del cliente en retail",
+  "tipo": "resultado"
+ },
  "friccion_disliked": {
   "id": "friccion_disliked",
   "nombre": "Los usuarios no gustan de la fricción cognitiva",
@@ -5467,6 +5542,11 @@
  "gamificacion": {
   "id": "gamificacion",
   "nombre": "Gamificación",
+  "tipo": "intervencion"
+ },
+ "gamificacion_colaborativa_grupal": {
+  "id": "gamificacion_colaborativa_grupal",
+  "nombre": "Mecánicas de colaboración y reto en compra grupal en línea",
   "tipo": "intervencion"
  },
  "ganancia_suscripcion_pc_q1_2026": {
@@ -5618,6 +5698,11 @@
   "id": "gpt3",
   "nombre": "Modelo de lenguaje GPT-3 (davinci)",
   "tipo": "intervencion"
+ },
+ "gradiente_meta": {
+  "id": "gradiente_meta",
+  "nombre": "Hipótesis del gradiente de meta (aceleración al acercarse al premio)",
+  "tipo": "constructo"
  },
  "grand_view_research": {
   "id": "grand_view_research",
@@ -5899,6 +5984,11 @@
   "nombre": "'Impuesto de reinicio': empezar de nuevo al comprar porque el sistema no recuerda al cliente entre canales",
   "tipo": "resultado"
  },
+ "impulso_por_canje": {
+  "id": "impulso_por_canje",
+  "nombre": "Impulso de compra inducido por la sola decisión de canjear puntos (redemption momentum)",
+  "tipo": "afirmacion"
+ },
  "inbound_marketing": {
   "id": "inbound_marketing",
   "nombre": "Inbound marketing (atraer leads en vez de prospectar en frío)",
@@ -6089,6 +6179,11 @@
   "nombre": "Ingresos de Mind Gym (FY2025 £38,6M −14%; FY2026 £29,9M −23%)",
   "tipo": "resultado"
  },
+ "ingresos_nvidia_2026": {
+  "id": "ingresos_nvidia_2026",
+  "nombre": "Ingresos auditados de NVIDIA (US$215,9B en FY2026, +65%; US$115,8B en 3T FY2027, +103,2%)",
+  "tipo": "resultado"
+ },
  "ingresos_suscripcion_grupos_clientes_adobe": {
   "id": "ingresos_suscripcion_grupos_clientes_adobe",
   "nombre": "Ingresos de suscripción de Adobe por grupos de clientes (US$6,39B en Q2 FY2026)",
@@ -6164,6 +6259,11 @@
   "nombre": "El LLM no cambia su respuesta ante redacciones que alteran mucho el significado",
   "tipo": "limitacion"
  },
+ "insignias_gamificacion_retail": {
+  "id": "insignias_gamificacion_retail",
+  "nombre": "Insignias digitales (badges) en programas de retail",
+  "tipo": "intervencion"
+ },
  "instant_checkout_openai": {
   "id": "instant_checkout_openai",
   "nombre": "Instant Checkout de OpenAI (compra dentro de ChatGPT, con Stripe)",
@@ -6213,6 +6313,11 @@
   "id": "intencion_uso_interfaz",
   "nombre": "Intención de uso de la interfaz",
   "tipo": "resultado"
+ },
+ "intensidad_compra_previa": {
+  "id": "intensidad_compra_previa",
+  "nombre": "Nivel previo de compra del cliente (ligero, moderado o intensivo)",
+  "tipo": "concepto"
  },
  "intensidad_pico_final": {
   "id": "intensidad_pico_final",
@@ -6552,6 +6657,11 @@
  "layoffs_insurtech": {
   "id": "layoffs_insurtech",
   "nombre": "Despidos en insurtechs por presión de inversionistas (Bestow, Vouch, Ethos, Cover, Loop, TrustLayer, Policygenius)",
+  "tipo": "resultado"
+ },
+ "lealtad_conductual_retail": {
+  "id": "lealtad_conductual_retail",
+  "nombre": "Lealtad conductual del consumidor (recompra y cuota de gasto)",
   "tipo": "resultado"
  },
  "lectura_parcial_documento": {
@@ -6954,6 +7064,11 @@
   "nombre": "Margen bruto de Figma",
   "tipo": "resultado"
  },
+ "margen_bruto_figma_q3_2026": {
+  "id": "margen_bruto_figma_q3_2026",
+  "nombre": "Margen bruto de Figma en 3T 2026 (80% GAAP / 82% no-GAAP)",
+  "tipo": "resultado"
+ },
  "margen_salud_eeuu": {
   "id": "margen_salud_eeuu",
   "nombre": "Margen de suscripción de la industria de salud de EE.UU.",
@@ -7084,6 +7199,11 @@
   "nombre": "Mejora de KPIs tras un rediseño de usabilidad",
   "tipo": "resultado"
  },
+ "membresia_pago_retail": {
+  "id": "membresia_pago_retail",
+  "nombre": "Programa de membresía o suscripción de pago en retail",
+  "tipo": "intervencion"
+ },
  "memo_ia_duolingo": {
   "id": "memo_ia_duolingo",
   "nombre": "Anuncio 'primero la IA' de Duolingo (abr-2025)",
@@ -7127,6 +7247,16 @@
  "mensaje_norma_social": {
   "id": "mensaje_norma_social",
   "nombre": "Mensaje de norma social",
+  "tipo": "intervencion"
+ },
+ "mensajes_push_lealtad": {
+  "id": "mensajes_push_lealtad",
+  "nombre": "Mensajes push promocionales en programas de lealtad",
+  "tipo": "intervencion"
+ },
+ "mensajes_push_repetidos": {
+  "id": "mensajes_push_repetidos",
+  "nombre": "Envío repetido de notificaciones push (fatiga de mensajes)",
   "tipo": "intervencion"
  },
  "menus_adaptables": {
@@ -7934,10 +8064,20 @@
   "nombre": "Participación del canal de venta directa en Hong Kong (2,9% en 2018 → 8,5% en 2023)",
   "tipo": "resultado"
  },
+ "participacion_compra_grupal": {
+  "id": "participacion_compra_grupal",
+  "nombre": "Participación del usuario en plataformas de compra grupal",
+  "tipo": "resultado"
+ },
  "participacion_comunitaria_salud": {
   "id": "participacion_comunitaria_salud",
   "nombre": "Participación comunitaria en intervenciones de salud pública",
   "tipo": "intervencion"
+ },
+ "participacion_declarada_lealtad": {
+  "id": "participacion_declarada_lealtad",
+  "nombre": "Participación y preferencia autorreportada en programas de fidelización",
+  "tipo": "metrica"
  },
  "participacion_eeuu_primas_mundiales": {
   "id": "participacion_eeuu_primas_mundiales",
@@ -7968,6 +8108,11 @@
   "id": "pasaporte_digital_producto",
   "nombre": "Pasaporte digital de producto",
   "tipo": "intervencion"
+ },
+ "pasivo_contable_puntos_retail": {
+  "id": "pasivo_contable_puntos_retail",
+  "nombre": "Pasivo contable diferido por puntos pendientes de canje",
+  "tipo": "metrica"
  },
  "patentes_diseno_utilidad": {
   "id": "patentes_diseno_utilidad",
@@ -8082,6 +8227,11 @@
  "persistencia_efecto": {
   "id": "persistencia_efecto",
   "nombre": "Persistencia del efecto tras terminar la intervención",
+  "tipo": "resultado"
+ },
+ "persistencia_post_incentivo": {
+  "id": "persistencia_post_incentivo",
+  "nombre": "Persistencia de compra tras retirar el incentivo",
   "tipo": "resultado"
  },
  "persistencia_tarea": {
@@ -8364,6 +8514,11 @@
   "nombre": "Precio del reaseguro catastrófico (−16% en jul-2026)",
   "tipo": "resultado"
  },
+ "precios_exclusivos_miembros_uk": {
+  "id": "precios_exclusivos_miembros_uk",
+  "nombre": "Precios diferenciados para miembros en supermercados del Reino Unido (Clubcard/Nectar)",
+  "tipo": "intervencion"
+ },
  "precios_sinteticos_inflados": {
   "id": "precios_sinteticos_inflados",
   "nombre": "Precios sintéticos por encima de los reales y orden lógico de precios roto",
@@ -8427,6 +8582,11 @@
  "preferencia_guia_humana_seguros": {
   "id": "preferencia_guia_humana_seguros",
   "nombre": "Preferencia por guía profesional humana en decisiones clave de seguros",
+  "tipo": "resultado"
+ },
+ "preferencia_hibrida_seguros_peru": {
+  "id": "preferencia_hibrida_seguros_peru",
+  "nombre": "Preferencia híbrida en seguros en Perú (76% cotiza digital, ~20% contrata digital)",
   "tipo": "resultado"
  },
  "preferencia_humana_respuestas": {
@@ -8699,6 +8859,16 @@
   "nombre": "Profesionales de UX",
   "tipo": "poblacion"
  },
+ "programa_frecuencia_retail": {
+  "id": "programa_frecuencia_retail",
+  "nombre": "Programa temporal de recompensa por frecuencia en retail",
+  "tipo": "intervencion"
+ },
+ "programa_lealtad_retail": {
+  "id": "programa_lealtad_retail",
+  "nombre": "Programa de lealtad en comercio minorista (retail)",
+  "tipo": "intervencion"
+ },
  "programa_quantum_for_bio": {
   "id": "programa_quantum_for_bio",
   "nombre": "Programa Quantum for Bio de Wellcome Leap (hasta US$40 M + US$10 M en premios)",
@@ -8717,6 +8887,16 @@
  "programa_vitality_empleadores": {
   "id": "programa_vitality_empleadores",
   "nombre": "Programa de bienestar Vitality para empleadores (EE.UU.)",
+  "tipo": "intervencion"
+ },
+ "programas_puntos_retail_latam": {
+  "id": "programas_puntos_retail_latam",
+  "nombre": "Programas de puntos de retail en Latinoamérica (CMR/Fpuntos, Puntos Cencosud, Monedero)",
+  "tipo": "intervencion"
+ },
+ "progreso_dotado": {
+  "id": "progreso_dotado",
+  "nombre": "Efecto de progreso dotado (avance inicial artificial hacia la meta)",
   "tipo": "intervencion"
  },
  "prohibicion_primer_contacto_b2c": {
@@ -8964,6 +9144,11 @@
   "nombre": "Recesión y alza de pobreza en Perú 2023",
   "tipo": "resultado"
  },
+ "rechazo_clientes_programa_lealtad": {
+  "id": "rechazo_clientes_programa_lealtad",
+  "nombre": "Rechazo y quejas públicas de clientes ante cambios del programa (backlash)",
+  "tipo": "resultado"
+ },
  "rechazo_cobertura_sin_fundamento": {
   "id": "rechazo_cobertura_sin_fundamento",
   "nombre": "Rechazo de cobertura sin fundamento o fuera de plazo",
@@ -9189,6 +9374,11 @@
   "nombre": "Renewcell (recicladora textil sueca, hoy Circulose)",
   "tipo": "organizacion"
  },
+ "rentabilidad_cliente": {
+  "id": "rentabilidad_cliente",
+  "nombre": "Rentabilidad neta por cliente",
+  "tipo": "metrica"
+ },
  "rentabilidad_gaap_lemonade": {
   "id": "rentabilidad_gaap_lemonade",
   "nombre": "Rentabilidad GAAP de Lemonade (no esperada hasta 2027)",
@@ -9342,6 +9532,11 @@
  "retencion_aprendizaje": {
   "id": "retencion_aprendizaje",
   "nombre": "Retención del aprendizaje",
+  "tipo": "resultado"
+ },
+ "retencion_clientes_retail": {
+  "id": "retencion_clientes_retail",
+  "nombre": "Retención de clientes en programas de retail",
   "tipo": "resultado"
  },
  "retiro_betterfly_latam": {
@@ -10164,6 +10359,11 @@
   "nombre": "Stage-Gate International y Cora Systems (vendedores del método)",
   "tipo": "organizacion"
  },
+ "starbucks_rewards": {
+  "id": "starbucks_rewards",
+  "nombre": "Programa Starbucks Rewards (rediseños 2016 y 2026)",
+  "tipo": "intervencion"
+ },
  "startup_genome_2011": {
   "id": "startup_genome_2011",
   "nombre": "Startup Genome Report (650 startups, mayo de 2011)",
@@ -10273,6 +10473,11 @@
   "id": "swiss_re_institute",
   "nombre": "Swiss Re Institute (sigma)",
   "tipo": "organizacion"
+ },
+ "tablas_posiciones_retail": {
+  "id": "tablas_posiciones_retail",
+  "nombre": "Tablas de posiciones (leaderboards) en retail",
+  "tipo": "intervencion"
  },
  "talla_infantil": {
   "id": "talla_infantil",
@@ -10538,6 +10743,11 @@
   "id": "tiempo_espera_percibido",
   "nombre": "Tiempo de espera percibido por el cliente (frente al real)",
   "tipo": "resultado"
+ },
+ "tiempo_hasta_meta_lealtad": {
+  "id": "tiempo_hasta_meta_lealtad",
+  "nombre": "Tiempo entre compras hasta completar la meta del programa",
+  "tipo": "metrica"
  },
  "tiempo_revision_codigo": {
   "id": "tiempo_revision_codigo",
@@ -11032,6 +11242,11 @@
  "ventas_por_innovacion": {
   "id": "ventas_por_innovacion",
   "nombre": "Ventas provenientes de productos innovadores",
+  "tipo": "resultado"
+ },
+ "ventas_retail": {
+  "id": "ventas_retail",
+  "nombre": "Ventas e ingresos por cliente en retail",
   "tipo": "resultado"
  },
  "ventas_retencion_seguros": {

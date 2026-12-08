@@ -158,7 +158,7 @@ identitario del gremio llega a LatAm desfasado, atenuado, o el mercado local ni 
   juniors; aquí el rol eliminado es **una especialización entera**.
 - **Discurso: existe, y es traducción.** El vocabulario anti-slop, la "fatiga visual post-IA" y el
   neo-brutalismo circulan en medios masivos en español (F-390), y el debate identitario tiene sus
-  propios podcasts en español. Pero el material **cita cifras anglosajonas de emisores interesados**
+  propios podcasts en español (F-413). Pero el material **cita cifras anglosajonas de emisores interesados**
   —el 89% de Figma reaparece en prensa argentina y en escuelas españolas— **sin el descuento que la
   propia fuente exige** (C4).
 

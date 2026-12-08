@@ -4,7 +4,7 @@
 > 📌 *Este node se llamaba `tendencias-diseno.md` hasta el 2026-08-02, cuando el alcance se amplió
 > de **diseño** a **diseño e innovación** (ver §0). Las iteraciones 1 a 3 (§1 a §11) cubren solo la
 > mitad de diseño; la mitad de innovación arranca en §12.*
-> Fecha de elaboración: 2026-07-26 · Última actualización: 2026-10-25 · Versión: **v5.0 (2026-10-25: el nodo pasa a ser índice y criterio común; las iteraciones 2 a 9 se movieron a nodos de dominio, ver §10-17; iteración 10 abre cinco dominios nuevos)**
+> Fecha de elaboración: 2026-07-26 · Última actualización: 2026-12-08 · Versión: **v5.0 (2026-10-25: el nodo pasa a ser índice y criterio común; las iteraciones 2 a 9 se movieron a nodos de dominio, ver §10-17; iteración 10 abre cinco dominios nuevos)**
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio)
 > Pregunta permanente: **¿qué tendencias de diseño y de innovación tienen impacto tangible
 > demostrado y cuáles son propuestas todavía sin respaldo?**
@@ -204,7 +204,7 @@ predice que fallará en aprendibilidad.
   "efecto estética" es en realidad *facilidad de procesamiento*, no belleza. El caso Liquid Glass
   de Apple lo valida en el mundo real (F-272): pérdida de contraste y jerarquía degradada, caída de
   calificaciones de accesibilidad, y corrección posterior por la propia Apple.
-- **Accesibilidad dejó de ser argumento de ROI y pasó a ser obligación con sanción**: el European
+- **Accesibilidad dejó de ser argumento de ROI (F-264) y pasó a ser obligación con sanción**: el European
   Accessibility Act es exigible desde el **28 de junio de 2025**, con primeras demandas en Francia
   en noviembre de 2025 (F-265).
 
@@ -297,7 +297,7 @@ Esto es un hallazgo en sí mismo y debe sobrevivir a todas las iteraciones:
 
 1. **"+32% de crecimiento / +56% de retorno al accionista"** — decenas de altavoces (Fast Company,
    Wallpaper*, AMA, blogs de agencia) → **todos citan McKinsey (2018)**, un único reporte sin
-   significancia estadística publicada, sin referencias y sin análisis de sesgo de muestreo (F-266).
+   significancia estadística publicada, sin referencias y sin análisis de sesgo de muestreo (F-266; crítica metodológica en F-273).
    Es **una** pieza de evidencia con ~30 megáfonos.
 2. **"$1 invertido en UX devuelve $100"** — la cadena termina en un reporte de Forrester (2016)
    **tras un muro de pago de ~US$1.495**, que prácticamente ningún citante ha leído (F-268). Hay
@@ -346,7 +346,7 @@ reportes separados.*
 
 **Interfaces conversacionales y generativas (refuerza C9 y C15, H3, H33)**
 - La GUI clásica superó al chatbot en atractivo y satisfacción; el chatbot solo se prefirió ante cambios de plan (*Chat or Tap?*, F-250, 🟢A): contraevidencia al supuesto de que la interfaz conversacional es intrínsecamente mejor.
-- Un sistema de UI generativa/maleable se evaluó con estudio cualitativo y exactitud técnica (91,5%/96,9%) **sin línea base de desempeño del usuario** (F-248, 🟢A): ejemplo de manual de lo que C15 manda preguntar (¿qué se midió?).
+- Un sistema de UI generativa/maleable se evaluó con estudio cualitativo y exactitud técnica (91,5%/96,9%) **sin línea base de desempeño del usuario** (F-248, 🟢A): ejemplo de manual de lo que C15 manda preguntar (¿qué se midió?). Las interfaces de sistemas de IA generativa muestran además fallas sistemáticas de usabilidad, como débil prevención de errores y falta de atajos (F-255).
 - Las explicaciones de IA aportan una ganancia **pequeña** sobre la sola predicción (meta-análisis de 2026, F-498, 🟢A) y la fricción cognitiva reduce la sobre-confianza más que la XAI convencional, con costo de aceptación (F-502, 🔵B): matiza C8 en ambos sentidos. La adulación de los modelos mejora la calificación del usuario mientras degrada su juicio (F-488, 🔵B, preprint): satisfacción no es calidad. *(Detalle en [[conducta-humano-ia|Conducta humano-IA]].)*
 - Base técnica del fenómeno que el gremio llama *sameness* estética: la homogeneización o *mode collapse* de los modelos (F-285, 🟡C: preprint; rigor corregido 2026-10-04).
 
@@ -468,7 +468,7 @@ amargo: **el rol perdió definición y el mercado de entrada se cerró.**
 ### 3.2 Liquid Glass: el caso más limpio de backlash exitoso
 
 Cadena rastreada: WWDC 2025 → iOS 26 (sept-2025) → burla masiva por legibilidad y contraste, con
-post viral ancla en X (F-289) → Apple introduce control "Tinted" en iOS 26.1 (F-291) → iOS 27
+post viral ancla en X (F-289) → Apple ajusta Liquid Glass e introduce el control "Tinted" en iOS 26.1 (F-290, F-291) → iOS 27
 (jun-2026) suma **slider de transparencia** (F-292).
 
 ⭐ **Hallazgo metodológico que vale para todas las iteraciones: la validación más fuerte de toda
@@ -569,14 +569,14 @@ en uno solo.** Confianza alta en (1) y (2) — filings SEC y transacciones confi
 
 ⚠️ **El desacople es el hallazgo, no el crecimiento.** Figma crece *acelerando* y su acción cotiza
 **bajo el precio de IPO**. Causas concurrentes documentadas: vencimiento del lock-up (27-ene-2026),
-lanzamiento de **Claude Design de Anthropic el 17-abr-2026** con caída inmediata de 6-7,7% (F-318), y
+lanzamiento de **Claude Design de Anthropic el 17-abr-2026** con caída inmediata de 6-7,7% y reencuadre competitivo frente a Adobe, Canva y Figma (F-318, F-319), y
 recortes en cadena de precio objetivo. **El mercado no está descontando desempeño: está descontando
 obsolescencia por IA.** El propio S-1 de Figma declara ese riesgo (F-305).
 
 ⚠️ **Degradación del reporting bajo presión**: Adobe **fusionó Digital Media, Digital Experience y
 Publishing en un solo segmento reportable** desde Q1 FY2026 — la pregunta "cómo va Digital Media" ya
 no es respondible con datos públicos. Webflow **dejó de publicar ARR** (último dato duro: $200M de
-2023) e hizo layoffs en mayo 2026 (F-322).
+2023) e hizo layoffs en mayo 2026 (F-322). Incluso el tamaño agregado del mercado de software creativo muestra ~75% de dispersión entre informes comerciales (~$10,5B a $18,36B en 2026, con metodologías propietarias no auditables — F-315).
 
 ### 4.2 Consultoras de diseño: crisis estructural documentada
 
@@ -652,7 +652,7 @@ Esta tabla es el **entregable operativo** del node. Cada iteración la actualiza
 | **La IA está causando el desempleo de diseñadores** | ⚔️ Atribución declarada ≠ causalidad — ⬆️ *iter. 3: ahora también en español (MercadoLibre niega la atribución)* | F-282 vs. F-283, **F-419** |
 | **Mejora percibida > mejora objetiva al usar IA** | 🟢 Documentado (causal, peer-reviewed) **pero de magnitud modesta** ⬆️ *iter. 3* — la brecha existe (~4 pts de auto-estimación sobre ~3 pts de mejora real) y **no llega a los ≥20 pp** que el node predecía | **F-401**, F-402 |
 | **Rediseño expresivo mejora fluidez Y estética a la vez** | 🟢 Documentado (experimental, CHI 2026) ⬆️ *iter. 3* — complica la dicotomía "claridad *contra* ornamento" | **F-403** |
-| **El corpus hispanohablante de tendencias cita evidencia local** | 🔴 **Refutado** *(iter. 3)* — 13/13 cifras atribuidas son de emisores anglosajones interesados; 15/20 piezas no citan **ninguna** fuente | **F-408 a F-411**, F-418 |
+| **El corpus hispanohablante de tendencias cita evidencia local** | 🔴 **Refutado** *(iter. 3)* — 13/13 cifras atribuidas son de emisores anglosajones interesados; 15/20 piezas no citan **ninguna** fuente | **F-408, F-409, F-410, F-411**, F-418 |
 | **"Gartner dice que el 60% de las tareas de diseño…"** | 🔴 Hype — **autoridad prestada**: no existe reporte de Gartner con esas cifras | **F-408 vs. F-418** |
 
 #### 💡 Dominio de innovación *(abierto en la iteración 4)*
@@ -767,7 +767,7 @@ Estados: `abierta` · `respaldada` · `refutada` · `parcial`.
 | **H29** | **En insurtech el signo no es la pregunta: la condición lo es.** Con la misma clase de evidencia auditada y el mismo modelo declarado, Root es rentable en suscripción en el año (combined ratio neto 98,2% en 2025, con un trimestre por encima de 100%) y Lemonade no (~139%). Predicción: la variable que los separa **no es la tecnología ni la IA**, sino la disciplina de suscripción y la selección de riesgo | ⬆️ `parcial` *(iter. 5b, 2026-10-02)* — **la condición se movió a favor de la tesis y la matiza**: Lemonade pasó a un loss ratio bruto de **60%** (7 pp por desarrollo favorable) con prima en vigor **+32,5%**, pero sigue con **pérdida neta de US$43 M** (F-509), y la acción cayó 24% el día del reporte (F-510); Root, rentable con combined ratio de 92,1% pero con prima −1% (F-481). La disciplina de suscripción mejora la siniestralidad (Lemonade), pero **la rentabilidad total depende además de gastos y de crecer sin quemar caja**: no es una sola variable | Comparar la evolución de loss ratio de ambas controlando por mix de producto y antigüedad de cohorte. Se refuta si la diferencia se explica por la capa tecnológica |
 | **H30** | **Las metas de innovación se anuncian y no se reportan.** Predicción: la mayoría de las metas públicas de innovación (tipo "X% de ingresos de productos nuevos hacia el año N") **no tiene reporte público de cumplimiento**, y cuando lo tiene, no se cumplió | ⬇️ **`refutada`** *(iter. 5i, 2026-10-03)* — se aplicó el criterio de la propia fila a 5 metas públicas de innovación: **las 5 tienen reporte público** y el cumplimiento es mixto. **Credicorp/BCP reporta la cartera de innovación cada trimestre** (8,1% de ingresos ajustados por riesgo en el 4T25, meta 10% hacia 2026; F-529), lo que desmiente el caso testigo de F-460; **DSM fijó 20% y reportó 21%** (F-530, cumplida); **Croda reporta NPP desde hace una década** (35% en 2024, F-531); Henkel reporta su *innovation rate* (F-532, débil); 3M reporta y no cumple (F-454). ⚠️ **Muestra de N=5 no aleatoria**: son empresas que ya se sabía que publican la métrica, lo que sesga a favor del reporte. Una muestra aleatoria podría reabrirla. Lo que queda en pie es el caso 3M: una métrica puede circular mientras su creador la incumple (C17) | Tomar N metas públicas de innovación con fecha ya vencida y buscar su reporte de cumplimiento. Se refuta si la mayoría reporta |
 | **H31** | **En innovación lo importado es el marco, no la cifra.** A diferencia del corpus hispanohablante de diseño (H20: 100% de cifras de emisores anglosajones interesados), en innovación el vocabulario crítico se naturalizó en español hace **seis años** (desde dic-2020) — lo que cambia la pregunta de *"¿citan sin descuento?"* a *"¿generaron estudio propio o solo adoptaron el término?"* | `abierta` — **no auditada por bloqueo**, no por hallazgo: los cuatro intentos de lectura completa en español devolvieron 403 (F-464). ⚠️ **No debe leerse como confirmación ni refutación de H20 en el dominio de innovación** | Auditar N piezas hispanohablantes sobre innovación corporativa y clasificar si citan evidencia con muestra propia local o solo reproducen el marco |
-| **H32** | **La IA no destruye la demanda de las herramientas de diseño: les cobra un impuesto de margen.** El castigo bursátil a Figma refleja el costo de inferencia sobre el margen bruto, no pérdida de ingresos | `abierta` *(iter. 5)* — hija de H13. Ingresos +48% y NDR 136% (F-469) conviven con caída de ~17% por costos de IA (F-470). *(2026-10-03, iter. 5f)*: la guía del Q3 apunta a margen bruto **~86% vs. 90%** por costos de IA (F-526, 🟡C, **guía, no resultado**) — primer indicio contable a favor; **mecanismo declarado pendiente con fecha: se resuelve con el margen bruto reportado del Q3 (≈ nov-2026)**, no antes | Margen bruto GAAP de Figma en Q3 2026 (nov-2026) y trayectoria de los créditos de IA: si el margen se recupera con escala, H32 pierde; si sigue cayendo con ingresos al alza, se refuerza |
+| **H32** | **La IA no destruye la demanda de las herramientas de diseño: les cobra un impuesto de margen.** El castigo bursátil a Figma refleja el costo de inferencia sobre el margen bruto, no pérdida de ingresos | `abierta` *(iter. 5)* — hija de H13. Ingresos +48% y NDR 136% (F-469) conviven con caída de ~17% por costos de IA (F-470). *(2026-10-03, iter. 5f)*: la guía del Q3 apunta a margen bruto **~86% vs. 90%** por costos de IA (F-526, 🟡C, **guía, no resultado**) — primer indicio contable a favor; **mecanismo declarado pendiente con fecha: se resuelve con el margen bruto reportado del Q3 (≈ nov-2026)**, no antes · *(2026-11-30)*: el 8-K del 3T 2026 (F-1111, 🟢A) reportó ingresos **+43% (US$391,4 M)** y NDR **131%**, con caída del margen bruto a **80% GAAP / 82% no-GAAP** mientras sigue la inversión en IA; resta observar la trayectoria de créditos de IA en próximos trimestres | Margen bruto GAAP de Figma en Q3 2026 (nov-2026) y trayectoria de los créditos de IA: si el margen se recupera con escala, H32 pierde; si sigue cayendo con ingresos al alza, se refuerza |
 | **H33** | **Los estudios de generative UI que ganan en usabilidad percibida la miden en sesión única y con una línea base débil; los que miran fidelidad de implementación encuentran brechas grandes** | `abierta` *(iter. 5)* — F-476 (Google; SUS 84 vs. 54, línea base 'Pobre') vs. F-475 (Design Theater: ~25% de justificaciones no implementadas, 34% en lo funcional) | Replicación independiente con ≥5 sesiones, línea base diseñada por humanos y medición de tiempo de tarea (también falsaría H3) |
 | **H34** | **La caída causal de demanda por IA se concentra en tareas de producción de imagen en plataformas freelance, no en el empleo de diseñadores en general** | `abierta` *(nueva, iter. 5e)* — F-521 (DiD, −17% en publicaciones de creación de imágenes) vs. F-308 (BLS: +2% en diseñadores gráficos 2024-2034) | Estudio con datos de empleo asalariado (no solo plataformas) y por seniority; o proyecciones del BLS 2025-2035 que revisen el signo |
 | **H35** | **El campo no corrige: acumula** *(reformulación de H22, abierta en la iter. 5i)*. Una cifra de ROI de diseño desmontada públicamente **no pierde circulación medible** de un semestre al siguiente: sigue apareciendo en piezas nuevas con la misma atribución | `abierta` *(iter. 5i)* — respaldo de origen en la iter. 3 (las cinco cifras desmontadas siguen vivas, F-423, F-425); C17 ya la usa como regla. Falta la medición semestral que la vuelva falsable | Contar apariciones nuevas de "$1→$100", "DVI 211%/228%" y "135%" en piezas publicadas en 2026-S1 vs. 2026-S2 con la misma consulta. **Se refuta si alguna cifra desmontada cae >50% en circulación** |
@@ -1121,3 +1121,4 @@ Cuando una hipótesis o regla de este nodo cite "§11.3" u otra sección movida,
 - [[modelo-salud-ia-farmacias-peru|Modelo de cobertura de salud: triage con IA + farmacias + atención humana (Perú)]] — comparten la evidencia sobre el sesgo de automatización (F-60, F-61); ese nodo la aplica al triage con IA en farmacias, donde un error del sistema aceptado sin revisar tiene costo clínico.
 - [[venta-vida-digital-hibrida-latam|Venta de seguros de vida en LATAM: modelo digital vs. híbrido vs. tradicional, y cómo performa cada uno]] — ese nodo mide cómo va la venta de seguros de vida digital e híbrida en América Latina; comparten la evidencia sobre insurtech de la región e incentivos de salud.
 - [[futuro-asesores-seguros-venta-digital|¿Desaparecerán los asesores de seguros? Automatización, venta 100% digital y el rol del intermediario]] — ese nodo discute el futuro del asesor de seguros frente a la venta digital, con la misma evidencia sobre confianza en la IA y el caso Lemonade.
+- [[lealtad-gamificacion-recompensas-retail|Gamificación, recompensas y lealtad en retail]] — caso de impacto declarado vs. demostrado: las cifras de empresas (Starbucks, Prime) son correlación; la evidencia independiente es modesta.

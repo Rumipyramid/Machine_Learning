@@ -1,0 +1,76 @@
+{
+ "fecha": "2026-11-30",
+ "f_ids": [
+  "F-1111",
+  "F-1112",
+  "F-1113",
+  "F-1114",
+  "F-1115"
+ ],
+ "entidades": [
+  {
+   "id": "margen_bruto_figma_q3_2026",
+   "nombre": "Margen bruto de Figma en 3T 2026 (80% GAAP / 82% no-GAAP)",
+   "tipo": "resultado"
+  },
+  {
+   "id": "ingresos_nvidia_2026",
+   "nombre": "Ingresos auditados de NVIDIA (US$215,9B en FY2026, +65%; US$115,8B en 3T FY2027, +103,2%)",
+   "tipo": "resultado"
+  },
+  {
+   "id": "preferencia_hibrida_seguros_peru",
+   "nombre": "Preferencia híbrida en seguros en Perú (76% cotiza digital, ~20% contrata digital)",
+   "tipo": "resultado"
+  }
+ ],
+ "triples": [
+  {
+   "s": "margen_bruto_figma_q3_2026",
+   "p": "respalda",
+   "o": "c_impuesto_margen_ia",
+   "f": "F-1111",
+   "apoyo": "Figma 8-K 3T 2026: ingresos subieron +43% (US$391,4 M) y retención neta siguió en 131%, mientras el margen bruto bajó a 80% GAAP / 82% no-GAAP por inversión en IA.",
+   "lectura": "abstract",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "procesos_no_humanos_centaur",
+   "p": "tiene_limite",
+   "o": "sobreajuste_memorizacion",
+   "f": "F-1112",
+   "apoyo": "Bowers et al. (PNAS 2026): ajustar varianza correlacional no prueba alineamiento causal; Centaur repite 256 dígitos en memoria serial, violando límites humanos.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "c_centaur_generaliza",
+   "p": "respalda",
+   "o": "procesos_no_humanos_centaur",
+   "f": "F-1113",
+   "apoyo": "Bowers et al. (PsyArXiv 2025): simulaciones completas muestran que Centaur opera como juego de rol estadístico sobre plantillas de Psych-101, sin explicar mecanismos.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "ingresos_nvidia_2026",
+   "p": "respalda",
+   "o": "c_valoracion_ia_justificada",
+   "f": "F-1114",
+   "apoyo": "NVIDIA FY2026 y 3T FY2027 (nov-2026): ingresos crecieron +65% (US$215,9B) y +103,2% (US$115,8B) con margen bruto ~74%, confirmando flujos reales en 2026.",
+   "lectura": "abstract",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "confianza_aseguradoras_peru",
+   "p": "asocia_con",
+   "o": "preferencia_hibrida_seguros_peru",
+   "f": "F-1115",
+   "apoyo": "APESEG (2022-2023): 43% prioriza confianza en la aseguradora al elegir, y aunque 76% cotiza online solo ~20% contrata por vía digital.",
+   "lectura": "abstract",
+   "fuerza": "descriptiva"
+  }
+ ],
+ "discrepancias": [],
+ "notas": "Resolución de contradicciones abiertas del grafo (2026-11-30): F-1111 a F-1115."
+}

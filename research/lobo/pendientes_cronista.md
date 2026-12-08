@@ -1,0 +1,105 @@
+# 📮 Pendientes de El Lobo para `cronista`
+
+> Lo que El Lobo nota al leer una fuente y que la ficha del ledger no recoge: un DOI, un autor, una réplica, una
+> cifra. Antes vivía enterrado en la Bitácora; desde el 2026-12-05 va aquí, una fila por aviso. Lo consume la
+> revisión profunda de `cronista` (`research/fuentes/revision_profunda.md`): verifica cada fila contra la fuente y
+> la cierra como `aplicado` (corregido en el ledger), `descartado` (no se confirmó) o `requiere autorización`
+> (cifras, hallazgos, rigor o URL: solo con permiso del usuario; autor, año, revista, volumen y DOI se corrigen
+> sin preguntar si se verificaron contra el resumen oficial). El Lobo agrega filas nuevas al final con estado
+> `abierto`; nunca corrige el ledger por su cuenta. Filas 1 a 80 migradas de la Bitácora (fechas del 2026-10-05 al
+> 2026-10-15 aproximadas: venían de un bloque resumido).
+
+| Fecha | Fuente | Qué revisar | Estado | Nota de cierre |
+|---|---|---|---|---|
+| 2026-10-05 | F-490 | autoría de F-490 (el artículo es de Bai y otros), revista de F-519 (*Journal of Advertising Research*), autores de F-514, F-524 y F-525, autoría sin confirmar de F-738, y F-707 sin las réplicas de 2016 | abierto |  |
+| 2026-10-16 | F-1075 | título y revista de F-1075 | abierto |  |
+| 2026-10-18 | F-1073 | título y DOI de F-1073 | abierto |  |
+| 2026-10-19 | F-679 | F-679 sin el meta-análisis de Gnambs (2020) | abierto |  |
+| 2026-10-21 | F-713 | confirmar el resultado del anclaje de F-713 | abierto |  |
+| 2026-10-22 | F-732 | F-732 sin la réplica conceptual fallida de 2017, F-568 sin cifras verificadas | abierto |  |
+| 2026-10-23 | F-746 | año de F-746 | abierto |  |
+| 2026-10-24 | F-659 | F-659 sin el subgrupo de emergencias peligrosas, F-586 sin cómo se verificó la exactitud de la IA | abierto |  |
+| 2026-10-25 | F-687 | conteo de hallazgos de F-687 y cifras de F-758 | abierto |  |
+| 2026-10-26 | F-1066 | cifras y volumen de F-1066 | abierto |  |
+| 2026-10-27 | F-1079 | autores, año y DOI de F-1079 y el número de agentes de F-580 | abierto |  |
+| 2026-10-29 | F-698 | réplicas de F-698 y tope de 150 V en F-652 | abierto |  |
+| 2026-10-30 | F-729 | respuesta de Huber, Payne y Puto (2014) en F-729 y réplica de 2020 en F-658 | abierto |  |
+| 2026-10-31 | F-1076 | autores de F-1076 (Meyer-Waarden y Benavent) y la crítica de Arstila (2012) en F-670 | abierto |  |
+| 2026-11-01 | F-560 | número de modelos de F-560 y réplicas de F-695 | abierto |  |
+| 2026-11-02 | F-741 | número de participantes de F-741 y control de memorización de F-545 | abierto |  |
+| 2026-11-03 | F-579 | cita completa de F-579 y primer autor de F-567 | abierto |  |
+| 2026-11-04 | F-701 | d = 0,20 en F-701 y título exacto de F-1080 | abierto |  |
+| 2026-11-06 | F-669 | F-669, confirmar el DOI en el artículo | abierto |  |
+| 2026-11-06 | F-1070 | F-1070, el dato de «tres meses» viene del blog de la autora, no del artículo | abierto |  |
+| 2026-11-07 | F-739 | F-739 no recoge la réplica de Watts, Duncan y Quan (2018, *Psychological Science*) | abierto |  |
+| 2026-11-07 | F-723 | F-723, confirmar en el artículo las réplicas de Simonson-Kivetz y Higgins-Liberman | abierto |  |
+| 2026-11-08 | F-714 | F-714, la ficha no recoge el 32% de réplicas en dirección contraria ni la caída de d = 0,60 a 0,15 | abierto |  |
+| 2026-11-08 | F-686 | F-686, confirmar en el artículo el rango de estímulos (hasta 14) | abierto |  |
+| 2026-11-09 | F-660 | F-660, la ficha no recoge el límite de muestra (solo centros urbanos) | abierto |  |
+| 2026-11-09 | F-800 | F-800, confirmar el DOI 10.1146/annurev-resource-100516-053352 | abierto |  |
+| 2026-11-11 | F-737 | F-737 no recoge la refutación de Klusowski, Small y Simmons (2021) ni el volumen y páginas (32(2), 311-328, sin confirmar en fuente oficial) | abierto |  |
+| 2026-11-11 | F-702 | F-702, las fichas discrepan en el número de la revista (6(12), pp. 1731-1742, es la más repetida) | abierto |  |
+| 2026-11-12 | F-674 | el DOI de F-674 aparece en una búsqueda como 10.1145/1753326.1753552 y la ficha dice …1753556 | abierto |  |
+| 2026-11-13 | F-591 | F-591, el autor publicó actualizaciones en 2024 y 2025 que la ficha no recoge | abierto |  |
+| 2026-11-13 | F-685 | F-685, la ficha no menciona el segundo experimento (ocho estímulos nuevos, +18 puntos con opciones cerradas) | abierto |  |
+| 2026-11-14 | F-564 | F-564 tiene autores y título incompletos | abierto |  |
+| 2026-11-15 | F-699 | F-699 no recoge la réplica de 17 laboratorios (Wagenmakers y otros, 2016) ni el estudio de la cámara (Noah, Schul y Mayo, 2018) | abierto |  |
+| 2026-11-15 | F-573 | F-573, confirmar en el artículo publicado el estudio de anclaje | abierto |  |
+| 2026-11-16 | F-718 | F-718 sin DOI en la ficha (10.1016/j.obhdp.2022.104149, visto en fichas bibliográficas | abierto |  |
+| 2026-11-16 | F-718 | F-718 no recoge que el promedio predice igual que el pico y el final | abierto |  |
+| 2026-11-17 | F-683 | F-683 no registra el tamaño de muestra (chico, según reseñas) ni la segunda condición con trabajadores de construcción | abierto |  |
+| 2026-11-18 | F-1068 | F-1068 no registra los coautores (vi a O'Rourke en las fichas | abierto |  |
+| 2026-11-18 | F-671 | F-671 no recoge la explicación rival de la contracción de lo repetido (Pariyadath y Eagleman) | abierto |  |
+| 2026-11-19 | F-574 | F-574 no registra las tasas de acierto por modelo (GPT-4 ~69%, Claude 2 55%) ni que la mayoría de errores no fueron sesgos humanos | abierto |  |
+| 2026-11-19 | F-704 | F-704 no registra cuántos de los diez efectos se replicaron (verificar en el texto completo) | abierto |  |
+| 2026-11-20 | F-719 | F-719 no registra el meta-análisis de Bornstein (1989, r ≈ 0,26) | abierto |  |
+| 2026-11-20 | F-656 | F-656 no registra la réplica crítica «True believers?» | abierto |  |
+| 2026-11-21 | F-1072 | el resumen de F-1072 dice que «los mensajes repetidos pierden efecto o dañan» | abierto |  |
+| 2026-11-22 | F-571 | F-571 no dice que el modelo probado fue GPT-3.5 Turbo (los resultados caducan con la versión) | abierto |  |
+| 2026-11-22 | F-792 | F-792 dice «sin magnitudes» | abierto |  |
+| 2026-11-23 | F-598 | F-598 no recoge las críticas que dicen que el estudio prueba factibilidad y no escala (Research Live | abierto |  |
+| 2026-11-23 | F-575 | F-575 no registra la crítica de Ullman (2023) aunque el hallazgo la menciona, ni que el 75% está confirmado solo en el preprint | abierto |  |
+| 2026-11-23 | F-653 | F-653 aclara que el 43,6% es de 21 de las 23 condiciones | abierto |  |
+| 2026-11-24 | F-694 | F-694 no recoge la respuesta de Williams ni la réplica bayesiana posterior (Chabris y otros, 2019, DOI 10.1027/1864-9335/a000361), que no está en el ledger | abierto |  |
+| 2026-11-24 | F-724 | F-724 podría anotar que la muestra de autos es de 360 compradores y que el efecto del conocimiento es por atributo | abierto |  |
+| 2026-11-25 | F-662 | F-662 debería anotar las exclusiones posteriores al tratamiento y la cifra del grupo de US$20, que difiere entre fuentes secundarias (−0,05 frente a −0,50) | abierto |  |
+| 2026-11-25 | F-581 | F-581 no registra que 68% de los tratados entregó el texto sin editar, el límite de tareas sin contexto ni el seguimiento de adopción (33% frente a 18%) | abierto |  |
+| 2026-11-26 | F-725 | F-725 debería anotar la crítica de André y de Langhe (2021), la respuesta de los autores y la réplica que no logró la inversión | abierto |  |
+| 2026-11-26 | F-712 | F-712 podría anotar que la cognitiva replicó cerca del doble que la social y que la fuerza de la evidencia original fue el mejor predictor | abierto |  |
+| 2026-11-27 | F-1074 | F-1074 ya tiene título verificado («The Effect of Loyalty Program Expiration Policy on Consumer Behavior», pp. 537-550) | abierto |  |
+| 2026-11-27 | F-743 | F-743 puede anotar volumen 106 y pp. 37-54 | abierto |  |
+| 2026-11-27 | F-715 | F-715 debería decir que el «cerca de 70%» viene de reseñas, no del texto original | abierto |  |
+| 2026-11-28 | F-1078 | F-1078 ya tiene autor completo (Woojung Chang), título («The Detrimental Effect of Customer Demotion on Customer Profitability in Hierarchical Loyalty Programs»), pp. 1-26 y DOI 10.15830/amj.2020.22.1.1 | abierto |  |
+| 2026-11-28 | F-726 | F-726 puede anotar que los autores originales aceptaron la crítica de medición en su respuesta | abierto |  |
+| 2026-11-29 | F-708 | F-708 puede anotar la crítica de Baumeister y Vohs y el reanálisis de Sripada y otros (2016), cuyas cifras por subgrupo difieren entre secundarias | abierto |  |
+| 2026-11-29 | F-736 | F-736 puede anotar el número 636 y el DOI 10.1093/ej/ueaa115 (verificados en RePEc), que hoy figuran como «fascículo no visto» | abierto |  |
+| 2026-11-30 | F-742 | F-742 puede anotar el DOI 10.1126/science.adf2983 y el dato de Perú (>10% menos PBI hacia 2003) | abierto |  |
+| 2026-11-30 | F-517 | F-517 debería aclarar si la ficha corresponde a la ponencia ECCE o al artículo de 2026 en *Behaviour & Information Technology* con el mismo metaanálisis (el repositorio de Tilburg lista ambos) | abierto |  |
+| 2026-11-30 | F-684 | F-684 puede anotar que el estudio comentado es Nieder y Miller (2003 | abierto |  |
+| 2026-12-01 | F-441 | F-441, verificar si la revisión dice o no «hasta 90% de los proyectos fracasan», que una cita secundaria le atribuye | abierto |  |
+| 2026-12-01 | F-784 | F-784, la ficha dice que no menciona personas, pero el plan tiene un componente comunitario (7 colegios, más de 7.500 estudiantes) | abierto |  |
+| 2026-12-01 | F-138 | F-138, distinguirla de la multa de 279,5 UIT a BBVA en primera instancia | abierto |  |
+| 2026-12-02 | F-938 | F-938, la autoría difiere entre RePEc (Chaar, Filippucci, Jona-Lasinio | abierto |  |
+| 2026-12-02 | F-452 | F-452 puede anotar las fechas de firma (20-03-2025) y cierre (01-07-2025), el 29% previo de ERGO y la valuación de US$4.000 millones de 2021 | abierto |  |
+| 2026-12-02 | F-217 | F-217 puede anotar la proyección de inflación de 3,8% del mismo reporte | abierto |  |
+| 2026-12-03 | F-480 | F-480 puede anotar la base comparable (US$10.061 millones en el primer trimestre de 2025) y que el semestre dio +127,6% de utilidad neta | abierto |  |
+| 2026-12-03 | F-1032 | F-1032 puede anotar que la Comisión dio luego 7% para 2020 y más de €120.000 millones de ahorro para 2021, y que BEUC actualizó el cálculo en 2023 | abierto |  |
+| 2026-12-03 | F-996 | F-996 tiene autora completa (Martha Fernanda Pérez Quintana), año de defensa 2023 y publicación en Cuadernos del CEDC n.º 245, corrección permitida por la excepción de autoría pero no aplicada: no la verifiqué contra el resumen oficial | abierto |  |
+| 2026-12-04 | F-265 | F-265 dice «primeras demandas en Francia en noviembre de 2025»: puede precisar que fueron medidas urgentes pedidas por asociaciones contra cuatro supermercados el 12-11-2025 y que no hay multas confirmadas a mediados de 2026 | abierto |  |
+| 2026-12-04 | F-763 | F-763 puede anotar el rango de pérdidas (US$3.124 a 4.000 millones según Macroconsult | abierto |  |
+| 2026-12-04 | F-374 | F-374 puede anotar la base de 2024 (US$92 millones), el 51% de habilitadoras y las 576 empresas de mediados de 2026 | abierto |  |
+| 2026-12-05 | F-48 | F-48 puede anotar que el comunicado de febrero de 2026 da más de 9 millones de atenciones y 3.072 establecimientos, que la fecha de la resolución es 27 o 30 de marzo según la página y que el «7 de cada 10» no tiene fuente localizada | abierto |  |
+| 2026-12-05 | F-482 | F-482 puede anotar el +8,8% anualizado a marzo de 2026 (APESEG, vía prensa) frente al +1,1% del 1S de F-506 | abierto |  |
+| 2026-12-05 | F-1011 | F-1011 puede anotar que el seguimiento de 1993 (160 pacientes, al azar) usó fotos, no ventanas, y que no hay réplica directa | abierto |  |
+| 2026-12-06 | F-988 | F-988 puede anotar la réplica verificada: Camuffo, Gambardella, Messinese, Novelli, Paolucci y Spina (2024), *Strategic Management Journal* 45(6):1209-1237, DOI 10.1002/smj.3580, 759 empresas en 4 ensayos | abierto |  |
+| 2026-12-06 | F-1114 | F-1114 puede anotar el cierre del trimestre (25-oct-2026), centros de datos US$107.600 M (~93%), margen GAAP 74,8% y guía de US$130.000 M para el 4T | abierto |  |
+| 2026-12-06 | F-4 | F-4 puede anotar que el informe no da disposición a pagar por ESG; la cifra más cercana es >40% de millennials que pagaría por vida con prevención | abierto |  |
+| 2026-12-06 | F-1120 | F-1120 debe verificar autores, volumen y páginas contra el artículo de *Health Affairs* (las cifras vienen de resúmenes) | abierto |  |
+| 2026-12-07 | F-33 | F-33 puede anotar que la meta 2026 subió a €6.600 M el 23-oct-2026 (9 meses: €5.667 M; 3T: €1.742 M) | abierto |  |
+| 2026-12-07 | F-987 | F-987 puede completar el título («Design centrality, design investments and innovation performance: an empirical analysis of European firms») y el DOI 10.1093/icc/dtz046 | abierto |  |
+| 2026-12-07 | F-916 | F-916 debe verificar g=0,25 en conducta contra el texto completo (la búsqueda solo confirmó cognitivo 0,49 y motivacional 0,36) | abierto |  |
+| 2026-12-07 | F-1122, F-1123, F-1124 | Verificar volumen y páginas (anotados de memoria del registro bibliográfico) y la cifra r≈−0,13 de F-1122 en el artículo | abierto |  |
+| 2026-12-08 | F-163 | Verificar la cifra US$21.000 a 39.000 millones contra el texto del artículo (no se halló en línea) y anotar que proviene de una firma de estudios de mercado, no de la SOA | abierto |  |
+| 2026-12-08 | F-990 | Agregar el DOI 10.1111/caim.12153 | abierto |  |
+| 2026-12-08 | F-1125, F-1126 | Verificar autores completos y páginas contra la versión publicada (F-1125 leído por el documento de trabajo del NBER; F-1126 por el resumen de J-PAL) | abierto |  |
+

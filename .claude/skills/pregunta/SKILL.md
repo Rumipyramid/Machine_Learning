@@ -59,3 +59,6 @@ Muestra al usuario solo la respuesta y el Criterio, no el plan ni los prompts.
 - La sesión no es el mismo modelo ni tiene la misma configuración que la página: la búsqueda es idéntica, la redacción
   puede variar.
 - Las mentes (Mago, Papisa) siguen siendo opcionales y posteriores: no se ofrecen aquí.
+- `/razonar-mu` es el método de razonamiento (solo evidencia guardada, citar, marcar disputas). `/pregunta` lo aplica
+  con la búsqueda real de la página y además registra la consulta; si la página no corre, el camino de respaldo
+  equivale a `/razonar-mu`.

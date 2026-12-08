@@ -24,7 +24,7 @@ Bóveda persistente que Claude Code carga al iniciar cualquier sesión sobre
 | `research/_nodes/rentabilidad-modelos-seguros.md` · `recomendaciones-acciones-2026.md` | Nodos **rescatados del registro de fuentes** (2026-10-25): investigaciones /trinidad de julio que nunca se guardaron como nodo | Escritos solo con las fichas; el de acciones es una foto fechada, no asesoría |
 | `research/grafo/examen/` | **Examen fijo de calidad de Mu** (2026-10-25): `preguntas.json` (20 preguntas con nodo esperado, fuentes clave, ideas obligatorias y prohibidas; las respuestas de referencia esperan revisión del usuario), `examen.py recuperar` (corre la página real sin conexión con `recuperar.cjs`) y `examen.py calificar --respuestas` | Correrlo antes y después de cada cambio a la búsqueda o al prompt de Mu; resultados en `RESULTADOS.md` e `historial.jsonl`. Agregar preguntas en vez de editarlas |
 | `research/fuentes/lectura_pendiente.md` · `research/fuentes/textos/` | Lista priorizada de fuentes para leer en texto completo (`python research/grafo/lectura_pendiente.py`) y carpeta para subir sus PDF | El entorno en la nube no abre páginas ni PDFs; el README dice qué dominios habilitar en la red |
-| `research/grafo/preguntar/build_bolsillo.py` → `mu-bolsillo.html` | **Mu de bolsillo** (2026-11-08): la misma página de "Pregúntale a Mu" en un solo archivo HTML con el cerebro adentro. Sin internet, muestra la evidencia ordenada (fragmentos por nodo, fuentes por solidez, disputas, ideas en prueba, lecciones). Con internet y una clave de la API de Anthropic (guardada solo en el navegador, panel MODELO), redacta en dos pasos con Claude Opus 5.5 o Sonnet 5.5 | `python research/grafo/preguntar/build_corpus.py && python research/grafo/preguntar/build_bolsillo.py`; el HTML no se versiona (pesa como el corpus): regenerarlo y enviarlo al usuario cuando cambie el cerebro |
+| `research/grafo/preguntar/build_bolsillo.py` → `mu-bolsillo.html` | **Mu de bolsillo** (2026-11-08): la misma página de "Pregúntale a Mu" en un solo archivo HTML con el cerebro adentro. Sin internet, muestra la evidencia ordenada (fragmentos por nodo, fuentes por solidez, disputas, ideas en prueba, lecciones). Con internet se conecta solo al mejor modelo disponible con `motor.js` (2026-11-30): sesión de claude.ai → clave guardada con escalera de modelos (Gemini 4 Carbon → Neon → Hydrogen → 3.8 Flash; Claude Opus 5.5 → Sonnet 5.5) → Puter sin clave (Claude Opus 5.5 → Gemini 4 Carbon → GPT-6.2 Sol, un clic para iniciar sesión gratis) → respaldo gratuito ligero (Pollinations, 15.000 caracteres). Pide clave solo si todo eso falla, y repite la pregunta sola. Prueba: `node research/grafo/preguntar/prueba_motor.cjs research/grafo/preguntar/motor.js` | `python research/grafo/preguntar/build_corpus.py && python research/grafo/preguntar/build_bolsillo.py`; el HTML no se versiona (pesa como el corpus): regenerarlo y enviarlo al usuario cuando cambie el cerebro |
 | `mu-pi/` | **Mu en un Raspberry Pi** (2026-11-08): `servidor.py` (solo stdlib) sirve "Pregúntale a Mu" en la red de la casa y elige solo: con internet y clave redacta Claude (la clave vive en `/etc/mu-pi.env`, nunca en el navegador); sin internet, un modelo local de Ollama opcional; sin ninguno, la evidencia ordenada. Búsqueda, Criterio por reglas, registro de temas y "¿Te sirvió?" funcionan siempre y se guardan en el Pi con el formato que lee `impacto.py --db` | `sudo bash mu-pi/instalar.sh [--modelo-local]`; cron nocturno `actualizar.sh`; guía en `mu-pi/README.md`. Probado con servidores simulados, no en un Pi real |
 | `.claude/skills/pregunta/` · `research/grafo/preguntar/pregunta.py` | Skill `/pregunta` (2026-12-08): **Pregúntale a Mu desde Claude Code**. Corre la página real sin conexión para una pregunta (`pregunta.py recuperar`), la sesión planifica y redacta con los mismos prompts (`pregunta.py armar`), cierra con el Criterio y registra la consulta en el backlog | Respaldo sin Playwright: búsqueda manual en los nodos. Viaja con el marketplace de skills |
 | Revisión del examen (artefacto privado https://claude.ai/artifact/SGfvTrKx4bZWc4TZ6Xtby3) | Página para que el usuario marque 5 respuestas de referencia del examen (Q04, Q05, Q07, Q11, Q23) como correcta, le falta o está mal | Las marcas quedan en la colección `revision` del artefacto; se leen con `ArtifactData list` y pasan a `preguntas.json` (`revisada: true` o referencia corregida) |
@@ -34,6 +34,7 @@ Bóveda persistente que Claude Code carga al iniciar cualquier sesión sobre
 | `research/_nodes/fenomenos-psicologicos.md` | **Capa transversal** de fenómenos psicológicos clásicos (44) con su estado de replicación: influencia social (Asch, Milgram, Stanford, espectador, disonancia), percepción (tiempo, forma, color, Gestalt, cegueras de atención), cognición encarnada y priming, juicio y memoria | v1.0 (2026-10-04); fuentes F-647 a F-741 (sin F-734, duplicado retirado); estados 🟢/🔵/🟡/🟠/🔴; reglas RF1-RF6 y preguntas PF1-PF6. **Antes de apoyar una decisión en un efecto psicológico, consultar su estado aquí** |
 | `research/_nodes/fenomeno-el-nino-impacto-personas.md` | Impacto del Fenómeno El Niño en la vida de las personas (cuanti + cualitativo; empírica, social y negocio) | `/trinidad` 2026-10-07, v1.1; incluye coyuntura del Niño Costero extraordinario 2026-27 (ENFEN/NOAA/BCRP) y §8 oportunidades para RIMAC (output: `research/_outputs/informe-el-nino-oportunidades-rimac-2026-10-07.md`); fuentes F-742 a F-801 (renumeradas desde F-529 a F-588 al integrar la rama de N6) |
 | `research/_nodes/conciencia-cuantica.md` | **Node** de conciencia cuántica (`/trinidad`): Orch-OR y su crítica, evidencia experimental 2020-2025, *quantum cognition* (otra cosa), circulación mediática, misticismo cuántico, financiamiento y sanciones | v1.0 (2026-10-10); fuentes F-802 a F-875 (empírica F-802 a F-837 · social F-838 a F-857 · negocio F-858 a F-875); escala de evidencia §6, preguntas CQ1-CQ5 |
+| `research/_nodes/lealtad-gamificacion-recompensas-retail.md` | Gamificación, recompensas y programas de lealtad en retail: catálogo de intervenciones y efecto demostrado | `/trinidad` 2026-10-15, v1.0; fuentes F-1066 a F-1110; solo un experimento fuerte de gamificación (F-1071); sin evidencia causal en LatAm; decisión que alimenta sin definir |
 | `research/_nodes/modelo-personas-sinteticas.md` | Historia conceptual del modelo `lapuerta` (excepción de alcance de `alma.md`: no cubre `research/personas/`, pero este node sí existe) | No mueve el código/schema — solo los cita |
 | `research/personas/generador/` | Fuente de verdad del modelo de personas sintéticas | generador + esquema + matriz + tooling de calibración |
 | `research/personas/generador/synthetic_user_schema.json` | Esquema machine-readable (v1.3, 20 variables: 14 de base y 6 derivadas) | Lo consume el generador |
@@ -50,8 +51,9 @@ Bóveda persistente que Claude Code carga al iniciar cualquier sesión sobre
 | `research/fuentes/codice.md` | Ledger de evidencia: resumen, rigurosidad, autor y año | Lo mantiene el skill `cronista`; se consulta con `/codice` |
 | `research/grafo/` | **Grafologización** del segundo cerebro: `build_grafo.py` → `ESTADO.md` (estado, evolución, enriquecimiento, auditoría), `grafo.json`, `grafo.html` (visor), `historial.jsonl` | Determinista, solo stdlib; `python research/grafo/build_grafo.py`; definiciones en `METRICAS.md`; skill `/grafo`. Nunca edita nodes/ledger. **Grafo semántico** incremental en `research/grafo/relaciones/` (lotes de 5 fuentes → `RELACIONES.md`, `relaciones.html`) |
 | `research/yopersona/perfil.md` | Nodo de conocimiento: perfil profesional del usuario (CV) | Fuente de verdad para cartas de presentación, CVs adaptados y asesoría de carrera |
-| `research/lobo/opinion_experto.md` | Opinión de negocio acumulada de "El Lobo" | Tesis + 🧠 Intuición acumulada (heurísticas de decisión) + Bitácora; refinada diariamente contra `cronista` — ver regla de lectura profunda diaria más abajo |
+| `research/lobo/opinion_experto.md` | Opinión de negocio acumulada de "El Lobo" | Tesis (con retos) + Oportunidades + Riesgos + 🧠 24 heurísticas madre (generadas por `lobo.py madres`) + Bitácora corta; ver el proceso diario más abajo |
 | `research/lobo/fuentes_leidas_lobo.md` | Registro de qué fuentes ya leyó a fondo El Lobo para intuición | Evita repetir lectura; independiente del `revision_profunda.md` de `cronista` (ver sección abajo) |
+| `research/lobo/lobo.py` · `retos.md` · `predicciones.md` · `intuiciones_casos.md` · `madres.json` · `pendientes_cronista.md` · `PROMPT_RUTINA.md` | Mecanismo de corrección de El Lobo (2026-12-05) | `lobo.py estado/reto/sorteo/madres/cerrar`; retos diarios a sus tesis, predicciones con vencimiento y calibración, 360 casos de lectura agrupados en 24 heurísticas madre, cola de avisos para `cronista`, prompt de la rutina |
 | `.claude/skills/lapuerta/` | Skill `/lapuerta`: generar + simular usuarios sintéticos | Autocontenido (incluye generador, ipf, validate, simulate_rules) |
 | `.claude/skills/cerrajero/` | Skill `/cerrajero`: barrido incremental (grupos de 5) de literatura 🟢A del códice para el modelo `lapuerta` | Nunca aplica solo — memoria en `research/updates/cerrajero_barrido_estado.json`, siempre pregunta antes de tocar el modelo |
 | `.claude/skills/edipo2/` | Skill `/edipo2`: oráculo personal (I Ching + astros sobre Lima + tarot de Marsella en clave junguiana) cruzado con lo que se sabe del usuario | Autocontenido (solo stdlib); efemérides calculadas en local; no persiste lecturas salvo pedido explícito |
@@ -59,6 +61,8 @@ Bóveda persistente que Claude Code carga al iniciar cualquier sesión sobre
 | `.claude/skills/mu/` · `research/grafo/mu.py` → `mu.html` | Skill `/mu`: panel **brutalista** (HTML autocontenido, SVG sin JS) con indicadores y gráficos de salud, madurez, riqueza, evolución y peso por node | `python research/grafo/mu.py`; titulares = cifras crudas de `METRICAS.md`; no edita nodes/ledger. 🎨 **Identidad de marca de Mu** (2026-10-03): `.claude/skills/mu/IDENTIDAD.md` + `mu-base.css` — **toda pieza que se pida de Mu usa ese estilo** (blanco/negro + naranja de alerta, Impact + mono, esquinas rectas, reglas de 8px). Guía de uso: `research/grafo/mu_guia.html`. 💬 **Pregúntale a Mu** (artefacto privado https://claude.ai/artifact/3564MJATLFeuP7soFwpPSm): `research/grafo/preguntar/index.html` + `build_corpus.py` (regenerar `mu-corpus.json` y republicar cuando cambien nodes o ledger). El corpus lleva también las relaciones del grafo semántico; la búsqueda (2026-10-12) elige primero los nodos que tratan la pregunta, descarta lo que queda lejos del mejor fragmento, resta peso a palabras genéricas ("relevante", "mejor") y omite secciones de índice (Conexiones, Bitácora). El Criterio y las mentes ya no escriben un borrador oculto. **Pensar en dos pasos (2026-10-25):** cada respuesta primero pide un plan en JSON en el nivel de más razonamiento (`PLANIFICAR`: tipo de pregunta, criterio, afirmaciones con fuente y alcance, choques, hilo, descartes, conclusión, implicación) que no se muestra; `planTexto()` lo valida (descarta códigos F-n inexistentes) y la segunda llamada lo redacta (regla 11). Si el plan falla, responde en un paso como antes. El examen lo prueba con `examen.py armar --planes`. **Juicio acumulado (2026-10-27):** en preguntas de prioridad, decisión o comparación (`EVALUATIVA`), la búsqueda agrega siempre hasta 2 secciones de síntesis, escala de madurez o criterio y hasta 3 lecciones del equipo (El Lobo), que el plan usa para fijar el criterio. Capacidades `sample`, `db`, `user`: lleva el **backlog de temas**, el protocolo de temas sin cobertura y el **instrumento de impacto** "¿Te sirvió?" (ver secciones abajo) |
 | `.claude/skills/criterio/` · `.claude/agents/criterio.md` · `research/grafo/criterio.py` | Skill `/criterio`: el **Criterio de Mu** — razona la pregunta contra fuentes y conocimiento, contrasta la primera respuesta y **agrega al final 1-2 párrafos con la respuesta más directa que se sostiene** (y el camino para saber lo que falta). Una balanza con reglas fijas (`criterio.py`) da el nivel de respaldo (🟢 firme · 🟡 parcial · 🟠 solo heurística · 🔴 sin base) y la **relevancia** de cada fuente para la pregunta (directa · cercana · lejana), y detecta códigos F-n inventados y afirmaciones sin fuente; el análisis es interno y no se muestra | **Siempre**, después de cada respuesta de Mu (a diferencia de las mentes). El nivel es un **techo**: el texto puede bajarlo, nunca subirlo. Sin base → "Mu no tiene una respuesta para esto todavía". En "Pregúntale a Mu" corre solo (bloque ⚖️ CRITERIO) y guarda `criterio` en la consulta |
 | `.claude/skills/mentes/` · `.claude/agents/{mago,papisa}.md` · `research/grafo/{mago,papisa}.py` | Skill `/mentes`: **mentes arquetípicas** (subagentes con el estilo de un arcano mayor del tarot) que releen una respuesta ya dada. Activas: **El Mago** (conexiones ocultas → hecho del ledger o intuición declarada; caza el truco; cierra con un primer gesto) y **La Papisa** (lo que la respuesta calló: sabido y no dicho, sabido a medias, no sabido; cierra con la pregunta que no se hizo) | **Opcional y posterior:** solo tras una primera respuesta y a pedido del usuario; nunca por defecto ni ofrecida proactivamente. `mago.py` pone la mesa (puentes, entidades puente, tensiones, cadenas inferidas); `papisa.py` abre el libro y el velo (fuentes no citadas, hipótesis vivas, disputas, lecturas a medias, backlog). Solo stdlib; solo leen. En "Pregúntale a Mu", fila opcional **Otras miradas** (Mago y Papisa) bajo cada respuesta. Redacción: `REDACCION.md` |
+| `.claude/skills/razonar-mu/` | Skill `/razonar-mu`: método de razonamiento de Mu (responder solo con evidencia guardada, citar `F-n`, marcar disputas y huecos) | Mismas reglas que la página "Pregúntale a Mu"; ejecutado desde Claude Code sobre el repo |
+| `.claude/skills/sintetizar/` | Skill `/sintetizar`: sintetiza una transcripción con rigor (dicho vs. inferido vs. hipótesis) y la deja en un **documento privado** de Claude Docs | Repo público: nunca guarda transcripciones ni síntesis en el repo ni en el ledger; cruzar con el cerebro es un paso aparte (`/razonar-mu`) |
 | `.claude/skills/grafo/` | Skill `/grafo`: regenera y explica `research/grafo/ESTADO.md` y conduce el barrido semántico del códice por lotes | Reporta fallas de integridad sin maquillar |
 | `.claude/skills/cronista/` · `codice/` · `seeker/` · `gossiper/` · `marketer/` · `trinidad/` · `beholder/` · `presentaciones-rimac/` · `rimac-slides/` · `actualizar/` · `contexto-peruano/` · `many-brains/` | Otras skills del proyecto | Fuentes (registrar / consultar), investigación (empírica/teórica, social, de negocio, o las tres a la vez), tablero Jira, decks Rimac (HTML + on-brand), publicar a main, data pública peruana (INEI/SBS/BCRP), organización de conocimiento |
 | `.github/workflows/` | Action programado (reporte quincenal desatendido) | — |
@@ -258,27 +262,42 @@ variables al modelo `lapuerta`.
 <!-- LAPUERTA_REPORTS_END -->
 
 ### 📌 Proceso diario: opinión de negocio de "El Lobo"
-Proceso automatizado (fuera de `.claude/skills/`, disparado por una tarea programada a nivel de
-cuenta, no por un cron de este repo) que cada día actualiza `research/lobo/opinion_experto.md`:
-compara `research/fuentes/codice.md` contra la última entrada de la Bitácora, integra evidencia
-nueva a las tesis vigentes, y cierra con una entrada fechada. Regla fija, léase como parte del
-proceso diario aunque el prompt externo que dispara la tarea no la repita cada vez (esto es lo que
-sí persiste entre corridas — cada corrida es una sesión nueva sin memoria de las anteriores):
+Proceso automatizado (fuera de `.claude/skills/`, disparado por una tarea programada a nivel de cuenta, no por un cron
+de este repo) que cada día mantiene `research/lobo/opinion_experto.md`. Cada corrida es una sesión nueva sin memoria:
+esta regla manda sobre el prompt externo si difieren. **Rediseño del 2026-12-05 (pedido del usuario):** El Lobo debe
+poder equivocarse y corregirse, no solo acumular. Prompt vigente para pegar en la tarea: `research/lobo/PROMPT_RUTINA.md`
+(el antiguo apuntaba a `registro_fuentes.md`, que no existe: el ledger es `research/fuentes/codice.md`).
 
-- **Lectura profunda diaria para intuición (regla añadida 2026-08-06).** Cada corrida, El Lobo
-  selecciona **3 fuentes** del ledger que él mismo **aún no haya leído a fondo** —registro propio
-  en `research/lobo/fuentes_leidas_lobo.md`, independiente del `research/fuentes/revision_profunda.md`
-  de `cronista` (ese es cada ~3 días, 5 fuentes, orden por ID más antiguo, y su salida son matices a
-  tesis/nodes; este es diario, 3 fuentes, y su salida es una heurística de juicio, no una tesis de
-  negocio específica). **Orden de selección:** agotar primero todo 🟢A (al azar, sin reemplazo,
-  dentro del nivel); una vez agotado, seguir con 🔵B, luego 🟡C, 🟠D, 🔴E; al agotar todos los
-  niveles, reiniciar el ciclo. Lee cada fuente **a fondo** (no solo el resumen de una línea) y
-  destila una entrada en la sección **"🧠 Intuición acumulada"** de `opinion_experto.md`: no repite
-  el formato de tesis (evidencia → confianza → oportunidad/riesgo de negocio puntual), sino una
-  lección o heurística de decisión/juicio transferible a evaluaciones futuras — puede o no conectar
-  con una tesis ya vigente. Actualiza `fuentes_leidas_lobo.md` con lo leído ese día. Si en un día
-  dado no hay 3 fuentes nuevas disponibles en el nivel de rigor actual (poco probable dado el tamaño
-  del ledger), completar con el nivel siguiente en la misma corrida, nunca saltarse el paso.
+1. **`python research/lobo/lobo.py estado`** primero: dice si el ledger cambió desde la última corrida (foto en
+   `research/lobo/ultimo_ledger.json`), qué predicciones vencieron y cuántos pendientes para `cronista` siguen abiertos.
+   **Las tesis solo se revisan si el ledger cambió.**
+2. **Reto diario** (`lobo.py reto`): una tesis por día, buscando a propósito evidencia en contra (ledger primero, web
+   después). Resultado en `research/lobo/retos.md`; si cae, la confianza baja o la tesis se reformula. Las fuentes
+   nuevas se registran en el ledger con el formato de `cronista`.
+3. **Predicciones** (`research/lobo/predicciones.md`): con probabilidad (10%-90%), fecha de vencimiento y forma de
+   verificación. Se resuelven al vencer (acertó, falló o anulada); nunca se editan abiertas. `estado` calcula la
+   calibración (Brier). Todo reto que cambie una tesis deja al menos una predicción.
+4. **Lectura diaria de 3 fuentes** (`lobo.py sorteo`): una que sostiene una tesis de confianza media o baja, una de un
+   tema del backlog de Mu con cobertura parcial o nula, y una al azar por rigor (agotar 🟢A, luego 🔵B, 🟡C, 🟠D, 🔴E;
+   reiniciar al agotar). El conteo es por emoji: hasta el 2026-12-04 no veía las fichas «🟢 A» con espacio y dio el nivel
+   A por agotado con 65 pendientes. Antes de buscar en la web, mirar `research/fuentes/textos/`.
+5. **Cada lectura es un caso** al final de `research/lobo/intuiciones_casos.md`, con `- **Heurística madre:** N` y
+   `- **Lectura:** completa|débil`. Una lectura por búsqueda, resumen, fichas o prensa es **débil** y el caso queda
+   provisional (al 2026-12-05: 357 de 360 casos débiles, ninguno completo). Los casos alimentan las **24 heurísticas
+   madre** (`research/lobo/madres.json`); la sección "🧠 Intuición acumulada" de `opinion_experto.md` se regenera con
+   `lobo.py madres` y no se edita a mano. Una madre es *firme* con al menos dos casos de lectura completa. Si un caso no
+   cabe en ninguna madre, se propone una nueva en vez de forzarlo. `fuentes_leidas_lobo.md` sigue siendo el registro
+   de lo leído.
+6. **Pendientes para `cronista`** (DOI, autor, réplica o cifra que la ficha no recoge) van como fila `abierto` en
+   `research/lobo/pendientes_cronista.md`, nunca en la Bitácora; El Lobo no corrige el ledger. Los consume la revisión
+   profunda de `cronista`.
+7. **Bitácora corta:** una línea (tres como máximo) por corrida en los últimos ~30 días; lo más viejo, un resumen
+   mensual de cinco líneas como máximo.
+8. Al final, `lobo.py cerrar` (foto del ledger), commit «Lobo: refinamiento diario de opinión (YYYY-MM-DD)» y push a
+   `main`, sin pull request.
+
+Mu lee a El Lobo: `build_corpus.py` lleva las tesis y las heurísticas madre con sus casos, y "Pregúntale a Mu" entrega
+cada lección con su caso más cercano a la pregunta (marcado como provisional si se leyó solo por resumen).
 
 ### 📌 Criterio de Mu (`/criterio`, razonar la primera respuesta)
 Regla del usuario (2026-10-11): toda respuesta de Mu termina con el **Criterio**: uno o dos párrafos con la respuesta
@@ -364,6 +383,11 @@ nada de `.claude/skills/` — el plugin declara ese mismo directorio como su fue
   /plugin install rumipyramid-skills@rumipyramid-machine-learning
   ```
 - **Actualizar tras un cambio en `.claude/skills/`:** `/plugin marketplace update rumipyramid-machine-learning`.
+- **Sesiones en la nube sobre cualquier repo (2026-11-26):** el script de configuración del entorno "Garden" clona
+  este repo en `~/mu-cerebro` y copia `.claude/skills/` y `.claude/agents/` al nivel de usuario (no lo hace si la
+  sesión ya tiene este repo). Las skills de Mu (`mu`, `razonar-mu`, `mentes`, `grafo`, `chacal`, `codice`, `cronista`)
+  y los subagentes `mago`/`papisa` abren con "Dónde está el cerebro": si el directorio actual no tiene
+  `research/alma.md`, usan `$MU_HOME` o `~/mu-cerebro` como raíz, de solo lectura.
 - **Regla de consolidación:** ninguna skill debe quedar viviendo solo en el historial de una
   conversación o como archivo suelto fuera de `.claude/skills/<nombre>/SKILL.md` — si se redacta
   una skill nueva en una sesión, se commitea aquí antes de darla por terminada (ver caso

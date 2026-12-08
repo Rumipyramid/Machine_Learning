@@ -210,7 +210,7 @@ mad = [cell(f"{pct(hres,htot)}%", "FALSABILIDAD EJERCIDA", f"{hres}/{htot} hipó
        cell(f"{pct(des['rules_cited'],des['rules'])}%", "REGLAS TRAZABLES", f"{des['rules_cited']}/{des['rules']} con F-n", des["rules_cited"] < des["rules"] / 2),
        cell(f"{pct(rig['A']+rig['B'],len(ledger))}%", "BASE SÓLIDA A+B", f"{rig['A']+rig['B']} de {len(ledger)} fuentes", False),
        cell(f"{pct(lec['abstract']+lec['completa'],len(tri))}%", "RELACIONES LEÍDAS", f"{lec['abstract']+lec['completa']}/{len(tri)} más allá de la ficha", lec["ficha"] > len(tri) / 2),
-       cell(f"{pct(lobo['fuentes_leidas'],len(ledger))}%", "LECTURA PROFUNDA (LOBO)", f"{lobo['fuentes_leidas']} fuentes · {lobo['intuiciones']} intuiciones", False)]
+       cell(f"{pct(lobo['fuentes_leidas'],len(ledger))}%", "LECTURA PROFUNDA (LOBO)", f"{lobo['fuentes_leidas']} fuentes · {lobo['intuiciones']} casos · {lobo['madres']} madres · {lobo['completas']} completas", False)]
 sc = des["scale"]
 mad_charts = ("<h3>ESCALA DE MADUREZ DE EVIDENCIA (§5 del node de diseño)</h3>" +
               stack([("documentado", sc.get("🟢", 0), "g1"), ("plausible", sc.get("🟡", 0), "g2"), ("hype/contradicho", sc.get("🔴", 0), "acc"), ("conflicto", sc.get("⚔️", 0), "g3")]) +

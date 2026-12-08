@@ -1,0 +1,76 @@
+# 🥊 Retos de El Lobo a sus propias tesis
+
+> Cada día El Lobo reta **una** tesis: busca a propósito la evidencia en contra (primero en el ledger, luego
+> en la web) y anota el resultado. Si la tesis cae, baja su confianza o se reformula en
+> `opinion_experto.md`; si se sostiene, queda la fecha. `python research/lobo/lobo.py reto` dice cuál toca:
+> primero las nunca retadas, de mayor confianza y actualización más vieja; después, la de reto más viejo.
+> Un experto que nunca baja una confianza no está aprendiendo. Iniciado el 2026-12-05.
+
+| Tesis | Título corto | Último reto | Resultado |
+|---|---|---|---|
+| 1 | La divulgación ("explicar mejor") es una palanca de conversión débil | 2026-12-08 | **Cae en parte:** la divulgación genérica no convierte (F-1127), pero la información personalizada en dinero sí cambia conducta: cambio de plan de 17% a 28% en Medicare (F-1125) y −12% a −23% de endeudamiento (F-1126). Confianza del titular Alta → Media; Alta en la versión genérica. |
+| 2 | El coaseguro variable es el cuello de botella de comprensión #1 en seguros de salud | — | — |
+| 3 | El problema de comprensión es estructural, no generacional | — | — |
+| 4 | La brecha de aseguramiento sísmico en Perú es una categoría de producto casi vacía | — | — |
+| 5 | ESG como diferenciador de marca | — | — |
+| 6 | La era del "nudge de catálogo" terminó | — | — |
+| 7 | El diseño de producto embebido (s-frame) gana sobre el nudge cosmético (i-frame) | — | — |
+| 8 | El riesgo regulatorio por contacto comercial no consentido en seguros peruanos ya no es te | — | — |
+| 9 | El modelo farmacia-frente-primario + triage IA + derivación tiene tracción estatal y de in | — | — |
+| 10 | El punto de fracaso más probable de un triage con IA no es la tecnología | — | — |
+| 11 | El ciclo de rentabilidad del seguro global ya pasó su pico y el reaseguro se ablanda | 2026-12-05 | **Cae en parte:** el pico de rentabilidad ya pasó y el reaseguro se ablanda (F-1116 a F-1118, 🟠D). La jugada se sostiene al revés: comprar capacidad barata. Confianza baja a Baja/Media. |
+| 12 | "Menos opciones convierte más" es folklore de UX, no un efecto confiable | 2026-12-06 | **Cae en parte:** en seguros sí hay techo de opciones (Medicare Advantage, >30 planes, F-1120) y los planes dominados cuestan 24% de prima (F-1119). La jugada (estructurar la comparación) se sostiene y suma podar lo dominado. Confianza Alta → Media en el diagnóstico. |
+| 13 | La divulgación progresiva de datos convierte mejor | 2026-12-07 | **Cae en parte:** el pie en la puerta es un efecto chico e inconsistente (F-1121), la preocupación por la privacidad sí predice algo (F-1122, F-1123) y ante pedidos sensibles la gente falsea datos (F-1124). La jugada se sostiene si mide veracidad, no solo llenado. Confianza Alta → Media. |
+| 14 | La subaseguración tiene dos mecanismos conductuales específicos y accionables | — | — |
+| 15 | Una cifra headline de retorno en % no es solo una elección de diseño | — | — |
+| 16 | El asesor de seguros no desaparece con la venta digital | — | — |
+| 17 | La rentabilidad real del seguro de salud no viene de suscribir riesgo | — | — |
+| 18 | El playbook de venta de RIMAC mezclaba una técnica real de persuasión conductual con una h | — | — |
+| 19 | Perfilar por motivación, no por demografía, ya no es solo elegancia de diseño | — | — |
+| 20 | En vida individual, el freno más caro no es la incomprensión del producto | — | — |
+| 21 | El "valor del diseño" que sostiene cualquier caso de negocio interno debe argumentarse por | — | — |
+| 22 | La personalización con IA puede reducir la conversión en vez de aumentarla cuando el dato  | — | — |
+| 23 | El steering hacia un canal de atención más barato (triaje remoto/telesalud) sí ahorra cost | — | — |
+| 24 | La interfaz generada dinámicamente por IA ("generative UI") ya tiene evidencia real | — | — |
+| 25 | La rentabilidad del insurtech no depende del canal digital ni de la IA | — | — |
+| 26 | Ante El Niño 2026-27 el hueco de RIMAC no está en los activos corporativos sino en la liqu | — | — |
+| 27 | Las muestras sintéticas generadas por LLM sirven para ordenar hipótesis, no para estimar e | — | — |
+| 28 | En lealtad y gamificación retail, lo que mueve la compra es el programa bien diseñado, no  | — | — |
+
+## Registro
+
+- **2026-12-05 · tesis 11 (ciclo de rentabilidad global).** Contraevidencia buscada: tarifas de reaseguro y
+  perspectiva de las calificadoras para 2027. Encontrado: primas netas del reaseguro de daños −6% en el 1S 2026 y
+  perspectiva «en deterioro» de Fitch (F-1116); bajas esperadas de tarifas de catástrofe de al menos 10% (KBW, F-1117)
+  y de 7,5% a 15% (encuesta de Moody's, F-1118). Veredicto: el dato que sostenía la tesis venció; la jugada (lanzar
+  el paramétrico ahora) se sostiene por la razón contraria, porque comprar reaseguro sale más barato. Confianza:
+  Media-Alta → Baja en el diagnóstico del ciclo y Media en la jugada reformulada. Predicción asociada: P1.
+
+- **2026-12-06 · tesis 12 (sobrecarga de opciones).** Contraevidencia buscada: estudios de sobrecarga en elección de
+  seguros de salud, el caso más parecido al de Rimac. En el ledger, el meta-análisis de Chernev (F-120) ya decía que el
+  efecto existe cuando las opciones son complejas y la preferencia es difusa. En la web: en Medicare Advantage la
+  inscripción cae con más de 30 planes, sobre todo en personas con deterioro cognitivo (F-1120); en planes de salud de
+  un empleador, la mayoría eligió planes dominados y pagó 24% de más, y la causa principal fue no entender el seguro,
+  no el tamaño del menú (F-1119). Veredicto: el titular «menos opciones es folklore» era demasiado fuerte para seguros;
+  la jugada se sostiene y se completa (primero hacer entendible la comparación, después quitar lo dominado). Confianza:
+  Alta → Media en el diagnóstico, Alta en la jugada. Predicción asociada: P9.
+
+- **2026-12-07 · tesis 13 (divulgación progresiva de datos).** Contraevidencia buscada: tamaño y réplica del pie en
+  la puerta, metaanálisis de la paradoja de la privacidad y calidad del dato entregado. En el ledger no había nada en
+  contra. En la web: la revisión de Burger (1999) da un efecto pequeño y muchos estudios sin efecto o con efecto
+  contrario (F-1121); el metaanálisis de Baruh y colegas (37 estudios) halla que la preocupación sí reduce algo la
+  divulgación (F-1122), y Dienlin y Sun discuten el método del metaanálisis que concluía lo contrario (F-1123); la
+  gente falsea u omite datos según su tipo y sensibilidad (F-1124). Veredicto: la tesis medía éxito por volumen de
+  datos; para tarificar importa la veracidad, y la evidencia de falsificación la deja sin medir. Confianza: Alta →
+  Media en la conversión, Baja en la utilidad del dato sin verificación. Predicción asociada: P10.
+
+- **2026-12-08 · tesis 1 (la divulgación es una palanca débil).** Contraevidencia buscada: experimentos de campo
+  donde dar información sí cambió la conducta de compra o de endeudamiento. En el ledger no había nada en contra
+  (F-124 ya pedía «información bien estructurada»). En la web: en Medicare Parte D, una carta con el costo
+  personalizado subió el cambio de plan de 17% a 28% y bajó el costo esperado unos US$100 al año (Kling y colegas,
+  2012, F-1125); en préstamos de día de pago, mostrar el costo acumulado en dólares redujo lo prestado entre 12% y
+  23% (Bertrand y Morse, 2011, F-1126). A favor de la tesis: en México, la tasa de interés destacada no tuvo efecto
+  en 77.000 tarjetahabientes y los mensajes alternativos solo efectos modestos (Seira y colegas, 2017, F-1127).
+  Veredicto: la tesis acierta con la divulgación genérica y falla con la personalizada. La diferencia es quién hace
+  la cuenta: si el número ya viene calculado para la persona y en dinero, la conducta se mueve. Confianza: Alta →
+  Media en el titular; Alta en la versión genérica. Predicción asociada: P11.

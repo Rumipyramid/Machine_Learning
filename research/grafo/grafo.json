@@ -3,8 +3,8 @@
   {
    "id": "behavioral-design-estado-disciplina",
    "type": "node",
-   "lines": 327,
-   "cites": 12,
+   "lines": 328,
+   "cites": 13,
    "design": false
   },
   {
@@ -25,7 +25,7 @@
    "id": "convergencia-psicologia-economia-ia",
    "type": "node",
    "lines": 262,
-   "cites": 121,
+   "cites": 123,
    "design": false
   },
   {
@@ -46,7 +46,7 @@
    "id": "diseno-producto-digital",
    "type": "node",
    "lines": 781,
-   "cites": 148,
+   "cites": 149,
    "design": false
   },
   {
@@ -94,7 +94,7 @@
   {
    "id": "fenomenos-psicologicos",
    "type": "node",
-   "lines": 561,
+   "lines": 562,
    "cites": 115,
    "design": false
   },
@@ -127,6 +127,13 @@
    "design": false
   },
   {
+   "id": "lealtad-gamificacion-recompensas-retail",
+   "type": "node",
+   "lines": 222,
+   "cites": 44,
+   "design": false
+  },
+  {
    "id": "material-visual-venta-consultiva",
    "type": "node",
    "lines": 379,
@@ -143,7 +150,7 @@
   {
    "id": "mecanismos-seguros-salud",
    "type": "node",
-   "lines": 358,
+   "lines": 359,
    "cites": 57,
    "design": false
   },
@@ -164,7 +171,7 @@
   {
    "id": "proyecto-back-to-basics-ffvv-vida",
    "type": "node",
-   "lines": 940,
+   "lines": 984,
    "cites": 34,
    "design": false
   },
@@ -172,7 +179,7 @@
    "id": "recomendaciones-acciones-2026",
    "type": "node",
    "lines": 72,
-   "cites": 10,
+   "cites": 11,
    "design": false
   },
   {
@@ -186,14 +193,14 @@
    "id": "seguros-comportamiento-mundo-peru",
    "type": "node",
    "lines": 359,
-   "cites": 34,
+   "cites": 35,
    "design": false
   },
   {
    "id": "tendencias-diseno-innovacion",
    "type": "node",
-   "lines": 1124,
-   "cites": 267,
+   "lines": 1125,
+   "cites": 276,
    "design": true
   },
   {
@@ -2533,7 +2540,7 @@
    "titulo": "Evaluating the Usability and Ethical Implications of GUIs in Generative AI Systems (Computers, MDPI)",
    "autor": "Varios",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-256",
@@ -2614,7 +2621,7 @@
    "titulo": "The Business Case for Digital Accessibility",
    "autor": "W3C Web Accessibility Initiative (WAI), Education and Outreach Working Group (2018; publicado 9-nov-2018). The Business Case for Digital Accessibility. Editora: Sharron Rush. — ⚠️ datos bibliográficos verificados 2026-10-04 contra la fuente oficial (regla permanente); antes: 'W3C Web Accessibility Initiative'",
    "anio": "2018",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-265",
@@ -2695,7 +2702,7 @@
    "titulo": "Critical Analysis: Why McKinsey's \"The Business Value of Design\" Misstates the Value of UX",
    "autor": "Mauro Usability Science",
    "anio": "2023",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-274",
@@ -2848,7 +2855,7 @@
    "titulo": "Apple is tweaking its controversial Liquid Glass design",
    "autor": "TechCrunch",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-291",
@@ -3073,7 +3080,7 @@
    "titulo": "Creative Software Market Size & Share Report",
    "autor": "Grand View Research (y otros vendors de informes)",
    "anio": "2024-2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-316",
@@ -3109,7 +3116,7 @@
    "titulo": "Design tech's hot mess: Claude Design vs. Adobe, Canva, Figma",
    "autor": "Fast Company",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-320",
@@ -3919,7 +3926,7 @@
    "titulo": "Tendencias UX/UI 2026: Diseño web y app que convierte",
    "autor": "Doonamis (agencia de desarrollo web, España)",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-410",
@@ -3955,7 +3962,7 @@
    "titulo": "UX 2026: despidos, IA y la pregunta incómoda… ¿tocó volverse generalista?",
    "autor": "Podcast UX Friends, Ep. 93",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-414",
@@ -9819,6 +9826,564 @@
   {
    "id": "F-1066",
    "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Endowed Progress Effect: How Artificial Advancement Increases Effort (*Journal of Consumer Research*, 32(4):504-512; DOI 10.1086/500480)",
+   "autor": "Nunes, J. C. & Drèze, X.",
+   "anio": "2006",
+   "huerfana": false
+  },
+  {
+   "id": "F-1067",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Goal-Gradient Hypothesis Resurrected: Purchase Acceleration, Illusionary Goal Progress, and Customer Retention (Journal of Marketing Res",
+   "autor": "Kivetz, R.; Urminsky, O.; Zheng, Y.",
+   "anio": "2006",
+   "huerfana": false
+  },
+  {
+   "id": "F-1068",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "40 years of loyalty programs: how effective are they? Generalizations from a meta-analysis (J. Acad. Mark. Sci. 50(1):147-173; DOI 10.1007/s",
+   "autor": "Belli, A.; Carrillat, F. A.; Pupovac, L.; Melnyk, V.; Napolova, E. — ⚠️ corregido 2026-11-30 (datos bibliográficos verificados contra el resumen oficial; antes: 'Belli, A. et al.')",
+   "anio": "2022",
+   "huerfana": false
+  },
+  {
+   "id": "F-1069",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Do loyalty programs really enhance behavioral loyalty? An empirical analysis accounting for self-selecting members (Int. J. Res. Mark. 24(1)",
+   "autor": "Leenheer, J.; van Heerde, H.; Bijmolt, T.; Smidts, A.",
+   "anio": "2007",
+   "huerfana": false
+  },
+  {
+   "id": "F-1070",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Long-Term Impact of Loyalty Programs on Consumer Purchase Behavior and Loyalty (J. Mark. 71(4):19-35)",
+   "autor": "Liu, Y.",
+   "anio": "2007",
+   "huerfana": false
+  },
+  {
+   "id": "F-1071",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Fun Shopping: A Randomized Field Experiment on Gamification (Inf. Syst. Res. 34(2):766-785; DOI 10.1287/isre.2022.1147)",
+   "autor": "Ho, Y.-J.; Liu, S.; Wang, L.",
+   "anio": "2023",
+   "huerfana": false
+  },
+  {
+   "id": "F-1072",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "How push messaging impacts consumer spending and reward redemption in store-loyalty programs (*International Journal of Research in Marketin",
+   "autor": "Bies, Suzanne; Bronnenberg, Bart J.; Gijsbrechts, Els",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1073",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Reward redemption effects in a loyalty program when customers choose how much and when to redeem (*International Journal of Research in Mark",
+   "autor": "Dorotic, Matilda; Verhoef, Peter C.; Fok, Dennis; Bijmolt, Tammo H. A. — ⚠️ corregido 2026-11-30 (datos bibliográficos verificados contra el resumen oficial; antes: 'Dorotic, M.; Verhoef, P. C. et al.')",
+   "anio": "2014",
+   "huerfana": false
+  },
+  {
+   "id": "F-1074",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The effect of loyalty program expiration policy on consumer behavior (*Marketing Letters*, 28(4):537-550; DOI 10.1007/s11002-017-9438-1) — ⚠",
+   "autor": "Breugelmans, E. & Liu-Thompkins, Y.",
+   "anio": "2017",
+   "huerfana": false
+  },
+  {
+   "id": "F-1075",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Current and Future Sales Impact of a Retail Frequency Reward Program (*Journal of Retailing*, 81(4):293-305) — ⚠️ corregido 2026-11-30 (",
+   "autor": "Taylor, G. A. & Neslin, S. A.",
+   "anio": "2005",
+   "huerfana": false
+  },
+  {
+   "id": "F-1076",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Grocery retail loyalty program effects: self-selection or purchase behavior change? (*Journal of the Academy of Marketing Science*, 37(3):34",
+   "autor": "Meyer-Waarden, L. & Benavent, C. — ⚠️ corregido 2026-11-30 (autores verificados contra el resumen oficial; antes: 'Autores no confirmados')",
+   "anio": "2009",
+   "huerfana": false
+  },
+  {
+   "id": "F-1077",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Does Customer Demotion Jeopardize Loyalty? (*Journal of Marketing* 73(3):69-85; DOI 10.1509/jmkg.73.3.69) — ⚠️ volumen, páginas y DOI añadid",
+   "autor": "Wagner, T.; Hennig-Thurau, T.; Rudolph, T.",
+   "anio": "2009",
+   "huerfana": false
+  },
+  {
+   "id": "F-1078",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Detrimental Effect of Customer Demotion on Customer Profitability in Hierarchical Loyalty Programs (*Asia Marketing Journal*, 22(1), art",
+   "autor": "Chang, Woojung — ⚠️ corregido 2026-11-30 (nombre verificado contra el resumen oficial; antes: 'Chang')",
+   "anio": "2020",
+   "huerfana": false
+  },
+  {
+   "id": "F-1079",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Designing successful temporary loyalty programs: An exploratory study on retailer and country differences (*International Journal of Researc",
+   "autor": "Bombaij, Nick J. F.; Gelper, Sarah; Dekimpe, Marnik G. — ⚠️ corregido 2026-11-30 (autores verificados contra el resumen oficial; antes: 'Autores no verificados')",
+   "anio": "2022",
+   "huerfana": false
+  },
+  {
+   "id": "F-1080",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Impact of Subscription Programs on Customer Purchases (*Journal of Marketing Research*, 59(6):1101-1119; DOI 10.1177/00222437221080163) ",
+   "autor": "Iyengar, R.; Park, Y.-H.; Yu, Q.",
+   "anio": "2022",
+   "huerfana": false
+  },
+  {
+   "id": "F-1081",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The Impact of Subscription Programs on Customer Behavior: Evidence from a Mobile Commerce Retailer (*PACIS 2023 Proceedings*, 185) — ⚠️ corr",
+   "autor": "Fang, Cheng; Wang, Le; Wang, Chuang; Leung, Alvin — ⚠️ corregido 2026-11-30 (nombres verificados contra el resumen oficial)",
+   "anio": "2023",
+   "huerfana": false
+  },
+  {
+   "id": "F-1082",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Gamified in-store mobile marketing: The mixed effect of gamified point-of-purchase advertising (J. Retail. Consum. Serv. 50:298-304)",
+   "autor": "Högberg, J., Shams, P. & Wästlund, E.",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1083",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Gamified loyalty programs in online grocery retail: A mixed-methods investigation of consumer engagement and behaviour (*Journal of Retailin",
+   "autor": "Qing, Lingli; Deng, Guili; Zhang, Zenglu; Mai, Shunhao — ⚠️ corregido 2026-11-30 (autores verificados contra el resumen oficial; antes: 'Autores no verificados')",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1084",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "How does gamification affect customer behavior and revenue? (*Italian Journal of Marketing*, 2025(4):331-354; DOI 10.1007/s43039-025-00119-9",
+   "autor": "Farace, Stefania; Montaguti, Elisa; Valentini, Sara; Zammit, Alessandra — ⚠️ corregido 2026-11-30 (autores verificados contra el resumen oficial; antes: 'Autores y revista no verificados')",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1085",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Impact of Gamification on Consumers' Online Impulse Purchase: The Mediating Effect of Affect and Social Interaction (*PACIS 2019 Proceedings",
+   "autor": "Shao, Zhen; Zhang, Lin; Zhang, Rui; Pan, Zhengyuan — ⚠️ corregido 2026-11-30 (autores verificados contra el resumen oficial; antes: 'Autores no verificados')",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1086",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The Influence of Gamification Mechanics on Online Group-buying Participation (*AMCIS 2019 Proceedings*, Virtual Communities, 11) — ⚠️ correg",
+   "autor": "Ye, Qingsong; Feng, Yuanyue; Yang, Pianpian; Yang, Congcong; Yang, Lusi — ⚠️ corregido 2026-11-30 (autores verificados contra el resumen oficial; antes: 'Autores no verificados')",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1087",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "'I Am So Done' — Starbucks New Reward Program Has Customers Fuming",
+   "autor": "The Takeout",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1088",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "Starbucks Rewards program changes 3/10/2026 (hilo y nota)",
+   "autor": "Slickdeals (foro de usuarios)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1089",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Starbucks Rewards changes devaluation elite status",
+   "autor": "One Mile at a Time",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1090",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Starbucks defends changes to rewards program; The new Starbucks Rewards program confused a lot of people",
+   "autor": "Fast Casual / Motley Fool",
+   "anio": "2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1091",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Shoppers Drug Mart controversy (Optimum)",
+   "autor": "Castanet Kamloops (Canadian Press)",
+   "anio": "2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1092",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Have loyalty programs fallen miles behind customer needs?",
+   "autor": "Canadian Grocer",
+   "anio": "2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1093",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "CMA probe into supermarket loyalty comes to nothing",
+   "autor": "Decision Marketing (UK)",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1094",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Supermarkets hike prices to make loyalty card customers feel like they are getting a discount, new study claims",
+   "autor": "City A.M. (sobre estudio de Which?)",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1095",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Formulario 10-K FY2016",
+   "autor": "Starbucks Corp.",
+   "anio": "2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1096",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Starbucks brings back chance to win free coffee (y nota 2017 'confused a lot of people')",
+   "autor": "Motley Fool (citando llamadas de resultados de Starbucks)",
+   "anio": "2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1097",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "Starbucks Loyalty Program: Complete Breakdown of the 2026 Rewards Overhaul",
+   "autor": "Joy.so (blog de proveedor de lealtad)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1098",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Amazon Prime vs Walmart+ (informes de CIRP en Substack)",
+   "autor": "CIRP (Consumer Intelligence Research Partners)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1099",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Notas sobre Mifarma/Inkafarma (Monedero del Ahorro >12 M de suscriptores; ingresos 3T2020 +9,6%)",
+   "autor": "Peru Retail",
+   "anio": "2020",
+   "huerfana": false
+  },
+  {
+   "id": "F-1100",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Cencosud cambia su programa de puntos: duplica la acumulación y reduce el mínimo para canjear",
+   "autor": "Peru Retail",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1101",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Grupo Falabella dice adiós a CMR Puntos y presenta Fpuntos",
+   "autor": "Peru Retail",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1102",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Pasivos del retail por canje de puntos superan los US$ 60 millones",
+   "autor": "Diario Financiero",
+   "anio": "2011",
+   "huerfana": true
+  },
+  {
+   "id": "F-1103",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Programas de fidelización prefieren descuentos en productos",
+   "autor": "Nielsen (citado por Diario Financiero / CERET U. de Chile)",
+   "anio": "2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1104",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "More than 50% of Middle East and Africa consumers in loyalty programmes want freebies",
+   "autor": "Euromonitor International",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1105",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Loyalty programmes draw in shoppers",
+   "autor": "Business Report / Nielsen",
+   "anio": "2017",
+   "huerfana": false
+  },
+  {
+   "id": "F-1106",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "The Sisyphean tasks of Pinduoduo's gamification (partes 1 y 2)",
+   "autor": "ChinaTalk",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1107",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Loyalty plans emerge as new battleground for drug chains (y notas afines)",
+   "autor": "Chain Drug Review",
+   "anio": "2013",
+   "huerfana": false
+  },
+  {
+   "id": "F-1108",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "QSR gamification mechanics",
+   "autor": "Open Loyalty (proveedor de software)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1109",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Estudio de retail alimentario en Brasil",
+   "autor": "CVA Solutions (citado por ESM Magazine)",
+   "anio": "2018",
+   "huerfana": false
+  },
+  {
+   "id": "F-1110",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Ahora se podrán acumular CMR Puntos en Tottus con cualquier medio de pago",
+   "autor": "Chocale.cl",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1111",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Form 8-K — Third Quarter 2026 Financial Results (4 nov. 2026)",
+   "autor": "Figma, Inc. (SEC)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1112",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Correlations without causation do not support claims of human–LLM alignment (*Proceedings of the National Academy of Sciences*, DOI 10.1073/",
+   "autor": "Bowers, J. S. et al.",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1113",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "On the misuse of LLMs as models of mind: A case study of Centaur (PsyArXiv; DOI 10.31234/osf.io/v9w37_v2)",
+   "autor": "Bowers, J. S.; Puebla, G.; Thorat, S.; Tsetsos, K.; Ludwig, C. J. H.",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1114",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Financial Results for Fiscal 2026 & Third Quarter Fiscal 2027 (nov. 2026)",
+   "autor": "NVIDIA Corp.",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1115",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Pulso del consumidor peruano de seguros de vida / El consumidor de seguros en la región",
+   "autor": "APESEG (Castañeda, G. & Spak, S., 2022; Morales, A. & Ortiz, R., 2023)",
+   "anio": "2023",
+   "huerfana": false
+  },
+  {
+   "id": "F-1116",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Global reinsurance outlook 2027: 'deteriorating' sector outlook; P/C reinsurance net premiums written fall 6% in H1 2026",
+   "autor": "Fitch Ratings (vía Business Insurance e Insurance Business)",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1117",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Property cat XoL reinsurance rates expected to fall by at least 10% at 1.1.2027",
+   "autor": "KBW (Keefe, Bruyette & Woods) (vía Reinsurance News)",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1118",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Property reinsurance prices most likely to fall 7.5% to 15% in 2027",
+   "autor": "Moody's Ratings (encuesta a compradores y vendedores de reaseguro, vía Artemis e Insurance Business)",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1119",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Choose to Lose: Health Plan Choices from a Menu with Dominated Options (*Quarterly Journal of Economics*, 132(3):1319-1372; DOI 10.1093/qje/",
+   "autor": "Bhargava, S.; Loewenstein, G.; Sydnor, J.",
+   "anio": "2017",
+   "huerfana": true
+  },
+  {
+   "id": "F-1120",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Complex Medicare Advantage Choices May Overwhelm Seniors — Especially Those with Impaired Decision Making (*Health Affairs*, 30(9))",
+   "autor": "McWilliams, J. M.; Afendulis, C. C.; McGuire, T. G.; Landon, B. E. (autores según resúmenes; lista no verificada)",
+   "anio": "2011",
+   "huerfana": true
+  },
+  {
+   "id": "F-1121",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Foot-in-the-Door Compliance Procedure: A Multiple-Process Analysis and Review (*Personality and Social Psychology Review*, 3(4):303-325)",
+   "autor": "Burger, J. M.",
+   "anio": "1999",
+   "huerfana": true
+  },
+  {
+   "id": "F-1122",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Online Privacy Concerns and Privacy Management: A Meta-Analytical Review (*Journal of Communication*, 67(1):26-53)",
+   "autor": "Baruh, L.; Secinti, E.; Cemalcilar, Z.",
+   "anio": "2017",
+   "huerfana": true
+  },
+  {
+   "id": "F-1123",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Does the Privacy Paradox Exist? Comment on Yu et al.'s (2020) Meta-Analysis (*Meta-Psychology*, 5)",
+   "autor": "Dienlin, T.; Sun, Y.",
+   "anio": "2021",
+   "huerfana": true
+  },
+  {
+   "id": "F-1124",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Falsifying and withholding: exploring individuals' contextual privacy-related decision-making (*Information & Management*, 56(5):696-717)",
+   "autor": "Lancelot Miltgen, C.; Smith, H. J.",
+   "anio": "2019",
+   "huerfana": true
+  },
+  {
+   "id": "F-1125",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Comparison Friction: Experimental Evidence from Medicare Drug Plans (*Quarterly Journal of Economics*, 127(1):199-235)",
+   "autor": "Kling, J. R.; Mullainathan, S.; Shafir, E.; Vermeulen, L. C.; Wrobel, M. V.",
+   "anio": "2012",
+   "huerfana": true
+  },
+  {
+   "id": "F-1126",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Information Disclosure, Cognitive Biases, and Payday Borrowing (*Journal of Finance*, 66(6):1865-1893)",
+   "autor": "Bertrand, M.; Morse, A.",
+   "anio": "2011",
+   "huerfana": true
+  },
+  {
+   "id": "F-1127",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Are Information Disclosures Effective? Evidence from the Credit Card Market (*American Economic Journal: Economic Policy*, 9(1):277-307) · D",
+   "autor": "Seira, E.; Elizondo, A.; Laguna-Müggenburg, E.",
+   "anio": "2017",
+   "huerfana": true
+  },
+  {
+   "id": "F-1128",
+   "type": "fuente",
    "rigor": "D",
    "titulo": "Aseguradoras simplifican contratos y aceleran respuesta digital a siniestros",
    "autor": "Gestión (cita a Gonzalo Basadre, Interseguro, sobre una encuesta de Ipsos)",
@@ -9826,7 +10391,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1067",
+   "id": "F-1129",
    "type": "fuente",
    "rigor": "B",
    "titulo": "Informe de actividad 3M 2026",
@@ -9835,7 +10400,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1068",
+   "id": "F-1130",
    "type": "fuente",
    "rigor": "B",
    "titulo": "Presentación a analistas 3M 2026",
@@ -9844,7 +10409,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1069",
+   "id": "F-1131",
    "type": "fuente",
    "rigor": "B",
    "titulo": "1Q 2025 results presentation",
@@ -9853,7 +10418,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1070",
+   "id": "F-1132",
    "type": "fuente",
    "rigor": "B",
    "titulo": "Unpacking experimentation in design thinking: Contributions to innovation performance and the moderating role of digital technologies (Techn",
@@ -9862,7 +10427,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1071",
+   "id": "F-1133",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Transforming mature design management to better firm performance: the importance of top management involvement (revista no verificada)",
@@ -9871,7 +10436,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1072",
+   "id": "F-1134",
    "type": "fuente",
    "rigor": "B",
    "titulo": "200SMEchallenge: Design-driven Open Innovation Challenge for 200 SMEs (documento de trabajo WP IRVAPP 2024-01 y resumen CORDIS)",
@@ -9880,7 +10445,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1073",
+   "id": "F-1135",
    "type": "fuente",
    "rigor": "B",
    "titulo": "Industrial design rights and the market value of firms (DOI 10.1016/j.techfore.2023.122827)",
@@ -9889,7 +10454,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1074",
+   "id": "F-1136",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Composite value index of design patent indicators (revista no verificada)",
@@ -9898,7 +10463,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1075",
+   "id": "F-1137",
    "type": "fuente",
    "rigor": "A",
    "titulo": "Innovation capabilities and firm performance: a cross-national meta-analysis (Journal of Innovation & Knowledge; título exacto no verificado",
@@ -9907,7 +10472,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1076",
+   "id": "F-1138",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Estudio de avisos de empleo de siete profesiones de diseño gráfico en Turquía, 2020-2025 (título exacto no verificado)",
@@ -9916,7 +10481,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1077",
+   "id": "F-1139",
    "type": "fuente",
    "rigor": "D",
    "titulo": "Google cuts more than 100 design-related roles in cloud unit",
@@ -9925,7 +10490,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1078",
+   "id": "F-1140",
    "type": "fuente",
    "rigor": "D",
    "titulo": "Sonos loses a decade of design talent as layoffs hit its top ranks",
@@ -9934,7 +10499,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1079",
+   "id": "F-1141",
    "type": "fuente",
    "rigor": "D",
    "titulo": "Meta poaches Apple design exec Alan Dye",
@@ -9943,7 +10508,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1080",
+   "id": "F-1142",
    "type": "fuente",
    "rigor": "D",
    "titulo": "GSA eliminates 18F",
@@ -9952,7 +10517,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1081",
+   "id": "F-1143",
    "type": "fuente",
    "rigor": "C",
    "titulo": "The State of User Research 2025",
@@ -9961,7 +10526,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1082",
+   "id": "F-1144",
    "type": "fuente",
    "rigor": "E",
    "titulo": "Having good taste won't save designers (y ensayos críticos sobre el 'gusto' en UX Collective; año del artículo de Fast Company no verificado",
@@ -9970,7 +10535,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1083",
+   "id": "F-1145",
    "type": "fuente",
    "rigor": "E",
    "titulo": "The Bull And Bear Case For Digital Design In The Age Of AI",
@@ -9979,7 +10544,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1084",
+   "id": "F-1146",
    "type": "fuente",
    "rigor": "E",
    "titulo": "What I'm Seeing in UX Leadership Right Now",
@@ -9988,7 +10553,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1085",
+   "id": "F-1147",
    "type": "fuente",
    "rigor": "D",
    "titulo": "OpenAI acquires Jony Ive's io; Ive to lead OpenAI's design work",
@@ -9997,7 +10562,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1086",
+   "id": "F-1148",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Design Hiring Study 2026",
@@ -10006,7 +10571,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1087",
+   "id": "F-1149",
    "type": "fuente",
    "rigor": "C",
    "titulo": "The Future of Creative Work: How AI is redistributing creative work (jun-2026)",
@@ -10015,7 +10580,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1088",
+   "id": "F-1150",
    "type": "fuente",
    "rigor": "C",
    "titulo": "The State Of Design: Progress And Persistent Challenges (blog sobre la encuesta State of Design 2024; fecha del blog no verificada)",
@@ -10024,7 +10589,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1089",
+   "id": "F-1151",
    "type": "fuente",
    "rigor": "C",
    "titulo": "DesignOps maturity is low (encuesta a 557 profesionales)",
@@ -10033,7 +10598,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1090",
+   "id": "F-1152",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Redesigning the design department",
@@ -10042,7 +10607,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1091",
+   "id": "F-1153",
    "type": "fuente",
    "rigor": "B",
    "titulo": "Accenture beats revenue estimates, plans $865 million restructuring amid AI shift",
@@ -10051,7 +10616,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1092",
+   "id": "F-1154",
    "type": "fuente",
    "rigor": "D",
    "titulo": "Omnicom to lay off 4,000 after IPG deal",
@@ -10060,7 +10625,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1093",
+   "id": "F-1155",
    "type": "fuente",
    "rigor": "D",
    "titulo": "R/GA to shut Singapore office as part of global strategy shift",
@@ -10069,7 +10634,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1094",
+   "id": "F-1156",
    "type": "fuente",
    "rigor": "A",
    "titulo": "SycEval: Evaluating LLM Sycophancy (AAAI/ACM AIES 2025; arXiv 2502.08177)",
@@ -10078,7 +10643,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1095",
+   "id": "F-1157",
    "type": "fuente",
    "rigor": "A",
    "titulo": "ELEPHANT: Measuring and understanding social sycophancy in LLMs (ICLR 2026; arXiv 2505.13995)",
@@ -10087,7 +10652,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1096",
+   "id": "F-1158",
    "type": "fuente",
    "rigor": "A",
    "titulo": "When helpfulness backfires: LLMs and the risk of false medical information due to sycophantic behavior (npj Digital Medicine, DOI 10.1038/s4",
@@ -10096,7 +10661,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1097",
+   "id": "F-1159",
    "type": "fuente",
    "rigor": "A",
    "titulo": "Towards Understanding Sycophancy in Language Models (ICLR 2024; arXiv 2310.13548)",
@@ -10105,7 +10670,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1098",
+   "id": "F-1160",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Sycophantic AI increases attitude extremity and overconfidence (PsyArXiv, osf.io/vmyek)",
@@ -10114,7 +10679,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1099",
+   "id": "F-1161",
    "type": "fuente",
    "rigor": "C",
    "titulo": "A Rational Analysis of the Effects of Sycophantic AI (arXiv 2602.14270)",
@@ -10123,7 +10688,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1100",
+   "id": "F-1162",
    "type": "fuente",
    "rigor": "A",
    "titulo": "Be Friendly, Not Friends: How LLM Sycophancy Shapes User Trust (CHI 2026; arXiv 2502.10844)",
@@ -10132,7 +10697,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1101",
+   "id": "F-1163",
    "type": "fuente",
    "rigor": "C",
    "titulo": "AI Sycophancy and Decisions (CESifo WP 12681; CEPR DP 21505; arXiv 2607.28133)",
@@ -10141,7 +10706,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1102",
+   "id": "F-1164",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Experimento de asesoría con chatbot en elección de fondos con conflicto de interés (CESifo Working Paper 12925)",
@@ -10150,7 +10715,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1103",
+   "id": "F-1165",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Working paper sobre persuasión de IA en elección de fondos (2026_AI-Persuasion-and…, Bayreuth)",
@@ -10159,7 +10724,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1104",
+   "id": "F-1166",
    "type": "fuente",
    "rigor": "C",
    "titulo": "The Price of Agreement: Measuring LLM Sycophancy in Agentic Financial Applications (arXiv 2604.24668; listado en ICLR 2026, tipo de aceptaci",
@@ -10168,7 +10733,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1105",
+   "id": "F-1167",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Large Language Models Outperform Humans in Fraud Detection and Resistance to Motivated Investor Pressure (arXiv 2604.20652)",
@@ -10177,7 +10742,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1106",
+   "id": "F-1168",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Steering Language Models with Weight Arithmetic (arXiv 2511.05408)",
@@ -10186,7 +10751,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1107",
+   "id": "F-1169",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Sycophancy Suppression Can Impair Rational Updating: Anti-Sycophancy Should Preserve the Ability to Update (arXiv 2608.26511)",
@@ -10195,7 +10760,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1108",
+   "id": "F-1170",
    "type": "fuente",
    "rigor": "A",
    "titulo": "When combinations of humans and AI are useful: A systematic review and meta-analysis (Nature Human Behaviour 8(12): 2293-2303)",
@@ -10204,7 +10769,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1109",
+   "id": "F-1171",
    "type": "fuente",
    "rigor": "C",
    "titulo": "AutoAnalysis: An automated, self-updating meta-analysis of human-AI collaboration (arXiv 2610.42001)",
@@ -10213,7 +10778,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1110",
+   "id": "F-1172",
    "type": "fuente",
    "rigor": "A",
    "titulo": "Generative AI at Work (Quarterly Journal of Economics 140(2): 889-942)",
@@ -10222,7 +10787,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1111",
+   "id": "F-1173",
    "type": "fuente",
    "rigor": "A",
    "titulo": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork (Organization Science 37(4); NBER WP 33641, 2025)",
@@ -10231,7 +10796,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1112",
+   "id": "F-1174",
    "type": "fuente",
    "rigor": "B",
    "titulo": "Large Language Models, Small Labor Market Effects / Still Waters, Rapid Currents (NBER WP 33777; BFI WP 2025-56)",
@@ -10240,7 +10805,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1113",
+   "id": "F-1175",
    "type": "fuente",
    "rigor": "A",
    "titulo": "Generative AI without guardrails can harm learning: Evidence from high school mathematics (PNAS 122(26), DOI 10.1073/pnas.2422633122)",
@@ -10249,7 +10814,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1114",
+   "id": "F-1176",
    "type": "fuente",
    "rigor": "A",
    "titulo": "AI tutoring outperforms in-class active learning (Scientific Reports)",
@@ -10258,7 +10823,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1115",
+   "id": "F-1177",
    "type": "fuente",
    "rigor": "C",
    "titulo": "How AI assistance impacts the formation of coding skills (arXiv 2601.20245; nota de Anthropic, 29-ene-2026)",
@@ -10267,7 +10832,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1116",
+   "id": "F-1178",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task (arXiv 2506.08872)",
@@ -10276,7 +10841,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1117",
+   "id": "F-1179",
    "type": "fuente",
    "rigor": "A",
    "titulo": "AI makes you smarter but none the wiser: The disconnect between performance and metacognition (Computers in Human Behavior, DOI 10.1016/j.ch",
@@ -10285,7 +10850,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1118",
+   "id": "F-1180",
    "type": "fuente",
    "rigor": "A",
    "titulo": "Endoscopist deskilling after exposure to artificial intelligence in colonoscopy: a multicenter observational study (Lancet Gastroenterology ",
@@ -10294,7 +10859,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1119",
+   "id": "F-1181",
    "type": "fuente",
    "rigor": "A",
    "titulo": "Generative AI enhances individual creativity but reduces the collective diversity of novel content (Science Advances 10(28), eadn5290)",
@@ -10303,7 +10868,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1120",
+   "id": "F-1182",
    "type": "fuente",
    "rigor": "A",
    "titulo": "Divergent impacts of explainable AI for dermatological diagnosis on clinicians versus lay people (Nature Medicine, 4-ago-2026)",
@@ -10312,7 +10877,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1121",
+   "id": "F-1183",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Automation Bias in Large Language Model Assisted Diagnostic Reasoning Among AI-Trained Physicians (medRxiv 2025.08.23.25334280)",
@@ -10321,7 +10886,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1122",
+   "id": "F-1184",
    "type": "fuente",
    "rigor": "A",
    "titulo": "Análisis crítico de dos meta-análisis sobre ChatGPT y aprendizaje (Computers & Education, S0360131526001405)",
@@ -10330,7 +10895,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1123",
+   "id": "F-1185",
    "type": "fuente",
    "rigor": "E",
    "titulo": "The effect of ChatGPT on students' learning performance… (Humanities and Social Sciences Communications 12) — reportado como retractado el 2",
@@ -10339,7 +10904,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1124",
+   "id": "F-1186",
    "type": "fuente",
    "rigor": "D",
    "titulo": "Reacción al lanzamiento de GPT-5 y retorno de GPT-4o (agosto de 2025)",
@@ -10348,7 +10913,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1125",
+   "id": "F-1187",
    "type": "fuente",
    "rigor": "D",
    "titulo": "Cobertura de la 'psicosis asociada a la IA'",
@@ -10357,7 +10922,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1126",
+   "id": "F-1188",
    "type": "fuente",
    "rigor": "B",
    "titulo": "How Americans View AI and Its Impact on People and Society (sep-2025; encuesta de junio, n=5.023)",
@@ -10366,7 +10931,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1127",
+   "id": "F-1189",
    "type": "fuente",
    "rigor": "C",
    "titulo": "GPT-5 System Card (§3.3 Sycophancy)",
@@ -10375,7 +10940,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1128",
+   "id": "F-1190",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Findings from a pilot Anthropic–OpenAI alignment evaluation exercise (27-ago-2025)",
@@ -10384,7 +10949,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1129",
+   "id": "F-1191",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Petri (oct-2025) y Bloom (dic-2025): herramientas abiertas de auditoría y evaluación de conducta",
@@ -10393,7 +10958,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1130",
+   "id": "F-1192",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Informes de septiembre de 2025 y enero de 2026",
@@ -10402,7 +10967,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1131",
+   "id": "F-1193",
    "type": "fuente",
    "rigor": "C",
    "titulo": "How People Use ChatGPT (NBER Working Paper 34255)",
@@ -10411,7 +10976,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1132",
+   "id": "F-1194",
    "type": "fuente",
    "rigor": "B",
    "titulo": "SB 243 — ley de chatbots de compañía (firmada 13-oct-2025, vigente 1-ene-2026)",
@@ -10459,6 +11024,12 @@
   },
   {
    "s": "behavioral-design-estado-disciplina",
+   "t": "lealtad-gamificacion-recompensas-retail",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
    "t": "material-visual-venta-consultiva",
    "k": "wikilink",
    "recip": true
@@ -10921,6 +11492,12 @@
   },
   {
    "s": "fenomenos-psicologicos",
+   "t": "lealtad-gamificacion-recompensas-retail",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "fenomenos-psicologicos",
    "t": "material-visual-venta-consultiva",
    "k": "wikilink",
    "recip": true
@@ -11088,6 +11665,30 @@
    "recip": true
   },
   {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "behavioral-design-estado-disciplina",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "fenomenos-psicologicos",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "mecanismos-seguros-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "tendencias-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
    "s": "material-visual-venta-consultiva",
    "t": "behavioral-design-estado-disciplina",
    "k": "wikilink",
@@ -11192,6 +11793,12 @@
   {
    "s": "mecanismos-seguros-salud",
    "t": "glosario-seguro-salud-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "lealtad-gamificacion-recompensas-retail",
    "k": "wikilink",
    "recip": true
   },
@@ -11695,6 +12302,12 @@
   },
   {
    "s": "tendencias-diseno-innovacion",
+   "t": "lealtad-gamificacion-recompensas-retail",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
    "t": "material-visual-venta-consultiva",
    "k": "wikilink",
    "recip": true
@@ -11829,6 +12442,11 @@
   {
    "s": "back-to-basics-presentacion-milagros-2026-07-23.md",
    "t": "material-visual-venta-consultiva",
+   "k": "deriva"
+  },
+  {
+   "s": "back-to-basics-presentacion-milagros-2026-07-23.md",
+   "t": "proyecto-back-to-basics-ffvv-vida",
    "k": "deriva"
   },
   {
@@ -11844,6 +12462,11 @@
   {
    "s": "guia-triaje-200-usuarios-sinteticos-2026-08-05.md",
    "t": "futuro-asesores-seguros-venta-digital",
+   "k": "deriva"
+  },
+  {
+   "s": "guia-triaje-200-usuarios-sinteticos-2026-08-05.md",
+   "t": "modelo-personas-sinteticas",
    "k": "deriva"
   },
   {
@@ -13553,6 +14176,11 @@
   },
   {
    "s": "tendencias-diseno-innovacion",
+   "t": "F-255",
+   "k": "cita"
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
    "t": "F-256",
    "k": "cita"
   },
@@ -13604,6 +14232,11 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "F-263",
+   "k": "cita"
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
+   "t": "F-264",
    "k": "cita"
   },
   {
@@ -13704,6 +14337,11 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "F-272",
+   "k": "cita"
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
+   "t": "F-273",
    "k": "cita"
   },
   {
@@ -13814,6 +14452,11 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "F-289",
+   "k": "cita"
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
+   "t": "F-290",
    "k": "cita"
   },
   {
@@ -13943,6 +14586,11 @@
   },
   {
    "s": "tendencias-diseno-innovacion",
+   "t": "F-315",
+   "k": "cita"
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
    "t": "F-316",
    "k": "cita"
   },
@@ -13964,6 +14612,11 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "F-318",
+   "k": "cita"
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
+   "t": "F-319",
    "k": "cita"
   },
   {
@@ -14562,7 +15215,17 @@
    "k": "cita"
   },
   {
+   "s": "tendencias-diseno-innovacion",
+   "t": "F-409",
+   "k": "cita"
+  },
+  {
    "s": "diseno-producto-digital",
+   "t": "F-410",
+   "k": "cita"
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
    "t": "F-410",
    "k": "cita"
   },
@@ -14584,6 +15247,11 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "F-412",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-413",
    "k": "cita"
   },
   {
@@ -18497,338 +19165,588 @@
    "k": "cita"
   },
   {
-   "s": "seguros-comportamiento-mundo-peru",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1066",
    "k": "cita"
   },
   {
-   "s": "seguros-comportamiento-mundo-peru",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1067",
    "k": "cita"
   },
   {
-   "s": "seguros-comportamiento-mundo-peru",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1068",
    "k": "cita"
   },
   {
-   "s": "seguros-comportamiento-mundo-peru",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1069",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1070",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "behavioral-design-estado-disciplina",
    "t": "F-1071",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1071",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1072",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1073",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1074",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1075",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1076",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1077",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1078",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1079",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1080",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1081",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1082",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1083",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1084",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1085",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1086",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1087",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1088",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1089",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1090",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1091",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1092",
    "k": "cita"
   },
   {
-   "s": "diseno-estrategico-organizacional",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1093",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1094",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1095",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1096",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1097",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1098",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1099",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1100",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1101",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
-   "t": "F-1102",
-   "k": "cita"
-  },
-  {
-   "s": "conducta-humano-ia",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1103",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1104",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1105",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1106",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1107",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1108",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1109",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1110",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "tendencias-diseno-innovacion",
    "t": "F-1111",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "convergencia-psicologia-economia-ia",
    "t": "F-1112",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "convergencia-psicologia-economia-ia",
    "t": "F-1113",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "recomendaciones-acciones-2026",
    "t": "F-1114",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "seguros-comportamiento-mundo-peru",
    "t": "F-1115",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
-   "t": "F-1116",
-   "k": "cita"
-  },
-  {
-   "s": "conducta-humano-ia",
-   "t": "F-1117",
-   "k": "cita"
-  },
-  {
-   "s": "conducta-humano-ia",
-   "t": "F-1118",
-   "k": "cita"
-  },
-  {
-   "s": "conducta-humano-ia",
-   "t": "F-1119",
-   "k": "cita"
-  },
-  {
-   "s": "conducta-humano-ia",
-   "t": "F-1120",
-   "k": "cita"
-  },
-  {
-   "s": "conducta-humano-ia",
-   "t": "F-1121",
-   "k": "cita"
-  },
-  {
-   "s": "conducta-humano-ia",
-   "t": "F-1122",
-   "k": "cita"
-  },
-  {
-   "s": "conducta-humano-ia",
-   "t": "F-1123",
-   "k": "cita"
-  },
-  {
-   "s": "conducta-humano-ia",
-   "t": "F-1124",
-   "k": "cita"
-  },
-  {
-   "s": "conducta-humano-ia",
-   "t": "F-1125",
-   "k": "cita"
-  },
-  {
-   "s": "conducta-humano-ia",
-   "t": "F-1126",
-   "k": "cita"
-  },
-  {
-   "s": "conducta-humano-ia",
-   "t": "F-1127",
-   "k": "cita"
-  },
-  {
-   "s": "conducta-humano-ia",
+   "s": "seguros-comportamiento-mundo-peru",
    "t": "F-1128",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "seguros-comportamiento-mundo-peru",
    "t": "F-1129",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "seguros-comportamiento-mundo-peru",
    "t": "F-1130",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "seguros-comportamiento-mundo-peru",
    "t": "F-1131",
    "k": "cita"
   },
   {
-   "s": "conducta-humano-ia",
+   "s": "diseno-estrategico-organizacional",
    "t": "F-1132",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1133",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1134",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1135",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1136",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1137",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1138",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1139",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1140",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1141",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1142",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1143",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1144",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1145",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1146",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1147",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1148",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1149",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1150",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1151",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1152",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1153",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1154",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1155",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1156",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1157",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1158",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1159",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1160",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1161",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1162",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1163",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1164",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1165",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1166",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1167",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1168",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1169",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1170",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1171",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1172",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1173",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1174",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1175",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1176",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1177",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1178",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1179",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1180",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1181",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1182",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1183",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1184",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1185",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1186",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1187",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1188",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1189",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1190",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1191",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1192",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1193",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1194",
    "k": "cita"
   }
  ],
@@ -19133,9 +20051,22 @@
     }
    },
    {
+    "fecha": "2026-10-15",
+    "nuevas": 45,
+    "acumuladas": 1021,
+    "AB": 17,
+    "rigor": {
+     "A": 16,
+     "C": 10,
+     "D": 15,
+     "E": 3,
+     "B": 1
+    }
+   },
+   {
     "fecha": "2026-10-25",
     "nuevas": 88,
-    "acumuladas": 1064,
+    "acumuladas": 1109,
     "AB": 52,
     "rigor": {
      "A": 28,
@@ -19146,15 +20077,52 @@
     }
    },
    {
-    "fecha": "2026-12-08",
-    "nuevas": 67,
-    "acumuladas": 1131,
-    "AB": 26,
+    "fecha": "2026-11-30",
+    "nuevas": 5,
+    "acumuladas": 1114,
+    "AB": 5,
     "rigor": {
+     "A": 3,
+     "B": 2
+    }
+   },
+   {
+    "fecha": "2026-12-05",
+    "nuevas": 3,
+    "acumuladas": 1117,
+    "AB": 0,
+    "rigor": {
+     "D": 3
+    }
+   },
+   {
+    "fecha": "2026-12-06",
+    "nuevas": 2,
+    "acumuladas": 1119,
+    "AB": 2,
+    "rigor": {
+     "A": 2
+    }
+   },
+   {
+    "fecha": "2026-12-07",
+    "nuevas": 4,
+    "acumuladas": 1123,
+    "AB": 4,
+    "rigor": {
+     "A": 4
+    }
+   },
+   {
+    "fecha": "2026-12-08",
+    "nuevas": 70,
+    "acumuladas": 1193,
+    "AB": 29,
+    "rigor": {
+     "A": 19,
      "D": 10,
      "B": 10,
      "C": 27,
-     "A": 16,
      "E": 4
     }
    }
@@ -22772,7 +23740,7 @@
      "cites": 469
     },
     "fecha": "2026-12-08",
-    "commit": "264d05e",
+    "commit": "9ebdf91",
     "fuente": "git"
    }
   ],
@@ -22792,7 +23760,7 @@
     "⚔️": 4
    },
    "iterations": 9,
-   "lines": 1124,
+   "lines": 1125,
    "iter_dates": [
     "2026-07-26",
     "2026-07-29",

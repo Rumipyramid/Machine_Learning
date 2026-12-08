@@ -18,6 +18,7 @@ relaciona con qué. Empieza por ahí, no por esta tabla.
 | [`updates/`](updates/) | Reportes quincenales de fortalecimiento + `generate_report.py` (usado por el Action). |
 | [`yopersona/perfil.md`](yopersona/perfil.md) | Perfil profesional del usuario (CV): fuente de verdad para cartas de presentación y asesoría de carrera. |
 | [`lobo/opinion_experto.md`](lobo/opinion_experto.md) | Opinión de negocio acumulada de "El Lobo", refinada contra el ledger de `cronista`. |
+| [`lobo/retos.md`](lobo/retos.md) · [`lobo/predicciones.md`](lobo/predicciones.md) · [`lobo/intuiciones_casos.md`](lobo/intuiciones_casos.md) | Cómo se corrige El Lobo (2026-12-05): retos diarios a sus tesis, predicciones con vencimiento y los casos de lectura detrás de sus 24 heurísticas madre (`lobo/lobo.py`). |
 
 ## Modelo de personas sintéticas — `personas/generador/`
 

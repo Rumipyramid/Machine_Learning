@@ -19,7 +19,7 @@
   Junín y Piura, 2023; no es nacional) [F-1]. Quien desconfía lo atribuye sobre todo a que las aseguradoras **no cumplen
   el servicio ofrecido** (47%); la falta de información es la razón principal de quienes no confían ni desconfían (43%).
   *Verificado el 2026-12-08 en el informe completo: resuelve la duda del 2026-10-25. El 14% atribuido a Ipsos
-  [F-1065, F-1128] no tiene estudio original localizado ni definición conocida; no se usa.*
+  [F-1065, F-1128] no tiene estudio original localizado ni definición conocida; no se usa. Los estudios gremiales de APESEG (2026-11-30) confirman que la confianza en la aseguradora es el primer factor de elección (43%) y que solo ~20% cierra en digital pese a 76% de cotización online [F-1115]: encuestas sectoriales y barómetros generales miden universos distintos con el mismo signo minoritario.*
 - **Tenencia:** En Perú solo **~4 de cada 10** personas tienen o tuvieron un seguro pagado en los
   últimos 2 años. El **SOAT** lidera el conocimiento (94%) [F-1] pero solo **~3.3% de los hogares** tiene
   seguro contra desastres naturales [F-5].

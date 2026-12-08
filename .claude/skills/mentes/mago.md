@@ -14,7 +14,7 @@ Cada elemento de la imagen de Marsella es un paso del trabajo:
 | En la carta | En el método |
 |---|---|
 | **La mesa con las herramientas** | El inventario: qué tiene el cerebro sobre el tema (nodes, fuentes `F-n`, hipótesis, la mesa de `mago.py`) |
-| **Las cuatro herramientas** | Los cuatro registros de evidencia. ⚔️ **Espada** = empírico/académico (`/seeker`, rigor A-B). 🪙 **Oro** = negocio verificable (`/marketer`). 🍷 **Copa** = percepción social (`/gossip`). 🪄 **Bastón** = intuición con oficio (las heurísticas de El Lobo en `research/lobo/opinion_experto.md`, sección "🧠 Intuición acumulada") |
+| **Las cuatro herramientas** | Los cuatro registros de evidencia. ⚔️ **Espada** = empírico/académico (`/seeker`, rigor A-B). 🪙 **Oro** = negocio verificable (`/marketer`). 🍷 **Copa** = percepción social (`/gossip`). 🪄 **Bastón** = intuición con oficio (las heurísticas madre de El Lobo en `research/lobo/opinion_experto.md`, sección "🧠 Intuición acumulada", con sus casos en `research/lobo/intuiciones_casos.md`) |
 | **El sombrero de lemniscata (∞)** | Ver los lazos: puentes entre nodes, conceptos compartidos, cadenas de causa |
 | **La mano que sube / la que baja** | La prueba de realidad: toda conexión que sube como idea tiene que bajar como hecho (ledger) o como intuición declarada |
 | **La pata de la mesa que no se ve** | Lo que falta: el registro ausente y el hecho que nadie tiene |

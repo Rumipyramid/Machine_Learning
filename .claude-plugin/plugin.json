@@ -1,8 +1,8 @@
 {
   "name": "rumipyramid-skills",
-  "displayName": "Rumipyramid Skills",
-  "version": "1.0.0",
-  "description": "Skills personales de investigación (seeker/gossiper/marketer/trinidad/contexto-peruano), gestión de proyecto (beholder/actualizar/cronista/codice/many-brains), personas sintéticas de seguros (lapuerta) y presentaciones (rimac-slides/presentaciones-rimac/cerrajero), además de mentes arquetípicas para releer respuestas (mentes: El Mago, La Papisa).",
+  "displayName": "Rumipyramid — Segundo Cerebro, Mu y Simulación",
+  "version": "2.0.0",
+  "description": "Ecosistema de 22 skills y 3 agentes para investigación trazable en tres pistas (trinidad, seeker, gossiper, marketer, contexto-peruano), gobierno del segundo cerebro y panel Mu (mu, razonar-mu, grafo, criterio, sintetizar, codice, cronista, actualizar, beholder, many-brains), usuarios sintéticos de seguros (lapuerta, cerrajero), revisión crítica y redacción experta (mentes: El Mago y La Papisa, edipo2, chacal) y presentaciones ejecutivas (presentaciones-rimac, rimac-slides).",
   "author": {
     "name": "Rumipyramid"
   },

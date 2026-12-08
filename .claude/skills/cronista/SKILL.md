@@ -17,6 +17,18 @@ description: >-
 
 # 📜 El Cronista — Registro de evidencia del códice
 
+## Dónde está el cerebro (leer antes de usar cualquier ruta)
+Las rutas de esta skill (`research/…`, `.claude/skills/…`) son relativas a la **raíz del cerebro de Mu**, no al
+proyecto que esté abierto. Ubica esa raíz en este orden:
+1. Si el directorio actual tiene `research/alma.md`, la raíz es el directorio actual (estás en el repo del cerebro).
+2. Si no, la raíz es `$MU_HOME` o, si no está definida, `~/mu-cerebro`.
+3. Si esa carpeta no existe, clónala: `git clone --depth 1 https://github.com/Rumipyramid/Machine_Learning ~/mu-cerebro`.
+   Si existe, actualízala con `git -C ~/mu-cerebro pull --ff-only`; si falla, sigue con esa copia y dilo.
+
+Antepón la raíz a cada ruta (por ejemplo, `python ~/mu-cerebro/research/grafo/mu.py`). Fuera del repo del cerebro,
+esa copia es **de solo lectura**: no edites ni commitees en ella. Si la tarea registra fuentes o cambia nodes,
+avísale al usuario que eso se hace en una sesión con `Rumipyramid/Machine_Learning` conectado.
+
 El Cronista es el archivero que acompaña al códice. Cada vez que usas **evidencia
 referenciable** para **crear** (una investigación, un dato, un esquema, un modelo)
 o para **fundamentar** (un supuesto, una decisión, una afirmación), el Cronista
@@ -147,3 +159,7 @@ Cuando crees el archivo por primera vez, úsalo exactamente con esta estructura:
   registrada y marcada como tal es más útil que un dato sin origen.
 - Mantén el ledger **sincronizado con `CLAUDE.md`**: si el archivo cambia de ruta,
   actualiza el mapa de archivos del códice.
+- **Avisos de El Lobo.** Lo que El Lobo nota al leer una fuente y que la ficha no recoge llega como fila `abierto` en
+  `research/lobo/pendientes_cronista.md`. La revisión profunda (`research/fuentes/revision_profunda.md`) cierra hasta
+  5 por corrida, empezando por las más viejas: `aplicado`, `descartado` o `requiere autorización` (cifras, hallazgos,
+  rigor o URL), con una nota.

@@ -1,0 +1,101 @@
+{
+ "fecha": "2026-11-30",
+ "f_ids": [
+  "F-1095",
+  "F-1096",
+  "F-1097",
+  "F-1098",
+  "F-1099",
+  "F-1100",
+  "F-1101",
+  "F-1102"
+ ],
+ "entidades": [
+  {
+   "id": "pasivo_contable_puntos_retail",
+   "nombre": "Pasivo contable diferido por puntos pendientes de canje",
+   "tipo": "metrica"
+  },
+  {
+   "id": "programas_puntos_retail_latam",
+   "nombre": "Programas de puntos de retail en Latinoamérica (CMR/Fpuntos, Puntos Cencosud, Monedero)",
+   "tipo": "intervencion"
+  }
+ ],
+ "triples": [
+  {
+   "s": "starbucks_rewards",
+   "p": "es_tipo_de",
+   "o": "programa_lealtad_retail",
+   "f": "F-1095",
+   "apoyo": "Starbucks 10-K FY2016: documenta el cambio a 2 estrellas por dólar y 125 por premio en EE.UU. y Canadá, sin reportar gasto incremental por miembro.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "starbucks_rewards",
+   "p": "asocia_con",
+   "o": "ventas_retail",
+   "f": "F-1096",
+   "apoyo": "Motley Fool (2016-2017): en el primer trimestre tras cambiar Starbucks Rewards, el gasto por miembro no saltó como preveía la gerencia.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "starbucks_rewards",
+   "p": "tiene_limite",
+   "o": "lim_autoseleccion",
+   "f": "F-1097",
+   "apoyo": "Joy.so (2026): cita 35,5 M de miembros activos y ~60% de ingresos en tiendas propias, cifra que mide volumen de miembros pero no efecto incremental.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "membresia_pago_retail",
+   "p": "tiene_limite",
+   "o": "autoseleccion_participantes",
+   "f": "F-1098",
+   "apoyo": "CIRP (2025): miembros de Amazon Prime gastan ~2x que no miembros, pero CIRP advierte que no separa efecto causal de autoselección.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "inkafarma_mifarma",
+   "p": "aplica_a",
+   "o": "programas_puntos_retail_latam",
+   "f": "F-1099",
+   "apoyo": "Peru Retail (2020): Monedero del Ahorro supera 12 M de inscritos e InRetail reporta +9,6% de ingresos 3T2020 sin aislar efecto del programa.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "programas_puntos_retail_latam",
+   "p": "es_tipo_de",
+   "o": "programa_lealtad_retail",
+   "f": "F-1100",
+   "apoyo": "Peru Retail (2026): Puntos Cencosud duplica acumulación y reduce el umbral mínimo de canje buscando mayor frecuencia, sin evaluación publicada.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "programas_puntos_retail_latam",
+   "p": "parte_de",
+   "o": "diseno_programa_lealtad",
+   "f": "F-1101",
+   "apoyo": "Peru Retail (2026): Falabella reemplaza CMR Puntos por Fpuntos para integrar su ecosistema regional, sin métricas de efecto publicadas.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "pasivo_contable_puntos_retail",
+   "p": "mide",
+   "o": "programas_puntos_retail_latam",
+   "f": "F-1102",
+   "apoyo": "Diario Financiero (2011): Falabella, Cencosud y Ripley acumulaban más de US$60 M en pasivos por puntos por canjear (costo contable, no retorno).",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  }
+ ],
+ "discrepancias": [],
+ "notas": "Barrido semántico de lealtad y gamificación en retail (4/5): pista de negocio y casos LatAm F-1095..F-1102."
+}
