@@ -22738,20 +22738,20 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1064,
+    "fuentes": 1131,
     "rigor": {
-     "B": 195,
-     "A": 347,
-     "C": 230,
-     "D": 234,
+     "B": 205,
+     "A": 363,
+     "C": 257,
+     "D": 244,
      "?": 15,
-     "E": 43
+     "E": 47
     },
     "nodes": 30,
     "outputs": 5,
     "wikilinks": 230,
     "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 1027,
+    "fuentes_citadas_en_nodes": 1094,
     "diseno": {
      "hyp": {
       "abierta": 16,
@@ -22769,10 +22769,10 @@
      },
      "iterations": 9,
      "lines": 1124,
-     "cites": 444
+     "cites": 469
     },
     "fecha": "2026-12-08",
-    "commit": "c666d86",
+    "commit": "264d05e",
     "fuente": "git"
    }
   ],
