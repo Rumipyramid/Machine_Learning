@@ -99,3 +99,7 @@
 | 2026-12-07 | F-987 | F-987 puede completar el título («Design centrality, design investments and innovation performance: an empirical analysis of European firms») y el DOI 10.1093/icc/dtz046 | abierto |  |
 | 2026-12-07 | F-916 | F-916 debe verificar g=0,25 en conducta contra el texto completo (la búsqueda solo confirmó cognitivo 0,49 y motivacional 0,36) | abierto |  |
 | 2026-12-07 | F-1122, F-1123, F-1124 | Verificar volumen y páginas (anotados de memoria del registro bibliográfico) y la cifra r≈−0,13 de F-1122 en el artículo | abierto |  |
+| 2026-12-08 | F-163 | Verificar la cifra US$21.000 a 39.000 millones contra el texto del artículo (no se halló en línea) y anotar que proviene de una firma de estudios de mercado, no de la SOA | abierto |  |
+| 2026-12-08 | F-990 | Agregar el DOI 10.1111/caim.12153 | abierto |  |
+| 2026-12-08 | F-1125, F-1126 | Verificar autores completos y páginas contra la versión publicada (F-1125 leído por el documento de trabajo del NBER; F-1126 por el resumen de J-PAL) | abierto |  |
+

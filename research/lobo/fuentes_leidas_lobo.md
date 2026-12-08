@@ -390,3 +390,6 @@
 | F-33 | 🔵 B | 2026-12-07 | Intuición 364 — utilidad récord y precios en baja conviven; la renovación mira adelante (comunicados de Munich Re oct-nov 2026; lectura débil) |
 | F-987 | 🟢 A | 2026-12-07 | Intuición 365 — el diseño rinde por posición, no por dosis; solo la inversión intensa se ve en ventas (IDEAS, Trento y JRC; lectura débil) |
 | F-916 | 🟢 A | 2026-12-07 | Intuición 366 — el efecto de la gamificación sobre la conducta es el más chico y frágil (resumen en Springer; lectura débil) |
+| F-163 | 🟡 C | 2026-12-08 | Intuición 367 — un tamaño de mercado citado de una consultora no hereda el rigor de quien lo cita; buscar la base medida (presentación del NCOIL y nota de la CAS; artículo no hallado; lectura débil) |
+| F-990 | 🔵 B | 2026-12-08 | Intuición 368 — el mismo método toma seis formas; medir la práctica que cambió, no el nombre (registro de Chalmers; lectura débil) |
+| F-1028 | 🟢 A | 2026-12-08 | Intuición 369 — lo circular rentable puede subir la producción total; medir el total (resumen de Wiley y citas; lectura débil) |

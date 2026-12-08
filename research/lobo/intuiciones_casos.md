@@ -6489,3 +6489,31 @@ F-916 (Sailer y Homner, *Educational Psychology Review* 32:77-112, 2020). En apr
 - **Conexión razonada, no forzada:** sostiene la tesis 28 (en lealtad mueve el programa bien diseñado, no el juego). No cambia ninguna confianza.
 - **Heurística madre:** 1 (Un efecto famoso no es un parámetro: antes de diseñar sobre él, buscar la réplica grande)
 - **Lectura:** débil
+
+### 367. Un tamaño de mercado que solo vive en la cita de otro no es un dato: es un rumor con membrete
+F-163 (Cappelletti, Society of Actuaries, boletín de enero de 2026). La ficha dice que el mercado de seguros paramétricos pasaría de unos US$21.000 millones en 2026 a US$39.000 millones en 2030. La búsqueda no encontró el texto del artículo: solo una presentación del NCOIL (abril de 2026) que lo cita y aclara que la cifra viene de una firma de estudios de mercado. Otra fuente actuarial, la Casualty Actuarial Society, da primas brutas de US$11.700 millones en 2021 y unos US$16.200 millones en 2024, una base bastante menor.
+**Heurística:** cuando una asociación profesional repite el tamaño de mercado de una consultora, el rigor de la asociación no se transfiere a la cifra. Antes de dimensionar un producto paramétrico con un número así, buscar la base medida (primas suscritas) y no la proyección; la diferencia entre ambas suele ser el optimismo del vendedor del informe.
+- **Fuente:** F-163 (🟡C según el ledger; boletín de asociación actuarial)
+- **Leído a fondo:** 2026-12-08 (`WebSearch`; el artículo no apareció; solo la presentación del NCOIL que lo cita y una nota de la Casualty Actuarial Society; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la tesis 11 reformulada (el paramétrico se justifica hoy por reaseguro barato, no por un mercado que explota) y matiza la tesis 4 (brecha sísmica): el tamaño global del paramétrico no dice nada del Perú. No cambia ninguna confianza.
+- **Heurística madre:** 7 (Quien publica la cifra tiene un interés: rebajarla, no descartarla)
+- **Lectura:** débil
+
+### 368. Cuando seis empresas definen el mismo método de seis maneras, comprar «el método» no dice qué se compró
+F-990 (Carlgren, Rauth y Elmquist, *Creativity and Innovation Management* 25(1):38-57, 2016; DOI 10.1111/caim.12153). Con entrevistas en seis organizaciones grandes, el *design thinking* aparece distinto en cada una. Comparten cinco temas: foco en el usuario, encuadre del problema, visualización, experimentación y diversidad; cada uno se baja a principios, prácticas y técnicas. Un trabajo hermano de los mismos autores en cinco empresas halla que los tropiezos aparecen justo en esos cinco temas.
+**Heurística:** un método de diseño no se evalúa por su nombre sino por qué práctica concreta cambió en el equipo. Para defender diseño estratégico en una aseguradora, nombrar la práctica (encuadrar el problema antes de construir, probar con clientes antes de lanzar) y medir esa, no «adoptar design thinking».
+- **Fuente:** F-990 (🔵B según el ledger; estudio cualitativo arbitrado)
+- **Leído a fondo:** 2026-12-08 (`WebSearch`; registro de Chalmers y fichas bibliográficas; el texto completo no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la tesis 21 (el valor del diseño se argumenta por mecanismo, no por multiplicador) y la lección del caso 362 (lo que replica es la poda temprana). Responde en parte el tema del backlog de Mu sobre relevancia actual del diseño estratégico. No cambia ninguna confianza.
+- **Heurística madre:** 8 (Un marco, un mapa o una revisión no son un efecto)
+- **Lectura:** débil
+
+### 369. Lo circular que da ganancia puede producir más, no menos: el beneficio ambiental hay que medirlo en el total
+F-1028 (Zink y Geyer, *Journal of Industrial Ecology* 21(3):593-602, 2017). Reciclar, reusar o reacondicionar puede aumentar la producción total y anular el beneficio ambiental, por dos vías: lo secundario no reemplaza bien a lo nuevo y, al bajar precios, se consume más. Los autores proponen formas de evitarlo, pero dudan de que una empresa con fines de lucro las adopte sola. Una mesa redonda de 2025 en la misma revista retoma el concepto.
+**Heurística:** un programa «verde» que mejora el margen puede empeorar el total; si se promete impacto ambiental, medir el volumen total, no la unidad. Para un asegurador, vender pólizas con reparación en vez de reemplazo baja el siniestro unitario, pero el reclamo de sostenibilidad solo se sostiene si no empuja más consumo.
+- **Fuente:** F-1028 (🟢A según el ledger; artículo conceptual arbitrado)
+- **Leído a fondo:** 2026-12-08 (`WebSearch`; resumen de Wiley vía catálogos, registro de LMU y citas en *Journal of Cleaner Production* 2021; lectura débil, declarada)
+- **Conexión razonada, no forzada:** matiza la tesis 5 (ESG como diferenciador de marca): un reclamo ambiental que el total desmiente es riesgo reputacional. No cambia ninguna confianza.
+- **Heurística madre:** 2 (El promedio esconde: pedir el desglose antes de creer la cifra)
+- **Lectura:** débil
+

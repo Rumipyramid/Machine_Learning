@@ -19,7 +19,7 @@
 
 ## 🎯 Tesis vigentes
 
-### 1. La divulgación ("explicar mejor") es una palanca de conversión débil — no de crecimiento
+### 1. La divulgación ("explicar mejor") es una palanca de conversión débil — no de crecimiento (matizada el 2026-12-08: la genérica es débil; la personalizada en dinero, no)
 Dos fuentes A independientes (RCT de campo con ~124k usuarios reales + síntesis
 académica canónica) muestran lo mismo: mejorar la comprensión del consumidor casi
 nunca cambia su conducta de compra. Un glosario, una guía o un "explicador" suben
@@ -38,10 +38,24 @@ gente **recorta información en vez de acumularla** al decidir, y "divulgar
 mejor" es la palanca regulatoria más fácil de accionar para un legislador, no
 la que más funciona — riesgo directo para cualquier enfoque tipo "glosario
 oficial" (SBS incluida) que se apoye solo en explicar mejor.
+**Reto del 2026-12-08 (cae en parte):** el titular era demasiado amplio. Lo que falla es
+la divulgación genérica u obligatoria: en México, 77.000 tarjetahabientes recibieron la
+tasa de interés destacada y no cambiaron nada (F-1127). Pero la información que hace la
+cuenta por la persona y la expresa en dinero sí mueve conducta. A jubilados de EE. UU. una
+carta con el costo de su propio plan de medicamentos les subió el cambio de plan de 17% a
+28% y les ahorró unos US$100 al año (F-1125). En préstamos de día de pago, mostrar el costo
+en dólares bajó lo prestado entre 12% y 23% (F-1126). La creencia pesimista de F-9 se rompe
+cuando el número ya está calculado para el cliente. Jugada reformulada: no invertir en
+explicar el producto; invertir en decirle a cada cliente cuánto gana o pierde él, en
+soles, en el momento de decidir (renovación, cotización, comparación).
 - **Evidencia:** F-9 (🟢A, RCT N≈124,000), F-10 (🟢A, síntesis canónica), F-124
-  (🔵B, Comisión Europea, específico de seguros)
-- **Confianza:** Alta
-- **Actualizado:** 2026-07-21
+  (🔵B, Comisión Europea, específico de seguros), F-1127 (🟢A, divulgación de tasas sin
+  efecto en México); en contra del titular: F-1125 (🟢A, carta personalizada sube el
+  cambio de plan en Medicare), F-1126 (🟢A, costo en dólares reduce el endeudamiento)
+- **Confianza:** **Alta** en que la divulgación genérica no convierte; Alta → **Media** en
+  el titular general («explicar mejor es débil»), porque la información personalizada en
+  dinero es la excepción probada.
+- **Actualizado:** 2026-12-08
 
 ### 2. El coaseguro variable es el cuello de botella de comprensión #1 en seguros de salud
 Dos estudios (uno con dos encuestas representativas EE.UU., otro con encuesta
@@ -1263,11 +1277,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 366 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 369 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 363 débiles,
+> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 366 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1282,10 +1296,10 @@ Muchos clásicos de la psicología se encogen o desaparecen cuando varios labora
 ### 2. El promedio esconde: pedir el desglose antes de creer la cifra
 Un efecto promedio puede mezclar segmentos que se mueven en direcciones opuestas, un resultado malo con varios neutros o dimensiones que no se mueven juntas. Si la heterogeneidad es muy alta, no hay un efecto común que promediar: el contexto pesa más que la cifra.
 **Cómo se usa:** Pedir el desglose por segmento, por resultado y por dimensión antes de usar el número.
-- **Casos (20):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363
+- **Casos (21):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369
 - **Fuentes más sólidas:** F-18 (A), F-23 (A), F-42 (A), F-43 (A), F-178 (A), F-219 (A)
-- **Solidez:** provisional — 0 de 20 casos con lectura completa
-- **Último caso:** 363 (2026-12-06)
+- **Solidez:** provisional — 0 de 21 casos con lectura completa
+- **Último caso:** 369 (2026-12-08)
 
 ### 3. Seguir el número hasta la página donde vive
 Los resúmenes de una línea, incluido el propio ledger, a veces invierten el veredicto, juntan dos estudios bajo una URL, atribuyen mal al autor o repiten cifras que no están en la fuente, como el «70% de los cambios fracasa» o el «duplica la retención». Un mito puede sobrevivir décadas a su refutación si a alguien le conviene.
@@ -1322,18 +1336,18 @@ Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua
 ### 7. Quien publica la cifra tiene un interés: rebajarla, no descartarla
 Un resultado auditado por obligación vale más que una cifra que la empresa publica sobre sí misma. El riesgo que una empresa confiesa en su prospecto suele ser honesto. El ahorro calculado por quien dictó la regla es autoevaluación, y el precio de una venta mide la apuesta del comprador, no el desempeño del activo.
 **Cómo se usa:** Separar el dato del incentivo de quien lo publica y buscar la medición de un tercero.
-- **Casos (10):** 74, 75, 108, 114, 135, 136, 170, 293, 353, 361
+- **Casos (11):** 74, 75, 108, 114, 135, 136, 170, 293, 353, 361, 367
 - **Fuentes más sólidas:** F-115 (A), F-305 (A), F-306 (A), F-429 (A), F-591 (A), F-104 (B)
-- **Solidez:** provisional — 0 de 10 casos con lectura completa
-- **Último caso:** 361 (2026-12-06)
+- **Solidez:** provisional — 0 de 11 casos con lectura completa
+- **Último caso:** 367 (2026-12-08)
 
 ### 8. Un marco, un mapa o una revisión no son un efecto
 Los marcos con nombre propio (CFIR, design thinking, cognición encarnada), las revisiones bibliométricas y las teorías canónicas ordenan un campo, pero no prueban que algo funcione. Muchos ya tienen su literatura de malentendidos o una teoría rival que les ganó en una prueba directa.
 **Cómo se usa:** Preguntar qué prueba empírica respalda el mecanismo concreto que se quiere usar, no el marco completo.
-- **Casos (13):** 5, 12, 47, 50, 102, 113, 119, 152, 182, 186, 221, 272, 306
+- **Casos (14):** 5, 12, 47, 50, 102, 113, 119, 152, 182, 186, 221, 272, 306, 368
 - **Fuentes más sólidas:** F-53 (A), F-64 (A), F-122 (A), F-125 (A), F-162 (A), F-239 (A)
-- **Solidez:** provisional — 0 de 13 casos con lectura completa
-- **Último caso:** 306 (2026-11-17)
+- **Solidez:** provisional — 0 de 14 casos con lectura completa
+- **Último caso:** 368 (2026-12-08)
 
 ### 9. Informar no convierte: la estructura y la tarea sí
 Explicar mejor sube la comprensión, no la compra, y el fracaso de la divulgación se repite en muchas industrias. Lo que mueve la conducta es estructurar la comparación o hacer que el cliente opere con sus propios números. Cuando conviene que el cliente escrute antes de decidir, la fricción deliberada sirve más que la claridad.
@@ -1503,3 +1517,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-07** — Sin fuentes nuevas al empezar. Reto a la tesis 13 (divulgación progresiva): **cae en parte**;
   el efecto es chico y la gente falsea datos sensibles (entran F-1121 a F-1124); baja a Media y suma medir la
   veracidad; predicción P10. Casos 364-366 (F-33, F-987, F-916).
+- **2026-12-08** — Sin fuentes nuevas al empezar. Reto a la tesis 1 (divulgación débil): **cae en parte**; la
+  genérica no convierte, pero la información personalizada en dinero sí (entran F-1125 a F-1127); el titular baja a
+  Media; predicción P11. Casos 367-369 (F-163, F-990, F-1028).

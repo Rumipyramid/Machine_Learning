@@ -8,7 +8,7 @@
 
 | Tesis | Título corto | Último reto | Resultado |
 |---|---|---|---|
-| 1 | La divulgación ("explicar mejor") es una palanca de conversión débil | — | — |
+| 1 | La divulgación ("explicar mejor") es una palanca de conversión débil | 2026-12-08 | **Cae en parte:** la divulgación genérica no convierte (F-1127), pero la información personalizada en dinero sí cambia conducta: cambio de plan de 17% a 28% en Medicare (F-1125) y −12% a −23% de endeudamiento (F-1126). Confianza del titular Alta → Media; Alta en la versión genérica. |
 | 2 | El coaseguro variable es el cuello de botella de comprensión #1 en seguros de salud | — | — |
 | 3 | El problema de comprensión es estructural, no generacional | — | — |
 | 4 | La brecha de aseguramiento sísmico en Perú es una categoría de producto casi vacía | — | — |
@@ -63,3 +63,14 @@
   gente falsea u omite datos según su tipo y sensibilidad (F-1124). Veredicto: la tesis medía éxito por volumen de
   datos; para tarificar importa la veracidad, y la evidencia de falsificación la deja sin medir. Confianza: Alta →
   Media en la conversión, Baja en la utilidad del dato sin verificación. Predicción asociada: P10.
+
+- **2026-12-08 · tesis 1 (la divulgación es una palanca débil).** Contraevidencia buscada: experimentos de campo
+  donde dar información sí cambió la conducta de compra o de endeudamiento. En el ledger no había nada en contra
+  (F-124 ya pedía «información bien estructurada»). En la web: en Medicare Parte D, una carta con el costo
+  personalizado subió el cambio de plan de 17% a 28% y bajó el costo esperado unos US$100 al año (Kling y colegas,
+  2012, F-1125); en préstamos de día de pago, mostrar el costo acumulado en dólares redujo lo prestado entre 12% y
+  23% (Bertrand y Morse, 2011, F-1126). A favor de la tesis: en México, la tasa de interés destacada no tuvo efecto
+  en 77.000 tarjetahabientes y los mensajes alternativos solo efectos modestos (Seira y colegas, 2017, F-1127).
+  Veredicto: la tesis acierta con la divulgación genérica y falla con la personalizada. La diferencia es quién hace
+  la cuenta: si el número ya viene calculado para la persona y en dinero, la conducta se mueve. Confianza: Alta →
+  Media en el titular; Alta en la versión genérica. Predicción asociada: P11.
