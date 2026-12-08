@@ -144,9 +144,21 @@
 | 2026-10-08 | `686a858` | 740 | 18 | 4 | 110 | 636 | 2001 | 15 | 20 | 22 |
 | 2026-10-09 | `de3c9ed` | 800 | 19 | 5 | 116 | 694 | 2001 | 15 | 20 | 22 |
 | 2026-10-11 | `614bf74` | 879 | 20 | 5 | 142 | 770 | 2033 | 16 | 20 | 22 |
-| 2026-10-12 | `90d0074` | 976 | 20 | 5 | 158 | 870 | 2215 | 16 | 20 | 22 |
+| 2026-10-12 | `e54ba41` | 800 | 19 | 5 | 116 | 694 | 2001 | 15 | 20 | 22 |
+| 2026-10-13 | `a2dacd5` | 976 | 20 | 5 | 158 | 870 | 2215 | 16 | 20 | 22 |
+| 2026-10-14 | `0798365` | 800 | 19 | 5 | 116 | 694 | 2001 | 15 | 20 | 22 |
+| 2026-10-15 | `d2adac5` | 845 | 20 | 5 | 124 | 738 | 2002 | 15 | 20 | 22 |
 | 2026-10-25 | `f258445` | 1064 | 30 | 5 | 230 | 1027 | 1124 | 16 | 20 | 22 |
-| 2026-12-08 | `9ebdf91` | 1131 | 30 | 5 | 230 | 1094 | 1124 | 16 | 20 | 22 |
+| 2026-10-28 | `91e3195` | 845 | 20 | 5 | 124 | 738 | 2002 | 15 | 20 | 22 |
+| 2026-11-02 | `527a01c` | 1064 | 30 | 5 | 230 | 1027 | 1124 | 16 | 20 | 22 |
+| 2026-11-03 | `b66993f` | 845 | 20 | 5 | 124 | 738 | 2002 | 15 | 20 | 22 |
+| 2026-11-08 | `2b5bc24` | 1064 | 30 | 5 | 230 | 1027 | 1124 | 16 | 20 | 22 |
+| 2026-11-09 | `b36b1e2` | 845 | 20 | 5 | 124 | 738 | 2002 | 15 | 20 | 22 |
+| 2026-11-30 | `39b6f8f` | 1114 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
+| 2026-12-05 | `16f064d` | 1117 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
+| 2026-12-06 | `7cfee77` | 1119 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
+| 2026-12-07 | `5bd2912` | 1123 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
+| 2026-12-08 | `34f8d9a` | 1193 | 31 | 5 | 238 | 1151 | 1125 | 16 | 20 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -170,28 +182,28 @@
 - ✅ Wikilinks **rotos** (destino inexistente): **0**
 - ✅ Nodes **aislados** (sin enlaces): **0**
 - ✅ Nodes **ausentes** de la tabla de `alma.md`: **0**
-- ⚠️ Nodes **más nuevos que su fecha en `alma.md`** (solo se juzga si el último commit es posterior al inicio del historial visible, 2023-04-26; antes es indeterminable): **1** — tendencias-diseno-innovacion (alma 2026-11-30 < git 2026-12-08)
+- ✅ Nodes **más nuevos que su fecha en `alma.md`** (solo se juzga si el último commit es posterior al inicio del historial visible, 2023-04-26; antes es indeterminable): **0**
 - ✅ Outputs que **no citan ningún node** (viola regla 4): **0**
 
 ## 6. Tabla por node
 
 | Node | Líneas | F-n citadas | A/B | Enlaces ent./sal. | Última modif. visible (git) | alma |
 |---|---|---|---|---|---|---|
-| `tendencias-diseno-innovacion` | 1125 | 276 | 141 | 25/25 | 2026-12-08 | 2026-11-30 v4.1 |
-| `diseno-producto-digital` | 781 | 149 | 60 | 5/5 | 2026-10-25 | 2026-11-30 v1.0 |
-| `convergencia-psicologia-economia-ia` | 262 | 123 | 53 | 14/14 | 2026-10-25 | 2026-11-30 v1.0 |
-| `fenomenos-psicologicos` | 562 | 115 | 112 | 11/11 | 2026-10-25 | 2026-11-30 v1.0 |
+| `tendencias-diseno-innovacion` | 1125 | 276 | 141 | 25/25 | 2026-12-08 | 2026-12-08 v4.1 |
+| `diseno-producto-digital` | 781 | 149 | 60 | 5/5 | 2026-11-30 | 2026-11-30 v1.0 |
+| `convergencia-psicologia-economia-ia` | 262 | 123 | 53 | 14/14 | 2026-11-30 | 2026-11-30 v1.0 |
+| `fenomenos-psicologicos` | 562 | 115 | 112 | 11/11 | 2026-11-30 | 2026-11-30 v1.0 |
 | `conducta-humano-ia` | 281 | 90 | 50 | 11/11 | 2026-12-08 | 2026-12-08 v1.1 |
 | `conciencia-cuantica` | 352 | 72 | 36 | 3/3 | 2026-10-10 | 2026-10-10 v1.0 |
 | `fenomeno-el-nino-impacto-personas` | 413 | 59 | 32 | 6/6 | 2026-10-25 | 2026-10-25 v1.1 |
-| `mecanismos-seguros-salud` | 359 | 57 | 35 | 13/13 | 2026-10-25 | 2026-11-30 v1.2 |
+| `mecanismos-seguros-salud` | 359 | 57 | 35 | 13/13 | 2026-11-30 | 2026-11-30 v1.2 |
 | `innovacion-evidencia` | 329 | 55 | 22 | 2/2 | 2026-10-25 | 2026-10-25 v1.0 |
 | `modelo-salud-ia-farmacias-peru` | 674 | 47 | 28 | 7/7 | 2026-10-25 | 2026-10-25 v1.0 |
 | `diseno-estrategico-organizacional` | 136 | 44 | 14 | 3/3 | 2026-12-08 | 2026-12-08 v1.0 |
-| `lealtad-gamificacion-recompensas-retail` | 222 | 44 | 17 | 4/4 | n/d | 2026-11-30 v1.0 |
+| `lealtad-gamificacion-recompensas-retail` | 222 | 44 | 17 | 4/4 | 2026-11-30 | 2026-11-30 v1.0 |
 | `diseno-servicios-politicas-salud` | 57 | 41 | 22 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
 | `seguros-comportamiento-mundo-peru` | 359 | 35 | 18 | 20/20 | 2026-12-08 | 2026-12-08 v1.1 |
-| `proyecto-back-to-basics-ffvv-vida` | 984 | 34 | 30 | 15/15 | 2026-10-25 | 2026-11-30 v1.4 |
+| `proyecto-back-to-basics-ffvv-vida` | 984 | 34 | 30 | 15/15 | 2026-11-30 | 2026-11-30 v1.4 |
 | `transicion-venta-fria-a-opt-in` | 415 | 31 | 12 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
 | `futuro-asesores-seguros-venta-digital` | 392 | 23 | 2 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |
 | `rentabilidad-modelos-seguros` | 86 | 19 | 4 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |
@@ -201,8 +213,8 @@
 | `diseno-producto-fisico-industrial` | 52 | 15 | 10 | 4/4 | 2026-10-25 | 2026-10-25 v1.0 |
 | `diseno-sostenibilidad-circularidad` | 58 | 15 | 7 | 4/4 | 2026-10-25 | 2026-10-25 v1.0 |
 | `diseno-social-participativo` | 59 | 14 | 9 | 3/3 | 2026-10-25 | 2026-10-25 v1.0 |
-| `behavioral-design-estado-disciplina` | 328 | 13 | 12 | 14/14 | 2026-10-25 | 2026-11-30 v1.1 |
-| `recomendaciones-acciones-2026` | 72 | 11 | 2 | 3/3 | 2026-10-25 | 2026-11-30 v1.0 |
+| `behavioral-design-estado-disciplina` | 328 | 13 | 12 | 14/14 | 2026-11-30 | 2026-11-30 v1.1 |
+| `recomendaciones-acciones-2026` | 72 | 11 | 2 | 3/3 | 2026-11-30 | 2026-11-30 v1.0 |
 | `glosario-seguro-vida-peru` | 218 | 8 | 4 | 5/5 | 2026-10-11 | 2026-10-11 v1.0 |
 | `venta-vida-digital-hibrida-latam` | 236 | 8 | 4 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
 | `glosario-seguro-salud-peru` | 198 | 6 | 5 | 6/6 | 2026-10-11 | 2026-10-11 v1.0 |
