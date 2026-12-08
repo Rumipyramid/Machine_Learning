@@ -4,7 +4,7 @@
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
 > Fecha de elaboración: 2026-06-21
-> Última actualización: 2026-10-25 · Versión: v1.1 (amplía alcance: mercado global por ramo)
+> Última actualización: 2026-12-08 · Versión: v1.1 (amplía alcance: mercado global por ramo)
 
 ---
 
@@ -14,11 +14,12 @@
   Latinoamérica (**3.2%**, 2024) y de líderes regionales como Chile (>4.6%). El mercado peruano
   está "por desarrollar" pero crece rápido (CAGR ~12% proyectado 2026-2031).
 - **Confianza:** A nivel global, los seguros son de las industrias **menos confiables** (≈39% de
-  los consumidores confía, vs. 50% en bancos). En Perú la confianza plena ronda el **23-25%** y
-  **~48% desconfía** de las aseguradoras; la principal causa es la **falta de información**.
-  ⚠️ *Verificación 2026-10-25: no se localizó la fuente de "23-25% confía" ni de "48% desconfía". Una encuesta de Ipsos
-  citada en prensa da solo **14%** de confianza en las aseguradoras [F-1065] (rigor D). Usar estas cifras como orden de
-  magnitud ("una minoría confía") hasta encontrar el estudio original.*
+  los consumidores confía, vs. 50% en bancos). En Perú una cuarta parte confía en las aseguradoras (**25%**), pero solo
+  **4%** confía totalmente, y **48% desconfía** (encuesta de la SBS a 1.223 jefes de hogar de Lima, Callao, Arequipa,
+  Junín y Piura, 2023; no es nacional) [F-1]. Quien desconfía lo atribuye sobre todo a que las aseguradoras **no cumplen
+  el servicio ofrecido** (47%); la falta de información es la razón principal de quienes no confían ni desconfían (43%).
+  *Verificado el 2026-12-08 en el informe completo: resuelve la duda del 2026-10-25. El 14% atribuido a Ipsos
+  [F-1065, F-1066] no tiene estudio original localizado ni definición conocida; no se usa.*
 - **Tenencia:** En Perú solo **~4 de cada 10** personas tienen o tuvieron un seguro pagado en los
   últimos 2 años. El **SOAT** lidera el conocimiento (94%) [F-1] pero solo **~3.3% de los hogares** tiene
   seguro contra desastres naturales [F-5].
@@ -137,9 +138,11 @@ Hallazgos de economía conductual aplicados a seguros (incluye países en desarr
   tiene seguro frente a sismos y desastres naturales — crítico en un país altamente sísmico.
 
 ### 3.3 Confianza y percepción
-- **Confianza plena** en aseguradoras (directa): ≈ **23%**.
-- Evolución: confianza creció de **16% (2012)** a **~25%**, pero **~48% sigue desconfiando**.
-- **Causa principal de la desconfianza:** **falta de información**.
+- **Confianza** en aseguradoras: **25%** (4% totalmente + 21% algo); confianza plena: **4%** [F-1].
+- Evolución: la confianza creció de **16% (2012)** a **25% (2023)** y la desconfianza bajó de **78%** a **48%** [F-1].
+- **Causa principal de la desconfianza:** que **no cumplen el servicio ofrecido** (47% de quienes desconfían). La
+  **falta de información** pesa entre los neutrales (43%), no entre quienes desconfían (6%) [F-1]. *Corregido el
+  2026-12-08: antes decía que la falta de información era la causa principal.*
 - **Rol del broker/corredor:** la confianza **sube significativamente** cuando hay intermediación
   de un corredor de seguros (el broker actúa como aliado y traductor de confianza).
 
@@ -157,8 +160,8 @@ Hallazgos de economía conductual aplicados a seguros (incluye países en desarr
 | Parámetro | Mundo / LatAm | Perú |
 |---|---|---|
 | Penetración (primas/PBI) | LatAm 3.2%; Chile 4.6% | **~2.08%** |
-| Confianza plena en aseguradoras | ~39% (global, cross-industria) | **~23-25%** |
-| % que desconfía | — | **~48%** |
+| Confía en aseguradoras (plena) | ~39% (global, cross-industria) | **25%** (plena: **4%**) |
+| % que desconfía | — | **48%** (SBS 2023, 5 regiones) |
 | Tenencia de seguro | Variable | **~40%** (tuvo/tiene en 2 años) |
 | Seguro vs. desastres naturales | Europa 17% (catástrofes) | **~3.3% de hogares** |
 | Brecha de protección | ~US$1.8 billones; 60% pérdidas sin asegurar (2024) | Alta, especialmente sísmica |
@@ -173,7 +176,7 @@ Ideas accionables si el objetivo es modelar o predecir comportamiento de seguros
 1. **Variables predictoras clave:** edad/generación, nivel de ingresos, educación financiera,
    confianza institucional, canal (broker vs. directo), exposición a riesgo (zona sísmica).
 2. **Segmentación conductual:** present bias y procrastinación → features de "intención vs. acción".
-3. **Confianza como mediador:** la falta de información es la palanca #1 en Perú → variables de
+3. **Confianza como mediador:** cumplir lo prometido (siniestros) es la palanca #1 contra la desconfianza en Perú y la información lo es para los indecisos → variables de
    exposición informativa / claridad del producto.
 4. **Oportunidad de mercado:** baja penetración + alto CAGR → modelos de propensión a la compra y
    de cierre de brecha (catástrofes, vida, salud).
@@ -295,7 +298,7 @@ seguro de auto (protección pura) mezcla categorías económicamente distintas b
 
 - **Mercado: crecimiento 2025 sólido, 2026 en duda.** Primas netas de **S/24.034,6 M a dic-2025 (+8,3%)**, con crecimiento esperado de 8%-9% en 2026 (F-482, F-483). **Pero** una nota de prensa sobre datos de la SBS reporta que el sistema cerró el **1S 2026 con primas netas de S/9.451 M, solo +1,1%**, y utilidad conjunta de S/1.391 M, con la mitad de las compañías con ganancias a la baja (F-506; **2026-10-03**: las cifras fueron corroboradas por una segunda búsqueda independiente —incluida utilidad +7,5% sostenida por ingresos por inversiones (+30%), no por el negocio técnico— pero **la tabla oficial de la SBS no pudo abrirse**: sigue siendo 🟡C, con la reserva de que falta contrastar con la SBS). Si se confirma, la expectativa de 8%-9% (y el "CAGR ~12% 2026-2031" de otros pasajes de este node) estaría muy por encima de lo observado.
 - **Penetración reconciliada.** El indicador oscila **2,0%-2,1%** del PBI: 2,06% a setiembre de 2025 (SBS, F-507), ~2,08% en este node y 2,01% estimado al 2T 2026 (F-483) son compatibles. Una cifra de ~2,5% (región 3,0%) de una fuente no identificada corresponde a otra medida. Densidad ~US$212 por habitante; mezcla de primas: Vida 46,4%, Generales 31,0%, SPP 11,8%, Accidentes y Salud 10,8%; 17 compañías.
-- **Resultados de aseguradoras.** Rímac: utilidad neta de **S/85,8 M en el 2T 2026 vs. S/143,4 M (−40%)** y S/208,3 M en el 1S vs. S/232,8 M (−10,5%) (F-504). Mapfre Perú, 1T 2026: primas −1,7% en euros (+0,9% en soles) y **ratio combinado de 102,4% (+7,6 pp)** según la prensa, es decir, pérdida técnica (F-505). ⚠️ *Verificación 2026-10-25: la presentación a analistas de Mapfre parece dar 94,8% en 2026 frente a 102,4% un año antes, lo que sería una mejora y no una pérdida técnica. Cifra en disputa hasta verificarla.* No se hallaron resultados del 2T de Pacífico ni de Interseguro (los datos disponibles eran de 2023-2024).
+- **Resultados de aseguradoras.** Rímac: utilidad neta de **S/85,8 M en el 2T 2026 vs. S/143,4 M (−40%)** y S/208,3 M en el 1S vs. S/232,8 M (−10,5%) (F-504). Mapfre Perú, 1T 2026: primas −1,7% en euros (+0,9% en soles) y **ratio combinado de 102,4%**, frente a 94,8% un año antes (+7,6 pp): pérdida técnica (F-505, F-1067, F-1068, F-1069). Aun así su utilidad subió 24% (14,7 M€), así que el resultado lo sostuvo la parte financiera. *Verificado el 2026-12-08 en el informe de actividad y la presentación a analistas: la duda del 2026-10-25 venía de leer las columnas al revés.* No se hallaron resultados del 2T de Pacífico ni de Interseguro (los datos disponibles eran de 2023-2024).
 - **Regulación y conducta.** En julio de 2026 la SBS actualizó el Reglamento de Infracciones y Sanciones (Res. 01923-2026): las aseguradoras pueden ser sancionadas, entre otros, por **rechazar solicitudes de cobertura sin fundamento o fuera de plazo** (F-484). ⚠️ *Matiz verificado el 2026-10-03 (resumen dirigido a la norma publicada en El Peruano el 24-jul-2026; el texto no se abrió): no es una infracción nueva sino una **reformulación más exigente**. Antes se sancionaba la falta de sustento o la comunicación tardía; ahora es infracción **grave** no comunicar al asegurado el sustento del rechazo dentro del plazo. La norma también agrega infracciones sobre la solvencia de las inversiones de las aseguradoras y sobre productos con componente de ahorro o inversión.* Indecopi confirmó una multa de S/55.000 a Pacífico y a su perito por aplicar condiciones no pactadas (F-485) y, en la Res. 3683-2026, sancionó a una aseguradora que **no acreditó que el asegurado conocía la exclusión de preexistencias** (F-486).
 - **PL 08488.** Registrado el 27-jul-2024 ("Ley que incorpora a las farmacias y boticas al sistema nacional de salud", tres niveles de complejidad) (F-508). **Estado (actualizado 2026-10-03, vía resumen de vLex; portal del Congreso no abierto):** la Comisión de Salud aprobó el **3 de diciembre (2025) un dictamen conjunto con el PL 2522/2021-CR**, pendiente de pasar a la Comisión Permanente. No se verificó si avanzó después ni qué pasó al cerrar el período legislativo 2021-2026.
 - **Lectura.** (1) La presión regulatoria se concentra en el **momento del reclamo y en la explicación previa de las exclusiones**, donde este node ubica la causa de desconfianza. (2) El mercado peruano estaría **desacelerando con rentabilidad técnica presionada** (Rímac −40% en el 2T; Mapfre con ratio combinado >100%): el "mercado por desarrollar que crece rápido" de §3.1 requiere cautela mientras no se confirme el dato del 1S. (3) Con penetración estancada en ~2%, la brecha con la región no se está cerrando.
@@ -345,8 +348,8 @@ oficial. Al citar el crecimiento del mercado, decir cuál de las dos medidas se 
   incluso en mercados mucho más digitalizados.
 - [[tendencias-diseno-innovacion|Tendencias en diseño e innovación: qué tiene impacto real y qué es propuesta]] — su
   hipótesis H8 conecta la evidencia causal sobre *dark patterns* (que casi cuadruplican la
-  aceptación de un plan dudoso) con la causa #1 de desconfianza en seguros en Perú que documenta
-  este node: la falta de información.
+  aceptación de un plan dudoso) con una causa de desconfianza en seguros en Perú que documenta
+  este node: la falta de información (pesa sobre todo entre los indecisos).
 - [[venta-vida-digital-hibrida-latam|Venta de seguros de vida en LATAM (Brasil y región)]] — cubre el panorama regional que aquí se trata solo para Perú; juntos dan el cuadro completo de percepción y canal en la región.
 - [[conducta-humano-ia|Conducta humano-IA]] — las hipótesis HC1/HC6 (explicación de la IA al cliente) son las que habría que probar en el contexto regulatorio y de reclamos de §3.9.
 - [[convergencia-psicologia-economia-ia|Convergencia psicología + economía + IA]] — Lemonade (F-636) y Vitality (F-637, F-638) como únicos casos de conducta + IA en seguros con métricas publicadas; ninguno peruano.

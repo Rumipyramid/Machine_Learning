@@ -58,7 +58,7 @@ completo, no solo el momento del siniestro.
 | Hallazgo | Evidencia | Implicancia de diseño |
 |---|---|---|
 | El 90% de los hogares hará algo: 62% se abastece de comida, 44% de agua y 43% refuerza la vivienda. **En el norte, la prioridad es la vivienda (78%)** | F-771 (🟡 encuesta Kantar, n = 884) | Hay intención de gasto preventivo **sin liquidez**. Un pago anticipado tiene un uso que el hogar ya declaró |
-| Circulan audios y videos falsos que generan pánico; el SENAMHI los desmiente | F-768 (📱) | La marca que **informe con calma** gana confianza. Vender con miedo choca con una confianza en seguros de ~23-25% (node de seguros) y con el Reglamento de Conducta de Mercado (F-786) |
+| Circulan audios y videos falsos que generan pánico; el SENAMHI los desmiente | F-768 (📱) | La marca que **informe con calma** gana confianza. Vender con miedo choca con una confianza en seguros de 25%, y solo 4% plena (SBS 2023, F-1; cifra corregida el 2026-12-08) y con el Reglamento de Conducta de Mercado (F-786) |
 | El Estado ejecutó solo el 30% de la prevención en 2023 y la "Reconstrucción con Cambios" se percibe como un engaño | F-769, F-770 (📱) | El hogar **no espera rescate**: hay espacio para un actor privado confiable, siempre que cumpla |
 | Recibir el dinero **5 días antes** del pico de una inundación redujo 36% la probabilidad de pasar un día sin comer, aumentó la evacuación y evitó deuda cara. **Cuanto antes, mejor** | F-793 (🔬 B, Bangladesh) | El valor está en **pagar antes de la pérdida**, no después del peritaje |
 
