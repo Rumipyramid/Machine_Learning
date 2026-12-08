@@ -197,7 +197,7 @@ Cada pregunta que se le hace a Mu alimenta un **backlog de temas** (regla del us
 - **Clasificación:** tras cada respuesta, una llamada rápida asigna el tema (reutiliza el `tema_id` si ya existe) y la
   cobertura; regla fija: si la respuesta no cita ninguna fuente del ledger, cuenta como **sin cobertura**.
 - **Protocolo:** un tema con **más de 3 consultas sin cobertura** se marca `protocolo: true` (alerta naranja en la página)
-  y la rutina diaria "Protocolo de temas e impacto de Mu" (8:54 Lima, trigger `trig_01A1iWxo1HNptWpthvm5hapP`) le avisa al
+  y la rutina semanal "Protocolo de temas e impacto de Mu" (lunes 8:54 Lima, trigger `trig_01A1iWxo1HNptWpthvm5hapP`; usa `research/grafo/revision_semanal.py` para ver qué cambió y regenerar el backlog, y manda un resumen de una línea cada 4 semanas aunque no haya novedades) le avisa al
   usuario que debe explorarse como conocimiento nuevo, marca `avisado` y regenera el backlog del repo.
 - **Preguntas hechas en una sesión de Claude Code** (no en el artefacto): si la pregunta va dirigida a Mu o a lo que
   sabe el cerebro, regístrala igual con `ArtifactData` `set` en `consultas` (doc_id nuevo, mismo esquema), reutilizando
