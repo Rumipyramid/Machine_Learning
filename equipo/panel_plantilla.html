@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BEHOLDER · panel del equipo</title>
+<title>Beholder · panel del equipo</title>
+<meta name="claude:search" content="Panel de seguimiento de un equipo de diseño, protegido con contraseña. El líder revisa el avance del sprint, alertas, tablero por estado, fichas de capacidad, ausencias, mensajes e iniciativas pendientes de comité. Estética brutalista low-fi en blanco y negro con acento naranja, tipografía monoespaciada.">
 <style>
 :root{--n:#000;--b:#fff;--g:#efefef;--g2:#c8c8c8;--a:#ff3b00;--ok:#000}
 *{box-sizing:border-box}
@@ -145,9 +146,9 @@ dialog label{display:block;margin:10px 0 3px;font-size:11px;text-transform:upper
   <section id="s-archivo"></section>
 
   <div class="pie meta">
-    <span>Beholder v2 · low-fi · datos de Jira al <span id="p-corte"></span> · lo que anotas aquí se guarda solo en este navegador</span>
+    <span>Beholder v2 · low-fi · datos de Jira al <span id="p-corte"></span> · <span id="h-nube"></span></span>
     <span class="fila">
-      <button class="mini" onclick="exportar()">Exportar mis anotaciones</button>
+      <button class="mini" onclick="exportar(this)">Copiar respaldo</button>
       <label class="mini" style="border:2px solid #000;padding:1px 6px;cursor:pointer;font-weight:700">IMPORTAR<input type="file" accept="application/json" hidden onchange="importar(this)"></label>
     </span>
   </div>
@@ -181,12 +182,35 @@ const pct = x => Math.round(x * 100) + '%';
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 
 function cargarEstado() {
-  try { S = JSON.parse(localStorage.getItem(LS)) || {}; } catch { S = {}; SIN_LS = true; }
+  if (!S) { try { S = JSON.parse(localStorage.getItem(LS)) || {}; } catch { S = {}; SIN_LS = true; } }
   S.alertas ??= {}; S.mensajes ??= []; S.iniciativas ??= {}; S.contactos ??= {}; S.checkins ??= {}; S.respaldos ??= {};
   S.fichas ??= JSON.parse(JSON.stringify(D.fichas || {})); S.historial ??= [];
 }
-let SIN_LS = false;
-const guardar = () => { try { localStorage.setItem(LS, JSON.stringify(S)); } catch { SIN_LS = true; } };
+let SIN_LS = false, KEY = null, NUBE = null, tNube = null;
+const guardar = () => { try { localStorage.setItem(LS, JSON.stringify(S)); } catch { SIN_LS = true; } subir(); };
+/* Nube: tus anotaciones viajan cifradas con la misma contraseña a un documento privado de tu cuenta. */
+async function cifrarJSON(o) { const iv = crypto.getRandomValues(new Uint8Array(12));
+  const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, KEY, new TextEncoder().encode(JSON.stringify(o))));
+  const b = u => btoa(String.fromCharCode(...u)); return { iv: b(iv), ct: b(ct) }; }
+async function descifrarJSON(c) { return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(c.iv) }, KEY, b64(c.ct)))); }
+function subir() { if (!NUBE) return; clearTimeout(tNube); tNube = setTimeout(async () => {
+  try { await NUBE.set({ ...(await cifrarJSON(S)), at: new Date().toISOString() }); estadoNube('☁ guardado cifrado en tu cuenta'); }
+  catch { estadoNube('⚠ no se pudo guardar en tu cuenta: queda en este navegador'); } }, 800); }
+function estadoNube(t) { const e = $('#h-nube'); if (e) e.textContent = t; }
+async function conectarNube() {
+  try {
+    if (!window.claude || !window.claude.use) { estadoNube(SIN_LS ? '⚠ sin guardado: ábrelo como artefacto o en el navegador' : 'guardado solo en este navegador'); return; }
+    estadoNube('conectando con tu cuenta…');
+    const [db, user] = await Promise.all([window.claude.use('db'), window.claude.use('user')]);
+    if (!db || !user) { estadoNube('guardado solo en este navegador'); return; }
+    const uid = await user.id(), doc = db.collection('data/users/' + uid).doc('beholder');
+    const snap = await Promise.race([doc.get(), new Promise((_, no) => setTimeout(() => no(new Error('tiempo')), 10000))]);
+    if (snap.exists) { const otro = await descifrarJSON(snap.data()); S = otro; cargarEstado(); try { localStorage.setItem(LS, JSON.stringify(S)); } catch {} render(); }
+    else if (snap.metadata && snap.metadata.fromCache) { estadoNube('guardado solo en este navegador (sin respuesta de tu cuenta)'); return; }
+    NUBE = doc; estadoNube('☁ sincronizado y cifrado en tu cuenta');
+    if (!snap.exists && (S.historial.length || S.mensajes.length || Object.keys(S.iniciativas).length)) subir();
+  } catch { estadoNube('guardado solo en este navegador'); }
+}
 /* Historial del Beholder: todo cambio queda registrado; se conservan los últimos 15 días. */
 function log(clave, campo, antes, despues, tipo = 'normal') {
   const ahora = new Date(), lim = new Date(ahora - 15 * 864e5).toISOString();
@@ -206,7 +230,8 @@ async function abrirPanel() {
   try {
     const base = await crypto.subtle.importKey('raw', new TextEncoder().encode($('#clave').value.trim()), 'PBKDF2', false, ['deriveKey']);
     const k = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64(CAJA.sal), iterations: CAJA.iter, hash: 'SHA-256' },
-      base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+      base, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+    KEY = k;
     const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(CAJA.iv) }, k, b64(CAJA.ct));
     D = JSON.parse(new TextDecoder().decode(pt));
   } catch (err) {
@@ -434,7 +459,7 @@ function vMensajes() {
   const ms = S.mensajes.slice().reverse();
   $('#s-mensajes').innerHTML = `<h2><span class="num">06</span> Mensajes</h2>
     <div class="fila" style="margin-bottom:12px"><button onclick="componerLibre('','Aviso','')">Nuevo mensaje</button>
-    <span class="meta">Registro de avisos entre el equipo: de ti a una persona, o de una persona a otra (por ejemplo, un pedido o un bloqueo que te contaron). Se guarda en este navegador; el envío real es por correo, Teams o copiando el texto.</span></div>
+    <span class="meta">Registro de avisos entre el equipo: de ti a una persona, o de una persona a otra (por ejemplo, un pedido o un bloqueo que te contaron). Se guarda cifrado con tu contraseña; el envío real es por Teams, correo o copiando el texto.</span></div>
     ${ms.length ? ms.map(m => `<div class="msg ${m.atendido ? 'atendido' : ''}">
       <div class="fila" style="justify-content:space-between"><span><span class="tag">${esc(m.tipo)}</span><b>${esc(m.de)} → ${esc(m.para)}</b> <span class="meta">${corta(m.fecha)}${m.via ? ' · vía ' + esc(m.via) : ''}</span></span>
       <span class="fila"><button class="mini" onclick="copiar(S.mensajes[${S.mensajes.indexOf(m)}].texto)">Copiar</button><button class="mini" onclick="S.mensajes[${S.mensajes.indexOf(m)}].atendido=!S.mensajes[${S.mensajes.indexOf(m)}].atendido;guardar();render()">${m.atendido ? 'Reabrir' : 'Atendido'}</button></span></div>
@@ -547,7 +572,7 @@ function vFichas() {
 function vHistorial() {
   const hs = S.historial.slice().reverse();
   $('#s-historial').innerHTML = `<h2><span class="num">08</span> Historial · últimos 15 días</h2>
-    <p class="meta">Cada cambio que haces en el panel queda aquí: fichas, respaldos, alertas, decisiones del comité y fechas de los planes. Lo que tiene más de 15 días se purga; para guardarlo, exporta tus anotaciones. Las fechas proyectadas son campos controlados: como owner, tu cambio queda aprobado.</p>
+    <p class="meta">Cada cambio que haces en el panel queda aquí: fichas, respaldos, alertas, decisiones del comité y fechas de los planes. Lo que tiene más de 15 días se purga; para guardarlo, copia el respaldo. Las fechas proyectadas son campos controlados: como owner, tu cambio queda aprobado.</p>
     ${hs.length ? `<table><tr><th>Fecha/hora</th><th>Autor</th><th>Clave</th><th>Campo</th><th>Antes</th><th>Después</th><th>Tipo</th><th>Estado</th></tr>
     ${hs.map(h => `<tr><td>${h.at.slice(0, 16).replace('T', ' ')}</td><td>${esc(h.autor)}</td><td>${esc(h.clave)}</td><td>${esc(h.campo)}</td><td>${esc(h.antes)}</td><td>${esc(h.despues)}</td><td>${esc(h.tipo)}</td><td>${esc(h.estado)}</td></tr>`).join('')}</table>` : '<div class="vacio">Sin cambios en los últimos 15 días.</div>'}`;
 }
@@ -570,19 +595,22 @@ function componerLibre(para, tipo, texto, alerta = '') {
     <label>Mensaje</label><textarea id="m-txt" style="min-height:120px">${esc(texto)}</textarea>
     <div class="fila" style="margin-top:12px">
       <button onclick="enviar('copiar','${alerta}')">Copiar y registrar</button>
-      <button onclick="enviar('correo','${alerta}')">Correo</button>
-      <button onclick="enviar('teams','${alerta}')">Teams</button>
       <button onclick="enviar('','${alerta}')">Solo registrar</button>
-    </div><p class="meta">Correo y Teams usan el contacto guardado en Personas. Sin contacto, se abre vacío el destinatario.</p>`);
+    </div>
+    <div class="fila" style="margin-top:10px"><span class="meta">Enviar por:</span>
+      <a id="m-teams" target="_blank" rel="noopener">Teams ↗</a> · <a id="m-correo">correo ↗</a> <span class="meta" id="m-dest"></span></div>
+    <p class="meta">Teams y correo usan el contacto guardado en Personas y se abren fuera de esta página. Después pulsa «Solo registrar» para dejar constancia. El panel nunca da un mensaje por enviado.</p>`);
+  const act = () => { const para = $('#m-para').value, txt = $('#m-txt').value.trim();
+    const dest = para === 'Todo el equipo' ? D.personas.map(p => S.contactos[p]).filter(Boolean).join(',') : (S.contactos[para] || '');
+    $('#m-teams').href = `https://teams.microsoft.com/l/chat/0/0?users=${encodeURIComponent(dest)}&message=${encodeURIComponent(txt)}`;
+    $('#m-correo').href = `mailto:${dest}?subject=${encodeURIComponent('[' + $('#m-tipo').value + '] ' + D.sprint.id)}&body=${encodeURIComponent(txt)}`;
+    $('#m-dest').textContent = dest ? '→ ' + dest : '(sin correo guardado)'; };
+  ['m-para', 'm-tipo', 'm-txt'].forEach(i => $('#' + i).addEventListener('input', act)); act();
 }
 function enviar(via, alerta) {
   const m = { de: $('#m-de').value, para: $('#m-para').value, tipo: $('#m-tipo').value, texto: $('#m-txt').value.trim(), fecha: HOY, via, atendido: false };
   if (!m.texto) return;
-  const dest = m.para === 'Todo el equipo' ? D.personas.map(p => S.contactos[p]).filter(Boolean).join(',') : (S.contactos[m.para] || '');
-  const asunto = `[${m.tipo}] ${D.sprint.id}`;
   if (via === 'copiar') copiar(m.texto);
-  if (via === 'correo') window.open(`mailto:${dest}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(m.texto)}`);
-  if (via === 'teams') window.open(`https://teams.microsoft.com/l/chat/0/0?users=${encodeURIComponent(dest)}&message=${encodeURIComponent(m.texto)}`, '_blank');
   S.mensajes.push(m);
   if (alerta) S.alertas[alerta] = { estado: 'avisada', fecha: HOY };
   guardar(); dlg.close(); render();
@@ -593,12 +621,11 @@ function checkin(p) {
     <label>Carga percibida</label><select id="c-c"><option>baja</option><option selected>adecuada</option><option>alta</option><option>insostenible</option></select>
     <label>Notas (bloqueos, pedidos, desarrollo)</label><textarea id="c-n"></textarea>
     <div class="fila" style="margin-top:12px"><button onclick="(S.checkins['${esc(p)}']??=[]).push({fecha:HOY,animo:+$('#c-a').value,carga:$('#c-c').value,nota:$('#c-n').value.trim()});guardar();dlg.close();render()">Guardar</button></div>
-    <p class="meta">Privado: se guarda solo en este navegador.</p>`);
+    <p class="meta">Privado: se guarda cifrado con tu contraseña.</p>`);
 }
-function copiar(t) { navigator.clipboard?.writeText(t).catch(() => {}); }
-function exportar() { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' }));
-  a.download = `equipo-anotaciones-${HOY}.json`; a.click(); }
-function importar(inp) { const f = inp.files[0]; if (!f) return; f.text().then(t => { S = JSON.parse(t); guardar(); cargarEstado(); render(); }); }
+function copiar(t) { try { navigator.clipboard.writeText(t).catch(() => {}); } catch {} }
+function exportar(b) { copiar(JSON.stringify(S, null, 1)); b.textContent = 'Respaldo copiado'; setTimeout(() => b.textContent = 'Copiar respaldo', 2000); }
+function importar(inp) { const f = inp.files[0]; if (!f) return; f.text().then(t => { S = JSON.parse(t); cargarEstado(); guardar(); render(); }); }
 
 /* ---------- arranque ---------- */
 function render() { vPulso(); vAlertas(); vTablero(); vPersonas(); vFichas(); vAusencias(); vMensajes(); vQ1(); vHistorial(); vArchivo(); nav(); }
@@ -609,8 +636,8 @@ function iniciar() {
   $('#h-sub').textContent = `${D.sprint.id} · ${D.sprint.rango} · ${D.personas.length} personas`;
   $('#h-hoy').textContent = 'hoy ' + corta(HOY);
   $('#p-corte').textContent = corta(D.sprint.corte);
-  if (SIN_LS) $('#h-sub').textContent += ' · ⚠ este visor no guarda tus anotaciones: ábrelo en el navegador';
   render();
+  conectarNube();
 }
 </script>
 </body>

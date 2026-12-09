@@ -66,8 +66,9 @@ Archivo (el tablero v1, su historial y las bitácoras).
    - **Bitácora de la conversación** (qué avanzó, bloqueos, riesgos, cambios de fecha y su aprobación) → entrada con
      tema `Bitácora Beholder`; aparece en Archivo.
 3. **Regenera** con `EQUIPO_CLAVE=<contraseña> python equipo/build_panel.py`, corre `python equipo/equipo.py check`,
-   commitea `equipo/` (solo texto cifrado) y **envía `equipo/panel.html` como archivo** al usuario. Un link al blob de
-   GitHub no sirve: el HTML no se renderiza ahí.
+   commitea `equipo/` (solo texto cifrado) y **republica `equipo/panel.html` como `index.html` del artefacto**
+   https://claude.ai/artifact/J4aahP3aGMvbHqom6GHbmk (publish_files, modo patch); ese es el link del tablero. Un link
+   al blob de GitHub no sirve: el HTML no se renderiza ahí.
 4. **Gobernanza:** igual que en v1. Los cambios de fecha proyectada necesitan aprobación del owner (el líder, ver la
    configuración archivada en E-7); se anotan en la bitácora con su estado. En el panel, lo que cambia el líder queda
    aprobado y se registra en su Historial de 15 días. Lo que el líder anota en el panel vive en su navegador: si te

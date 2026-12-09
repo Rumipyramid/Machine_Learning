@@ -46,3 +46,10 @@ EQUIPO_CLAVE=<contraseña> python equipo/build_panel.py   # regenera panel.html 
 
 Las alertas salen de reglas fijas (Jira sin movimiento, historia tarde, desestimada abierta, te espera, cobertura,
 capacidad, cierre, datos viejos), escritas en la pestaña Alertas.
+
+## Artefacto
+
+El panel vive también como artefacto privado: https://claude.ai/artifact/J4aahP3aGMvbHqom6GHbmk (slug
+`J4aahP3aGMvbHqom6GHbmk`). Ahí las anotaciones del líder se guardan **cifradas con la contraseña** en un documento
+privado de su cuenta (`db`, ruta `data/users/<id>/beholder`), así que siguen al líder entre dispositivos. Tras
+regenerar `panel.html`, se republica como `index.html` del artefacto (publish_files, modo patch).
