@@ -1,6 +1,6 @@
 {
- "_nota": "Examen fijo de calidad de Mu. Cada pregunta trae el nodo que debería usar, fuentes clave (basta que aparezca una), ideas que la respuesta debe contener (expresiones regulares, sin tildes ni mayúsculas) y afirmaciones que no debe hacer. Las respuestas de referencia las redactó Claude a partir de los nodos el 2026-10-25: el usuario debe revisarlas y corregirlas; una vez revisada, poner revisada: true. Cambiar una pregunta invalida la comparación con corridas anteriores: agregar en vez de editar. \"nodo\" puede ser una lista de nodos aceptables (desde 2026-10-25, cuando el nodo de diseño se dividió en nodos de dominio). v1.1 (2026-10-25): Q03 y Q05 recalibradas tras la primera corrida (falso positivo de \"no demuestra\" y sinónimos de confianza); las dos corridas de respuestas se recalificaron con v1.1. v1.2 (2026-10-25/27): se agregan Q21-Q24, preguntas de prioridad, decisión y comparación que exigen criterio explícito e implicación para el equipo.",
- "version": 1.2,
+ "_nota": "Examen fijo de calidad de Mu. Cada pregunta trae el nodo que debería usar, fuentes clave (basta que aparezca una), ideas que la respuesta debe contener (expresiones regulares, sin tildes ni mayúsculas) y afirmaciones que no debe hacer. Las respuestas de referencia las redactó Claude a partir de los nodos el 2026-10-25: el usuario debe revisarlas y corregirlas; una vez revisada, poner revisada: true. Cambiar una pregunta invalida la comparación con corridas anteriores: agregar en vez de editar. \"nodo\" puede ser una lista de nodos aceptables (desde 2026-10-25, cuando el nodo de diseño se dividió en nodos de dominio). v1.1 (2026-10-25): Q03 y Q05 recalibradas tras la primera corrida (falso positivo de \"no demuestra\" y sinónimos de confianza); las dos corridas de respuestas se recalificaron con v1.1. v1.2 (2026-10-25/27): se agregan Q21-Q24, preguntas de prioridad, decisión y comparación que exigen criterio explícito e implicación para el equipo. v1.3 (2026-12-08): Q07 recalibrada tras verificar la cifra de confianza en el informe original de la SBS.",
+ "version": "1.3",
  "preguntas": [
   {
    "id": "Q01",
@@ -123,16 +123,20 @@
    "id": "Q07",
    "pregunta": "¿Cuánto confían los peruanos en las aseguradoras y por qué desconfían?",
    "nodo": "seguros-comportamiento-mundo-peru",
-   "fuentes": [],
-   "debe": [
-    "(2[345]|un cuarto)",
-    "(48|casi la mitad)",
-    "(informacion)"
+   "fuentes": [
+    "F-1"
    ],
-   "no_debe": [],
-   "referencia": "Solo cerca de un cuarto confía plenamente (23-25%) y alrededor de 48% desconfía; la causa principal es la falta de información. El corredor eleva la confianza.",
+   "debe": [
+    "(25|un cuarto|una cuarta parte)",
+    "(48|casi la mitad)",
+    "(no cumpl|servicio ofrecido|cumplir lo prometido|siniestro)"
+   ],
+   "no_debe": [
+    "23-25%"
+   ],
+   "referencia": "Una cuarta parte confía (25%), pero solo 4% confía plenamente, y 48% desconfía (encuesta de la SBS de 2023 en cinco regiones, no nacional). Quien desconfía cita sobre todo que las aseguradoras no cumplen el servicio ofrecido (47%); la falta de información pesa entre los indecisos. El corredor eleva la confianza.",
    "revisada": false,
-   "nota": "El nodo de seguros da esta cifra sin código de fuente (F-n); por eso no se exige fuente clave. Pendiente: citar la fuente en el nodo."
+   "nota": "Recalibrada el 2026-12-08 (v1.3): la referencia anterior (23-25% de confianza plena; causa principal, falta de información) se corrigió al verificar el informe original de la SBS (F-1). Las corridas previas de Q07 no son comparables."
   },
   {
    "id": "Q08",

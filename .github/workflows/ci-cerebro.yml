@@ -93,6 +93,9 @@ jobs:
             echo "  Grafo semántico: $OUT"
             test "$OUT" = "sin problemas"
           fi
+          if [ -f research/grafo/registro_social.py ]; then
+            python3 research/grafo/registro_social.py check
+          fi
 
       - name: Validar calibración estadística de usuarios sintéticos (lapuerta)
         run: python3 research/personas/generador/validate.py --check

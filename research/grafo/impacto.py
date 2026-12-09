@@ -37,7 +37,8 @@ if "--db" in sys.argv:
     base = {
         "foto": dt.date.today().isoformat(),
         "consultas": len(cons),
-        "personas": len({c.get("quien") for c in cons if c.get("quien")}),
+        # Solo cuentan personas reales (ids "u_..."); "claude-code" y otros registros automáticos no son personas.
+        "personas": len({c.get("quien") for c in cons if str(c.get("quien") or "").startswith("u_")}),
         "dias_activos": len({str(c.get("at", ""))[:10] for c in cons if c.get("at")}),
         "valoradas": len(usos),
         "decision": val["decision"], "util": val["util"], "no_util": val["no_util"],

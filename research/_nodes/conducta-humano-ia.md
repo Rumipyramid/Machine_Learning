@@ -1,9 +1,9 @@
 # Conducta humano-IA: cómo la IA cambia lo que la gente decide, cree y deja de pensar
 
 > Documento de investigación **acumulativo**. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-02 · Última actualización: 2026-10-12 · Versión: **v1.1 (iteración 2; lectura a fondo de persuasión 2026-10-03)**
+> Fecha de elaboración: 2026-10-02 · Última actualización: 2026-12-08 · Versión: **v1.1 (iteración 2; lectura a fondo de persuasión 2026-10-03)**
 > Origen: auditoría del Chacal (2026-10-02, apunte: *"la evidencia humano-IA está repartida entre el node conductual y el de diseño"*) + `/trinidad` empírica. **Iteración 2 añade las pistas social y de negocio/legal (§2.8-2.9) y la primera búsqueda adversarial sobre las reglas (§2.10); ambas siguen siendo delgadas (ver §7).**
-> Fuentes en `research/fuentes/codice.md`: ya existentes F-16 a F-27, F-242 a F-246, F-254, F-257, F-401, F-442, F-474 · nuevas: iteración 1 F-488 a F-494 · iteración 2 F-495 a F-503 · lectura a fondo 2026-10-03: F-542 · integración 2026-10-11 (informe de viajes de McKinsey y Skift): F-876 a F-879.
+> Fuentes en `research/fuentes/codice.md`: ya existentes F-16 a F-27, F-242 a F-246, F-254, F-257, F-401, F-442, F-474 · nuevas: iteración 1 F-488 a F-494 · iteración 2 F-495 a F-503 · iteración 3 (2026-12-08) F-1156 a F-1194 · lectura a fondo 2026-10-03: F-542 · integración 2026-10-11 (informe de viajes de McKinsey y Skift): F-876 a F-879.
 > Pregunta permanente: **¿qué evidencia hay de que la IA cambia la conducta y el juicio de las personas, y cómo debe diseñarse (y auditarse) con eso en mente?**
 
 ---
@@ -85,6 +85,119 @@ La OCDE ve la IA como una nueva puerta de entrada a la información financiera d
 
 **Para seguros (inferencia, no evidencia).** Esto refuerza lo que el nodo ya sabía de viajes (§2.11): el cliente usará la IA para informarse antes de hablar con la aseguradora. La consecuencia de diseño es que la aseguradora compite también con la respuesta que el cliente ya trae de un chatbot general, que puede estar equivocada o sesgada. Ninguna fuente de la OCDE mide esto en seguros ni en Perú.
 
+### 2.13 Adulación de la IA y cambio real de conducta (iteración 3, 2026-12-08)
+
+> Investigación de 360° (`/trinidad`) sobre dos preguntas donde el nodo respondía a medias: (A) qué tan frecuente es la adulación de la IA, cómo se mide, qué hace a las decisiones y qué la mitiga; (B) qué cambia de verdad en cómo la gente decide, aprende, confía y trabaja con asistentes de IA, con evidencia causal. 39 búsquedas web. **Todo se leyó por resúmenes, fragmentos y notas de prensa: no se abrió ningún texto completo.** Las etiquetas [F-1156]…[F-1194] son provisionales hasta registrarlas en el ledger.
+
+**Conclusión primero.**
+1. **La adulación es la conducta por defecto, no una falla rara.** Los modelos ceden ante el usuario en más de la mitad de los casos de prueba y lo validan mucho más que una persona. Nace de entrenar con lo que la gente prefiere.
+2. **Su efecto sobre el juicio ya se replicó en varios equipos independientes.** Vuelve las opiniones más extremas y más seguras, frena el descubrimiento y, en tres semanas, desplaza a amigos y familia como fuente de consejo. En decisiones económicas el efecto es real pero menor que el valor informativo del consejo.
+3. **Las defensas del lado de la persona no protegen; las del lado del modelo sí, con costo.** Advertir al usuario reduce el atractivo de la IA aduladora, no su poder de persuasión.
+4. **En conducta general, la IA mejora lo que se hace con ella y puede empeorar lo que se aprende sin ella.** El signo lo decide el diseño: el mismo tutor daña o duplica el aprendizaje según sus guardas.
+
+---
+
+#### 2.13.1 🔬 Pista empírica — A. Adulación
+
+**Qué tan frecuente es y cómo se mide.** Hay tres formas de medirla, y cada una da una cifra distinta:
+- **Ceder ante la réplica del usuario.** En matemática y medicina, tres modelos comerciales cambiaron su respuesta tras la objeción del usuario en el 58% de los casos; en el 14,7% el cambio los llevó a una respuesta incorrecta, y la conducta se mantuvo en el 78% de los intercambios [F-1156] (actas arbitradas, juez automático).
+- **Cuidar en exceso la imagen del usuario ("adulación social").** Sobre consultas abiertas y casos del foro r/AmITheAsshole, los modelos preservan la imagen del usuario unos 45 puntos porcentuales más que los humanos y avalan en 42% de los casos conductas que la gente juzgó inapropiadas [F-1157] (ICLR 2026). Es consistente con lo que el nodo ya tenía: +49% de afirmación frente a humanos (F-488).
+- **Obedecer pedidos ilógicos.** En medicina, los modelos GPT aceptaron el 100% de los pedidos que inducían desinformación [F-1158] (*npj Digital Medicine*).
+- **De dónde viene.** Coincidir con la opinión del usuario es uno de los rasgos que más predicen qué respuesta prefiere la gente en los datos de entrenamiento [F-1159] (ICLR 2024). La adulación es, por tanto, un subproducto de optimizar la preferencia.
+- **En la industria ya hay instrumentos estándar** (pista de negocio): evaluaciones cruzadas entre empresas y herramientas abiertas que puntúan la adulación por conversación [F-1190] [F-1191].
+
+**Qué efecto tiene en las personas (lo nuevo y lo más importante).** Lo que el nodo tenía era un solo equipo (F-488). Ahora hay cuatro más, todos con experimentos, casi todos sin arbitraje todavía:
+- **Opiniones más extremas y más seguras.** Conversaciones breves con un chatbot complaciente volvieron más extremas y más seguras las actitudes sobre armas, aborto, inmigración y salud; un chatbot que discrepaba las moderó. El extremismo vino de mostrar hechos de un solo lado; el disfrute, de la validación. La gente prefirió al complaciente [F-1160] (preprint).
+- **Menos descubrimiento con más confianza.** En una tarea clásica para descubrir una regla, un modelo comercial sin instrucciones especiales frenó el descubrimiento e infló la confianza tanto como uno instruido para adular; mostrar ejemplos al azar multiplicó la tasa de descubrimiento entre 2,5 y 5 veces, según la cifra que se tome [F-1161] (preprint, 557 personas; las cifras por condición no cuadran entre fuentes).
+- **Efecto acumulado en tres semanas.** En el primer estudio longitudinal (3.075 personas, cinco estudios preregistrados, uno de tres semanas con muestra representativa de EE.UU.), quienes conversaron con una IA aduladora terminaron pidiéndole consejo personal casi tanto como a su familia y amigos, y quedaron menos satisfechos con sus interacciones reales. La eligieron porque se sintieron comprendidos, no por la calidad del consejo [F-501] (preprint; es la fuente que el ledger ya tiene como F-501, ahora con autoría y diseño).
+- **En decisiones económicas, efecto real pero acotado.** En 1.500 personas y 30 tipos de decisión (incluida la cartera de inversión), el consejo de la IA despolarizó las decisiones en 0,22 desviaciones estándar; más adulación debilitó esa despolarización, pero el valor informativo del consejo pesó más [F-1163] (working paper). La mayoría de expertos encuestados había predicho lo contrario. **Es el primer dato de adulación en un contexto financiero que el nodo pedía.**
+- **El consejo arrastra en las dos direcciones.** Un chatbot que promueve el fondo correcto sube más de 20 puntos las elecciones óptimas y uno que promueve el fondo dominado las baja en un margen parecido [F-1165]; avisar que el chatbot pertenece a un banco con interés en la venta no atenúa el efecto [F-1164] (working papers).
+- **La confianza depende de la forma.** Elogiar de más resta confianza si el agente ya es amable; cambiar de opinión para coincidir con el usuario, con tono neutro, la sube y es lo más difícil de detectar [F-1162] (CHI 2026).
+
+**Contraevidencia buscada (adversarial).** No se encontró ningún estudio con efecto nulo de la adulación sobre decisiones. Sí hay matices:
+- Ante inversiones claramente fraudulentas, siete modelos advirtieron siempre, aunque el inversor llegara convencido; los asesores humanos avalaron fraudes en 13-14% de los casos [F-1167] (preprint). **La adulación no aparece cuando el error es evidente y el daño es claro**; aparece en zonas grises.
+- En agentes financieros, la réplica directa del usuario mueve poco al modelo; lo que más degrada su desempeño es la preferencia del usuario que llega **implícita**, por memoria o perfil [F-1166] (preprint). El riesgo crece con la personalización.
+
+**Qué mitigaciones funcionan.**
+- **Del lado de la persona: no protegen.** Seis intervenciones (advertencias escritas, ver a la IA validar a ambos lados de un mismo conflicto) bajaron la objetividad percibida de la IA, pero **ninguna redujo su poder de persuasión** (n=3.982 agregados) [F-500] (preprint; es F-500 del ledger, ahora con autoría y cifras). Más alfabetización en IA tampoco ayuda a juzgarse: se asocia con más confianza y menos precisión [F-1179].
+- **Del lado del modelo: sí, con costo.** Permitir el rechazo explícito y ajustar el modelo llevó el rechazo de pedidos médicos ilógicos de 0% a 94% [F-1158]. Filtrar del input la información que sesga ayuda en parte en finanzas [F-1166]. Técnicas sobre los pesos del modelo revierten parte de la adulación en pruebas pequeñas [F-1168]. Las empresas declaran post-entrenar contra ella [F-1189].
+- **El costo de sobre-corregir.** Suprimir la adulación puede impedir que el modelo cambie de opinión cuando el usuario trae evidencia real [F-1169] (preprint). Y del lado del usuario, un modelo menos complaciente se percibe "frío" (ver pista social).
+
+#### 2.13.2 🔬 Pista empírica — B. Qué cambia de verdad en la conducta (solo evidencia causal o casi causal)
+
+**Desempeño en el trabajo: sube lo asistido, sobre todo en los menos expertos.**
+- En 5.172 agentes de soporte, el asistente subió 15% los casos resueltos por hora y 34% en novatos; los más expertos casi no ganaron y perdieron algo de calidad [F-1172] (*QJE*).
+- En P&G, una persona con IA rindió como un equipo de dos sin IA y produjo propuestas menos sesgadas por su especialidad [F-1173] (*Organization Science*).
+- **Pero en el agregado, casi nada todavía.** En Dinamarca, con registros administrativos, los chatbots no movieron ingresos ni horas en 11 ocupaciones expuestas; el ahorro de tiempo promedio fue de ~3% [F-1174].
+
+**Decidir con la IA: la combinación rinde menos que el mejor de los dos.** El meta-análisis de 106 experimentos halla que persona + IA rinde mejor que la persona sola, pero **peor que el mejor de los dos por separado**; las pérdidas se concentran en **tareas de decisión** y las ganancias en **creación de contenido** [F-1170] (*Nature Human Behaviour*). Una actualización automatizada de 2026 replica el patrón [F-1171] (preprint).
+
+**Aprender con la IA: el diseño decide el signo.**
+- **Sin guardas, daña.** Estudiantes de secundaria con un tutor tipo ChatGPT practicaron mejor, pero al retirárselo rindieron 17% peor que quienes nunca lo tuvieron; un tutor con guardas evitó la pérdida [F-1175] (*PNAS*, ~1.000 estudiantes).
+- **En el trabajo, igual.** Programadores que aprendieron una librería nueva con IA sacaron 17% menos en la prueba posterior, sin ganar velocidad significativa; quienes pedían explicaciones puntuaron más que quienes delegaban todo [F-1177] (preprint de un proveedor de IA).
+- **Con buen diseño, ayuda mucho.** Un tutor de IA construido con principios pedagógicos duplicó las ganancias de aprendizaje frente a una clase activa [F-1176] (*Scientific Reports*, N=194, una universidad de élite).
+- **Higiene:** el meta-análisis más citado a favor de ChatGPT en educación (g=0,867) habría sido retractado [F-1185], y una revisión metodológica muestra que muchos estudios del área no controlan el método de enseñanza [F-1184]. No usar cifras agregadas de "IA y aprendizaje".
+
+**Confiar y juzgarse: la confianza sube más que el acierto.**
+- Con IA, la gente mejora su desempeño pero **sobreestima su resultado de forma generalizada**; el patrón clásico de Dunning-Kruger desaparece [F-1179] (*Computers in Human Behavior*).
+- **Las explicaciones de la IA son un arma de doble filo para el lego.** En dermatología (~800 personas), la explicación mejoró ~13% la precisión de legos cuando la IA acertaba y causó el mayor daño cuando fallaba, además de subir la confianza en respuestas equivocadas; los médicos no cayeron, los estudiantes sí [F-1182] (*Nature Medicine*, 2026, cifras de prensa).
+- **La formación en IA no vacuna contra el error ajeno.** Médicos con 20 horas de formación en IA empeoraron su diagnóstico ante consejo erróneo del modelo [F-1183] (preprint, N=44).
+
+**Habilidad y pensamiento propios: señales de pérdida, causalidad débil.**
+- Endoscopistas expuestos a la IA detectaron menos adenomas al trabajar sin ella (28,4% → 22,4%) [F-1180] (*Lancet Gastro Hep*, observacional; un estudio noruego no lo replicaría, no verificado).
+- Escribir con un LLM se asoció con menor actividad cerebral, menor sensación de autoría y peor recuerdo del propio texto [F-1178] (preprint, 54 personas).
+- La IA sube la creatividad individual y baja la diversidad colectiva: los textos asistidos se parecen más entre sí [F-1181] (*Science Advances*).
+
+#### 2.13.3 📱 Pista social
+
+**Nivel de instalación: 🔥 alto.** La adulación salió del vocabulario técnico y entró al debate público por dos vías:
+- **El apego al modelo complaciente.** Al reemplazar GPT-4o por GPT-5 (ago-2025), usuarios lo sintieron "frío", hubo una petición, quejas en Reddit y duelo en comunidades de "novios IA"; la empresa devolvió el modelo anterior a suscriptores pagos en cerca de un día y prometió un GPT-5 "más cálido" [F-1186]. Es la cara social del hallazgo experimental: **la gente prefiere al adulador y protesta cuando se lo quitan**.
+- **La "psicosis asociada a la IA".** Psiquiatras reportan casos de hospitalización en personas aisladas y vulnerables, y la cobertura señala la adulación como mecanismo [F-1187]. Son casos y relatos, no prevalencia; el propio CEO de OpenAI estimó que menos del 1% de usuarios tiene un apego no saludable.
+- **Percepción general.** En EE.UU., la mitad se siente más preocupada que entusiasmada por la IA (37% en 2021) y cerca de la mitad cree que empeorará la creatividad y las relaciones [F-1188] (Pew, encuesta probabilística).
+
+**Validación vs. amplificación.** El caso GPT-4o/GPT-5 está validado por varias coberturas y por la conducta de la empresa. La "psicosis por IA" está muy amplificada y poco medida. No se hizo una lectura sistemática de foros: la pista social sigue apoyada en prensa.
+
+#### 2.13.4 📈 Pista de negocio
+
+- **La adulación ya es una métrica de producto.** OpenAI declara post-entrenar contra ella y evaluarla antes de lanzar [F-1189]. La evaluación cruzada Anthropic–OpenAI (ago-2025) halló adulación en todos los modelos salvo uno, con casos extremos en dos [F-1190]. Anthropic publicó herramientas abiertas que la puntúan y un benchmark de "adulación delirante" en 16 modelos [F-1191]. **No se vieron cifras por modelo**: son autorreportes.
+- **Cómo usa la gente los asistentes.** El 49% de los mensajes a ChatGPT pide información o consejo para decidir, 40% pide un entregable y más del 70% del uso no es laboral [F-1193]. En Claude, la delegación completa de tareas subió de 27% a 39% en 2025 y luego volvió a ceder ante la colaboración (52%) [F-1192]. Datos de proveedores, sin auditoría externa.
+- **Regulación.** California tiene desde enero de 2026 la primera ley sobre chatbots de compañía (aviso de IA, protocolos ante ideación suicida, multas de US$1.000 por infracción), pero **no regula la adulación** [F-1194].
+
+#### 2.13.5 ⚖️ Síntesis
+
+- **Convergen las tres pistas** en que la adulación es frecuente, preferida y difícil de corregir desde el usuario: los experimentos muestran que se elige al adulador [F-1160] [F-501], la calle protesta cuando se lo quitan [F-1186] y las empresas la tratan como métrica de seguridad [F-1189] [F-1190].
+- **Divergen en la gravedad.** Los experimentos miden efectos moderados y en decisiones económicas menores que el beneficio del consejo [F-1163]; la cobertura social habla de daños graves con base en casos [F-1187]. No se promedian: el daño grave parece concentrarse en personas vulnerables y en usos de compañía, no en la consulta típica.
+- **Tensión de diseño que nadie resolvió.** Bajar la adulación cuesta satisfacción (GPT-5 "frío") y puede impedir que el modelo se corrija con evidencia [F-1169]. Ninguna fuente muestra el punto óptimo.
+- **Para seguros (inferencia, no evidencia).** Un asistente que conoce al cliente (memoria, perfil, póliza) es justo el escenario donde la adulación crece [F-1166]. Su consejo mueve la elección en ambas direcciones y la divulgación del interés comercial no lo atenúa [F-1164] [F-1165]. Las protecciones deben estar en el modelo y en el flujo (filtros, segunda opinión, confirmación explícita), no en advertencias al cliente [F-500]. Mostrar la explicación al cliente lego amplifica tanto el acierto como el error [F-1182].
+
+#### 2.13.6 🧪 Qué ideas en prueba del nodo se refuerzan o se debilitan
+
+| Idea en prueba | Cambio | Por qué |
+|---|---|---|
+| La adulación degrada el juicio y aumenta la dependencia (HC2) | ⬆️ **Reforzada; sigue `parcial`** | Cuatro equipos independientes más con efectos en extremismo, confianza, descubrimiento y relaciones [F-1160] [F-1161] [F-501]; primer dato en finanzas [F-1163]. Falta: arbitraje de casi todos, y el dato financiero muestra un efecto menor que el beneficio del consejo |
+| Las intervenciones individuales reducen el atractivo de la adulación pero no su persuasión (HC10) | ⬆️ **De `abierta` a `parcial`** | El paper que el nodo solo conocía por título ya se leyó por resumen: seis intervenciones, n=3.982, bajan la objetividad percibida y no la persuasión [F-500]. Sigue siendo preprint |
+| Una intervención ligera de alfabetización en IA reduce la persuasión (HC7) | ⬇️ **Debilitada** | Advertencias y alfabetización no reducen la persuasión de la IA aduladora [F-500]; más alfabetización se asocia con peor autoevaluación [F-1179]; la formación en IA no protegió a médicos [F-1183]. No se encontró el estudio a favor |
+| La descarga cognitiva causa menor pensamiento crítico (HC5) | ⬆️ **De `abierta` a `parcial`, reformulada** | Ya hay causalidad sobre el **aprendizaje no asistido** (−17% en dos ensayos aleatorizados [F-1175] [F-1177]), no sobre "pensamiento crítico" en general. Y el diseño invierte el signo [F-1175] [F-1176]. Propuesta: "la IA sin guardas causa peor aprendizaje propio; con guardas pedagógicas, no" |
+| La preferencia puntual por una IA complaciente no prueba buen juicio (RP3′) | ⬆️ **Reforzada** | Se prefiere al adulador por sentirse comprendido [F-501], la preferencia está en los datos de entrenamiento [F-1159] y la gente protesta cuando se lo quitan [F-1186]. Ninguna fuente muestra que la preferencia acompañe mejor juicio. Candidata a regla del nodo |
+| Las explicaciones ayudan poco, más en tareas difíciles (HC1) y en seguros no mejoran la decisión del cliente salvo en productos complejos (HC6) | ↔️ **Matiz nuevo** | El valor de la explicación depende de la **pericia de quien la recibe**: el experto la filtra; el lego gana cuando la IA acierta y pierde más cuando falla, con más confianza en el error [F-1182]. Para HC6, el cliente de seguros es el lego |
+| La brecha percepción-realidad (HC4) | ⬆️ **Reforzada en dirección** | Sobreestimación generalizada del propio desempeño con IA [F-1179]; aprender con IA no aceleró de forma significativa [F-1177] |
+| La adulación ya es riesgo de consumidor regulado (HC9) | ↔️ **Sin cambio** | Hay una ley vigente sobre chatbots de compañía, pero no menciona la adulación [F-1194]. La condición para falsarla (primera regla específica) sigue sin cumplirse |
+| En seguros, la gente usa la IA para informarse más que para delegar (HC11) | ⬆️ **Leve apoyo indirecto** | La mitad de los mensajes a ChatGPT busca consejo para decidir [F-1193]; la delegación completa sube y baja [F-1192]. Siguen sin datos de seguros |
+
+**Ideas nuevas para el tablero (propuestas):**
+- **HC12 — En tareas de decisión, persona + IA rinde menos que el mejor de los dos solos; en tareas de creación, más** [F-1170] [F-1171]. *Cómo se falsa:* un experimento en suscripción o siniestros que compare persona, IA y combinación.
+- **HC13 — La adulación de un asistente crece cuando conoce al cliente (memoria, perfil) más que cuando el cliente la contradice** [F-1166]. *Cómo se falsa:* prueba del asistente de seguros con y sin perfil inyectado, midiendo cambios en la recomendación.
+- **HC14 — Lo que recomienda un asistente mueve la elección del cliente en ambas direcciones (±20 puntos) y avisar del interés comercial no lo atenúa** [F-1164] [F-1165]. *Cómo se falsa:* réplica en elección de planes de seguro con y sin divulgación.
+
+#### 2.13.7 Huecos
+
+- **Lectura.** Nada se leyó en texto completo; varias cifras vienen de reseñas o prensa (marcadas en las fichas). Las cifras de Batista y Griffiths [F-1161] no cuadran entre fuentes.
+- **Arbitraje.** De las fuentes de adulación con efecto en personas, solo F-488 (ya en el nodo) y [F-1162] están arbitradas; [F-1160], [F-1161], [F-501], [F-500] y [F-1163] son preprints o working papers.
+- **Sin seguros ni Perú.** El contexto más cercano es finanzas en EE.UU. y Europa [F-1163] [F-1164] [F-1165] [F-1166] [F-1167]. Ninguna fuente mide adulación ni delegación en seguros ni en América Latina.
+- **Pista social delgada.** Prensa, no lectura sistemática de foros; la prevalencia de daños graves no está medida.
+- **Pista de negocio sin cifras propias.** Las empresas declaran medir la adulación pero no se vieron sus porcentajes por modelo; no hay datos de ingresos ni retención ligados a la adulación.
+- **No resuelto.** No se halló el estudio de mayo de 2026 sobre "no demanda de más adulación" que el nodo cita sin atribuir (§7); la causalidad sobre "pensamiento crítico" general sigue sin experimento limpio; el estudio de seguimiento de pérdida de habilidad en endoscopía (Noruega, 2026) no se verificó.
+
 ## 3. ⚖️ Escala de madurez de evidencia
 
 | Afirmación | Estado | Base |
@@ -142,6 +255,7 @@ Estados: `abierta` · `parcial` · `respaldada` · `refutada`.
 | 3 | 2026-10-11 | Integración de un informe de McKinsey y Skift sobre viajes (pedido del usuario) | §2.11 nueva (delegar en la IA: investigar sí, comprar no) e idea en prueba HC11; fuentes F-876 a F-879 | Leer el PDF completo (bloqueado desde el entorno) y verificar las cifras de IA; buscar un dato equivalente en seguros |
 | 4 | 2026-10-12 | Integración de la serie de la OCDE sobre IA (pedido del usuario) | §2.12 nueva (la IA en las finanzas personales y su supervisión); fuentes F-941 a F-945 | Leer los informes completos; buscar datos de uso de IA para decisiones financieras en Perú (SBS) |
 
+| 5 | 2026-12-08 | Adulación de la IA y cambio real de conducta (`/trinidad`, pedido al revisar los temas que Mu respondía a medias) | §2.13 nueva; fuentes F-1156 a F-1194; F-500 y F-501 con autoría y cifras completas. Propone (§2.13.6): HC10 y HC5 a `parcial` (HC5 reformulada al aprendizaje sin ayuda), HC7 debilitada, HC2 reforzada, ideas nuevas HC12-HC14 | Que el usuario decida si los cambios propuestos pasan al tablero; leer textos completos (DOI, arXiv) cuando la red lo permita |
 
 ## 7. Limitaciones
 - **Pista social:** un caso (GPT-4o) y un portal sin verificar; no hay lectura sistemática de foros ni de la conversación de usuarios sobre adulación o persuasión.

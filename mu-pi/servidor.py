@@ -20,8 +20,16 @@ Variables de entorno (todas opcionales):
   MU_MODELO_LOCAL     modelo local de Ollama (por defecto llama3.2:3b)
   MU_PUERTO           puerto (por defecto 8080)
   MU_DATOS            carpeta de datos locales (por defecto ~/.local/share/mu-pi)
+
+Acceso desde internet (mu-web/): si MU_CLAVE_ACCESO tiene valor, toda la página pide esa clave compartida una vez
+por navegador (cookie firmada de 30 días) y se activan límites de uso. Sin ella, funciona abierto como en la casa.
+  MU_CLAVE_ACCESO     clave compartida para entrar (cambiarla cierra todas las sesiones)
+  MU_LIMITE_HORA      llamadas al modelo por hora y por navegador (por defecto 60; una pregunta usa 3-4)
+  MU_LIMITE_DIA       llamadas al modelo por día entre todos (por defecto 400)
 """
-import http.client, json, os, socket, threading, time, uuid
+import hashlib, hmac, html, http.client, json, os, secrets, socket, threading, time, uuid
+from collections import defaultdict, deque
+from urllib.parse import parse_qs
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import quote, urlparse
@@ -40,8 +48,111 @@ MODELO_LOCAL = os.environ.get("MU_MODELO_LOCAL", "llama3.2:3b")
 PUERTO = int(os.environ.get("MU_PUERTO", "8080"))
 DATOS = Path(os.environ.get("MU_DATOS", Path.home() / ".local/share/mu-pi"))
 COLECCIONES = {"consultas", "temas", "usos"}
+CLAVE_ACCESO = os.environ.get("MU_CLAVE_ACCESO", "").strip()
+LIMITE_HORA = int(os.environ.get("MU_LIMITE_HORA", "60"))
+LIMITE_DIA = int(os.environ.get("MU_LIMITE_DIA", "400"))
 _lock = threading.Lock()
 _cache = {}
+
+
+# ---------- acceso con clave compartida (solo si MU_CLAVE_ACCESO está definida) ----------
+_secreto = None
+_intentos = defaultdict(deque)   # ip → horas de intentos fallidos
+_usos_nav = defaultdict(deque)   # navegador → horas de llamadas al modelo
+_usos_dia = {"dia": "", "n": 0}
+_rl = threading.Lock()
+
+
+def secreto():
+    """Llave para firmar cookies: se guarda en la carpeta de datos para que un reinicio no cierre las sesiones."""
+    global _secreto
+    if _secreto is None:
+        p = DATOS / ".secreto"
+        if not p.exists():
+            DATOS.mkdir(parents=True, exist_ok=True)
+            p.write_text(secrets.token_hex(32))
+            p.chmod(0o600)
+        _secreto = p.read_text().strip().encode()
+    return _secreto
+
+
+def _firma(texto):
+    # La firma incluye la clave: si se cambia MU_CLAVE_ACCESO, todas las cookies anteriores dejan de valer.
+    return hmac.new(secreto(), (texto + "|" + CLAVE_ACCESO).encode(), hashlib.sha256).hexdigest()
+
+
+def nueva_cookie():
+    nav, vence = secrets.token_hex(8), int(time.time()) + 30 * 86400
+    return f"{nav}.{vence}.{_firma(f'{nav}.{vence}')}"
+
+
+def cookie_valida(valor):
+    """Devuelve el id del navegador si la cookie es válida y no venció; si no, None."""
+    try:
+        nav, vence, firma = valor.split(".")
+        if int(vence) < time.time():
+            return None
+        return nav if hmac.compare_digest(firma, _firma(f"{nav}.{vence}")) else None
+    except (ValueError, AttributeError):
+        return None
+
+
+def _ventana(q, segundos, ahora):
+    while q and q[0] < ahora - segundos:
+        q.popleft()
+
+
+def bloqueado_ingreso(ip):
+    with _rl:
+        q = _intentos[ip]
+        _ventana(q, 900, time.time())
+        return len(q) >= 10
+
+
+def fallo_ingreso(ip):
+    with _rl:
+        _intentos[ip].append(time.time())
+
+
+def cupo_modelo(nav):
+    """True si este navegador y el día todavía tienen cupo; si lo tienen, lo descuenta."""
+    if not CLAVE_ACCESO:
+        return True
+    ahora, hoy = time.time(), time.strftime("%Y-%m-%d")
+    with _rl:
+        if _usos_dia["dia"] != hoy:
+            _usos_dia.update(dia=hoy, n=0)
+        q = _usos_nav[nav]
+        _ventana(q, 3600, ahora)
+        if len(q) >= LIMITE_HORA or _usos_dia["n"] >= LIMITE_DIA:
+            return False
+        q.append(ahora)
+        _usos_dia["n"] += 1
+        return True
+
+
+def pagina_ingreso(error=""):
+    msg = f'<p class="err">{html.escape(error)}</p>' if error else ""
+    return f"""<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Entrar a Mu</title>
+<meta name="robots" content="noindex">
+<style>
+:root{{--bg:#fff;--fg:#000;--acc:#ff3b00}}
+@media(prefers-color-scheme:dark){{:root{{--bg:#000;--fg:#fff;--acc:#ff5a26}}}}
+*{{box-sizing:border-box;border-radius:0}}
+body{{margin:0;background:var(--bg);color:var(--fg);font:16px/1.4 ui-monospace,Menlo,Consolas,monospace;min-height:100vh;display:grid;place-items:center;padding:16px}}
+main{{width:min(420px,100%);border:8px solid var(--fg);padding:20px}}
+h1{{font:900 64px/.9 Impact,'Arial Black',sans-serif;margin:0 0 12px;letter-spacing:-.03em}}
+label{{display:block;font-weight:700;margin:16px 0 6px}}
+input{{width:100%;font:16px ui-monospace,monospace;padding:10px;border:2px solid var(--fg);background:var(--bg);color:var(--fg)}}
+button{{margin-top:12px;width:100%;min-height:48px;font:700 16px ui-monospace,monospace;background:var(--fg);color:var(--bg);border:0;cursor:pointer}}
+button:focus-visible,input:focus-visible{{outline:3px solid var(--acc);outline-offset:2px}}
+.err{{border-left:8px solid var(--acc);padding:6px 10px;margin:12px 0 0}}
+</style></head><body><main>
+<h1>MU</h1><p>El segundo cerebro del equipo. Escribe la clave que te compartieron.</p>{msg}
+<form method="post" action="/entrar"><label for="clave">Clave</label>
+<input id="clave" name="clave" type="password" autocomplete="current-password" required autofocus>
+<button type="submit">Entrar</button></form></main></body></html>"""
 
 
 # ---------- ¿qué modelo hay? ----------
@@ -77,6 +188,7 @@ def estado():
         "local": local,
         "modo": modo,
         "modelo": mod,
+        "web": bool(CLAVE_ACCESO),
     }
     _cache.update(t=ahora, e=e)
     return e
@@ -146,8 +258,66 @@ class H(BaseHTTPRequestHandler):
         if not solo_cabecera:
             self.wfile.write(b)
 
+    def end_headers(self):
+        self.send_header("x-frame-options", "DENY")
+        self.send_header("x-content-type-options", "nosniff")
+        self.send_header("referrer-policy", "no-referrer")
+        if CLAVE_ACCESO:
+            self.send_header("cache-control", "no-store")
+        super().end_headers()
+
+    def _ip(self):
+        # Detrás de Fly.io (u otro proxy) la IP real viene en una cabecera; en la casa, de la conexión.
+        return (self.headers.get("fly-client-ip") or (self.headers.get("x-forwarded-for") or "").split(",")[0].strip()
+                or self.client_address[0])
+
+    def _nav(self):
+        """Id del navegador si entró con la clave; '-' si el servidor no pide clave; None si falta entrar."""
+        if not CLAVE_ACCESO:
+            return "-"
+        for parte in (self.headers.get("cookie") or "").split(";"):
+            k, _, v = parte.strip().partition("=")
+            if k == "mu_acceso":
+                return cookie_valida(v)
+        return None
+
+    def _redirigir(self, a, cookie=None):
+        self.send_response(303)
+        self.send_header("location", a)
+        if cookie is not None:
+            self.send_header("set-cookie", cookie)
+        self.send_header("content-length", "0")
+        self.end_headers()
+
+    def _sin_acceso(self, ruta):
+        if ruta.startswith("/api/") or ruta == "/mu-corpus.json":
+            return self._enviar(401, {"code": "not_granted", "message": "Falta entrar con la clave"})
+        return self._redirigir("/entrar")
+
+    def _entrar(self):
+        ip = self._ip()
+        if bloqueado_ingreso(ip):
+            return self._enviar(429, pagina_ingreso("Demasiados intentos. Espera 15 minutos."), "text/html; charset=utf-8")
+        n = min(int(self.headers.get("content-length", 0) or 0), 4096)
+        clave = (parse_qs(self.rfile.read(n).decode("utf-8", "replace")).get("clave") or [""])[0]
+        if not hmac.compare_digest(clave.encode(), CLAVE_ACCESO.encode()):
+            fallo_ingreso(ip)
+            time.sleep(1)
+            return self._enviar(401, pagina_ingreso("Esa clave no es."), "text/html; charset=utf-8")
+        segura = "; Secure" if self.headers.get("x-forwarded-proto") == "https" else ""
+        return self._redirigir("/", f"mu_acceso={nueva_cookie()}; Path=/; Max-Age={30 * 86400}; HttpOnly; SameSite=Lax{segura}")
+
     def _servir_get(self, solo_cabecera=False):
         ruta = urlparse(self.path).path
+        if ruta == "/salud":
+            return self._enviar(200, {"ok": True}, solo_cabecera=solo_cabecera)
+        if CLAVE_ACCESO:
+            if ruta == "/entrar":
+                return self._enviar(200, pagina_ingreso(), "text/html; charset=utf-8", solo_cabecera)
+            if ruta == "/salir":
+                return self._redirigir("/entrar", "mu_acceso=; Path=/; Max-Age=0; HttpOnly; SameSite=Lax")
+            if not self._nav():
+                return self._sin_acceso(ruta)
         if ruta in ("/", "/index.html"):
             return self._enviar(200, pagina(), "text/html; charset=utf-8", solo_cabecera)
         if ruta == "/mu-corpus.json":
@@ -166,8 +336,16 @@ class H(BaseHTTPRequestHandler):
 
     def do_POST(self):
         ruta = urlparse(self.path).path
+        if CLAVE_ACCESO and ruta == "/entrar":
+            return self._entrar()
+        nav = self._nav()
+        if not nav:
+            return self._sin_acceso(ruta)
+        n = int(self.headers.get("content-length", 0) or 0)
+        if n > 5_000_000:
+            return self._enviar(413, {"code": "invalid_argument", "message": "Pedido demasiado grande"})
         try:
-            body = json.loads(self.rfile.read(int(self.headers.get("content-length", 0) or 0)) or b"{}")
+            body = json.loads(self.rfile.read(n) or b"{}")
         except ValueError:
             return self._enviar(400, {"code": "invalid_argument"})
         if ruta == "/api/db":
@@ -176,6 +354,8 @@ class H(BaseHTTPRequestHandler):
             except ValueError as e:
                 return self._enviar(400, {"code": "invalid_argument", "message": str(e)})
         if ruta == "/api/llm":
+            if not cupo_modelo(nav):
+                return self._enviar(429, {"code": "rate_limited", "message": "Se alcanzó el límite de preguntas por ahora. Intenta en una hora."})
             e = estado()
             if e["modo"] == "gemini":
                 return self._gemini(body)
@@ -314,7 +494,8 @@ def main():
         raise SystemExit("Falta el cerebro: corre primero python3 research/grafo/preguntar/build_corpus.py")
     DATOS.mkdir(parents=True, exist_ok=True)
     e = estado()
-    print(f"Mu en http://0.0.0.0:{PUERTO} · modo ahora: {e['modo']} ({e['modelo'] or 'sin modelo'}) · datos en {DATOS}", flush=True)
+    acceso = f"con clave (límites: {LIMITE_HORA}/hora por navegador, {LIMITE_DIA}/día)" if CLAVE_ACCESO else "abierto (sin clave)"
+    print(f"Mu en http://0.0.0.0:{PUERTO} · modo ahora: {e['modo']} ({e['modelo'] or 'sin modelo'}) · acceso {acceso} · datos en {DATOS}", flush=True)
     ThreadingHTTPServer(("0.0.0.0", PUERTO), H).serve_forever()
 
 

@@ -17,8 +17,8 @@
   {
    "id": "conducta-humano-ia",
    "type": "node",
-   "lines": 167,
-   "cites": 51,
+   "lines": 281,
+   "cites": 90,
    "design": false
   },
   {
@@ -38,8 +38,8 @@
   {
    "id": "diseno-estrategico-organizacional",
    "type": "node",
-   "lines": 56,
-   "cites": 15,
+   "lines": 136,
+   "cites": 44,
    "design": false
   },
   {
@@ -73,8 +73,8 @@
   {
    "id": "diseno-sostenibilidad-circularidad",
    "type": "node",
-   "lines": 58,
-   "cites": 15,
+   "lines": 67,
+   "cites": 23,
    "design": false
   },
   {
@@ -192,15 +192,15 @@
   {
    "id": "seguros-comportamiento-mundo-peru",
    "type": "node",
-   "lines": 356,
-   "cites": 31,
+   "lines": 359,
+   "cites": 35,
    "design": false
   },
   {
    "id": "tendencias-diseno-innovacion",
    "type": "node",
    "lines": 1125,
-   "cites": 275,
+   "cites": 276,
    "design": true
   },
   {
@@ -4743,7 +4743,7 @@
    "type": "fuente",
    "rigor": "C",
    "titulo": "Individual-level interventions against sycophantic AI reduce its appeal but not its persuasiveness",
-   "autor": "Autoría no capturada — arXiv 2607.25166",
+   "autor": "Ye, Kraut y Rathje, S. (nombres de pila de Ye y Kraut no capturados) (arXiv 2607.25166)",
    "anio": "2026",
    "huerfana": false
   },
@@ -4752,7 +4752,7 @@
    "type": "fuente",
    "rigor": "C",
    "titulo": "Sycophantic AI makes human interaction feel more effortful and less satisfying over time",
-   "autor": "Autoría no capturada — arXiv 2605.07912",
+   "autor": "Ibrahim, L.; Cheng, M.; Yang, D. y cinco coautores (arXiv 2605.07912)",
    "anio": "2026",
    "huerfana": false
   },
@@ -10380,6 +10380,672 @@
    "autor": "Seira, E.; Elizondo, A.; Laguna-Müggenburg, E.",
    "anio": "2017",
    "huerfana": true
+  },
+  {
+   "id": "F-1128",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Aseguradoras simplifican contratos y aceleran respuesta digital a siniestros",
+   "autor": "Gestión (cita a Gonzalo Basadre, Interseguro, sobre una encuesta de Ipsos)",
+   "anio": "2023",
+   "huerfana": false
+  },
+  {
+   "id": "F-1129",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Informe de actividad 3M 2026",
+   "autor": "MAPFRE S.A.",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1130",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Presentación a analistas 3M 2026",
+   "autor": "MAPFRE S.A.",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1131",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "1Q 2025 results presentation",
+   "autor": "MAPFRE S.A.",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1132",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Unpacking experimentation in design thinking: Contributions to innovation performance and the moderating role of digital technologies (Techn",
+   "autor": "Magistretti, S.; Dell'Era, C.; Candi, M.; Swan, K. S.",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1133",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Transforming mature design management to better firm performance: the importance of top management involvement (revista no verificada)",
+   "autor": "Hong Kong Polytechnic University (autores no verificados)",
+   "anio": "no verificado",
+   "huerfana": false
+  },
+  {
+   "id": "F-1134",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "200SMEchallenge: Design-driven Open Innovation Challenge for 200 SMEs (documento de trabajo WP IRVAPP 2024-01 y resumen CORDIS)",
+   "autor": "FBK-IRVAPP (Fondazione Bruno Kessler), proyecto Horizon 2020 200SMEchallenge; registro AEA RCT 6246",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1135",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Industrial design rights and the market value of firms (DOI 10.1016/j.techfore.2023.122827)",
+   "autor": "No verificado (Technological Forecasting and Social Change, 196)",
+   "anio": "2023",
+   "huerfana": false
+  },
+  {
+   "id": "F-1136",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Composite value index of design patent indicators (revista no verificada)",
+   "autor": "Thoma, G. (y coautores no verificados), Università di Camerino",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1137",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Innovation capabilities and firm performance: a cross-national meta-analysis (Journal of Innovation & Knowledge; título exacto no verificado",
+   "autor": "Lestan, ?; Clausen, ? (iniciales no verificadas)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1138",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Estudio de avisos de empleo de siete profesiones de diseño gráfico en Turquía, 2020-2025 (título exacto no verificado)",
+   "autor": "No verificado (Turkish Online Journal of Design, Art and Communication, vol. 16)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1139",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Google cuts more than 100 design-related roles in cloud unit",
+   "autor": "CNBC (vía Slashdot, Nasdaq y otros)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1140",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Sonos loses a decade of design talent as layoffs hit its top ranks",
+   "autor": "Bloomberg (vía The Next Web, NewsBytes y otros)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1141",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Meta poaches Apple design exec Alan Dye",
+   "autor": "Bloomberg (vía TechCrunch y MacRumors)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1142",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "GSA eliminates 18F",
+   "autor": "Nextgov / Federal News Network / CBS",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1143",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The State of User Research 2025",
+   "autor": "User Interviews",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1144",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "Having good taste won't save designers (y ensayos críticos sobre el 'gusto' en UX Collective; año del artículo de Fast Company no verificado",
+   "autor": "Fast Company; UX Collective (varios autores)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1145",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "The Bull And Bear Case For Digital Design In The Age Of AI",
+   "autor": "Budd, A. (Smashing Magazine)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1146",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "What I'm Seeing in UX Leadership Right Now",
+   "autor": "UX Mentor (boletín en Substack; autor no verificado)",
+   "anio": "no verificado",
+   "huerfana": false
+  },
+  {
+   "id": "F-1147",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "OpenAI acquires Jony Ive's io; Ive to lead OpenAI's design work",
+   "autor": "NPR / TechCrunch / MacRumors (anuncio de OpenAI)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1148",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Design Hiring Study 2026",
+   "autor": "Figma",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1149",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The Future of Creative Work: How AI is redistributing creative work (jun-2026)",
+   "autor": "Adobe",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1150",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The State Of Design: Progress And Persistent Challenges (blog sobre la encuesta State of Design 2024; fecha del blog no verificada)",
+   "autor": "Forrester",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1151",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "DesignOps maturity is low (encuesta a 557 profesionales)",
+   "autor": "Nielsen Norman Group",
+   "anio": "no verificado",
+   "huerfana": false
+  },
+  {
+   "id": "F-1152",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Redesigning the design department",
+   "autor": "McKinsey & Company",
+   "anio": "2022",
+   "huerfana": false
+  },
+  {
+   "id": "F-1153",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Accenture beats revenue estimates, plans $865 million restructuring amid AI shift",
+   "autor": "Accenture (vía Reuters/The Star, Irish Times y otros)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1154",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Omnicom to lay off 4,000 after IPG deal",
+   "autor": "Axios / Fast Company",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1155",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "R/GA to shut Singapore office as part of global strategy shift",
+   "autor": "Storyboard18",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1156",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "SycEval: Evaluating LLM Sycophancy (AAAI/ACM AIES 2025; arXiv 2502.08177)",
+   "autor": "Fanous, Goldberg y colegas (Stanford)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1157",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "ELEPHANT: Measuring and understanding social sycophancy in LLMs (ICLR 2026; arXiv 2505.13995)",
+   "autor": "Cheng, M. y colegas (Stanford, CMU, Oxford)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1158",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "When helpfulness backfires: LLMs and the risk of false medical information due to sycophantic behavior (npj Digital Medicine, DOI 10.1038/s4",
+   "autor": "Equipo de Mass General Brigham (autor principal no capturado)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1159",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Towards Understanding Sycophancy in Language Models (ICLR 2024; arXiv 2310.13548)",
+   "autor": "Sharma, M.; Tong, M. y colegas (Anthropic)",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1160",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Sycophantic AI increases attitude extremity and overconfidence (PsyArXiv, osf.io/vmyek)",
+   "autor": "Rathje, S. y colegas",
+   "anio": "s/f (preprint en PsyArXiv; año no verificado en la búsqueda)",
+   "huerfana": false
+  },
+  {
+   "id": "F-1161",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "A Rational Analysis of the Effects of Sycophantic AI (arXiv 2602.14270)",
+   "autor": "Batista, R. M. y Griffiths, T. L. (Princeton)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1162",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Be Friendly, Not Friends: How LLM Sycophancy Shapes User Trust (CHI 2026; arXiv 2502.10844)",
+   "autor": "Sun, Y. (Univ. of Florida) y Wang, T. (Stony Brook)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1163",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "AI Sycophancy and Decisions (CESifo WP 12681; CEPR DP 21505; arXiv 2607.28133)",
+   "autor": "Conlon, John J. (Carnegie Mellon) y Schwardmann, Peter",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1164",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Experimento de asesoría con chatbot en elección de fondos con conflicto de interés (CESifo Working Paper 12925)",
+   "autor": "Autoría no capturada (CESifo WP 12925)",
+   "anio": "s/f (año no verificado; usa GPT-5 mini, por lo que es 2025-2026)",
+   "huerfana": false
+  },
+  {
+   "id": "F-1165",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Working paper sobre persuasión de IA en elección de fondos (2026_AI-Persuasion-and…, Bayreuth)",
+   "autor": "Autoría no capturada (Universidad de Bayreuth)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1166",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The Price of Agreement: Measuring LLM Sycophancy in Agentic Financial Applications (arXiv 2604.24668; listado en ICLR 2026, tipo de aceptaci",
+   "autor": "Zhao, Z. y colegas (Writer, Inc.)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1167",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Large Language Models Outperform Humans in Fraud Detection and Resistance to Motivated Investor Pressure (arXiv 2604.20652)",
+   "autor": "Powdthavee, N. (Nanyang Technological University)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1168",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Steering Language Models with Weight Arithmetic (arXiv 2511.05408)",
+   "autor": "Autoría no capturada",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1169",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Sycophancy Suppression Can Impair Rational Updating: Anti-Sycophancy Should Preserve the Ability to Update (arXiv 2608.26511)",
+   "autor": "Autoría no capturada",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1170",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "When combinations of humans and AI are useful: A systematic review and meta-analysis (Nature Human Behaviour 8(12): 2293-2303)",
+   "autor": "Vaccaro, Almaatouq y Malone",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1171",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "AutoAnalysis: An automated, self-updating meta-analysis of human-AI collaboration (arXiv 2610.42001)",
+   "autor": "Autoría no capturada",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1172",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Generative AI at Work (Quarterly Journal of Economics 140(2): 889-942)",
+   "autor": "Brynjolfsson, Li y Raymond",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1173",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork (Organization Science 37(4); NBER WP 33641, 2025)",
+   "autor": "Dell'Acqua y colegas (Harvard, P&G)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1174",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Large Language Models, Small Labor Market Effects / Still Waters, Rapid Currents (NBER WP 33777; BFI WP 2025-56)",
+   "autor": "Humlum, A. y Vestergaard, E.",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1175",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Generative AI without guardrails can harm learning: Evidence from high school mathematics (PNAS 122(26), DOI 10.1073/pnas.2422633122)",
+   "autor": "Bastani, H.; Bastani, O.; Sungu, A.; Ge, H.; Kabakcı, Ö. y Mariman, R.",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1176",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "AI tutoring outperforms in-class active learning (Scientific Reports)",
+   "autor": "Kestin, Greg; Miller, Kelly y colegas (Harvard)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1177",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "How AI assistance impacts the formation of coding skills (arXiv 2601.20245; nota de Anthropic, 29-ene-2026)",
+   "autor": "Anthropic (autoría del preprint no capturada)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1178",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task (arXiv 2506.08872)",
+   "autor": "Kosmyna, N. y siete coautores (MIT Media Lab)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1179",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "AI makes you smarter but none the wiser: The disconnect between performance and metacognition (Computers in Human Behavior, DOI 10.1016/j.ch",
+   "autor": "Fernandes y colegas (Aalto)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1180",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Endoscopist deskilling after exposure to artificial intelligence in colonoscopy: a multicenter observational study (Lancet Gastroenterology ",
+   "autor": "Autoría no capturada (estudio multicéntrico en Polonia)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1181",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Generative AI enhances individual creativity but reduces the collective diversity of novel content (Science Advances 10(28), eadn5290)",
+   "autor": "Doshi y Hauser",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1182",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Divergent impacts of explainable AI for dermatological diagnosis on clinicians versus lay people (Nature Medicine, 4-ago-2026)",
+   "autor": "Xu, O. y colegas (Columbia, MIT, Stanford)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1183",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Automation Bias in Large Language Model Assisted Diagnostic Reasoning Among AI-Trained Physicians (medRxiv 2025.08.23.25334280)",
+   "autor": "Autoría no capturada (Pakistán)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1184",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Análisis crítico de dos meta-análisis sobre ChatGPT y aprendizaje (Computers & Education, S0360131526001405)",
+   "autor": "Lawson y colegas",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1185",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "The effect of ChatGPT on students' learning performance… (Humanities and Social Sciences Communications 12) — reportado como retractado el 2",
+   "autor": "Wang y Fan",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1186",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Reacción al lanzamiento de GPT-5 y retorno de GPT-4o (agosto de 2025)",
+   "autor": "MIT Technology Review; Al Jazeera; Platformer (cobertura)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1187",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Cobertura de la 'psicosis asociada a la IA'",
+   "autor": "Time; Bloomberg; APA Monitor (cobertura)",
+   "anio": "2025-2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1188",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "How Americans View AI and Its Impact on People and Society (sep-2025; encuesta de junio, n=5.023)",
+   "autor": "Pew Research Center",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1189",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "GPT-5 System Card (§3.3 Sycophancy)",
+   "autor": "OpenAI",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1190",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Findings from a pilot Anthropic–OpenAI alignment evaluation exercise (27-ago-2025)",
+   "autor": "Anthropic Alignment Science (evaluación cruzada con OpenAI)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1191",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Petri (oct-2025) y Bloom (dic-2025): herramientas abiertas de auditoría y evaluación de conducta",
+   "autor": "Anthropic",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1192",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Informes de septiembre de 2025 y enero de 2026",
+   "autor": "Anthropic Economic Index",
+   "anio": "2025-2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1193",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "How People Use ChatGPT (NBER Working Paper 34255)",
+   "autor": "Chatterji, Cunningham, Deming, Hitzig, Ong, Shan y Wadman",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1194",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "SB 243 — ley de chatbots de compañía (firmada 13-oct-2025, vigente 1-ene-2026)",
+   "autor": "Estado de California (SB 243), vía TechCrunch y firmas jurídicas",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1195",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Domestic uptake of green energy promoted by opt-out tariffs (Nature Climate Change 5, 868-871)",
+   "autor": "Ebeling, F. y Lotz, S.",
+   "anio": "2015",
+   "huerfana": false
+  },
+  {
+   "id": "F-1196",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Large and persistent effects of green energy defaults in the household and business sectors (Nature Human Behaviour 5, 576-585)",
+   "autor": "Liebe, U., Gewinner, J. y Diekmann, A.",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1197",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Meta-analysis of randomised controlled trials testing behavioural interventions to promote household action on climate change (Nature Commun",
+   "autor": "Nisa, C. F., Bélanger, J. J., Schumpe, B. M. y Faller, D. G.",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1198",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Impact of Environmental Sustainability Labels on Willingness-to-Pay for Foods: A Systematic Review and Meta-Analysis of Discrete Choice ",
+   "autor": "Bastounis, A., Buckell, J., Hartmann-Boyce, J., Cook, B., King, S., Potter, C., Bianchi, F., Rayner, M. y Jebb, S. A.",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1199",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Effects of Environmental Sustainability Labels on Selection, Purchase, and Consumption of Food and Drink Products: A Systematic Review (",
+   "autor": "Potter, C., Bastounis, A., Hartmann-Boyce, J. y otros (grupo de Jebb, Oxford)",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1200",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Primera evaluación de impacto del índice de reparabilidad francés sobre las ventas",
+   "autor": "Behavioural Insights Team (para la DITP y el CGDD del gobierno francés)",
+   "anio": "2023",
+   "huerfana": false
+  },
+  {
+   "id": "F-1201",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Ensayo aleatorizado del índice de reparabilidad en la tienda en línea (más de 140.000 clientes)",
+   "autor": "Behavioural Insights Team con Fnac Darty",
+   "anio": "2020-2021",
+   "huerfana": false
   }
  ],
  "edges": [
@@ -11887,6 +12553,11 @@
    "k": "cita"
   },
   {
+   "s": "tendencias-diseno-innovacion",
+   "t": "F-1",
+   "k": "cita"
+  },
+  {
    "s": "seguros-comportamiento-mundo-peru",
    "t": "F-2",
    "k": "cita"
@@ -12063,6 +12734,11 @@
   },
   {
    "s": "diseno-servicios-politicas-salud",
+   "t": "F-17",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-sostenibilidad-circularidad",
    "t": "F-17",
    "k": "cita"
   },
@@ -13697,6 +14373,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-270",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-270",
    "k": "cita"
@@ -13784,6 +14465,11 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "F-280",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-281",
    "k": "cita"
   },
   {
@@ -14374,6 +15060,11 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "F-386",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-387",
    "k": "cita"
   },
   {
@@ -15544,6 +16235,11 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "F-520",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-521",
    "k": "cita"
   },
   {
@@ -18192,6 +18888,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-998",
+   "k": "cita"
+  },
+  {
    "s": "diseno-producto-fisico-industrial",
    "t": "F-998",
    "k": "cita"
@@ -18780,10 +19481,380 @@
    "s": "seguros-comportamiento-mundo-peru",
    "t": "F-1115",
    "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1128",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1129",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1130",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1131",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1132",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1133",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1134",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1135",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1136",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1137",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1138",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1139",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1140",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1141",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1142",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1143",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1144",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1145",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1146",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1147",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1148",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1149",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1150",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1151",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1152",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1153",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1154",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1155",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1156",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1157",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1158",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1159",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1160",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1161",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1162",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1163",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1164",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1165",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1166",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1167",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1168",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1169",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1170",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1171",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1172",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1173",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1174",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1175",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1176",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1177",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1178",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1179",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1180",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1181",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1182",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1183",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1184",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1185",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1186",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1187",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1188",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1189",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1190",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1191",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1192",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1193",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1194",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-sostenibilidad-circularidad",
+   "t": "F-1195",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-sostenibilidad-circularidad",
+   "t": "F-1196",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-sostenibilidad-circularidad",
+   "t": "F-1197",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-sostenibilidad-circularidad",
+   "t": "F-1198",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-sostenibilidad-circularidad",
+   "t": "F-1199",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-sostenibilidad-circularidad",
+   "t": "F-1200",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-sostenibilidad-circularidad",
+   "t": "F-1201",
+   "k": "cita"
   }
  ],
  "meta": {
-  "generado": "2026-12-08",
+  "generado": "2026-12-09",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -19147,11 +20218,25 @@
    },
    {
     "fecha": "2026-12-08",
-    "nuevas": 3,
-    "acumuladas": 1126,
-    "AB": 3,
+    "nuevas": 70,
+    "acumuladas": 1193,
+    "AB": 29,
     "rigor": {
-     "A": 3
+     "A": 19,
+     "D": 10,
+     "B": 10,
+     "C": 27,
+     "E": 4
+    }
+   },
+   {
+    "fecha": "2026-12-09",
+    "nuevas": 7,
+    "acumuladas": 1200,
+    "AB": 5,
+    "rigor": {
+     "A": 5,
+     "C": 2
     }
    }
   ],
@@ -24558,20 +25643,20 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1126,
+    "fuentes": 1193,
     "rigor": {
-     "B": 198,
-     "A": 375,
-     "C": 240,
-     "D": 252,
+     "B": 208,
+     "A": 391,
+     "C": 267,
+     "D": 262,
      "?": 15,
-     "E": 46
+     "E": 50
     },
     "nodes": 31,
     "outputs": 5,
     "wikilinks": 238,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1084,
+    "fuentes_citadas_en_nodes": 1151,
     "diseno": {
      "hyp": {
       "abierta": 16,
@@ -24589,10 +25674,48 @@
      },
      "iterations": 9,
      "lines": 1125,
-     "cites": 453
+     "cites": 478
     },
     "fecha": "2026-12-08",
-    "commit": "838e755",
+    "commit": "556164a",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1193,
+    "rigor": {
+     "B": 208,
+     "A": 391,
+     "C": 267,
+     "D": 262,
+     "?": 15,
+     "E": 50
+    },
+    "nodes": 31,
+    "outputs": 5,
+    "wikilinks": 238,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1151,
+    "diseno": {
+     "hyp": {
+      "abierta": 16,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 9,
+     "lines": 1125,
+     "cites": 478
+    },
+    "fecha": "2026-12-09",
+    "commit": "7dd1df6",
     "fuente": "git"
    }
   ],
