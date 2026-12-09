@@ -163,7 +163,7 @@ Trinidad también es el paso que Mu da cuando no sabe lo suficiente. La regla qu
 **Regla del usuario (2026-12-09): nada se investiga sin autorización, y la autorización es un checklist.**
 - En la página, el dueño ve "Cola de Trinidad" en el Registro de Mu: un checklist por tema, con botones "Autorizar
   marcados" (pasa los pedidos a `estado: "autorizado"`) y "Descartar marcados" (`descartado`).
-- En Claude Code, los pedidos `pendiente` se preguntan con AskUserQuestion en forma de checklist (`multiSelect: true`,
+- En Claude Code, `/babilonia` muestra el checklist (`.claude/skills/babilonia/SKILL.md`). Los pedidos `pendiente` se preguntan con AskUserQuestion en forma de checklist (`multiSelect: true`,
   una opción por tema con el número de preguntas, si es obligatoria o sugerida, un ejemplo y el motivo; hasta 4 temas
   por pregunta).
 - Se investigan solo los `autorizado` y los que el usuario marque. Los no marcados siguen pendientes; sin respuesta, no
