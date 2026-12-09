@@ -329,49 +329,6 @@ def estado():
     return {"lineas": lines}
 
 
-BOVEDA_NODO = "boveda-rimac"
-
-
-def sumar_boveda(priv, data, codigo):
-    """Agrega la bóveda RIMAC (research/boveda/) al conocimiento restringido, como un nodo más.
-
-    Se abre con el mismo código del ojo: si no descifra con él, no viaja (así, solo quien tiene la contraseña de la
-    bóveda ve su contenido en Pregúntale a Mu). Cada entrada se conecta con los nodos con los que más vocabulario
-    comparte, para que la búsqueda por el grafo la encuentre junto a ellos.
-    """
-    sys.path.insert(0, str(ROOT / "research" / "boveda"))
-    import boveda
-    datos = boveda.cargar()
-    if not datos or not datos.get("entradas"):
-        return
-    try:
-        clave = boveda._clave(codigo, boveda._u(datos["sal"]), datos["iter"])
-        assert boveda._descifrar(clave, datos["verificador"]) == boveda.VERIFICADOR
-    except Exception:
-        print("privacidad: la bóveda no abre con el código del ojo; no viaja en el corpus")
-        return
-    raices = lambda t: {w[:6] for w in re.findall(r"[a-záéíóúñ]{6,}", t.lower())}
-    por_nodo = defaultdict(set)
-    for c in data["nodes"] + priv["listas"].get("nodes", []):
-        por_nodo[c["node"]] |= raices(c["texto"])
-    titulo = "Bóveda RIMAC: conocimiento interno contado por el equipo"
-    nuevos, resumen = [], []
-    for e in datos["entradas"]:
-        x = dict(boveda._descifrar(clave, e), id=e["id"])
-        r = raices(x["contenido"])
-        cerca = sorted(por_nodo, key=lambda n: -len(r & por_nodo[n]))[:3]
-        pie = "\n\nNodos relacionados: " + ", ".join(cerca) if cerca else ""
-        texto = x["contenido"] + pie
-        sec = f"{x['titulo']} ({x['id']}, {x['fecha']})"
-        while texto:
-            pieza, texto = texto[:MAX], texto[MAX:]
-            nuevos.append({"k": "node", "node": BOVEDA_NODO, "titulo": titulo, "seccion": sec, "texto": pieza})
-        resumen.append(f"- {x['titulo']} ({x['fecha']})")
-    priv["listas"]["nodes"] = priv["listas"].get("nodes", []) + nuevos
-    priv["tesis_nodos"][BOVEDA_NODO] = "Lo que el equipo ha contado de RIMAC: " + " ".join(resumen)
-    print(f"privacidad: bóveda RIMAC sumada ({len(datos['entradas'])} entradas, {len(nuevos)} fragmentos)")
-
-
 def separar_restringido(data):
     """Saca del corpus público lo que toca información interna de RIMAC (research/fuentes/privacidad.json).
 
@@ -460,8 +417,6 @@ def separar_restringido(data):
         publicas.append(f)
     data["fuentes"] = publicas
     codigo = os.environ.get("MU_CODIGO_OJO", "")
-    if codigo:
-        sumar_boveda(priv, data, codigo)
     n = len(priv["tesis_nodos"]) + sum(map(len, priv["listas"].values())) + len(priv["fuentes"]) + len(priv["parches"])
     if not codigo:
         print(f"privacidad: {n} piezas restringidas fuera del corpus (sin MU_CODIGO_OJO no viajan)")
