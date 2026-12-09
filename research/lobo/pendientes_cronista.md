@@ -103,3 +103,5 @@
 | 2026-12-08 | F-990 | Agregar el DOI 10.1111/caim.12153 | abierto |  |
 | 2026-12-08 | F-1125, F-1126 | Verificar autores completos y páginas contra la versión publicada (F-1125 leído por el documento de trabajo del NBER; F-1126 por el resumen de J-PAL) | abierto |  |
 
+| 2026-12-09 | F-160 | El informe especial de AM Best (jun-2026) da ratio combinado reportado de 92,0% (no 91,9%) y US$16.300 millones de ganancia de suscripción (no 22.100); verificar qué corte cita Carrier Management y anotar el ratio del año de accidente (96,6%) | abierto |  |
+| 2026-12-09 | F-1137 | Completar autoría y referencia: Lestan y Clausen, «Innovation Capabilities and Firm Performance: A Meta-analysis of the Schumpeter's Hypothesis», *Journal of Innovation & Knowledge* 13 (2026), art. 100943, DOI 10.1016/j.jik.2026.100943 | abierto |  |

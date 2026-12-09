@@ -6517,3 +6517,30 @@ F-1028 (Zink y Geyer, *Journal of Industrial Ecology* 21(3):593-602, 2017). Reci
 - **Heurística madre:** 2 (El promedio esconde: pedir el desglose antes de creer la cifra)
 - **Lectura:** débil
 
+
+### 370. Un récord de suscripción con reservas liberadas y pocas catástrofes es suerte contable, no el piso del ciclo
+F-160 (AM Best vía Carrier Management, mayo de 2026). La ficha dice ratio combinado de 91,9% y la mejor ganancia de suscripción en 25 años para el primer trimestre de 2026. El informe especial de AM Best (junio de 2026) da 92,0% reportado y US$16.300 millones de ganancia; sin la liberación favorable de reservas de años previos, el ratio del año de accidente sube a 96,6%, y las catástrofes pesaron 4,2 puntos frente a 14,5 un año antes (los incendios de California). El semestre cerró en 92,5%.
+**Heurística:** antes de leer un récord de suscripción como fortaleza del ciclo, restarle la liberación de reservas y el año de catástrofes bajo. Lo que queda (96,6%) es el negocio corriente, y ese margen es mucho más delgado. Un buen trimestre dice dónde está el ciclo hoy, no si va a seguir.
+- **Fuente:** F-160 (🟠D según el ledger; prensa especializada que reporta a AM Best)
+- **Leído a fondo:** 2026-12-09 (`WebSearch`; comunicado de AM Best en Business Wire y cobertura de Insurance Journal y Risk & Insurance; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la tesis 11 reformulada (el pico ya pasó): el récord se apoya en reservas y en un año de pocas catástrofes. Cuadra con Mapfre Perú, que gana por lo financiero con pérdida técnica (F-1129). No cambia ninguna confianza.
+- **Heurística madre:** 19 (La utilidad de un trimestre dice dónde está el ciclo, no cuánto dura)
+- **Lectura:** débil
+
+### 371. Que la innovación rinda no prueba que el diseño rinda: el meta-análisis grande es un techo, no un aval
+F-1137 (Lestan y Clausen, *Journal of Innovation & Knowledge* 13, 2026, art. 100943). Junta 54 muestras de 19 países, con 320.529 empresas: las capacidades de innovación se asocian positivamente con el desempeño, y el efecto cambia según la aversión a la incertidumbre del país, el marco teórico y el diseño del estudio. No aísla el diseño, y la iteración del nodo de diseño estratégico lo usa justamente para mostrar que no existe un meta-análisis del diseño sobre el desempeño.
+**Heurística:** cuando se defiende diseño con evidencia de innovación, se toma prestado un efecto de una categoría más grande. Sirve como techo (el diseño no puede rendir más que lo que rinde la innovación que lo contiene), no como prueba. Y si el efecto depende del diseño del estudio, la mitad de la cifra es método.
+- **Fuente:** F-1137 (🟢A según el ledger; meta-análisis revisado por pares)
+- **Leído a fondo:** 2026-12-09 (`WebSearch`; página de Elsevier y resumen; tamaño agregado del efecto no visto; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la tesis 21 (el valor del diseño se argumenta por mecanismo, no por multiplicador) y responde en parte el tema del backlog de Mu sobre relevancia actual del diseño estratégico. No cambia ninguna confianza.
+- **Heurística madre:** 8 (Un marco, un mapa o una revisión no son un efecto)
+- **Lectura:** débil
+
+### 372. La atmósfera del local mueve el agrado más que la compra, y pesa más en servicios que en tiendas
+F-1019 (Roschk, Loureiro y Breitsohl, *Journal of Retailing* 93(2):228-240, 2017). Treinta años de experimentos (66 estudios, 135 efectos, 15.621 personas): la música y el aroma suben el agrado, la satisfacción y la intención de conducta; los colores fríos dan más satisfacción y los cálidos más activación. Los efectos van de pequeños a medianos, varían mucho entre estudios y son mayores en servicios que en tiendas. La mayoría mide intención, no compra.
+**Heurística:** un ambiente bien diseñado mejora cómo se siente el cliente, y eso es más valioso donde lo que se vende es una experiencia (una clínica, una agencia, una sala de espera) que un producto en anaquel. Pero el resultado medido es casi siempre agrado declarado; para prometer ventas hace falta una prueba de campo propia.
+- **Fuente:** F-1019 (🟢A según el ledger; meta-análisis revisado por pares)
+- **Leído a fondo:** 2026-12-09 (`WebSearch`; repositorios de Kent, Glasgow e ISCTE y nota de EurekAlert; coeficientes agregados no vistos; lectura débil, declarada)
+- **Conexión razonada, no forzada:** toca la tesis 9 (farmacia como frente de atención: el ambiente del punto de servicio sí pesa en servicios) y la tesis 28 (lealtad retail: lo que se mide es agrado, no compra). No cambia ninguna confianza.
+- **Heurística madre:** 6 (Laboratorio, campo y negocio son tres pruebas distintas)
+- **Lectura:** débil

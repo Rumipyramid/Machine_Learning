@@ -11046,6 +11046,24 @@
    "autor": "Behavioural Insights Team con Fnac Darty",
    "anio": "2020-2021",
    "huerfana": false
+  },
+  {
+   "id": "F-1202",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Survey of Consumer Health Insurance Literacy (encuesta en línea, 30-sep a 6-oct de 2016, 2.022 personas en diez mercados de EE. UU.)",
+   "autor": "Policygenius (con Radius Global Market Research)",
+   "anio": "2016",
+   "huerfana": true
+  },
+  {
+   "id": "F-1203",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Do people have a bias for low-deductible insurance? (*Journal of Risk and Uncertainty* 64(1):1-17; antes NBER WP 26994, 2020)",
+   "autor": "Kunreuther, H.; Pauly, M. V.",
+   "anio": "2022",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -20231,12 +20249,12 @@
    },
    {
     "fecha": "2026-12-09",
-    "nuevas": 7,
-    "acumuladas": 1200,
-    "AB": 5,
+    "nuevas": 9,
+    "acumuladas": 1202,
+    "AB": 6,
     "rigor": {
-     "A": 5,
-     "C": 2
+     "A": 6,
+     "C": 3
     }
    }
   ],
@@ -25643,11 +25661,11 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1193,
+    "fuentes": 1200,
     "rigor": {
      "B": 208,
-     "A": 391,
-     "C": 267,
+     "A": 396,
+     "C": 269,
      "D": 262,
      "?": 15,
      "E": 50
@@ -25656,7 +25674,7 @@
     "outputs": 5,
     "wikilinks": 238,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1151,
+    "fuentes_citadas_en_nodes": 1158,
     "diseno": {
      "hyp": {
       "abierta": 16,
@@ -25674,18 +25692,18 @@
      },
      "iterations": 9,
      "lines": 1125,
-     "cites": 478
+     "cites": 485
     },
     "fecha": "2026-12-08",
-    "commit": "556164a",
+    "commit": "c41954a",
     "fuente": "git"
    },
    {
-    "fuentes": 1193,
+    "fuentes": 1202,
     "rigor": {
      "B": 208,
-     "A": 391,
-     "C": 267,
+     "A": 397,
+     "C": 270,
      "D": 262,
      "?": 15,
      "E": 50
@@ -25694,7 +25712,7 @@
     "outputs": 5,
     "wikilinks": 238,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1151,
+    "fuentes_citadas_en_nodes": 1158,
     "diseno": {
      "hyp": {
       "abierta": 16,
@@ -25712,10 +25730,10 @@
      },
      "iterations": 9,
      "lines": 1125,
-     "cites": 478
+     "cites": 485
     },
     "fecha": "2026-12-09",
-    "commit": "7dd1df6",
+    "commit": "7207eff",
     "fuente": "git"
    }
   ],

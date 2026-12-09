@@ -10,11 +10,11 @@
 |---|---|---|
 | Nodes (`_nodes/`) | 31 | 10,006 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1200 | 🟢A 396 · 🔵B 208 · 🟡C 269 · 🟠D 262 · 🔴E 50 · otras/sin clasificar 15 |
+| Fuentes en el ledger | 1202 | 🟢A 397 · 🔵B 208 · 🟡C 270 · 🟠D 262 · 🔴E 50 · otras/sin clasificar 15 |
 | Aristas wikilink (node→node) | 238 | recíprocas: 238 de 238 (100%) |
-| Fuentes citadas por ≥1 node | 1158 de 1200 | 96% del ledger; **42 viven solo en el ledger** |
+| Fuentes citadas por ≥1 node | 1158 de 1202 | 96% del ledger; **44 viven solo en el ledger** |
 | Fuentes citadas por ≥2 nodes (transversales) | 228 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1200 fuentes (93%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1202 fuentes (93%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -100,7 +100,7 @@
 | 2026-12-06 | 2 | 1119 | 2 | █ |
 | 2026-12-07 | 4 | 1123 | 4 | █ |
 | 2026-12-08 | 70 | 1193 | 29 | ██████████████████ |
-| 2026-12-09 | 7 | 1200 | 5 | ██ |
+| 2026-12-09 | 9 | 1202 | 6 | ██ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -159,7 +159,8 @@
 | 2026-12-05 | `16f064d` | 1117 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-06 | `7cfee77` | 1119 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-07 | `5bd2912` | 1123 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
-| 2026-12-08 | `556164a` | 1193 | 31 | 5 | 238 | 1151 | 1125 | 16 | 20 | 22 |
+| 2026-12-08 | `c41954a` | 1200 | 31 | 5 | 238 | 1158 | 1125 | 16 | 20 | 22 |
+| 2026-12-09 | `7207eff` | 1202 | 31 | 5 | 238 | 1158 | 1125 | 16 | 20 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -173,7 +174,7 @@
 | M4 Falsabilidad ejercida (diseño) | 56% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
 | M6 Integración (diseño↔resto) | 17/22 nodes enlazados; 14 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
-| M7 Lectura profunda (Lobo) | 370 fuentes leídas = 31% del ledger (0 con texto completo); 369 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
+| M7 Lectura profunda (Lobo) | 373 fuentes leídas = 31% del ledger (0 con texto completo); 372 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
 | M8 Uso externo (`impacto.json`) | 44 preguntas · 1 personas · 1 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
 ## 5. Auditoría de integridad (fallas reales, sin maquillar)
@@ -206,7 +207,7 @@
 | `seguros-comportamiento-mundo-peru` | 359 | 35 | 18 | 20/20 | 2026-12-08 | 2026-12-08 v1.1 |
 | `proyecto-back-to-basics-ffvv-vida` | 984 | 34 | 30 | 15/15 | 2026-11-30 | 2026-11-30 v1.4 |
 | `transicion-venta-fria-a-opt-in` | 415 | 31 | 12 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
-| `diseno-sostenibilidad-circularidad` | 67 | 23 | 13 | 4/4 | 2026-10-25 | 2026-12-09 v1.0 |
+| `diseno-sostenibilidad-circularidad` | 67 | 23 | 13 | 4/4 | 2026-12-09 | 2026-12-09 v1.0 |
 | `futuro-asesores-seguros-venta-digital` | 392 | 23 | 2 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |
 | `rentabilidad-modelos-seguros` | 86 | 19 | 4 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |
 | `evaluacion-calidad-agentes-conversacionales-ia` | 256 | 17 | 11 | 4/4 | 2026-10-04 | 2026-10-04 v1.0 |

@@ -9,7 +9,7 @@
 | Tesis | Título corto | Último reto | Resultado |
 |---|---|---|---|
 | 1 | La divulgación ("explicar mejor") es una palanca de conversión débil | 2026-12-08 | **Cae en parte:** la divulgación genérica no convierte (F-1127), pero la información personalizada en dinero sí cambia conducta: cambio de plan de 17% a 28% en Medicare (F-1125) y −12% a −23% de endeudamiento (F-1126). Confianza del titular Alta → Media; Alta en la versión genérica. |
-| 2 | El coaseguro variable es el cuello de botella de comprensión #1 en seguros de salud | — | — |
+| 2 | El coaseguro variable es el cuello de botella de comprensión #1 en seguros de salud | 2026-12-09 | **Resiste con matiz:** el coaseguro sigue siendo el término peor entendido (22% vs. 42%-52% de los otros, F-1202), pero el error de elección es de sistema, no de un término (F-1119, F-1203), y no hay dato peruano. Alta en el ranking (EE. UU.); Media en que sea el cuello de botella de la elección; Baja para Perú. |
 | 3 | El problema de comprensión es estructural, no generacional | — | — |
 | 4 | La brecha de aseguramiento sísmico en Perú es una categoría de producto casi vacía | — | — |
 | 5 | ESG como diferenciador de marca | — | — |
@@ -74,3 +74,13 @@
   Veredicto: la tesis acierta con la divulgación genérica y falla con la personalizada. La diferencia es quién hace
   la cuenta: si el número ya viene calculado para la persona y en dinero, la conducta se mueve. Confianza: Alta →
   Media en el titular; Alta en la versión genérica. Predicción asociada: P11.
+
+- **2026-12-09 · tesis 2 (coaseguro, el término peor entendido).** Contraevidencia buscada: encuestas donde otro
+  término se entienda peor y experimentos donde entender el coaseguro no cambie la elección. En el ledger: los planes
+  dominados se eligen por no entender el seguro entero, no un término (F-1119). En la web: la encuesta de
+  Policygenius (2.022 personas, 2016) vuelve a poner al coaseguro último, con 22% de aciertos frente a 42% del tope
+  de gasto, 50% del deducible y 52% del copago (F-1202); el experimento de Kunreuther y Pauly no halla un sesgo fuerte
+  hacia el deducible bajo y sí mucha elección no óptima en general (F-1203). Veredicto: el ranking resiste, el
+  «cuello de botella #1» se achica. Simplificar el coaseguro no arregla la elección si el tope y el deducible siguen
+  opacos. Y nada de esto se midió en Perú. Confianza: Alta en el ranking (EE. UU.), Media en el efecto sobre la
+  elección, Baja en Perú. Predicción asociada: P12.
