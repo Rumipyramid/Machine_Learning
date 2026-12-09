@@ -111,6 +111,25 @@ def cmd_agregar(a):
     print(f"ok: R-{n} agregada ({len(datos['entradas'])} entradas en la bóveda)")
 
 
+def cmd_reemplazar(a):
+    """Reescribe el contenido de una entrada existente; conserva id, fecha, tema y título salvo que se den."""
+    texto = sys.stdin.read() if a.archivo == "-" else Path(a.archivo).read_text(encoding="utf-8")
+    datos, clave = abrir()
+    for i, caja in enumerate(datos["entradas"]):
+        if caja["id"] == a.id:
+            e = _descifrar(clave, caja)
+            e["contenido"] = texto.strip()
+            for k in ("tema", "titulo", "origen"):
+                if getattr(a, k):
+                    e[k] = getattr(a, k)
+            e["actualizado"] = datetime.date.today().isoformat()
+            datos["entradas"][i] = dict(_cifrar(clave, e), id=a.id)
+            guardar(datos)
+            print(f"ok: {a.id} reemplazada")
+            return
+    sys.exit(f"no existe {a.id}")
+
+
 def cmd_listar(a):
     for e in entradas():
         print(f"{e['id']} · {e['fecha']} · {e['tema']} · {e['titulo']}")
@@ -164,6 +183,13 @@ def main():
     g.add_argument("--origen", default="conversación con el usuario")
     g.add_argument("--fecha")
     g.set_defaults(f=cmd_agregar)
+    m = s.add_parser("reemplazar")
+    m.add_argument("id")
+    m.add_argument("--archivo", required=True)
+    m.add_argument("--tema")
+    m.add_argument("--titulo")
+    m.add_argument("--origen")
+    m.set_defaults(f=cmd_reemplazar)
     s.add_parser("listar").set_defaults(f=cmd_listar)
     r = s.add_parser("leer")
     r.add_argument("ids", nargs="*")
