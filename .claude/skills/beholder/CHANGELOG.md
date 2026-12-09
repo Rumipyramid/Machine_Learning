@@ -3,6 +3,12 @@
 Todas las versiones notables de este skill. Formato basado en
 [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/).
 
+## [2.1.0] — 2026-12-09
+### Cambiado
+- `/beholder` es solo el v2 (panel cifrado, artefacto privado). El modo Markdown sale de este skill y se
+  conserva como `/beholder-beta` (`.claude/skills/beholder-beta/`, v1.2.3).
+- El panel se publica como artefacto; las anotaciones del líder se guardan cifradas en su cuenta.
+
 ## [2.0.0] — 2026-12-09
 ### Cambiado
 - **El tablero pasa a ser el panel `equipo/panel.html`** (HTML low-fi brutalista, datos cifrados, se abre con
