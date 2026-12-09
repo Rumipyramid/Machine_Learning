@@ -160,13 +160,16 @@ Trinidad también es el paso que Mu da cuando no sabe lo suficiente. La regla qu
 "Pregúntale a Mu" (https://claude.ai/artifact/3564MJATLFeuP7soFwpPSm), con `q`, `tema_id`, `tema`, `nivel`, `tipo`,
 `motivo`, `estado: "pendiente"`, `at`. Para procesarla desde Claude Code (`/trinidad cola`):
 
-**Regla del usuario (2026-12-09): siempre pedir autorización antes de investigar la cola.** Primero lista los
-temas pendientes (tema, cuántas preguntas, obligatoria o sugerida, una pregunta de ejemplo, motivo) y pregunta cuáles
-autoriza. Investiga solo los autorizados de forma explícita; los rechazados se marcan `descartado` con
-`motivo_descarte: "no autorizado por el usuario"`; sin respuesta, no se hace nada. La rutina de los lunes ("Protocolo
-de temas e impacto de Mu") lista la cola y pregunta.
+**Regla del usuario (2026-12-09): nada se investiga sin autorización, y la autorización es un checklist.**
+- En la página, el dueño ve "Cola de Trinidad" en el Registro de Mu: un checklist por tema, con botones "Autorizar
+  marcados" (pasa los pedidos a `estado: "autorizado"`) y "Descartar marcados" (`descartado`).
+- En Claude Code, los pedidos `pendiente` se preguntan con AskUserQuestion en forma de checklist (`multiSelect: true`,
+  una opción por tema con el número de preguntas, si es obligatoria o sugerida, un ejemplo y el motivo; hasta 4 temas
+  por pregunta).
+- Se investigan solo los `autorizado` y los que el usuario marque. Los no marcados siguen pendientes; sin respuesta, no
+  se hace nada. La rutina de los lunes ("Protocolo de temas e impacto de Mu") hace las dos cosas.
 
-1. `ArtifactData list` de `investigar`; toma las pendientes y agrúpalas por tema (una investigación por tema, no
+1. `ArtifactData list` de `investigar`; toma las autorizadas (y las pendientes que el usuario marque en el checklist) y agrúpalas por tema (una investigación por tema, no
    por pregunta). Primero las obligatorias, luego las que más se repiten.
 2. Corre el modo Mu por cada tema.
 3. Marca cada pedido con `update`: `estado: "hecho"`, `hecho_at`, `nodo`, `fuentes` (F-n nuevas) y `senales` (S-n
