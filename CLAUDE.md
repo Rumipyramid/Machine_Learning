@@ -103,18 +103,20 @@ Bóveda persistente que Claude Code carga al iniciar cualquier sesión sobre
 - **Lámina explicativa:** `research/personas/laminas/` (script `build_lamina_detalle.py` + PNG)
 - **Apps web:** `research/personas/apps/reglas/` (explorador por reglas, autocontenido) y
   `research/personas/apps/llm/` (preguntas libres con Claude vía API).
-- Variables (25, esquema v1.4): generación, **edad**, **género**, región, NSE (condicionado por región,
-  APEIM 2025 F-1204), educación financiera (por NSE), sesgo del presente (por NSE), canal (por generación),
-  situación laboral, cobertura previsional, tenencia de vehículo, **tenencia de vivienda**, acceso digital
-  (logit ordenado estocástico), bancarizado, trabajo en plataforma digital, **enfermedad crónica**
-  (INEI 3T 2024 F-1205), exposición sísmica, **exposición a inundación/El Niño** (F-772), apertura a datos/IA,
-  confianza, disposición a compartir datos para pricing, tenencia de seguro, seguro de desastres, WTP ratio,
-  propensión a microseguro (logit ordenado estocástico). Incluye `incertidumbre_parametros` (`--perturb-params`
-  y `validate.py --sensitivity`) y soporte ENAHO Módulo 400 + `--benchmark`.
-- Marginales validadas (v1.4, n=20 000, semilla 42): any-insurance 0.398, desconfía 0.444, desastres 0.033,
-  bancarizado 0.594, sin cobertura previsional 0.610, comparte datos pricing (alta) 0.159,
-  trabajo en plataforma digital 0.070, propensión microseguro (alta) 0.339, inundación (alta) 0.574,
-  Lima NSE A/B 0.210, crónica 60+ 0.796.
+- Variables (27, esquema v1.5): generación (por región), edad, género, región, NSE (por región,
+  APEIM 2025 F-1204), **composición del hogar**, educación financiera (por NSE), sesgo del presente (por NSE),
+  canal (por generación), **experiencia previa de siniestro** (F-1), situación laboral (NSE+región),
+  cobertura previsional, tenencia de vehículo (región+NSE), tenencia de vivienda, acceso digital (logit
+  ordenado estocástico), bancarizado, trabajo en plataforma digital, enfermedad crónica (INEI 3T 2024 F-1205),
+  exposición sísmica, exposición a inundación/El Niño (F-772), apertura a datos/IA, confianza (canal +
+  experiencia de siniestro + educación + NSE), disposición a compartir datos para pricing, tenencia de seguro,
+  seguro de desastres, WTP ratio, propensión a microseguro (logit ordenado estocástico). Incluye
+  `incertidumbre_parametros`, soporte ENAHO Módulo 400 + `--benchmark`, reglas heurísticas probabilísticas con
+  origen en `simulate_rules.py` y entrevistas independientes en paralelo en `apps/llm/app.py`.
+- Marginales validadas (v1.5, n=20 000, semilla 42): any-insurance 0.387, desconfía 0.484, desastres 0.032,
+  bancarizado 0.587, sin cobertura previsional 0.608, comparte datos pricing (alta) 0.146,
+  trabajo en plataforma digital 0.072, propensión microseguro (alta) 0.342, inundación (alta) 0.572,
+  Lima NSE A/B 0.209, crónica 60+ 0.793.
 - **v1.3 (2026-07-06):** `disposicion_compartir_datos_pricing` separa la confianza *abstracta*
   en IA de la disposición *conductual* real a compartir datos para UBI/pricing con IA — brecha
   actitud-conducta calibrada con hallazgos de `/trinidad` sobre modelos de seguros rentables

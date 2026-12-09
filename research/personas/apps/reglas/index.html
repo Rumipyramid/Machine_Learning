@@ -147,7 +147,7 @@
     <div class="mast-top">
       <h1 class="brand">LA PUERTA<span>.</span></h1>
       <div class="mast-meta">
-        <b>MOTOR POR REGLAS · v1.4 · 25 VARIABLES</b>
+        <b>MOTOR POR REGLAS · v1.5 · 27 VARIABLES</b>
         SBS 2023 · APEIM 2025 · INEI ENAHO 2024–2025 · APESEG
       </div>
     </div>
@@ -343,7 +343,8 @@
     var fd=activeFiltersDesc();
     $("#rSub").textContent = (fd? fd+" · ":"POBLACIÓN NACIONAL · ") + users.length+" DE "+n+" PERFILES";
     $("#rPill").textContent = users.length;
-    $("#rMeta").textContent = "SEMILLA " + seed;
+    var origLabel = q.origen === "variable_calibrada" ? "VARIABLE CALIBRADA" : "REGLA HEURÍSTICA (EXPLORATORIA)";
+    $("#rMeta").textContent = origLabel + " · SEMILLA " + seed;
 
     if(!users.length){
       $("#kpiStrip").innerHTML = "";

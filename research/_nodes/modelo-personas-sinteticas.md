@@ -14,28 +14,27 @@
 Un generador de perfiles sintéticos de consumidores de seguros peruanos (solo stdlib de Python),
 calibrado con datos reales — SBS 2023 (F-1), APESEG, APEIM 2025 / ENAHO 2024 (F-1204), INEI ENAHO
 2024–2025 (F-1205), BCRP, más los reportes quincenales de `cerrajero` y los hallazgos de `/trinidad`.
-**v1.4, 25 variables**: 19 de base/condicionales (`generacion`, `edad`, `genero`, `region`, `nse`
-condicionado por región, `educacion_financiera` y `sesgo_presente` condicionados por NSE,
-`canal_preferido` condicionado por generación, `situacion_laboral`, `cobertura_previsional`,
-`tenencia_vehiculo`, `tenencia_vivienda`, `acceso_digital` en logit ordenado estocástico,
-`bancarizado`, `trabajo_plataforma_digital`, `enfermedad_cronica`, `exposicion_riesgo_sismico`,
-`exposicion_inundacion_nino`, `apertura_datos_ia`) + 6 modelos derivados (`confianza_aseguradora`,
+**v1.5, 27 variables**: 21 de base/condicionales (`generacion|region`, `edad`, `genero`, `region`, `nse|region`,
+`composicion_hogar`, `educacion_financiera|nse`, `sesgo_presente|nse`, `canal_preferido|generacion`,
+`experiencia_siniestro`, `situacion_laboral|nse+region`, `cobertura_previsional`, `tenencia_vehiculo|region+nse`,
+`tenencia_vivienda`, `acceso_digital` en logit ordenado estocástico, `bancarizado`, `trabajo_plataforma_digital`,
+`enfermedad_cronica`, `exposicion_riesgo_sismico`, `exposicion_inundacion_nino`, `apertura_datos_ia`) + 6 modelos
+derivados (`confianza_aseguradora` condicionada por canal+experiencia+educación+NSE,
 `disposicion_compartir_datos_pricing`, `tenencia_seguro`, `seguro_desastres_naturales`, `wtp_ratio`,
 `propension_microseguro` en logit ordenado estocástico).
 
-**v1.4 (2026-12-09)** corrige ocho brechas estructurales: correlaciona las variables base (`nse|region`
-con APEIM 2025 F-1204, `educacion_financiera|nse`, `sesgo_presente|nse` y `canal_preferido|generacion`),
-añade variación estocástica intra-celda a `acceso_digital` y `propension_microseguro`, incorpora
-incertidumbre epistémica de parámetros (`validate.py --sensitivity` y `--perturb-params`, aplicando
-RF6/PF6 sobre el sesgo del presente), suma 5 variables (`edad`, `genero`, `enfermedad_cronica` F-1205,
-`tenencia_vivienda` y `exposicion_inundacion_nino` F-772), corrige `datos_ia` en `simulate_rules.py`,
-sincroniza ambas apps web (`apps/reglas/` y `apps/llm/`), añade soporte de ENAHO Módulo 400 y
-contraste por segmento (`--benchmark`), y actualiza la documentación de `/lapuerta`.
+**v1.5 (2026-12-09)** suma cuatro mejoras metodológicas sobre v1.4: (1) corrige correlaciones faltantes
+(`tenencia_vehiculo|region+nse`, `confianza_aseguradora|canal+experiencia_siniestro+educacion+nse`,
+`situacion_laboral|nse+region`, `generacion|region`); (2) separa las entrevistas con Claude en llamadas
+independientes en paralelo por persona con ancla situacional y aleatorización de etiquetas (F-560);
+(3) incorpora `composicion_hogar` (~60% con dependientes) y `experiencia_siniestro` (F-1); y (4) vuelve
+probabilísticas las reglas heurísticas (`contratar`, `marca`) rotulando explícitamente su origen frente
+a variables calibradas.
 
-Marginales validadas (n=20 000, semilla 42): any-insurance 0.398, desconfía 0.444, desastres 0.033,
-bancarizado 0.594, sin pensión 0.610, comparte datos pricing (alta) 0.159, trabajo en plataforma
-digital 0.070, propensión a microseguro (alta) 0.339, exposición a inundación (alta) 0.574, Lima
-NSE A/B 0.210 (APEIM 2025), enfermedad crónica 60+ 0.796 (INEI 3T 2024)[^1].
+Marginales validadas (n=20 000, semilla 42): any-insurance 0.387, desconfía 0.484, desastres 0.032,
+bancarizado 0.587, sin pensión 0.608, comparte datos pricing (alta) 0.146, trabajo en plataforma
+digital 0.072, propensión a microseguro (alta) 0.342, exposición a inundación (alta) 0.572, Lima
+NSE A/B 0.209 (APEIM 2025), enfermedad crónica 60+ 0.793 (INEI 3T 2024)[^1].
 
 ## Dónde vive cada pieza (no se mueve de aquí)
 

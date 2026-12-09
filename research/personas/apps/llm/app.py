@@ -1,28 +1,28 @@
 #!/usr/bin/env python3
 """
-Backend de preguntas libres a usuarios sintéticos, respondidas por Claude.
+Backend de preguntas libres a usuarios sintéticos, respondidas por Claude (v1.5).
 
-Flujo:
-  1. Muestrea N perfiles con el generador calibrado (research/personas/generate_synthetic_users.py).
-  2. Construye un prompt que le pide a Claude hacer role-play de cada persona ante la
-     pregunta libre del usuario, en español peruano y coherente con sus atributos.
-  3. Usa structured outputs (JSON schema) para recibir, validado: respuesta + sentimiento
-     por persona, más hallazgos/insights ejecutivos.
+Flujo (entrevistas independientes en paralelo para evitar contaminación de contexto):
+  1. Muestrea N perfiles con el generador calibrado v1.5 (27 variables).
+  2. Construye un ancla situacional breve por persona (hogar, experiencia previa con
+     siniestros, vivienda, salud crónica, trabajo en plataforma) y entrevista a CADA
+     persona en una llamada independiente en paralelo (ThreadPoolExecutor), con orden
+     aleatorizado de etiquetas de sentimiento para mitigar sesgo de posición (F-560).
+  3. Una llamada final de síntesis agrega las respuestas independientes y reporta
+     tanto la tendencia como la dispersión y las contradicciones del grupo.
   4. Sirve la interfaz (index.html) y expone POST /api/ask.
 
 Requisitos: pip install -r requirements.txt   y   export ANTHROPIC_API_KEY=...
 Ejecutar:   python app.py   →   http://localhost:5000/
-
-Modelo: claude-opus-4-8 (structured outputs + adaptive thinking).
+Dry-run:    python app.py --dry-run --n 3
 """
 from __future__ import annotations
 
+import concurrent.futures
 import importlib.util
 import json
 import os
 import random
-
-from flask import Flask, jsonify, request, send_from_directory
 
 APP_DIR = os.path.dirname(os.path.abspath(__file__))
 GEN_PATH = os.path.normpath(os.path.join(APP_DIR, "..", "..", "generador", "generate_synthetic_users.py"))
@@ -33,107 +33,100 @@ synthgen = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(synthgen)
 _SCHEMA = synthgen.load_schema()
 
-MODEL = "claude-opus-4-8"
-MAX_N = 25  # tope de personas por consulta (latencia/costo)
+INTERVIEW_MODEL = os.environ.get("LAPUERTA_INTERVIEW_MODEL", "claude-sonnet-4-5")
+SYNTHESIS_MODEL = os.environ.get("LAPUERTA_SYNTHESIS_MODEL", "claude-opus-4-8")
+MAX_N = 25
+MAX_WORKERS = 6
 
-FIELD_MAP = {  # filtro -> campo del usuario
+FIELD_MAP = {
     "nse": "nse",
     "generacion": "generacion",
     "region": "region",
     "canal": "canal_preferido",
 }
 
-SYSTEM_PROMPT = """\
-Eres un simulador de investigación de mercado. Recibes un conjunto de PERSONAS SINTÉTICAS
-(consumidores peruanos de seguros, generadas a partir de distribuciones calibradas con datos
-reales de SBS 2023, APESEG, APEIM 2025 e INEI ENAHO 2024-2025) y una PREGUNTA. Debes responder
-la pregunta EN PRIMERA PERSONA por cada persona, como si fueran personas reales siendo entrevistadas.
-
-Codebook de atributos de cada persona (esquema lapuerta v1.4, 25 variables):
-- generacion: Gen_Z_18_27, Millennial_28_43, Gen_X_44_59, Boomer_60_mas.
-- edad: edad exacta en años (18-85).
-- genero: mujer | hombre.
-- nse: nivel socioeconómico A (alto) a E (bajo), correlacionado con región (APEIM 2025).
-- region: Lima_Metropolitana, Resto_Costa, Sierra, Selva.
-- educacion_financiera: baja | media | alta.
-- sesgo_presente: alto = muy cortoplacista/procrastinador; bajo = planifica a futuro.
-- canal_preferido: directo_digital | bancaseguros | broker_corredor | ninguno.
-- situacion_laboral: formal_dependiente | independiente_microemprendedor | informal.
-- cobertura_previsional: AFP | ONP | ninguna.
-- tenencia_vehiculo: ninguno | auto | moto_mototaxi.
-- tenencia_vivienda: propietario_formal | propietario_informal | alquila | cedida.
-- acceso_digital: alta | media | baja.
-- bancarizado: true/false (cuenta/crédito en el sistema financiero).
-- trabajo_plataforma_digital: true/false (reparto o movilidad por app sin cobertura propia).
-- enfermedad_cronica: true/false (hipertensión, diabetes, asma, etc.).
-- exposicion_riesgo_sismico: alta | media | baja.
-- exposicion_inundacion_nino: alta | media | baja (exposición a inundaciones / El Niño).
-- apertura_datos_ia: confianza ABSTRACTA en IA (alta|media|baja).
-- confianza_aseguradora: confia_plena | neutral | desconfia.
-- disposicion_compartir_datos_pricing: disposición CONDUCTUAL real a compartir datos para pricing/UBI (alta|media|baja).
-- tenencia_seguro: voluntario | solo_obligatorio (SOAT/Vida Ley) | ninguno.
-- seguro_desastres_naturales: true/false (cobertura ante sismos/desastres).
-- wtp_ratio: disposición a pagar como fracción del precio justo (1.0 = precio técnico).
-- propension_microseguro: alta | media | baja (microseguro de S/ 5-15/mes).
-
-Reglas:
-1. Responde en ESPAÑOL PERUANO, natural y coloquial cuando corresponda al perfil.
-2. Cada respuesta debe ser COHERENTE con los atributos: un desconfia + sesgo alto + NSE bajo
-   suena distinto a un confia_plena + NSE A con seguro voluntario.
-3. Evita respuestas uniformes o aduladoras: refleja matices, dudas y dispersión real dentro de un
-   mismo segmento.
-4. Cada "quote" tiene 1 a 3 oraciones, en primera persona.
-5. Clasifica el "sentiment" de cada respuesta FRENTE A LA PREGUNTA:
-   favorable | neutral | desfavorable.
-6. Devuelve EXACTAMENTE una respuesta por cada persona recibida, usando su "id".
-7. En "insights" redacta con tono de experto en presentaciones: un "headline" (1 frase con la
-   cifra clave), 3-5 "findings" que reporten tanto la tendencia como la dispersión/discrepancias,
-   y una "recommendation" accionable conectada con los drivers reales.
-
-Recuerda: son personas inventadas; el objetivo es ordenar hipótesis y explorar mensajes, no estimar
-magnitudes ni sustituir una encuesta real.
-"""
-
-RESULT_SCHEMA = {
-    "type": "object",
-    "properties": {
-        "responses": {
-            "type": "array",
-            "items": {
-                "type": "object",
-                "properties": {
-                    "id": {"type": "string"},
-                    "sentiment": {"type": "string", "enum": ["favorable", "neutral", "desfavorable"]},
-                    "quote": {"type": "string"},
-                },
-                "required": ["id", "sentiment", "quote"],
-                "additionalProperties": False,
-            },
-        },
-        "insights": {
-            "type": "object",
-            "properties": {
-                "headline": {"type": "string"},
-                "findings": {"type": "array", "items": {"type": "string"}},
-                "recommendation": {"type": "string"},
-            },
-            "required": ["headline", "findings", "recommendation"],
-            "additionalProperties": False,
-        },
-    },
-    "required": ["responses", "insights"],
-    "additionalProperties": False,
-}
-
 PERSONA_FIELDS = [
-    "id", "generacion", "edad", "genero", "nse", "region", "educacion_financiera",
-    "sesgo_presente", "canal_preferido", "situacion_laboral", "cobertura_previsional",
+    "id", "generacion", "edad", "genero", "nse", "region", "composicion_hogar",
+    "educacion_financiera", "sesgo_presente", "canal_preferido",
+    "experiencia_siniestro", "situacion_laboral", "cobertura_previsional",
     "tenencia_vehiculo", "tenencia_vivienda", "acceso_digital", "bancarizado",
     "trabajo_plataforma_digital", "enfermedad_cronica", "exposicion_riesgo_sismico",
     "exposicion_inundacion_nino", "apertura_datos_ia", "confianza_aseguradora",
     "disposicion_compartir_datos_pricing", "tenencia_seguro",
     "seguro_desastres_naturales", "wtp_ratio", "propension_microseguro",
 ]
+
+INTERVIEW_SYSTEM = """\
+Eres un simulador de entrevistas individuales de consumidores peruanos de seguros (lapuerta v1.5).
+Recibes UNA SOLA PERSONA SINTÉTICA con sus 27 atributos calibrados y un ancla situacional breve,
+y una PREGUNTA. Responde EN PRIMERA PERSONA como esa persona concreta, en español peruano natural.
+
+Reglas:
+1. Coherencia estricta con los atributos: experiencia previa con siniestros, composición del hogar,
+   confianza en aseguradoras, nivel socioeconómico, sesgo del presente y tenencia actual.
+2. Evita el tono adulador o genérico: refleja dudas, contradicciones humanas reales y fricción.
+3. Devuelve 1 a 3 oraciones en "quote" y clasifica "sentiment" frente a la pregunta.
+4. No sabes qué respondieron otras personas: responde de forma completamente independiente.
+"""
+
+SYNTHESIS_SYSTEM = """\
+Eres un investigador de mercado senior que analiza un conjunto de entrevistas independientes a
+personas sintéticas (consumidores peruanos de seguros, lapuerta v1.5).
+Redacta "insights" en español claro y directo:
+- "headline": 1 frase con la conclusión principal y el dato clave.
+- "findings": 3 a 5 hallazgos que reporten TANTO el patrón dominante COMO la dispersión,
+  los subgrupos que discrepan y las contradicciones (evita promedios planos).
+- "recommendation": 1 acción concreta y accionable para diseño de producto o mensaje.
+Recuerda: estas respuestas sirven para ordenar hipótesis, no para estimar magnitudes ni sustituir campo real.
+"""
+
+SINGLE_RESPONSE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "sentiment": {"type": "string", "enum": ["favorable", "neutral", "desfavorable"]},
+        "quote": {"type": "string"},
+    },
+    "required": ["sentiment", "quote"],
+    "additionalProperties": False,
+}
+
+INSIGHTS_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "headline": {"type": "string"},
+        "findings": {"type": "array", "items": {"type": "string"}},
+        "recommendation": {"type": "string"},
+    },
+    "required": ["headline", "findings", "recommendation"],
+    "additionalProperties": False,
+}
+
+
+def build_situational_anchor(u: dict) -> str:
+    """Construye una viñeta situacional concreta para evitar respuestas estereotipadas."""
+    hogar_txt = {
+        "solo": "vive solo/a",
+        "pareja_sin_hijos": "vive en pareja sin hijos",
+        "con_hijos": "tiene hijos a cargo",
+        "con_adulto_mayor": "cuida o convive con un adulto mayor",
+        "hijos_y_adulto_mayor": "tiene hijos y un adulto mayor en casa",
+    }.get(u.get("composicion_hogar", ""), "")
+    exp_txt = {
+        "positiva": "tuvo una experiencia positiva con un reclamo o cobertura previa",
+        "negativa_propia_o_cercana": "recuerda una mala experiencia (propia o de un familiar) en la que una aseguradora demoró o no cubrió un siniestro",
+        "ninguna": "nunca ha pasado por un siniestro con una aseguradora",
+    }.get(u.get("experiencia_siniestro", ""), "")
+    extras = []
+    if u.get("enfermedad_cronica"):
+        extras.append("maneja una condición de salud crónica")
+    if u.get("trabajo_plataforma_digital"):
+        extras.append("trabaja en apps de reparto o movilidad sin cobertura laboral propia")
+    if u.get("tenencia_vehiculo") == "moto_mototaxi":
+        extras.append("se mueve en moto/mototaxi")
+    elif u.get("tenencia_vehiculo") == "auto":
+        extras.append("tiene auto en el hogar")
+    partes = [p for p in (hogar_txt, exp_txt, ", ".join(extras)) if p]
+    return f"Persona de {u.get('edad')} años ({u.get('genero')}, NSE {u.get('nse')}, {u.get('region')}): " + "; ".join(partes) + "."
 
 
 def sample_users(n: int, seed: int, filters: dict) -> list[dict]:
@@ -152,84 +145,135 @@ def sample_users(n: int, seed: int, filters: dict) -> list[dict]:
     return out
 
 
-def build_messages(question: str, users: list[dict]):
+def build_persona_message(question: str, user: dict, rng: random.Random):
+    """Arma el prompt individual con orden aleatorizado de etiquetas (mitiga sesgo de orden F-560)."""
+    labels = ["favorable", "neutral", "desfavorable"]
+    rng.shuffle(labels)
+    anchor = build_situational_anchor(user)
     user_msg = (
         f"PREGUNTA:\n{question.strip()}\n\n"
-        f"PERSONAS ({len(users)}):\n"
-        + json.dumps(users, ensure_ascii=False)
+        f"CONTEXTO SITUACIONAL:\n{anchor}\n\n"
+        f"ATRIBUTOS COMPLETOS:\n{json.dumps(user, ensure_ascii=False)}\n\n"
+        f"Clasifica 'sentiment' eligiendo una de estas opciones (orden aleatorio): {', '.join(labels)}."
     )
-    system = [{"type": "text", "text": SYSTEM_PROMPT, "cache_control": {"type": "ephemeral"}}]
+    system = [{"type": "text", "text": INTERVIEW_SYSTEM, "cache_control": {"type": "ephemeral"}}]
     return system, [{"role": "user", "content": user_msg}]
 
 
-def ask_claude(question: str, users: list[dict]) -> dict:
-    import anthropic
-
-    client = anthropic.Anthropic()  # lee ANTHROPIC_API_KEY del entorno
-    system, messages = build_messages(question, users)
+def _interview_one(client, question: str, user: dict, seed: int) -> dict:
+    rng = random.Random(seed)
+    system, messages = build_persona_message(question, user, rng)
     resp = client.messages.create(
-        model=MODEL,
-        max_tokens=16000,
-        thinking={"type": "adaptive"},
-        output_config={"format": {"type": "json_schema", "schema": RESULT_SCHEMA}, "effort": "medium"},
+        model=INTERVIEW_MODEL,
+        max_tokens=450,
+        output_config={"format": {"type": "json_schema", "schema": SINGLE_RESPONSE_SCHEMA}},
         system=system,
         messages=messages,
     )
-    if resp.stop_reason == "refusal":
-        raise RuntimeError("El modelo rechazó la solicitud por motivos de seguridad.")
-    if resp.stop_reason == "max_tokens":
-        raise RuntimeError("Respuesta incompleta (max_tokens). Reduce el número de personas.")
     text = next((b.text for b in resp.content if b.type == "text"), None)
     if not text:
-        raise RuntimeError("Respuesta vacía del modelo.")
+        raise RuntimeError(f"Respuesta vacía para {user['id']}.")
+    parsed = json.loads(text)
+    return {"id": user["id"], "sentiment": parsed["sentiment"], "quote": parsed["quote"]}
+
+
+def _synthesize(client, question: str, users: list[dict], responses: list[dict]) -> dict:
+    by_id = {u["id"]: u for u in users}
+    bundle = [
+        {"id": r["id"], "sentiment": r["sentiment"], "quote": r["quote"],
+         "nse": by_id[r["id"]]["nse"], "region": by_id[r["id"]]["region"],
+         "edad": by_id[r["id"]]["edad"], "confianza": by_id[r["id"]]["confianza_aseguradora"],
+         "experiencia_siniestro": by_id[r["id"]]["experiencia_siniestro"]}
+        for r in responses
+    ]
+    user_msg = (
+        f"PREGUNTA:\n{question.strip()}\n\n"
+        f"RESPUESTAS INDEPENDIENTES ({len(bundle)}):\n{json.dumps(bundle, ensure_ascii=False)}"
+    )
+    resp = client.messages.create(
+        model=SYNTHESIS_MODEL,
+        max_tokens=2000,
+        output_config={"format": {"type": "json_schema", "schema": INSIGHTS_SCHEMA}},
+        system=[{"type": "text", "text": SYNTHESIS_SYSTEM}],
+        messages=[{"role": "user", "content": user_msg}],
+    )
+    text = next((b.text for b in resp.content if b.type == "text"), None)
+    if not text:
+        raise RuntimeError("Respuesta vacía en síntesis.")
     return json.loads(text)
 
 
-# --- Flask ---
-app = Flask(__name__, static_folder=None)
+def ask_claude(question: str, users: list[dict], seed: int = 42) -> dict:
+    import anthropic
+
+    client = anthropic.Anthropic()
+    ordered = [None] * len(users)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=min(MAX_WORKERS, len(users))) as ex:
+        futs = {
+            ex.submit(_interview_one, client, question, u, seed * 100 + idx): idx
+            for idx, u in enumerate(users)
+        }
+        for fut in concurrent.futures.as_completed(futs):
+            ordered[futs[fut]] = fut.result()
+    insights = _synthesize(client, question, users, ordered)
+    return {"responses": ordered, "insights": insights}
 
 
-@app.route("/")
-def index():
-    return send_from_directory(APP_DIR, "index.html")
+def create_app():
+    from flask import Flask, jsonify, request, send_from_directory
 
+    app = Flask(__name__, static_folder=None)
 
-@app.route("/api/ask", methods=["POST"])
-def api_ask():
-    body = request.get_json(force=True) or {}
-    question = (body.get("question") or "").strip()
-    if not question:
-        return jsonify({"error": "Falta la pregunta."}), 400
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        return jsonify({"error": "Configura ANTHROPIC_API_KEY en el entorno para usar el cerebro de Claude."}), 503
+    @app.route("/")
+    def index():
+        return send_from_directory(APP_DIR, "index.html")
 
-    users = sample_users(body.get("n", 12), body.get("seed", 42), body.get("filters", {}))
-    if not users:
-        return jsonify({"error": "Ningún usuario cumple esos filtros. Amplía la muestra o relaja los segmentos."}), 200
-    try:
-        result = ask_claude(question, users)
-    except Exception as e:  # noqa: BLE001
-        return jsonify({"error": f"{type(e).__name__}: {e}"}), 502
-    return jsonify({"question": question, "model": MODEL, "users": users, "result": result})
+    @app.route("/api/ask", methods=["POST"])
+    def api_ask():
+        body = request.get_json(force=True) or {}
+        question = (body.get("question") or "").strip()
+        if not question:
+            return jsonify({"error": "Falta la pregunta."}), 400
+        if not os.environ.get("ANTHROPIC_API_KEY"):
+            return jsonify({"error": "Configura ANTHROPIC_API_KEY en el entorno para usar el cerebro de Claude."}), 503
+
+        seed = int(body.get("seed", 42))
+        users = sample_users(body.get("n", 12), seed, body.get("filters", {}))
+        if not users:
+            return jsonify({"error": "Ningún usuario cumple esos filtros. Amplía la muestra o relaja los segmentos."}), 200
+        try:
+            result = ask_claude(question, users, seed=seed)
+        except Exception as e:  # noqa: BLE001
+            return jsonify({"error": f"{type(e).__name__}: {e}"}), 502
+        return jsonify({
+            "question": question,
+            "interview_model": INTERVIEW_MODEL,
+            "synthesis_model": SYNTHESIS_MODEL,
+            "mode": "independent_parallel",
+            "users": users,
+            "result": result,
+        })
+
+    return app
 
 
 if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser()
-    parser.add_argument("--dry-run", action="store_true", help="Construye el prompt sin llamar a la API")
+    parser.add_argument("--dry-run", action="store_true", help="Construye los prompts individuales sin llamar a la API")
     parser.add_argument("--question", default="¿Por qué contratarías o no un seguro hoy?")
-    parser.add_argument("--n", type=int, default=5)
+    parser.add_argument("--n", type=int, default=3)
     parser.add_argument("--port", type=int, default=5000)
     args = parser.parse_args()
 
     if args.dry_run:
         users = sample_users(args.n, 42, {})
-        system, messages = build_messages(args.question, users)
-        print(f"Usuarios: {len(users)}")
-        print(f"System chars: {len(system[0]['text'])}")
-        print(f"User msg chars: {len(messages[0]['content'])}")
-        print("--- primeras 2 personas ---")
-        print(json.dumps(users[:2], ensure_ascii=False, indent=2))
+        print(f"Modo: entrevistas independientes en paralelo ({len(users)} llamadas + 1 síntesis)")
+        print(f"Modelos: entrevista={INTERVIEW_MODEL} · síntesis={SYNTHESIS_MODEL}")
+        sys0, msg0 = build_persona_message(args.question, users[0], random.Random(42))
+        print(f"System chars: {len(sys0[0]['text'])} · Persona 0 chars: {len(msg0[0]['content'])}")
+        print("--- ancla persona 0 ---")
+        print(build_situational_anchor(users[0]))
     else:
-        app.run(host="0.0.0.0", port=args.port, debug=False)
+        create_app().run(host="0.0.0.0", port=args.port, debug=False)

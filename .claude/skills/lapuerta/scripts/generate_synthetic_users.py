@@ -3,9 +3,9 @@
 Generador de usuarios sinteticos - consumidores de seguros (Peru).
 
 Muestrea perfiles a partir de la matriz de variables y modelos derivados
-definidos en synthetic_user_schema.json (v1.4, calibrados con datos de SBS 2023,
-APESEG, APEIM 2025/ENAHO 2024, INEI ENAHO 2024-2025 y literatura conductual; ver
-research/_nodes/seguros-comportamiento-mundo-peru.md y modelo-personas-sinteticas.md).
+definidos en synthetic_user_schema.json (v1.5, 27 variables, calibrados con
+SBS 2023, APESEG, APEIM 2025/ENAHO 2024, INEI ENAHO 2024-2025 y literatura
+conductual; ver research/_nodes/modelo-personas-sinteticas.md).
 
 Uso:
     python generate_synthetic_users.py --n 1000 --out usuarios.csv --seed 42
@@ -35,8 +35,6 @@ def load_schema(path: str = SCHEMA_PATH) -> dict:
 
 
 # Alias: columna de la tabla conjunta (IPF/ENAHO) -> campo base del generador.
-# Permite sembrar las variables base desde una conjunta ajustada (ipf.py) en vez
-# de muestrearlas de las tablas condicionales por defecto.
 JOINT_ALIASES = {
     "nse": "nse", "nse_proxy": "nse",
     "region": "region",
@@ -51,8 +49,7 @@ JOINT_ALIASES = {
 
 def load_joint_sampler(path: str):
     """Lee una tabla conjunta ajustada (salida de ipf.py o enaho_loader.py) y
-    devuelve (campos_base_cubiertos, funcion_muestreo(rng)->dict campo->valor).
-    Acepta columna de peso 'peso' (ipf) o 'peso_expandido' (enaho_loader)."""
+    devuelve (campos_base_cubiertos, funcion_muestreo(rng)->dict campo->valor)."""
     with open(path, "r", encoding="utf-8", newline="") as f:
         reader = csv.reader(f)
         header = next(reader)
@@ -104,29 +101,29 @@ def sigmoid(x: float) -> float:
 
 
 def ordered_logit_choice(rng: random.Random, score: float, umbral_alta: float,
-                         umbral_media: float, escala: float = 0.65) -> str:
-    """Muestrea {alta, media, baja} desde un modelo logit ordenado estocastico.
+                         umbral_media: float, escala: float = 0.65,
+                         labels: tuple[str, str, str] = ("alta", "media", "baja")) -> str:
+    """Muestrea 3 niveles ordenados desde un modelo logit ordenado estocastico.
     Evita celdas deterministas (varianza cero) preservando la monotonia del score."""
+    hi, mid, lo = labels
     if escala <= 0:
         if score >= umbral_alta:
-            return "alta"
+            return hi
         if score >= umbral_media:
-            return "media"
-        return "baja"
-    p_alta = sigmoid((score - umbral_alta) / escala)
-    p_alta_o_media = sigmoid((score - umbral_media) / escala)
+            return mid
+        return lo
+    p_hi = sigmoid((score - umbral_alta) / escala)
+    p_hi_or_mid = sigmoid((score - umbral_media) / escala)
     u = rng.random()
-    if u < p_alta:
-        return "alta"
-    if u < p_alta_o_media:
-        return "media"
-    return "baja"
+    if u < p_hi:
+        return hi
+    if u < p_hi_or_mid:
+        return mid
+    return lo
 
 
 def perturb_schema(schema: dict, rng: random.Random) -> dict:
-    """Devuelve una copia del schema perturbada dentro de `incertidumbre_parametros`.
-    Modela la incertidumbre epistemica sobre supuestos y efectos heterogeneos
-    (como el sesgo del presente tratado como rango segun RF6/PF6)."""
+    """Devuelve una copia del schema perturbada dentro de `incertidumbre_parametros`."""
     sc = copy.deepcopy(schema)
     rangos = sc.get("incertidumbre_parametros", {}).get("rangos", {})
     if not rangos:
@@ -179,6 +176,13 @@ def perturb_schema(schema: dict, rng: random.Random) -> dict:
     return sc
 
 
+def sample_generacion(rng: random.Random, schema: dict, region: str) -> str:
+    var = schema["variables"]["generacion"]
+    if "tabla" in var and region in var["tabla"]:
+        return weighted_choice(rng, var["tabla"][region])
+    return weighted_choice(rng, var["categorias"])
+
+
 def sample_edad(rng: random.Random, schema: dict, generacion: str) -> int:
     cfg = schema["variables"]["edad"]["rangos"][generacion]
     lo, hi = cfg["min"], cfg["max"]
@@ -192,6 +196,10 @@ def sample_nse(rng: random.Random, schema: dict, region: str) -> str:
     if "tabla" in var:
         return weighted_choice(rng, var["tabla"][region])
     return weighted_choice(rng, var["categorias"])
+
+
+def sample_composicion_hogar(rng: random.Random, schema: dict, generacion: str) -> str:
+    return weighted_choice(rng, schema["variables"]["composicion_hogar"]["tabla"][generacion])
 
 
 def sample_educacion(rng: random.Random, schema: dict, nse: str) -> str:
@@ -215,15 +223,25 @@ def sample_canal(rng: random.Random, schema: dict, generacion: str) -> str:
     return weighted_choice(rng, var["categorias"])
 
 
-def sample_confianza(rng: random.Random, schema: dict, canal: str) -> str:
+def sample_experiencia_siniestro(rng: random.Random, schema: dict, nse: str) -> str:
+    return weighted_choice(rng, schema["variables"]["experiencia_siniestro"]["tabla"][nse])
+
+
+def sample_confianza(rng: random.Random, schema: dict, canal: str,
+                     experiencia: str, edu: str, nse: str) -> str:
     model = schema["modelos_derivados"]["confianza_aseguradora"]
     base = dict(model["marginal_objetivo"])
-    if canal == "broker_corredor":
-        base["confia_plena"] += 0.15
-        base["desconfia"] = max(0.01, base["desconfia"] - 0.15)
-    elif canal == "directo_digital":
-        base["confia_plena"] = max(0.01, base["confia_plena"] - 0.03)
-        base["desconfia"] += 0.03
+    shift = (
+        float(model.get("ajuste_por_canal", {}).get(canal, 0.0))
+        + float(model.get("ajuste_por_experiencia", {}).get(experiencia, 0.0))
+        + float(model.get("ajuste_por_educacion", {}).get(edu, 0.0))
+        + float(model.get("ajuste_por_nse", {}).get(nse, 0.0))
+    )
+    base["confia_plena"] = max(0.02, min(0.85, base["confia_plena"] + shift))
+    base["desconfia"] = max(0.02, min(0.88, base["desconfia"] - shift))
+    tot = sum(base.values())
+    for k in base:
+        base[k] /= tot
     return weighted_choice(rng, base)
 
 
@@ -236,12 +254,27 @@ def sample_tenencia_vivienda(rng: random.Random, schema: dict, nse: str) -> str:
     return weighted_choice(rng, schema["variables"]["tenencia_vivienda"]["tabla"][nse])
 
 
-def sample_situacion_laboral(rng: random.Random, schema: dict, nse: str) -> str:
-    return weighted_choice(rng, schema["variables"]["situacion_laboral"]["tabla"][nse])
+def sample_situacion_laboral(rng: random.Random, schema: dict, nse: str, region: str) -> str:
+    var = schema["variables"]["situacion_laboral"]
+    dist = dict(var["tabla"][nse])
+    mult = var.get("multiplicador_formal_por_region", {}).get(region, 1.0)
+    dist["formal_dependiente"] = max(0.02, dist["formal_dependiente"] * mult)
+    tot = sum(dist.values())
+    for k in dist:
+        dist[k] /= tot
+    return weighted_choice(rng, dist)
 
 
-def sample_tenencia_vehiculo(rng: random.Random, schema: dict, region: str) -> str:
-    return weighted_choice(rng, schema["variables"]["tenencia_vehiculo"]["tabla"][region])
+def sample_tenencia_vehiculo(rng: random.Random, schema: dict, region: str, nse: str) -> str:
+    var = schema["variables"]["tenencia_vehiculo"]
+    base = dict(var["tabla"][region])
+    mults = var.get("multiplicadores_por_nse", {}).get(nse, {})
+    for k in base:
+        base[k] *= mults.get(k, 1.0)
+    tot = sum(base.values()) or 1.0
+    for k in base:
+        base[k] /= tot
+    return weighted_choice(rng, base)
 
 
 def sample_cobertura_previsional(rng: random.Random, schema: dict, situacion: str) -> str:
@@ -289,7 +322,6 @@ def sample_tenencia(rng: random.Random, schema: dict, nse: str, edu: str, sesgo:
     p_any = sigmoid(score)
     if rng.random() >= p_any:
         return "ninguno"
-    # De los que tienen seguro: mas obligatorio en NSE bajo; formal y auto inclinan a obligatorio.
     sp = schema["modelos_derivados"]["tenencia_seguro"]["split_voluntario"]
     p_voluntario = sp["p_voluntario_por_nse"][nse]
     if situacion == "formal_dependiente":
@@ -319,11 +351,15 @@ def sample_disposicion_datos(rng: random.Random, schema: dict, apertura: str, co
     return weighted_choice(rng, tabla[apertura][confianza])
 
 
-def sample_wtp(rng: random.Random, schema: dict, tenencia: str, enfermedad_cronica: bool) -> float:
+def sample_wtp(rng: random.Random, schema: dict, tenencia: str,
+               enfermedad_cronica: bool, composicion_hogar: str) -> float:
     cfg = schema["modelos_derivados"]["wtp_ratio"]
     dist = cfg["distribucion"]
     params = dist["asegurado"] if tenencia != "ninguno" else dist["no_asegurado"]
-    media = params["media"] + (cfg.get("ajuste_enfermedad_cronica", 0.0) if enfermedad_cronica else 0.0)
+    tiene_dep = composicion_hogar in ("con_hijos", "con_adulto_mayor", "hijos_y_adulto_mayor")
+    media = (params["media"]
+             + (cfg.get("ajuste_enfermedad_cronica", 0.0) if enfermedad_cronica else 0.0)
+             + (cfg.get("ajuste_dependientes", 0.0) if tiene_dep else 0.0))
     val = rng.gauss(media, params["sd"])
     return round(max(0.0, val), 3)
 
@@ -342,35 +378,35 @@ def sample_propension_microseguro(rng: random.Random, schema: dict, nse: str, si
 def generate_user(rng: random.Random, schema: dict, idx: int,
                   base_override: dict | None = None) -> dict:
     v = schema["variables"]
-    # Si se provee base_override (muestra de una conjunta IPF/ENAHO), usar esos
-    # valores para las variables base cubiertas; el resto se muestrea segun el grafo.
     ov = base_override or {}
-    generacion = ov.get("generacion") or weighted_choice(rng, v["generacion"]["categorias"])
+    region = ov.get("region") or weighted_choice(rng, v["region"]["categorias"])
+    generacion = ov.get("generacion") or sample_generacion(rng, schema, region)
     edad = sample_edad(rng, schema, generacion)
     genero = ov.get("genero") or weighted_choice(rng, v["genero"]["categorias"])
-    region = ov.get("region") or weighted_choice(rng, v["region"]["categorias"])
     nse = ov.get("nse") or sample_nse(rng, schema, region)
+    composicion_hogar = sample_composicion_hogar(rng, schema, generacion)
     edu = ov.get("educacion_financiera") or sample_educacion(rng, schema, nse)
     sesgo = ov.get("sesgo_presente") or sample_sesgo(rng, schema, nse)
     canal = ov.get("canal_preferido") or sample_canal(rng, schema, generacion)
+    experiencia_siniestro = sample_experiencia_siniestro(rng, schema, nse)
 
     exposicion_sismica = weighted_choice(rng, v["exposicion_riesgo_sismico"]["tabla"][region])
     exposicion_nino = weighted_choice(rng, v["exposicion_inundacion_nino"]["tabla"][region])
     apertura = weighted_choice(rng, v["apertura_datos_ia"]["tabla"][generacion])
     enfermedad_cronica = sample_enfermedad_cronica(rng, schema, generacion)
     vivienda = ov.get("tenencia_vivienda") or sample_tenencia_vivienda(rng, schema, nse)
-    situacion = sample_situacion_laboral(rng, schema, nse)
+    situacion = sample_situacion_laboral(rng, schema, nse, region)
     cobertura_prev = sample_cobertura_previsional(rng, schema, situacion)
-    vehiculo = sample_tenencia_vehiculo(rng, schema, region)
+    vehiculo = sample_tenencia_vehiculo(rng, schema, region, nse)
     acceso = sample_acceso_digital(rng, schema, region, nse, generacion, genero)
     bancarizado = sample_bancarizado(rng, schema, nse, region, acceso, genero)
     trabajo_plataforma_digital = sample_trabajo_plataforma_digital(rng, schema, situacion, generacion, acceso)
 
-    confianza = sample_confianza(rng, schema, canal)
+    confianza = sample_confianza(rng, schema, canal, experiencia_siniestro, edu, nse)
     disposicion_datos = sample_disposicion_datos(rng, schema, apertura, confianza)
     tenencia = sample_tenencia(rng, schema, nse, edu, sesgo, confianza, situacion, bancarizado, vehiculo, cobertura_prev)
     desastres = sample_desastres(rng, schema, nse, exposicion_sismica, exposicion_nino, tenencia, vivienda)
-    wtp = sample_wtp(rng, schema, tenencia, enfermedad_cronica)
+    wtp = sample_wtp(rng, schema, tenencia, enfermedad_cronica, composicion_hogar)
     propension_microseguro = sample_propension_microseguro(rng, schema, nse, situacion, acceso,
                                                             trabajo_plataforma_digital, sesgo)
 
@@ -381,9 +417,11 @@ def generate_user(rng: random.Random, schema: dict, idx: int,
         "genero": genero,
         "nse": nse,
         "region": region,
+        "composicion_hogar": composicion_hogar,
         "educacion_financiera": edu,
         "sesgo_presente": sesgo,
         "canal_preferido": canal,
+        "experiencia_siniestro": experiencia_siniestro,
         "situacion_laboral": situacion,
         "cobertura_previsional": cobertura_prev,
         "tenencia_vehiculo": vehiculo,

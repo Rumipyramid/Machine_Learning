@@ -60,20 +60,22 @@ while len(grupo) < 30:                 # 30 usuarios NSE A
 
 Campos para filtrar: `generacion`, `nse`, `region`, `canal_preferido`, etc.
 
-## Las 25 variables (v1.4, qué significa cada una)
+## Las 27 variables (v1.5, qué significa cada una)
 | Variable | Significado |
 |---|---|
-| `generacion` | Cohorte de edad: `Gen_Z_18_27`, `Millennial_28_43`, `Gen_X_44_59`, `Boomer_60_mas` (ENAHO 2025). |
+| `generacion` | Cohorte de edad: `Gen_Z_18_27`, `Millennial_28_43`, `Gen_X_44_59`, `Boomer_60_mas` (condicionada por `region`, ENAHO 2025). |
 | `edad` | Edad exacta en años (`18`–`85`), muestreada coherentemente dentro de la generación. |
 | `genero` | `mujer` / `hombre` (INEI ~50.5% / 49.5%); modula levemente `acceso_digital` y `bancarizado`. |
 | `region` | `Lima_Metropolitana`, `Resto_Costa`, `Sierra`, `Selva` (ENAHO 2025). |
 | `nse` | Nivel socioeconómico `A` (alto) … `E` (bajo), condicionado por `region` (APEIM 2025, F-1204). |
+| `composicion_hogar` | `solo`, `pareja_sin_hijos`, `con_hijos`, `con_adulto_mayor`, `hijos_y_adulto_mayor` (≈60% con dependientes). |
 | `educacion_financiera` | `baja` / `media` / `alta` (condicionada por `nse`). |
 | `sesgo_presente` | Tendencia a postergar la decisión (`alto`/`medio`/`bajo`, gradiente por `nse`); frena la compra. |
 | `canal_preferido` | `directo_digital`, `bancaseguros`, `broker_corredor`, `ninguno` (condicionado por `generacion`). |
-| `situacion_laboral` | `formal_dependiente` / `independiente_microemprendedor` / `informal` (depende de `nse`). |
+| `experiencia_siniestro` | `ninguna` / `positiva` / `negativa_propia_o_cercana` (principal motor de desconfianza, SBS 2023 F-1). |
+| `situacion_laboral` | `formal_dependiente` / `independiente_microemprendedor` / `informal` (depende de `nse` + `region`). |
 | `cobertura_previsional` | `AFP` / `ONP` / `ninguna` (depende de `situacion_laboral`). |
-| `tenencia_vehiculo` | `ninguno` / `auto` / `moto_mototaxi` (depende de `region`). Base de SOAT y su cumplimiento. |
+| `tenencia_vehiculo` | `ninguno` / `auto` / `moto_mototaxi` (depende de `region` + `nse`). Base de SOAT y su cumplimiento. |
 | `tenencia_vivienda` | `propietario_formal` / `propietario_informal` / `alquila` / `cedida` (depende de `nse`). |
 | `acceso_digital` | `alta` / `media` / `baja` (logit ordenado estocástico por región+NSE+generación+género). |
 | `bancarizado` | `True`/`False`. Pertenece al sistema financiero (≈59%); habilita bancaseguros. |
@@ -82,11 +84,11 @@ Campos para filtrar: `generacion`, `nse`, `region`, `canal_preferido`, etc.
 | `exposicion_riesgo_sismico` | `alta` / `media` / `baja` (depende de `region`). |
 | `exposicion_inundacion_nino` | `alta` / `media` / `baja` (depende de `region`; ≈57.5% alta, F-772). |
 | `apertura_datos_ia` | Confianza **abstracta** en la IA (depende de `generacion`). |
-| `confianza_aseguradora` | `confia_plena` / `neutral` / `desconfia` (SBS 2023 F-1; broker eleva confianza). |
+| `confianza_aseguradora` | `confia_plena` / `neutral` / `desconfia` (canal + experiencia de siniestro + educación + NSE; ≈48% desconfía). |
 | `disposicion_compartir_datos_pricing` | Disposición **conductual** real a compartir datos para UBI/pricing con IA (`alta`/`media`/`baja`; ≈15% alta). |
-| `tenencia_seguro` | `voluntario` / `solo_obligatorio` (SOAT/Vida Ley) / `ninguno` (≈40% tiene seguro). |
-| `seguro_desastres_naturales` | `True`/`False` (cobertura ante sismos/desastres; ≈3.3%). |
-| `wtp_ratio` | Disposición a pagar como fracción del precio justo (`1.0` = precio técnico; sube con enfermedad crónica). |
+| `tenencia_seguro` | `voluntario` / `solo_obligatorio` (SOAT/Vida Ley) / `ninguno` (≈39–40% tiene seguro). |
+| `seguro_desastres_naturales` | `True`/`False` (cobertura ante sismos/desastres; ≈3.2%). |
+| `wtp_ratio` | Disposición a pagar como fracción del precio justo (`1.0` = precio técnico; sube con crónica y dependientes). |
 | `propension_microseguro` | `alta` / `media` / `baja` (logit ordenado estocástico; microseguro S/ 5–15/mes, eje paralelo). |
 
 ## Cómo simular respuestas (dos motores)

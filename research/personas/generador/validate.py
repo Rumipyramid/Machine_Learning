@@ -167,6 +167,11 @@ def report_asociaciones(U: list[dict]) -> bool:
         ("Comparte datos ↑ con confianza_aseguradora (confia→desconfia decrec.)", "confianza_aseguradora",
          ["confia_plena", "neutral", "desconfia"], True,
          lambda u: u["disposicion_compartir_datos_pricing"] == "alta"),
+        ("Desconfianza ↑ con experiencia negativa de siniestro (neg→pos decrec.)", "experiencia_siniestro",
+         ["negativa_propia_o_cercana", "ninguna", "positiva"], True,
+         lambda u: u["confianza_aseguradora"] == "desconfia"),
+        ("Tenencia de auto ↑ con NSE (A→E decrec.)", "nse", ["A", "B", "C", "D", "E"], True,
+         lambda u: u["tenencia_vehiculo"] == "auto"),
     ]
     for desc, dim, order, dec, pred in checks:
         rates = cond_rate_by(U, dim, pred)
