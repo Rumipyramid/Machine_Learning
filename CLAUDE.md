@@ -8,7 +8,7 @@ Bóveda persistente que Claude Code carga al iniciar cualquier sesión sobre
 | Ruta | Qué es | Uso / notas |
 |---|---|---|
 | `Proyecto_ML_1.ipynb` | Notebook principal de ML | Origen Colab |
-| `buenas-mierdas/` | Altar/archivo 3D web "Buenas Mierdas" (arte, web vernácula, hauntología) | Vite+React+R3F; `cd buenas-mierdas && npm install && npm run dev`; ver su `README.md` |
+| `buenas-mierdas/` | Altar/archivo 3D web "Buenas Mierdas" (arte, web vernácula, hauntología) | Vite+React+R3F; `cd buenas-mierdas && npm install && npm run dev`; ver su `README.md`. **No es parte de Mu** (regla del usuario, 2026-12-09): el portal de Mu no lo lista; se publica en su propia ruta de GitHub Pages |
 | `Self driving car/` | Simulación de auto autónomo (Pygame + red neuronal) | Entrada: `self driving car.py`; config en `config_file.txt` |
 | `research/alma.md` | **Mapa del conocimiento de investigación** (Many Brains: nodes + outputs) | Punto de entrada; ver regla de mantenimiento más abajo |
 | `research/_nodes/seguros-comportamiento-mundo-peru.md` | Comportamiento/percepción y mercado global de seguros (Mundo vs. Perú) | Fuentes OECD, McKinsey, EY, Bain, Swiss Re, APESEG, SBS, Rothschild-Stiglitz, Arrow, Kunreuther… |
