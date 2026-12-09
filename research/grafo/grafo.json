@@ -3,7 +3,7 @@
   {
    "id": "behavioral-design-estado-disciplina",
    "type": "node",
-   "lines": 328,
+   "lines": 331,
    "cites": 13,
    "design": false
   },
@@ -80,7 +80,7 @@
   {
    "id": "evaluacion-calidad-agentes-conversacionales-ia",
    "type": "node",
-   "lines": 256,
+   "lines": 259,
    "cites": 17,
    "design": false
   },
@@ -115,7 +115,7 @@
   {
    "id": "glosario-seguro-vida-peru",
    "type": "node",
-   "lines": 218,
+   "lines": 221,
    "cites": 8,
    "design": false
   },
@@ -136,14 +136,14 @@
   {
    "id": "material-visual-venta-consultiva",
    "type": "node",
-   "lines": 379,
+   "lines": 382,
    "cites": 17,
    "design": false
   },
   {
    "id": "matriz-productos-vida-rimac",
    "type": "node",
-   "lines": 184,
+   "lines": 187,
    "cites": 0,
    "design": false
   },
@@ -171,7 +171,7 @@
   {
    "id": "proyecto-back-to-basics-ffvv-vida",
    "type": "node",
-   "lines": 984,
+   "lines": 987,
    "cites": 34,
    "design": false
   },
@@ -199,21 +199,21 @@
   {
    "id": "tendencias-diseno-innovacion",
    "type": "node",
-   "lines": 1125,
+   "lines": 1128,
    "cites": 276,
    "design": true
   },
   {
    "id": "transicion-venta-fria-a-opt-in",
    "type": "node",
-   "lines": 415,
+   "lines": 418,
    "cites": 31,
    "design": false
   },
   {
    "id": "venta-vida-digital-hibrida-latam",
    "type": "node",
-   "lines": 236,
+   "lines": 239,
    "cites": 8,
    "design": false
   },
@@ -25729,11 +25729,11 @@
       "⚔️": 4
      },
      "iterations": 9,
-     "lines": 1125,
+     "lines": 1128,
      "cites": 485
     },
     "fecha": "2026-12-09",
-    "commit": "7207eff",
+    "commit": "191cdca",
     "fuente": "git"
    }
   ],
@@ -25753,7 +25753,7 @@
     "⚔️": 4
    },
    "iterations": 9,
-   "lines": 1125,
+   "lines": 1128,
    "iter_dates": [
     "2026-07-26",
     "2026-07-29",

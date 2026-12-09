@@ -8,7 +8,7 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 31 | 10,006 líneas |
+| Nodes (`_nodes/`) | 31 | 10,033 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
 | Fuentes en el ledger | 1202 | 🟢A 397 · 🔵B 208 · 🟡C 270 · 🟠D 262 · 🔴E 50 · otras/sin clasificar 15 |
 | Aristas wikilink (node→node) | 238 | recíprocas: 238 de 238 (100%) |
@@ -22,7 +22,7 @@
 | Indicador | Valor | Cómo leerlo |
 |---|---|---|
 | Iteraciones de bitácora | 9 (2026-07-26, 2026-07-29, 2026-08-02, 2026-10-02, 2026-10-12) | cuántas veces se confrontó el node |
-| Tamaño | 1,125 líneas | crecimiento ≠ calidad; ver trazabilidad |
+| Tamaño | 1,128 líneas | crecimiento ≠ calidad; ver trazabilidad |
 | Fuentes citadas explícitamente | 485 | F-n individuales dentro del node |
 | …de rigor A/B | 241 (50%) | solidez de la base |
 | Hipótesis vivas | 36: abierta 16 · parcial 14 · respaldada 2 · refutada 4 | tablero §6 |
@@ -160,7 +160,7 @@
 | 2026-12-06 | `7cfee77` | 1119 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-07 | `5bd2912` | 1123 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-08 | `c41954a` | 1200 | 31 | 5 | 238 | 1158 | 1125 | 16 | 20 | 22 |
-| 2026-12-09 | `7207eff` | 1202 | 31 | 5 | 238 | 1158 | 1125 | 16 | 20 | 22 |
+| 2026-12-09 | `191cdca` | 1202 | 31 | 5 | 238 | 1158 | 1128 | 16 | 20 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -184,14 +184,14 @@
 - ✅ Wikilinks **rotos** (destino inexistente): **0**
 - ✅ Nodes **aislados** (sin enlaces): **0**
 - ✅ Nodes **ausentes** de la tabla de `alma.md`: **0**
-- ✅ Nodes **más nuevos que su fecha en `alma.md`** (solo se juzga si el último commit es posterior al inicio del historial visible, 2023-04-26; antes es indeterminable): **0**
+- ⚠️ Nodes **más nuevos que su fecha en `alma.md`** (solo se juzga si el último commit es posterior al inicio del historial visible, 2023-04-26; antes es indeterminable): **9** — behavioral-design-estado-disciplina (alma 2026-11-30 < git 2026-12-09), evaluacion-calidad-agentes-conversacionales-ia (alma 2026-10-04 < git 2026-12-09), glosario-seguro-vida-peru (alma 2026-10-11 < git 2026-12-09), material-visual-venta-consultiva (alma 2026-10-12 < git 2026-12-09), matriz-productos-vida-rimac (alma 2026-07-26 < git 2026-12-09), proyecto-back-to-basics-ffvv-vida (alma 2026-11-30 < git 2026-12-09), tendencias-diseno-innovacion (alma 2026-12-08 < git 2026-12-09), transicion-venta-fria-a-opt-in (alma 2026-10-25 < git 2026-12-09), venta-vida-digital-hibrida-latam (alma 2026-10-25 < git 2026-12-09)
 - ✅ Outputs que **no citan ningún node** (viola regla 4): **0**
 
 ## 6. Tabla por node
 
 | Node | Líneas | F-n citadas | A/B | Enlaces ent./sal. | Última modif. visible (git) | alma |
 |---|---|---|---|---|---|---|
-| `tendencias-diseno-innovacion` | 1125 | 276 | 141 | 25/25 | 2026-12-08 | 2026-12-08 v4.1 |
+| `tendencias-diseno-innovacion` | 1128 | 276 | 141 | 25/25 | 2026-12-09 | 2026-12-08 v4.1 |
 | `diseno-producto-digital` | 781 | 149 | 60 | 5/5 | 2026-11-30 | 2026-11-30 v1.0 |
 | `convergencia-psicologia-economia-ia` | 262 | 123 | 53 | 14/14 | 2026-11-30 | 2026-11-30 v1.0 |
 | `fenomenos-psicologicos` | 562 | 115 | 112 | 11/11 | 2026-11-30 | 2026-11-30 v1.0 |
@@ -205,22 +205,22 @@
 | `lealtad-gamificacion-recompensas-retail` | 222 | 44 | 17 | 4/4 | 2026-11-30 | 2026-11-30 v1.0 |
 | `diseno-servicios-politicas-salud` | 57 | 41 | 22 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
 | `seguros-comportamiento-mundo-peru` | 359 | 35 | 18 | 20/20 | 2026-12-08 | 2026-12-08 v1.1 |
-| `proyecto-back-to-basics-ffvv-vida` | 984 | 34 | 30 | 15/15 | 2026-11-30 | 2026-11-30 v1.4 |
-| `transicion-venta-fria-a-opt-in` | 415 | 31 | 12 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
+| `proyecto-back-to-basics-ffvv-vida` | 987 | 34 | 30 | 15/15 | 2026-12-09 | 2026-11-30 v1.4 |
+| `transicion-venta-fria-a-opt-in` | 418 | 31 | 12 | 5/5 | 2026-12-09 | 2026-10-25 v1.0 |
 | `diseno-sostenibilidad-circularidad` | 67 | 23 | 13 | 4/4 | 2026-12-09 | 2026-12-09 v1.0 |
 | `futuro-asesores-seguros-venta-digital` | 392 | 23 | 2 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |
 | `rentabilidad-modelos-seguros` | 86 | 19 | 4 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |
-| `evaluacion-calidad-agentes-conversacionales-ia` | 256 | 17 | 11 | 4/4 | 2026-10-04 | 2026-10-04 v1.0 |
-| `material-visual-venta-consultiva` | 379 | 17 | 12 | 10/10 | 2026-10-12 | 2026-10-12 v1.1 |
+| `evaluacion-calidad-agentes-conversacionales-ia` | 259 | 17 | 11 | 4/4 | 2026-12-09 | 2026-10-04 v1.0 |
+| `material-visual-venta-consultiva` | 382 | 17 | 12 | 10/10 | 2026-12-09 | 2026-10-12 v1.1 |
 | `diseno-espacios-ciudad` | 87 | 15 | 10 | 4/4 | 2026-10-25 | 2026-10-25 v1.0 |
 | `diseno-producto-fisico-industrial` | 52 | 15 | 10 | 4/4 | 2026-10-25 | 2026-10-25 v1.0 |
 | `diseno-social-participativo` | 59 | 14 | 9 | 3/3 | 2026-10-25 | 2026-10-25 v1.0 |
-| `behavioral-design-estado-disciplina` | 328 | 13 | 12 | 14/14 | 2026-11-30 | 2026-11-30 v1.1 |
+| `behavioral-design-estado-disciplina` | 331 | 13 | 12 | 14/14 | 2026-12-09 | 2026-11-30 v1.1 |
 | `recomendaciones-acciones-2026` | 72 | 11 | 2 | 3/3 | 2026-11-30 | 2026-11-30 v1.0 |
-| `glosario-seguro-vida-peru` | 218 | 8 | 4 | 5/5 | 2026-10-11 | 2026-10-11 v1.0 |
-| `venta-vida-digital-hibrida-latam` | 236 | 8 | 4 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
+| `glosario-seguro-vida-peru` | 221 | 8 | 4 | 5/5 | 2026-12-09 | 2026-10-11 v1.0 |
+| `venta-vida-digital-hibrida-latam` | 239 | 8 | 4 | 5/5 | 2026-12-09 | 2026-10-25 v1.0 |
 | `glosario-seguro-salud-peru` | 198 | 6 | 5 | 6/6 | 2026-10-11 | 2026-10-11 v1.0 |
-| `matriz-productos-vida-rimac` | 184 | 0 | 0 | 2/2 | 2026-07-26 | 2026-07-26 v1.2 |
+| `matriz-productos-vida-rimac` | 187 | 0 | 0 | 2/2 | 2026-12-09 | 2026-07-26 v1.2 |
 | `modelo-personas-sinteticas` | 81 | 0 | 0 | 7/7 | 2026-10-25 | 2026-10-25 v1.0 |
 
 ## 7. Límites declarados de esta medición
