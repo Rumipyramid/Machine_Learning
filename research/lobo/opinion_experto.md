@@ -48,6 +48,9 @@ en dólares bajó lo prestado entre 12% y 23% (F-1126). La creencia pesimista de
 cuando el número ya está calculado para el cliente. Jugada reformulada: no invertir en
 explicar el producto; invertir en decirle a cada cliente cuánto gana o pierde él, en
 soles, en el momento de decidir (renovación, cotización, comparación).
+**[Ledger 2026-12-09]** Dos pruebas francesas del índice de reparabilidad (una con más de 140.000 clientes de
+Fnac Darty) confirman la versión genérica: mostrar el índice no cambió lo que se compró en promedio (F-1200, F-1201,
+🟡C). Lo que sí movió la conducta en la misma investigación fue la opción por defecto (ver tesis 7).
 - **Evidencia:** F-9 (🟢A, RCT N≈124,000), F-10 (🟢A, síntesis canónica), F-124
   (🔵B, Comisión Europea, específico de seguros), F-1127 (🟢A, divulgación de tasas sin
   efecto en México); en contra del titular: F-1125 (🟢A, carta personalizada sube el
@@ -55,7 +58,7 @@ soles, en el momento de decidir (renovación, cotización, comparación).
 - **Confianza:** **Alta** en que la divulgación genérica no convierte; Alta → **Media** en
   el titular general («explicar mejor es débil»), porque la información personalizada en
   dinero es la excepción probada.
-- **Actualizado:** 2026-12-08
+- **Actualizado:** 2026-12-09
 
 ### 2. El coaseguro variable es el cuello de botella de comprensión #1 en seguros de salud
 Dos estudios (uno con dos encuestas representativas EE.UU., otro con encuesta
@@ -73,10 +76,19 @@ perfectamente el coaseguro y aun así preferirlo, por ejemplo por una prima más
 baja. **Tope explícito:** esta tesis sostiene el diagnóstico de comprensión con
 confianza Alta; el salto a "por tanto simplificar el producto aumenta ventas"
 hereda el tope de la tesis 1 y necesita su propia validación de elección real.
-- **Evidencia:** F-6 (🟢A, Loewenstein et al. 2013), F-7 (🔵B, KFF 2017)
-- **Confianza:** Alta en el diagnóstico de comprensión; el paso a "simplificar
-  vende más" no está probado por esta fuente y hereda el tope de tesis 1.
-- **Actualizado:** 2026-07-21
+**[Reto 2026-12-09]** Busqué evidencia de que otro término (el tope de gasto de bolsillo, el deducible) se
+entiende peor que el coaseguro, o de que entender el coaseguro no cambia la elección. El ranking resiste: en una
+encuesta comercial de 2.022 personas en EE. UU., solo 22% definió bien el coaseguro, frente a 42% el tope de gasto,
+50% el deducible y 52% el copago (Policygenius 2016, F-1202). Pero el «#1» no significa «el único»: el tope de gasto
+también lo entiende menos de la mitad, y en los planes dominados el error vino de no entender el seguro entero, no un
+término (F-1119). Y un experimento de Kunreuther y Pauly no halla un sesgo fuerte hacia el deducible bajo: apenas algo
+más de la mitad elige bien aun cuando le conviene (F-1203). Lectura: el coaseguro es el término más difícil, pero el
+error de elección es de sistema. Toda la evidencia es de EE. UU.; en Perú no hay una sola medición.
+- **Evidencia:** F-6 (🟢A, Loewenstein et al. 2013), F-7 (🔵B, KFF 2017), F-1119 (🟢A), F-1202 (🟡C, Policygenius 2016), F-1203 (🟢A, Kunreuther y Pauly 2022)
+- **Confianza:** Alta en que el coaseguro es el término peor entendido (EE. UU.); Media en que sea *el*
+  cuello de botella de la elección (el error es de sistema: F-1119, F-1203); Baja para Perú (sin medición).
+  El paso a "simplificar vende más" sigue sin probar y hereda el tope de la tesis 1.
+- **Actualizado:** 2026-12-09
 
 ### 3. El problema de comprensión es estructural, no generacional — no lo resuelve "educar a los jóvenes"
 Solo ~1 de cada 4 adultos Gen Z en EE.UU. puede definir deducible o copago (F-8).
@@ -129,9 +141,13 @@ producto derivada, no verificada.
 Bain reporta que ~80% de consumidores globales quiere criterios ESG integrados en
 sus seguros. Es una encuesta propia de consultora (no auditable) y de alcance
 global — extrapolarla al consumidor peruano medio es **instinto**, no dato.
+**[Ledger 2026-12-09]** Un meta-análisis de Oxford halla que la gente *declara* pagar unos 3,79 dólares PPA más
+por kilo de alimento con etiqueta ecológica (F-1198, 🟢A), pero son elecciones declaradas; la revisión hermana
+asocia las etiquetas a compras más sostenibles con evidencia mezclada de tienda real y simulada (F-1199). Refuerza
+la tesis: la disposición declarada no es la compra.
 - **Evidencia:** F-4 (🟡C, Bain & Company 2023, alcance global)
 - **Confianza:** Baja para el mercado peruano específicamente
-- **Actualizado:** 2026-07-12
+- **Actualizado:** 2026-12-09
 
 ### 6. La era del "nudge de catálogo" terminó — testear en la propia población es el estándar, no copiar el tamaño de efecto de un paper
 El meta-análisis fundacional pro-nudge (447 experimentos) fue revertido por un
@@ -220,6 +236,12 @@ estudio una aseguradora o una plataforma de telemática con interés en el resul
 de citarlo en un caso de negocio interno. No sube la confianza de la tesis (sigue siendo la misma
 evidencia), pero es la corrección de proceso correcta: contar F-442 como respaldo adicional habría
 sido inflar artificialmente el número de fuentes independientes detrás de tesis 7.
+**[Ledger 2026-12-09]** La opción por defecto es el s-frame más limpio que tiene el ledger: en Alemania, dejar la
+energía verde preseleccionada multiplicó casi por diez su contratación (F-1195, 🟢A) y ~80% de hogares y empresas
+se quedó con ella al menos cuatro años (F-1196, 🟢A). Y un meta-análisis de intervenciones en el hogar da un efecto
+promedio muy pequeño (d ≈ −0,09) que se apaga al terminar, salvo el cambio de arquitectura de la elección (F-1197,
+🟢A). Para Rimac: preseleccionar una cobertura con salida libre vale más que diez mensajes; y es también la
+palanca con más riesgo regulatorio si el cliente no la ve (tesis 8).
 - **Evidencia:** F-19 (🟢A, marco i-frame/s-frame), F-23 (🟢A, RCT de campo
   telemático, N=1,449, preregistrado — re-registrado también como F-442, mismo estudio),
   F-166/F-167 (🟠D, techo de adopción/confianza en UK)
@@ -228,7 +250,7 @@ sido inflar artificialmente el número de fuentes independientes detrás de tesi
   trabajar antes la confianza de entrada. El mecanismo validado es feedback+incentivo, no
   pricing dinámico real — no generalizar automáticamente de uno a otro. Pendiente: verificar
   conflicto de interés del financiador del RCT antes de usarlo como prueba neutral en un deck.
-- **Actualizado:** 2026-08-03
+- **Actualizado:** 2026-12-09
 
 ### 8. El riesgo regulatorio por contacto comercial no consentido en seguros peruanos ya no es teórico — es expediente activo, y ya tocó a Rimac directamente
 INDECOPI fiscaliza con IA más de 7 millones de audios de llamadas comerciales al
@@ -417,6 +439,9 @@ años; reaseguro (Munich Re, Swiss Re, Hannover Re, Scor) con ROE conjunto réco
 de 19.6%. Converge con tesis 4: la ventana para lanzar el producto paramétrico
 sísmico no solo tiene demanda sin cubrir del lado del consumidor peruano, tiene
 ciclo de capital reasegurador favorable del lado de la oferta, al mismo tiempo.
+**[Ledger 2026-12-09]** Mapfre Perú, 1T 2026: ratio combinado de 102,4% (+7,6 puntos), es decir, pérdida
+técnica, mientras el resultado sube 24% sostenido por la parte financiera (F-1129, F-1130, F-1131, 🔵B). Es el
+primer dato peruano auditado de que el pico técnico ya pasó también aquí, y cuadra con la apuesta P3.
 - **Evidencia:** F-160 (🟠D, combined ratio 25-year high), F-32/F-33/F-34 (🔵B/🔵B/🟠D,
   récords de ROE en reaseguro), F-163/F-164 (ver tesis 4)
 **[Reto 2026-12-05: la tesis cae en su primera mitad y se sostiene, al revés, en la segunda]**
@@ -434,7 +459,7 @@ catástrofe en el segundo semestre endurezca otra vez el mercado.
 - **Confianza:** Baja en «el ciclo está en su mejor momento» (dato vencido: el pico ya pasó y el reaseguro
   se ablanda). Media en la jugada reformulada: comprar reaseguro barato para lanzar el paramétrico ahora,
   que se apoya en prensa (D) y en la lectura de negocio, no en una fuente A o B.
-- **Actualizado:** 2026-12-05 (reto)
+- **Actualizado:** 2026-12-09
 
 ### 12. "Menos opciones convierte más" no es una ley general, pero en seguros sí hay un techo — la palanca principal es que el cliente entienda la comparación, y la segunda es quitar opciones dominadas
 **Reformulada el 2026-12-06 tras su primer reto.** En promedio, el efecto de sobrecarga es casi cero (meta-análisis de
@@ -740,6 +765,13 @@ experiencia de venta" que se use ahí debe construirse sobre mecanismo (menos pa
 menos retrabajo, menos riesgo regulatorio — todo medible y auditable), nunca sobre un multiplicador
 tipo "$1→$100", que es exactamente el tipo de cifra que no sobrevive a la primera pregunta de un CFO
 o de Legal/Compliance en la sala.
+**[Ledger 2026-12-09]** Lo nuevo empuja en la misma dirección. El meta-análisis más grande disponible (54 muestras,
+19 países) liga capacidades de *innovación* con desempeño, pero no aísla el diseño: no existe un meta-análisis del
+diseño sobre el desempeño (F-1137, 🟢A). Lo que predice el éxito del equipo de diseño es su integración con el negocio,
+no dónde reporta (McKinsey 2022, F-1152, 🟡C); y menos de la mitad de los equipos mide su impacto en todos los
+proyectos (Forrester, F-1150, 🟡C). Los recortes de 2025-2026 a equipos de diseño e investigación (Google Cloud,
+Sonos; F-1139, F-1140, 🟠D) muestran el costo de no tener ese argumento: el diseño que no se puede defender por
+mecanismo es el primero en caer cuando se recorta.
 - **Evidencia:** F-266 (🔴E de facto pese a origen McKinsey — sin significancia ni réplica), F-268
   (🔴E de facto, eco de cita), F-269 (🟡C, N=8), F-327 (🔴E, sin fuente primaria), F-328 (🟠D, TEI
   pagado por vendor), F-262 (🟢A, causal, A/B a escala — la mayoría de rediseños no mueve la métrica)
@@ -781,7 +813,7 @@ cauteloso. Esto refuerza, con un dato adicional propio, el patrón central de es
 confirma que las cinco cifras de ROI de diseño ya desmontadas siguen circulando sin que nadie las
 retire — "no rota, acumula". El mercado no se autocorrige; el filtro tiene que ser interno, cada vez
 que una cifra bonita entra al ledger.
-- **Actualizado:** 2026-08-03
+- **Actualizado:** 2026-12-09
 
 ### 22. La personalización con IA puede reducir la conversión en vez de aumentarla cuando el dato es sensible — riesgo directo para telemática/UBI y para cualquier asesor conversacional de Rimac
 La misma investigación 360° encuentra evidencia de campo (no solo laboratorio) de que el consejo
@@ -796,6 +828,12 @@ de datos convierte mejor, con riesgo ético explícito si se abusa) — y refina
 sobre el agente conversacional de Rimac: el riesgo no es solo que alucine coberturas, es que
 "agregar explicabilidad" al agente puede generar sobre-confianza del cliente sin mejorar de verdad su
 decisión, si no está diseñada para ser verificable.
+**[Ledger 2026-12-09]** Llegó un bloque fuerte sobre adulación de la IA (F-1156 a F-1194). Tres hallazgos tocan
+esta tesis: los modelos de frontera ceden ante la réplica del usuario en ~58% de los casos (F-1156, 🟢A); un chatbot
+que empuja al proveedor dominado lleva a peores elecciones y avisar que está sesgado no lo corrige (F-1164, F-1165,
+🟡C); y en decisiones la combinación persona-IA rinde en promedio peor que el mejor de los dos solos (Vaccaro y
+colegas, F-1170, 🟢A). El riesgo de un asesor conversacional ya no es solo que espante con datos sensibles: es que
+diga lo que el cliente quiere oír o lo que el vendedor quiere vender.
 - **Evidencia:** F-253, F-254 (🟢A, personalización con IA reduce conversión bajo saliencia de
   privacidad), F-242 (🟢A, meta-análisis PRISMA 90 estudios, explicabilidad → confianza moderada, no
   dominante), F-244 (🟢A, explicaciones sin verificabilidad producen sobre-confianza), F-246 (🟢A,
@@ -803,7 +841,7 @@ decisión, si no está diseñada para ser verificable.
 - **Confianza:** Alta en el mecanismo (personalización + dato sensible + baja verificabilidad =
   riesgo de conversión, no ventaja); la extrapolación exacta a un producto de telemática/UBI peruano
   específico es instinto razonado, no medido en Perú.
-- **Actualizado:** 2026-07-27
+- **Actualizado:** 2026-12-09
 
 ### 23. El steering hacia un canal de atención más barato (triaje remoto/telesalud) sí ahorra costo real — pero es el mecanismo con la reactancia documentada más fuerte del sector cuando se percibe como interés del pagador, no del paciente
 Evidencia convergente —mayormente RCT y cuasi-experimentos de sistemas públicos (VA,
@@ -894,6 +932,9 @@ probada, es que no es la capa tecnológica sino la disciplina de suscripción y 
 exactamente el tipo de ejecución que un insurtech puro no puede comprarse con capital de venture. Un
 descuento honesto que el propio node señala: ninguna de las dos cifras controla por mix de producto
 ni antigüedad de cohorte — no se puede todavía separar "mejor suscripción" de "cartera más madura".
+**[Ledger 2026-12-09]** Mapfre Perú da el ejemplo local: utilidad +24% con ratio combinado de 102,4% (F-1129,
+F-1130, 🔵B). Una utilidad que crece con pérdida técnica es renta de inversiones, no disciplina de suscripción;
+quien la lea como éxito del negocio asegurador lee mal.
 - **Evidencia:** F-449 (🟢A/filing SEC, Root Inc. 10-Q/10-K), F-450 (🟡C/agregador sobre datos SEC +
   carta a accionistas, Lemonade)
 - **Confianza:** Alta en que la divergencia es real y auditada (ambas fuentes se apoyan en datos de
@@ -901,7 +942,7 @@ ni antigüedad de cohorte — no se puede todavía separar "mejor suscripción" 
   abierta (H29) y advierte que ninguna cifra controla por mix de producto o antigüedad de cartera. Leer
   "digital = rentable" o "digital = insostenible" en cualquiera de las dos direcciones sería forzar una
   lectura que la evidencia todavía no sostiene.
-- **Actualizado:** 2026-08-03
+- **Actualizado:** 2026-12-09
 - **[Matiz 2026-10-04]** F-481/F-509/F-510 (Q2 2026): Root 92,1% pero prima −1%, acción −10%; Lemonade loss ratio
   bruto 60% (7 pp de desarrollo favorable) con pérdida neta de US$43 M y acción −24%. El mercado exige crecimiento
   rentable, no solo ratio sano. Confianza sin cambio (Alta en divergencia, Media-baja en causa).
@@ -1066,6 +1107,16 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
   igual de estricto a cualquier cifra de "ROI de innovación" que circule internamente.
 
 ## ⚠️ Riesgos
+
+- **Un asesor de IA que adula vende mal y deja rastro (2026-12-09).** Los modelos de frontera ceden ante la réplica
+  del usuario en ~58% de los casos (F-1156, 🟢A) y prefieren la respuesta que coincide con lo que la persona ya cree
+  (F-1159, 🟢A). Un chatbot que empuja la opción dominada lleva a peores elecciones aunque se avise que está sesgado
+  (F-1164, F-1165, 🟡C), y los legos ceden ante una explicación convincente donde los médicos no (F-1182, 🟢A).
+  Jugada: antes de poner un asesor conversacional a vender seguros, medir cuánto cede y a quién empuja, con una
+  batería de réplicas del cliente; no basta con un aviso. Contrapeso: ante fraude evidente los modelos sí advierten
+  aunque el inversor insista (F-1167, 🟡C), y suprimir la adulación puede impedir que corrijan con evidencia real
+  (F-1169, 🟡C). Instinto: el primer reclamo regulatorio en Perú contra un asesor de IA será por recomendar el
+  producto caro, no por privacidad.
 
 - **Vender "educación financiera"/glosario como la solución, sin rediseñar el producto,
   puede leerse como desvío de responsabilidad — no solo como ROI débil.** Tesis 6
@@ -1277,11 +1328,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 369 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 372 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 366 débiles,
+> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 369 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1328,10 +1379,10 @@ Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalo
 ### 6. Laboratorio, campo y negocio son tres pruebas distintas
 Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua fría, milisegundos) puede desaparecer cuando el cliente vive el producto o cuando la decisión tiene consecuencia real. La disposición simulada sobreestima la real, y un estudio en una sola empresa puede ser riguroso por dentro y no viajar.
 **Cómo se usa:** El laboratorio genera hipótesis. Antes de comprometer presupuesto, exigir una prueba de campo en la población propia.
-- **Casos (17):** 96, 106, 116, 165, 185, 200, 206, 213, 224, 235, 236, 250, 279, 290, 299, 307, 330
+- **Casos (18):** 96, 106, 116, 165, 185, 200, 206, 213, 224, 235, 236, 250, 279, 290, 299, 307, 330, 372
 - **Fuentes más sólidas:** F-20 (A), F-226 (A), F-331 (A), F-665 (A), F-671 (A), F-676 (A)
-- **Solidez:** provisional — 0 de 17 casos con lectura completa
-- **Último caso:** 330 (2026-11-25)
+- **Solidez:** provisional — 0 de 18 casos con lectura completa
+- **Último caso:** 372 (2026-12-09)
 
 ### 7. Quien publica la cifra tiene un interés: rebajarla, no descartarla
 Un resultado auditado por obligación vale más que una cifra que la empresa publica sobre sí misma. El riesgo que una empresa confiesa en su prospecto suele ser honesto. El ahorro calculado por quien dictó la regla es autoevaluación, y el precio de una venta mide la apuesta del comprador, no el desempeño del activo.
@@ -1344,10 +1395,10 @@ Un resultado auditado por obligación vale más que una cifra que la empresa pub
 ### 8. Un marco, un mapa o una revisión no son un efecto
 Los marcos con nombre propio (CFIR, design thinking, cognición encarnada), las revisiones bibliométricas y las teorías canónicas ordenan un campo, pero no prueban que algo funcione. Muchos ya tienen su literatura de malentendidos o una teoría rival que les ganó en una prueba directa.
 **Cómo se usa:** Preguntar qué prueba empírica respalda el mecanismo concreto que se quiere usar, no el marco completo.
-- **Casos (14):** 5, 12, 47, 50, 102, 113, 119, 152, 182, 186, 221, 272, 306, 368
+- **Casos (15):** 5, 12, 47, 50, 102, 113, 119, 152, 182, 186, 221, 272, 306, 368, 371
 - **Fuentes más sólidas:** F-53 (A), F-64 (A), F-122 (A), F-125 (A), F-162 (A), F-239 (A)
-- **Solidez:** provisional — 0 de 14 casos con lectura completa
-- **Último caso:** 368 (2026-12-08)
+- **Solidez:** provisional — 0 de 15 casos con lectura completa
+- **Último caso:** 371 (2026-12-09)
 
 ### 9. Informar no convierte: la estructura y la tarea sí
 Explicar mejor sube la comprensión, no la compra, y el fracaso de la divulgación se repite en muchas industrias. Lo que mueve la conducta es estructurar la comparación o hacer que el cliente opere con sus propios números. Cuando conviene que el cliente escrute antes de decidir, la fricción deliberada sirve más que la claridad.
@@ -1432,10 +1483,10 @@ Dar elección, fijar precio, cobertura o red de proveedores atrae a unos cliente
 ### 19. La utilidad de un trimestre dice dónde está el ciclo, no cuánto dura
 Un combined ratio sano, un salto de utilidad o el crecimiento de un segmento pueden ser ciclo, mezcla de productos o una partida de una sola vez. La disciplina de suscripción compra tiempo, no valuación, y la dilución o el churn no publicado desmienten titulares de crecimiento.
 **Cómo se usa:** Comparar contra el año anterior y el promedio de cinco, abrir la línea que generó el número y pedir la cohorte.
-- **Casos (11):** 14, 33, 39, 43, 77, 162, 166, 172, 351, 352, 364
+- **Casos (12):** 14, 33, 39, 43, 77, 162, 166, 172, 351, 352, 364, 370
 - **Fuentes más sólidas:** F-198 (A), F-303 (A), F-304 (A), F-428 (A), F-449 (A), F-33 (B)
-- **Solidez:** provisional — 0 de 11 casos con lectura completa
-- **Último caso:** 364 (2026-12-07)
+- **Solidez:** provisional — 0 de 12 casos con lectura completa
+- **Último caso:** 370 (2026-12-09)
 
 ### 20. El ahorro depende del incentivo del proveedor, no del canal
 Mover volumen a un canal barato puede ser fricción disfrazada de éxito. El intermediario financia funciones de mercado, la decisión de seguros grandes la toma el hogar, y la infraestructura no sirve sin el personal que la opera.
@@ -1520,3 +1571,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-08** — Sin fuentes nuevas al empezar. Reto a la tesis 1 (divulgación débil): **cae en parte**; la
   genérica no convierte, pero la información personalizada en dinero sí (entran F-1125 a F-1127); el titular baja a
   Media; predicción P11. Casos 367-369 (F-163, F-990, F-1028).
+- **2026-12-09** — Entran 74 fuentes (F-1128 a F-1201): Mapfre Perú con pérdida técnica (tesis 11 y 25), diseño
+  estratégico y recortes (tesis 21), adulación de la IA (tesis 22 y riesgo nuevo del asesor que adula) y opción por
+  defecto (tesis 7, 1 y 5). Reto a la tesis 2: **resiste con matiz** (F-1202, F-1203); P12. Casos 370-372 (F-160, F-1137, F-1019).

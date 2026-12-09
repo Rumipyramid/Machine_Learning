@@ -393,3 +393,6 @@
 | F-163 | 🟡 C | 2026-12-08 | Intuición 367 — un tamaño de mercado citado de una consultora no hereda el rigor de quien lo cita; buscar la base medida (presentación del NCOIL y nota de la CAS; artículo no hallado; lectura débil) |
 | F-990 | 🔵 B | 2026-12-08 | Intuición 368 — el mismo método toma seis formas; medir la práctica que cambió, no el nombre (registro de Chalmers; lectura débil) |
 | F-1028 | 🟢 A | 2026-12-08 | Intuición 369 — lo circular rentable puede subir la producción total; medir el total (resumen de Wiley y citas; lectura débil) |
+| F-160 | 🟠 D | 2026-12-09 | Intuición 370 — el récord de suscripción del 1T 2026 se apoya en reservas liberadas y pocas catástrofes; el año de accidente da 96,6% (AM Best en Business Wire; lectura débil) |
+| F-1137 | 🟢 A | 2026-12-09 | Intuición 371 — el efecto de la innovación es un techo para el diseño, no un aval (página de Elsevier; lectura débil) |
+| F-1019 | 🟢 A | 2026-12-09 | Intuición 372 — la atmósfera mueve el agrado más que la compra, y más en servicios (repositorios y EurekAlert; lectura débil) |
