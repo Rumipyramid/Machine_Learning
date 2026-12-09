@@ -71,8 +71,8 @@ Archivo (el tablero v1, su historial y las bitácoras).
    al blob de GitHub no sirve: el HTML no se renderiza ahí.
 4. **Gobernanza:** igual que en v1. Los cambios de fecha proyectada necesitan aprobación del owner (el líder, ver la
    configuración archivada en E-7); se anotan en la bitácora con su estado. En el panel, lo que cambia el líder queda
-   aprobado y se registra en su Historial de 15 días. Lo que el líder anota en el panel vive en su navegador: si te
-   pasa el JSON exportado, puedes leerlo para actualizar las entradas.
+   aprobado y se registra en su Historial de 15 días. Lo que el líder anota en el panel se guarda cifrado en su
+   cuenta; si te pasa el respaldo copiado (JSON), puedes leerlo para actualizar las entradas.
 5. **Contrastar con Mu** está permitido cuando el usuario lo pida (`/pregunta`, `/razonar-mu`, `/trinidad`,
    `/criterio`): lee `equipo/` en la sesión y crúzalo con el cerebro, sin copiar datos del equipo a Mu.
 
