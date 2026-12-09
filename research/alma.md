@@ -54,6 +54,8 @@ por afirmación cuando corresponda.
 
 ## Nodes vigentes
 
+> 🔒 **Privacidad RIMAC (2026-12-09).** Dos nodos son internos de RIMAC enteros (`proyecto-back-to-basics-ffvv-vida`, `matriz-productos-vida-rimac`) y siete tienen secciones internas. Están etiquetados y listados en `research/fuentes/privacidad_rimac.md`; Mu solo los usa con el código del ojo.
+
 | Documento | Tema | Última actualización | Versión |
 |---|---|---|---|
 | `_nodes/seguros-comportamiento-mundo-peru.md` | Comportamiento, percepción y mercado global de seguros (Mundo vs. Perú) | 2026-12-08 | v1.1 · **2026-11-30:** contraste de alcance en confianza con estudios de APESEG (F-1115) · **2026-12-08:** cifras en disputa resueltas en el informe original: confianza 25% (plena 4%) y desconfianza 48% (SBS 2023, F-1), causa principal "no cumplen el servicio"; Mapfre Perú 1T 2026 con ratio combinado de 102,4% confirmado (F-1128 a F-1131) · ***§3.9 actualización Perú (2026-10-02)**: primas S/24.034 M (+8,3%), penetración 2,01% estimada, Res. SBS 01923-2026, multas Indecopi; F-482 a F-486* · *2026-10-02: §3.9 ampliada (1S 2026 +1,1% sin verificar, Rímac −40% en el 2T, Mapfre ratio combinado 102,4%, penetración reconciliada, PL 08488); F-504 a F-508* · **2026-10-03:** lectura a fondo por resúmenes oficiales (F-6, F-9, F-484, F-504, F-506, F-508): matiz a la Res. SBS 01923-2026, PL 08488 con dictamen en comisión (dic-2025), 'explicar más no basta' |

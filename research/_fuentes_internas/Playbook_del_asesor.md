@@ -1,3 +1,5 @@
+> **🔒 Privacidad RIMAC · riesgo alto.** Información interna de RIMAC. En Pregúntale a Mu solo se ve con el código del ojo. Motivo: Manual interno de ventas de RIMAC para su fuerza de ventas: guiones, objeciones y recorrido del cliente. Registro: `research/fuentes/privacidad_rimac.md`.
+
 ## RIMAC Seguros · 2026
 
 ---

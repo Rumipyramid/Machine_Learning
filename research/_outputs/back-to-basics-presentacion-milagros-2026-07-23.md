@@ -1,5 +1,8 @@
 # Back to Basics — Presentación para Milagros: afirmaciones fortalecidas + estructura de deck
 
+> **🔒 Privacidad RIMAC · riesgo alto.** Información interna de RIMAC. En Pregúntale a Mu solo se ve con el código del ojo. Motivo: Preparación de una presentación interna para una persona con nombre propio. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
 > Output. Construido sobre: [[transicion-venta-fria-a-opt-in]], [[behavioral-design-estado-disciplina]],
 > [[material-visual-venta-consultiva]], [[futuro-asesores-seguros-venta-digital]],
 > [[seguros-comportamiento-mundo-peru]], [[proyecto-back-to-basics-ffvv-vida]]. Fuentes nuevas registradas para este output:

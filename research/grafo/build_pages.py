@@ -476,8 +476,14 @@ def main():
     html_outputs = []
     outputs_src = RES / "_outputs"
     if outputs_src.exists():
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import privacidad  # documentos con riesgo de privacidad de RIMAC: no se publican en el portal
+        privados = privacidad.rutas_completas()
         for p in sorted(outputs_src.rglob("*.html")):
             rel = p.relative_to(outputs_src)
+            if ("research/_outputs/" + rel.as_posix()) in privados:
+                print(f"privacidad: no se publica {rel}")
+                continue
             dest = out_dir / "outputs" / rel
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(p, dest)

@@ -1,5 +1,8 @@
 # 🕝 Historial de cambios del Beholder — últimos 15 días
 
+> **🔒 Privacidad RIMAC · riesgo alto.** Información interna de RIMAC. En Pregúntale a Mu solo se ve con el código del ojo. Motivo: Historial de cambios de fechas de proyectos internos y de quién los pidió. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
 > Generado por `registrar_cambio.py`. **No editar a mano.** El historial completo siempre queda en el git log.
 > Retención: 15 días · Última actualización: 2026-06-25T14:01:40 · Cambios vigentes: 12
 

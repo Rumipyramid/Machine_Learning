@@ -1,5 +1,8 @@
 # Behavioral design: estado de la disciplina y del mercado
 
+> **🔒 Privacidad RIMAC · riesgo medio.** Las secciones que tocan información interna de RIMAC solo se ven en Pregúntale a Mu con el código del ojo. Motivo: Investigación externa con referencias al manual interno del asesor. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
 > Fecha de elaboración: 2026-07-12 · Última actualización: 2026-10-12 · Versión: v1.1
 > (migrado desde `research/behavioral_design_360.md` a Many Brains, sin cambios de fondo)

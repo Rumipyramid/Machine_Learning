@@ -1,5 +1,8 @@
 # Material visual en la venta consultiva: qué reduce la incertidumbre y facilita la elección
 
+> **🔒 Privacidad RIMAC · riesgo medio.** Las secciones que tocan información interna de RIMAC solo se ven en Pregúntale a Mu con el código del ojo. Motivo: Investigación externa con referencias al manual interno del asesor. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
 > Fecha de elaboración: 2026-07-13 · Última actualización: 2026-10-12 · Versión: v1.1
 > (v1.1 amplía con evidencia sobre cifras prominentes/anclaje, riesgo regulatorio de

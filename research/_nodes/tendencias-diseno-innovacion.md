@@ -1,5 +1,8 @@
 # Tendencias en diseño e innovación: qué tiene impacto real y qué es propuesta
 
+> **🔒 Privacidad RIMAC · riesgo medio.** Las secciones que tocan información interna de RIMAC solo se ven en Pregúntale a Mu con el código del ojo. Motivo: Índice de diseño con algunas aplicaciones al proyecto interno de RIMAC. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
 > Documento de investigación **acumulativo**. Fuente persistente y versionada en el repositorio.
 > 📌 *Este node se llamaba `tendencias-diseno.md` hasta el 2026-08-02, cuando el alcance se amplió
 > de **diseño** a **diseño e innovación** (ver §0). Las iteraciones 1 a 3 (§1 a §11) cubren solo la

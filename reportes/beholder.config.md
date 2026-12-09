@@ -1,5 +1,8 @@
 # ⚙️ Configuración del Beholder (este despliegue)
 
+> **🔒 Privacidad RIMAC · riesgo alto.** Información interna de RIMAC. En Pregúntale a Mu solo se ve con el código del ojo. Motivo: Configuración del tablero interno con el nombre y el correo del aprobador. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
 > El skill lee este archivo al iniciar para saber quién aprueba y dónde guardar alertas e historial.
 
 - **Owner / aprobador de fechas:** **Alejandro (GitHub: `Rumipyramid`)** — alejandrorv89@gmail.com

@@ -1,5 +1,8 @@
 # Venta de seguros de vida en LATAM: modelo digital vs. híbrido vs. tradicional, y cómo performa cada uno
 
+> **🔒 Privacidad RIMAC · riesgo medio.** Las secciones que tocan información interna de RIMAC solo se ven en Pregúntale a Mu con el código del ojo. Motivo: Investigación de mercado con referencias al proyecto interno. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
 > Fecha de elaboración: 2026-07-27 · Última actualización: 2026-10-12 · Versión: v1.0
 > Origen: `/marketer` — investigación de espectro de negocio

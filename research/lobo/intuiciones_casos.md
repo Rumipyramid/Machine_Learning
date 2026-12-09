@@ -1,5 +1,8 @@
 # 🧠 Casos de intuición de El Lobo
 
+> **🔒 Privacidad RIMAC · riesgo medio.** Las secciones que tocan información interna de RIMAC solo se ven en Pregúntale a Mu con el código del ojo. Motivo: Algunos casos de lectura se aplican al proyecto interno de RIMAC. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
 > Las 360+ lecturas de las que salen las heurísticas madre de `research/lobo/opinion_experto.md`
 > (sección «🧠 Intuición acumulada»). Cada caso es una lectura de una fuente del ledger con la lección que
 > dejó. Cada caso declara su **Heurística madre** (número en `research/lobo/madres.json`) y su **Lectura**:

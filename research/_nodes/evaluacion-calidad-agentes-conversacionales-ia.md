@@ -1,5 +1,8 @@
 # Evaluación de calidad de agentes conversacionales de IA (chatbots)
 
+> **🔒 Privacidad RIMAC · riesgo medio.** Las secciones que tocan información interna de RIMAC solo se ven en Pregúntale a Mu con el código del ojo. Motivo: Plan de evaluación aplicado al equipo comercial de RIMAC. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
 > Fecha de elaboración: 2026-07-15 · Última actualización: 2026-10-04 · Versión: v1.0
 > Origen: `/seeker` — investigación de espectro amplio (empírico + teórico)
