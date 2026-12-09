@@ -21,8 +21,9 @@ avísale al usuario que eso se hace en una sesión con `Rumipyramid/Machine_Lear
 Cada vez que el usuario escriba `/mu`, la respuesta **empieza** con estos dos links, antes de cualquier otra cosa:
 
 - **Pregúntale a Mu:** https://claude.ai/artifact/3564MJATLFeuP7soFwpPSm
-- **Panel de salud de Mu:** https://rumipyramid.github.io/Machine_Learning/mu.html (se actualiza con cada despliegue
-  de GitHub Pages desde `main`)
+- **Panel de salud de Mu:** https://rumipyramid.github.io/Machine_Learning/ (el portal de Mu: panel, grafo de
+  conocimiento, grafo semántico de relaciones, Mu de bolsillo y guía; se actualiza con cada despliegue de GitHub
+  Pages desde `main`)
 
 Después sigue con los pasos de abajo.
 
