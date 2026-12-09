@@ -671,3 +671,4 @@ farmacias, usar el dato del INEI con su año y verificarlo en el informe origina
 - [[glosario-seguro-salud-peru|Glosario de seguro de salud en Perú]] — vocabulario base para la
   comunicación del flujo con usuarios finales.
 - [[tendencias-diseno-innovacion|Tendencias en diseño e innovación: qué tiene impacto real y qué es propuesta]] — comparten la evidencia sobre el sesgo de automatización, la tendencia a aceptar lo que sugiere el sistema (F-60, F-61); ese nodo la usa para juzgar el diseño de interfaces con IA.
+- [[palancas-captura-valor-seguros|Palancas de captura de valor en una aseguradora]] — ese nodo usa esta evidencia para estimar cuánto valor mueve cada palanca y cómo medirlo

@@ -389,3 +389,4 @@ apostar a que la conversación compleja deje de necesitar a una persona.
   (Azos, Brasil) crece a través de 9.000+ corredores, no reemplazándolos.
 - [[convergencia-psicologia-economia-ia|Convergencia psicología + economía + IA: qué se está juntando, qué funciona y qué es humo]] — ese nodo reúne la evidencia de economía conductual sobre la desconfianza hacia los algoritmos y el negocio real de las aseguradoras que venden con IA.
 - [[tendencias-diseno-innovacion|Tendencias en diseño e innovación: qué tiene impacto real y qué es propuesta]] — ese nodo registra el rechazo de los consumidores a cambios de diseño y la evidencia sobre confianza en la IA, útiles para juzgar qué tecnología acepta el cliente del asesor.
+- [[palancas-captura-valor-seguros|Palancas de captura de valor en una aseguradora]] — ese nodo usa esta evidencia para estimar cuánto valor mueve cada palanca y cómo medirlo

@@ -329,6 +329,49 @@ def estado():
     return {"lineas": lines}
 
 
+BOVEDA_NODO = "boveda-rimac"
+
+
+def sumar_boveda(priv, data, codigo):
+    """Agrega la bóveda RIMAC (research/boveda/) al conocimiento restringido, como un nodo más.
+
+    Se abre con el mismo código del ojo: si no descifra con él, no viaja (así, solo quien tiene la contraseña de la
+    bóveda ve su contenido en Pregúntale a Mu). Cada entrada se conecta con los nodos con los que más vocabulario
+    comparte, para que la búsqueda por el grafo la encuentre junto a ellos.
+    """
+    sys.path.insert(0, str(ROOT / "research" / "boveda"))
+    import boveda
+    datos = boveda.cargar()
+    if not datos or not datos.get("entradas"):
+        return
+    try:
+        clave = boveda._clave(codigo, boveda._u(datos["sal"]), datos["iter"])
+        assert boveda._descifrar(clave, datos["verificador"]) == boveda.VERIFICADOR
+    except Exception:
+        print("privacidad: la bóveda no abre con el código del ojo; no viaja en el corpus")
+        return
+    raices = lambda t: {w[:6] for w in re.findall(r"[a-záéíóúñ]{6,}", t.lower())}
+    por_nodo = defaultdict(set)
+    for c in data["nodes"] + priv["listas"].get("nodes", []):
+        por_nodo[c["node"]] |= raices(c["texto"])
+    titulo = "Bóveda RIMAC: conocimiento interno contado por el equipo"
+    nuevos, resumen = [], []
+    for e in datos["entradas"]:
+        x = dict(boveda._descifrar(clave, e), id=e["id"])
+        r = raices(x["contenido"])
+        cerca = sorted(por_nodo, key=lambda n: -len(r & por_nodo[n]))[:3]
+        pie = "\n\nNodos relacionados: " + ", ".join(cerca) if cerca else ""
+        texto = x["contenido"] + pie
+        sec = f"{x['titulo']} ({x['id']}, {x['fecha']})"
+        while texto:
+            pieza, texto = texto[:MAX], texto[MAX:]
+            nuevos.append({"k": "node", "node": BOVEDA_NODO, "titulo": titulo, "seccion": sec, "texto": pieza})
+        resumen.append(f"- {x['titulo']} ({x['fecha']})")
+    priv["listas"]["nodes"] = priv["listas"].get("nodes", []) + nuevos
+    priv["tesis_nodos"][BOVEDA_NODO] = "Lo que el equipo ha contado de RIMAC: " + " ".join(resumen)
+    print(f"privacidad: bóveda RIMAC sumada ({len(datos['entradas'])} entradas, {len(nuevos)} fragmentos)")
+
+
 def separar_restringido(data):
     """Saca del corpus público lo que toca información interna de RIMAC (research/fuentes/privacidad.json).
 
@@ -345,27 +388,70 @@ def separar_restringido(data):
     for k in list(data["tesis_nodos"]):
         if k in completos or toca(data["tesis_nodos"][k]):
             priv["tesis_nodos"][k] = data["tesis_nodos"].pop(k)
-    rutas = [("nodes",), ("tensiones",), ("hipotesis",), ("reglas",), ("relaciones",), ("mago", "entidades"),
+
+    def guardar(ruta, x):
+        priv["listas"].setdefault(ruta, []).append(x)
+
+    # Fragmentos de nodos: un nodo interno se esconde entero; en un nodo público solo se esconden los párrafos que
+    # tocan información interna, y el resto del fragmento sigue disponible para todos.
+    publicos = []
+    for c in data["nodes"]:
+        if c["node"] in completos:
+            guardar("nodes", c)
+            continue
+        if not toca(c):
+            publicos.append(c)
+            continue
+        parrafos = re.split(r"\n\s*\n", c["texto"])
+        dentro = [x for x in parrafos if toca(x) or toca(c["seccion"])]
+        fuera = [x for x in parrafos if x not in dentro]
+        if fuera and len("".join(fuera)) > 80:
+            publicos.append(dict(c, texto="\n\n".join(fuera)))
+        if dentro:
+            guardar("nodes", dict(c, texto="\n\n".join(dentro)))
+    data["nodes"] = publicos
+
+    # Listas del grafo. Un elemento que solo es interno porque nombra un nodo interno en su lista de nodos se queda
+    # público sin ese nodo; al abrir el ojo, la versión completa lo reemplaza (mismo _id).
+    rutas = [("tensiones",), ("hipotesis",), ("reglas",), ("relaciones",), ("mago", "entidades"),
              ("mago", "cadenas"), ("mago", "tensiones"), ("mago", "puentes"), ("mago", "intuiciones"),
              ("mago", "tesis_lobo")]
     for r in rutas:
         cont = data if len(r) == 1 else data[r[0]]
-        lista = cont.get(r[-1]) or []
-        fuera = [x for x in lista if (x.get("node") in completos if isinstance(x, dict) and x.get("node") else False)
-                 or toca(x)]
-        if fuera:
-            cont[r[-1]] = [x for x in lista if x not in fuera]
-            priv["listas"][".".join(r)] = fuera
+        ruta, quedan = ".".join(r), []
+        for i, x in enumerate(cont.get(r[-1]) or []):
+            internos = isinstance(x, dict) and (x.get("node") in completos or x.get("a") in completos
+                                                or x.get("b") in completos)
+            if not internos and not toca(x):
+                quedan.append(x)
+                continue
+            lista = x.get("nodes") if isinstance(x, dict) else None
+            if not internos and isinstance(lista, list) and not toca({k: v for k, v in x.items() if k != "nodes"}):
+                resto = [n for n in lista if n not in completos]
+                if len(resto) >= 2:
+                    _id = f"{ruta}#{i}"
+                    quedan.append(dict(x, nodes=resto, _id=_id))
+                    guardar(ruta, dict(x, _id=_id))
+                    continue
+            guardar(ruta, x)
+        cont[r[-1]] = quedan
+
+    # Fuentes: una fuente es pública aunque su ficha cuente cómo se usó en un proyecto interno. Solo se esconde
+    # entera si su título o su autor son internos; si no, se esconden las frases internas del resumen y del uso.
+    def limpiar(t):
+        frases = re.split(r"(?<=[.;])\s+", t or "")
+        return " ".join(f for f in frases if not toca(f))
+
     publicas = []
     for f in data["fuentes"]:
-        if toca(f"{f.get('titulo', '')} {f.get('resumen', '')} {f.get('autor', '')}"):
+        if toca(f"{f.get('titulo', '')} {f.get('autor', '')}"):
             priv["fuentes"].append(f)
             continue
         parche = {}
-        for campo in ("uso", "rigor"):
+        for campo in ("resumen", "uso", "rigor"):
             if toca(f.get(campo) or ""):
                 parche[campo] = f[campo]
-                f[campo] = ""
+                f[campo] = limpiar(f[campo])
         if any(n in completos for n in f.get("nodos", [])):
             parche["nodos"] = f["nodos"]
             f["nodos"] = [n for n in f["nodos"] if n not in completos]
@@ -373,8 +459,10 @@ def separar_restringido(data):
             priv["parches"][f["id"]] = parche
         publicas.append(f)
     data["fuentes"] = publicas
-    n = len(priv["tesis_nodos"]) + sum(map(len, priv["listas"].values())) + len(priv["fuentes"]) + len(priv["parches"])
     codigo = os.environ.get("MU_CODIGO_OJO", "")
+    if codigo:
+        sumar_boveda(priv, data, codigo)
+    n = len(priv["tesis_nodos"]) + sum(map(len, priv["listas"].values())) + len(priv["fuentes"]) + len(priv["parches"])
     if not codigo:
         print(f"privacidad: {n} piezas restringidas fuera del corpus (sin MU_CODIGO_OJO no viajan)")
         return None
