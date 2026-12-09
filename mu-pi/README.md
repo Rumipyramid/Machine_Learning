@@ -51,3 +51,8 @@ El instalador pide la clave de la API y la guarda en `/etc/mu-pi.env` (solo la l
 - `servidor.py`: el servidor (solo Python estándar). Sirve la página, hace de puente con Claude u Ollama y guarda los datos.
 - `shim.js`: conecta la página con el servidor del Pi.
 - `instalar.sh` y `actualizar.sh`: instalación y actualización nocturna.
+
+## Ponerlo en internet
+
+Para abrir Mu fuera de la casa sin abrir puertos del router, usa `mu-web/`: el mismo servidor en Fly.io con clave
+compartida y límites de uso (guía en `mu-web/README.md`).

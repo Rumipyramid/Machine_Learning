@@ -1,0 +1,13 @@
+# Contexto de la imagen de mu-web/Dockerfile: solo hace falta research/ y mu-pi/.
+.git
+buenas-mierdas
+Self driving car
+reportes
+*.zip
+*.ipynb
+**/__pycache__
+**/node_modules
+dist
+research/personas/datos_enaho
+research/grafo/preguntar/mu-corpus.json
+research/grafo/preguntar/mu-bolsillo.html

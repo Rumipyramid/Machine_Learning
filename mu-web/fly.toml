@@ -1,0 +1,33 @@
+# Mu en la web (Fly.io). Guía completa: mu-web/README.md
+# Cambia "app" por un nombre libre en Fly antes del primer despliegue.
+app = "mu-cerebro"
+primary_region = "scl"   # Santiago, la región más cercana a Lima
+
+[env]
+  MU_DATOS = "/data"
+  MU_PUERTO = "8080"
+  MU_LIMITE_HORA = "60"   # llamadas al modelo por hora y por navegador (una pregunta usa 3 o 4)
+  MU_LIMITE_DIA = "400"   # llamadas al modelo por día entre todos
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"    # se apaga sin visitas y despierta sola con la primera (unos segundos)
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [[http_service.checks]]
+    grace_period = "20s"
+    interval = "30s"
+    timeout = "5s"
+    method = "GET"
+    path = "/salud"
+
+[mounts]
+  source = "mu_datos"
+  destination = "/data"
+
+[[vm]]
+  memory = "512mb"
+  cpu_kind = "shared"
+  cpus = 1

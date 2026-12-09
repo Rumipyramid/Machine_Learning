@@ -1,7 +1,9 @@
 // Puente del Raspberry Pi: hace las veces de window.claude contra el servidor local (/api/*).
 (() => {
   const fallo = (code, message, text) => Object.assign(new Error(message), { code, message, text });
-  const post = (ruta, cuerpo, signal) => fetch(ruta, { method: "POST", signal, headers: { "content-type": "application/json" }, body: JSON.stringify(cuerpo) });
+  // Si la sesión venció (servidor con clave), volver a la pantalla de ingreso.
+  const post = (ruta, cuerpo, signal) => fetch(ruta, { method: "POST", signal, headers: { "content-type": "application/json" }, body: JSON.stringify(cuerpo) })
+    .then(r => { if (r.status === 401) location.href = "/entrar"; return r; });
   let ESTADO = { modo: "ninguno" };
   const refrescar = () => fetch("/api/estado").then(r => r.json()).then(e => { ESTADO = e; pintar(); }).catch(() => {});
 
@@ -79,8 +81,9 @@
   function pintar() {
     let b = document.getElementById("mu-pi"); if (!b) return;
     const t = { gemini: `Con internet: razona y redacta Gemini (${ESTADO.modelo}).`, claude: `Con internet: redacta Claude (${ESTADO.modelo}).`, local: `Sin internet: redacta el modelo local (${ESTADO.modelo}), más lento y menos fino.`, ninguno: "Sin internet y sin modelo local: Mu muestra la evidencia sin redactar." };
-    b.textContent = "MU EN EL PI · " + (t[ESTADO.modo] || t.ninguno) + " · ";
+    b.textContent = (ESTADO.web ? "MU · " : "MU EN EL PI · ") + (t[ESTADO.modo] || t.ninguno) + " · ";
     const a = document.createElement("a"); a.href = "/panel"; a.textContent = "panel del cerebro"; b.append(a);
+    if (ESTADO.web) { const s = document.createElement("a"); s.href = "/salir"; s.textContent = "salir"; b.append(" · ", s); }
   }
   addEventListener("DOMContentLoaded", () => {
     const b = document.createElement("p"); b.id = "mu-pi";
