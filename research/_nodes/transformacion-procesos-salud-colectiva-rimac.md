@@ -3,26 +3,30 @@
 > **🔒 Privacidad RIMAC · riesgo alto.** Información interna de RIMAC. En Pregúntale a Mu solo se ve con el código del ojo. Motivo: Análisis de dolores construido con entrevistas y sesiones internas de RIMAC: nombres y roles de colaboradores, cuentas de clientes, incidentes y cifras de la operación de salud colectiva. Registro: `research/fuentes/privacidad_rimac.md`.
 
 
-> **Versión:** v1.0 · **Fecha:** 2026-12-09 · **Clasificación:** conocimiento interno RIMAC; no circular fuera del equipo.
+> **Versión:** v1.1 · **Fecha:** 2026-12-09 · **Clasificación:** conocimiento interno RIMAC; no circular fuera del equipo.
 > **Alcance:** el proyecto nació para transformar la **emisión** y hoy abarca los **procesos y operaciones de salud
 > colectiva** completos: oferta, configuración, emisión, servicio en vigencia, facturación, cobranza y conciliación, en
 > EPS (planes médicos, SCTR Salud) y AMC (regular, oncológico colectivo, FOLA).
-> **Evidencia:** 4 entrevistas individuales (11, 17, 18 y 23 de noviembre de 2026), 4 sesiones de validación del AS IS
-> (noviembre de 2026), un diagrama AS IS de 2023 y 5 documentos de síntesis del equipo. Índice y transcripciones en
+> **Evidencia:** 5 entrevistas individuales (11, 17, 18 y 23 de noviembre y 7 de diciembre de 2026), 4 sesiones de
+> validación del AS IS (noviembre de 2026), un diagrama AS IS de 2023 y 5 documentos de síntesis del equipo.
+> **v1.1 (2026-12-09):** suma la entrevista a Edita Galessio, jefa de la operación con Marsh. Agrega dos dolores (D11
+> comunicación interna, D12 la operación se come la relación), amplía D9 con la tarificación de renovación frente a
+> Pacífico y refuerza D3, D5 y D8. Índice y transcripciones en
 > `research/_fuentes_internas/rimac-salud-colectiva/00_indice.md`.
 
 ## Cómo leer este documento
 
 - **Todo es voz interna.** Hablan gerencias, jefaturas y operadores de RIMAC. Todavía no hablan empresas, brokers,
-  asegurados, TI, Postemisión ni el soporte de Cobranza.
+  asegurados, TI, Postemisión, implants ni el soporte de Cobranza. Edita habla del broker y del cliente, pero desde
+  RIMAC.
 - **Las cifras son reportes de sesión.** Nadie revisó logs ni expedientes. Algunas cifras no cuadran entre sí (ver §5).
 - **Fuerza de la evidencia.** *Fuerte*: lo cuentan tres o más personas de áreas distintas, con casos. *Media*: dos
   personas, o una con caso documentado. *Débil*: una sola voz.
 - **Perspectivas.** Cada dolor indica a quién le cuesta: **A** aseguradora, **E** empresa cliente (RR. HH., finanzas,
   colaboradores), **B** broker.
 - **Qué agrega este análisis.** El informe «Tres voces» (19-nov) y el anexo del MD madre ya analizaron cada fuente por
-  separado. Aquí se cruzan por primera vez las ocho voces con la entrevista de Karla Mori (23-nov) y con el diagrama de
-  2023.
+  separado. Aquí se cruzan por primera vez las ocho voces con las entrevistas de Karla Mori (23-nov) y Edita Galessio
+  (7-dic) y con el diagrama de 2023.
 
 ## 1. Resumen ejecutivo
 
@@ -30,7 +34,7 @@
 la primera factura y en la cobranza. RIMAC vende un contrato a medida y lo opera como una fábrica estándar. Lo que el
 proceso no captura, lo absorben personas, Excel y escalamientos.
 
-Siete hallazgos:
+Nueve hallazgos:
 
 1. **La promesa comercial se pierde en el traspaso.** El 2.25%, la validación previa a la factura, la orden de compra, el
    oncológico vendido en paquete y las condiciones de personas clave no tienen un campo donde viajar. Aparecen recién en
@@ -41,7 +45,8 @@ Siete hallazgos:
    *Fuerte · E, A.*
 3. **Nadie es dueño del proceso de punta a punta.** Una solicitud pasa por cinco o seis estaciones. Cada una tiene su
    propio acuerdo de nivel de servicio y nadie ve el estado completo. Un error en un paso se corrige recorriendo cinco
-   pasos. *Fuerte · A, B.*
+   pasos. Entre Comercial y las áreas de soporte (Legal, Producto, Cobranzas, Reembolsos) no hay acuerdo de nivel de
+   servicio: la respuesta depende del cargo de quien pide. *Fuerte · A, B.*
 4. **RIMAC entrega documentos que el cliente no puede pagar.** Una factura por cada movimiento, sin compensar altas y
    bajas, y los productos del mismo cliente salen por canales distintos. El cliente programa el pago con el paquete
    completo: una factura de S/ 200 mil quedó retenida por otra de S/ 20 mil. *Fuerte · E, B, A.*
@@ -54,6 +59,12 @@ Siete hallazgos:
 7. **Los mismos dolores ya estaban escritos en 2023.** El diagrama AS IS de ese año registra el input variable, la trama
    manual, el workflow que no se puede editar y los endosos que quedan sin facturar. El problema no es la falta de
    diagnóstico, sino la falta de dueño y de medición. *Media · A.*
+8. **Las decisiones se ejecutan antes de avisar.** Cambios al programa de crónicos, anulaciones masivas y factores de
+   tarificación llegan al equipo comercial después de que el cliente los sufre. Edita le pone «un cero de nota» a la
+   comunicación interna. *Media-fuerte · A, E, B.*
+9. **La renovación se juega con desventaja y sin tiempo para la relación.** RIMAC sale con ajustes mucho más altos que
+   Pacífico y explicó la causa a Comercial meses después de despachar las propuestas. Cuatro cuentas de unos S/ 25
+   millones están en riesgo. Mientras tanto, la operación consume el tiempo que antes iba a fidelizar. *Media · A, B.*
 
 **Lo que implica para el To Be.** La consigna del proyecto es automatizar solo lo que agrega valor. Buena parte del
 trabajo manual de hoy existe para tapar un defecto previo. Esto incluye copiar PDF, convertir tramas a TXT, cruzar Excel
@@ -111,11 +122,15 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
   - **Rut:** el Workflow Salud solo sirve para EPS. AMC, FOLA, oncológico y las excepciones de EPS entran por un Back
     Office de trámites independientes. El supervisor asigna los trámites a mano desde un Excel.
   - **Cobranza:** Facturación no sabe cuántas facturas llegan al cliente.
+  - **Edita:** «las áreas de soporte no dan soporte». Comercial depende de Unidad de Negocio, Producto, Legal,
+    Operaciones, Reembolsos y Cobranzas sin acuerdos de nivel de servicio. Con un pago no aplicado y la póliza
+    bloqueada, alguien de Comercial tiene que «pararse e ir a buscar» a la persona de Cobranzas. Pide que cada área
+    «se haga owner del problema».
 - **Mecanismo.** La experiencia del cliente reproduce la estructura interna: dos razones sociales, dos puertas de entrada
   y equipos por etapa. Cada área optimiza su tramo y el resultado para el cliente no tiene dueño. Una cuenta ganada en
   noviembre se rescató gracias a que Karla «atiende teléfonos».
-- **Evidencia.** Fuerte: Karla, Cecilia, las sesiones de configuración y cobranza, y el diagrama de 2023, donde el
-  workflow «no permite involucrar a más de una persona».
+- **Evidencia.** Fuerte: Karla, Cecilia, Edita, las sesiones de configuración y cobranza, y el diagrama de 2023, donde
+  el workflow «no permite involucrar a más de una persona».
 
 ### D4 · Documentos que no sirven para pagar
 
@@ -130,7 +145,8 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
     y copiar los PDF toma 2.5 a 3 días.
   - El despacho automático lleva meses en un ticket (Francisco).
 - **Del lado del cliente.** Registra las facturas una por una, deja algunas sin registrar y se atrasa (Yoli). Programa el
-  pago cuando tiene el paquete completo: una EPS de S/ 200 mil esperó por una FOLA de S/ 20 mil (Less).
+  pago cuando tiene el paquete completo: una EPS de S/ 200 mil esperó por una FOLA de S/ 20 mil (Less). Además debe
+  subir los documentos a plataformas como el PLAME dentro de plazo (Edita).
 - **Evidencia.** Fuerte: las sesiones de facturación y cobranza, Cecilia, Karla y Kevin. El impacto en la caja es
   directo.
 
@@ -145,11 +161,16 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
     saldos a favor, así que hay que verificar cada caso en el core antes de contactar.
   - Cecilia: la regla nueva de anulación contó los endosos como cuotas impagas. Hubo un fin de semana de rehabilitaciones
     manuales, y después «empezaron a buscar los culpables».
+  - Edita cuenta el mismo episodio de fines de noviembre desde Comercial, con otra causa: Cobranzas sumó una
+    liquidación impaga de 2021 a dos de 2026 para llegar a las tres que permite el contrato, y anuló una póliza, luego
+    dos, tres y cuatro. Su equipo pasó un fin de semana completo dando pases de atención. «No revisaron, no
+    coordinaron, no validaron qué impacto tenía.»
   - Kevin: PYME es el segmento con más provisión de cobranza dudosa. El año anterior se hizo un estudio porque «faltaba
     plata en la caja».
 - **Mecanismo.** Gestionar la cartera por saldo y antigüedad mezcla deuda real con errores internos. Para la empresa, que
   le cobren por un error de RIMAC o que pierda cobertura por él daña la confianza más que una demora.
-- **Evidencia.** Fuerte: Cobranza, Facturación, Cecilia y Kevin.
+- **Evidencia.** Fuerte: Cobranza, Facturación, Cecilia, Edita y Kevin. Las dos versiones de la causa del incidente no
+  coinciden (ver §5).
 
 ### D6 · El sistema como techo
 
@@ -184,16 +205,36 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
   - Las PYME directas las gestionan una persona y dos analistas por correo: un descanso médico «reventó todo» (Kevin).
   - El Hub de Soluciones EPS ya corrige la búsqueda del aprobador más favorable, aunque puede volverse el nuevo cuello de
     botella.
+  - Edita: «hemos caído en una mala práctica en donde para que algo se agilice yo tengo que intervenir». Si una
+    administradora pide algo urgente a Legal, debería recibir la misma prioridad que su jefa. Dos casos:
+    - Un cuestionario de seguridad de la información y datos personales de un cliente grande se pidió a inicios de
+      octubre y no estuvo listo para su plazo, el 12 de noviembre.
+    - Para la reunión bimestral con un cliente grande, la presentación debe salir el día 2 y sale el 4 a medianoche.
+  - Las ausencias por salud en un equipo pequeño se sienten de inmediato en el nivel de servicio (Edita).
 - **Mecanismo.** El arreglo resuelve el caso y esconde la causa. El nivel de servicio depende de quién escala.
 - **Evidencia.** Fuerte.
 
-### D9 · Incentivos que fabrican la fuga en la renovación
+### D9 · La renovación se juega con desventaja
 
 - **Qué se reporta.**
   - Se cotiza con un censo recortado, sin los mayores de 50, y el ajuste de edad aparece al renovar. El broker lo usa para
     llevarse la cuenta (Flor).
   - Tras dos años de ajustes, el cliente espera 0% o la inflación (Kevin).
-- **Evidencia.** Media. Es relevante porque, según Kevin, la renovación pesa mucho más que la venta nueva: unos 40
+  - **Edita:** hasta hace poco RIMAC y Pacífico tarificaban parecido (propuesta de 15 y piso de 10 contra 16 y piso de
+    9 u 11). Desde el año pasado, la diferencia es grande:
+    - RIMAC propone 40% de ajuste y Pacífico 15%.
+    - En una cuenta de unos S/ 5 millones, Pacífico ofrece 1% y el piso de RIMAC es 8.5%.
+    - Una cuenta que renovó en 0% tres años seguidos tuvo un caso de alto costo: RIMAC salió con 46% y va en 27%, aún
+      lejos de la competencia.
+    - Cuatro cuentas, que suman unos S/ 25 millones, están «en la cuerda floja».
+    - Otra cuenta grande se dejó ir este año tras cinco años de pérdidas.
+  - **La causa llegó tarde.** RIMAC usa una reserva por siniestros no reportados (IBNR) de 10% y Pacífico de 2%, según
+    Edita. Se debe a que RIMAC pasó de auditar una muestra de facturas de clínicas a auditar el 100%, con apoyo de IA.
+    Las renovaciones se despacharon en julio y Comercial recibió la explicación hace un mes. El cliente la lee así:
+    «estoy pagando las consecuencias de una mala gestión de control del gasto».
+- **Mecanismo.** La rentabilidad se defiende con factores de tarificación que el canal no puede explicar a tiempo. El
+  buen servicio no compensa la brecha de precio: «esa es parte de la labor de la compañía, no es algo extraordinario».
+- **Evidencia.** Media. Las cifras de Edita son de una sola voz y hay que validarlas con Suscripción o Actuarial. Es relevante porque, según Kevin, la renovación pesa mucho más que la venta nueva: unos 40
   millones de venta nueva al año frente a una cartera de unos 1,700.
 
 ### D10 · No hay onboarding para RR. HH. ni para los colaboradores
@@ -205,8 +246,48 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
 - **Por qué importa.** Salud colectiva tiene dos usuarios: el decisor (RR. HH., finanzas o gerencia general) y el
   colaborador, que **vota** en la elección de EPS. Según Karla, buena parte de ellos tiene entre 40 y 55 años y no se
   autogestiona. Para que vuelvan a votar por RIMAC, la información tiene que ser clara y llegar por varios canales.
-  Coincide con la votación que describe Flor y con las barreras de salida que plantea Kevin.
-- **Evidencia.** Débil-media: una voz directa y dos indirectas.
+  Coincide con la votación que describe Flor y con las barreras de salida que plantea Kevin. Edita agrega que las
+  implants nacieron como «voceras» de los beneficios de RIMAC en el cliente (crónicos, médico virtual, médico a
+  domicilio) y hoy están dedicadas a resolver problemas operativos.
+- **Evidencia.** Media: dos voces directas y dos indirectas.
+
+### D11 · Comunicación interna: las decisiones llegan después del cliente
+
+- **Qué se reporta (Edita).**
+  - El programa de crónicos (Cuídate) cambió el año pasado para ser más costoeficiente y Comercial no fue avisado.
+  - Las anulaciones de fines de noviembre se ejecutaron sin coordinar con Comercial (ver D5).
+  - La explicación de los factores de renovación llegó meses después de despachar las propuestas (ver D9).
+  - Comercial no sabe quién es quién en el equipo de Salud ni quién hace qué. Llega una doctora nueva al programa de
+    crónicos y nadie lo informa.
+  - Falta acordar qué se le cuenta al broker: «me conviene decirle esto para que sea mi aliado, o me quedo callado y el
+    broker, con la experiencia que tiene, se va a dar cuenta».
+- **Mecanismo.** Edita no discute las decisiones, sino que no se comuniquen a tiempo. «Ejecutan algo y luego revienta
+  la bomba»: la primera línea se entera por el cliente y paga con disculpas y fines de semana.
+- **Dónde nace / dónde duele.** Nace en las áreas que deciden (Producto, Salud, Cobranzas, Suscripción). Duele en
+  Comercial, en el broker y en la relación con RR. HH.
+- **Evidencia.** Media-fuerte: una voz con tres casos, y el equipo entrevistador dice que el tema «se repite
+  constantemente». Se cruza con D5 (incidente de anulaciones) y D9 (factores de renovación).
+
+### D12 · La operación se come la relación
+
+- **Qué se reporta (Edita).**
+  - La función del equipo debería ser renovar y fidelizar. Hoy ve sobre todo facturas mal emitidas, configuraciones
+    tardías y errores del broker.
+  - Como administradora, antes tenía tiempo de presentar siniestralidad, novedades y consumo de beneficios a los
+    principales clientes. Con una carga parecida, hoy «el tiempo nos gana».
+  - El equipo tiene seis administradoras (una se sumó hace tres meses) y cinco ejecutivas de servicio. Dejó de atender
+    a Lockton, las cuentas del Estado y el CAU.
+  - La ejecutiva de servicio «ve todo»: no hay especialistas por proceso. El broker sí los tiene: ejecutivos internos y
+    entre 100 y 120 implants, a veces dos por cliente (uno de cara al asegurado y otro de back office).
+  - Las implants de RIMAC (cinco cuentas grandes, entre ellas una de unos S/ 60 millones de prima anual) pasaron de
+    Comercial a Salud hace unos dos años. Dependen de la administradora aunque llevan una sola cuenta. Edita pide más
+    capacitación, autonomía y empoderamiento.
+  - Desde 2021 la misma jefatura lleva fidelización y venta nueva. Se pierden oportunidades de venta porque la
+    propuesta no llega a tiempo o se va en idas y vueltas para calibrar el margen.
+- **Mecanismo.** Cada defecto de D1 a D5 vuelve a Comercial como trabajo operativo. El tiempo que antes iba a
+  demostrar valor, justo lo que hoy podría compensar la brecha de precio de D9, se gasta en apagar incendios.
+- **Evidencia.** Media: una voz con detalle de estructura; coincide con D8 (Karla, Flor) y con la carga de PYME directa
+  (Kevin).
 
 ## 3. Mapa: dónde nace y dónde se manifiesta
 
@@ -220,14 +301,16 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
 | D6 Sistema como techo | Sistemas heredados | Configuración, emisión, facturación | ● | ○ | ○ | Media-fuerte |
 | D7 Configuración artesanal | Moldes mensuales, SAS | Clínica, renovación | ● | ● | ○ | Media |
 | D8 Héroes | Ausencia de señal de prioridad | Servicio por lotería | ● | ● | ● | Fuerte |
-| D9 Incentivos y renovación | Metas de venta, censo | Fuga de cuentas en renovación | ● | ● | ● | Media |
-| D10 Sin onboarding | Fin de la venta | Votación y experiencia del colaborador | ○ | ● | ○ | Débil-media |
+| D9 Renovación con desventaja | Metas de venta, censo, factores de tarificación | Fuga de cuentas en renovación | ● | ● | ● | Media |
+| D10 Sin onboarding | Fin de la venta | Votación y experiencia del colaborador | ○ | ● | ○ | Media |
+| D11 Comunicación interna | Áreas que deciden sin avisar | Comercial, broker, RR. HH. | ● | ● | ● | Media-fuerte |
+| D12 La operación se come la relación | Defectos D1-D5, estructura del equipo | Renovación, venta nueva, implants | ● | ○ | ● | Media |
 
 ● impacto directo · ○ impacto indirecto o no reportado
 
 ## 4. Lectura transversal
 
-1. **Aguas arriba se crea, aguas abajo se paga.** Siete de los diez dolores nacen antes de emisión: en la cotización, en
+1. **Aguas arriba se crea, aguas abajo se paga.** Siete de los doce dolores nacen antes de emisión: en la cotización, en
    la promesa, en el calendario o en el traspaso. Mejorar emisión sola deja intacto el origen. Cecilia lo resume:
    mejorar la pantalla del broker sin tocar lo de adentro «no es la mascarita».
 2. **Se mide la etapa, nadie mide el resultado.** Hoy se cuentan minutos por inclusión, días de masiva y prima. Nadie
@@ -245,6 +328,12 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
    generan los afiliados, los movimientos y las tramas. Cuentas de prima alta por persona esconden carga operativa.
 5. **Persistencia.** Los dolores del diagrama de 2023 siguen en 2026. Kevin recuerda además una reorganización anunciada
    que no se ejecutó. Hay riesgo de escepticismo, y conviene entregar victorias visibles temprano.
+6. **La información viaja más lento que las decisiones.** Una regla de anulación, un cambio en el programa de crónicos
+   y un factor de tarificación se aplicaron antes de que lo supiera quien da la cara al cliente. Es el mismo patrón de
+   D1 en sentido inverso: allí la promesa comercial no llega a Operaciones; aquí la decisión de Operaciones, Salud o
+   Suscripción no llega a Comercial.
+7. **El trabajo de la primera línea depende del cargo.** Varias voces (Flor, Karla, Edita) cuentan que algo se mueve
+   cuando escala una jefatura. Sin acuerdos de servicio internos, la prioridad la fija la jerarquía y no el cliente.
 
 ### Relación con las hipótesis del estudio (plan JTBD y desk research)
 
@@ -253,14 +342,15 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
 | H2 · Los dolores se concentran en suscripción, emisión y renovación | **Parcial.** Se concentran en los **traspasos** y se extienden a facturación y cobranza, que el plan trataba como efecto indirecto. |
 | H6 · Los movimientos en vigencia generan reprocesos en facturación y cobranza | **Respaldada internamente** (D4, D5). Falta la voz del cliente. |
 | H7 · Soluciones paralelas (Excel, correo, WhatsApp) | **Respaldada del lado interno:** Excel de asignación, de cartera y de facturación, correos y Teams. Del lado del cliente aún no hay evidencia. |
-| H8 · Poca visibilidad de la empresa en cuentas intermediadas | **Ampliada:** el broker participa en 19 de los 48 pasos del AS IS, incluida la facturación y la cobranza. |
-| H9-H10 · El broker evalúa el esfuerzo operativo y su imagen ante el cliente | **Señales indirectas:** brokers chicos piden integración; un broker grande no pudo ordenar su calendario por el sistema de RIMAC. Hace falta la voz del broker. |
+| H8 · Poca visibilidad de la empresa en cuentas intermediadas | **Ampliada:** el broker participa en 19 de los 48 pasos del AS IS, incluida la facturación y la cobranza. Edita añade que el cliente también escribe directo a Comercial cuando ya hay relación. |
+| H9-H10 · El broker evalúa el esfuerzo operativo y su imagen ante el cliente | **Señales indirectas:** brokers chicos piden integración; un broker grande no pudo ordenar su calendario por el sistema de RIMAC. Según Edita, Marsh presiona por precio frente a Pacífico y está mejor organizado por proceso que RIMAC. Hace falta la voz del broker. |
 | H12 · Persona natural vs. agencia | Sin evidencia interna nueva. |
 
 ## 5. Vacíos y cifras a confirmar
 
 - **Voces que faltan:** empresas (RR. HH., cuentas por pagar), brokers por tamaño, asegurados, TI, Postemisión, soporte
-  de Cobranza (aplicación y conciliación), PYME directa, implants.
+  de Cobranza (aplicación y conciliación), PYME directa, implants, Suscripción o Actuarial (factores de renovación) y
+  el equipo de Salud (programa de crónicos, gestoras).
 - **Transcripciones que faltan:** Kevin parte 1 con hablantes, Kevin parte 2 y la sesión de alineamiento inicial.
 - **Datos que faltan:** volumetría y rechazos de tramas por día del mes; porcentaje de afiliados activos el día 1;
   reversiones por causa; tiempo entre abono y aplicación. La dueña de esos datos es Priscila.
@@ -270,13 +360,22 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
   - Kevin menciona 3 y 30 millones de venta presupuestada para AMC PYME.
   - Karla habla de 7 millones al mes y luego de 15 millones, ambos equivalentes a 4,000 usuarios.
   - Cobranza ubica el fin de la masiva hacia el día 10.
+  - **Incidente de anulaciones de noviembre: dos causas.** Cecilia dice que la regla contó endosos como cuotas impagas.
+    Edita dice que Cobranzas sumó una liquidación de 2021 a dos de 2026. Puede ser el mismo incidente con dos
+    explicaciones, o dos fallas distintas.
+  - **Cifras de renovación de Edita** (IBNR de 10% contra 2%, propuestas de 40% contra 15%, piso de 8.5 contra 1, S/ 25
+    millones en riesgo, una cuenta de S/ 60 millones de prima): son de una sola voz. Validarlas con Suscripción.
+  - **Tamaño del equipo Marsh:** «seis administradoras» y una más incorporada hace tres meses; no queda claro si son seis
+    o siete.
+- **Dato sensible fuera del análisis.** Edita menciona un esquema de cuenta que describe como fuera de la norma. No se
+  usa aquí ni debe circular; si el proyecto lo necesita, validarlo antes con Legal o Cumplimiento.
 
 ## 6. Próximos pasos sugeridos
 
 1. **Medir los cuatro hitos del cliente** con datos de Priscila. Sin ellos, cualquier priorización se apoya en
    testimonios.
 2. **Hacer un análisis sin culpables del incidente de anulaciones de noviembre.** Es el mapa más fresco de cómo una
-   regla de negocio se traduce mal al sistema.
+   regla de negocio se traduce mal al sistema, y hoy hay dos versiones de la causa (Operaciones y Comercial).
 3. **Rastrear tres casos de punta a punta:**
    - una venta nueva EPS con oncológico (los casos de Karla son candidatos);
    - una renovación con cambio de código de plan;
@@ -287,6 +386,13 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
    - qué vive RR. HH. el día 1;
    - cómo programa el pago cuentas por pagar;
    - cuánto esfuerzo le cuesta al broker cada trámite.
+6. **Acompañar renovaciones reales** del equipo Marsh: cuatro de enero y una compleja de febrero. Primera sesión con
+   Edita el jueves 10 de diciembre a las 3 p. m. en la Torre 2, para recorrer una renovación de enero.
+7. **Entrevistar a quienes sugiere Edita:** Milena Sánchez (administradora con más experiencia; vuelve de vacaciones),
+   Paola (administradora de la cuenta minera grande) y Ana Quispe (ejecutiva de servicio).
+8. **Probar dos arreglos baratos de D11 y D3:** un aviso previo obligatorio a Comercial antes de ejecutar cambios que
+   tocan clientes (anulaciones, programas, factores) y acuerdos de servicio internos entre Comercial y las áreas de
+   soporte, con la misma prioridad para cualquier cargo.
 
 ## Conexiones
 
@@ -295,4 +401,4 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
 - [[mecanismos-seguros-salud]] — presión de costo médico detrás del shock de renovación (D9).
 - [[glosario-seguro-salud-peru]] — EPS, crédito EPS (2.25%), EsSalud y términos de póliza en lenguaje claro.
 - [[seguros-comportamiento-mundo-peru]] — confianza del cliente peruano y efecto del broker (D5, D8).
-- [[futuro-asesores-seguros-venta-digital]] — el rol del intermediario frente a la automatización (D3, D8).
+- [[futuro-asesores-seguros-venta-digital]] — el rol del intermediario frente a la automatización (D3, D8, D12).

@@ -8,7 +8,7 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 34 | 10,925 líneas |
+| Nodes (`_nodes/`) | 34 | 11,031 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
 | Fuentes en el ledger | 1282 | 🟢A 400 · 🔵B 229 · 🟡C 298 · 🟠D 281 · 🔴E 59 · otras/sin clasificar 15 |
 | Aristas wikilink (node→node) | 272 | recíprocas: 272 de 272 (100%) |
@@ -118,7 +118,7 @@
 | 2026-12-06 | `7cfee77` | 1119 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-07 | `5bd2912` | 1123 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-08 | `c41954a` | 1200 | 31 | 5 | 238 | 1158 | 1125 | 16 | 20 | 22 |
-| 2026-12-09 | `f4415e2` | 1223 | 32 | 5 | 250 | 1178 | 1128 | 16 | 20 | 22 |
+| 2026-12-09 | `2d3b042` | 1282 | 34 | 5 | 272 | 1237 | 1129 | 16 | 20 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -142,7 +142,7 @@
 - ✅ Wikilinks **rotos** (destino inexistente): **0**
 - ✅ Nodes **aislados** (sin enlaces): **0**
 - ✅ Nodes **ausentes** de la tabla de `alma.md`: **0**
-- ⚠️ Nodes **más nuevos que su fecha en `alma.md`** (solo se juzga si el último commit es posterior al inicio del historial visible, 2026-10-25; antes es indeterminable): **9** — conciencia-cuantica (alma 2026-10-10 < git 2026-11-30), diseno-espacios-ciudad (alma 2026-10-25 < git 2026-11-30), diseno-producto-fisico-industrial (alma 2026-10-25 < git 2026-11-30), diseno-servicios-politicas-salud (alma 2026-10-25 < git 2026-11-30), diseno-social-participativo (alma 2026-10-25 < git 2026-11-30), fenomeno-el-nino-impacto-personas (alma 2026-10-25 < git 2026-11-30), glosario-seguro-salud-peru (alma 2026-10-11 < git 2026-11-30), innovacion-evidencia (alma 2026-10-25 < git 2026-11-30), rentabilidad-modelos-seguros (alma 2026-10-25 < git 2026-11-30)
+- ⚠️ Nodes **más nuevos que su fecha en `alma.md`** (solo se juzga si el último commit es posterior al inicio del historial visible, 2026-10-25; antes es indeterminable): **10** — conciencia-cuantica (alma 2026-10-10 < git 2026-11-30), diseno-espacios-ciudad (alma 2026-10-25 < git 2026-11-30), diseno-producto-fisico-industrial (alma 2026-10-25 < git 2026-11-30), diseno-servicios-politicas-salud (alma 2026-10-25 < git 2026-11-30), diseno-social-participativo (alma 2026-10-25 < git 2026-11-30), fenomeno-el-nino-impacto-personas (alma 2026-10-25 < git 2026-11-30), glosario-seguro-salud-peru (alma 2026-10-11 < git 2026-12-09), innovacion-evidencia (alma 2026-10-25 < git 2026-11-30), rentabilidad-modelos-seguros (alma 2026-10-25 < git 2026-11-30), seguros-comportamiento-mundo-peru (alma 2026-12-08 < git 2026-12-09)
 - ✅ Outputs que **no citan ningún node** (viola regla 4): **0**
 
 ## 6. Tabla por node
@@ -155,7 +155,7 @@
 | `fenomenos-psicologicos` | 562 | 115 | 112 | 11/11 | 2026-11-30 | 2026-11-30 v1.0 |
 | `conducta-humano-ia` | 282 | 90 | 50 | 12/12 | 2026-12-09 | 2026-12-09 v1.1 |
 | `conciencia-cuantica` | 352 | 72 | 36 | 3/3 | 2026-11-30 | 2026-10-10 v1.0 |
-| `emision-salud-colectiva-modelo-operativo` | 484 | 61 | 19 | 7/7 | n/d | 2026-12-09 v1.0 |
+| `emision-salud-colectiva-modelo-operativo` | 484 | 61 | 19 | 7/7 | 2026-12-09 | 2026-12-09 v1.0 |
 | `fenomeno-el-nino-impacto-personas` | 413 | 59 | 32 | 6/6 | 2026-11-30 | 2026-10-25 v1.1 |
 | `mecanismos-seguros-salud` | 362 | 57 | 35 | 16/16 | 2026-12-09 | 2026-12-09 v1.2 |
 | `innovacion-evidencia` | 329 | 55 | 22 | 2/2 | 2026-11-30 | 2026-10-25 v1.0 |
@@ -163,7 +163,7 @@
 | `diseno-estrategico-organizacional` | 136 | 44 | 14 | 3/3 | 2026-12-08 | 2026-12-08 v1.0 |
 | `lealtad-gamificacion-recompensas-retail` | 223 | 44 | 17 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
 | `diseno-servicios-politicas-salud` | 57 | 41 | 22 | 5/5 | 2026-11-30 | 2026-10-25 v1.0 |
-| `seguros-comportamiento-mundo-peru` | 361 | 35 | 18 | 22/22 | 2026-12-08 | 2026-12-08 v1.1 |
+| `seguros-comportamiento-mundo-peru` | 361 | 35 | 18 | 22/22 | 2026-12-09 | 2026-12-08 v1.1 |
 | `proyecto-back-to-basics-ffvv-vida` | 987 | 34 | 30 | 15/15 | 2026-12-09 | 2026-12-09 v1.4 |
 | `transicion-venta-fria-a-opt-in` | 418 | 31 | 12 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
 | `palancas-captura-valor-seguros` | 88 | 25 | 10 | 7/7 | 2026-12-09 | 2026-12-09 v1.0 |
@@ -179,10 +179,10 @@
 | `recomendaciones-acciones-2026` | 72 | 11 | 2 | 3/3 | 2026-11-30 | 2026-11-30 v1.0 |
 | `glosario-seguro-vida-peru` | 221 | 8 | 4 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
 | `venta-vida-digital-hibrida-latam` | 239 | 8 | 4 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
-| `glosario-seguro-salud-peru` | 200 | 6 | 5 | 8/8 | 2026-11-30 | 2026-10-11 v1.0 |
+| `glosario-seguro-salud-peru` | 200 | 6 | 5 | 8/8 | 2026-12-09 | 2026-10-11 v1.0 |
 | `modelo-personas-sinteticas` | 87 | 4 | 4 | 7/7 | 2026-12-09 | 2026-12-09 v1.5 |
 | `matriz-productos-vida-rimac` | 187 | 0 | 0 | 2/2 | 2026-12-09 | 2026-12-09 v1.2 |
-| `transformacion-procesos-salud-colectiva-rimac` | 299 | 0 | 0 | 5/5 | n/d | 2026-12-09 v1.0 |
+| `transformacion-procesos-salud-colectiva-rimac` | 405 | 0 | 0 | 5/5 | 2026-12-09 | 2026-12-09 v1.1 |
 
 ## 7. Límites declarados de esta medición
 

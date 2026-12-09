@@ -220,7 +220,7 @@
   {
    "id": "transformacion-procesos-salud-colectiva-rimac",
    "type": "node",
-   "lines": 299,
+   "lines": 405,
    "cites": 0,
    "design": false
   },
@@ -22202,20 +22202,20 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1223,
+    "fuentes": 1282,
     "rigor": {
-     "B": 211,
-     "A": 399,
-     "C": 282,
-     "D": 266,
+     "B": 229,
+     "A": 400,
+     "C": 298,
+     "D": 281,
      "?": 15,
-     "E": 50
+     "E": 59
     },
-    "nodes": 32,
+    "nodes": 34,
     "outputs": 5,
-    "wikilinks": 250,
+    "wikilinks": 272,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1178,
+    "fuentes_citadas_en_nodes": 1237,
     "diseno": {
      "hyp": {
       "abierta": 16,
@@ -22232,11 +22232,11 @@
       "⚔️": 4
      },
      "iterations": 9,
-     "lines": 1128,
+     "lines": 1129,
      "cites": 485
     },
     "fecha": "2026-12-09",
-    "commit": "f4415e2",
+    "commit": "2d3b042",
     "fuente": "git"
    }
   ],

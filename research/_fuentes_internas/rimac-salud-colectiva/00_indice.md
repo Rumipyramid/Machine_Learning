@@ -12,7 +12,7 @@ clasificacion: "Conocimiento interno RIMAC — no circular fuera del equipo"
 El proyecto empezó como la transformación del modelo operativo de **emisión** y hoy abarca la transformación de **procesos y operaciones de salud colectiva** (EPS y AMC: planes médicos EPS, SCTR Salud, AMC regular, oncológico colectivo y FOLA). Esta carpeta guarda la evidencia interna: entrevistas a personas que viven los dolores, sesiones de validación del AS IS con quienes operan el proceso y documentos de síntesis del equipo.
 
 - **Análisis vigente:** [[transformacion-procesos-salud-colectiva-rimac]] (`research/_nodes/`).
-- **Evidencia externa complementaria:** [[emision-salud-colectiva-modelo-operativo]] (desk research, fuentes F-847 a F-905).
+- **Evidencia externa complementaria:** [[emision-salud-colectiva-modelo-operativo]] (desk research, fuentes F-1225 a F-1283).
 
 ## Convención de nombres
 
@@ -34,6 +34,7 @@ El proyecto empezó como la transformación del modelo operativo de **emisión**
 | 2026-11-17 | Flor · jefa comercial de Adquisición de Empresas | Traspaso a implementación, trama, renovación | `entrevistas/2026-11-17_entrevista_flor_jefa-comercial-adquisicion-empresas.md` |
 | 2026-11-18 | Kevin · gerente de Producto de Salud Colectiva (atribución inferida) | Relacionamiento comercial, venta nueva vs. stock | `entrevistas/2026-11-18_entrevista_kevin_gerente-producto-salud-colectiva_relacionamiento-comercial.md` |
 | 2026-11-23 | Karla Mori · subgerente comercial, gerente de cuenta del segmento empresarial | Onboarding de cuentas ganadas, capacidad de emisión | `entrevistas/2026-11-23_entrevista_karla-mori_subgerente-comercial-segmento-empresas.md` |
+| 2026-12-07 | Edita Galessio · jefa de la operación con Marsh (área comercial de empresas: fidelización, mantenimiento y venta nueva) | Atención al bróker, soporte interno, renovación frente a Pacífico, comunicación interna | `entrevistas/2026-12-07_entrevista_edita-galessio_jefa-operacion-marsh.md` |
 
 ### Sesiones de validación del AS IS (equipo de Procesos)
 
@@ -84,12 +85,18 @@ El índice de nombres previo (`00_indice_nombres.md`) lista tres archivos que no
 | Priscila | Coordinadora de Emisión y Facturación (dueña de la volumetría) | «Pris» | Citada en todas las sesiones |
 | Luis Concha | Soporte de Cobranza: cartera desde GCP, aplicación de pagos, conciliación, resoluciones | — | Citado en Cobranza |
 | Ángeles Angulo | Bandeja de requerimientos de Cobranza (anulación y emisión de facturas) | «Angels» | Citada en Cobranza; diagrama 2023 |
-| Bruno Roncal | Unidad de negocio: visto bueno de cambios de fecha de facturación y provisiones | — | Citado en Facturación |
+| Bruno Roncal | Unidad de negocio: visto bueno de cambios de fecha de facturación y provisiones | — | Citado en Facturación; Edita nombra a «Bruno, que es mi gerente» (¿la misma persona? confirmar) |
 | David Zúñiga | Datos de interconexión y portal corredores | — | Citado en Facturación |
 | Lisbeth Torres | Especialista en endosos retroactivos | — | Citada en Facturación |
 | Mario Polastri · Luis Valdez | Comerciales del canal corredores: generan los trámites | «Mario Colastri», «Andy Valdés» | Karla; diagrama 2023 |
 | John Sánchez | PYME directa (un responsable y dos analistas, por correo) | «Jhon Sánchez Marquina» | Kevin vía cruce; diagrama 2023 |
 | Daniel Prado · Rocío Zegarra | Liderazgo del estudio (CoE) | — | Plan y cruce |
+| Edita Galessio | Jefa de la operación con Marsh, área comercial de empresas; más de 20 años con EPS | «Edith», «Editha», «Edira» | Entrevista 7-dic |
+| Fernando | VP del área comercial de Edita (apellido no consta) | — | Citado por Edita |
+| Milena Sánchez | Administradora de cuentas con más experiencia del equipo Marsh; lleva BBVA y DP World | — | Citada por Edita (sugerida para entrevistar; de vacaciones al 7-dic) |
+| Paola | Administradora de cuentas; lleva Antamina (apellido no consta) | — | Citada por Edita (sugerida) |
+| Ana Quispe | Ejecutiva de servicio con mucha experiencia, equipo Marsh | «Anita Quispe» | Citada por Edita (sugerida) |
+| Carola Rivera | Ejecutiva de servicio con más experiencia del equipo Marsh | «Carolina» | Citada por Edita; no sugerida por ahora por una situación personal (no registrar detalles) |
 
 ## Glosario de variantes (sistemas y términos)
 
@@ -107,6 +114,19 @@ El índice de nombres previo (`00_indice_nombres.md`) lista tres archivos que no
 | AMC | «a NC», «MC», «a MC» | Asistencia Médica Colectiva (Rímac Seguros) |
 | SCTR | «CCTRs» | Seguro Complementario de Trabajo de Riesgo |
 | ANS | «a NS», «MS» | Acuerdo de nivel de servicio |
-| Marsh | «March» | Corredor de seguros |
+| Marsh | «March», «MASH», «Mars» | Corredor de seguros |
+| Lockton | «Lockdown» | Corredor de seguros |
+| RIMAC | «RIMA», «Rima», «Orima» | — |
+| DP World | «Deep Work», «Deepin World», «Deep Reward» | Cliente en renovación (enero) |
+| Belcorp (probable) | «Bailcorp», «Belcor» | Cliente en renovación (enero) |
+| Pesquera Exalmar (probable) | «Pesquera Examar» | Cliente en renovación (enero) |
+| Cálidda (probable) | «Cálida» | Cliente con implant |
+| Mapfre (probable) | «Muffin» | Aseguradora competidora |
+| Programa Cuídate | «CUBIETE» | Programa de enfermedades crónicas de RIMAC |
+| PLAME / PDT | «PLAME», «PFT» | Plataformas tributarias y laborales donde el cliente sube documentos |
+| IBNR | — | Reserva por siniestros ocurridos y no reportados; factor de la tarificación de renovación |
+| CAU | — | Atención que el equipo Marsh dejó de tener a su cargo (sigla no explicada en la entrevista) |
+| Implant | — | Persona de RIMAC destacada en la empresa cliente; hoy depende del equipo de Salud, no de Comercial |
+| Gestora de salud | — | Ve las ~24 cuentas más grandes: siniestralidad y planes de acción con el cliente |
 | Sanna | «Zana» | Red de clínicas de la competencia |
 | Signature | — | Proveedor externo que hizo una mesa de trabajo de cobranza |

@@ -184,6 +184,12 @@
       "motivo": "Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación."
     },
     {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-07_entrevista_edita-galessio_jefa-operacion-marsh.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC con nombres de colaboradores y clientes, primas, condiciones de renovación, datos de salud y familiares de personas del equipo y un tema regulatorio sensible."
+    },
+    {
       "ruta": "research/_nodes/transicion-venta-fria-a-opt-in.md",
       "riesgo": "medio",
       "alcance": "secciones",
