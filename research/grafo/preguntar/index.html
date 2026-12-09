@@ -154,6 +154,7 @@ details.dd summary:hover small,details.dd summary:focus-visible small{color:var(
 .tr .h>span:last-child{font-size:11px;text-transform:uppercase;letter-spacing:.06em}
 .tr .b{padding:12px 16px}.tr .b p{margin:0 0 10px;max-width:72ch}.tr .b p:last-child{margin-bottom:0}
 .tr .st2{font-size:12px;color:var(--g2)}
+.tr pre.ped{white-space:pre-wrap;font:12px/1.4 var(--mono);border:2px solid var(--fg);padding:8px 10px;margin:8px 0 0;max-width:72ch}
 .tr .nt{padding:6px 16px 8px;font-size:11px;color:var(--g2);border-top:2px solid var(--fg);margin:0}
 .mg{border-top:2px solid var(--fg)}
 .mg .ask{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:8px 14px;font-size:11px;color:var(--g2)}
@@ -1230,27 +1231,75 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
       nivel: B.nivel, tipo: E.tipo, motivo: E.motivo, estado: "pendiente", at: new Date().toISOString(), quien: reg.quien || null };
     await DB.collection("investigar").add(doc);
   }
+  // Quien entra como comentarista no puede escribir en la base de datos (eso solo lo hacen colaboradores y editores).
+  // Su pedido viaja como comentario en esta sección; /babilonia lo pasa a la cola y el dueño lo autoriza.
+  let COM;
+  async function comentarios() {
+    if (COM === undefined) { try { COM = await window.claude?.use?.("comments"); } catch { COM = null; } }
+    return COM;
+  }
+  function textoPedido(entry, q, E) {
+    const reg = entry.reg || {};
+    return `Pedido a Trinidad\nTema: ${(reg.tema || q).slice(0, 200)}\nPregunta: ${q.slice(0, 600)}\nMotivo: ${E.motivo}`;
+  }
+  async function pedirPorComentario(entry, q, E, listo) {
+    const tr = entry.tr, texto = textoPedido(entry, q, E), com = await comentarios();
+    if (com) {
+      try {
+        await com.create({ anchor: await com.anchorFor(tr), text: texto });
+        return listo("Pedido enviado como comentario en esta sección. El dueño de Mu lo revisa y decide si Trinidad lo investiga.", true);
+      } catch (e) {
+        if (e?.code === "consent_required") return listo("No se envió: falta que permitas a la página comentar por ti. Vuelve a tocar el botón y acepta.");
+        if (e?.code === "rate_limited") return listo("Demasiados comentarios seguidos. Espera un momento y vuelve a intentarlo.");
+      }
+    }
+    try { await navigator.clipboard.writeText(texto); } catch { }
+    let abierto = false;
+    if (com) { try { abierto = (await com.openComposer({ element: tr })).opened; } catch { } }
+    const pre = document.createElement("pre"); pre.className = "ped"; pre.textContent = texto;
+    tr.querySelector(".b").append(pre);
+    listo(abierto ? "Se abrió un comentario en esta sección: pega el pedido (ya está copiado) y envíalo."
+      : "Copia este pedido y déjalo como comentario en esta sección (modo comentarios de claude.ai). El dueño de Mu lo verá.", true);
+  }
+  function botonComentario(entry, q, E) {
+    const tr = entry.tr;
+    const b = tr.querySelector("button.pc"); if (!b) return;
+    const listo = (msg, fin) => { tr.querySelector(".st2").textContent = msg; b.disabled = !!fin; };
+    b.addEventListener("click", async () => { b.disabled = true; listo("Enviando…"); await pedirPorComentario(entry, q, E, listo); });
+  }
   function trinidad(entry, q, B, E, regP) {
     const tr = entry.tr; if (!E) return;
-    tr.hidden = false;
+    tr.hidden = false; tr.dataset.commentTarget = "";
     const puede = DB && canWrite;
     const cab = `<div class="h"><span>03 · TRINIDAD</span><span>${E.tipo === "obligatoria" ? "investigación pedida" : "investigación sugerida"}</span></div>`;
     const que = `<p>El respaldo no alcanza: ${esc(E.motivo)}. Trinidad investiga el tema en tres pistas a la vez: estudios, lo que se dice en redes y foros, y resultados de negocio. Lo que encuentre entra al cerebro y la próxima respuesta lo usa.</p>`;
     const sinCola = `<p class="nt">Para pedirlo desde una sesión de Claude Code: <code>/pregunta ${esc(q.slice(0, 120))}</code></p>`;
-    if (!puede) { tr.innerHTML = cab + `<div class="b">${que}</div>` + sinCola; return; }
+    const btnCom = `<p><button type="button" class="ghost pc">Pedir a Trinidad que lo investigue</button> <span class="st2"></span></p>`;
+    if (!puede) { tr.innerHTML = cab + `<div class="b">${que}${btnCom}</div>` + sinCola; botonComentario(entry, q, E); return; }
     const listo = msg => { const st = tr.querySelector(".st2"); if (st) st.textContent = msg; };
     if (E.tipo === "obligatoria") {
       tr.innerHTML = cab + `<div class="b">${que}<p class="st2">Pidiendo la investigación…</p></div>`;
       Promise.resolve(regP).catch(() => {}).then(() => pedirTrinidad(entry, q, B, E))
         .then(() => listo("Mu la dejó en la cola de Trinidad. Se procesa desde Claude Code y la verás en el registro de Mu."))
-        .catch(() => listo("No se pudo dejar en la cola. Pídelo desde Claude Code con /pregunta."));
+        .catch(() => {
+          canWrite = false;
+          listo("No se pudo dejar en la cola con tu nivel de acceso. Puedes pedirla como comentario:");
+          tr.querySelector(".b").insertAdjacentHTML("beforeend", `<p><button type="button" class="ghost pc">Pedir a Trinidad que lo investigue</button></p>`);
+          botonComentario(entry, q, E);
+        });
     } else {
       tr.innerHTML = cab + `<div class="b">${que}<p><button type="button" class="ghost">Pedir a Trinidad que lo investigue</button> <span class="st2"></span></p></div>`;
       const b = tr.querySelector("button");
       b.addEventListener("click", async () => {
         b.disabled = true; listo("Pidiendo…");
         try { await Promise.resolve(regP).catch(() => {}); await pedirTrinidad(entry, q, B, E); listo("En la cola de Trinidad."); }
-        catch { b.disabled = false; listo("No se pudo. Intenta de nuevo."); }
+        catch (e) {
+          if (e?.code === "invalid_argument" || e?.code === "permission_denied") {
+            canWrite = false; b.classList.add("pc"); b.replaceWith(b.cloneNode(true));
+            botonComentario(entry, q, E);
+            listo("Tu acceso no permite escribir en la cola. Toca de nuevo para pedirlo como comentario.");
+          } else { b.disabled = false; listo("No se pudo. Intenta de nuevo."); }
+        }
       });
     }
   }
