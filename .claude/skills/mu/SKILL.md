@@ -17,6 +17,15 @@ Antepón la raíz a cada ruta (por ejemplo, `python ~/mu-cerebro/research/grafo/
 esa copia es **de solo lectura**: no edites ni commitees en ella. Si la tarea registra fuentes o cambia nodes,
 avísale al usuario que eso se hace en una sesión con `Rumipyramid/Machine_Learning` conectado.
 
+## Primero, siempre: los dos links (regla del usuario, 2026-12-09)
+Cada vez que el usuario escriba `/mu`, la respuesta **empieza** con estos dos links, antes de cualquier otra cosa:
+
+- **Pregúntale a Mu:** https://claude.ai/artifact/3564MJATLFeuP7soFwpPSm
+- **Panel de salud de Mu:** https://rumipyramid.github.io/Machine_Learning/mu.html (se actualiza con cada despliegue
+  de GitHub Pages desde `main`)
+
+Después sigue con los pasos de abajo.
+
 Eficiencia: **no leas archivos grandes**; el script hace todo y el panel es HTML autocontenido.
 
 1. Ejecuta desde la raíz del repo: `python research/grafo/mu.py` (solo stdlib, ~3 s). Imprime 4 líneas de resumen
