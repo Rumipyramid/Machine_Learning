@@ -11,6 +11,10 @@ el tema se leen sin la contraseña.
 - Leer: `listar`, `leer [R-n …]`, `buscar "término"`.
 - `check` corre en CI sin contraseña: verifica que la estructura sea válida y que ninguna entrada tenga texto sin cifrar.
 
+**En Pregúntale a Mu.** El código del ojo es esta contraseña. Al regenerar el corpus con `MU_CODIGO_OJO=<contraseña>`,
+la bóveda viaja cifrada junto con los nodos internos y sus relaciones; quien abre el ojo la consulta como el nodo
+«Bóveda RIMAC». Cada vez que se agrega una entrada, hay que regenerar el corpus y republicar `mu-corpus.json`.
+
 **Límite.** La contraseña actual es una sola palabra. Con el archivo público, alguien podría probar palabras de
 diccionario sin límite de intentos. Las 1.000.000 de iteraciones lo vuelven lento, no imposible. Una frase de cuatro o
 más palabras lo haría impráctico.
