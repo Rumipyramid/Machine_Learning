@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>LA PUERTA · Usuarios Sintéticos · Seguros Perú</title>
+<title>LA PUERTA · Laboratorio de Usuarios Sintéticos · Perú</title>
 <style>
   :root{
     --bg:#ffffff; --fg:#000000; --acc:#ff3b00;
     --g1:#f2f2f2; --g2:#666666; --g3:#cccccc;
-    --bar-hi:#111111; --bar-mid:#767676; --bar-lo:#d0d0d0;
     --disp:Impact,'Arial Black',Helvetica,sans-serif;
     --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   }
@@ -16,112 +15,117 @@
     :root{
       --bg:#0a0a0a; --fg:#ffffff; --acc:#ff5a26;
       --g1:#161616; --g2:#999999; --g3:#383838;
-      --bar-hi:#f2f2f2; --bar-mid:#888888; --bar-lo:#404040;
     }
   }
   *{box-sizing:border-box; border-radius:0}
   html,body{margin:0; padding:0; background:var(--bg); color:var(--fg)}
   body{font-family:var(--mono); font-size:13px; line-height:1.45; -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1320px; margin:0 auto; padding:20px 16px 56px}
 
-  .wrap{max-width:1280px; margin:0 auto; padding:20px 16px 56px}
-
-  /* Cabecera brutalista */
-  header.mast{border-top:8px solid var(--fg); border-bottom:8px solid var(--fg); padding:16px 0 14px; margin-bottom:0}
+  header.mast{border-top:8px solid var(--fg); border-bottom:8px solid var(--fg); padding:16px 0 14px}
   .mast-top{display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap}
-  .brand{font-family:var(--disp); font-weight:900; font-size:clamp(44px,8vw,86px); line-height:.84; letter-spacing:-.04em; margin:0; text-transform:uppercase}
+  .brand{font-family:var(--disp); font-weight:900; font-size:clamp(42px,7.5vw,84px); line-height:.84; letter-spacing:-.04em; margin:0; text-transform:uppercase}
   .brand span{color:var(--acc)}
   .mast-meta{text-align:right; font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--g2)}
   .mast-meta b{color:var(--fg); display:block; font-size:12px; margin-bottom:2px}
-  .mast-sub{margin:12px 0 0; padding-top:10px; border-top:2px solid var(--fg); font-size:12px; color:var(--g2); max-width:820px}
+  .mast-sub{margin:12px 0 0; padding-top:10px; border-top:2px solid var(--fg); font-size:12px; color:var(--g2); max-width:920px}
   .mast-sub b{color:var(--fg)}
 
-  /* Rejilla estructural (bordes solapados 2px) */
-  .grid{display:grid; grid-template-columns:340px 1fr; border-left:2px solid var(--fg); border-right:2px solid var(--fg); border-bottom:2px solid var(--fg)}
-  @media(max-width:900px){.grid{grid-template-columns:1fr}}
+  /* Barra de modos (4 pestañas estructurales) */
+  nav.tabs{display:grid; grid-template-columns:repeat(4,1fr); border-left:2px solid var(--fg); border-right:2px solid var(--fg); border-bottom:2px solid var(--fg)}
+  @media(max-width:760px){nav.tabs{grid-template-columns:repeat(2,1fr)}}
+  .tab{
+    padding:12px 14px; font-family:var(--disp); font-size:14px; letter-spacing:.05em; text-transform:uppercase;
+    background:var(--bg); color:var(--fg); border:none; border-right:2px solid var(--fg); cursor:pointer; text-align:left;
+  }
+  .tab:last-child{border-right:none}
+  @media(max-width:760px){.tab{border-bottom:2px solid var(--fg)} .tab:nth-child(2n){border-right:none}}
+  .tab small{display:block; font-family:var(--mono); font-size:10px; letter-spacing:.06em; color:var(--g2); margin-top:2px}
+  .tab:hover{background:var(--g1)}
+  .tab.on{background:var(--fg); color:var(--bg)}
+  .tab.on small{color:var(--bg); opacity:.78}
+  .tab.on .num{color:var(--acc)}
 
-  /* Panel de controles */
+  /* Rejilla principal */
+  .grid{display:grid; grid-template-columns:320px 1fr; border-left:2px solid var(--fg); border-right:2px solid var(--fg); border-bottom:2px solid var(--fg)}
+  @media(max-width:920px){.grid{grid-template-columns:1fr}}
+
   aside.controls{border-right:2px solid var(--fg); background:var(--bg)}
-  @media(max-width:900px){aside.controls{border-right:none; border-bottom:2px solid var(--fg)}}
-  .sec-bar{background:var(--fg); color:var(--bg); padding:7px 12px; font-family:var(--disp); font-size:15px; letter-spacing:.05em; text-transform:uppercase; display:flex; justify-content:space-between; align-items:center}
-  .sec-bar .tag{font-family:var(--mono); font-size:10px; letter-spacing:.08em; opacity:.8}
+  @media(max-width:920px){aside.controls{border-right:none; border-bottom:2px solid var(--fg)}}
+  .sec-bar{background:var(--fg); color:var(--bg); padding:7px 12px; font-family:var(--disp); font-size:14.5px; letter-spacing:.05em; text-transform:uppercase; display:flex; justify-content:space-between; align-items:center; gap:8px}
+  .sec-bar .tag{font-family:var(--mono); font-size:10px; letter-spacing:.07em; opacity:.85}
   .pad{padding:16px}
-  .field{padding:12px 0; border-bottom:1px solid var(--g3)}
+  .field{padding:11px 0; border-bottom:1px solid var(--g3)}
   .field:first-child{padding-top:0}
   .field:last-child{border-bottom:none; padding-bottom:0}
-  label.lab{display:flex; justify-content:space-between; align-items:center; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--g2); margin-bottom:8px}
+  label.lab{display:flex; justify-content:space-between; align-items:center; font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--g2); margin-bottom:7px}
   label.lab span{color:var(--fg)}
 
-  select,input[type=text]{
-    width:100%; padding:9px 10px; font-family:var(--mono); font-size:12.5px; color:var(--fg);
-    background:var(--bg); border:2px solid var(--fg); outline:none; appearance:none;
+  select,input[type=text],input[type=number],input[type=password],textarea{
+    width:100%; padding:8px 10px; font-family:var(--mono); font-size:12.5px; color:var(--fg);
+    background:var(--bg); border:2px solid var(--fg); outline:none;
   }
-  select{background-image:linear-gradient(45deg,transparent 50%,var(--fg) 50%),linear-gradient(135deg,var(--fg) 50%,transparent 50%); background-position:calc(100% - 14px) 50%,calc(100% - 9px) 50%; background-size:5px 5px; background-repeat:no-repeat; padding-right:28px; cursor:pointer}
-  select:focus,input[type=text]:focus{border-color:var(--acc)}
-
-  .range-row{display:flex; align-items:center; gap:10px}
-  input[type=range]{flex:1; accent-color:var(--acc); cursor:pointer; height:6px}
-  .range-val{font-family:var(--disp); font-size:22px; min-width:54px; text-align:right; letter-spacing:-.02em}
+  select{cursor:pointer}
+  select:focus,input:focus,textarea:focus{border-color:var(--acc)}
+  input[type=range]{width:100%; accent-color:var(--acc); cursor:pointer}
 
   .chips{display:flex; flex-wrap:wrap; gap:0}
   .chip{
-    padding:5px 9px; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.04em;
+    padding:5px 8px; font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:.04em;
     border:1px solid var(--fg); margin:-1px 0 0 -1px; background:var(--bg); color:var(--fg);
     cursor:pointer; user-select:none;
   }
   .chip:hover{background:var(--g1)}
   .chip.on{background:var(--fg); color:var(--bg)}
 
-  .actions{display:grid; grid-template-columns:1fr auto; gap:8px; margin-top:4px}
   .btn{
-    padding:12px 14px; font-family:var(--disp); font-size:16px; letter-spacing:.06em; text-transform:uppercase;
-    background:var(--fg); color:var(--bg); border:2px solid var(--fg); cursor:pointer; text-align:left;
+    padding:11px 14px; font-family:var(--disp); font-size:15px; letter-spacing:.06em; text-transform:uppercase;
+    background:var(--fg); color:var(--bg); border:2px solid var(--fg); cursor:pointer;
   }
   .btn:hover{background:var(--acc); border-color:var(--acc); color:#000}
+  .btn:disabled{opacity:.45; cursor:default}
   .btn-ghost{
-    padding:12px 12px; font-family:var(--mono); font-size:11px; font-weight:700; text-transform:uppercase;
+    padding:9px 12px; font-family:var(--mono); font-size:11px; font-weight:700; text-transform:uppercase;
     background:var(--bg); color:var(--fg); border:2px solid var(--fg); cursor:pointer;
   }
   .btn-ghost:hover{background:var(--g1)}
-  .hint{font-size:11px; color:var(--g2); margin-top:10px}
+  .row-2{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+  @media(max-width:700px){.row-2{grid-template-columns:1fr}}
 
-  /* Columna de resultados */
   main.stage{min-width:0}
-  .q-head{padding:18px 20px; border-bottom:2px solid var(--fg); display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap}
-  .q-title{font-family:var(--disp); font-size:clamp(22px,3vw,30px); line-height:1.05; letter-spacing:-.01em; margin:0; text-transform:uppercase}
+  .pane{display:none}
+  .pane.on{display:block}
+  .block{padding:18px 20px; border-bottom:2px solid var(--fg)}
+  .block:last-child{border-bottom:none}
+  .block-head{display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:12px}
+  .block-title{font-family:var(--disp); font-size:15px; letter-spacing:.05em; text-transform:uppercase; margin:0}
+
+  .q-head{padding:16px 20px; border-bottom:2px solid var(--fg); display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap}
+  .q-title{font-family:var(--disp); font-size:clamp(20px,2.8vw,28px); line-height:1.06; margin:0; text-transform:uppercase}
   .q-sub{font-size:11px; color:var(--g2); text-transform:uppercase; letter-spacing:.06em; margin:6px 0 0}
-  .n-box{border:2px solid var(--fg); padding:6px 10px; font-size:11px; font-weight:700; text-transform:uppercase; white-space:nowrap}
+  .n-box{border:2px solid var(--fg); padding:5px 10px; font-size:10.5px; font-weight:700; text-transform:uppercase; white-space:nowrap}
   .n-box b{font-family:var(--disp); font-size:20px; margin-left:6px}
 
-  /* Franja KPI héroe */
   .kpi-strip{display:grid; grid-template-columns:repeat(4,1fr); border-bottom:2px solid var(--fg)}
   @media(max-width:700px){.kpi-strip{grid-template-columns:repeat(2,1fr)}}
-  .kpi{padding:14px 16px; border-right:2px solid var(--fg)}
+  .kpi{padding:13px 16px; border-right:2px solid var(--fg)}
   .kpi:last-child{border-right:none}
   @media(max-width:700px){.kpi{border-bottom:2px solid var(--fg)} .kpi:nth-child(2n){border-right:none}}
   .kpi.alert{background:var(--acc); color:#000}
-  .kpi.alert .kpi-lab, .kpi.alert .kpi-note{color:#000; opacity:.85}
+  .kpi.alert .kpi-lab,.kpi.alert .kpi-note{color:#000; opacity:.88}
   .kpi-lab{font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--g2)}
-  .kpi-num{font-family:var(--disp); font-size:clamp(30px,4vw,44px); line-height:1; letter-spacing:-.02em; margin:6px 0 4px}
+  .kpi-num{font-family:var(--disp); font-size:clamp(28px,3.8vw,42px); line-height:1; margin:5px 0 3px}
   .kpi-note{font-size:11px; color:var(--g2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
 
-  /* Bloques de visualización */
-  .block{padding:18px 20px; border-bottom:2px solid var(--fg)}
-  .block:last-child{border-bottom:none}
-  .block-head{display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:14px}
-  .block-title{font-family:var(--disp); font-size:15px; letter-spacing:.05em; text-transform:uppercase; margin:0}
-
-  /* Barras planas */
-  .bar-row{display:grid; grid-template-columns:165px 1fr 64px; align-items:center; gap:12px; margin:10px 0}
-  @media(max-width:560px){.bar-row{grid-template-columns:115px 1fr 54px}}
+  .bar-row{display:grid; grid-template-columns:165px 1fr 62px; align-items:center; gap:12px; margin:9px 0}
+  @media(max-width:560px){.bar-row{grid-template-columns:110px 1fr 52px}}
   .bar-row .name{font-size:12px; font-weight:700; display:flex; align-items:center; gap:8px}
   .sw{width:10px; height:10px; flex:none; border:1px solid var(--fg)}
   .track{height:18px; background:var(--g1); border:1px solid var(--fg); overflow:hidden}
-  .fill{height:100%; transition:width .25s linear}
-  .bar-row .val{font-family:var(--disp); font-size:18px; text-align:right; letter-spacing:-.01em}
+  .fill{height:100%}
+  .bar-row .val{font-family:var(--disp); font-size:18px; text-align:right}
 
-  /* Desglose apilado */
   .stack-row{display:grid; grid-template-columns:145px 1fr; align-items:center; gap:12px; margin:8px 0}
-  @media(max-width:560px){.stack-row{grid-template-columns:105px 1fr}}
   .stack-row .lv{font-size:11.5px; font-weight:700; text-transform:uppercase}
   .stack-row .lv small{color:var(--g2); font-weight:400}
   .stack{display:flex; height:22px; border:1px solid var(--fg); background:var(--g1); overflow:hidden}
@@ -130,15 +134,34 @@
   .legend{display:flex; flex-wrap:wrap; gap:14px; margin-top:12px; padding-top:10px; border-top:1px solid var(--g3)}
   .legend span{display:flex; align-items:center; gap:6px; font-size:11px; text-transform:uppercase; color:var(--g2)}
 
-  /* Lectura e insights */
-  .ins-head{font-family:var(--disp); font-size:19px; line-height:1.15; letter-spacing:.01em; margin:0 0 14px; text-transform:uppercase}
+  .ins-head{font-family:var(--disp); font-size:18px; line-height:1.15; margin:0 0 12px; text-transform:uppercase}
   .ins-list{margin:0; padding:0; list-style:none; border-top:2px solid var(--fg)}
-  .ins-list li{padding:10px 0 10px 14px; border-bottom:1px solid var(--g3); border-left:6px solid var(--fg); margin-top:6px; font-size:12.5px}
+  .ins-list li{padding:9px 0 9px 14px; border-bottom:1px solid var(--g3); border-left:6px solid var(--fg); margin-top:6px; font-size:12.5px}
+  .ins-list li.warn{border-left-color:var(--acc)}
   .reco{margin-top:14px; padding:12px 14px; border:2px solid var(--fg); border-left:8px solid var(--acc); background:var(--g1); font-size:12.5px}
   .reco b{text-transform:uppercase; letter-spacing:.05em}
 
+  /* Ofertas A/B */
+  .offer-box{border:2px solid var(--fg); padding:14px}
+  .offer-box h3{font-family:var(--disp); font-size:15px; letter-spacing:.05em; text-transform:uppercase; margin:0 0 12px; padding-bottom:6px; border-bottom:2px solid var(--fg)}
+  .chk-grid{display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-top:8px}
+  .chk{display:flex; align-items:center; gap:6px; font-size:11px; cursor:pointer; user-select:none}
+  .chk input{accent-color:var(--acc); margin:0}
+  table.ab-tbl{width:100%; border-collapse:collapse; font-size:12px; margin-top:8px}
+  table.ab-tbl th,table.ab-tbl td{border:1px solid var(--fg); padding:7px 9px; text-align:left}
+  table.ab-tbl th{background:var(--fg); color:var(--bg); font-size:11px; text-transform:uppercase; letter-spacing:.05em}
+  table.ab-tbl td.num{font-family:var(--disp); font-size:15px; text-align:right}
+  .pos-d{color:var(--fg); background:var(--g1); font-weight:700}
+  .win-d{background:var(--acc); color:#000; font-weight:700}
+
+  /* Respuestas LLM */
+  .resp{border:2px solid var(--fg); border-left-width:8px; padding:12px 14px; margin:10px 0}
+  .resp .q{margin:0 0 8px; font-size:13px}
+  .resp .meta{display:flex; flex-wrap:wrap; gap:5px}
+  .tag-attr{font-size:10px; text-transform:uppercase; color:var(--g2); border:1px solid var(--g3); padding:2px 6px}
+  .err{padding:14px; border:2px solid var(--acc); border-left:8px solid var(--acc); background:var(--g1); font-size:12px}
   .empty{padding:36px 20px; text-align:center; font-size:12px; color:var(--g2); text-transform:uppercase; letter-spacing:.06em}
-  footer.foot{border-top:8px solid var(--fg); padding-top:12px; margin-top:0; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:11px; color:var(--g2)}
+  footer.foot{border-top:8px solid var(--fg); padding-top:12px; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:11px; color:var(--g2)}
 </style>
 </head>
 <body>
@@ -147,152 +170,214 @@
     <div class="mast-top">
       <h1 class="brand">LA PUERTA<span>.</span></h1>
       <div class="mast-meta">
-        <b>MOTOR POR REGLAS · v1.5 · 27 VARIABLES</b>
-        SBS 2023 · APEIM 2025 · INEI ENAHO 2024–2025 · APESEG
+        <b>LABORATORIO SINTÉTICO · v1.6 · 27 VARIABLES</b>
+        26 PREGUNTAS · OFERTAS A/B · ESTRÉS DE MENSAJE · IA EN NAVEGADOR
       </div>
     </div>
     <p class="mast-sub">
-      <b>Instrumento de simulación poblacional (Perú).</b> Selecciona una pregunta, filtra un segmento y lee la distribución,
-      el desglose y la disposición a pagar sobre perfiles calibrados con datos nacionales.
+      <b>Instrumento poblacional para seguros en Perú</b> (SBS 2023, APEIM 2025, INEI ENAHO 2024–2025).
+      Usa el catálogo de 26 preguntas, compara dos ofertas A/B, estresa un guion real o entrevista perfiles con IA sin levantar servidor.
     </p>
   </header>
 
+  <nav class="tabs" id="tabBar">
+    <button class="tab on" data-tab="catalogo"><span class="num">01 ·</span> CATÁLOGO<small>26 preguntas · 6 temas</small></button>
+    <button class="tab" data-tab="ab"><span class="num">02 ·</span> OFERTAS A/B<small>Simulador sin API</small></button>
+    <button class="tab" data-tab="mensaje"><span class="num">03 ·</span> ESTRESAR MENSAJE<small>Barreras de copy</small></button>
+    <button class="tab" data-tab="ia"><span class="num">04 ·</span> PREGUNTA LIBRE (IA)<small>Cualquier tema · navegador</small></button>
+  </nav>
+
   <div class="grid">
+    <!-- Panel compartido de población y filtros -->
     <aside class="controls">
-      <div class="sec-bar">00 · PARÁMETROS <span class="tag">SIMULACIÓN</span></div>
+      <div class="sec-bar">POBLACIÓN BASE <span class="tag" id="popCount">N = 1000</span></div>
       <div class="pad">
         <div class="field">
-          <label class="lab" for="q">Pregunta</label>
-          <select id="q"></select>
-        </div>
-        <div class="field" id="brandField" style="display:none">
-          <label class="lab" for="brand">Marca / aseguradora</label>
-          <input type="text" id="brand" placeholder="Ej. RIMAC Seguros" value="RIMAC Seguros" />
-        </div>
-        <div class="field">
           <label class="lab">Muestra base <span id="nVal">1000</span></label>
-          <div class="range-row">
-            <input type="range" id="n" min="100" max="5000" step="100" value="1000" />
-          </div>
+          <input type="range" id="n" min="200" max="4000" step="200" value="1000" />
         </div>
         <div class="field">
           <label class="lab" for="seed">Semilla (reproducible)</label>
           <input type="text" id="seed" value="42" />
         </div>
+        <div class="field"><label class="lab">Filtro · NSE</label><div class="chips" id="f-nse"></div></div>
+        <div class="field"><label class="lab">Filtro · Generación</label><div class="chips" id="f-generacion"></div></div>
+        <div class="field"><label class="lab">Filtro · Región</label><div class="chips" id="f-region"></div></div>
+        <div class="field"><label class="lab">Filtro · Canal</label><div class="chips" id="f-canal_preferido"></div></div>
         <div class="field">
-          <label class="lab">Filtro · NSE</label>
-          <div class="chips" id="f-nse"></div>
-        </div>
-        <div class="field">
-          <label class="lab">Filtro · Generación</label>
-          <div class="chips" id="f-generacion"></div>
-        </div>
-        <div class="field">
-          <label class="lab">Filtro · Región</label>
-          <div class="chips" id="f-region"></div>
-        </div>
-        <div class="field">
-          <label class="lab">Filtro · Canal</label>
-          <div class="chips" id="f-canal"></div>
-        </div>
-        <div class="field">
-          <div class="actions">
-            <button class="btn" id="run">EJECUTAR ↗</button>
-            <button class="btn-ghost" id="reset" title="Quitar filtros">LIMPIAR</button>
-          </div>
-          <div class="hint">Sin filtros = población adulta nacional. Cambia la semilla para otra extracción.</div>
+          <button class="btn-ghost" id="resetFilters" style="width:100%">LIMPIAR FILTROS</button>
         </div>
       </div>
     </aside>
 
     <main class="stage">
-      <div class="sec-bar">01 · LECTURA DE POBLACIÓN <span class="tag" id="rMeta">SEMILLA 42</span></div>
-      <div class="q-head">
-        <div>
-          <p class="q-title" id="rTitle">—</p>
-          <p class="q-sub" id="rSub"></p>
-        </div>
-        <div class="n-box">MUESTRA ACTIVA <b id="rPill">0</b></div>
-      </div>
-
-      <div class="kpi-strip" id="kpiStrip"></div>
-
-      <div id="resultBody">
-        <div class="empty">Configura la consulta y pulsa EJECUTAR.</div>
-      </div>
-
-      <section id="insightCard" style="display:none">
-        <div class="sec-bar">03 · HALLAZGOS Y DECISIÓN <span class="tag">SÍNTESIS</span></div>
+      <!-- ==================== TAB 01: CATÁLOGO 26 PREGUNTAS ==================== -->
+      <section class="pane on" id="pane-catalogo">
+        <div class="sec-bar">01 · CATÁLOGO DECLARATIVO <span class="tag" id="catMeta">VARIABLE CALIBRADA</span></div>
         <div class="block">
-          <p class="ins-head" id="insHead"></p>
-          <ul class="ins-list" id="insList"></ul>
-          <div class="reco" id="insReco"></div>
+          <div class="field" style="padding-top:0">
+            <label class="lab">Tema</label>
+            <div class="chips" id="temaChips"></div>
+          </div>
+          <div class="row-2" style="margin-top:12px">
+            <div>
+              <label class="lab" for="qSel">Pregunta (<span id="qCount">26</span>)</label>
+              <select id="qSel"></select>
+            </div>
+            <div id="brandWrap" style="display:none">
+              <label class="lab" for="brandIn">Marca / aseguradora</label>
+              <input type="text" id="brandIn" value="RIMAC Seguros" />
+            </div>
+          </div>
         </div>
+        <div class="q-head">
+          <div>
+            <p class="q-title" id="catTitle">—</p>
+            <p class="q-sub" id="catSub"></p>
+          </div>
+          <div class="n-box">ACTIVA <b id="catN">0</b></div>
+        </div>
+        <div class="kpi-strip" id="catKpis"></div>
+        <div class="block" id="catDist"></div>
+        <div class="block">
+          <div class="block-head">
+            <p class="block-title">Desglose por segmento</p>
+            <div class="chips" id="catDimChips"></div>
+          </div>
+          <div id="catStack"></div>
+        </div>
+        <div class="block">
+          <p class="ins-head" id="catLens"></p>
+          <div class="reco" id="catReco"></div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 02: OFERTAS A/B ==================== -->
+      <section class="pane" id="pane-ab">
+        <div class="sec-bar">02 · COMPARADOR DE OFERTAS A vs B <span class="tag">MISMA POBLACIÓN · SIN API</span></div>
+        <div class="block">
+          <div class="row-2">
+            <div class="offer-box">
+              <h3>PROPUESTA A (BASE)</h3>
+              <div class="field"><label class="lab">Ramo</label>
+                <select id="a-ramo"><option value="salud">Salud</option><option value="vida">Vida</option><option value="auto_soat">Auto / SOAT</option><option value="hogar_nino">Hogar / El Niño</option><option value="microseguro">Microseguro</option></select>
+              </div>
+              <div class="row-2" style="margin-top:8px">
+                <div><label class="lab">Precio (S/ mes)</label><input type="number" id="a-precio" value="160" min="1" max="1000" /></div>
+                <div><label class="lab">Canal</label>
+                  <select id="a-canal"><option value="web_directa">Web directa</option><option value="whatsapp">WhatsApp</option><option value="app_yape">App / Yape</option><option value="banco">Banco</option><option value="corredor">Corredor</option></select>
+                </div>
+              </div>
+              <div class="chk-grid" id="a-pal">
+                <label class="chk"><input type="checkbox" value="teleconsulta_incluida"> Teleconsulta incluida</label>
+                <label class="chk"><input type="checkbox" value="pago_parametrico"> Pago automático</label>
+                <label class="chk"><input type="checkbox" value="prueba_siniestros"> Prueba de pagos</label>
+                <label class="chk"><input type="checkbox" value="sin_letra_chica"> Sin letra chica</label>
+                <label class="chk"><input type="checkbox" value="debito_flexible"> Cobro flexible</label>
+                <label class="chk"><input type="checkbox" value="humano_disponible"> Humano disponible</label>
+              </div>
+            </div>
+            <div class="offer-box">
+              <h3>PROPUESTA B (RETADORA)</h3>
+              <div class="field"><label class="lab">Ramo</label>
+                <select id="b-ramo"><option value="microseguro">Microseguro</option><option value="salud">Salud</option><option value="vida">Vida</option><option value="auto_soat">Auto / SOAT</option><option value="hogar_nino">Hogar / El Niño</option></select>
+              </div>
+              <div class="row-2" style="margin-top:8px">
+                <div><label class="lab">Precio (S/ mes)</label><input type="number" id="b-precio" value="15" min="1" max="1000" /></div>
+                <div><label class="lab">Canal</label>
+                  <select id="b-canal"><option value="app_yape">App / Yape</option><option value="whatsapp">WhatsApp</option><option value="web_directa">Web directa</option><option value="banco">Banco</option><option value="corredor">Corredor</option></select>
+                </div>
+              </div>
+              <div class="chk-grid" id="b-pal">
+                <label class="chk"><input type="checkbox" value="teleconsulta_incluida" checked> Teleconsulta incluida</label>
+                <label class="chk"><input type="checkbox" value="pago_parametrico"> Pago automático</label>
+                <label class="chk"><input type="checkbox" value="prueba_siniestros" checked> Prueba de pagos</label>
+                <label class="chk"><input type="checkbox" value="sin_letra_chica" checked> Sin letra chica</label>
+                <label class="chk"><input type="checkbox" value="debito_flexible"> Cobro flexible</label>
+                <label class="chk"><input type="checkbox" value="humano_disponible" checked> Humano disponible</label>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:14px"><button class="btn" id="runAB">COMPARAR A vs B ↗</button></div>
+        </div>
+        <div class="kpi-strip" id="abKpis"></div>
+        <div class="block" id="abTable"></div>
+      </section>
+
+      <!-- ==================== TAB 03: ESTRESAR MENSAJE ==================== -->
+      <section class="pane" id="pane-mensaje">
+        <div class="sec-bar">03 · ESTRESAR MENSAJE O GUION <span class="tag">DIAGNÓSTICO CONDUCTUAL</span></div>
+        <div class="block">
+          <label class="lab" for="msgIn">Pega un copy de WhatsApp, flyer, guion de asesor o pantalla de oferta</label>
+          <textarea id="msgIn" rows="4">Hola, aprovecha solo hoy nuestro seguro de salud 100% digital con coaseguro del 20% y deducible de S/ 50. Contrata sin hablar con nadie.</textarea>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:12px">
+            <button class="btn" id="runMsg">ANALIZAR BARRERAS ↗</button>
+            <button class="btn-ghost" id="sendMsgToIA">OBTENER OBJECIONES EN PRIMERA PERSONA (IA) →</button>
+          </div>
+        </div>
+        <div class="kpi-strip" id="msgKpis"></div>
+        <div class="block" id="msgDist"></div>
+        <div class="block" id="msgDiag"></div>
+      </section>
+
+      <!-- ==================== TAB 04: PREGUNTA LIBRE (IA EN NAVEGADOR) ==================== -->
+      <section class="pane" id="pane-ia">
+        <div class="sec-bar">04 · PREGUNTA LIBRE CON IA <span class="tag" id="iaStatus">SIN SERVIDOR · PARALELO</span></div>
+        <div class="block">
+          <div class="row-2">
+            <div>
+              <label class="lab" for="iaKey">Clave API local (Claude sk-ant-… o Gemini AIza…)</label>
+              <input type="password" id="iaKey" placeholder="Se guarda solo en tu navegador (localStorage)" />
+            </div>
+            <div>
+              <label class="lab">Perfiles a entrevistar en paralelo <span id="iaNVal">8</span></label>
+              <input type="range" id="iaN" min="3" max="12" step="1" value="8" />
+            </div>
+          </div>
+          <div style="margin-top:12px">
+            <label class="lab" for="iaQ">Cualquier pregunta abierta (seguros, salud, finanzas, hábitos, nuevos productos…)</label>
+            <textarea id="iaQ" rows="3" placeholder="Ej. ¿Qué tendría que pasar para que contrates un seguro desde Yape? ¿Por qué pospones ir al médico cuando te sientes mal?"></textarea>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:12px">
+            <button class="btn" id="runIA">ENTREVISTAR EN PARALELO ↗</button>
+            <button class="btn-ghost" id="clearKey">BORRAR CLAVE</button>
+          </div>
+          <p class="q-sub" style="margin-top:10px">Cada persona responde en una llamada independiente con sus 27 atributos y ancla situacional (sin contaminar a las demás) y con orden aleatorio de etiquetas (F-560).</p>
+        </div>
+        <div id="iaOut"><div class="empty">Ingresa tu clave API arriba (o abre vía Flask) y lanza cualquier pregunta abierta.</div></div>
       </section>
     </main>
   </div>
 
   <footer class="foot">
-    <span>LÍMITE DEL INSTRUMENTO: datos sintéticos, no personas reales. Sirven para explorar hipótesis y diseñar mensajes; no sustituyen encuestas ni prueban causalidad.</span>
-    <span>LAPUERTA v1.4 · STDLIB / VANILLA JS</span>
+    <span>LÍMITE DEL INSTRUMENTO: datos sintéticos, no personas reales. Sirven para ordenar hipótesis, comparar diseños y detectar barreras; no sustituyen campo real.</span>
+    <span>LAPUERTA v1.6 · CATÁLOGO JSON + OFERTAS A/B + MENSAJES + IA</span>
   </footer>
 </div>
 
+<script src="catalog.js"></script>
 <script src="engine.js"></script>
 <script>
 (function(){
   var E = window.SynthEngine;
-  var $ = function(s){return document.querySelector(s);};
-  var filters = {nse:[], generacion:[], region:[], canal:[]};
-  var breakdownDim = "nse";
+  var CAT = window.__LAPUERTA_CATALOG__ || {temas:[], preguntas:[]};
+  var $ = function(s){ return document.querySelector(s); };
+  var $$ = function(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); };
 
-  function inkFor(bg){
-    return (bg === "#ff3b00" || bg === "#b8b8b8" || bg === "#8c8c8c") ? "#000000" : "#ffffff";
-  }
+  var filters = {nse:[], generacion:[], region:[], canal_preferido:[]};
+  var activeTema = "todos";
+  var catDim = "nse";
 
-  var qSel = $("#q");
-  Object.keys(E.QUESTIONS).forEach(function(id){
-    var o=document.createElement("option");
-    o.value=id;
-    o.textContent=E.QUESTIONS[id].label.replace("{brand}","una marca");
-    qSel.appendChild(o);
-  });
-  function syncBrand(){ $("#brandField").style.display = E.QUESTIONS[qSel.value].needsBrand ? "block":"none"; }
-  qSel.addEventListener("change", function(){ syncBrand(); render(); });
-  syncBrand();
+  function esc(s){ return String(s||"").replace(/[&<>]/g, function(m){ return {"&":"&amp;","<":"&lt;",">":"&gt;"}[m]; }); }
+  function inkFor(bg){ return (bg === "#ff3b00" || bg === "#bcbcbc" || bg === "#7a7a7a") ? "#000000" : "#ffffff"; }
 
-  $("#n").addEventListener("input", function(){ $("#nVal").textContent=this.value; });
-  $("#n").addEventListener("change", render);
-  $("#seed").addEventListener("change", render);
-  $("#brand").addEventListener("change", render);
-
-  function buildChips(dim){
-    var box=$("#f-"+dim);
-    E.DIM[dim].forEach(function(lv){
-      var c=document.createElement("div"); c.className="chip"; c.textContent=lv;
-      c.addEventListener("click", function(){
-        c.classList.toggle("on");
-        var i=filters[dim].indexOf(lv);
-        if(i>=0) filters[dim].splice(i,1); else filters[dim].push(lv);
-        render();
-      });
-      box.appendChild(c);
-    });
-  }
-  ["nse","generacion","region","canal"].forEach(buildChips);
-
-  $("#reset").addEventListener("click", function(){
-    filters = {nse:[], generacion:[], region:[], canal:[]};
-    Array.prototype.forEach.call(document.querySelectorAll("aside .chip.on"), function(c){ c.classList.remove("on"); });
-    render();
-  });
-
-  function activeFiltersDesc(){
-    var parts=[];
-    ["nse","generacion","region","canal"].forEach(function(d){
-      if(filters[d].length) parts.push(d.toUpperCase()+": "+filters[d].join("/"));
-    });
-    return parts.join(" · ");
+  function getPop(){
+    var n = parseInt($("#n").value, 10) || 1000;
+    var seed = parseInt($("#seed").value, 10) || 42;
+    var all = E.generate(n, seed);
+    var users = E.applyFilters(all, filters);
+    $("#popCount").textContent = "N = " + users.length + " / " + n;
+    return {all: all, users: users, n: n, seed: seed};
   }
 
   function barChart(items){
@@ -300,7 +385,7 @@
     return items.map(function(i){
       var w = Math.max(1, (i.pct/max)*100);
       return '<div class="bar-row">'
-        + '<div class="name"><span class="sw" style="background:'+i.color+'"></span>'+i.label+'</div>'
+        + '<div class="name"><span class="sw" style="background:'+i.color+'"></span>'+esc(i.label)+'</div>'
         + '<div class="track"><div class="fill" style="width:'+w+'%;background:'+i.color+'"></div></div>'
         + '<div class="val">'+i.pct+'%</div></div>';
     }).join("");
@@ -310,79 +395,322 @@
     var html = rows.map(function(r){
       var segs = cats.map(function(c){
         var cell = r.cats.filter(function(x){return x.key===c.key;})[0];
-        var p = cell?cell.pct:0;
+        var p = cell ? cell.pct : 0;
+        var col = c.color || E.TONE[c.tone] || "#111111";
         if(p<=0) return "";
-        return '<div class="seg" style="width:'+p+'%;background:'+c.color+';color:'+inkFor(c.color)+'" title="'+c.label+': '+p+'%">'
-          + (p>=11? Math.round(p)+'%':'') + '</div>';
+        return '<div class="seg" style="width:'+p+'%;background:'+col+';color:'+inkFor(col)+'" title="'+esc(c.label)+': '+p+'%">'
+          + (p>=11 ? Math.round(p)+'%' : '') + '</div>';
       }).join("");
-      return '<div class="stack-row"><div class="lv">'+r.level+' <small>('+r.n+')</small></div>'
+      return '<div class="stack-row"><div class="lv">'+esc(r.level)+' <small>('+r.n+')</small></div>'
         + '<div class="stack">'+segs+'</div></div>';
     }).join("");
     var legend = '<div class="legend">'+cats.map(function(c){
-      return '<span><span class="sw" style="background:'+c.color+'"></span>'+c.label+'</span>';
+      var col = c.color || E.TONE[c.tone] || "#111111";
+      return '<span><span class="sw" style="background:'+col+'"></span>'+esc(c.label)+'</span>';
     }).join("")+'</div>';
-    return html+legend;
+    return html + legend;
   }
 
-  function dimSelector(){
-    var dims=[["nse","NSE"],["generacion","Generación"],["region","Región"],["canal","Canal"]];
-    return '<div class="chips">'+dims.map(function(d){
-      return '<div class="chip '+(d[0]===breakdownDim?"on":"")+'" data-dim="'+d[0]+'">'+d[1]+'</div>';
-    }).join("")+'</div>';
-  }
-
-  function render(){
-    var qid=qSel.value, q=E.QUESTIONS[qid];
-    var brand = q.needsBrand ? ($("#brand").value||"la marca") : null;
-    var n=parseInt($("#n").value,10), seed=parseInt($("#seed").value,10)||0;
-    var all=E.generate(n, seed);
-    var users=E.applyFilters(all, filters);
-
-    var label=q.label.replace("{brand}", brand||"");
-    $("#rTitle").textContent=label;
-    var fd=activeFiltersDesc();
-    $("#rSub").textContent = (fd? fd+" · ":"POBLACIÓN NACIONAL · ") + users.length+" DE "+n+" PERFILES";
-    $("#rPill").textContent = users.length;
-    var origLabel = q.origen === "variable_calibrada" ? "VARIABLE CALIBRADA" : "REGLA HEURÍSTICA (EXPLORATORIA)";
-    $("#rMeta").textContent = origLabel + " · SEMILLA " + seed;
-
-    if(!users.length){
-      $("#kpiStrip").innerHTML = "";
-      $("#resultBody").innerHTML='<div class="empty">0 usuarios cumplen esos filtros. Amplía la muestra o limpia segmentos.</div>';
-      $("#insightCard").style.display="none";
-      return;
-    }
-
-    var dist=E.tally(users,q,brand);
-    var bd=E.breakdown(users,q,breakdownDim,brand);
-    var ins=E.insights(users,q,brand,fd);
-    var avgWtp = Math.round((users.reduce(function(s,u){return s+u.wtp;},0)/users.length)*100)/100;
-    var avgAge = Math.round(users.reduce(function(s,u){return s+u.edad;},0)/users.length);
-    var domIsAlert = ins.dominant.color === "#ff3b00";
-
-    $("#kpiStrip").innerHTML =
-      '<div class="kpi '+(domIsAlert?'alert':'')+'"><div class="kpi-lab">POSTURA DOMINANTE</div><div class="kpi-num">'+ins.dominant.pct+'%</div><div class="kpi-note">'+ins.dominant.label+'</div></div>'
-      + '<div class="kpi"><div class="kpi-lab">FAVORABLE</div><div class="kpi-num">'+ins.favPct+'%</div><div class="kpi-note">'+q.cats.filter(function(c){return c.key===q.favorable;})[0].label+'</div></div>'
-      + '<div class="kpi"><div class="kpi-lab">WTP PROMEDIO</div><div class="kpi-num">'+avgWtp+'×</div><div class="kpi-note">1.0× = precio justo</div></div>'
-      + '<div class="kpi"><div class="kpi-lab">EDAD MEDIA</div><div class="kpi-num">'+avgAge+'</div><div class="kpi-note">años en la muestra</div></div>';
-
-    var html = '<div class="block"><div class="block-head"><p class="block-title">Distribución global</p></div>'+barChart(dist)+'</div>'
-      + '<div class="sec-bar">02 · DESGLOSE POR SEGMENTO <span class="tag">'+breakdownDim.toUpperCase()+'</span></div>'
-      + '<div class="block"><div class="block-head"><p class="block-title">Cruce por dimensión</p>'+dimSelector()+'</div>'+stacked(bd,q.cats)+'</div>';
-    $("#resultBody").innerHTML=html;
-
-    Array.prototype.forEach.call(document.querySelectorAll("[data-dim]"), function(el){
-      el.addEventListener("click", function(){ breakdownDim=el.getAttribute("data-dim"); render(); });
+  // ---- Tabs ----
+  $$("#tabBar .tab").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      $$("#tabBar .tab").forEach(function(b){ b.classList.remove("on"); });
+      $$(".pane").forEach(function(p){ p.classList.remove("on"); });
+      btn.classList.add("on");
+      $("#pane-" + btn.getAttribute("data-tab")).classList.add("on");
+      refreshActive();
     });
+  });
 
-    $("#insHead").textContent=ins.headline;
-    $("#insList").innerHTML=ins.bullets.map(function(b){return "<li>"+b+"</li>";}).join("");
-    $("#insReco").innerHTML="<b>Acción sugerida:</b> "+ins.recommendation;
-    $("#insightCard").style.display="block";
+  function refreshActive(){
+    var on = $("#tabBar .tab.on").getAttribute("data-tab");
+    if(on === "catalogo") renderCatalogo();
+    else if(on === "ab") renderAB();
+    else if(on === "mensaje") renderMensaje();
+    else getPop();
   }
 
-  $("#run").addEventListener("click", render);
-  render();
+  // ---- Filtros globales ----
+  Object.keys(filters).forEach(function(dim){
+    var box = $("#f-" + dim);
+    E.DIM[dim].forEach(function(lv){
+      var c = document.createElement("div"); c.className = "chip"; c.textContent = E.lbl(lv);
+      c.addEventListener("click", function(){
+        c.classList.toggle("on");
+        var i = filters[dim].indexOf(lv);
+        if(i>=0) filters[dim].splice(i,1); else filters[dim].push(lv);
+        refreshActive();
+      });
+      box.appendChild(c);
+    });
+  });
+  $("#n").addEventListener("input", function(){ $("#nVal").textContent = this.value; });
+  $("#n").addEventListener("change", refreshActive);
+  $("#seed").addEventListener("change", refreshActive);
+  $("#resetFilters").addEventListener("click", function(){
+    filters = {nse:[], generacion:[], region:[], canal_preferido:[]};
+    $$("aside .chip.on").forEach(function(c){ c.classList.remove("on"); });
+    refreshActive();
+  });
+
+  // ==================== 01. CATÁLOGO ====================
+  function buildTemaChips(){
+    var box = $("#temaChips");
+    var all = [{id:"todos", label:"Todos ("+CAT.preguntas.length+")"}].concat(CAT.temas);
+    box.innerHTML = "";
+    all.forEach(function(t){
+      var c = document.createElement("div");
+      c.className = "chip" + (t.id === activeTema ? " on" : "");
+      c.textContent = t.label;
+      c.addEventListener("click", function(){ activeTema = t.id; buildTemaChips(); populateQuestions(); renderCatalogo(); });
+      box.appendChild(c);
+    });
+  }
+  function populateQuestions(){
+    var sel = $("#qSel"), prev = sel.value;
+    var list = CAT.preguntas.filter(function(q){ return activeTema === "todos" || q.tema === activeTema; });
+    $("#qCount").textContent = list.length;
+    sel.innerHTML = "";
+    list.forEach(function(q){
+      var o = document.createElement("option");
+      o.value = q.id;
+      o.textContent = "[" + (q.origen === "variable_calibrada" ? "CAL" : "HEU") + "] " + q.label.replace("{brand}", "una marca");
+      sel.appendChild(o);
+    });
+    if(list.some(function(q){return q.id===prev;})) sel.value = prev;
+  }
+  function buildCatDimChips(){
+    var box = $("#catDimChips");
+    var dims = [["nse","NSE"],["generacion","Generación"],["region","Región"],["canal_preferido","Canal"]];
+    box.innerHTML = "";
+    dims.forEach(function(d){
+      var c = document.createElement("div");
+      c.className = "chip" + (d[0]===catDim ? " on" : "");
+      c.textContent = d[1];
+      c.addEventListener("click", function(){ catDim = d[0]; buildCatDimChips(); renderCatalogo(); });
+      box.appendChild(c);
+    });
+  }
+  $("#qSel").addEventListener("change", renderCatalogo);
+  $("#brandIn").addEventListener("change", renderCatalogo);
+
+  function renderCatalogo(){
+    var pop = getPop();
+    var q = CAT.preguntas.filter(function(x){ return x.id === $("#qSel").value; })[0];
+    if(!q) return;
+    $("#brandWrap").style.display = q.needs_brand ? "block" : "none";
+    var brand = $("#brandIn").value || "la marca";
+    $("#catTitle").textContent = q.label.replace("{brand}", brand);
+    $("#catMeta").textContent = (q.origen === "variable_calibrada" ? "VARIABLE CALIBRADA" : "REGLA HEURÍSTICA") + " · SEMILLA " + pop.seed;
+    $("#catN").textContent = pop.users.length;
+    $("#catSub").textContent = "TEMA: " + q.tema.toUpperCase() + " · " + pop.users.length + " DE " + pop.n + " PERFILES";
+    if(!pop.users.length){
+      $("#catKpis").innerHTML = ""; $("#catDist").innerHTML = '<div class="empty">0 perfiles con estos filtros.</div>';
+      $("#catStack").innerHTML = ""; return;
+    }
+    var ans = E.evalQuestion(pop.users, q, pop.seed);
+    var dist = E.tallyAnswers(ans, q.cats);
+    var sorted = dist.slice().sort(function(a,b){return b.value-a.value;});
+    var dom = sorted[0];
+    var favObj = dist.filter(function(x){return x.key===q.favorable;})[0] || dom;
+    var avgWtp = Math.round((pop.users.reduce(function(s,u){return s+u.wtp_ratio;},0)/pop.users.length)*100)/100;
+    var depPct = Math.round(1000*pop.users.filter(function(u){return u.composicion_hogar!=="solo"&&u.composicion_hogar!=="pareja_sin_hijos";}).length/pop.users.length)/10;
+
+    $("#catKpis").innerHTML =
+      '<div class="kpi '+(dom.color==="#ff3b00"?"alert":"")+'"><div class="kpi-lab">DOMINANTE</div><div class="kpi-num">'+dom.pct+'%</div><div class="kpi-note">'+esc(dom.label)+'</div></div>'
+      + '<div class="kpi"><div class="kpi-lab">FAVORABLE</div><div class="kpi-num">'+favObj.pct+'%</div><div class="kpi-note">'+esc(favObj.label)+'</div></div>'
+      + '<div class="kpi"><div class="kpi-lab">WTP MEDIA</div><div class="kpi-num">'+avgWtp+'×</div><div class="kpi-note">1.0× = precio justo</div></div>'
+      + '<div class="kpi"><div class="kpi-lab">CON DEPENDIENTES</div><div class="kpi-num">'+depPct+'%</div><div class="kpi-note">hijos / adulto mayor</div></div>';
+
+    $("#catDist").innerHTML = '<p class="block-title" style="margin-bottom:10px">Distribución global</p>' + barChart(dist);
+    $("#catStack").innerHTML = stacked(E.breakdownAnswers(pop.users, ans, catDim, q.cats), q.cats);
+    $("#catLens").textContent = q.lens;
+    $("#catReco").innerHTML = "<b>Acción sugerida:</b> " + esc(q.reco);
+  }
+
+  // ==================== 02. OFERTAS A/B ====================
+  function readOffer(prefix){
+    var pal = {};
+    $$("#"+prefix+"-pal input:checked").forEach(function(ch){ pal[ch.value] = true; });
+    return { ramo: $("#"+prefix+"-ramo").value, precio: $("#"+prefix+"-precio").value, canal: $("#"+prefix+"-canal").value, palancas: pal };
+  }
+  function renderAB(){
+    var pop = getPop();
+    if(!pop.users.length){ $("#abKpis").innerHTML=""; $("#abTable").innerHTML='<div class="empty">0 perfiles con estos filtros.</div>'; return; }
+    var resA = E.simulateOffer(pop.users, readOffer("a"), pop.seed);
+    var resB = E.simulateOffer(pop.users, readOffer("b"), pop.seed + 1);
+    var delta = Math.round((resB.acceptPct - resA.acceptPct)*10)/10;
+    var winner = delta > 0.5 ? "GANA B (+"+delta+" pp)" : (delta < -0.5 ? "GANA A ("+delta+" pp)" : "EMPATE TÉCNICO");
+
+    $("#abKpis").innerHTML =
+      '<div class="kpi"><div class="kpi-lab">PROPUESTA A (SÍ)</div><div class="kpi-num">'+resA.acceptPct+'%</div><div class="kpi-note">Condic: '+resA.condPct+'% · No: '+resA.noPct+'%</div></div>'
+      + '<div class="kpi"><div class="kpi-lab">PROPUESTA B (SÍ)</div><div class="kpi-num">'+resB.acceptPct+'%</div><div class="kpi-note">Condic: '+resB.condPct+'% · No: '+resB.noPct+'%</div></div>'
+      + '<div class="kpi '+(Math.abs(delta)>=3?"alert":"")+'"><div class="kpi-lab">DIFERENCIA (B − A)</div><div class="kpi-num">'+(delta>=0?"+":"")+delta+'</div><div class="kpi-note">puntos porcentuales</div></div>'
+      + '<div class="kpi"><div class="kpi-lab">VEREDICTO EXPLORATORIO</div><div class="kpi-num" style="font-size:22px;margin-top:12px">'+winner+'</div><div class="kpi-note">sobre '+pop.users.length+' perfiles</div></div>';
+
+    var rows = resA.byNse.map(function(ra, idx){
+      var rb = resB.byNse[idx] || {cats:[{pct:0}]};
+      var pA = ra.cats[0].pct, pB = rb.cats[0].pct, d = Math.round((pB-pA)*10)/10;
+      return '<tr><td><b>NSE '+esc(ra.level)+'</b> (n='+ra.n+')</td><td class="num">'+pA+'%</td><td class="num">'+pB+'%</td><td class="num '+(d>=5?'win-d':(d>0?'pos-d':''))+'">'+(d>=0?'+':'')+d+' pp</td></tr>';
+    }).join("");
+    $("#abTable").innerHTML = '<p class="block-title">Desglose A vs B por NSE (% que contrataría)</p>'
+      + '<table class="ab-tbl"><thead><tr><th>Segmento</th><th>Propuesta A</th><th>Propuesta B</th><th>Delta (B−A)</th></tr></thead><tbody>'+rows+'</tbody></table>'
+      + '<div class="reco"><b>Lectura metodológica:</b> usa este comparador para ordenar qué palancas mueven más cada segmento; valida las magnitudes con una prueba real antes de fijar precios.</div>';
+  }
+  $("#runAB").addEventListener("click", renderAB);
+
+  // ==================== 03. ESTRESAR MENSAJE ====================
+  function renderMensaje(){
+    var pop = getPop(), txt = $("#msgIn").value.trim();
+    if(!pop.users.length || !txt){ $("#msgKpis").innerHTML=""; $("#msgDist").innerHTML='<div class="empty">Escribe un mensaje y verifica los filtros.</div>'; $("#msgDiag").innerHTML=""; return; }
+    var res = E.stressTestMessage(pop.users, txt, pop.seed);
+    $("#msgKpis").innerHTML =
+      '<div class="kpi"><div class="kpi-lab">AVANZA / RESPONDE</div><div class="kpi-num">'+res.dist[0].pct+'%</div><div class="kpi-note">reacción favorable</div></div>'
+      + '<div class="kpi"><div class="kpi-lab">DUDA / PIDE ACLARAR</div><div class="kpi-num">'+res.dist[1].pct+'%</div><div class="kpi-note">fricción recuperable</div></div>'
+      + '<div class="kpi '+(res.dist[2].pct>=45?"alert":"")+'"><div class="kpi-lab">IGNORA / RECHAZA</div><div class="kpi-num">'+res.dist[2].pct+'%</div><div class="kpi-note">barrera activa</div></div>'
+      + '<div class="kpi"><div class="kpi-lab">ALERTAS DE COPY</div><div class="kpi-num">'+res.barriers.length+'</div><div class="kpi-note">fricciones detectadas</div></div>';
+
+    $("#msgDist").innerHTML = '<p class="block-title" style="margin-bottom:10px">Reacción estimada al mensaje</p>'
+      + barChart(res.dist) + '<p class="block-title" style="margin:18px 0 8px">Por nivel socioeconómico</p>'
+      + stacked(res.byNse, E.MSG_CATS);
+
+    var bHtml = res.barriers.length
+      ? '<ul class="ins-list">' + res.barriers.map(function(b){return '<li class="warn">'+esc(b)+'</li>';}).join("") + '</ul>'
+      : '<p class="q-sub">No se detectaron barreras léxicas mayores.</p>';
+    var sHtml = res.suggestions.length
+      ? '<div class="reco"><b>Ajustes recomendados:</b> ' + res.suggestions.map(esc).join(" · ") + '</div>' : '';
+    $("#msgDiag").innerHTML = '<p class="block-title" style="margin-bottom:10px">Barreras detectadas en el texto</p>' + bHtml + sHtml;
+  }
+  $("#runMsg").addEventListener("click", renderMensaje);
+  $("#sendMsgToIA").addEventListener("click", function(){
+    var txt = $("#msgIn").value.trim();
+    $("#iaQ").value = 'Lee este mensaje real y dime en primera persona qué te frena, qué no entiendes o si responderías: "' + txt + '"';
+    $$("#tabBar .tab[data-tab=ia]")[0].click();
+  });
+
+  // ==================== 04. PREGUNTA LIBRE (IA EN NAVEGADOR) ====================
+  var KEY_STORE = "lapuerta_browser_api_key";
+  try { $("#iaKey").value = localStorage.getItem(KEY_STORE) || ""; } catch(e){}
+  $("#iaKey").addEventListener("change", function(){ try { localStorage.setItem(KEY_STORE, this.value.trim()); } catch(e){} });
+  $("#clearKey").addEventListener("click", function(){ $("#iaKey").value=""; try { localStorage.removeItem(KEY_STORE); } catch(e){} });
+  $("#iaN").addEventListener("input", function(){ $("#iaNVal").textContent = this.value; });
+
+  async function callLLM(apiKey, systemPrompt, userPrompt){
+    if(apiKey.indexOf("sk-ant-") === 0){
+      var r = await fetch("https://api.anthropic.com/v1/messages", {
+        method: "POST",
+        headers: {
+          "content-type": "application/json",
+          "x-api-key": apiKey,
+          "anthropic-version": "2023-06-01",
+          "anthropic-dangerous-direct-browser-access": "true"
+        },
+        body: JSON.stringify({
+          model: "claude-sonnet-4-5", max_tokens: 450,
+          system: systemPrompt, messages: [{role:"user", content: userPrompt}]
+        })
+      });
+      var d = await r.json();
+      if(!r.ok) throw new Error((d.error && d.error.message) || ("HTTP "+r.status));
+      return (d.content && d.content[0] && d.content[0].text) || "";
+    }
+    if(apiKey.indexOf("AIza") === 0){
+      var r2 = await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key="+encodeURIComponent(apiKey), {
+        method: "POST", headers: {"content-type": "application/json"},
+        body: JSON.stringify({
+          systemInstruction: {parts:[{text: systemPrompt}]},
+          contents: [{role:"user", parts:[{text: userPrompt}]}],
+          generationConfig: {responseMimeType: "application/json"}
+        })
+      });
+      var d2 = await r2.json();
+      if(!r2.ok) throw new Error((d2.error && d2.error.message) || ("HTTP "+r2.status));
+      return (d2.candidates && d2.candidates[0] && d2.candidates[0].content.parts[0].text) || "";
+    }
+    throw new Error("Clave no reconocida. Usa una clave de Claude (sk-ant-...) o Gemini (AIza...).");
+  }
+
+  function parseJsonLoose(s){
+    var m = s.match(/\{[\s\S]*\}/);
+    return JSON.parse(m ? m[0] : s);
+  }
+
+  $("#runIA").addEventListener("click", async function(){
+    var q = $("#iaQ").value.trim(), apiKey = $("#iaKey").value.trim();
+    if(!q){ $("#iaQ").focus(); return; }
+    var pop = getPop(), k = Math.min(parseInt($("#iaN").value, 10) || 8, pop.users.length);
+    if(!k){ $("#iaOut").innerHTML = '<div class="empty">0 perfiles con estos filtros.</div>'; return; }
+    var sample = pop.users.slice(0, k);
+    var btn = $("#runIA"); btn.disabled = true; btn.textContent = "ENTREVISTANDO EN PARALELO…";
+    $("#iaStatus").textContent = "CORRIENDO " + k + " LLAMADAS";
+    $("#iaOut").innerHTML = '<div class="empty">Entrevistando a '+k+' personas en llamadas independientes…</div>';
+
+    try {
+      var responses;
+      if(!apiKey){
+        // Intentar respaldo Flask local (/api/ask) si está corriendo
+        var loc = await fetch("/api/ask", {
+          method:"POST", headers:{"content-type":"application/json"},
+          body: JSON.stringify({question:q, n:k, seed:pop.seed, filters:filters})
+        });
+        var ld = await loc.json();
+        if(!loc.ok || ld.error) throw new Error(ld.error || "Ingresa una clave API (Claude sk-ant-… o Gemini AIza…) para entrevistar directo desde el navegador.");
+        responses = ld.result.responses;
+        renderIAResults(responses, ld.users, ld.result.insights);
+        return;
+      }
+      var sys = "Eres un simulador de entrevistas individuales en Perú (lapuerta v1.6). Responde EN PRIMERA PERSONA, en español peruano natural, sin adular, reflejando fricciones reales. Devuelve SOLO JSON estricto: {\"sentiment\":\"favorable|neutral|desfavorable\",\"quote\":\"1 a 3 oraciones\"}.";
+      responses = await Promise.all(sample.map(async function(u, idx){
+        var ord = ["favorable","neutral","desfavorable"];
+        if(idx % 3 === 1) ord = ["neutral","desfavorable","favorable"];
+        if(idx % 3 === 2) ord = ["desfavorable","favorable","neutral"];
+        var up = "PREGUNTA: " + q + "\nCONTEXTO: " + E.buildSituationalAnchor(u)
+          + "\nATRIBUTOS: " + JSON.stringify(u)
+          + "\nOpciones de sentiment (orden aleatorio): " + ord.join(", ") + ".";
+        var raw = await callLLM(apiKey, sys, up);
+        var j = parseJsonLoose(raw);
+        return {id: u.id, sentiment: j.sentiment || "neutral", quote: j.quote || raw};
+      }));
+      var synSys = "Sintetiza entrevistas independientes en Perú. Devuelve SOLO JSON: {\"headline\":\"1 frase\",\"findings\":[\"3 a 4 hallazgos reportando tendencia Y dispersión/contradicciones\"],\"recommendation\":\"1 acción concreta\"}.";
+      var synRaw = await callLLM(apiKey, synSys, "PREGUNTA: "+q+"\nRESPUESTAS:\n"+JSON.stringify(responses));
+      var ins = parseJsonLoose(synRaw);
+      renderIAResults(responses, sample, ins);
+    } catch(err){
+      $("#iaStatus").textContent = "ERROR";
+      $("#iaOut").innerHTML = '<div class="block"><div class="err">'+esc(err.message || String(err))+'</div></div>';
+    } finally {
+      btn.disabled = false; btn.textContent = "ENTREVISTAR EN PARALELO ↗";
+    }
+  });
+
+  function renderIAResults(responses, users, ins){
+    $("#iaStatus").textContent = "LISTO · " + responses.length + " ENTREVISTAS";
+    var byId = {}; users.forEach(function(u){ byId[u.id] = u; });
+    var cats = [
+      {key:"favorable", label:"Favorable", color:"#111111"},
+      {key:"neutral", label:"Neutral", color:"#7a7a7a"},
+      {key:"desfavorable", label:"Desfavorable", color:"#ff3b00"}
+    ];
+    var dist = E.tallyAnswers(responses.map(function(r){return r.sentiment;}), cats);
+    var cards = responses.map(function(r){
+      var u = byId[r.id] || {};
+      var col = r.sentiment==="favorable" ? "#111111" : (r.sentiment==="desfavorable" ? "#ff3b00" : "#7a7a7a");
+      var tags = [u.edad?u.edad+" años":null, u.genero, u.nse?"NSE "+u.nse:null, u.region?E.lbl(u.region):null, u.confianza_aseguradora, u.experiencia_siniestro, u.tenencia_seguro]
+        .filter(Boolean).map(function(t){return '<span class="tag-attr">'+esc(t)+'</span>';}).join("");
+      return '<div class="resp" style="border-left-color:'+col+'"><p class="q">“'+esc(r.quote)+'”</p><div class="meta">'+tags+'</div></div>';
+    }).join("");
+    var insHtml = ins ? ('<div class="block"><p class="ins-head">'+esc(ins.headline)+'</p><ul class="ins-list">'
+      + (ins.findings||[]).map(function(f){return '<li>'+esc(f)+'</li>';}).join("") + '</ul>'
+      + '<div class="reco"><b>Acción sugerida:</b> '+esc(ins.recommendation)+'</div></div>') : '';
+    $("#iaOut").innerHTML = '<div class="block"><p class="block-title" style="margin-bottom:10px">Distribución ('+responses.length+' entrevistas independientes)</p>'+barChart(dist)+'</div>'
+      + insHtml + '<div class="block"><p class="block-title" style="margin-bottom:10px">Respuestas en primera persona</p>'+cards+'</div>';
+  }
+
+  // Inicializar
+  buildTemaChips();
+  populateQuestions();
+  buildCatDimChips();
+  renderCatalogo();
 })();
 </script>
 </body>
