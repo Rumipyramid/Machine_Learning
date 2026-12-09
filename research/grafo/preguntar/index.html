@@ -1518,7 +1518,8 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     Object.assign(d.tesis_nodos, P.tesis_nodos || {});
     for (const [ruta, items] of Object.entries(P.listas || {})) {
       const partes = ruta.split("."), cont = partes.length > 1 ? (d[partes[0]] = d[partes[0]] || {}) : d, k = partes[partes.length - 1];
-      cont[k] = (cont[k] || []).concat(items);
+      const reemplaza = new Set(items.map(x => x && x._id).filter(Boolean));
+      cont[k] = (cont[k] || []).filter(x => !(x && x._id && reemplaza.has(x._id))).concat(items);
     }
     for (const f of d.fuentes) if (P.parches && P.parches[f.id]) Object.assign(f, P.parches[f.id]);
     d.fuentes = d.fuentes.concat(P.fuentes || []);
