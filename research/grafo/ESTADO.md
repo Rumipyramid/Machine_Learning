@@ -8,7 +8,7 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 34 | 11,031 líneas |
+| Nodes (`_nodes/`) | 34 | 11,042 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
 | Fuentes en el ledger | 1282 | 🟢A 400 · 🔵B 229 · 🟡C 298 · 🟠D 281 · 🔴E 59 · otras/sin clasificar 15 |
 | Aristas wikilink (node→node) | 272 | recíprocas: 272 de 272 (100%) |
@@ -118,7 +118,7 @@
 | 2026-12-06 | `7cfee77` | 1119 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-07 | `5bd2912` | 1123 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-08 | `c41954a` | 1200 | 31 | 5 | 238 | 1158 | 1125 | 16 | 20 | 22 |
-| 2026-12-09 | `2d3b042` | 1282 | 34 | 5 | 272 | 1237 | 1129 | 16 | 20 | 22 |
+| 2026-12-09 | `5323245` | 1282 | 34 | 5 | 272 | 1237 | 1129 | 16 | 20 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -182,7 +182,7 @@
 | `glosario-seguro-salud-peru` | 200 | 6 | 5 | 8/8 | 2026-12-09 | 2026-10-11 v1.0 |
 | `modelo-personas-sinteticas` | 87 | 4 | 4 | 7/7 | 2026-12-09 | 2026-12-09 v1.5 |
 | `matriz-productos-vida-rimac` | 187 | 0 | 0 | 2/2 | 2026-12-09 | 2026-12-09 v1.2 |
-| `transformacion-procesos-salud-colectiva-rimac` | 405 | 0 | 0 | 5/5 | 2026-12-09 | 2026-12-09 v1.1 |
+| `transformacion-procesos-salud-colectiva-rimac` | 416 | 0 | 0 | 5/5 | 2026-12-09 | 2026-12-09 v1.1 |
 
 ## 7. Límites declarados de esta medición
 

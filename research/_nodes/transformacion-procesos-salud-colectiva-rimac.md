@@ -207,9 +207,11 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
     botella.
   - Edita: «hemos caído en una mala práctica en donde para que algo se agilice yo tengo que intervenir». Si una
     administradora pide algo urgente a Legal, debería recibir la misma prioridad que su jefa. Dos casos:
-    - Un cuestionario de seguridad de la información y datos personales de un cliente grande se pidió a inicios de
-      octubre y no estuvo listo para su plazo, el 12 de noviembre.
-    - Para la reunión bimestral con un cliente grande, la presentación debe salir el día 2 y sale el 4 a medianoche.
+    - El cuestionario anual de Microsoft (seguridad de la información, datos personales, cumplimiento) cambió este año.
+      Edita pidió ayuda a las áreas a inicios de octubre y el 12 de noviembre, su plazo, el documento no estaba.
+    - Con BBVA hay reunión cada dos meses: primero de indicadores y luego con el gerente de RR. HH. La presentación
+      debe salir el día 2 para una reunión del día 5, y sale el 4 a medianoche. Edita: «como imagen de compañía, sobre
+      todo con el BBVA, que es nuestro primo hermano, no debería pasar».
   - Las ausencias por salud en un equipo pequeño se sienten de inmediato en el nivel de servicio (Edita).
 - **Mecanismo.** El arreglo resuelve el caso y esconde la causa. El nivel de servicio depende de quién escala.
 - **Evidencia.** Fuerte.
@@ -223,11 +225,12 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
   - **Edita:** hasta hace poco RIMAC y Pacífico tarificaban parecido (propuesta de 15 y piso de 10 contra 16 y piso de
     9 u 11). Desde el año pasado, la diferencia es grande:
     - RIMAC propone 40% de ajuste y Pacífico 15%.
-    - En una cuenta de unos S/ 5 millones, Pacífico ofrece 1% y el piso de RIMAC es 8.5%.
+    - En Manpower (unos S/ 5 millones de prima), Pacífico ofrece 1% y el piso de RIMAC es 8.5%. El equipo corporativo
+      del cliente respondió que con 8.5 no puede renovar.
     - Una cuenta que renovó en 0% tres años seguidos tuvo un caso de alto costo: RIMAC salió con 46% y va en 27%, aún
       lejos de la competencia.
     - Cuatro cuentas, que suman unos S/ 25 millones, están «en la cuerda floja».
-    - Otra cuenta grande se dejó ir este año tras cinco años de pérdidas.
+    - América Móvil, cuenta grande de otro equipo, se dejó ir este año tras cinco años de pérdidas.
   - **La causa llegó tarde.** RIMAC usa una reserva por siniestros no reportados (IBNR) de 10% y Pacífico de 2%, según
     Edita. Se debe a que RIMAC pasó de auditar una muestra de facturas de clínicas a auditar el 100%, con apoyo de IA.
     Las renovaciones se despacharon en julio y Comercial recibió la explicación hace un mes. El cliente la lee así:
@@ -279,8 +282,10 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
     a Lockton, las cuentas del Estado y el CAU.
   - La ejecutiva de servicio «ve todo»: no hay especialistas por proceso. El broker sí los tiene: ejecutivos internos y
     entre 100 y 120 implants, a veces dos por cliente (uno de cara al asegurado y otro de back office).
-  - Las implants de RIMAC (cinco cuentas grandes, entre ellas una de unos S/ 60 millones de prima anual) pasaron de
-    Comercial a Salud hace unos dos años. Dependen de la administradora aunque llevan una sola cuenta. Edita pide más
+  - RIMAC tiene implants en Repsol, BBVA, Cálidda, Antamina e Intercorp (InRetail). Antamina paga unos S/ 60 millones
+    de prima anual, tiene todas sus pólizas en RIMAC (SCTR, Vida Ley, EPS, FOLA) y recién tiene dos personas destacadas
+    en la mina desde hace año y medio, como parte de la oferta para retenerla en un concurso. Antes la atendía una sola
+    ejecutiva de servicio. Las implants pasaron de Comercial a Salud hace unos dos años. Dependen de la administradora aunque llevan una sola cuenta. Edita pide más
     capacitación, autonomía y empoderamiento.
   - Desde 2021 la misma jefatura lleva fidelización y venta nueva. Se pierden oportunidades de venta porque la
     propuesta no llega a tiempo o se va en idas y vueltas para calibrar el margen.
@@ -367,8 +372,11 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
     millones en riesgo, una cuenta de S/ 60 millones de prima): son de una sola voz. Validarlas con Suscripción.
   - **Tamaño del equipo Marsh:** «seis administradoras» y una más incorporada hace tres meses; no queda claro si son seis
     o siete.
-- **Dato sensible fuera del análisis.** Edita menciona un esquema de cuenta que describe como fuera de la norma. No se
-  usa aquí ni debe circular; si el proyecto lo necesita, validarlo antes con Legal o Cumplimiento.
+- **Por validar con Legal o Cumplimiento: autoseguro de BBVA.** Edita dice que BBVA se maneja con un esquema de
+  autoseguro, que «la ley no permite que una EPS administre un autoseguro», que existe desde hace años y que Pacífico
+  tiene el mismo esquema con el BCP: «algo que se sabe pero que nadie lo menciona». Lo propone como caso de estudio
+  porque BBVA es un cliente muy exigente que obliga a salir del manejo regular. Es una afirmación de una sola voz
+  sobre un tema regulatorio: confirmar el esquema y su base legal antes de usarlo en entregables.
 
 ## 6. Próximos pasos sugeridos
 
@@ -386,10 +394,13 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
    - qué vive RR. HH. el día 1;
    - cómo programa el pago cuentas por pagar;
    - cuánto esfuerzo le cuesta al broker cada trámite.
-6. **Acompañar renovaciones reales** del equipo Marsh: cuatro de enero y una compleja de febrero. Primera sesión con
+6. **Acompañar renovaciones reales** del equipo Marsh: cuatro de enero y una compleja de febrero (ver el punto 7). Primera sesión con
    Edita el jueves 10 de diciembre a las 3 p. m. en la Torre 2, para recorrer una renovación de enero.
-7. **Entrevistar a quienes sugiere Edita:** Milena Sánchez (administradora con más experiencia; vuelve de vacaciones),
-   Paola (administradora de la cuenta minera grande) y Ana Quispe (ejecutiva de servicio).
+7. **Entrevistar a quienes sugiere Edita:** Milena Sánchez (administradora con más experiencia; lleva BBVA y DP World;
+   vuelve de vacaciones), Paola (administradora de Antamina) y Ana Quispe (ejecutiva de servicio). Carola Rivera es la
+   ejecutiva con más experiencia, pero Edita prefiere no sumarla ahora porque pasa por una situación familiar difícil.
+   Edita propone como casos Antamina y BBVA, y las renovaciones de enero: DP World (la que más la tiene «entrampada»),
+   Pesquera Exalmar, Manpower y Belcorp; y Engie en febrero.
 8. **Probar dos arreglos baratos de D11 y D3:** un aviso previo obligatorio a Comercial antes de ejecutar cambios que
    tocan clientes (anulaciones, programas, factores) y acuerdos de servicio internos entre Comercial y las áreas de
    soporte, con la misma prioridad para cualquier cargo.
