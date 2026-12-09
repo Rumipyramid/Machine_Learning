@@ -7,28 +7,34 @@
 > `matriz_usuarios_sinteticos.md`. El código, el esquema y los datos **no se mueven** de
 > `research/personas/` — decenas de referencias por ruta fija (skills, GitHub Action, scripts)
 > dependen de que sigan ahí. Este node cuenta la historia y cita dónde vive cada pieza activa.
-> Última actualización: 2026-10-07.
+> Última actualización: 2026-12-09.
 
 ## Qué es
 
 Un generador de perfiles sintéticos de consumidores de seguros peruanos (solo stdlib de Python),
-calibrado con datos reales — SBS 2023, APESEG, APEIM, BCRP/INEI, más los reportes quincenales de
-`cerrajero` y los hallazgos de `/trinidad`. **v1.3, 20 variables**: 14
-independientes/condicionales (generación, NSE, región, educación financiera, sesgo del presente,
-canal, situación laboral, cobertura previsional, tenencia de vehículo, acceso digital,
-bancarizado, trabajo en plataforma digital, exposición sísmica, apertura a datos/IA) + 6 modelos
-derivados (confianza, disposición a compartir datos para pricing, tenencia de seguro, seguro de
-desastres, WTP, propensión a microseguro).
+calibrado con datos reales — SBS 2023 (F-1), APESEG, APEIM 2025 / ENAHO 2024 (F-1204), INEI ENAHO
+2024–2025 (F-1205), BCRP, más los reportes quincenales de `cerrajero` y los hallazgos de `/trinidad`.
+**v1.5, 27 variables**: 21 de base/condicionales (`generacion|region`, `edad`, `genero`, `region`, `nse|region`,
+`composicion_hogar`, `educacion_financiera|nse`, `sesgo_presente|nse`, `canal_preferido|generacion`,
+`experiencia_siniestro`, `situacion_laboral|nse+region`, `cobertura_previsional`, `tenencia_vehiculo|region+nse`,
+`tenencia_vivienda`, `acceso_digital` en logit ordenado estocástico, `bancarizado`, `trabajo_plataforma_digital`,
+`enfermedad_cronica`, `exposicion_riesgo_sismico`, `exposicion_inundacion_nino`, `apertura_datos_ia`) + 6 modelos
+derivados (`confianza_aseguradora` condicionada por canal+experiencia+educación+NSE,
+`disposicion_compartir_datos_pricing`, `tenencia_seguro`, `seguro_desastres_naturales`, `wtp_ratio`,
+`propension_microseguro` en logit ordenado estocástico).
 
-Dos variables nuevas de v1.3 llegaron por **vías independientes** el mismo ciclo: `
-trabajo_plataforma_digital` + `propension_microseguro` por el mecanismo de incorporación
-automática de prioridad Alta (ver `CLAUDE.md` § Personas sintéticas), y
-`disposicion_compartir_datos_pricing` por hallazgos de `/trinidad` sobre modelos de seguros
-rentables — separa la confianza *abstracta* en IA de la disposición *conductual* real a
-compartir datos para pricing UBI/telemetría (brecha actitud-conducta).
+**v1.5 (2026-12-09)** suma cuatro mejoras metodológicas sobre v1.4: (1) corrige correlaciones faltantes
+(`tenencia_vehiculo|region+nse`, `confianza_aseguradora|canal+experiencia_siniestro+educacion+nse`,
+`situacion_laboral|nse+region`, `generacion|region`); (2) separa las entrevistas con Claude en llamadas
+independientes en paralelo por persona con ancla situacional y aleatorización de etiquetas (F-560);
+(3) incorpora `composicion_hogar` (~60% con dependientes) y `experiencia_siniestro` (F-1); y (4) vuelve
+probabilísticas las reglas heurísticas (`contratar`, `marca`) rotulando explícitamente su origen frente
+a variables calibradas.
 
-Marginales validadas: any-insurance ≈ 0.40, desconfía ≈ 0.46, desastres ≈ 0.035, bancarizado ≈
-0.59, comparte datos pricing (alta) ≈ 0.15, trabajo en plataforma digital ≈ 0.07[^1].
+Marginales validadas (n=20 000, semilla 42): any-insurance 0.387, desconfía 0.484, desastres 0.032,
+bancarizado 0.587, sin pensión 0.608, comparte datos pricing (alta) 0.146, trabajo en plataforma
+digital 0.072, propensión a microseguro (alta) 0.342, exposición a inundación (alta) 0.572, Lima
+NSE A/B 0.209 (APEIM 2025), enfermedad crónica 60+ 0.793 (INEI 3T 2024)[^1].
 
 ## Dónde vive cada pieza (no se mueve de aquí)
 

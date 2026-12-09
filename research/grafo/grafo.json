@@ -157,8 +157,8 @@
   {
    "id": "modelo-personas-sinteticas",
    "type": "node",
-   "lines": 81,
-   "cites": 0,
+   "lines": 87,
+   "cites": 4,
    "design": false
   },
   {
@@ -11075,6 +11075,24 @@
   {
    "id": "F-1204",
    "type": "fuente",
+   "rigor": "B",
+   "titulo": "Niveles Socioeconómicos 2025 (con base ENAHO 2024, noviembre 2025; 10.360.811 hogares Perú y 3.362.157 hogares Lima Metropolitana)",
+   "autor": "APEIM (Asociación Peruana de Empresas de Inteligencia de Mercados)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1205",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Informe Técnico Condiciones de Vida en el Perú — Trimestre julio-agosto-setiembre 2024 (N.° 04, diciembre 2024, ENAHO)",
+   "autor": "INEI (Instituto Nacional de Estadística e Informática)",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1206",
+   "type": "fuente",
    "rigor": "D",
    "titulo": "2026 Broker Services Survey Report (más de 1.400 empleadores de EE. UU.)",
    "autor": "Zywave",
@@ -11082,7 +11100,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1205",
+   "id": "F-1207",
    "type": "fuente",
    "rigor": "D",
    "titulo": "National Survey of Employer-Sponsored Health Plans 2026: costo de beneficios de salud 2027",
@@ -11091,7 +11109,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1206",
+   "id": "F-1208",
    "type": "fuente",
    "rigor": "C",
    "titulo": "The social economy: Unlocking value and productivity through social technologies",
@@ -11100,7 +11118,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1207",
+   "id": "F-1209",
    "type": "fuente",
    "rigor": "C",
    "titulo": "KCS v6 Practices Guide y Measurement Matters (Knowledge-Centered Service)",
@@ -11109,7 +11127,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1208",
+   "id": "F-1210",
    "type": "fuente",
    "rigor": "B",
    "titulo": "U.S. Individual Life Guaranteed and Simplified Issue Persistency Study",
@@ -11118,7 +11136,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1209",
+   "id": "F-1211",
    "type": "fuente",
    "rigor": "A",
    "titulo": "Can Automatic Retention Improve Health Insurance Market Outcomes? (AEA Papers and Proceedings 111:560-566)",
@@ -11127,7 +11145,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1210",
+   "id": "F-1212",
    "type": "fuente",
    "rigor": "C",
    "titulo": "The next frontier for sustainable growth: Capturing the cost advantage of direct insurance",
@@ -11136,7 +11154,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1211",
+   "id": "F-1213",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Insurance productivity 2030: Reimagining the insurer for the future",
@@ -11145,7 +11163,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1212",
+   "id": "F-1214",
    "type": "fuente",
    "rigor": "A",
    "titulo": "Internal communication and the development of customer-oriented behavior among frontline employees (EJM, pp. 2344-2366; DOI 10.1108/EJM-10-2",
@@ -11154,7 +11172,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1213",
+   "id": "F-1215",
    "type": "fuente",
    "rigor": "D",
    "titulo": "3 Steps to Keep Customers Happy During Times of Change",
@@ -11163,7 +11181,7 @@
    "huerfana": true
   },
   {
-   "id": "F-1214",
+   "id": "F-1216",
    "type": "fuente",
    "rigor": "C",
    "titulo": "How to Improve Customer Retention in Property and Casualty Insurance (Snap Chart)",
@@ -11172,7 +11190,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1215",
+   "id": "F-1217",
    "type": "fuente",
    "rigor": "C",
    "titulo": "After Years of Customer Loyalty Programs in Insurance, What Is Next?",
@@ -11181,7 +11199,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1216",
+   "id": "F-1218",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Unclear Value Propositions Stall Growth (B2B Growth Agenda 2026)",
@@ -11190,7 +11208,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1217",
+   "id": "F-1219",
    "type": "fuente",
    "rigor": "C",
    "titulo": "How Verticalization Is Accelerating and What That Means for Software Companies",
@@ -11199,7 +11217,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1218",
+   "id": "F-1220",
    "type": "fuente",
    "rigor": "C",
    "titulo": "AI Boosts Insurance Advisor Productivity",
@@ -11208,7 +11226,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1219",
+   "id": "F-1221",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Generative AI and Sales Productivity: Field Experiments in Online Retail (arXiv 2510.12049)",
@@ -11217,7 +11235,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1220",
+   "id": "F-1222",
    "type": "fuente",
    "rigor": "C",
    "titulo": "Porto Seguro lucra R$ 839 mi e cresce 25% no 4T25",
@@ -11226,7 +11244,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1221",
+   "id": "F-1223",
    "type": "fuente",
    "rigor": "D",
    "titulo": "QuePlan: marketplace digital de salud y seguros colectivos para PYME (Chile, Perú, Colombia)",
@@ -11235,7 +11253,7 @@
    "huerfana": false
   },
   {
-   "id": "F-1222",
+   "id": "F-1224",
    "type": "fuente",
    "rigor": "C",
    "titulo": "LatAm Insurtech Journey",
@@ -12814,6 +12832,11 @@
    "s": "informe-el-nino-oportunidades-rimac-2026-10-07.md",
    "t": "fenomeno-el-nino-impacto-personas",
    "k": "deriva"
+  },
+  {
+   "s": "modelo-personas-sinteticas",
+   "t": "F-1",
+   "k": "cita"
   },
   {
    "s": "seguros-comportamiento-mundo-peru",
@@ -16801,6 +16824,11 @@
    "k": "cita"
   },
   {
+   "s": "modelo-personas-sinteticas",
+   "t": "F-560",
+   "k": "cita"
+  },
+  {
    "s": "convergencia-psicologia-economia-ia",
    "t": "F-561",
    "k": "cita"
@@ -20156,12 +20184,12 @@
    "k": "cita"
   },
   {
-   "s": "palancas-captura-valor-seguros",
+   "s": "modelo-personas-sinteticas",
    "t": "F-1204",
    "k": "cita"
   },
   {
-   "s": "palancas-captura-valor-seguros",
+   "s": "modelo-personas-sinteticas",
    "t": "F-1205",
    "k": "cita"
   },
@@ -20202,12 +20230,12 @@
   },
   {
    "s": "palancas-captura-valor-seguros",
-   "t": "F-1214",
+   "t": "F-1213",
    "k": "cita"
   },
   {
    "s": "palancas-captura-valor-seguros",
-   "t": "F-1215",
+   "t": "F-1214",
    "k": "cita"
   },
   {
@@ -20243,6 +20271,16 @@
   {
    "s": "palancas-captura-valor-seguros",
    "t": "F-1222",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-1223",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-1224",
    "k": "cita"
   }
  ],
@@ -20624,14 +20662,14 @@
    },
    {
     "fecha": "2026-12-09",
-    "nuevas": 28,
-    "acumuladas": 1221,
-    "AB": 9,
+    "nuevas": 30,
+    "acumuladas": 1223,
+    "AB": 11,
     "rigor": {
      "A": 8,
      "C": 15,
-     "D": 4,
-     "B": 1
+     "B": 3,
+     "D": 4
     }
    }
   ],
@@ -21507,7 +21545,7 @@
      "cites": 485
     },
     "fecha": "2026-12-09",
-    "commit": "be3a237",
+    "commit": "73e9455",
     "fuente": "git"
    }
   ],

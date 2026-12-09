@@ -283,14 +283,66 @@ def compute_nse_proxy(rows: list[dict],
     return out
 
 
+def recode_genero(row: dict) -> str | None:
+    """`p207` (sexo en Modulo 200/300/400/500): 1 hombre, 2 mujer."""
+    v = row.get("p207")
+    try:
+        n = int(float(v))
+    except (TypeError, ValueError):
+        return None
+    if n == 1:
+        return "hombre"
+    if n == 2:
+        return "mujer"
+    return None
+
+
+def recode_enfermedad_cronica(row: dict) -> str | None:
+    """`p401` (Modulo 400 Salud): ¿padece alguna enfermedad o malestar cronico? 1 si, 2 no."""
+    v = row.get("p401")
+    try:
+        n = int(float(v))
+    except (TypeError, ValueError):
+        return None
+    if n == 1:
+        return "True"
+    if n == 2:
+        return "False"
+    return None
+
+
+def recode_seguro_salud(row: dict) -> str | None:
+    """Modulo 400 Salud (`p4191`..`p4198`): afiliacion a seguro de salud.
+    p4191 EsSalud, p4192 Seguro Privado, p4193 EPS, p4194 FF.AA./Policiales,
+    p4195 SIS, p4196 Universitario, p4197 Escolar Privado, p4198 Otro.
+    Prioriza privado/EPS > EsSalud > SIS > ninguno para contraste por segmento."""
+    def _si(col: str) -> bool:
+        return str(row.get(col, "")).strip() in ("1", "1.0")
+    present = any(row.get(f"p419{i}") not in (None, "", ".") for i in range(1, 9))
+    if not present:
+        return None
+    if _si("p4192") or _si("p4193"):
+        return "privado_eps"
+    if _si("p4191") or _si("p4194"):
+        return "essalud_ffaa"
+    if _si("p4195"):
+        return "sis"
+    if _si("p4196") or _si("p4197") or _si("p4198"):
+        return "otro"
+    return "ninguno"
+
+
 # Mapa de recodificadores por dimension de lapuerta
 RECODERS = {
     "region": recode_region,
     "area": recode_area,
     "generacion": recode_generacion,
+    "genero": recode_genero,
     "educacion": recode_educacion,
     "tenencia_vivienda": recode_tenencia_vivienda,
     "situacion_laboral": recode_situacion_laboral,
+    "enfermedad_cronica": recode_enfermedad_cronica,
+    "seguro_salud": recode_seguro_salud,
 }
 
 
@@ -352,11 +404,13 @@ def main(argv=None) -> int:
     p.add_argument("--modulo100", help="CSV Modulo 100 (vivienda)")
     p.add_argument("--modulo200", help="CSV Modulo 200 (miembros del hogar)")
     p.add_argument("--modulo300", help="CSV Modulo 300 (educacion)")
+    p.add_argument("--modulo400", help="CSV Modulo 400 (salud: cronica y seguro de salud)")
     p.add_argument("--modulo500", help="CSV Modulo 500 (empleo)")
     p.add_argument("--sumaria", help="CSV Sumaria (agregados de gasto)")
     p.add_argument("--dim", action="append", default=[], dest="dims",
-                   help="dimension de la tabla (repetible): region, area, educacion, "
-                        "nse_proxy, tenencia_vivienda, situacion_laboral")
+                   help="dimension de la tabla (repetible): region, area, generacion, genero, "
+                        "educacion, nse_proxy, tenencia_vivienda, situacion_laboral, "
+                        "enfermedad_cronica, seguro_salud")
     p.add_argument("--factor", default="factor07", help="columna de factor de expansion")
     p.add_argument("--out-joint", help="ruta CSV de la tabla conjunta")
     p.add_argument("--out-marginales", help="ruta JSON de marginales normalizadas")
@@ -364,15 +418,15 @@ def main(argv=None) -> int:
 
     if not args.dims:
         p.error("indica al menos una --dim")
-    factor_cols = (args.factor, "factor07", "fac500a", "factora07")
+    factor_cols = (args.factor, "factor07", "fac500a", "factora07", "facpob07")
 
-    # Base = primer modulo disponible (preferimos persona si hay 300/500)
+    # Base = primer modulo disponible (preferimos persona si hay 300/400/500)
     base = None
     base_keys = HOGAR_KEYS
     loaded = {}
     for name, path in [("m100", args.modulo100), ("m200", args.modulo200),
-                       ("m300", args.modulo300), ("m500", args.modulo500),
-                       ("sum", args.sumaria)]:
+                       ("m300", args.modulo300), ("m400", args.modulo400),
+                       ("m500", args.modulo500), ("sum", args.sumaria)]:
         if path:
             if not os.path.exists(path):
                 p.error(f"no existe el archivo: {path}")
@@ -382,18 +436,26 @@ def main(argv=None) -> int:
     if not loaded:
         p.error("provee al menos un modulo CSV")
 
-    # Eleccion de base: persona-level si hay 300/500; si no, hogar-level
+    # Eleccion de base: persona-level si hay 300/400/500/200; si no, hogar-level
     if "m300" in loaded:
         base, base_keys = loaded["m300"], PERSONA_KEYS
+    elif "m400" in loaded:
+        base, base_keys = loaded["m400"], PERSONA_KEYS
     elif "m500" in loaded:
         base, base_keys = loaded["m500"], PERSONA_KEYS
+    elif "m200" in loaded:
+        base, base_keys = loaded["m200"], PERSONA_KEYS
     elif "m100" in loaded:
         base, base_keys = loaded["m100"], HOGAR_KEYS
     else:
         base = next(iter(loaded.values()))
 
-    # Cruces hogar-level sobre la base
-    for name in ("m100", "m500", "sum"):
+    # Cruces persona-level primero, luego hogar-level
+    for name in ("m200", "m400", "m500"):
+        if name in loaded and loaded[name] is not base:
+            keys = PERSONA_KEYS if base_keys == PERSONA_KEYS else HOGAR_KEYS
+            base = merge_modules(base, loaded[name], keys=keys)
+    for name in ("m100", "sum"):
         if name in loaded and loaded[name] is not base:
             base = merge_modules(base, loaded[name], keys=HOGAR_KEYS)
 

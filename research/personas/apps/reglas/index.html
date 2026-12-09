@@ -3,106 +3,163 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Explorador de Usuarios Sintéticos · Seguros Perú</title>
+<title>LA PUERTA · Usuarios Sintéticos · Seguros Perú</title>
 <style>
   :root{
-    --bg:#f5f7fa; --card:#ffffff; --ink:#1c2430; --muted:#6b7280;
-    --line:#e8ebf0; --accent:#2e5aac; --accent-2:#138a8a; --radius:16px;
-    --shadow:0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.06);
+    --bg:#ffffff; --fg:#000000; --acc:#ff3b00;
+    --g1:#f2f2f2; --g2:#666666; --g3:#cccccc;
+    --bar-hi:#111111; --bar-mid:#767676; --bar-lo:#d0d0d0;
+    --disp:Impact,'Arial Black',Helvetica,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   }
-  *{box-sizing:border-box}
-  html,body{margin:0}
-  body{
-    font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    background:var(--bg); color:var(--ink); line-height:1.5;
-    -webkit-font-smoothing:antialiased;
+  @media(prefers-color-scheme:dark){
+    :root{
+      --bg:#0a0a0a; --fg:#ffffff; --acc:#ff5a26;
+      --g1:#161616; --g2:#999999; --g3:#383838;
+      --bar-hi:#f2f2f2; --bar-mid:#888888; --bar-lo:#404040;
+    }
   }
-  .wrap{max-width:1180px; margin:0 auto; padding:32px 24px 64px}
-  header.app{margin-bottom:24px}
-  header.app h1{font-size:24px; font-weight:700; letter-spacing:-.01em; margin:0}
-  header.app p{margin:6px 0 0; color:var(--muted); font-size:14.5px; max-width:760px}
-  .grid{display:grid; grid-template-columns:340px 1fr; gap:24px; align-items:start}
-  @media(max-width:880px){.grid{grid-template-columns:1fr}}
-  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow)}
-  .card .pad{padding:22px}
-  .controls{position:sticky; top:24px}
-  .field{margin-bottom:18px}
-  .field:last-child{margin-bottom:0}
-  label.lab{display:block; font-size:12px; font-weight:600; text-transform:uppercase;
-    letter-spacing:.04em; color:var(--muted); margin-bottom:8px}
+  *{box-sizing:border-box; border-radius:0}
+  html,body{margin:0; padding:0; background:var(--bg); color:var(--fg)}
+  body{font-family:var(--mono); font-size:13px; line-height:1.45; -webkit-font-smoothing:antialiased}
+
+  .wrap{max-width:1280px; margin:0 auto; padding:20px 16px 56px}
+
+  /* Cabecera brutalista */
+  header.mast{border-top:8px solid var(--fg); border-bottom:8px solid var(--fg); padding:16px 0 14px; margin-bottom:0}
+  .mast-top{display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap}
+  .brand{font-family:var(--disp); font-weight:900; font-size:clamp(44px,8vw,86px); line-height:.84; letter-spacing:-.04em; margin:0; text-transform:uppercase}
+  .brand span{color:var(--acc)}
+  .mast-meta{text-align:right; font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--g2)}
+  .mast-meta b{color:var(--fg); display:block; font-size:12px; margin-bottom:2px}
+  .mast-sub{margin:12px 0 0; padding-top:10px; border-top:2px solid var(--fg); font-size:12px; color:var(--g2); max-width:820px}
+  .mast-sub b{color:var(--fg)}
+
+  /* Rejilla estructural (bordes solapados 2px) */
+  .grid{display:grid; grid-template-columns:340px 1fr; border-left:2px solid var(--fg); border-right:2px solid var(--fg); border-bottom:2px solid var(--fg)}
+  @media(max-width:900px){.grid{grid-template-columns:1fr}}
+
+  /* Panel de controles */
+  aside.controls{border-right:2px solid var(--fg); background:var(--bg)}
+  @media(max-width:900px){aside.controls{border-right:none; border-bottom:2px solid var(--fg)}}
+  .sec-bar{background:var(--fg); color:var(--bg); padding:7px 12px; font-family:var(--disp); font-size:15px; letter-spacing:.05em; text-transform:uppercase; display:flex; justify-content:space-between; align-items:center}
+  .sec-bar .tag{font-family:var(--mono); font-size:10px; letter-spacing:.08em; opacity:.8}
+  .pad{padding:16px}
+  .field{padding:12px 0; border-bottom:1px solid var(--g3)}
+  .field:first-child{padding-top:0}
+  .field:last-child{border-bottom:none; padding-bottom:0}
+  label.lab{display:flex; justify-content:space-between; align-items:center; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--g2); margin-bottom:8px}
+  label.lab span{color:var(--fg)}
+
   select,input[type=text]{
-    width:100%; padding:11px 12px; font-size:14.5px; color:var(--ink);
-    border:1px solid var(--line); border-radius:10px; background:#fff; outline:none;
+    width:100%; padding:9px 10px; font-family:var(--mono); font-size:12.5px; color:var(--fg);
+    background:var(--bg); border:2px solid var(--fg); outline:none; appearance:none;
   }
-  select:focus,input[type=text]:focus{border-color:var(--accent); box-shadow:0 0 0 3px rgba(46,90,172,.12)}
-  .range-row{display:flex; align-items:center; gap:12px}
-  .range-row input[type=range]{flex:1}
-  .range-val{font-variant-numeric:tabular-nums; font-weight:600; min-width:48px; text-align:right}
-  .chips{display:flex; flex-wrap:wrap; gap:8px}
+  select{background-image:linear-gradient(45deg,transparent 50%,var(--fg) 50%),linear-gradient(135deg,var(--fg) 50%,transparent 50%); background-position:calc(100% - 14px) 50%,calc(100% - 9px) 50%; background-size:5px 5px; background-repeat:no-repeat; padding-right:28px; cursor:pointer}
+  select:focus,input[type=text]:focus{border-color:var(--acc)}
+
+  .range-row{display:flex; align-items:center; gap:10px}
+  input[type=range]{flex:1; accent-color:var(--acc); cursor:pointer; height:6px}
+  .range-val{font-family:var(--disp); font-size:22px; min-width:54px; text-align:right; letter-spacing:-.02em}
+
+  .chips{display:flex; flex-wrap:wrap; gap:0}
   .chip{
-    padding:7px 12px; font-size:13px; border:1px solid var(--line); border-radius:999px;
-    background:#fff; color:var(--ink); cursor:pointer; user-select:none; transition:.12s;
+    padding:5px 9px; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.04em;
+    border:1px solid var(--fg); margin:-1px 0 0 -1px; background:var(--bg); color:var(--fg);
+    cursor:pointer; user-select:none;
   }
-  .chip:hover{border-color:#cdd5e2}
-  .chip.on{background:var(--accent); border-color:var(--accent); color:#fff}
+  .chip:hover{background:var(--g1)}
+  .chip.on{background:var(--fg); color:var(--bg)}
+
+  .actions{display:grid; grid-template-columns:1fr auto; gap:8px; margin-top:4px}
   .btn{
-    width:100%; padding:13px 16px; font-size:15px; font-weight:600; color:#fff;
-    background:var(--accent); border:none; border-radius:11px; cursor:pointer; transition:.12s;
+    padding:12px 14px; font-family:var(--disp); font-size:16px; letter-spacing:.06em; text-transform:uppercase;
+    background:var(--fg); color:var(--bg); border:2px solid var(--fg); cursor:pointer; text-align:left;
   }
-  .btn:hover{background:#274d93}
-  .hint{font-size:12px; color:var(--muted); margin-top:8px}
+  .btn:hover{background:var(--acc); border-color:var(--acc); color:#000}
+  .btn-ghost{
+    padding:12px 12px; font-family:var(--mono); font-size:11px; font-weight:700; text-transform:uppercase;
+    background:var(--bg); color:var(--fg); border:2px solid var(--fg); cursor:pointer;
+  }
+  .btn-ghost:hover{background:var(--g1)}
+  .hint{font-size:11px; color:var(--g2); margin-top:10px}
 
-  /* resultados */
-  .result-head{display:flex; justify-content:space-between; align-items:flex-start; gap:16px; flex-wrap:wrap}
-  .q-title{font-size:19px; font-weight:700; margin:0}
-  .q-sub{color:var(--muted); font-size:13.5px; margin:4px 0 0}
-  .pill{font-size:12px; font-weight:600; color:var(--accent); background:rgba(46,90,172,.08);
-    padding:6px 11px; border-radius:999px; white-space:nowrap}
-  .section-title{font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.05em;
-    color:var(--muted); margin:26px 0 14px}
+  /* Columna de resultados */
+  main.stage{min-width:0}
+  .q-head{padding:18px 20px; border-bottom:2px solid var(--fg); display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap}
+  .q-title{font-family:var(--disp); font-size:clamp(22px,3vw,30px); line-height:1.05; letter-spacing:-.01em; margin:0; text-transform:uppercase}
+  .q-sub{font-size:11px; color:var(--g2); text-transform:uppercase; letter-spacing:.06em; margin:6px 0 0}
+  .n-box{border:2px solid var(--fg); padding:6px 10px; font-size:11px; font-weight:700; text-transform:uppercase; white-space:nowrap}
+  .n-box b{font-family:var(--disp); font-size:20px; margin-left:6px}
 
-  /* barras distribución */
-  .bar-row{display:grid; grid-template-columns:150px 1fr 56px; align-items:center; gap:12px; margin:11px 0}
-  .bar-row .name{font-size:13.5px; display:flex; align-items:center; gap:8px}
-  .dot{width:11px; height:11px; border-radius:3px; flex:none}
-  .track{height:14px; background:#eef1f6; border-radius:7px; overflow:hidden}
-  .fill{height:100%; border-radius:7px; transition:width .5s ease}
-  .bar-row .val{font-variant-numeric:tabular-nums; font-weight:700; font-size:14px; text-align:right}
+  /* Franja KPI héroe */
+  .kpi-strip{display:grid; grid-template-columns:repeat(4,1fr); border-bottom:2px solid var(--fg)}
+  @media(max-width:700px){.kpi-strip{grid-template-columns:repeat(2,1fr)}}
+  .kpi{padding:14px 16px; border-right:2px solid var(--fg)}
+  .kpi:last-child{border-right:none}
+  @media(max-width:700px){.kpi{border-bottom:2px solid var(--fg)} .kpi:nth-child(2n){border-right:none}}
+  .kpi.alert{background:var(--acc); color:#000}
+  .kpi.alert .kpi-lab, .kpi.alert .kpi-note{color:#000; opacity:.85}
+  .kpi-lab{font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--g2)}
+  .kpi-num{font-family:var(--disp); font-size:clamp(30px,4vw,44px); line-height:1; letter-spacing:-.02em; margin:6px 0 4px}
+  .kpi-note{font-size:11px; color:var(--g2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
 
-  /* stacked breakdown */
-  .stack-row{display:grid; grid-template-columns:96px 1fr; align-items:center; gap:12px; margin:10px 0}
-  .stack-row .lv{font-size:13px; color:var(--ink)}
-  .stack-row .lv small{color:var(--muted)}
-  .stack{display:flex; height:22px; border-radius:6px; overflow:hidden; background:#eef1f6}
-  .seg{height:100%; display:flex; align-items:center; justify-content:center; color:#fff;
-    font-size:11px; font-weight:600; min-width:0}
-  .legend{display:flex; flex-wrap:wrap; gap:14px; margin-top:14px}
-  .legend span{display:flex; align-items:center; gap:7px; font-size:12.5px; color:var(--muted)}
+  /* Bloques de visualización */
+  .block{padding:18px 20px; border-bottom:2px solid var(--fg)}
+  .block:last-child{border-bottom:none}
+  .block-head{display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:14px}
+  .block-title{font-family:var(--disp); font-size:15px; letter-spacing:.05em; text-transform:uppercase; margin:0}
 
-  /* insights */
-  .insight-card{margin-top:24px; border-left:4px solid var(--accent-2)}
-  .insight-head{font-size:16.5px; font-weight:600; line-height:1.45; margin:0 0 14px}
-  .insight-card ul{margin:0; padding:0; list-style:none}
-  .insight-card li{position:relative; padding:9px 0 9px 26px; font-size:14px; border-top:1px solid var(--line)}
-  .insight-card li:before{content:"›"; position:absolute; left:6px; top:8px; color:var(--accent-2); font-weight:700; font-size:16px}
-  .reco{margin-top:16px; padding:14px 16px; background:rgba(19,138,138,.07); border-radius:11px; font-size:14px}
-  .reco b{color:var(--accent-2)}
-  .disclaimer{margin-top:18px; font-size:12px; color:var(--muted)}
-  .empty{color:var(--muted); font-size:14px; padding:30px 0; text-align:center}
-  .seg-dims{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:4px}
+  /* Barras planas */
+  .bar-row{display:grid; grid-template-columns:165px 1fr 64px; align-items:center; gap:12px; margin:10px 0}
+  @media(max-width:560px){.bar-row{grid-template-columns:115px 1fr 54px}}
+  .bar-row .name{font-size:12px; font-weight:700; display:flex; align-items:center; gap:8px}
+  .sw{width:10px; height:10px; flex:none; border:1px solid var(--fg)}
+  .track{height:18px; background:var(--g1); border:1px solid var(--fg); overflow:hidden}
+  .fill{height:100%; transition:width .25s linear}
+  .bar-row .val{font-family:var(--disp); font-size:18px; text-align:right; letter-spacing:-.01em}
+
+  /* Desglose apilado */
+  .stack-row{display:grid; grid-template-columns:145px 1fr; align-items:center; gap:12px; margin:8px 0}
+  @media(max-width:560px){.stack-row{grid-template-columns:105px 1fr}}
+  .stack-row .lv{font-size:11.5px; font-weight:700; text-transform:uppercase}
+  .stack-row .lv small{color:var(--g2); font-weight:400}
+  .stack{display:flex; height:22px; border:1px solid var(--fg); background:var(--g1); overflow:hidden}
+  .seg{height:100%; display:flex; align-items:center; justify-content:center; font-size:10.5px; font-weight:700; min-width:0; border-right:1px solid var(--bg)}
+  .seg:last-child{border-right:none}
+  .legend{display:flex; flex-wrap:wrap; gap:14px; margin-top:12px; padding-top:10px; border-top:1px solid var(--g3)}
+  .legend span{display:flex; align-items:center; gap:6px; font-size:11px; text-transform:uppercase; color:var(--g2)}
+
+  /* Lectura e insights */
+  .ins-head{font-family:var(--disp); font-size:19px; line-height:1.15; letter-spacing:.01em; margin:0 0 14px; text-transform:uppercase}
+  .ins-list{margin:0; padding:0; list-style:none; border-top:2px solid var(--fg)}
+  .ins-list li{padding:10px 0 10px 14px; border-bottom:1px solid var(--g3); border-left:6px solid var(--fg); margin-top:6px; font-size:12.5px}
+  .reco{margin-top:14px; padding:12px 14px; border:2px solid var(--fg); border-left:8px solid var(--acc); background:var(--g1); font-size:12.5px}
+  .reco b{text-transform:uppercase; letter-spacing:.05em}
+
+  .empty{padding:36px 20px; text-align:center; font-size:12px; color:var(--g2); text-transform:uppercase; letter-spacing:.06em}
+  footer.foot{border-top:8px solid var(--fg); padding-top:12px; margin-top:0; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:11px; color:var(--g2)}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header class="app">
-    <h1>Explorador de Usuarios Sintéticos · Seguros Perú</h1>
-    <p>Hazle una pregunta a una población sintética calibrada con datos reales (SBS, APESEG, APEIM)
-       y obtén la distribución de respuestas, el desglose por segmento y una lectura de hallazgos.</p>
+  <header class="mast">
+    <div class="mast-top">
+      <h1 class="brand">LA PUERTA<span>.</span></h1>
+      <div class="mast-meta">
+        <b>MOTOR POR REGLAS · v1.5 · 27 VARIABLES</b>
+        SBS 2023 · APEIM 2025 · INEI ENAHO 2024–2025 · APESEG
+      </div>
+    </div>
+    <p class="mast-sub">
+      <b>Instrumento de simulación poblacional (Perú).</b> Selecciona una pregunta, filtra un segmento y lee la distribución,
+      el desglose y la disposición a pagar sobre perfiles calibrados con datos nacionales.
+    </p>
   </header>
 
   <div class="grid">
-    <!-- Controles -->
-    <aside class="card controls">
+    <aside class="controls">
+      <div class="sec-bar">00 · PARÁMETROS <span class="tag">SIMULACIÓN</span></div>
       <div class="pad">
         <div class="field">
           <label class="lab" for="q">Pregunta</label>
@@ -113,69 +170,72 @@
           <input type="text" id="brand" placeholder="Ej. RIMAC Seguros" value="RIMAC Seguros" />
         </div>
         <div class="field">
-          <label class="lab">Tamaño de muestra</label>
+          <label class="lab">Muestra base <span id="nVal">1000</span></label>
           <div class="range-row">
-            <input type="range" id="n" min="50" max="3000" step="50" value="1000" />
-            <span class="range-val" id="nVal">1000</span>
+            <input type="range" id="n" min="100" max="5000" step="100" value="1000" />
           </div>
         </div>
         <div class="field">
-          <label class="lab" for="seed">Semilla (reproducibilidad)</label>
+          <label class="lab" for="seed">Semilla (reproducible)</label>
           <input type="text" id="seed" value="42" />
         </div>
         <div class="field">
-          <label class="lab">Segmento · NSE</label>
+          <label class="lab">Filtro · NSE</label>
           <div class="chips" id="f-nse"></div>
         </div>
         <div class="field">
-          <label class="lab">Segmento · Generación</label>
+          <label class="lab">Filtro · Generación</label>
           <div class="chips" id="f-generacion"></div>
         </div>
         <div class="field">
-          <label class="lab">Segmento · Región</label>
+          <label class="lab">Filtro · Región</label>
           <div class="chips" id="f-region"></div>
         </div>
         <div class="field">
-          <label class="lab">Segmento · Canal</label>
+          <label class="lab">Filtro · Canal</label>
           <div class="chips" id="f-canal"></div>
         </div>
         <div class="field">
-          <button class="btn" id="run">Preguntar a los usuarios</button>
-          <div class="hint">Sin filtros = población completa. Cambia la semilla para una nueva muestra.</div>
+          <div class="actions">
+            <button class="btn" id="run">EJECUTAR ↗</button>
+            <button class="btn-ghost" id="reset" title="Quitar filtros">LIMPIAR</button>
+          </div>
+          <div class="hint">Sin filtros = población adulta nacional. Cambia la semilla para otra extracción.</div>
         </div>
       </div>
     </aside>
 
-    <!-- Resultados -->
-    <main>
-      <section class="card">
-        <div class="pad">
-          <div class="result-head">
-            <div>
-              <p class="q-title" id="rTitle">—</p>
-              <p class="q-sub" id="rSub"></p>
-            </div>
-            <span class="pill" id="rPill"></span>
-          </div>
-
-          <div id="resultBody">
-            <div class="empty">Configura tu pregunta y pulsa <b>“Preguntar a los usuarios”</b>.</div>
-          </div>
+    <main class="stage">
+      <div class="sec-bar">01 · LECTURA DE POBLACIÓN <span class="tag" id="rMeta">SEMILLA 42</span></div>
+      <div class="q-head">
+        <div>
+          <p class="q-title" id="rTitle">—</p>
+          <p class="q-sub" id="rSub"></p>
         </div>
-      </section>
+        <div class="n-box">MUESTRA ACTIVA <b id="rPill">0</b></div>
+      </div>
 
-      <section class="card insight-card" id="insightCard" style="display:none">
-        <div class="pad">
-          <p class="section-title" style="margin-top:0">Hallazgos &amp; insights</p>
-          <p class="insight-head" id="insHead"></p>
-          <ul id="insList"></ul>
+      <div class="kpi-strip" id="kpiStrip"></div>
+
+      <div id="resultBody">
+        <div class="empty">Configura la consulta y pulsa EJECUTAR.</div>
+      </div>
+
+      <section id="insightCard" style="display:none">
+        <div class="sec-bar">03 · HALLAZGOS Y DECISIÓN <span class="tag">SÍNTESIS</span></div>
+        <div class="block">
+          <p class="ins-head" id="insHead"></p>
+          <ul class="ins-list" id="insList"></ul>
           <div class="reco" id="insReco"></div>
-          <p class="disclaimer">Datos sintéticos: no representan personas reales. Útiles para prototipado,
-            exploración de hipótesis y diseño de mensajes; no sustituyen una encuesta de mercado.</p>
         </div>
       </section>
     </main>
   </div>
+
+  <footer class="foot">
+    <span>LÍMITE DEL INSTRUMENTO: datos sintéticos, no personas reales. Sirven para explorar hipótesis y diseñar mensajes; no sustituyen encuestas ni prueban causalidad.</span>
+    <span>LAPUERTA v1.4 · STDLIB / VANILLA JS</span>
+  </footer>
 </div>
 
 <script src="engine.js"></script>
@@ -186,19 +246,26 @@
   var filters = {nse:[], generacion:[], region:[], canal:[]};
   var breakdownDim = "nse";
 
-  // poblar pregunta
+  function inkFor(bg){
+    return (bg === "#ff3b00" || bg === "#b8b8b8" || bg === "#8c8c8c") ? "#000000" : "#ffffff";
+  }
+
   var qSel = $("#q");
   Object.keys(E.QUESTIONS).forEach(function(id){
-    var o=document.createElement("option"); o.value=id; o.textContent=E.QUESTIONS[id].label.replace("{brand}","una marca");
+    var o=document.createElement("option");
+    o.value=id;
+    o.textContent=E.QUESTIONS[id].label.replace("{brand}","una marca");
     qSel.appendChild(o);
   });
   function syncBrand(){ $("#brandField").style.display = E.QUESTIONS[qSel.value].needsBrand ? "block":"none"; }
-  qSel.addEventListener("change", syncBrand); syncBrand();
+  qSel.addEventListener("change", function(){ syncBrand(); render(); });
+  syncBrand();
 
-  // sliders
   $("#n").addEventListener("input", function(){ $("#nVal").textContent=this.value; });
+  $("#n").addEventListener("change", render);
+  $("#seed").addEventListener("change", render);
+  $("#brand").addEventListener("change", render);
 
-  // chips de filtros
   function buildChips(dim){
     var box=$("#f-"+dim);
     E.DIM[dim].forEach(function(lv){
@@ -207,16 +274,23 @@
         c.classList.toggle("on");
         var i=filters[dim].indexOf(lv);
         if(i>=0) filters[dim].splice(i,1); else filters[dim].push(lv);
+        render();
       });
       box.appendChild(c);
     });
   }
   ["nse","generacion","region","canal"].forEach(buildChips);
 
+  $("#reset").addEventListener("click", function(){
+    filters = {nse:[], generacion:[], region:[], canal:[]};
+    Array.prototype.forEach.call(document.querySelectorAll("aside .chip.on"), function(c){ c.classList.remove("on"); });
+    render();
+  });
+
   function activeFiltersDesc(){
     var parts=[];
     ["nse","generacion","region","canal"].forEach(function(d){
-      if(filters[d].length) parts.push(filters[d].join("/"));
+      if(filters[d].length) parts.push(d.toUpperCase()+": "+filters[d].join("/"));
     });
     return parts.join(" · ");
   }
@@ -224,9 +298,9 @@
   function barChart(items){
     var max = Math.max.apply(null, items.map(function(i){return i.pct;}).concat([1]));
     return items.map(function(i){
-      var w = Math.max(2, (i.pct/max)*100);
+      var w = Math.max(1, (i.pct/max)*100);
       return '<div class="bar-row">'
-        + '<div class="name"><span class="dot" style="background:'+i.color+'"></span>'+i.label+'</div>'
+        + '<div class="name"><span class="sw" style="background:'+i.color+'"></span>'+i.label+'</div>'
         + '<div class="track"><div class="fill" style="width:'+w+'%;background:'+i.color+'"></div></div>'
         + '<div class="val">'+i.pct+'%</div></div>';
     }).join("");
@@ -238,62 +312,77 @@
         var cell = r.cats.filter(function(x){return x.key===c.key;})[0];
         var p = cell?cell.pct:0;
         if(p<=0) return "";
-        return '<div class="seg" style="width:'+p+'%;background:'+c.color+'" title="'+c.label+': '+p+'%">'
+        return '<div class="seg" style="width:'+p+'%;background:'+c.color+';color:'+inkFor(c.color)+'" title="'+c.label+': '+p+'%">'
           + (p>=11? Math.round(p)+'%':'') + '</div>';
       }).join("");
-      return '<div class="stack-row"><div class="lv">'+r.level+' <small>(n='+r.n+')</small></div>'
+      return '<div class="stack-row"><div class="lv">'+r.level+' <small>('+r.n+')</small></div>'
         + '<div class="stack">'+segs+'</div></div>';
     }).join("");
     var legend = '<div class="legend">'+cats.map(function(c){
-      return '<span><span class="dot" style="background:'+c.color+'"></span>'+c.label+'</span>';
+      return '<span><span class="sw" style="background:'+c.color+'"></span>'+c.label+'</span>';
     }).join("")+'</div>';
     return html+legend;
   }
 
   function dimSelector(){
     var dims=[["nse","NSE"],["generacion","Generación"],["region","Región"],["canal","Canal"]];
-    return '<div class="seg-dims">'+dims.map(function(d){
+    return '<div class="chips">'+dims.map(function(d){
       return '<div class="chip '+(d[0]===breakdownDim?"on":"")+'" data-dim="'+d[0]+'">'+d[1]+'</div>';
     }).join("")+'</div>';
   }
 
-  var lastCtx=null;
   function render(){
     var qid=qSel.value, q=E.QUESTIONS[qid];
     var brand = q.needsBrand ? ($("#brand").value||"la marca") : null;
     var n=parseInt($("#n").value,10), seed=parseInt($("#seed").value,10)||0;
     var all=E.generate(n, seed);
     var users=E.applyFilters(all, filters);
-    lastCtx={q:q, brand:brand, users:users};
 
     var label=q.label.replace("{brand}", brand||"");
     $("#rTitle").textContent=label;
     var fd=activeFiltersDesc();
-    $("#rSub").textContent = (fd? "Segmento: "+fd+" — ":"") + users.length+" de "+n+" usuarios";
-    $("#rPill").textContent = "n = "+users.length;
+    $("#rSub").textContent = (fd? fd+" · ":"POBLACIÓN NACIONAL · ") + users.length+" DE "+n+" PERFILES";
+    $("#rPill").textContent = users.length;
+    var origLabel = q.origen === "variable_calibrada" ? "VARIABLE CALIBRADA" : "REGLA HEURÍSTICA (EXPLORATORIA)";
+    $("#rMeta").textContent = origLabel + " · SEMILLA " + seed;
 
-    if(!users.length){ $("#resultBody").innerHTML='<div class="empty">Ningún usuario cumple esos filtros. Prueba ampliando la muestra o relajando segmentos.</div>'; $("#insightCard").style.display="none"; return; }
+    if(!users.length){
+      $("#kpiStrip").innerHTML = "";
+      $("#resultBody").innerHTML='<div class="empty">0 usuarios cumplen esos filtros. Amplía la muestra o limpia segmentos.</div>';
+      $("#insightCard").style.display="none";
+      return;
+    }
 
     var dist=E.tally(users,q,brand);
     var bd=E.breakdown(users,q,breakdownDim,brand);
-    var html = '<p class="section-title">Distribución de respuestas</p>'+barChart(dist)
-      + '<p class="section-title">Desglose por segmento</p>'+dimSelector()+stacked(bd,q.cats);
+    var ins=E.insights(users,q,brand,fd);
+    var avgWtp = Math.round((users.reduce(function(s,u){return s+u.wtp;},0)/users.length)*100)/100;
+    var avgAge = Math.round(users.reduce(function(s,u){return s+u.edad;},0)/users.length);
+    var domIsAlert = ins.dominant.color === "#ff3b00";
+
+    $("#kpiStrip").innerHTML =
+      '<div class="kpi '+(domIsAlert?'alert':'')+'"><div class="kpi-lab">POSTURA DOMINANTE</div><div class="kpi-num">'+ins.dominant.pct+'%</div><div class="kpi-note">'+ins.dominant.label+'</div></div>'
+      + '<div class="kpi"><div class="kpi-lab">FAVORABLE</div><div class="kpi-num">'+ins.favPct+'%</div><div class="kpi-note">'+q.cats.filter(function(c){return c.key===q.favorable;})[0].label+'</div></div>'
+      + '<div class="kpi"><div class="kpi-lab">WTP PROMEDIO</div><div class="kpi-num">'+avgWtp+'×</div><div class="kpi-note">1.0× = precio justo</div></div>'
+      + '<div class="kpi"><div class="kpi-lab">EDAD MEDIA</div><div class="kpi-num">'+avgAge+'</div><div class="kpi-note">años en la muestra</div></div>';
+
+    var html = '<div class="block"><div class="block-head"><p class="block-title">Distribución global</p></div>'+barChart(dist)+'</div>'
+      + '<div class="sec-bar">02 · DESGLOSE POR SEGMENTO <span class="tag">'+breakdownDim.toUpperCase()+'</span></div>'
+      + '<div class="block"><div class="block-head"><p class="block-title">Cruce por dimensión</p>'+dimSelector()+'</div>'+stacked(bd,q.cats)+'</div>';
     $("#resultBody").innerHTML=html;
 
-    // dim selector handlers
     Array.prototype.forEach.call(document.querySelectorAll("[data-dim]"), function(el){
       el.addEventListener("click", function(){ breakdownDim=el.getAttribute("data-dim"); render(); });
     });
 
-    // insights
-    var ins=E.insights(users,q,brand,fd);
     $("#insHead").textContent=ins.headline;
     $("#insList").innerHTML=ins.bullets.map(function(b){return "<li>"+b+"</li>";}).join("");
-    $("#insReco").innerHTML="<b>Recomendación.</b> "+ins.recommendation;
+    $("#insReco").innerHTML="<b>Acción sugerida:</b> "+ins.recommendation;
     $("#insightCard").style.display="block";
   }
 
   $("#run").addEventListener("click", render);
+  render();
 })();
 </script>
 </body>

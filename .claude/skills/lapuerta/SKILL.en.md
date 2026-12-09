@@ -39,24 +39,35 @@ Generate a large batch and filter by field (`generacion`, `nse`, `region`,
    python scripts/simulate_rules.py --question confianza --n 1000 --seed 42
    python scripts/simulate_rules.py --question marca --brand "RIMAC" --filter nse=A --by generacion
    ```
-   Each trait adds or subtracts to decide the stance; supports `--filter` and `--by`
-   (segment breakdown). Questions: `confianza`, `contratar`, `tenencia`, `marca`, `datos_ia`.
+   Each trait adds or subtracts to decide the stance; supports `--filter`, `--by`
+   (segment breakdown) and `--bootstrap B`. Questions: `confianza`, `contratar`,
+   `tenencia`, `marca`, `datos_ia` (uses `disposicion_compartir_datos_pricing`),
+   `microseguro`, `desastres`.
 2. **LLM-based (Claude)** — give the model each profile + the codebook and ask it to
    answer in first person, returning `quote` + `sentiment` (favorable/neutral/unfavorable).
+   Use it to rank hypotheses and explore messages; report dispersion, not just the mean.
 
-## The 17 variables
-generación · nse · región · educación financiera · present bias · preferred channel ·
-**situación laboral · cobertura previsional · tenencia de vehículo · acceso digital · bancarizado** · seismic exposure ·
-openness to data/AI · trust in insurers · insurance tenure · disaster cover · WTP (fraction of
-the fair price). Full table in `SKILL.md` / `references/`.
+## The 25 variables (v1.4)
+generación · **edad** · **género** · región · nse (conditioned on región, APEIM 2025) ·
+educación financiera (conditioned on nse) · present bias (conditioned on nse) ·
+preferred channel (conditioned on generación) · situación laboral · cobertura previsional ·
+tenencia de vehículo · **tenencia de vivienda** · acceso digital (stochastic ordered logit) ·
+bancarizado · **trabajo en plataforma digital** · **enfermedad crónica** (INEI ENAHO 3T 2024) ·
+seismic exposure · **flood/El Niño exposure** (F-772) · abstract openness to AI ·
+trust in insurers · **behavioral willingness to share data for pricing** · insurance tenure ·
+disaster cover · WTP (fraction of fair price) · **microinsurance propensity** (stochastic ordered logit).
+Full table in `SKILL.md` / `references/`.
 
 ## Where each parameter comes from
-Trust → **SBS 2023** · tenure & penetration → **APESEG** · NSE segments → **APEIM** ·
-present bias & WTP → **behavioral economics** · macro penetration (% GDP) → **MAPFRE / OECD**.
+Trust & tenure → **SBS 2023 (F-1)** · disaster cover → **APESEG** · regional NSE → **APEIM 2025 / ENAHO 2024 (F-1204)** ·
+demographics & chronic illness → **INEI ENAHO 2024–2025 (F-1205)** · flood risk → **F-772** ·
+present bias & WTP → **behavioral economics** (with epistemic parameter uncertainty, `--sensitivity`).
 
 ## Validation
-Re-sample n=5,000: simulated marginals ≈ real → has-insurance 43% vs 40%,
-distrust 45% vs 48%, disaster cover 2.9% vs 3.3%.
+Re-sample n=20,000 (v1.4, seed 42): has-insurance **39.8%** vs 40%, distrust **44.4%** vs 48%,
+disaster cover **3.3%** vs 3.3%, banked **59.4%** vs 59%, platform workers **7.0%** vs 7%,
+Lima NSE A/B **21.0%** vs 21.0% (APEIM 2025), 60+ chronic illness **79.6%** vs 79.8% (INEI).
+Run `python scripts/validate.py --check` or `--sensitivity` (epistemic uncertainty).
 
 ## Files
 - `scripts/generate_synthetic_users.py` — generator (stdlib).

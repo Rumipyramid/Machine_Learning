@@ -15,37 +15,67 @@ peruanos. Cada celda marca su **origen**: `dato` (anclado en fuente citada) o `s
 
 | Variable | Categorías (probabilidad) | Origen |
 |---|---|---|
-| **generacion** | Gen Z 18-27 (0.22) · Millennial 28-43 (0.33) · Gen X 44-59 (0.25) · Boomer 60+ (0.20) | supuesto |
-| **nse** (APEIM) | A (0.02) · B (0.11) · C (0.27) · D (0.26) · E (0.34) | supuesto |
-| **region** | Lima Metro (0.33) · Resto Costa (0.25) · Sierra (0.30) · Selva (0.12) | supuesto |
-| **educacion_financiera** | baja (0.50) · media (0.35) · alta (0.15) | supuesto* |
-| **sesgo_presente** | alto (0.45) · medio (0.35) · bajo (0.20) | dato (predictor negativo de tenencia) |
-| **canal_preferido** | directo/digital (0.35) · bancaseguros (0.30) · broker (0.25) · ninguno (0.10) | supuesto |
-
-\* Consistente con la baja penetración y la confusión entre "seguro" y salud pública (SIS/EsSalud).
+| **generacion** | Gen Z 18-27 (0.197) · Millennial 28-43 (0.279) · Gen X 44-59 (0.270) · Boomer 60+ (0.254) | dato (ENAHO 2025 m200) |
+| **genero** | mujer (0.505) · hombre (0.495) | dato (INEI; reporte 2026-07-06) |
+| **region** | Lima Metro (0.348) · Resto Costa (0.231) · Sierra (0.308) · Selva (0.113) | dato (ENAHO 2025 m200) |
 
 ## 2. Variables condicionales
 
 | Variable | Depende de | Lógica | Origen |
 |---|---|---|---|
+| **edad** | generacion | entero exacto 18–85 dentro de la cohorte (Boomer 60–85 triangular, moda 64) | dato/supuesto |
+| **nse** (APEIM 2025) | region | Lima: A 2.6% · B 18.4% · C 45.5% · D 26.9% · E 6.6%; nacional ≈ A 1.0% · B 9.4% · C 28.1% · D 31.3% · E 30.2% | dato/supuesto (APEIM 2025 / ENAHO 2024, F-1204) |
+| **composicion_hogar** | generacion | solo / pareja_sin_hijos / con_hijos / con_adulto_mayor / hijos_y_adulto_mayor (~60% con dependientes) | supuesto (consistente con ENAHO/ENDES y triaje) |
+| **educacion_financiera** | nse | gradiente por NSE; marginal nacional ≈ baja 0.50 · media 0.35 · alta 0.15 | supuesto |
+| **sesgo_presente** | nse | gradiente moderado por NSE (F-740); marginal nacional ≈ alto 0.45 · medio 0.35 · bajo 0.20 | dato/supuesto (F-3, F-735, F-736, F-740) |
+| **canal_preferido** | generacion | jóvenes → más directo/digital; mayores → más broker/bancaseguros (reporte 2026-08-05) | dato/supuesto |
+| **experiencia_siniestro** | nse | ninguna / positiva / negativa_propia_o_cercana; motor principal de desconfianza | dato/supuesto (SBS 2023 F-1: 47% incumplimiento) |
 | **exposicion_riesgo_sismico** | region | Lima/Costa → mayoritariamente alta; Sierra/Selva → media/baja | dato (Perú sísmico) |
+| **exposicion_inundacion_nino** | region | Costa norte y Selva más altas; marginal nacional alta ≈ 0.575 | dato/supuesto (F-772: 57.5% en riesgo alto/muy alto) |
 | **apertura_datos_ia** | generacion | Gen Z muy alta → Boomer baja. Mide confianza **abstracta** en IA, no conducta real de compartir datos (ver `disposicion_compartir_datos_pricing` en §3) | dato (Gen Z 87% confía en IA vs 75% Boomers) |
-| **situacion_laboral** | nse | NSE alto → más formal_dependiente; NSE bajo → más informal | dato/supuesto (informalidad ~70%) |
+| **enfermedad_cronica** | generacion | 24% Gen Z · 38% Millennial · 58% Gen X · 80% Boomer 60+ | dato (INEI ENAHO 3T 2024, F-1205: 79.8% en 60+) |
+| **tenencia_vivienda** | nse | propietario_formal / propietario_informal / alquila / cedida; define asegurabilidad de hogar y desastres | dato/supuesto (Mivivienda/Banco Mundial, reporte 2026-07-21) |
+| **situacion_laboral** | nse+region | NSE alto y Lima → más formal_dependiente; NSE bajo y provincias → más informal | dato/supuesto (informalidad ~70%) |
 | **cobertura_previsional** | situacion_laboral | formal → AFP/ONP; informal → ninguna (~60% sin pensión) | dato (8º retiro AFP 2025) |
-| **tenencia_vehiculo** | region | Lima → más auto; Sierra/Selva → más moto/mototaxi; ~52% ninguno | dato (2/10 con seguro; 4/5 motos sin SOAT) |
-| **acceso_digital** | region+nse+generacion | score → {alta/media/baja}; urbano/NSE alto/joven ↑ | dato (bancarización 59%; Yape/Plin) |
-| **bancarizado** | nse+region+acceso_digital | prob. logística; marginal ≈ 0.59 | dato (~59% adultos en sist. financiero) |
+| **tenencia_vehiculo** | region+nse | Lima NSE A ~83% auto vs. NSE E ~5%; Sierra/Selva → más moto/mototaxi | dato/supuesto (2/10 con seguro; 4/5 motos sin SOAT) |
+| **acceso_digital** | region+nse+generacion+genero | logit ordenado estocástico → {alta/media/baja}; urbano/NSE alto/joven ↑ | dato (bancarización 59%; Yape/Plin) |
+| **bancarizado** | nse+region+acceso_digital+genero | prob. logística; marginal ≈ 0.59 (leve brecha de género −2 pp) | dato (~59% adultos en sist. financiero) |
 | **trabajo_plataforma_digital** | situacion_laboral+generacion+acceso_digital | score logístico; marginal ≈ 0.07; joven+informal/independiente+alto acceso ↑ | dato (Bloomberg Línea/Pandape: ~113k repartidores, ~2M usuarios de apps) |
+
+> **v1.5 (2026-12-09):** auditoría de metodología de usuarios sintéticos (27 variables):
+> (1) se corrigieron correlaciones faltantes (`tenencia_vehiculo|region+nse`, `confianza_aseguradora|canal+experiencia_siniestro+educacion+nse`,
+> `situacion_laboral|nse+region`, `generacion|region`);
+> (2) la app de entrevistas con Claude (`apps/llm/app.py`) pasó a llamadas independientes en paralelo
+> por persona con ancla situacional y aleatorización del orden de etiquetas (F-560), más síntesis final;
+> (3) se incorporaron `composicion_hogar` (~60% con dependientes) y `experiencia_siniestro` (desconfianza
+> 65% con experiencia negativa vs. 23% con positiva, alineado a SBS 2023 F-1);
+> (4) las reglas heurísticas (`contratar`, `marca`) en `simulate_rules.py` y `engine.js` pasaron a logit
+> ordenado estocástico y cada pregunta declara explícitamente su origen (`variable_calibrada` vs. `regla_heuristica`).
+> Marginales validadas (n=20 000, semilla 42): any-seguro 0.387, desconfía 0.484, desastres 0.032,
+> bancarizado 0.587, sin pensión 0.608, comparte datos 0.146, plataforma 0.072, microseguro 0.342,
+> inundación alta 0.572 (`validate.py --check` → PASS).
+
+> **v1.4 (2026-12-09):** auditoría integral de las 8 brechas de `lapuerta`:
+> (1) se eliminó la independencia entre variables base (`nse|region` anclado a APEIM 2025 F-1204,
+> `educacion_financiera|nse`, `sesgo_presente|nse` y `canal_preferido|generacion`);
+> (2) `acceso_digital` y `propension_microseguro` pasaron de cortes deterministas (0% de varianza
+> intra-celda) a logit ordenado estocástico (88% y 98% de celdas con >1 valor);
+> (3) se agregaron rangos de incertidumbre epistémica (`incertidumbre_parametros`, `perturb_schema`,
+> `validate.py --sensitivity`) aplicando RF6/PF6 sobre el sesgo del presente;
+> (4) se incorporaron 5 variables (`edad`, `genero`, `enfermedad_cronica` F-1205, `tenencia_vivienda`
+> y `exposicion_inundacion_nino` F-772 → **25 variables**);
+> (5) se actualizaron las dos apps web (`apps/reglas/engine.js` + standalone y `apps/llm/app.py`),
+> `simulate_rules.py` (`datos_ia` ahora usa `disposicion_compartir_datos_pricing`), `enaho_loader.py`
+> (Módulo 400) y `validate.py` (anclas de segmento y `--benchmark`).
+> Marginales validadas (n=20 000, semilla 42): any-seguro 0.398, desconfía 0.444, desastres 0.033,
+> bancarizado 0.594, sin pensión 0.610, comparte datos 0.159, plataforma 0.070, microseguro 0.339,
+> inundación alta 0.574, Lima NSE A/B 0.210, crónica 60+ 0.796 (`validate.py --check` → PASS).
 
 > **v1.3 (2026-07-19):** se añadieron `trabajo_plataforma_digital` (booleano) y `propension_microseguro`
 > (derivada), únicas propuestas de prioridad **Alta** del reporte 2026-08-05 — incorporadas de forma
 > automática (ver `.claude/skills/cerrajero/`). Intercepto de `trabajo_plataforma_digital` recalibrado
-> de -2.2 (propuesto) a **-3.2**: el valor propuesto daba ≈15% de marginal (~2× el objetivo ~6-8% del
-> reporte) por el efecto de mezcla logística sobre el subsegmento joven+informal+alto acceso digital;
-> -3.2 la deja en 0.073. `propension_microseguro` no mueve `tenencia_seguro` (eje paralelo, por diseño:
-> any-insurance se mantiene en 0.401). Marginales tras incorporar: any-seguro ≈ 0.40, desconfía ≈ 0.45,
-> desastres ≈ 0.031, bancarizado ≈ 0.59 — todas dentro de tolerancia (`validate.py --check` → PASS).
-
+> de -2.2 (propuesto) a **-3.2**.
+>
 > **v1.3 (2026-07-06):** se añadió `disposicion_compartir_datos_pricing` (§3), derivada de
 > `apertura_datos_ia` × `confianza_aseguradora`, a partir de hallazgos de `/trinidad` sobre cómo
 > funcionan hoy los modelos de seguros más rentables. Ver detalle abajo.
@@ -53,30 +83,20 @@ peruanos. Cada celda marca su **origen**: `dato` (anclado en fuente citada) o `s
 > **v1.2 (2026-07-21):** se añadió `cobertura_previsional` (AFP/ONP/ninguna), driver de `tenencia_seguro`.
 >
 > **v1.1 (2026-07-06):** se añadieron `situacion_laboral`, `tenencia_vehiculo`, `acceso_digital` y
-> `bancarizado` (reportes quincenales). Entran como drivers de `tenencia_seguro`
-> (formal_dependiente +, bancarizado +, auto +, moto/informal −) y el split voluntario/obligatorio
-> se inclina a obligatorio para formales (Vida Ley) y autos (SOAT). Marginales validadas tras la
-> recalibración: any-seguro ≈ 0.41, desconfía ≈ 0.45, desastres ≈ 0.035, bancarizado ≈ 0.60.
+> `bancarizado` (reportes quincenales).
 
-> **Pendientes de incorporar** — candidatas ya redactadas (evidencia + JSON propuesto) en
-> `research/updates/`, todavía no calibradas en el esquema. Las de prioridad **Alta** ya no se
-> acumulan aquí: `cerrajero` las aplica automáticamente al esquema/generador y las re-valida en
-> el momento (ver nota v1.3 arriba); esta tabla queda para Media/Baja, que siguen requiriendo
-> revisión manual antes de incorporarse. Ordenadas por prioridad declarada en su reporte de origen:
+> **Pendientes de incorporar** — candidatas de prioridad Media/Baja que siguen requiriendo revisión
+> manual antes de incorporarse:
 >
 > | Variable | Prioridad | Reporte | Nota |
 > |---|---|---|---|
-> | `enfermedad_cronica` | Media-Alta | 2026-07-06 | — |
-> | `tenencia_vivienda` | Media-Alta | 2026-07-21 | — |
-> | `canal_preferido` (recalibrar) | Media | 2026-08-05 | pasar de marginal plana a condicional de `generacion`; revisar impacto en `confianza_aseguradora` |
-> | `genero` | Media | 2026-07-06 | — |
 > | `vulnerabilidad_economica` | Media | 2026-07-06 | — |
 > | `recibe_remesas` | Media | 2026-07-21 | — |
 > | `dependientes_hogar` | Baja | 2026-07-21 | — |
 > | `nivel_endeudamiento` | Baja | 2026-07-06 | — |
 > | Recalibración de marginales por ramo (salud/vida) | Baja | 2026-08-05 | no es variable nueva; chequeo de calibración |
 >
-> Al incorporar una, moverla a su tabla correspondiente arriba y anotar la versión (como v1.1/v1.2).
+> Al incorporar una, moverla a su tabla correspondiente arriba y anotar la versión (como v1.1–v1.4).
 
 ## 3. Variables derivadas (modeladas)
 
