@@ -94,20 +94,21 @@ Campos para filtrar: `generacion`, `nse`, `region`, `canal_preferido`, etc.
 ## Cómo simular respuestas (dos motores)
 A partir del perfil de cada persona se construye su respuesta:
 
-1. **Por reglas (listo para usar):** `scripts/simulate_rules.py`. Cada rasgo suma o resta
-   y decide la postura; las direcciones vienen de los datos (`desconfia` −, `nse` alto +,
-   `sesgo_presente` alto −, `educacion alta` +, `canal broker` +). Para preguntas cerradas
-   y porcentajes reproducibles.
+1. **Por reglas (catálogo declarativo de 26 preguntas en 6 temas):** `scripts/simulate_rules.py`
+   lee `scripts/preguntas_lapuerta.json` (temas: `mercado`, `salud`, `vida`, `desastres`,
+   `canales_ia`, `microseguros`) y rotula cada pregunta como `variable_calibrada` o
+   `regla_heuristica` (logit ordenado estocástico). Para agregar preguntas nuevas basta editar el JSON.
    ```bash
-   python scripts/simulate_rules.py --list                      # preguntas disponibles
-   python scripts/simulate_rules.py --question confianza --n 1000 --seed 42
-   python scripts/simulate_rules.py --question contratar --n 1000 --by nse
-   python scripts/simulate_rules.py --question datos_ia --n 1000 --by generacion
-   python scripts/simulate_rules.py --question microseguro --n 1000 --by nse
+   python scripts/simulate_rules.py --list                      # las 26 preguntas por tema
+   python scripts/simulate_rules.py --list --tema salud         # filtrar por tema
+   python scripts/simulate_rules.py --question seguro_parametrico_nino --n 1000 --by region
+   python scripts/simulate_rules.py --question triaje_ia_farmacia --n 1000 --by nse
    python scripts/simulate_rules.py --question marca --brand "RIMAC" --filter nse=A --by generacion
    ```
-   Preguntas: `confianza`, `contratar`, `tenencia`, `marca` (`--brand`), `datos_ia` (usa `disposicion_compartir_datos_pricing`), `microseguro`, `desastres`.
-   Banderas: `--n`, `--seed`, `--filter campo=valor` (repetible), `--by <dimensión>`, `--bootstrap B`.
+   Banderas: `--n`, `--seed`, `--tema`, `--catalog <json>`, `--filter campo=valor` (repetible), `--by <dimensión>`, `--bootstrap B`.
+   El explorador autocontenido (`research/personas/apps/reglas/explorador_standalone.html`) integra
+   4 modos: catálogo de 26 preguntas, comparador de ofertas A/B sin API, analizador de mensajes/guiones
+   y entrevistas libres con IA directo en el navegador.
 2. **Con un LLM (Claude):** dale al modelo el perfil + el codebook de arriba y pídele
    responder en primera persona, coherente con los atributos, devolviendo `quote` +
    `sentiment` (favorable/neutral/desfavorable). Útil para ordenar hipótesis y explorar mensajes; reporta también la dispersión, no solo la media.
