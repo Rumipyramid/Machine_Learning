@@ -15,6 +15,7 @@ body{background:var(--bg);color:var(--fg);font:15px/1.5 var(--mono);margin:0}
 .wrap{max-width:860px;margin:0 auto;padding-inline:16px;padding-block:0 48px}
 header{border-bottom:8px solid var(--fg);padding-block:14px 12px;display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 20px}
 h1{font:900 clamp(72px,18vw,150px)/.82 var(--display);letter-spacing:-.04em;margin:0}
+#tema{margin:0 0 6px auto;font-size:12px;padding:5px 10px;letter-spacing:.06em;align-self:flex-start}
 header p{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;max-width:34ch}
 .st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:2px solid var(--fg)}
 .st div{border-right:2px solid var(--fg);padding:8px 10px;min-width:0}
@@ -170,6 +171,7 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
   <header>
     <h1>MU</h1>
     <p>Pregúntale al segundo cerebro. Responde solo con lo que tiene guardado y cita cada fuente.</p>
+    <button type="button" id="tema" class="ghost" aria-label="Cambiar a modo oscuro">MODO OSCURO</button>
   </header>
 
   <div class="st" id="st" aria-label="Estado de Mu">
@@ -230,6 +232,17 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
 <script>
 (() => {
   const $ = s => document.querySelector(s);
+  // ---------- modo claro / oscuro (se recuerda en este navegador) ----------
+  (() => {
+    const btn = $("#tema"), root = document.documentElement, mq = window.matchMedia?.("(prefers-color-scheme: dark)");
+    let guardado = null; try { guardado = localStorage.getItem("mu-tema"); } catch { }
+    const actual = () => root.dataset.theme || (mq?.matches ? "dark" : "light");
+    const pintar = () => { const osc = actual() === "dark"; btn.textContent = osc ? "MODO CLARO" : "MODO OSCURO"; btn.setAttribute("aria-label", osc ? "Cambiar a modo claro" : "Cambiar a modo oscuro"); btn.setAttribute("aria-pressed", String(osc)); };
+    if (guardado === "dark" || guardado === "light") root.dataset.theme = guardado;
+    btn.addEventListener("click", () => { const t = actual() === "dark" ? "light" : "dark"; root.dataset.theme = t; try { localStorage.setItem("mu-tema", t); } catch { } pintar(); });
+    mq?.addEventListener?.("change", pintar);
+    pintar();
+  })();
   const thread = $("#thread"), qbox = $("#qbox"), go = $("#go"), stop = $("#stop"), hint = $("#hint");
   const TITULOS = new Map(); // nombre legible de cada tema del cerebro (para no mostrar nombres de archivo)
   let CORPUS = null, IDX = null, FUENTES = new Map(), TENS = [], sample = null, sampleChecked = false, toolsOk = false, ctl = null;
