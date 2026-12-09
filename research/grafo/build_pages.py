@@ -167,6 +167,12 @@ a{color:inherit}
 .tool-desc{font-size:13px;line-height:1.4;margin:0}
 .btn{display:inline-block;background:var(--fg);color:var(--bg);text-decoration:none;font:900 16px/1 Impact,'Arial Black',sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:8px 12px;border:2px solid var(--fg);align-self:flex-start}
 .btn:hover,.btn:focus-visible{background:var(--acc);color:#000;border-color:var(--fg);outline:none}
+.tool-card.door{box-shadow:inset 8px 0 0 var(--acc);padding-left:22px}
+.door-ico{width:26px;height:36px;flex:none;color:var(--fg);overflow:visible}
+.door-ico .hoja{fill:var(--acc);transform-box:fill-box;transform-origin:left center;transition:transform .3s}
+.tool-card.door:hover .door-ico .hoja,.tool-card.door:focus-within .door-ico .hoja{transform:scaleX(.45)}
+.door-sign{display:inline-block;background:var(--acc);color:#000;font:900 12px/1 Impact,'Arial Black',sans-serif;letter-spacing:.08em;padding:3px 6px;margin-left:6px;vertical-align:middle}
+@media (prefers-reduced-motion:reduce){.door-ico .hoja{transition:none}}
 .tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
 .out-wrap{padding:12px 16px 18px;overflow-x:auto}
 """
@@ -201,14 +207,21 @@ a{color:inherit}
     cards_html = []
     for idx, t in enumerate(tools, 1):
         hot = " hot" if t.get("hot") else ""
+        door = " door" if t.get("door") else ""
+        ico = ('<svg class="door-ico" viewBox="0 0 22 30" aria-hidden="true"><rect x="1" y="1" width="20" height="28" '
+               'fill="none" stroke="currentColor" stroke-width="2"/><rect x="3" y="3" width="16" height="26" fill="currentColor"/>'
+               '<g class="hoja"><rect x="3" y="3" width="16" height="26"/><rect x="14" y="15" width="2.5" height="2.5" fill="#000"/>'
+               '</g></svg>') if door else ""
+        sign = '<span class="door-sign">ENTRA ▸</span>' if door else ""
         cards_html.append(
-            f"""<article class="c tool-card{hot}">
+            f"""<article class="c tool-card{hot}{door}">
   <div>
     <div class="tool-top">
       <span class="tool-num">{idx:02d}</span>
       <span class="tool-tag">{E(t['tag'])}</span>
+      {ico}
     </div>
-    <div class="tool-title">{E(t['title'])}</div>
+    <div class="tool-title">{E(t['title'])}{sign}</div>
     <p class="tool-desc">{E(t['desc'])}</p>
   </div>
   <a class="btn" href="{E(t['href'])}">{E(t['cta'])} ↗</a>
@@ -449,6 +462,7 @@ def main():
             "desc": "Explorador interactivo por reglas de consumidores peruanos de seguros calibrado con microdatos ENAHO, SBS y economía del comportamiento.",
             "href": "lapuerta/index.html",
             "cta": "ABRIR SIMULADOR",
+            "door": True,
         })
 
     # Buenas Mierdas (3D) no es parte de Mu: se copia a su propia ruta para que siga en línea,
