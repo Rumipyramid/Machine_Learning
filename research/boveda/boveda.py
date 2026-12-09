@@ -130,6 +130,15 @@ def cmd_reemplazar(a):
     sys.exit(f"no existe {a.id}")
 
 
+def cmd_quitar(a):
+    """Saca entradas de la bóveda (p. ej. al moverlas a otro espacio). Los ids que quedan no se renumeran."""
+    datos, _ = abrir()
+    antes = len(datos["entradas"])
+    datos["entradas"] = [e for e in datos["entradas"] if e["id"] not in a.ids]
+    guardar(datos)
+    print(f"ok: {antes - len(datos['entradas'])} entradas quitadas ({len(datos['entradas'])} quedan)")
+
+
 def cmd_listar(a):
     for e in entradas():
         print(f"{e['id']} · {e['fecha']} · {e['tema']} · {e['titulo']}")
@@ -190,6 +199,9 @@ def main():
     m.add_argument("--titulo")
     m.add_argument("--origen")
     m.set_defaults(f=cmd_reemplazar)
+    q = s.add_parser("quitar")
+    q.add_argument("ids", nargs="+")
+    q.set_defaults(f=cmd_quitar)
     s.add_parser("listar").set_defaults(f=cmd_listar)
     r = s.add_parser("leer")
     r.add_argument("ids", nargs="*")

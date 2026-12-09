@@ -18,3 +18,5 @@ la bóveda viaja cifrada junto con los nodos internos y sus relaciones; quien ab
 **Límite.** La contraseña actual es una sola palabra. Con el archivo público, alguien podría probar palabras de
 diccionario sin límite de intentos. Las 1.000.000 de iteraciones lo vuelven lento, no imposible. Una frase de cuatro o
 más palabras lo haría impráctico.
+
+> La gestión del equipo (sprints, tareas, vacaciones y ausencias) **no va aquí**: va a `equipo/`, aislado de Mu. Las entradas R-4 y R-5 se movieron allí el 2026-12-09 (`boveda.py quitar`).
