@@ -314,6 +314,8 @@ oficial. Al citar el crecimiento del mercado, decir cuál de las dos medidas se 
 
 ## Conexiones
 
+- [[emision-salud-colectiva-modelo-operativo|Emisión eficiente en salud colectiva]] — el broker como fuente de confianza en salud colectiva y qué pasa cuando la operación falla.
+- [[transformacion-procesos-salud-colectiva-rimac|Transformación de procesos de salud colectiva (AS IS interno)]] — errores internos que llegan al cliente como cobro o pérdida de cobertura.
 - [[recomendaciones-acciones-2026|Recomendaciones de acciones (julio 2026): qué sostiene cada señal]] — foto fechada (julio 2026) de recomendaciones de acciones, separadas por tipo de evidencia; rescatada del registro de fuentes el 2026-10-25.
 - [[rentabilidad-modelos-seguros|Modelos de seguros rentables: qué está medido]] — qué modelos de seguros son rentables y con qué evidencia (telemática, paramétricos, reaseguro), rescatado del registro de fuentes el 2026-10-25.
 - [[diseno-producto-fisico-industrial|Diseño de producto físico e industrial: qué impacto está medido]] — nodo de dominio del diseño (2026-10-25): sensores que previenen siniestros y etiquetas claras para pólizas (inferencia).

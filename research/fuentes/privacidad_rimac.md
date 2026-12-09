@@ -10,8 +10,10 @@ Documentos del repositorio que contienen información interna de RIMAC: proyecto
 
 - Riesgo alto: el documento entero es interno. Mu lo esconde completo.
 - Riesgo medio: el documento es público en su mayor parte, pero algunas secciones citan material interno. Mu esconde solo los fragmentos que tocan esos marcadores.
-- Marcadores que delatan contenido interno: `Playbook del [Aa]sesor`, `Back to Basics`, `FFVV`, `documento maestro`, `Estrategia [0-9]+ de RIMAC`, `\bAIDA\b`, `Milagros`, `\bVP\b`, `decks? internos?`, `capacitación interna`, `_fuentes_internas`, `\bAlejo\b`.
+- Marcadores que delatan contenido interno: `Playbook del [Aa]sesor`, `Back to Basics`, `FFVV`, `documento maestro`, `Estrategia [0-9]+ de RIMAC`, `AIDA`, `Milagros`, `VP`, `decks? internos?`, `capacitación interna`, `_fuentes_internas`, `Alejo`, `JTBD`, `Jobs to be Done`, `hipótesis del estudio de campo`, `Preguntas para el campo`, `transformacion-procesos-salud-colectiva`, `rimac-salud-colectiva`.
 - Fuente de verdad: `research/fuentes/privacidad.json`. `python research/grafo/privacidad.py etiquetar` pone las etiquetas, `check` (corre en CI) falla si falta alguna.
+- **Recordar en la cuenta (2026-12-09).** Quien abre el ojo puede marcar «Recordar en mi cuenta de Claude». El código queda en `data/users/<id>/ojo` de la base del artefacto, una ruta que solo esa cuenta puede leer (ni el dueño ve la de otros), y el ojo se abre solo en las visitas siguientes. «Olvidar en mi cuenta» lo borra.
+- **Salud colectiva (2026-12-09).** Las transcripciones y documentos del proyecto de transformación de procesos de salud colectiva viven en `research/_fuentes_internas/rimac-salud-colectiva/` y su análisis en un nodo de riesgo alto. Mu no lee las transcripciones: solo el nodo, tras el ojo. Regla: no se pushean mientras el repositorio sea público.
 - El código del ojo nunca se escribe en el repositorio. Se pasa solo al regenerar el corpus: `MU_CODIGO_OJO=… python research/grafo/preguntar/build_corpus.py`. Sin esa variable, el corpus sale sin el conocimiento restringido.
 - La gestión del equipo (sprints, tareas, ausencias, prioridades y su captura de valor) **no va en Mu**: vive cifrada en `equipo/`, que Mu no lee (regla del usuario, 2026-12-09). El conocimiento interno de RIMAC que sí suma al cerebro (investigaciones, insumos, datos) va en nodos etiquetados aquí y viaja tras el ojo.
 
@@ -30,6 +32,22 @@ Documentos del repositorio que contienen información interna de RIMAC: proyecto
 | `reportes/beholder.config.md` | completo | Configuración del tablero interno con el nombre y el correo del aprobador. |
 | `reportes/historial/CAMBIOS.md` | completo | Historial de cambios de fechas de proyectos internos y de quién los pidió. |
 | `reportes/historial/CAMBIOS.csv` | completo | Historial de cambios de fechas de proyectos internos y de quién los pidió. |
+| `research/_nodes/transformacion-procesos-salud-colectiva-rimac.md` | completo | Análisis de dolores construido con entrevistas y sesiones internas de RIMAC: nombres y roles de colaboradores, cuentas de clientes, incidentes y cifras de la operación de salud colectiva. |
+| `research/_fuentes_internas/rimac-salud-colectiva/00_indice.md` | completo | Índice interno de personas, roles y sistemas del proyecto de salud colectiva de RIMAC. |
+| `research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-11-11_entrevista_cecilia_gerente-pagos-operaciones-empresa.md` | completo | Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación. |
+| `research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-11-17_entrevista_flor_jefa-comercial-adquisicion-empresas.md` | completo | Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación. |
+| `research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-11-18_entrevista_kevin_gerente-producto-salud-colectiva_relacionamiento-comercial.md` | completo | Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación. |
+| `research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-11-23_entrevista_karla-mori_subgerente-comercial-segmento-empresas.md` | completo | Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación. |
+| `research/_fuentes_internas/rimac-salud-colectiva/sesiones-validacion-as-is/2026-11_sesion-as-is_cobranza-empresas.md` | completo | Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación. |
+| `research/_fuentes_internas/rimac-salud-colectiva/sesiones-validacion-as-is/2026-11_sesion-as-is_configuracion-de-planes.md` | completo | Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación. |
+| `research/_fuentes_internas/rimac-salud-colectiva/sesiones-validacion-as-is/2026-11_sesion-as-is_emision.md` | completo | Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación. |
+| `research/_fuentes_internas/rimac-salud-colectiva/sesiones-validacion-as-is/2026-11_sesion-as-is_facturacion.md` | completo | Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación. |
+| `research/_fuentes_internas/rimac-salud-colectiva/sintesis-y-documentos/2023_doc_diagrama-venta-nueva-eps-as-is-nivel-02.md` | completo | Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación. |
+| `research/_fuentes_internas/rimac-salud-colectiva/sintesis-y-documentos/2026-11-19_doc_informe-discovery-tres-voces.md` | completo | Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación. |
+| `research/_fuentes_internas/rimac-salud-colectiva/sintesis-y-documentos/2026-11-24_doc_cruce-as-is-vs-plan-investigacion.md` | completo | Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación. |
+| `research/_fuentes_internas/rimac-salud-colectiva/sintesis-y-documentos/2026-11_doc_as-is-md-madre-salud-colectivos.md` | completo | Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación. |
+| `research/_fuentes_internas/rimac-salud-colectiva/sintesis-y-documentos/2026-11_doc_journey-as-is-deck.md` | completo | Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación. |
+| `research/_fuentes_internas/rimac-salud-colectiva/sintesis-y-documentos/2026-11_doc_plan-investigacion-jtbd-salud-colectiva.md` | completo | Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación. |
 
 ## Riesgo medio
 
@@ -44,6 +62,7 @@ Documentos del repositorio que contienen información interna de RIMAC: proyecto
 | `research/_nodes/evaluacion-calidad-agentes-conversacionales-ia.md` | secciones | Plan de evaluación aplicado al equipo comercial de RIMAC. |
 | `research/lobo/opinion_experto.md` | secciones | Algunas tesis y lecciones de El Lobo hablan del deck al VP y del manual interno. |
 | `research/lobo/intuiciones_casos.md` | secciones | Algunos casos de lectura se aplican al proyecto interno de RIMAC. |
+| `research/_nodes/emision-salud-colectiva-modelo-operativo.md` | secciones | Desk research con fuentes públicas, pero el encargo, las preguntas para el campo y la lectura de hipótesis vienen del estudio interno de RIMAC. |
 
 ## Revisados sin riesgo alto
 

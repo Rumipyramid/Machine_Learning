@@ -38,6 +38,10 @@ h1{font:900 clamp(72px,18vw,150px)/.82 var(--display);letter-spacing:-.04em;marg
 .ojo-fila[hidden]{display:none}
 .ojo-fila input{flex:1;min-width:0;font:inherit;font-family:var(--mono,monospace);padding:8px;border:3px solid var(--fg);background:var(--bg);color:var(--fg);border-radius:0}
 .ojo-msg{margin:8px 0 0;font-size:13px}
+.ojo-rec{display:flex;gap:8px;align-items:flex-start;margin:10px 0 0;font-size:12px;cursor:pointer}
+.ojo-rec[hidden]{display:none}
+.ojo-rec input{width:16px;height:16px;margin:1px 0 0;flex:none;accent-color:var(--fg)}
+#ojo-olvidar{margin-top:8px}
 header p{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;max-width:34ch}
 .st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:2px solid var(--fg)}
 .st div{border-right:2px solid var(--fg);padding:8px 10px;min-width:0}
@@ -205,7 +209,9 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
   <form id="ojo-form" class="ojo-form" hidden autocomplete="off">
     <label class="lab" for="ojo-codigo">CÓDIGO DEL OJO</label>
     <div class="ojo-fila"><input id="ojo-codigo" type="password" autocomplete="off" spellcheck="false" maxlength="80"><button type="submit">ABRIR</button></div>
+    <label class="ojo-rec" id="ojo-rec" hidden><input type="checkbox" id="ojo-recordar"> Recordar en mi cuenta de Claude: la próxima vez el ojo se abre solo. Solo tu cuenta puede leerlo.</label>
     <p id="ojo-msg" class="ojo-msg" role="status" aria-live="polite"></p>
+    <button type="button" class="ghost" id="ojo-olvidar" hidden>OLVIDAR EN MI CUENTA</button>
   </form>
 
   <div class="st" id="st" aria-label="Estado de Mu">
@@ -710,8 +716,10 @@ Estado actual del cerebro (panel): ${estado}`;
     DB.collection("temas").onSnapshot(s => { TEMAS = new Map(s.docs.map(d => [d.id, d.data()])); renderBacklog(); }, () => { });
     DB.collection("usos").orderBy("at", "desc").limit(1000).onSnapshot(s => { USOS = s.docs.map(d => ({ id: d.id, ...d.data() })); renderImpacto(); }, () => { });
     // Cola de Trinidad: solo el dueño la ve y la autoriza (regla del usuario: nada se investiga sin su permiso).
-    let duenio = false; try { duenio = !!USER?.isOwner?.(); } catch { }
+    // isOwner() devuelve una promesa: sin await, cualquier visitante contaba como dueño.
+    let duenio = false; try { duenio = (await USER?.isOwner?.()) ?? false; } catch { }
     if (duenio) DB.collection("investigar").where("estado", "==", "pendiente").onSnapshot(s => renderCola(s.docs.map(d => ({ id: d.id, ...d.data() }))), () => { });
+    ojoCuenta();
   }
   // ---------- cola de Trinidad (checklist de autorización) ----------
   let COLA = [];
@@ -1541,9 +1549,44 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     ojoMsg.textContent = "Abriendo…";
     try {
       await abrirOjo(c);
-      ojo.classList.add("abierto"); ojo.setAttribute("aria-label", "Conocimiento interno de RIMAC abierto");
-      ojoFila.hidden = true; ojoMsg.textContent = "Listo: Mu ahora también responde con el conocimiento interno de RIMAC (solo en esta visita).";
+      ojoAbierto();
+      const recordar = $("#ojo-recordar").checked && await ojoGuardar(c);
+      ojoMsg.textContent = recordar ? "Listo: Mu ahora también responde con el conocimiento interno de RIMAC. Tu cuenta lo recordará en las próximas visitas."
+        : "Listo: Mu ahora también responde con el conocimiento interno de RIMAC (solo en esta visita).";
+      $("#ojo-olvidar").hidden = !recordar;
     } catch (err) { ojoMsg.textContent = err.message === "vacio" ? "Este Mu no trae conocimiento restringido." : "Código incorrecto."; }
+  });
+  function ojoAbierto() {
+    ojo.classList.add("abierto"); ojo.setAttribute("aria-label", "Conocimiento interno de RIMAC abierto");
+    ojoFila.hidden = true; $("#ojo-rec").hidden = true;
+  }
+  // El código recordado vive en data/users/<id>/: la base del artefacto solo deja leer esa ruta a la misma cuenta.
+  let OJO_REF = null;
+  async function ojoRef() {
+    if (OJO_REF) return OJO_REF;
+    if (!DB || !USER) return null;
+    try { OJO_REF = DB.collection("data/users/" + await USER.id()).doc("ojo"); } catch { OJO_REF = null; }
+    return OJO_REF;
+  }
+  async function ojoGuardar(c) {
+    try { const r = await ojoRef(); if (!r) return false; await r.set({ codigo: c, at: new Date().toISOString() }); return true; } catch { return false; }
+  }
+  async function ojoCuenta() {
+    const r = await ojoRef(); if (!r) return;
+    if (CORPUS && CORPUS.restringido) $("#ojo-rec").hidden = false;
+    let snap = null; try { snap = await r.get(); } catch { return; }
+    const c = snap && snap.exists ? (snap.data() || {}).codigo : "";
+    if (!c || !CORPUS || !CORPUS.restringido || ojo.classList.contains("abierto")) return;
+    try {
+      await abrirOjo(c);
+      ojoAbierto(); $("#ojo-olvidar").hidden = false;
+      ojoMsg.textContent = "Tu cuenta abrió el conocimiento interno de RIMAC.";
+    } catch { ojoMsg.textContent = "El código guardado en tu cuenta ya no sirve. Escribe el nuevo."; }
+  }
+  $("#ojo-olvidar").addEventListener("click", async () => {
+    try { const r = await ojoRef(); if (r) await r.delete(); } catch { }
+    $("#ojo-olvidar").hidden = true;
+    ojoMsg.textContent = "Tu cuenta ya no recuerda el código. El ojo sigue abierto solo en esta visita.";
   });
 
   fetch("mu-corpus.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {

@@ -1027,6 +1027,7 @@ Cuando una hipótesis o regla de este nodo cite "§11.3" u otra sección movida,
 
 ## Conexiones
 
+- [[emision-salud-colectiva-modelo-operativo|Emisión eficiente en salud colectiva]] — aplica la regla sobre cifras de proveedores interesados a la evidencia de emisión de salud colectiva.
 - **Nodos de dominio del diseño (2026-10-25):** [[diseno-producto-digital]] · [[innovacion-evidencia]] · [[diseno-servicios-politicas-salud]] · [[diseno-estrategico-organizacional]] · [[diseno-producto-fisico-industrial]] · [[diseno-espacios-ciudad]] · [[diseno-sostenibilidad-circularidad]] · [[diseno-social-participativo]] — este nodo es su índice y criterio común.
 - [[behavioral-design-estado-disciplina|Behavioral design: estado de la disciplina y del mercado]] —
   node hermano y precedente metodológico directo: allí la crisis del nudge por sesgo de publicación,

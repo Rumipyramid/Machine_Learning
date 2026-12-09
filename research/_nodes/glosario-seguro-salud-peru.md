@@ -181,6 +181,8 @@ Por eso este glosario funciona mejor como parte de un sistema:
 
 ## Conexiones
 
+- [[emision-salud-colectiva-modelo-operativo|Emisión eficiente en salud colectiva]] — cómo pesan el crédito EPS y la capa simple en la emisión y la facturación de salud colectiva.
+- [[transformacion-procesos-salud-colectiva-rimac|Transformación de procesos de salud colectiva (AS IS interno)]] — cómo el 2.25% y la EPS complican la facturación real.
 - [[seguros-comportamiento-mundo-peru|Comportamiento y mercado global de seguros]] — la falta de
   información/comprensión es la causa #1 de desconfianza en Perú (§3.3 de ese node); este
   glosario es una respuesta directa a esa brecha.

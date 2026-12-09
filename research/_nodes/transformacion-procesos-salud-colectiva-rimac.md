@@ -1,0 +1,298 @@
+# Transformación de procesos de Salud Colectiva (RIMAC) — primer análisis de dolores del AS IS interno
+
+> **🔒 Privacidad RIMAC · riesgo alto.** Información interna de RIMAC. En Pregúntale a Mu solo se ve con el código del ojo. Motivo: Análisis de dolores construido con entrevistas y sesiones internas de RIMAC: nombres y roles de colaboradores, cuentas de clientes, incidentes y cifras de la operación de salud colectiva. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
+> **Versión:** v1.0 · **Fecha:** 2026-12-09 · **Clasificación:** conocimiento interno RIMAC; no circular fuera del equipo.
+> **Alcance:** el proyecto nació para transformar la **emisión** y hoy abarca los **procesos y operaciones de salud
+> colectiva** completos: oferta, configuración, emisión, servicio en vigencia, facturación, cobranza y conciliación, en
+> EPS (planes médicos, SCTR Salud) y AMC (regular, oncológico colectivo, FOLA).
+> **Evidencia:** 4 entrevistas individuales (11, 17, 18 y 23 de noviembre de 2026), 4 sesiones de validación del AS IS
+> (noviembre de 2026), un diagrama AS IS de 2023 y 5 documentos de síntesis del equipo. Índice y transcripciones en
+> `research/_fuentes_internas/rimac-salud-colectiva/00_indice.md`.
+
+## Cómo leer este documento
+
+- **Todo es voz interna.** Hablan gerencias, jefaturas y operadores de RIMAC. Todavía no hablan empresas, brokers,
+  asegurados, TI, Postemisión ni el soporte de Cobranza.
+- **Las cifras son reportes de sesión.** Nadie revisó logs ni expedientes. Algunas cifras no cuadran entre sí (ver §5).
+- **Fuerza de la evidencia.** *Fuerte*: lo cuentan tres o más personas de áreas distintas, con casos. *Media*: dos
+  personas, o una con caso documentado. *Débil*: una sola voz.
+- **Perspectivas.** Cada dolor indica a quién le cuesta: **A** aseguradora, **E** empresa cliente (RR. HH., finanzas,
+  colaboradores), **B** broker.
+- **Qué agrega este análisis.** El informe «Tres voces» (19-nov) y el anexo del MD madre ya analizaron cada fuente por
+  separado. Aquí se cruzan por primera vez las ocho voces con la entrevista de Karla Mori (23-nov) y con el diagrama de
+  2023.
+
+## 1. Resumen ejecutivo
+
+**Tesis.** Los dolores no nacen en emisión. Nacen en la venta y en los traspasos, y se pagan en el día 1 de vigencia, en
+la primera factura y en la cobranza. RIMAC vende un contrato a medida y lo opera como una fábrica estándar. Lo que el
+proceso no captura, lo absorben personas, Excel y escalamientos.
+
+Siete hallazgos:
+
+1. **La promesa comercial se pierde en el traspaso.** El 2.25%, la validación previa a la factura, la orden de compra, el
+   oncológico vendido en paquete y las condiciones de personas clave no tienen un campo donde viajar. Aparecen recién en
+   la implementación o en la primera factura. *Fuerte · A, E, B.*
+2. **En venta nueva, el día 1 de vigencia falla de forma sistemática.** Karla ganó tres cuentas en noviembre y las tres
+   tuvieron problemas de emisión. En una, 310 colaboradores nuevos estuvieron 11 días sin cobertura. En otra, el
+   oncológico seguía sin emitirse una semana después. Se enteraron cuando un asegurado estaba en la puerta de la clínica.
+   *Fuerte · E, A.*
+3. **Nadie es dueño del proceso de punta a punta.** Una solicitud pasa por cinco o seis estaciones. Cada una tiene su
+   propio acuerdo de nivel de servicio y nadie ve el estado completo. Un error en un paso se corrige recorriendo cinco
+   pasos. *Fuerte · A, B.*
+4. **RIMAC entrega documentos que el cliente no puede pagar.** Una factura por cada movimiento, sin compensar altas y
+   bajas, y los productos del mismo cliente salen por canales distintos. El cliente programa el pago con el paquete
+   completo: una factura de S/ 200 mil quedó retenida por otra de S/ 20 mil. *Fuerte · E, B, A.*
+5. **Buena parte de la cartera vencida no es deuda.** Son errores de emisión, facturación o aplicación del pago que
+   reaparecen como morosidad. Rehacer una factura reinicia el plazo de 30 días. Una regla de anulación mal especificada
+   anuló pólizas en noviembre y obligó a rehabilitarlas a mano. *Fuerte · A, E.*
+6. **Los sistemas ponen el techo y el conocimiento está concentrado.** El sistema de configuración falla con cuentas
+   complejas. El core tiene un tope de 1,000 cuentas por descarga y rechaza la letra Ñ. Las mejoras quedan estancadas en
+   tickets. *Media-fuerte · A.*
+7. **Los mismos dolores ya estaban escritos en 2023.** El diagrama AS IS de ese año registra el input variable, la trama
+   manual, el workflow que no se puede editar y los endosos que quedan sin facturar. El problema no es la falta de
+   diagnóstico, sino la falta de dueño y de medición. *Media · A.*
+
+**Lo que implica para el To Be.** La consigna del proyecto es automatizar solo lo que agrega valor. Buena parte del
+trabajo manual de hoy existe para tapar un defecto previo. Esto incluye copiar PDF, convertir tramas a TXT, cruzar Excel
+de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se automatiza.
+
+## 2. Los dolores, uno por uno
+
+### D1 · La promesa viaja sin contenedor
+
+- **Qué se reporta.**
+  - Configuración recibe un checklist del que, según Rut, «buena parte de la información no es completa».
+  - Flor descubre el 2.25% y la cobertura especial de un gerente general recién en la implementación.
+  - Kevin y Francisco describen cuentas que validan la población antes de la factura o piden orden de compra.
+  - Cecilia cuenta un caso: el broker prometió subir la factura al portal del cliente y RIMAC terminó haciéndolo con una
+    excepción de Gerencia General.
+  - Karla compromete flujos para pacientes crónicos que nadie sabe dibujar.
+  - El diagrama de 2023 ya decía que «el input de la información llega de maneras muy variables».
+- **Dónde nace / dónde duele.** Nace en la cotización y la adjudicación. Duele en configuración, en la primera
+  liquidación (ventana del día 20 al último día hábil), en la cobranza y en la relación con RR. HH.
+- **Mecanismo.** No hay un objeto que comercial, operaciones y cobranza lean igual. Quien promete cobra el beneficio,
+  porque gana la cuenta. Quien cumple paga el costo: el retrabajo, la excepción o el fin de semana.
+- **Evidencia.** Fuerte: 4 entrevistas, sesiones de configuración y facturación, y el diagrama de 2023.
+
+### D2 · El día 1 de vigencia: cinco días, todos a la vez
+
+- **Qué se reporta.**
+  - El concurso normativo de venta nueva cierra cinco días antes de la vigencia. Varios cierran el mismo día y los
+    clientes confirman entre el 25 y el 28 (Kevin).
+  - La trama llega el 30 o el 31 (Flor).
+  - Emisión estima que tres de cada cinco tramas traen inconvenientes. Los nombres con Ñ se afilian a mano desde una
+    migración.
+  - El oncológico sale después de la EPS porque son dos razones sociales y se prioriza la EPS (Kevin, Karla).
+  - Karla da tres casos de noviembre:
+    - La EPS de una cuenta grande se emitió a tiempo solo porque ella y un comercial persiguieron la prioridad.
+    - Otra cuenta se emitió una semana tarde.
+    - Una ampliación de 310 personas se emitió el 11, con vigencia retroactiva al 1. Se cobra desde el 1 aunque no hubo
+      cobertura.
+- **Dónde nace / dónde duele.** Nace en el calendario normativo, en el broker y en la aseguradora saliente. Duele en el
+  colaborador que llega a la clínica y figura «anulado», y en RR. HH., que recibe la queja.
+- **Costo oculto.** Pases de atención y cartas de garantía sin sistema, con llamadas a clínicas un sábado.
+  - Karla advierte un **riesgo regulatorio**: la demora en sí no se sanciona, pero sí el perjuicio a un paciente que no
+    recibió atención.
+  - El cliente queda insatisfecho incluso cuando nadie fue a la clínica, porque «el cliente se dio cuenta».
+- **Capacidad.** Karla plantea la pregunta que nadie ha medido. Su meta de venta equivale a unos 4,000 usuarios nuevos y
+  «con 2,000 no puedo». La capacidad se planifica en soles de prima, pero el trabajo lo consumen los afiliados y los
+  trámites.
+- **Evidencia.** Fuerte: Flor, Kevin, Karla y la sesión de emisión.
+
+### D3 · Un proceso partido en estaciones, sin dueño ni trazabilidad
+
+- **Qué se reporta.**
+  - **Karla:** cinco o seis estaciones crean un plan, cada una con su ANS, y algo que podría tomar dos días toma una
+    semana. Desde el workflow solo ve en qué área está la solicitud, no si está detenida, negada o anulada. Para ella,
+    «liquidación, facturación y cobranza son tres entes [y] ninguno sabe del otro».
+  - **Rut:** el Workflow Salud solo sirve para EPS. AMC, FOLA, oncológico y las excepciones de EPS entran por un Back
+    Office de trámites independientes. El supervisor asigna los trámites a mano desde un Excel.
+  - **Cobranza:** Facturación no sabe cuántas facturas llegan al cliente.
+- **Mecanismo.** La experiencia del cliente reproduce la estructura interna: dos razones sociales, dos puertas de entrada
+  y equipos por etapa. Cada área optimiza su tramo y el resultado para el cliente no tiene dueño. Una cuenta ganada en
+  noviembre se rescató gracias a que Karla «atiende teléfonos».
+- **Evidencia.** Fuerte: Karla, Cecilia, las sesiones de configuración y cobranza, y el diagrama de 2023, donde el
+  workflow «no permite involucrar a más de una persona».
+
+### D4 · Documentos que no sirven para pagar
+
+- **Qué se reporta.**
+  - Cada endoso genera su propia factura, y un cliente puede recibir cinco o seis al día (Less, Yoli).
+  - En el mes de renovación no se compensan altas y bajas: sale una factura y una nota de crédito por separado (Cecilia).
+  - La EPS se factura en masa al inicio del mes. FOLA y oncológico van por el canal de Rímac Seguros, con «facturas
+    adelantadas» que tardan cuatro o cinco días.
+  - Se negoció con un corredor grande un calendario de dos cortes, el que usa el mercado: masiva el día 1 y endosos el
+    20 o 25. Hubo que retroceder porque el sistema no lo soportaba.
+  - La masiva EPS debería cerrar en 5 días hábiles y hoy toma 6 o 7. El core tiene un tope de 1,000 cuentas por descarga
+    y copiar los PDF toma 2.5 a 3 días.
+  - El despacho automático lleva meses en un ticket (Francisco).
+- **Del lado del cliente.** Registra las facturas una por una, deja algunas sin registrar y se atrasa (Yoli). Programa el
+  pago cuando tiene el paquete completo: una EPS de S/ 200 mil esperó por una FOLA de S/ 20 mil (Less).
+- **Evidencia.** Fuerte: las sesiones de facturación y cobranza, Cecilia, Karla y Kevin. El impacto en la caja es
+  directo.
+
+### D5 · Cartera que no es deuda
+
+- **Qué se reporta.**
+  - Less: «no es que no quiera pagar… hay que ordenar atrás un tema que nace en la emisión o en la facturación». Hay
+    liquidaciones que no se facturan en el mes y llegan juntas al mes siguiente, lo que desordena la cobranza.
+  - Francisco: cinco o seis de cada diez casos que llegan a Facturación son reversiones. Anular una factura toma 4 o 5
+    días por la vía regular, más 3 días en Facturación, y el nuevo documento reinicia los 30 días.
+  - Yoli: un abono que no concilia vuelve el mes siguiente como deuda. La cartera tiene un día de rezago y no muestra
+    saldos a favor, así que hay que verificar cada caso en el core antes de contactar.
+  - Cecilia: la regla nueva de anulación contó los endosos como cuotas impagas. Hubo un fin de semana de rehabilitaciones
+    manuales, y después «empezaron a buscar los culpables».
+  - Kevin: PYME es el segmento con más provisión de cobranza dudosa. El año anterior se hizo un estudio porque «faltaba
+    plata en la caja».
+- **Mecanismo.** Gestionar la cartera por saldo y antigüedad mezcla deuda real con errores internos. Para la empresa, que
+  le cobren por un error de RIMAC o que pierda cobertura por él daña la confianza más que una demora.
+- **Evidencia.** Fuerte: Cobranza, Facturación, Cecilia y Kevin.
+
+### D6 · El sistema como techo
+
+- **Qué se reporta.**
+  - En el sistema de configuración (SAS), las cuentas complejas generan coberturas nulas y errores. Hay que empezar de
+    nuevo o esperar a soporte (Rut).
+  - Todo plan se crea copiando otro. El módulo base de coberturas está desactualizado.
+  - El core de salud tiene tope de descargas, rechaza la Ñ y se volvió lento tras la migración a la nube.
+  - El equipo de TI heredado responde «no se puede» sin explicar por qué (Cecilia).
+  - El workflow no deja corregir los datos del cliente ni el contrato una vez iniciado el trámite (diagrama de 2023).
+- **Cuidado.** La lectura sobre TI viene de una sola voz y en caliente, tras el incidente. TI todavía no fue escuchado.
+- **Evidencia.** Media-fuerte.
+
+### D7 · Configuración artesanal sobre una base que cambia cada mes
+
+- **Qué se reporta.**
+  - Los moldes estándar cambian todos los meses por altas y bajas de prestadores, redes y copagos (Rut).
+  - Una cuenta compleja toma hasta dos días; una simple, de una a cuatro horas.
+  - Si se renueva demasiado temprano, la carga de nuevos prestadores deja desfases que terminan en pases y autorizaciones.
+  - Lo que se configura mal lo ve la clínica como verdadero y es lo que va a cobrar.
+  - En renovación, elegir mal un código de plan mueve a toda una población. La misma persona que la configura hace la
+    revisión final (sesión de emisión).
+- **Evidencia.** Media: una voz principal por tramo, con Karla, que confirma que la parametrización por capas retrasa a
+  los equipos.
+
+### D8 · Los héroes tapan el sistema
+
+- **Qué se reporta.**
+  - Flor consigue prioridad por amistades de su etapa en brokers y escribe temprano porque a las cinco nadie responde.
+  - Karla dice que hace falta «un recurso adicional para pedir que se le dé prioridad a un servicio que de por sí debería
+    ser fluido».
+  - Las PYME directas las gestionan una persona y dos analistas por correo: un descanso médico «reventó todo» (Kevin).
+  - El Hub de Soluciones EPS ya corrige la búsqueda del aprobador más favorable, aunque puede volverse el nuevo cuello de
+    botella.
+- **Mecanismo.** El arreglo resuelve el caso y esconde la causa. El nivel de servicio depende de quién escala.
+- **Evidencia.** Fuerte.
+
+### D9 · Incentivos que fabrican la fuga en la renovación
+
+- **Qué se reporta.**
+  - Se cotiza con un censo recortado, sin los mayores de 50, y el ajuste de edad aparece al renovar. El broker lo usa para
+    llevarse la cuenta (Flor).
+  - Tras dos años de ajustes, el cliente espera 0% o la inflación (Kevin).
+- **Evidencia.** Media. Es relevante porque, según Kevin, la renovación pesa mucho más que la venta nueva: unos 40
+  millones de venta nueva al año frente a una cartera de unos 1,700.
+
+### D10 · No hay onboarding para RR. HH. ni para los colaboradores
+
+- **Qué se reporta.**
+  - No existe un proceso estándar de bienvenida.
+  - No hay correos de los asegurados para entregarles el plan.
+  - Los pacientes crónicos que migran no tienen un flujo definido (Karla).
+- **Por qué importa.** Salud colectiva tiene dos usuarios: el decisor (RR. HH., finanzas o gerencia general) y el
+  colaborador, que **vota** en la elección de EPS. Según Karla, buena parte de ellos tiene entre 40 y 55 años y no se
+  autogestiona. Para que vuelvan a votar por RIMAC, la información tiene que ser clara y llegar por varios canales.
+  Coincide con la votación que describe Flor y con las barreras de salida que plantea Kevin.
+- **Evidencia.** Débil-media: una voz directa y dos indirectas.
+
+## 3. Mapa: dónde nace y dónde se manifiesta
+
+| Dolor | Nace en | Se manifiesta en | A | E | B | Evidencia |
+| --- | --- | --- | :-: | :-: | :-: | --- |
+| D1 Promesa sin contenedor | Cotización, adjudicación | Configuración, primera factura, cobranza | ● | ● | ● | Fuerte |
+| D2 Día 1 de vigencia | Calendario normativo, trama, capacidad | Clínica, RR. HH., pases | ● | ● | ○ | Fuerte |
+| D3 Sin dueño ni trazabilidad | Diseño organizacional, dos puertas | Todas las etapas | ● | ○ | ● | Fuerte |
+| D4 Documentos no pagables | Reglas de facturación, sistema | Programación de pago del cliente | ● | ● | ● | Fuerte |
+| D5 Cartera que no es deuda | Emisión, facturación, aplicación | Cobranza, caja, confianza | ● | ● | ○ | Fuerte |
+| D6 Sistema como techo | Sistemas heredados | Configuración, emisión, facturación | ● | ○ | ○ | Media-fuerte |
+| D7 Configuración artesanal | Moldes mensuales, SAS | Clínica, renovación | ● | ● | ○ | Media |
+| D8 Héroes | Ausencia de señal de prioridad | Servicio por lotería | ● | ● | ● | Fuerte |
+| D9 Incentivos y renovación | Metas de venta, censo | Fuga de cuentas en renovación | ● | ● | ● | Media |
+| D10 Sin onboarding | Fin de la venta | Votación y experiencia del colaborador | ○ | ● | ○ | Débil-media |
+
+● impacto directo · ○ impacto indirecto o no reportado
+
+## 4. Lectura transversal
+
+1. **Aguas arriba se crea, aguas abajo se paga.** Siete de los diez dolores nacen antes de emisión: en la cotización, en
+   la promesa, en el calendario o en el traspaso. Mejorar emisión sola deja intacto el origen. Cecilia lo resume:
+   mejorar la pantalla del broker sin tocar lo de adentro «no es la mascarita».
+2. **Se mide la etapa, nadie mide el resultado.** Hoy se cuentan minutos por inclusión, días de masiva y prima. Nadie
+   mide los cuatro hitos que vive el cliente:
+   - afiliados activos el día 1 con el plan correcto;
+   - primera factura utilizable;
+   - paquete completo para pagar;
+   - pago aplicado.
+
+   El MD madre ya los propone como métricas.
+3. **«Apto», «enviado» y «abonado» parecen cierres, pero no lo son.** Un afiliado apto puede seguir sin estar activo. Una
+   factura enviada puede no estar registrada para pagar. Un pago abonado puede no estar aplicado. Cada equipo cierra su
+   estado y el cliente queda en el hueco entre dos estados.
+4. **La capacidad se planifica en soles y se consume en personas.** La meta comercial se fija en prima, pero el trabajo lo
+   generan los afiliados, los movimientos y las tramas. Cuentas de prima alta por persona esconden carga operativa.
+5. **Persistencia.** Los dolores del diagrama de 2023 siguen en 2026. Kevin recuerda además una reorganización anunciada
+   que no se ejecutó. Hay riesgo de escepticismo, y conviene entregar victorias visibles temprano.
+
+### Relación con las hipótesis del estudio (plan JTBD y desk research)
+
+| Hipótesis | Lectura con la evidencia interna |
+| --- | --- |
+| H2 · Los dolores se concentran en suscripción, emisión y renovación | **Parcial.** Se concentran en los **traspasos** y se extienden a facturación y cobranza, que el plan trataba como efecto indirecto. |
+| H6 · Los movimientos en vigencia generan reprocesos en facturación y cobranza | **Respaldada internamente** (D4, D5). Falta la voz del cliente. |
+| H7 · Soluciones paralelas (Excel, correo, WhatsApp) | **Respaldada del lado interno:** Excel de asignación, de cartera y de facturación, correos y Teams. Del lado del cliente aún no hay evidencia. |
+| H8 · Poca visibilidad de la empresa en cuentas intermediadas | **Ampliada:** el broker participa en 19 de los 48 pasos del AS IS, incluida la facturación y la cobranza. |
+| H9-H10 · El broker evalúa el esfuerzo operativo y su imagen ante el cliente | **Señales indirectas:** brokers chicos piden integración; un broker grande no pudo ordenar su calendario por el sistema de RIMAC. Hace falta la voz del broker. |
+| H12 · Persona natural vs. agencia | Sin evidencia interna nueva. |
+
+## 5. Vacíos y cifras a confirmar
+
+- **Voces que faltan:** empresas (RR. HH., cuentas por pagar), brokers por tamaño, asegurados, TI, Postemisión, soporte
+  de Cobranza (aplicación y conciliación), PYME directa, implants.
+- **Transcripciones que faltan:** Kevin parte 1 con hablantes, Kevin parte 2 y la sesión de alineamiento inicial.
+- **Datos que faltan:** volumetría y rechazos de tramas por día del mes; porcentaje de afiliados activos el día 1;
+  reversiones por causa; tiempo entre abono y aplicación. La dueña de esos datos es Priscila.
+- **Cifras que no cuadran:**
+  - Francisco dice que la masiva cubre «el 80%». Sus propios números (9,670 masivas de 10,425 cuentas, 755 no masivas)
+    darían cerca de 93% masiva y 7% no masiva.
+  - Kevin menciona 3 y 30 millones de venta presupuestada para AMC PYME.
+  - Karla habla de 7 millones al mes y luego de 15 millones, ambos equivalentes a 4,000 usuarios.
+  - Cobranza ubica el fin de la masiva hacia el día 10.
+
+## 6. Próximos pasos sugeridos
+
+1. **Medir los cuatro hitos del cliente** con datos de Priscila. Sin ellos, cualquier priorización se apoya en
+   testimonios.
+2. **Hacer un análisis sin culpables del incidente de anulaciones de noviembre.** Es el mapa más fresco de cómo una
+   regla de negocio se traduce mal al sistema.
+3. **Rastrear tres casos de punta a punta:**
+   - una venta nueva EPS con oncológico (los casos de Karla son candidatos);
+   - una renovación con cambio de código de plan;
+   - una cuenta que paga EPS junto con FOLA.
+4. **Diseñar la ficha de particularidades** (D1) como primera victoria visible. Debe incluir el 2.25%, la validación
+   previa, la orden de compra, las personas clave, los beneficios y el paquete multiproducto.
+5. **Llevar al campo con clientes y brokers** las preguntas que la voz interna no puede responder:
+   - qué vive RR. HH. el día 1;
+   - cómo programa el pago cuentas por pagar;
+   - cuánto esfuerzo le cuesta al broker cada trámite.
+
+## Conexiones
+
+- [[emision-salud-colectiva-modelo-operativo]] — desk research externo sobre emisión eficiente en salud colectiva: los
+  modelos de procesamiento directo, de facturación consolidada y de datos de altas y bajas contrastan con D2, D4 y D5.
+- [[mecanismos-seguros-salud]] — presión de costo médico detrás del shock de renovación (D9).
+- [[glosario-seguro-salud-peru]] — EPS, crédito EPS (2.25%), EsSalud y términos de póliza en lenguaje claro.
+- [[seguros-comportamiento-mundo-peru]] — confianza del cliente peruano y efecto del broker (D5, D8).
+- [[futuro-asesores-seguros-venta-digital]] — el rol del intermediario frente a la automatización (D3, D8).

@@ -78,6 +78,13 @@
    "design": false
   },
   {
+   "id": "emision-salud-colectiva-modelo-operativo",
+   "type": "node",
+   "lines": 484,
+   "cites": 61,
+   "design": false
+  },
+  {
    "id": "evaluacion-calidad-agentes-conversacionales-ia",
    "type": "node",
    "lines": 259,
@@ -101,14 +108,14 @@
   {
    "id": "futuro-asesores-seguros-venta-digital",
    "type": "node",
-   "lines": 393,
+   "lines": 395,
    "cites": 23,
    "design": false
   },
   {
    "id": "glosario-seguro-salud-peru",
    "type": "node",
-   "lines": 198,
+   "lines": 200,
    "cites": 6,
    "design": false
   },
@@ -150,7 +157,7 @@
   {
    "id": "mecanismos-seguros-salud",
    "type": "node",
-   "lines": 360,
+   "lines": 362,
    "cites": 57,
    "design": false
   },
@@ -171,7 +178,7 @@
   {
    "id": "palancas-captura-valor-seguros",
    "type": "node",
-   "lines": 87,
+   "lines": 88,
    "cites": 25,
    "design": false
   },
@@ -199,16 +206,23 @@
   {
    "id": "seguros-comportamiento-mundo-peru",
    "type": "node",
-   "lines": 359,
+   "lines": 361,
    "cites": 35,
    "design": false
   },
   {
    "id": "tendencias-diseno-innovacion",
    "type": "node",
-   "lines": 1128,
+   "lines": 1129,
    "cites": 276,
    "design": true
+  },
+  {
+   "id": "transformacion-procesos-salud-colectiva-rimac",
+   "type": "node",
+   "lines": 299,
+   "cites": 0,
+   "design": false
   },
   {
    "id": "transicion-venta-fria-a-opt-in",
@@ -11260,6 +11274,537 @@
    "autor": "Digital Insurance LatAm (patrocinado por Mapfre)",
    "anio": "2021",
    "huerfana": false
+  },
+  {
+   "id": "F-1225",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Newest enhancements to Data Exchange Standards (LDEx) allow enrollment in all employee benefits plans",
+   "autor": "LIMRA",
+   "anio": "2022",
+   "huerfana": false
+  },
+  {
+   "id": "F-1226",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "LDEx battle card",
+   "autor": "LIMRA",
+   "anio": "2022",
+   "huerfana": false
+  },
+  {
+   "id": "F-1227",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Obamacare 834 error rate falls from 25 percent to 10 percent",
+   "autor": "CMS vía The New Republic / Benton",
+   "anio": "2013",
+   "huerfana": false
+  },
+  {
+   "id": "F-1228",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Harris Poll reveals consumer impact of bad data in employee benefits",
+   "autor": "The Harris Poll (encargo de Noyo)",
+   "anio": "2022",
+   "huerfana": false
+  },
+  {
+   "id": "F-1229",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "Why keeping carriers in sync with enrollment data is harder than it looks",
+   "autor": "Impakter",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1230",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Workplace Benefits Broker Survey",
+   "autor": "Wellfleet & EIS Group",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1231",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "It's Not All About Comp Anymore",
+   "autor": "LIMRA vía InsuranceNewsNet",
+   "anio": "s.f.",
+   "huerfana": false
+  },
+  {
+   "id": "F-1232",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Workplace benefits technology study",
+   "autor": "LIMRA & EY",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1233",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The future of group life insurance in the United States",
+   "autor": "McKinsey & Company",
+   "anio": "~2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1234",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "AIG Canada A&H deploys EIS core insurance software for its group benefits business",
+   "autor": "EIS Group",
+   "anio": "s.f.",
+   "huerfana": false
+  },
+  {
+   "id": "F-1235",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "How leading insurers launch new products faster",
+   "autor": "Duck Creek",
+   "anio": "s.f.",
+   "huerfana": false
+  },
+  {
+   "id": "F-1236",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Group insurers' need for speed to market",
+   "autor": "Vitech (cita encuesta Novarica)",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1237",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "CareFirst BlueCross BlueShield customer case study",
+   "autor": "Pegasystems",
+   "anio": "s.f.",
+   "huerfana": false
+  },
+  {
+   "id": "F-1238",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "Ushur unveils AI-powered automation for group benefits quoting and RFP intake",
+   "autor": "Ushur",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1239",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "Intelligent underwriting: strategic business value for group, voluntary and worksite insurers",
+   "autor": "Majesco",
+   "anio": "s.f.",
+   "huerfana": false
+  },
+  {
+   "id": "F-1240",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Small Group Medical Underwriting Guidelines",
+   "autor": "Milliman",
+   "anio": "s.f.",
+   "huerfana": false
+  },
+  {
+   "id": "F-1241",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "A practical approach to assigning credibility for group medical insurance pricing",
+   "autor": "Society of Actuaries",
+   "anio": "2015",
+   "huerfana": false
+  },
+  {
+   "id": "F-1242",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Finding success across the insurance value chain / commercial insurance transformation",
+   "autor": "Capco (cita Novarica)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1243",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "SulAmérica traz novidade para planos empresariais de saúde e odonto (y nota sobre plataforma Acelera)",
+   "autor": "SulAmérica vía Revista Apólice",
+   "anio": "2022",
+   "huerfana": false
+  },
+  {
+   "id": "F-1244",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Bradesco simplifica contratação de seguro saúde com tecnologia",
+   "autor": "Bradesco Saúde vía Revista Apólice",
+   "anio": "2022",
+   "huerfana": false
+  },
+  {
+   "id": "F-1245",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "RN 309/2012 — agrupamento de contratos coletivos (pool de risco); nota técnica 2013",
+   "autor": "ANS (Agência Nacional de Saúde Suplementar)",
+   "anio": "2012-2013",
+   "huerfana": false
+  },
+  {
+   "id": "F-1246",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Manual do corretor (abril y diciembre 2025)",
+   "autor": "Alice (operadora de salud)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1247",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Sami capta R$90M e aposta em novo canal de vendas via corretores",
+   "autor": "Sami vía Revista Apólice / Brazil Journal",
+   "anio": "2020-2023",
+   "huerfana": false
+  },
+  {
+   "id": "F-1248",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Press room y cartas a accionistas 2025",
+   "autor": "Alan",
+   "anio": "2025-2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1249",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Betterfly cerró sus operaciones en Perú y otros cuatro países",
+   "autor": "Forbes Perú / Forbes Chile",
+   "anio": "2023, 2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1250",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "SUSEP publica novos prazos e regras para o Open Insurance; retrospectiva 2025",
+   "autor": "Demarest Advogados / Legismap",
+   "anio": "2024-2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1251",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Rippling launches direct carrier integrations with Guardian, MetLife and Unum; Sun Life joins (oct-2026)",
+   "autor": "Rippling; Guardian; Sun Life",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1252",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Alianzas de conectividad de datos de beneficios",
+   "autor": "Noyo; Ideon; Guardian; Sun Life",
+   "anio": "2020-2022",
+   "huerfana": false
+  },
+  {
+   "id": "F-1253",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "Integraciones 2025; transición de Ease a Employee Navigator",
+   "autor": "Employee Navigator / Warner Pacific",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1254",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Avisos de empleo: Group Operations Fulfillment, Benefit Services",
+   "autor": "Gusto",
+   "anio": "2025-2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1255",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Estudio de KYC y onboarding de clientes corporativos",
+   "autor": "Fenergo",
+   "anio": "2023",
+   "huerfana": false
+  },
+  {
+   "id": "F-1256",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Unlocking growth through pricing and quoting automation",
+   "autor": "Simon-Kucher",
+   "anio": "s.f.",
+   "huerfana": false
+  },
+  {
+   "id": "F-1257",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Portales de aseguradora vs. sistemas de agencia; integraciones API",
+   "autor": "Novarica; Celent (vía Insurance Journal e Insurance-Canada)",
+   "anio": "2009-2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1258",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Economics of Insurance Intermediaries (J. Risk Insur. 73(3):359-396; DOI 10.1111/j.1539-6975.2006.00180.x)",
+   "autor": "Cummins, J. D. & Doherty, N. A.",
+   "anio": "2006",
+   "huerfana": false
+  },
+  {
+   "id": "F-1259",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "Policy administration systems for group benefits not living up to expectations",
+   "autor": "FINEOS",
+   "anio": "2023",
+   "huerfana": false
+  },
+  {
+   "id": "F-1260",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "MetLife: group benefits and the AI transformation",
+   "autor": "PitchGrade (terceros)",
+   "anio": "s.f.",
+   "huerfana": false
+  },
+  {
+   "id": "F-1261",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Res. SBS N° 4143-2019, Reglamento de Gestión de Conducta de Mercado del Sistema de Seguros (y modificatorias 00277-2021, 01840-2022)",
+   "autor": "SBS",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1262",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Res. SBS N° 3201-2013, Reglamento para el uso de pólizas electrónicas",
+   "autor": "SBS",
+   "anio": "2013",
+   "huerfana": false
+  },
+  {
+   "id": "F-1263",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Res. SBS N° 7044-2013, Reglamento de Registro de Modelos de Pólizas y Requerimientos Mínimos de Notas Técnicas (citada en Res. 04208-2024 y ",
+   "autor": "SBS",
+   "anio": "2013",
+   "huerfana": false
+  },
+  {
+   "id": "F-1264",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Condiciones mínimas con aviso de renovación; comparativa de cláusulas Perú-Colombia",
+   "autor": "SBS (condiciones mínimas aprobadas) / Fundación MAPFRE",
+   "anio": "varios",
+   "huerfana": false
+  },
+  {
+   "id": "F-1265",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "EPS vs EsSalud; planes EPS",
+   "autor": "Trámites Perú (sobre Ley 26790)",
+   "anio": "s.f.",
+   "huerfana": false
+  },
+  {
+   "id": "F-1266",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Orientación T-Registro y PLAME; uso del crédito EPS",
+   "autor": "SUNAT; Noticiero Contable (foro)",
+   "anio": "2023-2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1267",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Política regulatoria de SUSALUD (y lineamientos de IAFAS)",
+   "autor": "SUSALUD",
+   "anio": "s.f.",
+   "huerfana": false
+  },
+  {
+   "id": "F-1268",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Res. de Superintendencia 124-2021-SUSALUD/S (registro de corredores de aseguramiento universal en salud); proyecto de lineamientos de cláusu",
+   "autor": "SUSALUD",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1269",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Nuevo Reglamento de la Ley de Protección de Datos Personales (DS 016-2024-JUS)",
+   "autor": "Garrigues; CMS; El Peruano",
+   "anio": "2024-2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1270",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Opinión Consultiva 013-2021-JUS/DGTAIPD — datos de salud de trabajadores",
+   "autor": "ANPD (MINJUSDH) vía LP Derecho",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1271",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Ley 27269 de Firmas y Certificados Digitales; DS 052-2008-PCM",
+   "autor": "Congreso de la República; PCM",
+   "anio": "2000, 2008",
+   "huerfana": false
+  },
+  {
+   "id": "F-1272",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Policy brief EsSalud",
+   "autor": "ComexPerú (datos SUSALUD)",
+   "anio": "s.f.",
+   "huerfana": false
+  },
+  {
+   "id": "F-1273",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Folleto Seguro Pyme Salud Base (feb-2026)",
+   "autor": "Pacífico Seguros",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1274",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Depósito de Pólizas",
+   "autor": "CMF Chile",
+   "anio": "s.f.",
+   "huerfana": false
+  },
+  {
+   "id": "F-1275",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Zurich lanza seguro complementario de vida y salud para pymes desde 5 empleados",
+   "autor": "Chócale.cl",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1276",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Ley de Instituciones de Seguros y de Fianzas, arts. 200-201 (extracto)",
+   "autor": "Congreso de la Unión (México)",
+   "anio": "—",
+   "huerfana": false
+  },
+  {
+   "id": "F-1277",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Benefits data moves to center of broker renewal talks",
+   "autor": "Gallagher vía Insurance Business",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1278",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "List bill vs self-admin; reportes de discrepancias; conciliación",
+   "autor": "Standard Insurance; Kaiser Permanente; Net@Work; GIC Massachusetts",
+   "anio": "varios",
+   "huerfana": false
+  },
+  {
+   "id": "F-1279",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Personalización y estandarización de planes de grupo",
+   "autor": "SOA (The Independent Consultant); Benefits Canada",
+   "anio": "2010; s.f.",
+   "huerfana": false
+  },
+  {
+   "id": "F-1280",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Coaseguro: art. 89 Ley del Contrato de Seguro; Reglamento de reaseguros y coaseguros; jurisprudencia colombiana",
+   "autor": "Congreso (Ley 29946); SBS; Pérez-Llorca / Asuntos Legales (Colombia)",
+   "anio": "2012; 2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1281",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "AVLA lanza Iglu, la nueva plataforma digital para corredores de seguros",
+   "autor": "Infomercado",
+   "anio": "2022",
+   "huerfana": false
+  },
+  {
+   "id": "F-1282",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Res. SBS 02107-2022 — aprobación Vida Grupo Betterfly",
+   "autor": "SBS vía Interseguro",
+   "anio": "2022",
+   "huerfana": false
+  },
+  {
+   "id": "F-1283",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Product standardization in small group markets (MD, NJ, MA, NY)",
+   "autor": "Rockefeller Institute of Government",
+   "anio": "s.f.",
+   "huerfana": false
   }
  ],
  "edges": [
@@ -11696,6 +12241,48 @@
    "recip": true
   },
   {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "futuro-asesores-seguros-venta-digital",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "glosario-seguro-salud-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "mecanismos-seguros-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "palancas-captura-valor-seguros",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "seguros-comportamiento-mundo-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "tendencias-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "transformacion-procesos-salud-colectiva-rimac",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
    "s": "evaluacion-calidad-agentes-conversacionales-ia",
    "t": "conducta-humano-ia",
    "k": "wikilink",
@@ -11829,6 +12416,12 @@
   },
   {
    "s": "futuro-asesores-seguros-venta-digital",
+   "t": "emision-salud-colectiva-modelo-operativo",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "futuro-asesores-seguros-venta-digital",
    "t": "material-visual-venta-consultiva",
    "k": "wikilink",
    "recip": true
@@ -11871,6 +12464,12 @@
   },
   {
    "s": "futuro-asesores-seguros-venta-digital",
+   "t": "transformacion-procesos-salud-colectiva-rimac",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "futuro-asesores-seguros-venta-digital",
    "t": "transicion-venta-fria-a-opt-in",
    "k": "wikilink",
    "recip": true
@@ -11878,6 +12477,12 @@
   {
    "s": "futuro-asesores-seguros-venta-digital",
    "t": "venta-vida-digital-hibrida-latam",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "glosario-seguro-salud-peru",
+   "t": "emision-salud-colectiva-modelo-operativo",
    "k": "wikilink",
    "recip": true
   },
@@ -11914,6 +12519,12 @@
   {
    "s": "glosario-seguro-salud-peru",
    "t": "tendencias-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "glosario-seguro-salud-peru",
+   "t": "transformacion-procesos-salud-colectiva-rimac",
    "k": "wikilink",
    "recip": true
   },
@@ -12087,6 +12698,12 @@
   },
   {
    "s": "mecanismos-seguros-salud",
+   "t": "emision-salud-colectiva-modelo-operativo",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mecanismos-seguros-salud",
    "t": "futuro-asesores-seguros-venta-digital",
    "k": "wikilink",
    "recip": true
@@ -12142,6 +12759,12 @@
   {
    "s": "mecanismos-seguros-salud",
    "t": "tendencias-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "transformacion-procesos-salud-colectiva-rimac",
    "k": "wikilink",
    "recip": true
   },
@@ -12244,6 +12867,12 @@
   {
    "s": "palancas-captura-valor-seguros",
    "t": "diseno-producto-digital",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "emision-salud-colectiva-modelo-operativo",
    "k": "wikilink",
    "recip": true
   },
@@ -12454,6 +13083,12 @@
   {
    "s": "seguros-comportamiento-mundo-peru",
    "t": "diseno-producto-fisico-industrial",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "emision-salud-colectiva-modelo-operativo",
    "k": "wikilink",
    "recip": true
   },
@@ -12543,6 +13178,12 @@
   },
   {
    "s": "seguros-comportamiento-mundo-peru",
+   "t": "transformacion-procesos-salud-colectiva-rimac",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
    "t": "transicion-venta-fria-a-opt-in",
    "k": "wikilink",
    "recip": true
@@ -12610,6 +13251,12 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "diseno-sostenibilidad-circularidad",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
+   "t": "emision-salud-colectiva-modelo-operativo",
    "k": "wikilink",
    "recip": true
   },
@@ -12700,6 +13347,36 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "venta-vida-digital-hibrida-latam",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
+   "t": "emision-salud-colectiva-modelo-operativo",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
+   "t": "futuro-asesores-seguros-venta-digital",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
+   "t": "glosario-seguro-salud-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
+   "t": "mecanismos-seguros-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
+   "t": "seguros-comportamiento-mundo-peru",
    "k": "wikilink",
    "recip": true
   },
@@ -18354,6 +19031,11 @@
    "k": "cita"
   },
   {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-847",
+   "k": "cita"
+  },
+  {
    "s": "conciencia-cuantica",
    "t": "F-848",
    "k": "cita"
@@ -18695,6 +19377,11 @@
   },
   {
    "s": "diseno-producto-digital",
+   "t": "F-905",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
    "t": "F-905",
    "k": "cita"
   },
@@ -20282,6 +20969,301 @@
    "s": "palancas-captura-valor-seguros",
    "t": "F-1224",
    "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1225",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1226",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1227",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1228",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1229",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1230",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1231",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1232",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1233",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1234",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1235",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1236",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1237",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1238",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1239",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1240",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1241",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1242",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1243",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1244",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1245",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1246",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1247",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1248",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1249",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1250",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1251",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1252",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1253",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1254",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1255",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1256",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1257",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1258",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1259",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1260",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1261",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1262",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1263",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1264",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1265",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1266",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1267",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1268",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1269",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1270",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1271",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1272",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1273",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1274",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1275",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1276",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1277",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1278",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1279",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1280",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1281",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1282",
+   "k": "cita"
+  },
+  {
+   "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1283",
+   "k": "cita"
   }
  ],
  "meta": {
@@ -20611,9 +21593,22 @@
     }
    },
    {
+    "fecha": "2026-11-09",
+    "nuevas": 59,
+    "acumuladas": 1168,
+    "AB": 19,
+    "rigor": {
+     "C": 16,
+     "D": 15,
+     "E": 9,
+     "B": 18,
+     "A": 1
+    }
+   },
+   {
     "fecha": "2026-11-30",
     "nuevas": 5,
-    "acumuladas": 1114,
+    "acumuladas": 1173,
     "AB": 5,
     "rigor": {
      "A": 3,
@@ -20623,7 +21618,7 @@
    {
     "fecha": "2026-12-05",
     "nuevas": 3,
-    "acumuladas": 1117,
+    "acumuladas": 1176,
     "AB": 0,
     "rigor": {
      "D": 3
@@ -20632,7 +21627,7 @@
    {
     "fecha": "2026-12-06",
     "nuevas": 2,
-    "acumuladas": 1119,
+    "acumuladas": 1178,
     "AB": 2,
     "rigor": {
      "A": 2
@@ -20641,7 +21636,7 @@
    {
     "fecha": "2026-12-07",
     "nuevas": 4,
-    "acumuladas": 1123,
+    "acumuladas": 1182,
     "AB": 4,
     "rigor": {
      "A": 4
@@ -20650,7 +21645,7 @@
    {
     "fecha": "2026-12-08",
     "nuevas": 70,
-    "acumuladas": 1193,
+    "acumuladas": 1252,
     "AB": 29,
     "rigor": {
      "A": 19,
@@ -20663,7 +21658,7 @@
    {
     "fecha": "2026-12-09",
     "nuevas": 30,
-    "acumuladas": 1223,
+    "acumuladas": 1282,
     "AB": 11,
     "rigor": {
      "A": 8,
@@ -20674,3735 +21669,6 @@
    }
   ],
   "hist": [
-   {
-    "fuentes": 0,
-    "rigor": {},
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-06-21",
-    "commit": "2997753",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 5,
-    "rigor": {
-     "B": 2,
-     "A": 1,
-     "C": 1,
-     "D": 1
-    },
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-06-22",
-    "commit": "3e89dce",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 0,
-    "rigor": {},
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-06-23",
-    "commit": "715bccb",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 15,
-    "rigor": {
-     "B": 5,
-     "A": 4,
-     "C": 3,
-     "D": 3
-    },
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-06-25",
-    "commit": "c456024",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 0,
-    "rigor": {},
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-06-28",
-    "commit": "40a3ad9",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 15,
-    "rigor": {
-     "B": 5,
-     "A": 4,
-     "C": 3,
-     "D": 3
-    },
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-06-29",
-    "commit": "6b05da2",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 66,
-    "rigor": {
-     "B": 11,
-     "A": 26,
-     "C": 10,
-     "D": 19
-    },
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-07-06",
-    "commit": "9e36a2c",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 77,
-    "rigor": {
-     "B": 15,
-     "A": 26,
-     "C": 13,
-     "D": 23
-    },
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-07-08",
-    "commit": "739861d",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 95,
-    "rigor": {
-     "B": 16,
-     "A": 34,
-     "C": 15,
-     "D": 26,
-     "?": 3,
-     "E": 1
-    },
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-07-10",
-    "commit": "9dd75d5",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 116,
-    "rigor": {
-     "B": 22,
-     "A": 42,
-     "C": 18,
-     "D": 27,
-     "?": 4,
-     "E": 3
-    },
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-07-11",
-    "commit": "832cc6b",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 27,
-    "rigor": {
-     "B": 6,
-     "A": 11,
-     "C": 6,
-     "D": 4
-    },
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-07-12",
-    "commit": "d1b3f1c",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 127,
-    "rigor": {
-     "B": 25,
-     "A": 48,
-     "C": 18,
-     "D": 29,
-     "?": 4,
-     "E": 3
-    },
-    "nodes": 5,
-    "outputs": 0,
-    "wikilinks": 14,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 62,
-    "fecha": "2026-07-13",
-    "commit": "773e9a2",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 138,
-    "rigor": {
-     "B": 28,
-     "A": 48,
-     "C": 20,
-     "D": 34,
-     "?": 4,
-     "E": 4
-    },
-    "nodes": 6,
-    "outputs": 0,
-    "wikilinks": 18,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 73,
-    "fecha": "2026-07-14",
-    "commit": "8c161fe",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 159,
-    "rigor": {
-     "B": 28,
-     "A": 61,
-     "C": 22,
-     "D": 38,
-     "?": 5,
-     "E": 5
-    },
-    "nodes": 7,
-    "outputs": 0,
-    "wikilinks": 20,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 93,
-    "fecha": "2026-07-15",
-    "commit": "e812f19",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 27,
-    "rigor": {
-     "B": 6,
-     "A": 11,
-     "C": 6,
-     "D": 4
-    },
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-07-16",
-    "commit": "6b5adbd",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 171,
-    "rigor": {
-     "B": 29,
-     "A": 68,
-     "C": 25,
-     "D": 39,
-     "?": 5,
-     "E": 5
-    },
-    "nodes": 8,
-    "outputs": 0,
-    "wikilinks": 25,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 95,
-    "fecha": "2026-07-17",
-    "commit": "4226b71",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 27,
-    "rigor": {
-     "B": 6,
-     "A": 11,
-     "C": 6,
-     "D": 4
-    },
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-07-18",
-    "commit": "a9e7d9c",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 171,
-    "rigor": {
-     "B": 29,
-     "A": 68,
-     "C": 25,
-     "D": 39,
-     "?": 5,
-     "E": 5
-    },
-    "nodes": 8,
-    "outputs": 0,
-    "wikilinks": 25,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 95,
-    "fecha": "2026-07-19",
-    "commit": "00e1c21",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 171,
-    "rigor": {
-     "B": 29,
-     "A": 68,
-     "C": 25,
-     "D": 39,
-     "?": 5,
-     "E": 5
-    },
-    "nodes": 9,
-    "outputs": 0,
-    "wikilinks": 29,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 95,
-    "fecha": "2026-07-20",
-    "commit": "2561161",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 179,
-    "rigor": {
-     "B": 31,
-     "A": 71,
-     "C": 25,
-     "D": 42,
-     "?": 5,
-     "E": 5
-    },
-    "nodes": 9,
-    "outputs": 0,
-    "wikilinks": 29,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 108,
-    "fecha": "2026-07-21",
-    "commit": "eb992b6",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 207,
-    "rigor": {
-     "B": 37,
-     "A": 73,
-     "C": 35,
-     "D": 51,
-     "?": 6,
-     "E": 5
-    },
-    "nodes": 10,
-    "outputs": 0,
-    "wikilinks": 36,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 141,
-    "fecha": "2026-07-22",
-    "commit": "3c3935e",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 217,
-    "rigor": {
-     "B": 38,
-     "A": 73,
-     "C": 38,
-     "D": 57,
-     "?": 6,
-     "E": 5
-    },
-    "nodes": 10,
-    "outputs": 0,
-    "wikilinks": 36,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 141,
-    "fecha": "2026-07-23",
-    "commit": "90e4fac",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 235,
-    "rigor": {
-     "B": 39,
-     "A": 85,
-     "C": 39,
-     "D": 59,
-     "?": 6,
-     "E": 7
-    },
-    "nodes": 13,
-    "outputs": 1,
-    "wikilinks": 52,
-    "derivaciones": 5,
-    "fuentes_citadas_en_nodes": 162,
-    "fecha": "2026-07-24",
-    "commit": "939d26e",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 235,
-    "rigor": {
-     "B": 39,
-     "A": 85,
-     "C": 39,
-     "D": 59,
-     "?": 6,
-     "E": 7
-    },
-    "nodes": 13,
-    "outputs": 1,
-    "wikilinks": 52,
-    "derivaciones": 5,
-    "fuentes_citadas_en_nodes": 162,
-    "fecha": "2026-07-25",
-    "commit": "19e6d94",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 328,
-    "rigor": {
-     "B": 47,
-     "A": 107,
-     "C": 63,
-     "D": 85,
-     "?": 11,
-     "E": 15
-    },
-    "nodes": 14,
-    "outputs": 1,
-    "wikilinks": 64,
-    "derivaciones": 5,
-    "fuentes_citadas_en_nodes": 242,
-    "fecha": "2026-07-26",
-    "commit": "9ee4d52",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 371,
-    "rigor": {
-     "B": 52,
-     "A": 122,
-     "C": 75,
-     "D": 96,
-     "?": 11,
-     "E": 15
-    },
-    "nodes": 14,
-    "outputs": 2,
-    "wikilinks": 65,
-    "derivaciones": 5,
-    "fuentes_citadas_en_nodes": 256,
-    "fecha": "2026-07-27",
-    "commit": "bf1df1e",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 379,
-    "rigor": {
-     "B": 56,
-     "A": 122,
-     "C": 78,
-     "D": 97,
-     "?": 11,
-     "E": 15
-    },
-    "nodes": 15,
-    "outputs": 2,
-    "wikilinks": 68,
-    "derivaciones": 5,
-    "fuentes_citadas_en_nodes": 264,
-    "fecha": "2026-07-28",
-    "commit": "1a68c70",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 398,
-    "rigor": {
-     "B": 62,
-     "A": 123,
-     "C": 84,
-     "D": 102,
-     "?": 11,
-     "E": 16
-    },
-    "nodes": 15,
-    "outputs": 2,
-    "wikilinks": 68,
-    "derivaciones": 5,
-    "fuentes_citadas_en_nodes": 283,
-    "fecha": "2026-07-29",
-    "commit": "ef3a2a3",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 398,
-    "rigor": {
-     "B": 62,
-     "A": 123,
-     "C": 84,
-     "D": 102,
-     "?": 11,
-     "E": 16
-    },
-    "nodes": 15,
-    "outputs": 2,
-    "wikilinks": 68,
-    "derivaciones": 5,
-    "fuentes_citadas_en_nodes": 283,
-    "fecha": "2026-07-30",
-    "commit": "02ad91d",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 398,
-    "rigor": {
-     "B": 62,
-     "A": 123,
-     "C": 84,
-     "D": 102,
-     "?": 11,
-     "E": 16
-    },
-    "nodes": 15,
-    "outputs": 2,
-    "wikilinks": 68,
-    "derivaciones": 5,
-    "fuentes_citadas_en_nodes": 283,
-    "fecha": "2026-07-31",
-    "commit": "d8aa4a2",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 398,
-    "rigor": {
-     "B": 62,
-     "A": 123,
-     "C": 84,
-     "D": 102,
-     "?": 11,
-     "E": 16
-    },
-    "nodes": 15,
-    "outputs": 2,
-    "wikilinks": 68,
-    "derivaciones": 5,
-    "fuentes_citadas_en_nodes": 283,
-    "fecha": "2026-08-01",
-    "commit": "c46dbd3",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 2,
-    "wikilinks": 69,
-    "derivaciones": 5,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-02",
-    "commit": "e2760b7",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 2,
-    "wikilinks": 69,
-    "derivaciones": 5,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-03",
-    "commit": "c00c843",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-05",
-    "commit": "552b433",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-06",
-    "commit": "d739018",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-07",
-    "commit": "22e9aee",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-08",
-    "commit": "daad3e9",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-09",
-    "commit": "5b9beab",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-10",
-    "commit": "3ead00f",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-12",
-    "commit": "a3f9789",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-13",
-    "commit": "8a90dc2",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-14",
-    "commit": "e0c9040",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-15",
-    "commit": "938a6a0",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-16",
-    "commit": "3acec5d",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-17",
-    "commit": "cf8c4a7",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-18",
-    "commit": "ccba768",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-19",
-    "commit": "bb8062c",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-20",
-    "commit": "e8ba645",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-21",
-    "commit": "6324fc0",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-22",
-    "commit": "8cc091a",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-23",
-    "commit": "396f4cc",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-24",
-    "commit": "4d6b7c5",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-25",
-    "commit": "c5aadfa",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-26",
-    "commit": "e68ecd4",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-27",
-    "commit": "29b2246",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-28",
-    "commit": "5612e59",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-29",
-    "commit": "a1450e0",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-30",
-    "commit": "0386d20",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-08-31",
-    "commit": "426eec7",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-01",
-    "commit": "a2807ae",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-02",
-    "commit": "3156ce7",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-03",
-    "commit": "f6292dc",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-04",
-    "commit": "bf1c531",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-05",
-    "commit": "e0a7da3",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-06",
-    "commit": "0cc2b76",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-07",
-    "commit": "6c7c30a",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-08",
-    "commit": "2937e16",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-09",
-    "commit": "856aaf0",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-10",
-    "commit": "fb4eefb",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-11",
-    "commit": "ff84439",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-12",
-    "commit": "45c1d02",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-13",
-    "commit": "19e967d",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-14",
-    "commit": "b8c3a63",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-15",
-    "commit": "5aeb9c3",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-16",
-    "commit": "350961c",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-17",
-    "commit": "3fa24e4",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-18",
-    "commit": "25729ee",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-19",
-    "commit": "debc81a",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-20",
-    "commit": "4237a35",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-21",
-    "commit": "0c40870",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-22",
-    "commit": "8fb9453",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-23",
-    "commit": "cefa920",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-24",
-    "commit": "8cafc4d",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-25",
-    "commit": "934aa0e",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-26",
-    "commit": "6100887",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-27",
-    "commit": "5498d78",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-28",
-    "commit": "e97eba6",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-29",
-    "commit": "26708c6",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-09-30",
-    "commit": "e76f4e9",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 468,
-    "rigor": {
-     "B": 76,
-     "A": 134,
-     "C": 100,
-     "D": 117,
-     "?": 13,
-     "E": 28
-    },
-    "nodes": 15,
-    "outputs": 4,
-    "wikilinks": 69,
-    "derivaciones": 8,
-    "fuentes_citadas_en_nodes": 352,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 9,
-      "refutada": 1,
-      "respaldada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 5,
-     "scale": {
-      "🟢": 15,
-      "🟡": 8,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 4,
-     "lines": 1800,
-     "cites": 167
-    },
-    "fecha": "2026-10-01",
-    "commit": "1b53c89",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 515,
-    "rigor": {
-     "B": 91,
-     "A": 139,
-     "C": 121,
-     "D": 121,
-     "?": 14,
-     "E": 29
-    },
-    "nodes": 16,
-    "outputs": 4,
-    "wikilinks": 84,
-    "derivaciones": 11,
-    "fuentes_citadas_en_nodes": 404,
-    "diseno": {
-     "hyp": {
-      "abierta": 19,
-      "parcial": 10,
-      "respaldada": 2,
-      "refutada": 1,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 1898,
-     "cites": 203
-    },
-    "fecha": "2026-10-02",
-    "commit": "e32e8e5",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 645,
-    "rigor": {
-     "B": 107,
-     "A": 179,
-     "C": 169,
-     "D": 143,
-     "?": 14,
-     "E": 33
-    },
-    "nodes": 17,
-    "outputs": 4,
-    "wikilinks": 96,
-    "derivaciones": 11,
-    "fuentes_citadas_en_nodes": 540,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2000,
-     "cites": 273
-    },
-    "fecha": "2026-10-03",
-    "commit": "d80e14b",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 740,
-    "rigor": {
-     "B": 110,
-     "A": 268,
-     "C": 171,
-     "D": 144,
-     "?": 14,
-     "E": 33
-    },
-    "nodes": 18,
-    "outputs": 4,
-    "wikilinks": 110,
-    "derivaciones": 11,
-    "fuentes_citadas_en_nodes": 636,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2001,
-     "cites": 274
-    },
-    "fecha": "2026-10-04",
-    "commit": "b635cd4",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 740,
-    "rigor": {
-     "B": 110,
-     "A": 268,
-     "C": 171,
-     "D": 144,
-     "?": 14,
-     "E": 33
-    },
-    "nodes": 18,
-    "outputs": 4,
-    "wikilinks": 110,
-    "derivaciones": 11,
-    "fuentes_citadas_en_nodes": 636,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2001,
-     "cites": 274
-    },
-    "fecha": "2026-10-05",
-    "commit": "643ba4f",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 528,
-    "rigor": {
-     "B": 96,
-     "A": 144,
-     "C": 123,
-     "D": 122,
-     "?": 14,
-     "E": 29
-    },
-    "nodes": 16,
-    "outputs": 4,
-    "wikilinks": 84,
-    "derivaciones": 11,
-    "fuentes_citadas_en_nodes": 423,
-    "diseno": {
-     "hyp": {
-      "abierta": 17,
-      "parcial": 13,
-      "refutada": 1,
-      "respaldada": 2,
-      "otra": 1
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 1948,
-     "cites": 259
-    },
-    "fecha": "2026-10-06",
-    "commit": "944e196",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 800,
-    "rigor": {
-     "B": 124,
-     "A": 287,
-     "C": 174,
-     "D": 167,
-     "?": 15,
-     "E": 33
-    },
-    "nodes": 19,
-    "outputs": 5,
-    "wikilinks": 116,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 694,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2001,
-     "cites": 274
-    },
-    "fecha": "2026-10-07",
-    "commit": "7d6f508",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 740,
-    "rigor": {
-     "B": 110,
-     "A": 268,
-     "C": 171,
-     "D": 144,
-     "?": 14,
-     "E": 33
-    },
-    "nodes": 18,
-    "outputs": 4,
-    "wikilinks": 110,
-    "derivaciones": 11,
-    "fuentes_citadas_en_nodes": 636,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2001,
-     "cites": 274
-    },
-    "fecha": "2026-10-08",
-    "commit": "686a858",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 800,
-    "rigor": {
-     "B": 124,
-     "A": 287,
-     "C": 174,
-     "D": 167,
-     "?": 15,
-     "E": 33
-    },
-    "nodes": 19,
-    "outputs": 5,
-    "wikilinks": 116,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 694,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2001,
-     "cites": 274
-    },
-    "fecha": "2026-10-09",
-    "commit": "de3c9ed",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 800,
-    "rigor": {
-     "B": 124,
-     "A": 287,
-     "C": 174,
-     "D": 167,
-     "?": 15,
-     "E": 33
-    },
-    "nodes": 19,
-    "outputs": 5,
-    "wikilinks": 116,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 694,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2001,
-     "cites": 274
-    },
-    "fecha": "2026-10-10",
-    "commit": "da11708",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 879,
-    "rigor": {
-     "B": 148,
-     "A": 299,
-     "C": 187,
-     "D": 195,
-     "?": 15,
-     "E": 35
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 142,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 770,
-    "diseno": {
-     "hyp": {
-      "abierta": 16,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2033,
-     "cites": 276
-    },
-    "fecha": "2026-10-11",
-    "commit": "614bf74",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 800,
-    "rigor": {
-     "B": 124,
-     "A": 287,
-     "C": 174,
-     "D": 167,
-     "?": 15,
-     "E": 33
-    },
-    "nodes": 19,
-    "outputs": 5,
-    "wikilinks": 116,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 694,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2001,
-     "cites": 274
-    },
-    "fecha": "2026-10-12",
-    "commit": "e54ba41",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 976,
-    "rigor": {
-     "B": 171,
-     "A": 319,
-     "C": 213,
-     "D": 217,
-     "?": 15,
-     "E": 41
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 158,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 870,
-    "diseno": {
-     "hyp": {
-      "abierta": 16,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 9,
-     "lines": 2215,
-     "cites": 373
-    },
-    "fecha": "2026-10-13",
-    "commit": "a2dacd5",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 800,
-    "rigor": {
-     "B": 124,
-     "A": 287,
-     "C": 174,
-     "D": 167,
-     "?": 15,
-     "E": 33
-    },
-    "nodes": 19,
-    "outputs": 5,
-    "wikilinks": 116,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 694,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2001,
-     "cites": 274
-    },
-    "fecha": "2026-10-14",
-    "commit": "0798365",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-10-15",
-    "commit": "d2adac5",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-10-16",
-    "commit": "c0a2c03",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-10-17",
-    "commit": "0c09965",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-10-18",
-    "commit": "2af3787",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-10-19",
-    "commit": "e34cc82",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-10-20",
-    "commit": "9ec515f",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-10-21",
-    "commit": "604f16e",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-10-22",
-    "commit": "a046a98",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-10-23",
-    "commit": "bbc486e",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-10-24",
-    "commit": "00d6d2e",
-    "fuente": "git"
-   },
    {
     "fuentes": 1064,
     "rigor": {
@@ -24518,196 +21784,6 @@
     "fuente": "git"
    },
    {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-10-28",
-    "commit": "91e3195",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-10-29",
-    "commit": "470c10c",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-10-30",
-    "commit": "ee1c4e7",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-10-31",
-    "commit": "64922fd",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-01",
-    "commit": "ee839a4",
-    "fuente": "git"
-   },
-   {
     "fuentes": 1064,
     "rigor": {
      "B": 195,
@@ -24743,196 +21819,6 @@
     },
     "fecha": "2026-11-02",
     "commit": "527a01c",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-03",
-    "commit": "b66993f",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-04",
-    "commit": "7d9fb5b",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-05",
-    "commit": "a8bbe6f",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-06",
-    "commit": "053c783",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-07",
-    "commit": "7a2df68",
     "fuente": "git"
    },
    {
@@ -24974,804 +21860,6 @@
     "fuente": "git"
    },
    {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-09",
-    "commit": "b36b1e2",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-10",
-    "commit": "fc88826",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-11",
-    "commit": "511088d",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-12",
-    "commit": "e7200f7",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-13",
-    "commit": "bd70c47",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-14",
-    "commit": "44c27d4",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-15",
-    "commit": "4bbb8f0",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-16",
-    "commit": "47a8f4e",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-17",
-    "commit": "5dda454",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-18",
-    "commit": "10e02eb",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-19",
-    "commit": "6ba3822",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-20",
-    "commit": "cdb2b5a",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-21",
-    "commit": "fe2934c",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-22",
-    "commit": "cf9fbdd",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-23",
-    "commit": "5108826",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-24",
-    "commit": "133ed92",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-25",
-    "commit": "d8e6700",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-26",
-    "commit": "94293e4",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-27",
-    "commit": "95b3e82",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-28",
-    "commit": "bc8a5b1",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 845,
-    "rigor": {
-     "B": 125,
-     "A": 303,
-     "C": 184,
-     "D": 182,
-     "?": 15,
-     "E": 36
-    },
-    "nodes": 20,
-    "outputs": 5,
-    "wikilinks": 124,
-    "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 738,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2002,
-     "cites": 274
-    },
-    "fecha": "2026-11-29",
-    "commit": "fa18c5b",
-    "fuente": "git"
-   },
-   {
     "fuentes": 1114,
     "rigor": {
      "B": 198,
@@ -25806,7 +21894,7 @@
      "cites": 453
     },
     "fecha": "2026-11-30",
-    "commit": "39b6f8f",
+    "commit": "d539dee",
     "fuente": "git"
    },
    {
@@ -26148,7 +22236,7 @@
      "cites": 485
     },
     "fecha": "2026-12-09",
-    "commit": "e9e228c",
+    "commit": "f4415e2",
     "fuente": "git"
    }
   ],
@@ -26168,7 +22256,7 @@
     "⚔️": 4
    },
    "iterations": 9,
-   "lines": 1128,
+   "lines": 1129,
    "iter_dates": [
     "2026-07-26",
     "2026-07-29",

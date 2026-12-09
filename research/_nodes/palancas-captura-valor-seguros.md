@@ -78,6 +78,7 @@ Ninguna señal social sostiene una conclusión de las otras pistas.
 
 ## Conexiones
 
+- [[emision-salud-colectiva-modelo-operativo|Emisión eficiente en salud colectiva]] — evidencia específica de salud colectiva (cotización, altas y bajas, facturación, renovación) que este nodo marca como vacío.
 - [[lealtad-gamificacion-recompensas-retail|Lealtad y gamificación en retail]]
 - [[conducta-humano-ia|Conducta humano-IA]]
 - [[diseno-producto-digital|Diseño de producto digital]]

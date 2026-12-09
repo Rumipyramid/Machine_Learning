@@ -364,6 +364,8 @@ apostar a que la conversación compleja deje de necesitar a una persona.
 
 ## Conexiones
 
+- [[emision-salud-colectiva-modelo-operativo|Emisión eficiente en salud colectiva]] — qué automatizan las aseguradoras de grupo y qué sigue en manos del broker.
+- [[transformacion-procesos-salud-colectiva-rimac|Transformación de procesos de salud colectiva (AS IS interno)]] — el broker en 19 de 48 pasos del AS IS y el servicio que depende de escalamientos.
 - [[rentabilidad-modelos-seguros|Modelos de seguros rentables: qué está medido]] — qué modelos de seguros son rentables y con qué evidencia (telemática, paramétricos, reaseguro), rescatado del registro de fuentes el 2026-10-25.
 - [[seguros-comportamiento-mundo-peru|Comportamiento, percepción y valoración frente a
   seguros (Mundo vs. Perú)]] — ese node documenta que en Perú, específicamente, la
