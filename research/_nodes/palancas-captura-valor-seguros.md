@@ -85,3 +85,4 @@ Ninguna señal social sostiene una conclusión de las otras pistas.
 - [[futuro-asesores-seguros-venta-digital|Futuro de los asesores de seguros]]
 - [[mecanismos-seguros-salud|Mecanismos de seguros de salud]]
 - [[modelo-salud-ia-farmacias-peru|Modelo de salud con IA y farmacias]]
+- [[transformacion-procesos-salud-colectiva-rimac|Transformación de procesos de salud colectiva (AS IS interno)]] — ese nodo contrasta estas palancas con los dolores de renovación, comunicación interna y trazabilidad vistos desde la operación.

@@ -8,12 +8,12 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 34 | 11,042 líneas |
+| Nodes (`_nodes/`) | 34 | 11,097 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
 | Fuentes en el ledger | 1282 | 🟢A 400 · 🔵B 229 · 🟡C 298 · 🟠D 281 · 🔴E 59 · otras/sin clasificar 15 |
-| Aristas wikilink (node→node) | 272 | recíprocas: 272 de 272 (100%) |
+| Aristas wikilink (node→node) | 276 | recíprocas: 276 de 276 (100%) |
 | Fuentes citadas por ≥1 node | 1237 de 1282 | 96% del ledger; **45 viven solo en el ledger** |
-| Fuentes citadas por ≥2 nodes (transversales) | 236 | evidencia reutilizada entre temas |
+| Fuentes citadas por ≥2 nodes (transversales) | 250 | evidencia reutilizada entre temas |
 | **Grafo semántico** (relaciones extraídas) | 1114 de 1282 fuentes (87%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
@@ -55,13 +55,13 @@
 | `palancas-captura-valor-seguros` | 2 | 0.004 | ❌ sin enlace |
 | `emision-salud-colectiva-modelo-operativo` | 1 | 0.002 | ✅ |
 | `modelo-personas-sinteticas` | 1 | 0.002 | ✅ |
+| `transformacion-procesos-salud-colectiva-rimac` | 1 | 0.002 | ❌ sin enlace |
 | `conciencia-cuantica` | 0 | 0.0 | ❌ sin enlace |
 | `futuro-asesores-seguros-venta-digital` | 0 | 0.0 | ✅ |
 | `lealtad-gamificacion-recompensas-retail` | 0 | 0.0 | ✅ |
 | `matriz-productos-vida-rimac` | 0 | 0.0 | ❌ sin enlace |
 | `recomendaciones-acciones-2026` | 0 | 0.0 | ❌ sin enlace |
 | `rentabilidad-modelos-seguros` | 0 | 0.0 | ❌ sin enlace |
-| `transformacion-procesos-salud-colectiva-rimac` | 0 | 0.0 | ❌ sin enlace |
 | `venta-vida-digital-hibrida-latam` | 0 | 0.0 | ✅ |
 
 ## 3. Evolución
@@ -118,7 +118,7 @@
 | 2026-12-06 | `7cfee77` | 1119 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-07 | `5bd2912` | 1123 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-08 | `c41954a` | 1200 | 31 | 5 | 238 | 1158 | 1125 | 16 | 20 | 22 |
-| 2026-12-09 | `5323245` | 1282 | 34 | 5 | 272 | 1237 | 1129 | 16 | 20 | 22 |
+| 2026-12-09 | `b1e6672` | 1282 | 34 | 5 | 272 | 1237 | 1129 | 16 | 20 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -131,7 +131,7 @@
 | M3 Reciprocidad de enlaces | 100% | cumplimiento de la regla 5 de `alma.md` | calidad del enlace |
 | M4 Falsabilidad ejercida (diseño) | 56% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
-| M6 Integración (diseño↔resto) | 18/25 nodes enlazados; 17 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
+| M6 Integración (diseño↔resto) | 18/25 nodes enlazados; 18 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
 | M7 Lectura profunda (Lobo) | 373 fuentes leídas = 29% del ledger (0 con texto completo); 372 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
 | M8 Uso externo (`impacto.json`) | 44 preguntas · 1 personas · 1 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
@@ -166,14 +166,15 @@
 | `seguros-comportamiento-mundo-peru` | 361 | 35 | 18 | 22/22 | 2026-12-09 | 2026-12-08 v1.1 |
 | `proyecto-back-to-basics-ffvv-vida` | 987 | 34 | 30 | 15/15 | 2026-12-09 | 2026-12-09 v1.4 |
 | `transicion-venta-fria-a-opt-in` | 418 | 31 | 12 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
-| `palancas-captura-valor-seguros` | 88 | 25 | 10 | 7/7 | 2026-12-09 | 2026-12-09 v1.0 |
+| `palancas-captura-valor-seguros` | 89 | 25 | 10 | 8/8 | 2026-12-09 | 2026-12-09 v1.0 |
 | `diseno-sostenibilidad-circularidad` | 67 | 23 | 13 | 4/4 | 2026-12-09 | 2026-12-09 v1.0 |
 | `futuro-asesores-seguros-venta-digital` | 395 | 23 | 2 | 12/12 | 2026-12-09 | 2026-12-09 v1.0 |
-| `rentabilidad-modelos-seguros` | 86 | 19 | 4 | 9/9 | 2026-11-30 | 2026-10-25 v1.0 |
+| `rentabilidad-modelos-seguros` | 87 | 19 | 4 | 10/10 | 2026-11-30 | 2026-10-25 v1.0 |
 | `evaluacion-calidad-agentes-conversacionales-ia` | 259 | 17 | 11 | 4/4 | 2026-12-09 | 2026-12-09 v1.0 |
 | `material-visual-venta-consultiva` | 382 | 17 | 12 | 10/10 | 2026-12-09 | 2026-12-09 v1.1 |
 | `diseno-espacios-ciudad` | 87 | 15 | 10 | 4/4 | 2026-11-30 | 2026-10-25 v1.0 |
 | `diseno-producto-fisico-industrial` | 52 | 15 | 10 | 4/4 | 2026-11-30 | 2026-10-25 v1.0 |
+| `transformacion-procesos-salud-colectiva-rimac` | 469 | 15 | 7 | 7/7 | 2026-12-09 | 2026-12-09 v1.1 |
 | `diseno-social-participativo` | 59 | 14 | 9 | 3/3 | 2026-11-30 | 2026-10-25 v1.0 |
 | `behavioral-design-estado-disciplina` | 331 | 13 | 12 | 14/14 | 2026-12-09 | 2026-12-09 v1.1 |
 | `recomendaciones-acciones-2026` | 72 | 11 | 2 | 3/3 | 2026-11-30 | 2026-11-30 v1.0 |
@@ -182,7 +183,6 @@
 | `glosario-seguro-salud-peru` | 200 | 6 | 5 | 8/8 | 2026-12-09 | 2026-10-11 v1.0 |
 | `modelo-personas-sinteticas` | 87 | 4 | 4 | 7/7 | 2026-12-09 | 2026-12-09 v1.5 |
 | `matriz-productos-vida-rimac` | 187 | 0 | 0 | 2/2 | 2026-12-09 | 2026-12-09 v1.2 |
-| `transformacion-procesos-salud-colectiva-rimac` | 416 | 0 | 0 | 5/5 | 2026-12-09 | 2026-12-09 v1.1 |
 
 ## 7. Límites declarados de esta medición
 

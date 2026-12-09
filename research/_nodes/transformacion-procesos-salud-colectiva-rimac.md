@@ -11,7 +11,8 @@
 > validación del AS IS (noviembre de 2026), un diagrama AS IS de 2023 y 5 documentos de síntesis del equipo.
 > **v1.1 (2026-12-09):** suma la entrevista a Edita Galessio, jefa de la operación con Marsh. Agrega dos dolores (D11
 > comunicación interna, D12 la operación se come la relación), amplía D9 con la tarificación de renovación frente a
-> Pacífico y refuerza D3, D5 y D8. Índice y transcripciones en
+> Pacífico y refuerza D3, D5 y D8. Incluye el contraste con el segundo cerebro (§5): evidencia externa y
+> regulatoria que explica o pone en duda lo que dicen las entrevistas. Índice y transcripciones en
 > `research/_fuentes_internas/rimac-salud-colectiva/00_indice.md`.
 
 ## Cómo leer este documento
@@ -19,7 +20,7 @@
 - **Todo es voz interna.** Hablan gerencias, jefaturas y operadores de RIMAC. Todavía no hablan empresas, brokers,
   asegurados, TI, Postemisión, implants ni el soporte de Cobranza. Edita habla del broker y del cliente, pero desde
   RIMAC.
-- **Las cifras son reportes de sesión.** Nadie revisó logs ni expedientes. Algunas cifras no cuadran entre sí (ver §5).
+- **Las cifras son reportes de sesión.** Nadie revisó logs ni expedientes. Algunas cifras no cuadran entre sí (ver §6).
 - **Fuerza de la evidencia.** *Fuerte*: lo cuentan tres o más personas de áreas distintas, con casos. *Media*: dos
   personas, o una con caso documentado. *Débil*: una sola voz.
 - **Perspectivas.** Cada dolor indica a quién le cuesta: **A** aseguradora, **E** empresa cliente (RR. HH., finanzas,
@@ -170,7 +171,7 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
 - **Mecanismo.** Gestionar la cartera por saldo y antigüedad mezcla deuda real con errores internos. Para la empresa, que
   le cobren por un error de RIMAC o que pierda cobertura por él daña la confianza más que una demora.
 - **Evidencia.** Fuerte: Cobranza, Facturación, Cecilia, Edita y Kevin. Las dos versiones de la causa del incidente no
-  coinciden (ver §5).
+  coinciden (ver §6).
 
 ### D6 · El sistema como techo
 
@@ -351,7 +352,54 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
 | H9-H10 · El broker evalúa el esfuerzo operativo y su imagen ante el cliente | **Señales indirectas:** brokers chicos piden integración; un broker grande no pudo ordenar su calendario por el sistema de RIMAC. Según Edita, Marsh presiona por precio frente a Pacífico y está mejor organizado por proceso que RIMAC. Hace falta la voz del broker. |
 | H12 · Persona natural vs. agencia | Sin evidencia interna nueva. |
 
-## 5. Vacíos y cifras a confirmar
+## 5. Contraste con el segundo cerebro
+
+Este apartado cruza los dolores con lo que el segundo cerebro ya tiene guardado: el desk research de emisión, el nodo de
+palancas de captura de valor, el de mecanismos de seguros de salud y el de rentabilidad. Las fuentes llevan su código
+del ledger (`research/fuentes/codice.md`). Casi todas se leyeron por resumen y vienen de otros mercados. **Sirven para
+hacer mejores preguntas, no para cerrar conclusiones.**
+
+**Conclusión.** El cerebro no contradice el análisis. Le agrega dos mecanismos peruanos que suben el peso de dos
+dolores (las facturas con error y la renovación explicada tarde) y deja en duda una idea de Edita: que el buen servicio
+no compensa la brecha de precio.
+
+### 5.1 Lo que agrega claridad
+
+| Dolor | Qué aporta el cerebro | Solidez | Qué cambia en la lectura |
+| --- | --- | --- | --- |
+| D4 Documentos no pagables | La empresa con EPS descuenta como crédito el 25% de sus aportes a EsSalud, con tope en el monto de la factura de la EPS. La planilla (T-Registro, PLAME) registra la afiliación a EPS de cada trabajador (F-1266) | Orientación oficial de SUNAT (B) y foro contable que cita la Ley 26790 (D); no se leyó la norma | 🧠 Un error de RIMAC en la factura puede costarle crédito tributario al cliente. Explica por qué espera el paquete completo para pagar y por qué Edita menciona el plazo del PLAME. Sube la exactitud de la factura de «reproceso» a «costo para la empresa» |
+| D9 Renovación · D11 Comunicación | Las condiciones mínimas aprobadas por la SBS exigen avisar por escrito los cambios de la renovación con 45 días de anticipación y dan al menos 30 días para rechazarlos (F-1264) | Norma aprobada por el regulador (B); no se confirmó que aplique igual a todos los seguros de grupo | 🧠 Si un factor (la reserva de 10%) cambia la propuesta, la explicación a Comercial y al broker debe caber en esa ventana. La explicación tardía deja de ser solo un problema de relación: puede ser de cumplimiento. Validar con Legal |
+| D9 Renovación | El costo médico global sube cerca de 10% al año entre 2024 y 2026, y el primer impulsor es la tecnología médica (F-88) | Encuesta de la industria a aseguradoras (sin rigor académico) | La presión de rentabilidad que describe Edita es coherente con el ciclo global; no es solo una decisión interna |
+| D9 Renovación | En 2021 Lemonade presumió que su IA analizaba los reclamos y tuvo que retractarse tras acusaciones de discriminación (F-168) | Prensa (D) | 🧠 Al explicar el alza al broker y al cliente, conviene hablar de «pagar solo lo que corresponde» y no de «la IA revisa». Contar la IA como argumento puede volverse en contra |
+| D1, D2 Datos del grupo | En el lanzamiento de HealthCare.gov (EE. UU., 2013) ~25% de los archivos de inscripción llegaba con errores y bajó a ~10% (F-1227). El cuello de botella del sector está en los datos del grupo, no en el acto de emitir (desk research) | Dato del regulador citado por prensa (D), antiguo | Da una referencia externa para el «tres de cada cinco tramas con problemas» de Emisión. Las definiciones no son comparables: sirve como orden de magnitud, no como meta |
+| D3 Sin trazabilidad | En un caso de siniestros, los mensajes de estado proactivos bajaron 50% las llamadas para preguntar por el estado (F-1213) | Consultora, caso ilustrativo (C) | Apoya la idea de dar visibilidad del estado a Comercial y al broker, como la que pide Karla. Medirlo con línea base propia |
+| D5 Cartera que no es deuda | La primera causa de desconfianza en las aseguradoras peruanas es que «no cumplen el servicio ofrecido» (47%) (F-1) | Encuesta de la SBS (B), a jefes de hogar de cinco regiones, no a empresas | 🧠 Anular la póliza de un cliente que sí pagó golpea justo esa causa. La relevancia es cercana: es otro tipo de cliente |
+| D11 Comunicación interna | La comunicación interna se asocia a una conducta del personal más orientada al cliente (F-1214) | Revista arbitrada (A), pero correlacional | Respalda la dirección de D11. No hay ningún experimento que mida su efecto en satisfacción o retención |
+| D12 La operación se come la relación | Aun la plataforma de beneficios más digital mantiene un equipo humano que empuja planes nuevos, renovaciones y cambios (F-1254). El intermediario persiste por razones estructurales, no por inercia (F-180), y en Perú la confianza sube cuando hay un corredor (F-1) | Avisos de empleo (D); paper canónico (A); encuesta SBS (B) | Digitalizar no elimina el rol de ejecutivas e implants: lo redefine. Invertir en la relación con Marsh tiene respaldo |
+| D1, D12 Traslado de trabajo | Varias «eficiencias» de las aseguradoras mueven trabajo al cliente o al broker: la factura autoadministrada deja la conciliación a la empresa, y los portales donde el broker digita trasladan la carga (F-1278) | Mezcla de formularios de aseguradora y boletines (D) | Los errores del broker que menciona Edita pueden ser, en parte, trabajo que RIMAC le trasladó. Vigilarlo en el To Be |
+
+### 5.2 Lo que queda en tensión
+
+- **¿Retiene el servicio o manda el precio?** Edita dice que con 8.5% contra 1% el buen servicio no retiene: «es parte
+  de la labor de la compañía». Lo externo apunta a lo contrario: el servicio lento es la primera razón por la que un
+  empleador deja a su proveedor de beneficios (F-1206, encuesta de proveedor en EE. UU., leída por descripción, débil),
+  y los clientes promotores renuevan unas 3,5 veces más que los detractores (F-1216, consultora, seguros generales).
+  Retener por defecto sí tiene prueba causal en un mercado de salud (F-1211, revista arbitrada).
+  - **Lectura:** las dos posiciones pueden ser ciertas a la vez. El servicio puede retener cuando la brecha de precio
+    es chica y no alcanzar cuando es de siete puntos. Ninguna fuente lo mide para salud colectiva en Perú.
+
+### 5.3 Lo que el cerebro no sabe
+
+- Cómo tarifican la renovación de salud colectiva las aseguradoras peruanas, ni cuál es la práctica del mercado con la
+  reserva por siniestros no reportados.
+- Si un esquema de autoseguro administrado por una EPS está permitido. El cerebro solo sabe que las EPS responden a
+  SUSALUD además de la SBS (F-1267).
+- Si los acuerdos de servicio internos o el modelo de implants mejoran la retención. El desk research buscó
+  estructuras de equipos de emisión y no encontró evidencia.
+- **Camino:** validar las cifras de Edita con Suscripción; confirmar con Legal el plazo de aviso en seguros de grupo y
+  el autoseguro; investigar con `/trinidad` la tarificación de renovación en salud colectiva en Latinoamérica.
+
+## 6. Vacíos y cifras a confirmar
 
 - **Voces que faltan:** empresas (RR. HH., cuentas por pagar), brokers por tamaño, asegurados, TI, Postemisión, soporte
   de Cobranza (aplicación y conciliación), PYME directa, implants, Suscripción o Actuarial (factores de renovación) y
@@ -378,7 +426,7 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
   porque BBVA es un cliente muy exigente que obliga a salir del manejo regular. Es una afirmación de una sola voz
   sobre un tema regulatorio: confirmar el esquema y su base legal antes de usarlo en entregables.
 
-## 6. Próximos pasos sugeridos
+## 7. Próximos pasos sugeridos
 
 1. **Medir los cuatro hitos del cliente** con datos de Priscila. Sin ellos, cualquier priorización se apoya en
    testimonios.
@@ -404,12 +452,17 @@ de cartera y revertir facturas. Ese trabajo se **elimina en el origen**, no se a
 8. **Probar dos arreglos baratos de D11 y D3:** un aviso previo obligatorio a Comercial antes de ejecutar cambios que
    tocan clientes (anulaciones, programas, factores) y acuerdos de servicio internos entre Comercial y las áreas de
    soporte, con la misma prioridad para cualquier cargo.
+9. **Revisar con Legal dos hallazgos que trae el segundo cerebro (§5):** si el aviso de 45 días para cambios de
+   renovación aplica a los seguros de grupo de RIMAC, y cómo afecta al crédito EPS del cliente una factura con error.
 
 ## Conexiones
 
 - [[emision-salud-colectiva-modelo-operativo]] — desk research externo sobre emisión eficiente en salud colectiva: los
   modelos de procesamiento directo, de facturación consolidada y de datos de altas y bajas contrastan con D2, D4 y D5.
-- [[mecanismos-seguros-salud]] — presión de costo médico detrás del shock de renovación (D9).
+- [[mecanismos-seguros-salud]] — presión de costo médico detrás del shock de renovación (D9, §5).
+- [[palancas-captura-valor-seguros]] — evidencia sobre renovación, comunicación a la primera línea y mensajes de
+  estado (§5).
+- [[rentabilidad-modelos-seguros]] — el riesgo reputacional de contar la IA en siniestros (§5).
 - [[glosario-seguro-salud-peru]] — EPS, crédito EPS (2.25%), EsSalud y términos de póliza en lenguaje claro.
 - [[seguros-comportamiento-mundo-peru]] — confianza del cliente peruano y efecto del broker (D5, D8).
 - [[futuro-asesores-seguros-venta-digital]] — el rol del intermediario frente a la automatización (D3, D8, D12).

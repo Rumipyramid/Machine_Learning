@@ -178,7 +178,7 @@
   {
    "id": "palancas-captura-valor-seguros",
    "type": "node",
-   "lines": 88,
+   "lines": 89,
    "cites": 25,
    "design": false
   },
@@ -199,7 +199,7 @@
   {
    "id": "rentabilidad-modelos-seguros",
    "type": "node",
-   "lines": 86,
+   "lines": 87,
    "cites": 19,
    "design": false
   },
@@ -220,8 +220,8 @@
   {
    "id": "transformacion-procesos-salud-colectiva-rimac",
    "type": "node",
-   "lines": 416,
-   "cites": 0,
+   "lines": 469,
+   "cites": 15,
    "design": false
   },
   {
@@ -12901,6 +12901,12 @@
    "recip": true
   },
   {
+   "s": "palancas-captura-valor-seguros",
+   "t": "transformacion-procesos-salud-colectiva-rimac",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
    "s": "proyecto-back-to-basics-ffvv-vida",
    "t": "behavioral-design-estado-disciplina",
    "k": "wikilink",
@@ -13059,6 +13065,12 @@
   {
    "s": "rentabilidad-modelos-seguros",
    "t": "seguros-comportamiento-mundo-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "rentabilidad-modelos-seguros",
+   "t": "transformacion-procesos-salud-colectiva-rimac",
    "k": "wikilink",
    "recip": true
   },
@@ -13376,6 +13388,18 @@
   },
   {
    "s": "transformacion-procesos-salud-colectiva-rimac",
+   "t": "palancas-captura-valor-seguros",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
+   "t": "rentabilidad-modelos-seguros",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
    "t": "seguros-comportamiento-mundo-peru",
    "k": "wikilink",
    "recip": true
@@ -13522,6 +13546,11 @@
   },
   {
    "s": "tendencias-diseno-innovacion",
+   "t": "F-1",
+   "k": "cita"
+  },
+  {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
    "t": "F-1",
    "k": "cita"
   },
@@ -14121,6 +14150,11 @@
    "k": "cita"
   },
   {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
+   "t": "F-88",
+   "k": "cita"
+  },
+  {
    "s": "mecanismos-seguros-salud",
    "t": "F-89",
    "k": "cita"
@@ -14616,6 +14650,11 @@
    "k": "cita"
   },
   {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
+   "t": "F-168",
+   "k": "cita"
+  },
+  {
    "s": "rentabilidad-modelos-seguros",
    "t": "F-169",
    "k": "cita"
@@ -14687,6 +14726,11 @@
   },
   {
    "s": "futuro-asesores-seguros-venta-digital",
+   "t": "F-180",
+   "k": "cita"
+  },
+  {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
    "t": "F-180",
    "k": "cita"
   },
@@ -20886,6 +20930,11 @@
    "k": "cita"
   },
   {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
+   "t": "F-1206",
+   "k": "cita"
+  },
+  {
    "s": "palancas-captura-valor-seguros",
    "t": "F-1207",
    "k": "cita"
@@ -20911,6 +20960,11 @@
    "k": "cita"
   },
   {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
+   "t": "F-1211",
+   "k": "cita"
+  },
+  {
    "s": "palancas-captura-valor-seguros",
    "t": "F-1212",
    "k": "cita"
@@ -20921,12 +20975,27 @@
    "k": "cita"
   },
   {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
+   "t": "F-1213",
+   "k": "cita"
+  },
+  {
    "s": "palancas-captura-valor-seguros",
    "t": "F-1214",
    "k": "cita"
   },
   {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
+   "t": "F-1214",
+   "k": "cita"
+  },
+  {
    "s": "palancas-captura-valor-seguros",
+   "t": "F-1216",
+   "k": "cita"
+  },
+  {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
    "t": "F-1216",
    "k": "cita"
   },
@@ -20982,6 +21051,11 @@
   },
   {
    "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1227",
+   "k": "cita"
+  },
+  {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
    "t": "F-1227",
    "k": "cita"
   },
@@ -21121,6 +21195,11 @@
    "k": "cita"
   },
   {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
+   "t": "F-1254",
+   "k": "cita"
+  },
+  {
    "s": "emision-salud-colectiva-modelo-operativo",
    "t": "F-1255",
    "k": "cita"
@@ -21171,6 +21250,11 @@
    "k": "cita"
   },
   {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
+   "t": "F-1264",
+   "k": "cita"
+  },
+  {
    "s": "emision-salud-colectiva-modelo-operativo",
    "t": "F-1265",
    "k": "cita"
@@ -21181,7 +21265,17 @@
    "k": "cita"
   },
   {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
+   "t": "F-1266",
+   "k": "cita"
+  },
+  {
    "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1267",
+   "k": "cita"
+  },
+  {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
    "t": "F-1267",
    "k": "cita"
   },
@@ -21237,6 +21331,11 @@
   },
   {
    "s": "emision-salud-colectiva-modelo-operativo",
+   "t": "F-1278",
+   "k": "cita"
+  },
+  {
+   "s": "transformacion-procesos-salud-colectiva-rimac",
    "t": "F-1278",
    "k": "cita"
   },
@@ -22236,7 +22335,7 @@
      "cites": 485
     },
     "fecha": "2026-12-09",
-    "commit": "5323245",
+    "commit": "b1e6672",
     "fuente": "git"
    }
   ],
