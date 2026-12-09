@@ -129,6 +129,13 @@ details.dd summary:hover small,details.dd summary:focus-visible small{color:var(
 .cr .b p{margin:0 0 10px;max-width:72ch}.cr .b p:last-child{margin-bottom:0}
 .cr .b ul{margin:0 0 10px;padding:0;list-style:none}
 .cr .b li{border-left:6px solid var(--fg);padding:1px 0 1px 10px;margin:6px 0;max-width:72ch}
+.tr{border-top:4px solid var(--fg)}
+.tr .h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;background:var(--acc);color:#000;padding:6px 14px}
+.tr .h>span:first-child{font:900 17px/1.1 var(--display);letter-spacing:.05em}
+.tr .h>span:last-child{font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.tr .b{padding:12px 16px}.tr .b p{margin:0 0 10px;max-width:72ch}.tr .b p:last-child{margin-bottom:0}
+.tr .st2{font-size:12px;color:var(--g2)}
+.tr .nt{padding:6px 16px 8px;font-size:11px;color:var(--g2);border-top:2px solid var(--fg);margin:0}
 .mg{border-top:2px solid var(--fg)}
 .mg .ask{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:8px 14px;font-size:11px;color:var(--g2)}
 .mg .ask > b{color:var(--fg);text-transform:uppercase;letter-spacing:.05em}
@@ -563,10 +570,10 @@ Estado actual del cerebro (panel): ${estado}`;
 
   function newEntry(q) {
     const art = document.createElement("article");
-    art.innerHTML = `<div class="q"></div><div class="a"><div class="h"><span>01 · RESPUESTA</span></div><div class="b"><p class="think">Buscando en el cerebro</p></div><div class="cr" hidden></div><div class="sem" hidden></div><div class="ev" hidden></div><div class="mg" hidden></div></div>`;
+    art.innerHTML = `<div class="q"></div><div class="a"><div class="h"><span>01 · RESPUESTA</span></div><div class="b"><p class="think">Buscando en el cerebro</p></div><div class="cr" hidden></div><div class="tr" hidden></div><div class="sem" hidden></div><div class="ev" hidden></div><div class="mg" hidden></div></div>`;
     art.querySelector(".q").textContent = q;
     thread.prepend(art);
-    return { art, body: art.querySelector(".b"), ev: art.querySelector(".ev"), sem: art.querySelector(".sem"), cr: art.querySelector(".cr"), mg: art.querySelector(".mg"), box: art.querySelector(".a") };
+    return { art, body: art.querySelector(".b"), ev: art.querySelector(".ev"), sem: art.querySelector(".sem"), cr: art.querySelector(".cr"), tr: art.querySelector(".tr"), mg: art.querySelector(".mg"), box: art.querySelector(".a") };
   }
   function evidence(el, r, extra) {
     const docs = [...new Set(r.nodes.map(c => c.titulo))];
@@ -763,6 +770,7 @@ Devuelve SOLO un objeto JSON con estas claves:
       const node = String(cls?.node || "").slice(0, 80);
       const cref = await DB.collection("consultas").add({ q: q.slice(0, 300), tema_id, tema, cubierto, node, fuentes_citadas: cited, criterio: nivel || null, at: now, quien: uid || null });
       feedback(entry, cref.id, { tema_id, node, fuentes: citedIds.slice(0, 40), quien: uid || null });
+      entry.reg = { consulta_id: cref.id, tema_id, tema, quien: uid || null };
       const ref = DB.collection("temas").doc(tema_id);
       const snap = await ref.get();
       if (!snap.exists) await ref.set({ tema, creado: now, protocolo: false });
@@ -1107,6 +1115,51 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     invalid_request: "La página armó mal la llamada a Claude; es un error de la página, no tuyo.",
   };
 
+  // ---------- Trinidad: si el respaldo no alcanza, Mu pide investigar ----------
+  // Misma regla que research/grafo/escalar.py. Obligatoria: Mu no tiene con qué responder y la pide sola.
+  // Sugerida: Mu responde, pero el respaldo es flojo; la persona decide. La cola (colección "investigar") la procesa
+  // /trinidad desde Claude Code: fuentes académicas y de negocio al registro de fuentes, señales sociales al registro social.
+  function escalar(B) {
+    if (B.nivel === "sin_base") return { tipo: "obligatoria", motivo: "Mu no tiene evidencia propia sobre esto" };
+    if (B.nivel === "heuristica") return { tipo: "obligatoria", motivo: "Mu solo tiene lecciones del equipo, no evidencia" };
+    if (B.nivel !== "parcial") return null;
+    if (!B.validas.length) return { tipo: "obligatoria", motivo: "la respuesta no pudo citar ninguna fuente del cerebro" };
+    if (B.relGlobal === "baja") return { tipo: "sugerida", motivo: "las fuentes que Mu tiene estudian otro tema u otro contexto" };
+    if (!B.directas.length) return { tipo: "sugerida", motivo: "ninguna fuente citada estudia directamente lo que se pregunta" };
+    if (B.directas.length < 2 && B.debiles.length > B.validas.length / 2) return { tipo: "sugerida", motivo: "el respaldo es parcial y descansa sobre todo en fuentes débiles" };
+    return null;
+  }
+  async function pedirTrinidad(entry, q, B, E) {
+    const reg = entry.reg || {};
+    const doc = { q: q.slice(0, 300), tema_id: reg.tema_id || null, tema: reg.tema || null, consulta_id: reg.consulta_id || null,
+      nivel: B.nivel, tipo: E.tipo, motivo: E.motivo, estado: "pendiente", at: new Date().toISOString(), quien: reg.quien || null };
+    await DB.collection("investigar").add(doc);
+  }
+  function trinidad(entry, q, B, E, regP) {
+    const tr = entry.tr; if (!E) return;
+    tr.hidden = false;
+    const puede = DB && canWrite;
+    const cab = `<div class="h"><span>03 · TRINIDAD</span><span>${E.tipo === "obligatoria" ? "investigación pedida" : "investigación sugerida"}</span></div>`;
+    const que = `<p>El respaldo no alcanza: ${esc(E.motivo)}. Trinidad investiga el tema en tres pistas a la vez: estudios, lo que se dice en redes y foros, y resultados de negocio. Lo que encuentre entra al cerebro y la próxima respuesta lo usa.</p>`;
+    const sinCola = `<p class="nt">Para pedirlo desde una sesión de Claude Code: <code>/pregunta ${esc(q.slice(0, 120))}</code></p>`;
+    if (!puede) { tr.innerHTML = cab + `<div class="b">${que}</div>` + sinCola; return; }
+    const listo = msg => { const st = tr.querySelector(".st2"); if (st) st.textContent = msg; };
+    if (E.tipo === "obligatoria") {
+      tr.innerHTML = cab + `<div class="b">${que}<p class="st2">Pidiendo la investigación…</p></div>`;
+      Promise.resolve(regP).catch(() => {}).then(() => pedirTrinidad(entry, q, B, E))
+        .then(() => listo("Mu la dejó en la cola de Trinidad. Se procesa desde Claude Code y la verás en el registro de Mu."))
+        .catch(() => listo("No se pudo dejar en la cola. Pídelo desde Claude Code con /pregunta."));
+    } else {
+      tr.innerHTML = cab + `<div class="b">${que}<p><button type="button" class="ghost">Pedir a Trinidad que lo investigue</button> <span class="st2"></span></p></div>`;
+      const b = tr.querySelector("button");
+      b.addEventListener("click", async () => {
+        b.disabled = true; listo("Pidiendo…");
+        try { await Promise.resolve(regP).catch(() => {}); await pedirTrinidad(entry, q, B, E); listo("En la cola de Trinidad."); }
+        catch { b.disabled = false; listo("No se pudo. Intenta de nuevo."); }
+      });
+    }
+  }
+
   function ofrecerMentes(entry, q, respuesta) {
     if (!CORPUS.mago || !sample) return;
     const mg = entry.mg; mg.hidden = false;
@@ -1236,7 +1289,8 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
       const B = balanza(q, res.text);
       if (B.nivel === "firme" && !B.sin_fuente.length && !B.inventadas.length && !B.disp.length) criterioFirme(entry, q, res.text, B);
       else await criterio(entry, q, res.text, B);
-      registrar(entry, q, res.text, r, B.nivel);
+      const esc_ = escalar(B);
+      trinidad(entry, q, B, esc_, registrar(entry, q, res.text, r, B.nivel));
       ofrecerMentes(entry, q, res.text);
     } catch (e) {
       const code = e && e.code;

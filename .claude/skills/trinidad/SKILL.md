@@ -103,17 +103,30 @@ Estructura recomendada:
 Si una pista se omitió por no aplicar (Paso 1), decláralo en el resumen ejecutivo en vez
 de dejar la sección vacía sin explicación.
 
-### Paso 5: Registro consolidado en el cronista
+### Paso 5: Registro consolidado: fuentes al códice, señales sociales al registro social
 
-Al terminar, registra en el ledger de `cronista` (`research/fuentes/codice.md`)
-todas las fuentes usadas en las tres pistas, con la misma rúbrica A-E de siempre:
+**Desde el 2026-12-09 (pedido del usuario) la pista social va a su propio registro.** Lo que trae la pista
+social (qué se dice en redes, foros, comentarios y prensa sin método propio) se anota en el **registro social de Mu**
+(`research/fuentes/registro_social.md`, IDs `S-n`), no en el códice:
+
+```
+python research/grafo/registro_social.py agregar --json <archivo|->
+```
+
+Una señal por idea que circula, con `tema`, `plataformas`, `dice`, `instalacion` (🔥 🌡️ 💬 🧊), `validacion`
+(confirma, desmiente, mixta, sin datos), `tono`, `enlaces`, `origen` y `nodo`. En el nodo se citan como `[S-n]`, en la
+sección de la pista social. Una señal social **nunca** sostiene una afirmación de la pista empírica ni de negocio, y el
+Criterio de Mu no la cuenta como respaldo. Si una nota de prensa trae un dato verificable con método (encuesta con
+muestra, cifra oficial), ese dato sí va al códice como fuente, con su rigor real.
+
+Las fuentes de las pistas empírica y de negocio se registran en el ledger de `cronista`
+(`research/fuentes/codice.md`), con la misma rúbrica A-E de siempre:
 
 - Deduplica contra el ledger existente antes de escribir (por URL o Autor+Año+Título).
 - En el **Resumen breve** de cada fuente, indica de qué pista viene (empírica / social /
   negocio) para que quede trazable qué parte del reporte consolidado sustenta.
-- Es normal que las tres pistas produzcan fuentes de rigor muy distinto en la misma
-  investigación (un paper A junto a un hilo de Reddit E) — regístralas todas, cada una
-  con su nivel real, sin forzar equivalencia.
+- Es normal que las pistas empírica y de negocio produzcan fuentes de rigor muy distinto
+  (un paper A junto a una nota de prensa D) — regístralas todas, cada una con su nivel real.
 
 ### Paso 6: Persistir el reporte consolidado (Many Brains)
 
@@ -126,6 +139,33 @@ no las repitas completas. Actualiza `alma.md` (fila del node, fecha, versión si
 estructural) y cierra el node con `## Conexiones` recíprocas. Si el proyecto no usa Many Brains
 todavía, sigue respondiendo solo en el chat.
 
+## Trinidad como función de Mu
+
+Trinidad también es el paso que Mu da cuando no sabe lo suficiente. La regla que decide es
+`research/grafo/escalar.py` y está en la página "Pregúntale a Mu":
+
+- **Obligatoria:** el Criterio dio "sin base", "solo heurística", o la respuesta no pudo citar ninguna fuente.
+- **Sugerida:** respaldo parcial y flojo (fuentes de otro contexto, ninguna directa, o la mayoría débiles).
+
+**Modo Mu** (cuando la llama `/pregunta` o la cola):
+1. La pregunta de la persona es el tema. Empieza por el `foco` que dio `escalar.py` (lo que el Criterio dijo que falta).
+2. Busca antes en el cerebro lo que ya hay (nodo del tema, `codice.md`, `registro_social.md`) para no repetir.
+3. Corre las tres pistas, con la economía de siempre: pocas búsquedas bien elegidas, prioridad a fuentes revisadas
+   por pares y oficiales.
+4. Registra (paso 5) y amplía el nodo del tema o crea uno (paso 6). Luego regenera el corpus de Mu
+   (`python research/grafo/preguntar/build_corpus.py`) y el panel (`build_grafo.py`, `mu.py`).
+5. Si el tema venía del backlog con protocolo, márcalo como investigado en `temas`.
+
+**La cola de la página.** Cuando la página decide escalar, deja la pregunta en la colección `investigar` del artefacto
+"Pregúntale a Mu" (https://claude.ai/artifact/3564MJATLFeuP7soFwpPSm), con `q`, `tema_id`, `tema`, `nivel`, `tipo`,
+`motivo`, `estado: "pendiente"`, `at`. Para procesarla desde Claude Code (`/trinidad cola`):
+1. `ArtifactData list` de `investigar`; toma las pendientes y agrúpalas por tema (una investigación por tema, no
+   por pregunta). Primero las obligatorias, luego las que más se repiten.
+2. Corre el modo Mu por cada tema.
+3. Marca cada pedido con `update`: `estado: "hecho"`, `hecho_at`, `nodo`, `fuentes` (F-n nuevas) y `senales` (S-n
+   nuevas); o `estado: "descartado"` con `motivo_descarte` si la pregunta no es investigable (fuera del alcance de Mu).
+4. Commit y republicar la página con el corpus nuevo.
+
 ## Anti-patrones a evitar
 
 - **Correr las tres búsquedas en serie** cuando podrían ir en paralelo — pierde tiempo y
@@ -136,6 +176,7 @@ todavía, sigue respondiendo solo en el chat.
   investigar la dimensión de negocio, por ejemplo, no asumir que no aplicaba.
 - **Forzar una pista que no aplica** al tema — si no hay ninguna dimensión de negocio,
   no inventar una solo para completar las tres secciones.
+- **Meter la pista social al códice** o citar una señal `S-n` como si fuera evidencia de lo que es verdad.
 - **Resolver divergencias artificialmente**: si las pistas están en tensión (buena
   evidencia empírica pero mala percepción social), reportar la tensión tal cual, no
   promediarla en una conclusión falsamente armoniosa.

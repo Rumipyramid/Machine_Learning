@@ -36,6 +36,18 @@ página, sin cambios.
    Cierra con `⚖️ Criterio de Mu · respaldo <nivel> · relevancia <grado>` y uno o dos párrafos (reglas en
    `.claude/skills/criterio/SKILL.md`). El nivel es un techo: el texto puede ser más prudente, nunca más seguro.
 
+4 bis. **¿Llamar a Trinidad?** Guarda la salida del Criterio en `<dir>/criterio.json` y corre
+   ```
+   python research/grafo/escalar.py --criterio <dir>/criterio.json
+   ```
+   - `escalar: false` → sigue al paso 5.
+   - `tipo: "obligatoria"` (Mu no tiene con qué responder): dilo en una línea ("El respaldo no alcanza: <motivo>.
+     Llamo a Trinidad.") y corre `/trinidad` sobre la pregunta en **modo Mu** (ver `.claude/skills/trinidad/SKILL.md`,
+     "Trinidad como función de Mu"), empezando por el `foco`. Al terminar, vuelve a correr los pasos 1 a 4 con el cerebro
+     actualizado y muestra la respuesta nueva con su Criterio; di qué cambió.
+   - `tipo: "sugerida"` (Mu respondió, pero el respaldo es flojo): ofrécelo en una línea al final, con el motivo. Si el
+     usuario acepta, igual que arriba.
+
 5. **Registrar la consulta** con `ArtifactData` en el artefacto de arriba:
    - Primero `list` de `temas`; reutiliza el `tema_id` si el tema ya existe.
    - Luego `set` en `consultas`, con doc_id nuevo y los campos `q`, `tema_id`, `tema`, `cubierto` (si, parcial o no),
@@ -45,7 +57,7 @@ página, sin cambios.
      usuario en el acto.
    - `quien: "claude-code"` no cuenta como persona en las métricas de impacto (`impacto.py`).
 
-Muestra al usuario solo la respuesta y el Criterio, no el plan ni los prompts.
+Muestra al usuario solo la respuesta y el Criterio (y, si hubo, lo que trajo Trinidad), no el plan ni los prompts.
 
 ## Camino de respaldo (sin Playwright)
 
