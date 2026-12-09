@@ -114,6 +114,8 @@ details.dd summary:hover small,details.dd summary:focus-visible small{color:var(
 .co-bar span{font-size:12px;color:var(--g2)}
 .bl-nota{font-size:11px;color:var(--g2);padding:8px 12px;margin:0}
 /* impacto: ¿te sirvió? + decisiones */
+.va-q{padding:10px 12px 0;border-top:2px solid var(--fg);font-size:13px}.va-q small{display:block;color:var(--g2);font-size:11px}
+#va-list .fb{border-top:0;padding-top:6px}
 .fb{border-top:2px solid var(--fg);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:11px}
 .fb > b{text-transform:uppercase;letter-spacing:.05em;margin-right:4px}
 .fb button{font:700 12px var(--mono);letter-spacing:0;background:transparent;color:var(--fg);border:2px solid var(--fg);padding:4px 8px}
@@ -209,6 +211,10 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
     <ul class="co" id="co-list"></ul>
     <div class="co-bar" id="co-bar" hidden><button type="button" id="co-ok">Autorizar marcados</button><button type="button" class="ghost" id="co-no">Descartar marcados</button><span id="co-st"></span></div>
     <p class="bl-nota">Preguntas que Mu no pudo respaldar. Trinidad solo investiga los temas que marques y autorices aquí (o en la revisión de los lunes); nada se investiga sin tu permiso. Lo que encuentre entra al cerebro: estudios y negocio al registro de fuentes, lo que se dice en redes al registro social.</p>
+  </details>
+  <details class="dd" id="valorar" hidden><summary>VALORA TUS PREGUNTAS ANTERIORES <small id="va-sum">cargando…</small></summary>
+    <div id="va-list"></div>
+    <p class="bl-nota">Tus preguntas a Mu que todavía no marcaste. Si recuerdas si la respuesta te sirvió o te ayudó a decidir algo, márcalo; si no lo recuerdas, déjala sin marcar. Cada valoración cuenta para el nivel de impacto (N7).</p>
   </details>
   <details class="dd" id="backlog"><summary>BACKLOG DE TEMAS <small id="bl-sum">cargando…</small></summary>
     <ul class="bl" id="bl-list"></ul>
@@ -701,7 +707,27 @@ Estado actual del cerebro (panel): ${estado}`;
   $("#co-ok").addEventListener("click", () => decidirCola("autorizado"));
   $("#co-no").addEventListener("click", () => decidirCola("descartado"));
   // ---------- impacto ----------
+  let UID = null;
+  async function renderValorar() {
+    const box = $("#valorar"); if (!DB || !canWrite || !USER) return;
+    if (!UID) { try { UID = await USER.id(); } catch { return; } }
+    if (!UID) return;
+    const hechas = new Set(USOS.map(u => u.consulta_id || u.id));
+    const mias = CONS.filter(c => c.quien === UID && !hechas.has(c.id));
+    box.hidden = false;
+    $("#va-sum").textContent = mias.length ? `${mias.length} pregunta(s) sin valorar` : "todas valoradas";
+    const list = $("#va-list");
+    if (list.dataset.n === String(mias.length)) return; // no repintar mientras alguien escribe una decisión
+    list.dataset.n = String(mias.length); list.replaceChildren();
+    for (const c of mias.slice(0, 20)) {
+      const q = document.createElement("div"); q.className = "va-q";
+      q.textContent = c.q || "(sin texto)";
+      const sm = document.createElement("small"); sm.textContent = (c.at || "").slice(0, 10) + (c.tema ? " · " + c.tema : ""); q.append(sm);
+      list.append(q, crearFeedback(c.id, { tema_id: c.tema_id || null, node: c.node || "", fuentes: [], quien: UID }));
+    }
+  }
   function renderImpacto() {
+    renderValorar();
     const sum = $("#im-sum"), cells = $("#im-cells"), dec = $("#im-dec");
     if (dbState !== "ok") { sum.textContent = $("#bl-sum").textContent; cells.replaceChildren(); dec.replaceChildren(); return; }
     const personas = new Set(CONS.map(c => c.quien).filter(Boolean)).size;
@@ -718,6 +744,10 @@ Estado actual del cerebro (panel): ${estado}`;
     }));
   }
   function feedback(entry, cid, meta) {
+    // Justo debajo del Criterio, donde se lee; antes quedaba al final de todo y casi nadie lo veía.
+    entry.cr.after(crearFeedback(cid, meta));
+  }
+  function crearFeedback(cid, meta, alGuardar) {
     const box = document.createElement("div"); box.className = "fb";
     const pintar = guardado => {
       box.replaceChildren();
@@ -743,11 +773,11 @@ Estado actual del cerebro (panel): ${estado}`;
     const guardar = async v => {
       const data = { consulta_id: cid, tema_id: meta.tema_id, node: meta.node, fuentes: meta.fuentes, valor: v.valor, decision: v.decision || "", donde: v.donde || "", at: new Date().toISOString(), quien: meta.quien };
       box.querySelectorAll("button").forEach(b => b.disabled = true);
-      try { await DB.collection("usos").doc(cid).set(data); pintar(data); }
+      try { await DB.collection("usos").doc(cid).set(data); pintar(data); alGuardar?.(); }
       catch { box.querySelectorAll("button").forEach(b => b.disabled = false); const er = document.createElement("span"); er.className = "ok"; er.textContent = "No se pudo guardar. Intenta de nuevo."; box.append(er); }
     };
     pintar(null);
-    entry.box.append(box);
+    return box;
   }
   function agregados() {
     const m = new Map();
