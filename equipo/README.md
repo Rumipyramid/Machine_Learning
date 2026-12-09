@@ -30,3 +30,18 @@ una sola palabra resiste poco a un ataque de diccionario.
   del equipo vive aquí.
 - Se puede pedir que el segundo cerebro y las skills contrasten temas del equipo: la sesión lee estas entradas y las cruza
   con Mu, pero no copia datos del equipo a nodos, ledger ni corpus.
+
+## Panel de seguimiento (v1, low-fi)
+
+`panel.html` es el panel del líder: pulso del sprint, alertas con aviso a cada persona, tablero, personas (check-ins
+1:1 y respaldos), calendario de ausencias, registro de mensajes e iniciativas Q1 2027 (pendientes de comité; al
+aprobarlas se abre su plan de investigación y diseño). Los datos van cifrados adentro: se abre con la contraseña.
+Lo que el líder anota (avisos, decisiones del comité, planes, check-ins) se guarda solo en su navegador y se puede
+exportar en JSON.
+
+```bash
+EQUIPO_CLAVE=<contraseña> python equipo/build_panel.py   # regenera panel.html desde las entradas cifradas
+```
+
+Las alertas salen de reglas fijas (Jira sin movimiento, historia tarde, desestimada abierta, te espera, cobertura,
+capacidad, cierre, datos viejos), escritas en la pestaña Alertas.

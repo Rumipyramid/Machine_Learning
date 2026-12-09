@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EQUIPO · panel de seguimiento</title>
+<style>
+:root{--n:#000;--b:#fff;--g:#efefef;--g2:#c8c8c8;--a:#ff3b00;--ok:#000}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;background:var(--b);color:var(--n)}
+body{font:13px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+a{color:inherit}
+button,select,input,textarea{font:inherit;color:inherit;background:var(--b);border:2px solid var(--n);border-radius:0;padding:4px 8px}
+button{cursor:pointer;text-transform:uppercase;font-weight:700;letter-spacing:.03em}
+button:hover,button.on{background:var(--n);color:var(--b)}
+button.alerta{border-color:var(--a);color:var(--a)}
+button.alerta:hover{background:var(--a);color:var(--b)}
+button.mini{padding:1px 6px;font-size:11px}
+textarea{width:100%;min-height:70px;resize:vertical}
+input[type=text],input[type=date],input[type=email],select{max-width:100%}
+.envoltura{max-width:1240px;margin:0 auto;padding:0 20px 80px}
+header.top{border-bottom:8px solid var(--n);padding:18px 0 10px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+h1{font-size:44px;line-height:.9;margin:0;letter-spacing:-.02em;text-transform:uppercase}
+h2{font-size:22px;text-transform:uppercase;margin:0 0 12px;letter-spacing:-.01em}
+h2 .num{color:var(--a)}
+h3{font-size:14px;text-transform:uppercase;margin:16px 0 6px}
+nav{position:sticky;top:0;background:var(--b);border-bottom:2px solid var(--n);display:flex;flex-wrap:wrap;z-index:5}
+nav button{border:0;border-right:2px solid var(--n);padding:10px 14px}
+nav button .c{color:var(--a)}
+nav button.on .c{color:var(--b)}
+section{display:none;padding:22px 0}
+section.on{display:block}
+.meta{font-size:11px;text-transform:uppercase;color:#555}
+.banda{border:2px solid var(--a);color:var(--a);padding:8px 12px;margin:14px 0;font-weight:700}
+.banda.gris{border-color:var(--n);color:var(--n);font-weight:400}
+.cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));border-top:2px solid var(--n);border-left:2px solid var(--n)}
+.cifra{border-right:2px solid var(--n);border-bottom:2px solid var(--n);padding:12px}
+.cifra b{display:block;font-size:40px;line-height:1;letter-spacing:-.03em}
+.cifra.a b{color:var(--a)}
+.cifra span{font-size:11px;text-transform:uppercase}
+.barra{font-family:inherit;letter-spacing:-1px;white-space:nowrap}
+table{border-collapse:collapse;width:100%}
+th,td{border:2px solid var(--n);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--n);color:var(--b);text-transform:uppercase;font-size:11px}
+.fila{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.col2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:820px){.col2{grid-template-columns:1fr}h1{font-size:30px}}
+.caja{border:2px solid var(--n);padding:12px;margin-bottom:12px}
+.caja.a{border-color:var(--a)}
+.alerta-item{border:2px solid var(--n);border-left:10px solid var(--n);padding:10px 12px;margin-bottom:8px;display:grid;grid-template-columns:1fr auto;gap:10px}
+.alerta-item.alta{border-left-color:var(--a)}
+.alerta-item.hecha{opacity:.45}
+.tag{display:inline-block;border:2px solid var(--n);padding:0 5px;font-size:10px;text-transform:uppercase;font-weight:700;margin-right:4px}
+.tag.a{border-color:var(--a);color:var(--a)}
+.tag.n{background:var(--n);color:var(--b)}
+.sello{display:inline-block;border:3px double var(--a);color:var(--a);padding:2px 8px;font-weight:700;text-transform:uppercase;font-size:11px;transform:rotate(-2deg)}
+.sello.ok{border-color:var(--n);color:var(--n)}
+.kanban{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-left:2px solid var(--n)}
+@media(max-width:900px){.kanban{grid-template-columns:1fr 1fr}}
+.kcol{border-right:2px solid var(--n);border-top:2px solid var(--n);border-bottom:2px solid var(--n);min-height:200px}
+.kcol>h3{margin:0;padding:8px;border-bottom:2px solid var(--n);background:var(--g)}
+.tarjeta{border:2px solid var(--n);margin:8px;padding:8px;background:var(--b)}
+.tarjeta .t{font-weight:700}
+.tarjeta ul{margin:6px 0 0;padding:0;list-style:none;font-size:12px}
+.tarjeta li:before{content:"[ ] "}
+.tarjeta li.Terminado:before{content:"[x] "}
+.tarjeta li.En:before{content:"[~] "}
+.cal{overflow-x:auto;border:2px solid var(--n)}
+.cal table{width:auto}
+.cal th,.cal td{border-width:1px;padding:0;width:22px;min-width:22px;height:24px;text-align:center;font-size:10px}
+.cal th.p,.cal td.p{width:auto;min-width:130px;text-align:left;padding:0 6px;font-size:11px}
+.cal td.fer{background:repeating-linear-gradient(45deg,#fff,#fff 3px,#bbb 3px,#bbb 4px)}
+.cal td.V{background:var(--n);color:var(--b)}
+.cal td.C{background:var(--g2)}
+.cal td.DM{background:var(--b);outline:2px solid var(--n);outline-offset:-3px;font-weight:700}
+.cal th.solape{background:var(--a)}
+.cal td.hoy,.cal th.hoy{box-shadow:inset 0 0 0 2px var(--a)}
+.leyenda span{display:inline-flex;gap:4px;align-items:center;margin-right:14px}
+.leyenda i{display:inline-block;width:14px;height:14px;border:1px solid var(--n)}
+.persona{border:2px solid var(--n);margin-bottom:16px}
+.persona>header{display:flex;justify-content:space-between;padding:10px 12px;border-bottom:2px solid var(--n);background:var(--g);flex-wrap:wrap;gap:8px}
+.persona>header b{font-size:18px;text-transform:uppercase}
+.persona .cuerpo{padding:12px;display:grid;grid-template-columns:1.2fr 1fr;gap:16px}
+@media(max-width:820px){.persona .cuerpo{grid-template-columns:1fr}}
+.msg{border-bottom:2px dashed var(--n);padding:8px 0}
+.msg.atendido{opacity:.45}
+.ini{border:2px solid var(--n);margin-bottom:10px}
+.ini>.cab{display:grid;grid-template-columns:40px 1fr auto;gap:10px;align-items:center;padding:8px 10px;cursor:pointer}
+.ini>.cab:hover{background:var(--g)}
+.ini .det{border-top:2px solid var(--n);padding:12px;display:none}
+.ini.abierta .det{display:block}
+.prio{font-size:20px;text-align:center}
+.plan label{display:block;margin:10px 0 2px;font-size:11px;text-transform:uppercase;font-weight:700}
+.plan .fases td input{width:100%}
+dialog{border:4px solid var(--n);padding:0;max-width:640px;width:94vw;border-radius:0}
+dialog::backdrop{background:rgba(0,0,0,.35)}
+dialog .cab{background:var(--n);color:var(--b);padding:10px 12px;font-weight:700;text-transform:uppercase;display:flex;justify-content:space-between}
+dialog .cuerpo{padding:14px}
+dialog label{display:block;margin:10px 0 3px;font-size:11px;text-transform:uppercase;font-weight:700}
+#puerta{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+#puerta .caja{max-width:440px;width:100%;border-width:4px}
+#puerta h1{margin-bottom:12px}
+.pie{border-top:8px solid var(--n);margin-top:40px;padding-top:10px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.vacio{border:2px dashed var(--g2);padding:16px;color:#666;text-align:center}
+.muted{color:#666}
+</style>
+</head>
+<body>
+
+<div id="puerta">
+  <div class="caja">
+    <h1>Equipo<br>/ panel</h1>
+    <p class="meta">Información interna de RIMAC · gestión del equipo · fuera de Mu</p>
+    <form id="fpuerta" class="fila">
+      <input id="clave" type="password" placeholder="contraseña" autocomplete="current-password" style="flex:1" autofocus>
+      <button>Abrir</button>
+    </form>
+    <p id="puerta-msg" class="meta" style="margin-top:10px">Los datos viajan cifrados en este archivo. Nada sale del navegador.</p>
+  </div>
+</div>
+
+<div id="app" class="envoltura" hidden>
+  <header class="top">
+    <div>
+      <div class="meta" id="h-sub"></div>
+      <h1 id="h-titulo">Equipo</h1>
+    </div>
+    <div class="fila">
+      <span class="meta" id="h-hoy"></span>
+      <button class="mini" onclick="bloquear()">Bloquear</button>
+    </div>
+  </header>
+  <nav id="nav"></nav>
+
+  <section id="s-pulso"></section>
+  <section id="s-alertas"></section>
+  <section id="s-tablero"></section>
+  <section id="s-personas"></section>
+  <section id="s-ausencias"></section>
+  <section id="s-mensajes"></section>
+  <section id="s-q1"></section>
+
+  <div class="pie meta">
+    <span>Panel v1 · low-fi · datos de Jira al <span id="p-corte"></span> · lo que anotas aquí se guarda solo en este navegador</span>
+    <span class="fila">
+      <button class="mini" onclick="exportar()">Exportar mis anotaciones</button>
+      <label class="mini" style="border:2px solid #000;padding:1px 6px;cursor:pointer;font-weight:700">IMPORTAR<input type="file" accept="application/json" hidden onchange="importar(this)"></label>
+    </span>
+  </div>
+</div>
+
+<dialog id="dlg">
+  <div class="cab"><span id="dlg-t">Mensaje</span><button class="mini" style="border-color:#fff;color:#fff;background:#000" onclick="dlg.close()">X</button></div>
+  <div class="cuerpo" id="dlg-c"></div>
+</dialog>
+
+<script>
+const CAJA = /*__DATOS__*/null;
+const LIDER = 'Yo (líder)';
+const LS = 'equipo-panel-v1';
+let D = null, S = null, HOY = null;
+
+/* ---------- utilidades ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fd = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const MES = ['ene','feb','mar','abr','may','jun','jul','ago','set','oct','nov','dic'];
+const DIA = ['D','L','M','X','J','V','S'];
+const corta = s => { const d = fd(s); return `${d.getDate()} ${MES[d.getMonth()]}`; };
+const nombre = p => p.split(' ')[0];
+const habil = d => d.getDay() % 6 !== 0 && !D.sprint.feriados.includes(iso(d));
+function habiles(a, b) { let n = 0; for (let d = fd(a); d <= fd(b); d.setDate(d.getDate() + 1)) if (habil(d)) n++; return n; }
+function sumar(s, n) { const d = fd(s); d.setDate(d.getDate() + n); return iso(d); }
+const barra = (p, w = 20) => '█'.repeat(Math.round(p * w)) + '░'.repeat(w - Math.round(p * w));
+const pct = x => Math.round(x * 100) + '%';
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+
+function cargarEstado() {
+  try { S = JSON.parse(localStorage.getItem(LS)) || {}; } catch { S = {}; }
+  S.alertas ??= {}; S.mensajes ??= []; S.iniciativas ??= {}; S.contactos ??= {}; S.checkins ??= {}; S.respaldos ??= {};
+}
+const guardar = () => localStorage.setItem(LS, JSON.stringify(S));
+
+/* ---------- puerta ---------- */
+$('#fpuerta').onsubmit = async e => {
+  e.preventDefault();
+  const msg = $('#puerta-msg');
+  if (!CAJA) { msg.textContent = 'Este archivo es la plantilla: corre build_panel.py para incrustar los datos.'; return; }
+  msg.textContent = 'Abriendo…';
+  try {
+    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode($('#clave').value), 'PBKDF2', false, ['deriveKey']);
+    const k = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64(CAJA.sal), iterations: CAJA.iter, hash: 'SHA-256' },
+      base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+    const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(CAJA.iv) }, k, b64(CAJA.ct));
+    D = JSON.parse(new TextDecoder().decode(pt));
+  } catch { msg.textContent = 'Contraseña incorrecta.'; $('#clave').select(); return; }
+  $('#clave').value = '';
+  $('#puerta').hidden = true; $('#app').hidden = false;
+  iniciar();
+};
+function bloquear() { D = null; location.reload(); }
+
+/* ---------- reglas de alerta ---------- */
+function sprintInfo() {
+  const sp = D.sprint, total = habiles(sp.inicio, sp.fin);
+  const ref = HOY < sp.inicio ? sp.inicio : HOY > sp.fin ? sp.fin : HOY;
+  const usados = habiles(sp.inicio, ref), quedan = Math.max(0, habiles(sumar(ref, 1), sp.fin));
+  return { total, usados, quedan, avance: usados / total, cerrado: HOY > sp.fin };
+}
+function ausente(p, f) { return D.ausencias.find(a => a.persona === p && a.fecha === f); }
+function proximaAusencia(p) { return D.ausencias.filter(a => a.persona === p && a.fecha > HOY).sort((a, b) => a.fecha < b.fecha ? -1 : 1)[0]; }
+function abiertas(p) { return D.historias.filter(h => h.persona === p && !['Terminado', 'Desestimado'].includes(h.estado)); }
+
+function alertas() {
+  const out = [], si = sprintInfo(), add = a => out.push(a);
+  const dEdad = habiles(sumar(D.sprint.corte, 1), HOY);
+  if (dEdad >= 2) add({ id: 'datos-' + D.sprint.corte, sev: 'alta', tipo: 'Jira', para: 'Todo el equipo',
+    texto: `Los datos de Jira tienen ${dEdad} días hábiles (corte ${corta(D.sprint.corte)}). Pide actualizar Jira y regenera el panel.`,
+    msg: `Hola equipo: ¿pueden actualizar sus historias y subtareas en Jira hoy? Quiero ver el estado real del sprint ${D.sprint.id}. Gracias.` });
+  for (const h of D.historias) {
+    const t = h.tareas, hechas = t.filter(x => x.estado === 'Terminado').length, mov = t.filter(x => x.estado !== 'Por hacer').length;
+    const pendientes = t.filter(x => x.estado !== 'Terminado');
+    if (h.estado === 'En Progreso' && mov === 0) add({ id: 'sinmov-' + h.clave, sev: si.avance >= .5 ? 'alta' : 'media', tipo: 'Jira', para: h.persona, h,
+      texto: `${h.clave} está «En Progreso», pero ninguna de sus ${t.length} subtareas se ha movido.`,
+      msg: `Hola ${nombre(h.persona)}: ${h.clave} (${h.titulo}) figura en progreso, pero sus subtareas siguen todas por hacer. ¿Puedes actualizar Jira? Si algo te bloquea, cuéntame.` });
+    if (h.estado === 'Por hacer' && si.avance >= .5) add({ id: 'tarde-' + h.clave, sev: 'alta', tipo: 'Riesgo', para: h.persona, h,
+      texto: `${h.clave} sigue «Por hacer» con ${pct(si.avance)} del sprint transcurrido y ${si.quedan} días hábiles por delante.`,
+      msg: `Hola ${nombre(h.persona)}: ${h.clave} (${h.titulo}) sigue por hacer y quedan ${si.quedan} días hábiles de sprint. ¿Arranca esta semana o la movemos al siguiente? Actualiza Jira con lo que decidamos.` });
+    if (h.estado === 'Desestimado' && pendientes.length) add({ id: 'desest-' + h.clave, sev: 'media', tipo: 'Jira', para: h.persona, h,
+      texto: `${h.clave} está desestimada, pero sus ${pendientes.length} subtareas siguen abiertas y ensucian el conteo.`,
+      msg: `Hola ${nombre(h.persona)}: ${h.clave} quedó desestimada. ¿Puedes cerrar o desestimar sus ${pendientes.length} subtareas en Jira?` });
+    for (const x of pendientes) if (D.lider && new RegExp(D.lider, "i").test(x.titulo)) add({ id: 'lider-' + x.clave, sev: 'alta', tipo: 'Te espera', para: LIDER, h,
+      texto: `${nombre(h.persona)} depende de ti: «${x.titulo}» (${x.clave}, ${x.estado}).`,
+      msg: `Hola ${nombre(h.persona)}: armemos hoy el reparto de entrevistas y el calendario para ${h.clave}. ¿Qué horario te sirve?`, aPersona: h.persona });
+    if (h.estado !== 'Terminado' && h.estado !== 'Desestimado' && si.quedan <= 2 && !si.cerrado && hechas < t.length) add({ id: 'cierre-' + h.clave, sev: 'alta', tipo: 'Cierre', para: h.persona, h,
+      texto: `Quedan ${si.quedan} días de sprint y ${h.clave} tiene ${t.length - hechas} subtareas abiertas.`,
+      msg: `Hola ${nombre(h.persona)}: cerramos sprint en ${si.quedan} días. ¿Qué de ${h.clave} llega y qué pasa al siguiente? Déjalo reflejado en Jira.` });
+  }
+  for (const p of D.personas) {
+    const pa = proximaAusencia(p), ab = abiertas(p);
+    if (pa && ab.length && habiles(sumar(HOY, 1), pa.fecha) <= 10) {
+      const resp = ab.filter(h => !S.respaldos[h.clave]);
+      if (resp.length) add({ id: `resp-${p}-${pa.fecha}`, sev: 'alta', tipo: 'Cobertura', para: LIDER,
+        texto: `${nombre(p)} sale el ${corta(pa.fecha)} (${pa.tipo.toLowerCase()}) con ${resp.length} historia(s) abierta(s) sin respaldo: ${resp.map(h => h.clave).join(', ')}.`,
+        msg: `Hola ${nombre(p)}: antes de tu salida del ${corta(pa.fecha)}, dejemos el traspaso de ${resp.map(h => h.clave).join(', ')}: estado en Jira, próximos pasos y quién te cubre.`, aPersona: p, accion: 'tablero' });
+    }
+  }
+  const solapes = {};
+  for (let i = 1; i <= 45; i++) { const f = sumar(HOY, i); const qs = D.personas.filter(p => ausente(p, f)); if (qs.length >= 2) solapes[f] = qs; }
+  const fs = Object.keys(solapes);
+  if (fs.length) add({ id: 'solape-' + fs[0], sev: 'media', tipo: 'Capacidad', para: LIDER,
+    texto: `En los próximos 45 días hay ${fs.length} días con dos o más personas fuera: ${fs.slice(0, 6).map(corta).join(', ')}${fs.length > 6 ? '…' : ''}.`,
+    msg: '', accion: 'ausencias' });
+  const orden = { alta: 0, media: 1 };
+  return out.sort((a, b) => orden[a.sev] - orden[b.sev]);
+}
+
+/* ---------- vistas ---------- */
+const VISTAS = [['pulso', 'Pulso'], ['alertas', 'Alertas'], ['tablero', 'Tablero'], ['personas', 'Personas'], ['ausencias', 'Ausencias'], ['mensajes', 'Mensajes'], ['q1', 'Q1 2027']];
+function ir(v) {
+  document.querySelectorAll('section').forEach(s => s.classList.toggle('on', s.id === 's-' + v));
+  document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.v === v));
+  location.hash = v;
+}
+function nav() {
+  const al = alertas().filter(a => !S.alertas[a.id]);
+  const msgs = S.mensajes.filter(m => !m.atendido).length;
+  const pend = D.iniciativas.filter(i => estadoIni(i) === 'pendiente_comite').length;
+  const c = { alertas: al.length, mensajes: msgs, q1: pend };
+  $('#nav').innerHTML = VISTAS.map(([v, t], i) => `<button data-v="${v}" onclick="ir('${v}')">${String(i).padStart(2, '0')} ${t}${c[v] ? ` <span class="c">[${c[v]}]</span>` : ''}</button>`).join('');
+  ir((location.hash || '#pulso').slice(1));
+}
+
+function vPulso() {
+  const si = sprintInfo(), H = D.historias.filter(h => h.estado !== 'Desestimado');
+  const T = H.flatMap(h => h.tareas), hechas = T.filter(t => t.estado === 'Terminado').length;
+  const sp = H.reduce((s, h) => s + h.sp, 0), spHecho = H.filter(h => h.estado === 'Terminado').reduce((s, h) => s + h.sp, 0);
+  const al = alertas().filter(a => !S.alertas[a.id]);
+  const fin = sumar(HOY, 1), aus = D.ausencias.filter(a => a.fecha >= fin && a.fecha <= sumar(HOY, 30)).reduce((s, a) => s + a.dias, 0);
+  const brecha = hechas / T.length - si.avance;
+  $('#s-pulso').innerHTML = `
+    <h2><span class="num">00</span> Pulso del sprint</h2>
+    ${brecha < -.15 ? `<div class="banda">El sprint va al ${pct(si.avance)} del tiempo y al ${pct(hechas / T.length)} de las subtareas. Brecha de ${Math.round(-brecha * 100)} puntos.</div>` : ''}
+    <div class="cifras">
+      <div class="cifra"><b>${si.usados}/${si.total}</b><span>días hábiles usados</span><div class="barra">${barra(si.avance)}</div></div>
+      <div class="cifra ${brecha < -.15 ? 'a' : ''}"><b>${pct(hechas / T.length)}</b><span>subtareas terminadas (${hechas}/${T.length})</span><div class="barra">${barra(hechas / T.length)}</div></div>
+      <div class="cifra"><b>${spHecho}/${sp}</b><span>puntos de historia cerrados</span></div>
+      <div class="cifra ${al.some(a => a.sev === 'alta') ? 'a' : ''}"><b>${al.length}</b><span>alertas abiertas</span></div>
+      <div class="cifra"><b>${aus}</b><span>días de ausencia en los próximos 30</span></div>
+      <div class="cifra"><b>${D.iniciativas.filter(i => estadoIni(i) === 'pendiente_comite').length}</b><span>iniciativas Q1 pendientes de comité</span></div>
+    </div>
+    <h3>Por persona</h3>
+    <table><tr><th>Persona</th><th>Historias</th><th>SP</th><th>Subtareas</th><th>Avance</th><th>Próxima ausencia</th><th>Días libres en el sprint</th></tr>
+    ${D.personas.map(p => { const hs = D.historias.filter(h => h.persona === p && h.estado !== 'Desestimado'), t = hs.flatMap(h => h.tareas), k = t.filter(x => x.estado === 'Terminado').length, pa = proximaAusencia(p);
+      const libres = si.quedan - D.ausencias.filter(a => a.persona === p && a.fecha > HOY && a.fecha <= D.sprint.fin).reduce((s, a) => s + a.dias, 0);
+      return `<tr><td><b>${esc(p)}</b></td><td>${hs.length}</td><td>${hs.reduce((s, h) => s + h.sp, 0)}</td><td>${k}/${t.length}</td><td class="barra">${barra(t.length ? k / t.length : 0, 12)} ${t.length ? pct(k / t.length) : '—'}</td><td>${pa ? corta(pa.fecha) + ' · ' + esc(pa.tipo) : '—'}</td><td>${libres}</td></tr>`; }).join('')}
+    </table>
+    <div class="banda gris" style="margin-top:20px">Fuente: ${esc(D.sprint.fuente)}, extraído el ${corta(D.sprint.corte)}. Sprint ${esc(D.sprint.id)} · ${esc(D.sprint.rango)}. Feriados: 8 y 9 dic.</div>`;
+}
+
+function vAlertas() {
+  const al = alertas(), abiertas_ = al.filter(a => !S.alertas[a.id]), cerradas = al.filter(a => S.alertas[a.id]);
+  const item = a => { const st = S.alertas[a.id];
+    return `<div class="alerta-item ${a.sev} ${st ? 'hecha' : ''}">
+      <div><span class="tag ${a.sev === 'alta' ? 'a' : ''}">${a.sev}</span><span class="tag">${esc(a.tipo)}</span><span class="tag n">→ ${esc(a.para)}</span>
+      <div style="margin-top:6px">${esc(a.texto)}</div>
+      ${st ? `<div class="meta" style="margin-top:4px">${st.estado} el ${corta(st.fecha)}</div>` : ''}</div>
+      <div class="fila" style="align-items:flex-start">
+        ${a.msg ? `<button class="mini ${a.sev === 'alta' ? 'alerta' : ''}" onclick="componer('${a.id}')">Avisar</button>` : ''}
+        ${a.accion ? `<button class="mini" onclick="ir('${a.accion}')">Ver</button>` : ''}
+        ${a.h ? `<a class="mini" href="${esc(a.h.url)}" target="_blank" rel="noopener"><button class="mini">Jira ↗</button></a>` : ''}
+        ${st ? `<button class="mini" onclick="marcarAlerta('${a.id}',null)">Reabrir</button>` : `<button class="mini" onclick="marcarAlerta('${a.id}','resuelta')">Resuelta</button>`}
+      </div></div>`; };
+  $('#s-alertas').innerHTML = `
+    <h2><span class="num">01</span> Alertas</h2>
+    <div class="fila" style="margin-bottom:12px">
+      <button class="alerta" onclick="componerLibre('Todo el equipo','Jira',\`Hola equipo: ¿pueden actualizar hoy sus historias y subtareas en Jira? Quiero ver el estado real del sprint ${D.sprint.id}. Gracias.\`)">Pedir actualización de Jira a todo el equipo</button>
+      <span class="meta">Las alertas salen de reglas fijas sobre los datos de Jira y las ausencias. «Avisar» arma el mensaje; tú decides por dónde enviarlo.</span>
+    </div>
+    ${abiertas_.length ? abiertas_.map(item).join('') : '<div class="vacio">Sin alertas abiertas.</div>'}
+    ${cerradas.length ? `<h3>Resueltas o avisadas (${cerradas.length})</h3>` + cerradas.map(item).join('') : ''}
+    <h3>Reglas</h3>
+    <table><tr><th>Regla</th><th>Dispara cuando</th><th>Avisa a</th></tr>
+    <tr><td>Jira sin movimiento</td><td>Historia «En Progreso» sin ninguna subtarea movida</td><td>Dueña de la historia</td></tr>
+    <tr><td>Historia tarde</td><td>Historia «Por hacer» con la mitad del sprint transcurrida</td><td>Dueña de la historia</td></tr>
+    <tr><td>Desestimada abierta</td><td>Historia desestimada con subtareas abiertas</td><td>Dueña de la historia</td></tr>
+    <tr><td>Te espera</td><td>Subtarea abierta que nombra al líder</td><td>Líder</td></tr>
+    <tr><td>Cobertura</td><td>Ausencia en los próximos 10 días hábiles con historias abiertas sin respaldo</td><td>Líder</td></tr>
+    <tr><td>Capacidad</td><td>Dos o más personas fuera el mismo día (próximos 45 días)</td><td>Líder</td></tr>
+    <tr><td>Cierre</td><td>Quedan 2 días o menos y hay subtareas abiertas</td><td>Dueña de la historia</td></tr>
+    <tr><td>Datos viejos</td><td>El corte de Jira tiene 2 días hábiles o más</td><td>Todo el equipo</td></tr></table>`;
+}
+function marcarAlerta(id, estado) { if (estado) S.alertas[id] = { estado, fecha: HOY }; else delete S.alertas[id]; guardar(); render(); }
+
+function vTablero() {
+  const cols = [['Por hacer', 'Por hacer'], ['En Progreso', 'En progreso'], ['Terminado', 'Terminado'], ['Desestimado', 'Desestimado']];
+  const tarjeta = h => { const pa = proximaAusencia(h.persona), sinResp = pa && !['Terminado', 'Desestimado'].includes(h.estado);
+    return `<div class="tarjeta">
+    <div class="fila" style="justify-content:space-between"><a href="${esc(h.url)}" target="_blank" rel="noopener" class="meta">${h.clave} ↗</a><span class="tag">${h.sp} SP · ${esc(h.talla)}</span></div>
+    <div class="t">${esc(h.titulo)}</div>
+    <div class="meta">${esc(nombre(h.persona))} · ${esc(h.epica)} · ${esc(h.ans)}</div>
+    <div class="barra" style="margin-top:4px">${barra(h.tareas.filter(t => t.estado === 'Terminado').length / (h.tareas.length || 1), 14)}</div>
+    <ul>${h.tareas.map(t => `<li class="${t.estado.split(' ')[0]}">${esc(t.titulo)}</li>`).join('')}</ul>
+    ${sinResp ? `<div style="margin-top:6px" class="fila"><span class="meta">Respaldo (sale ${corta(pa.fecha)}):</span>
+      <select onchange="S.respaldos['${h.clave}']=this.value;guardar();render()"><option value="">— nadie —</option>${D.personas.filter(p => p !== h.persona).concat([LIDER]).map(p => `<option ${S.respaldos[h.clave] === p ? 'selected' : ''}>${esc(p)}</option>`).join('')}</select></div>` : ''}
+  </div>`; };
+  $('#s-tablero').innerHTML = `<h2><span class="num">02</span> Tablero del sprint</h2>
+    <div class="kanban">${cols.map(([k, t]) => { const hs = D.historias.filter(h => h.estado === k);
+      return `<div class="kcol"><h3>${t} · ${hs.length}</h3>${hs.map(tarjeta).join('') || '<div class="vacio" style="margin:8px">—</div>'}</div>`; }).join('')}</div>
+    <p class="meta">[x] terminada · [~] en progreso · [ ] por hacer. El estado viene de Jira: para cambiarlo, actualiza Jira y regenera el panel.</p>`;
+}
+
+function vPersonas() {
+  $('#s-personas').innerHTML = `<h2><span class="num">03</span> Personas</h2>` + D.personas.map(p => {
+    const hs = D.historias.filter(h => h.persona === p), pa = proximaAusencia(p), ck = S.checkins[p] || [];
+    const prox = D.ausencias.filter(a => a.persona === p && a.fecha > HOY).slice(0, 40);
+    const bloques = agrupar(prox);
+    const recibidos = S.mensajes.filter(m => m.para === p && !m.atendido).length;
+    return `<div class="persona"><header><b>${esc(p)}</b>
+      <span class="fila"><span class="meta">${hs.filter(h => h.estado !== 'Desestimado').reduce((s, h) => s + h.sp, 0)} SP · ${recibidos} mensajes sin atender</span>
+      <button class="mini" onclick="componerLibre('${esc(p)}','Aviso','')">Escribir</button>
+      <button class="mini" onclick="checkin('${esc(p)}')">Check-in 1:1</button></span></header>
+      <div class="cuerpo"><div>
+        <h3 style="margin-top:0">Historias</h3>
+        <table>${hs.map(h => `<tr><td><a href="${esc(h.url)}" target="_blank" rel="noopener">${h.clave}</a></td><td>${esc(h.titulo)}</td><td>${esc(h.estado)}</td><td class="barra">${h.tareas.filter(t => t.estado === 'Terminado').length}/${h.tareas.length}</td></tr>`).join('')}</table>
+        <h3>Check-ins 1:1</h3>
+        ${ck.length ? ck.slice().reverse().map(c => `<div class="msg"><span class="meta">${corta(c.fecha)} · ánimo ${'■'.repeat(c.animo)}${'□'.repeat(5 - c.animo)} · carga ${esc(c.carga)}</span><div>${esc(c.nota)}</div></div>`).join('') : '<div class="vacio">Sin check-ins todavía.</div>'}
+      </div><div>
+        <h3 style="margin-top:0">Próximas ausencias</h3>
+        ${bloques.length ? `<table>${bloques.map(b => `<tr><td>${corta(b.desde)}${b.hasta !== b.desde ? '–' + corta(b.hasta) : ''}</td><td>${esc(b.tipo)}</td><td>${b.dias} d</td></tr>`).join('')}</table>` : '<div class="vacio">Sin ausencias registradas.</div>'}
+        <h3>Contacto (para enviar avisos)</h3>
+        <div class="fila"><input type="email" placeholder="correo corporativo" value="${esc(S.contactos[p] || '')}" onchange="S.contactos['${esc(p)}']=this.value.trim();guardar()" style="flex:1"></div>
+        <p class="meta">Con el correo, «Avisar» abre el correo o el chat de Teams ya escrito.</p>
+      </div></div></div>`; }).join('');
+}
+function agrupar(lista) {
+  const out = [];
+  for (const a of lista.slice().sort((x, y) => x.fecha < y.fecha ? -1 : 1)) {
+    const u = out[out.length - 1];
+    if (u && u.tipo === a.tipo && habiles(sumar(u.hasta, 1), a.fecha) <= 1 && a.fecha > u.hasta) { u.hasta = a.fecha; u.dias += a.dias; }
+    else out.push({ desde: a.fecha, hasta: a.fecha, tipo: a.tipo, dias: a.dias });
+  }
+  return out;
+}
+
+function vAusencias() {
+  const desde = '2026-12-01', hasta = '2027-03-31', dias = [];
+  for (let d = fd(desde); d <= fd(hasta); d.setDate(d.getDate() + 1)) if (d.getDay() % 6) dias.push(iso(d));
+  const code = a => !a ? '' : a.tipo === 'Vacaciones' ? 'V' : a.tipo === 'Descanso médico' ? 'DM' : 'C';
+  const solape = f => D.personas.filter(p => ausente(p, f)).length >= 2;
+  let mesAnt = -1;
+  const filaMes = dias.map(f => { const m = fd(f).getMonth(); const r = m !== mesAnt ? MES[m] : ''; mesAnt = m; return `<th style="border-left:${r ? '2px' : '1px'} solid #000">${r}</th>`; }).join('');
+  const cab = dias.map(f => `<th class="${solape(f) ? 'solape' : ''} ${f === HOY ? 'hoy' : ''}" title="${f}">${fd(f).getDate()}</th>`).join('');
+  const filas = D.personas.map(p => `<tr><td class="p">${esc(p)}</td>${dias.map(f => { const a = ausente(p, f), c = code(a);
+    const fer = D.sprint.feriados.includes(f); return `<td class="${fer ? 'fer' : c} ${f === HOY ? 'hoy' : ''}" title="${f}${a ? ' · ' + a.tipo : fer ? ' · feriado' : ''}">${c === 'C' ? (a.dias < 1 ? '½' : 'C') : c}</td>`; }).join('')}</tr>`).join('');
+  const todas = D.personas.flatMap(p => agrupar(D.ausencias.filter(a => a.persona === p)).map(b => ({ ...b, persona: p })));
+  $('#s-ausencias').innerHTML = `<h2><span class="num">04</span> Ausencias y capacidad</h2>
+    <div class="leyenda meta" style="margin-bottom:8px"><span><i style="background:#000"></i>Vacaciones</span><span><i style="background:#c8c8c8"></i>Cupón (½ = medio día)</span><span><i style="outline:2px solid #000;outline-offset:-4px"></i>Descanso médico</span><span><i style="background:repeating-linear-gradient(45deg,#fff,#fff 3px,#bbb 3px,#bbb 4px)"></i>Feriado</span><span><i style="background:#ff3b00"></i>Dos o más fuera</span></div>
+    <div class="cal"><table><tr><th class="p"></th>${filaMes}</tr><tr><th class="p">dic 2026 – mar 2027</th>${cab}</tr>${filas}</table></div>
+    <h3>Registro completo (jul 2026 – jul 2027)</h3>
+    <table><tr><th>Persona</th><th>Tipo</th><th>Desde</th><th>Hasta</th><th>Días hábiles</th><th>Estado</th></tr>
+    ${todas.sort((a, b) => a.desde < b.desde ? -1 : 1).map(b => `<tr><td>${esc(b.persona)}</td><td>${esc(b.tipo)}</td><td>${b.desde}</td><td>${b.hasta}</td><td>${b.dias}</td><td>${b.hasta < HOY ? 'Pasada' : b.desde <= HOY ? 'En curso' : 'Próxima'}</td></tr>`).join('')}</table>
+    <p class="meta">Fuente: Vacaciones_COEX_2026.xlsx. Días hábiles sin fines de semana ni feriados.</p>`;
+}
+
+function vMensajes() {
+  const ms = S.mensajes.slice().reverse();
+  $('#s-mensajes').innerHTML = `<h2><span class="num">05</span> Mensajes</h2>
+    <div class="fila" style="margin-bottom:12px"><button onclick="componerLibre('','Aviso','')">Nuevo mensaje</button>
+    <span class="meta">Registro de avisos entre el equipo: de ti a una persona, o de una persona a otra (por ejemplo, un pedido o un bloqueo que te contaron). Se guarda en este navegador; el envío real es por correo, Teams o copiando el texto.</span></div>
+    ${ms.length ? ms.map(m => `<div class="msg ${m.atendido ? 'atendido' : ''}">
+      <div class="fila" style="justify-content:space-between"><span><span class="tag">${esc(m.tipo)}</span><b>${esc(m.de)} → ${esc(m.para)}</b> <span class="meta">${corta(m.fecha)}${m.via ? ' · vía ' + esc(m.via) : ''}</span></span>
+      <span class="fila"><button class="mini" onclick="copiar(S.mensajes[${S.mensajes.indexOf(m)}].texto)">Copiar</button><button class="mini" onclick="S.mensajes[${S.mensajes.indexOf(m)}].atendido=!S.mensajes[${S.mensajes.indexOf(m)}].atendido;guardar();render()">${m.atendido ? 'Reabrir' : 'Atendido'}</button></span></div>
+      <div style="white-space:pre-wrap;margin-top:4px">${esc(m.texto)}</div></div>`).join('') : '<div class="vacio">Sin mensajes. Usa «Avisar» en una alerta o «Nuevo mensaje».</div>'}`;
+}
+
+/* ---------- Q1 2027 ---------- */
+const EST = { pendiente_comite: 'Pendiente de comité', aprobada: 'Aprobada por comité', rechazada: 'No aprobada', postergada: 'Postergada' };
+const estadoIni = i => (S.iniciativas[i.id] || {}).estado || i.estado;
+const PRIO = { '🔴': 'Prioridad', '🟡': 'Segunda ola', '⚪': 'Habilitador', '🔵': 'Condición previa' };
+function vQ1() {
+  const abiertas_ = new Set([...document.querySelectorAll('.ini.abierta')].map(e => e.dataset.id));
+  $('#s-q1').innerHTML = `<h2><span class="num">06</span> Iniciativas Q1 2027</h2>
+    <div class="banda">Ninguna iniciativa pasó todavía por comité. Todas quedan como «Pendiente de comité» hasta que registres la decisión. Al aprobar una, se habilita su plan de investigación y diseño.</div>
+    <div class="cifras" style="margin-bottom:16px">${Object.entries(EST).map(([k, t]) => `<div class="cifra ${k === 'pendiente_comite' ? 'a' : ''}"><b>${D.iniciativas.filter(i => estadoIni(i) === k).length}</b><span>${t}</span></div>`).join('')}</div>
+    ${D.iniciativas.map(i => { const st = S.iniciativas[i.id] || {}, e = estadoIni(i);
+      return `<div class="ini ${abiertas_.has(i.id) ? 'abierta' : ''}" data-id="${i.id}">
+      <div class="cab" onclick="this.parentNode.classList.toggle('abierta')"><span class="prio" title="${PRIO[i.prioridad] || ''}">${i.prioridad}</span>
+        <span><b>${esc(i.nombre)}</b><br><span class="meta">${esc(PRIO[i.prioridad] || '')} · ${esc(i.captura)}</span></span>
+        <span class="sello ${e === 'aprobada' ? 'ok' : ''}">${EST[e]}</span></div>
+      <div class="det">
+        <table><tr><th style="width:170px">Captura esperada</th><td>${esc(i.captura)}</td></tr><tr><th>KPI principal</th><td>${esc(i.kpi)}</td></tr><tr><th>Evidencia interna</th><td>${esc(i.evidencia)}</td></tr>
+        ${st.fecha ? `<tr><th>Decisión</th><td>${EST[e]} el ${corta(st.fecha)}${st.nota ? ' · ' + esc(st.nota) : ''}</td></tr>` : ''}</table>
+        <div class="fila" style="margin-top:10px">
+          <button class="${e === 'pendiente_comite' ? 'alerta' : ''}" onclick="decidir('${i.id}')">Registrar decisión del comité</button>
+          <button onclick="copiar(promptMu('${i.id}'))">Copiar pedido para contrastar con Mu</button>
+        </div>
+        ${e === 'aprobada' ? planHTML(i) : `<p class="meta" style="margin-top:10px">El plan de investigación y diseño se habilita cuando el comité la aprueba.</p>`}
+      </div></div>`; }).join('')}
+    <details class="caja" style="margin-top:16px"><summary><b>PRIORIZACIÓN ACORDADA (9 dic)</b></summary><div style="white-space:pre-wrap;margin-top:8px">${esc(D.priorizacion)}</div></details>
+    <details class="caja"><summary><b>PRECISIONES SOBRE LAS INICIATIVAS</b></summary><div style="white-space:pre-wrap;margin-top:8px">${esc(D.precisiones)}</div></details>
+    <details class="caja"><summary><b>LECTURA DE LA EVIDENCIA INTERNA</b></summary><div style="white-space:pre-wrap;margin-top:8px">${esc(D.lecturas)}</div></details>`;
+}
+function promptMu(id) { const i = D.iniciativas.find(x => x.id === id);
+  return `Contrasta con el segundo cerebro (Mu) la iniciativa Q1 2027 «${i.nombre}». Captura esperada: ${i.captura}. KPI: ${i.kpi}. Dime qué evidencia la respalda, qué la contradice, qué falta saber y si conviene correr /trinidad. Usa la carpeta equipo/ como contexto sin copiar nada a Mu.`; }
+function decidir(id) {
+  const i = D.iniciativas.find(x => x.id === id), st = S.iniciativas[id] || {};
+  abrirDlg('Decisión del comité · ' + i.nombre, `
+    <label>Decisión</label><select id="d-e">${Object.entries(EST).map(([k, t]) => `<option value="${k}" ${estadoIni(i) === k ? 'selected' : ''}>${t}</option>`).join('')}</select>
+    <label>Fecha del comité</label><input type="date" id="d-f" value="${st.fecha || HOY}">
+    <label>Nota (condiciones, alcance, quién lo pidió)</label><textarea id="d-n">${esc(st.nota || '')}</textarea>
+    <div class="fila" style="margin-top:12px"><button onclick="guardarDecision('${id}')">Guardar</button></div>`);
+}
+function guardarDecision(id) {
+  const st = S.iniciativas[id] || (S.iniciativas[id] = {});
+  st.estado = $('#d-e').value; st.fecha = $('#d-f').value; st.nota = $('#d-n').value.trim();
+  if (st.estado === 'aprobada' && !st.plan) { const i = D.iniciativas.find(x => x.id === id);
+    st.plan = { pregunta: '', hipotesis: i.captura, kpi: i.kpi, base: '', metodos: [], muestra: '', responsables: [], riesgos: '', mu: '',
+      fases: ['Descubrir', 'Definir', 'Diseñar', 'Probar', 'Medir'].map(f => ({ fase: f, desde: '', hasta: '', quien: '', entregable: '' })) }; }
+  guardar(); dlg.close(); render();
+  setTimeout(() => document.querySelector(`.ini[data-id="${id}"]`)?.classList.add('abierta'), 0);
+}
+const METODOS = ['Entrevistas en profundidad', 'Data interna (línea base)', 'Benchmark', 'Encuesta', 'Shadowing / observación', 'Test de usabilidad', 'Prototipo y prueba de concepto', 'Experimento A/B o piloto con grupo de control', 'Contraste con Mu / Trinidad'];
+function planHTML(i) {
+  const p = S.iniciativas[i.id].plan, k = `S.iniciativas['${i.id}'].plan`;
+  const inp = (campo, ph) => `<textarea oninput="${k}.${campo}=this.value;guardar()" placeholder="${ph}">${esc(p[campo])}</textarea>`;
+  const ausQ1 = p.responsables.map(r => ({ r, b: agrupar(D.ausencias.filter(a => a.persona === r && a.fecha >= '2027-01-01' && a.fecha <= '2027-03-31')) })).filter(x => x.b.length);
+  return `<div class="plan caja a" style="margin-top:14px"><h3 style="margin-top:0">Plan de investigación y diseño</h3>
+    <label>Pregunta de decisión (qué decisión del negocio informa)</label>${inp('pregunta', '¿Qué tiene que poder decidir el negocio al final?')}
+    <label>Hipótesis de valor</label>${inp('hipotesis', '')}
+    <label>KPI y meta</label>${inp('kpi', '')}
+    <label>Línea base y fuente de datos</label>${inp('base', 'Ej.: excepciones comerciales del último año cruzadas con cambios de cobertura')}
+    <label>Métodos</label><div class="fila">${METODOS.map(m => `<label style="text-transform:none;font-weight:400;margin:0"><input type="checkbox" ${p.metodos.includes(m) ? 'checked' : ''} onchange="tog(${k}.metodos,'${m}',this.checked)"> ${m}</label>`).join(' · ')}</div>
+    <label>Participantes y muestra</label>${inp('muestra', 'Perfiles, cantidad, cómo se reclutan')}
+    <label>Responsables</label><div class="fila">${D.personas.concat([LIDER]).map(r => `<label style="text-transform:none;font-weight:400;margin:0"><input type="checkbox" ${p.responsables.includes(r) ? 'checked' : ''} onchange="tog(${k}.responsables,'${r}',this.checked);render()"> ${esc(r)}</label>`).join(' · ')}</div>
+    ${ausQ1.length ? `<div class="banda">Ausencias de los responsables en el Q1: ${ausQ1.map(x => `${nombre(x.r)}: ${x.b.map(b => corta(b.desde) + (b.hasta !== b.desde ? '–' + corta(b.hasta) : '')).join(', ')}`).join(' · ')}</div>` : ''}
+    <label>Fases</label>
+    <table class="fases"><tr><th>Fase</th><th>Desde</th><th>Hasta</th><th>Quién</th><th>Entregable</th></tr>
+    ${p.fases.map((f, n) => `<tr><td><b>${f.fase}</b></td>${['desde', 'hasta'].map(c => `<td><input type="date" value="${f[c]}" onchange="${k}.fases[${n}].${c}=this.value;guardar();render()"></td>`).join('')}
+      <td><select onchange="${k}.fases[${n}].quien=this.value;guardar()"><option value="">—</option>${D.personas.concat([LIDER]).map(r => `<option ${f.quien === r ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select></td>
+      <td><input type="text" value="${esc(f.entregable)}" oninput="${k}.fases[${n}].entregable=this.value;guardar()"></td></tr>
+      ${choque(f) ? `<tr><td colspan="5" style="color:#ff3b00">${choque(f)}</td></tr>` : ''}`).join('')}</table>
+    <label>Riesgos y dependencias</label>${inp('riesgos', '')}
+    <label>Qué dijo Mu (contraste con el segundo cerebro)</label>${inp('mu', 'Pega aquí el resumen del contraste')}
+    <div class="fila" style="margin-top:10px"><button onclick="copiar(planMD('${i.id}'))">Copiar plan en Markdown</button></div></div>`;
+}
+function choque(f) { if (!f.quien || !f.desde || !f.hasta) return '';
+  const a = D.ausencias.filter(x => x.persona === f.quien && x.fecha >= f.desde && x.fecha <= f.hasta);
+  return a.length ? `${nombre(f.quien)} está fuera ${a.reduce((s, x) => s + x.dias, 0)} día(s) en esta fase: ${a.map(x => corta(x.fecha)).join(', ')}.` : ''; }
+function tog(arr, v, on) { const i = arr.indexOf(v); if (on && i < 0) arr.push(v); if (!on && i >= 0) arr.splice(i, 1); guardar(); }
+function planMD(id) { const i = D.iniciativas.find(x => x.id === id), p = S.iniciativas[id].plan;
+  return `# Plan de investigación y diseño · ${i.nombre}\n\n- Decisión del comité: ${EST[estadoIni(i)]} (${S.iniciativas[id].fecha})\n- Pregunta de decisión: ${p.pregunta}\n- Hipótesis de valor: ${p.hipotesis}\n- KPI y meta: ${p.kpi}\n- Línea base: ${p.base}\n- Métodos: ${p.metodos.join(', ')}\n- Muestra: ${p.muestra}\n- Responsables: ${p.responsables.join(', ')}\n\n| Fase | Desde | Hasta | Quién | Entregable |\n|---|---|---|---|---|\n${p.fases.map(f => `| ${f.fase} | ${f.desde} | ${f.hasta} | ${f.quien} | ${f.entregable} |`).join('\n')}\n\n**Riesgos:** ${p.riesgos}\n\n**Contraste con Mu:** ${p.mu}\n`; }
+
+/* ---------- mensajes, check-ins ---------- */
+function abrirDlg(t, html) { $('#dlg-t').textContent = t; $('#dlg-c').innerHTML = html; dlg.showModal(); }
+function componer(id) { const a = alertas().find(x => x.id === id);
+  componerLibre(a.aPersona || (a.para === LIDER ? '' : a.para), a.tipo === 'Jira' ? 'Jira' : 'Aviso', a.msg, id); }
+function componerLibre(para, tipo, texto, alerta = '') {
+  const gente = ['Todo el equipo', ...D.personas];
+  abrirDlg('Mensaje', `
+    <div class="col2"><div><label>De</label><select id="m-de">${[LIDER, ...D.personas].map(p => `<option>${esc(p)}</option>`).join('')}</select></div>
+    <div><label>Para</label><select id="m-para">${gente.concat([LIDER]).map(p => `<option ${p === para ? 'selected' : ''}>${esc(p)}</option>`).join('')}</select></div></div>
+    <label>Tipo</label><select id="m-tipo">${['Jira', 'Aviso', 'Pedido', 'Bloqueo', 'Reconocimiento'].map(t => `<option ${t === tipo ? 'selected' : ''}>${t}</option>`).join('')}</select>
+    <label>Mensaje</label><textarea id="m-txt" style="min-height:120px">${esc(texto)}</textarea>
+    <div class="fila" style="margin-top:12px">
+      <button onclick="enviar('copiar','${alerta}')">Copiar y registrar</button>
+      <button onclick="enviar('correo','${alerta}')">Correo</button>
+      <button onclick="enviar('teams','${alerta}')">Teams</button>
+      <button onclick="enviar('','${alerta}')">Solo registrar</button>
+    </div><p class="meta">Correo y Teams usan el contacto guardado en Personas. Sin contacto, se abre vacío el destinatario.</p>`);
+}
+function enviar(via, alerta) {
+  const m = { de: $('#m-de').value, para: $('#m-para').value, tipo: $('#m-tipo').value, texto: $('#m-txt').value.trim(), fecha: HOY, via, atendido: false };
+  if (!m.texto) return;
+  const dest = m.para === 'Todo el equipo' ? D.personas.map(p => S.contactos[p]).filter(Boolean).join(',') : (S.contactos[m.para] || '');
+  const asunto = `[${m.tipo}] ${D.sprint.id}`;
+  if (via === 'copiar') copiar(m.texto);
+  if (via === 'correo') window.open(`mailto:${dest}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(m.texto)}`);
+  if (via === 'teams') window.open(`https://teams.microsoft.com/l/chat/0/0?users=${encodeURIComponent(dest)}&message=${encodeURIComponent(m.texto)}`, '_blank');
+  S.mensajes.push(m);
+  if (alerta) S.alertas[alerta] = { estado: 'avisada', fecha: HOY };
+  guardar(); dlg.close(); render();
+}
+function checkin(p) {
+  abrirDlg('Check-in 1:1 · ' + p, `
+    <label>Ánimo (1-5)</label><input type="range" id="c-a" min="1" max="5" value="3" style="width:100%">
+    <label>Carga percibida</label><select id="c-c"><option>baja</option><option selected>adecuada</option><option>alta</option><option>insostenible</option></select>
+    <label>Notas (bloqueos, pedidos, desarrollo)</label><textarea id="c-n"></textarea>
+    <div class="fila" style="margin-top:12px"><button onclick="(S.checkins['${esc(p)}']??=[]).push({fecha:HOY,animo:+$('#c-a').value,carga:$('#c-c').value,nota:$('#c-n').value.trim()});guardar();dlg.close();render()">Guardar</button></div>
+    <p class="meta">Privado: se guarda solo en este navegador.</p>`);
+}
+function copiar(t) { navigator.clipboard?.writeText(t).catch(() => {}); }
+function exportar() { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' }));
+  a.download = `equipo-anotaciones-${HOY}.json`; a.click(); }
+function importar(inp) { const f = inp.files[0]; if (!f) return; f.text().then(t => { S = JSON.parse(t); guardar(); cargarEstado(); render(); }); }
+
+/* ---------- arranque ---------- */
+function render() { vPulso(); vAlertas(); vTablero(); vPersonas(); vAusencias(); vMensajes(); vQ1(); nav(); }
+function iniciar() {
+  HOY = iso(new Date());
+  cargarEstado();
+  $('#h-titulo').textContent = 'Equipo / ' + D.sprint.id.split('-').slice(0, 2).join('-');
+  $('#h-sub').textContent = `${D.sprint.id} · ${D.sprint.rango} · ${D.personas.length} personas`;
+  $('#h-hoy').textContent = 'hoy ' + corta(HOY);
+  $('#p-corte').textContent = corta(D.sprint.corte);
+  render();
+}
+</script>
+</body>
+</html>
