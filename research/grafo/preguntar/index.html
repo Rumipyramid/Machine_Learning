@@ -15,7 +15,14 @@ body{background:var(--bg);color:var(--fg);font:15px/1.5 var(--mono);margin:0}
 .wrap{max-width:860px;margin:0 auto;padding-inline:16px;padding-block:0 48px}
 header{border-bottom:8px solid var(--fg);padding-block:14px 12px;display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 20px}
 h1{font:900 clamp(72px,18vw,150px)/.82 var(--display);letter-spacing:-.04em;margin:0}
-#tema{margin:0 0 6px auto;font-size:12px;padding:5px 10px;letter-spacing:.06em;align-self:flex-start}
+.hd-acc{margin:0 0 6px auto;align-self:flex-start;display:flex;align-items:center;gap:10px}
+#tema{margin:0;font-size:12px;padding:5px 10px;letter-spacing:.06em}
+#puerta{display:block;width:22px;height:30px;color:var(--fg);line-height:0}
+#puerta svg{width:100%;height:100%;overflow:visible}
+#puerta .hoja{fill:var(--acc);transform-box:fill-box;transform-origin:left center;transition:transform .3s}
+#puerta:hover .hoja,#puerta:focus-visible .hoja{transform:scaleX(.45)}
+#puerta:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){#puerta .hoja{transition:none}}
 header p{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;max-width:34ch}
 .st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:2px solid var(--fg)}
 .st div{border-right:2px solid var(--fg);padding:8px 10px;min-width:0}
@@ -173,7 +180,10 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
   <header>
     <h1>MU</h1>
     <p>Pregúntale al segundo cerebro. Responde solo con lo que tiene guardado y cita cada fuente.</p>
-    <button type="button" id="tema" class="ghost" aria-label="Cambiar a modo oscuro">MODO OSCURO</button>
+    <div class="hd-acc">
+      <a id="puerta" href="https://rumipyramid.github.io/Machine_Learning/lapuerta/index.html" target="_blank" rel="noopener" aria-label="Abrir La Puerta, el simulador de personas sintéticas" title="La Puerta"><svg viewBox="0 0 22 30" aria-hidden="true"><rect x="1" y="1" width="20" height="28" fill="none" stroke="currentColor" stroke-width="2"/><rect x="3" y="3" width="16" height="26" fill="currentColor"/><g class="hoja"><rect x="3" y="3" width="16" height="26"/><rect x="14" y="15" width="2.5" height="2.5" fill="#000"/></g></svg></a>
+      <button type="button" id="tema" class="ghost" aria-label="Cambiar a modo oscuro">MODO OSCURO</button>
+    </div>
   </header>
 
   <div class="st" id="st" aria-label="Estado de Mu">
