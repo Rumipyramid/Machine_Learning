@@ -8,9 +8,9 @@
 
 | | |
 |---|---|
-| Fuentes procesadas | **1114 de 1200** (92.8%) |
+| Fuentes procesadas | **1114 de 1202** (92.7%) |
 | …del cerebro de diseño (citadas en el node) | 454 de 485 |
-| …por rigor | A 366/396 · B 198/208 · C 240/269 · D 249/262 · E 46/50 |
+| …por rigor | A 366/397 · B 198/208 · C 240/270 · D 249/262 · E 46/50 |
 | Barridos | 132 |
 | Entidades | 2279 |
 | Relaciones | 2386 |
