@@ -1,7 +1,7 @@
 # Gestión del equipo (interno RIMAC)
 
 Espacio **aislado de Mu** para la gestión del equipo: sprints, historias y tareas, capacidad, vacaciones y ausencias.
-Todo va cifrado (AES-GCM, clave derivada con PBKDF2-SHA256) en `equipo.boveda.json`, en entradas `E-n`.
+Todo va cifrado (AES-GCM, clave derivada con PBKDF2-SHA256) en `equipo.boveda.json`, en entradas `E-n`. Su contraseña es propia de este espacio y distinta del código del ojo de Mu (desde el 2026-12-09).
 
 - **No es parte de Mu.** Ningún script de `research/` lo lee: no entra al corpus de "Pregúntale a Mu", ni al grafo, ni
   al ojo. La interfaz para consultarlo se construirá aparte.

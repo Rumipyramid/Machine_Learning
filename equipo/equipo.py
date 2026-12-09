@@ -156,6 +156,24 @@ def cmd_buscar(a):
             _mostrar(e)
 
 
+def cmd_cambiar_clave(a):
+    """Recifra todo con una contraseña nueva (sal nueva). La nueva va en EQUIPO_CLAVE_NUEVA, nunca como argumento."""
+    nueva = os.environ.get("EQUIPO_CLAVE_NUEVA")
+    if not nueva:
+        sys.exit("falta EQUIPO_CLAVE_NUEVA en el entorno")
+    viejas = entradas()
+    sal = os.urandom(16)
+    clave = _clave(nueva, sal, ITER)
+    datos = {"v": 1, "kdf": "PBKDF2-SHA256", "iter": ITER, "sal": _b(sal), "verificador": _cifrar(clave, VERIFICADOR),
+             "entradas": []}
+    for e in viejas:
+        e = dict(e)
+        i = e.pop("id")
+        datos["entradas"].append(dict(_cifrar(clave, e), id=i))
+    guardar(datos)
+    print(f"ok: {len(viejas)} entradas recifradas con la contraseña nueva")
+
+
 def cmd_check(a):
     datos = cargar()
     if datos is None:
@@ -201,6 +219,7 @@ def main():
     b = s.add_parser("buscar")
     b.add_argument("termino")
     b.set_defaults(f=cmd_buscar)
+    s.add_parser("cambiar-clave").set_defaults(f=cmd_cambiar_clave)
     s.add_parser("check").set_defaults(f=cmd_check)
     a = p.parse_args()
     a.f(a)
