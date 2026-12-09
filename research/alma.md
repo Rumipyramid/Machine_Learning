@@ -1,6 +1,6 @@
 # 00 — Hub de investigación (research/) — Rumipyramid/Machine_Learning
 
-*Mapa maestro de los documentos de conocimiento del proyecto. Última actualización: 2026-11-30.*
+*Mapa maestro de los documentos de conocimiento del proyecto. Última actualización: 2026-12-09.*
 
 Este archivo es el **índice vivo** de `research/`: la vista **global** de qué está vigente y qué
 deriva de qué. Como `_nodes/` es plano (sin carpetas por tema), la navegación no la dan las
@@ -89,6 +89,7 @@ por afirmación cuando corresponda.
 | `_nodes/fenomenos-psicologicos.md` | **Capa transversal** — Fenómenos psicológicos clásicos y su estado de replicación (44): influencia social (Asch, Milgram, Stanford, espectador, disonancia), percepción (tiempo, bouba/kiki, color-emoción, Gestalt, cegueras de atención), cognición encarnada y priming, juicio y memoria (pico-final, dotación, aversión a la pérdida, señuelo, anclaje); reglas RF1-RF6, preguntas PF1-PF6 | 2026-11-30 | v1.0 (F-647 a F-741 + F-978 a F-985 (2026-10-25: Asch y pico-final contrastados; pico-final baja a "replicado con matices"), leído por resumen; todo en el grafo semántico) |
 | `_nodes/conciencia-cuantica.md` | Conciencia cuántica (`/trinidad`: empírica + social + negocio): Orch-OR, decoherencia, Gran Sasso, anestesia y microtúbulos, Fisher, *quantum cognition* como otra cosa; circulación mediática y misticismo cuántico; financiamiento, sensores OPM-MEG y sanciones; escala de evidencia y CQ1-CQ5 | 2026-10-10 | v1.0 (F-802 a F-875, leído por resumen; pista empírica en el grafo semántico) |
 | `_nodes/lealtad-gamificacion-recompensas-retail.md` | Gamificación, recompensas y lealtad en retail (`/trinidad`: empírica + social + negocio): catálogo de 31 intervenciones con diseño, método y efecto; solo 1 experimento fuerte de gamificación; sin evidencia causal en LatAm; F-1066 a F-1110 (renumeradas desde F-802 a F-846 al reconciliar N6) | 2026-11-30 | v1.0 |
+| `_nodes/palancas-captura-valor-seguros.md` | Palancas de captura de valor en una aseguradora: renovación de cuentas corporativas, conocimiento compartido, comunicación de cambios a la primera línea, autoatención, pago automático, propuestas por segmento, copilotos de IA y ecosistemas (`/trinidad`) | 2026-12-09 | v1.0 · F-1204 a F-1222 · S-1 a S-3 |
 
 ---
 

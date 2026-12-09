@@ -778,3 +778,4 @@ verifican si el contenido acusado era de IA. Para producto: que te acusen de "sl
 - [[conducta-humano-ia|Conducta humano-IA: cómo la IA cambia lo que la gente decide, cree y deja de pensar]] — la iteración 5 cruza sus hallazgos de confianza y adulación de la IA.
 - [[proyecto-back-to-basics-ffvv-vida|Proyecto Back to Basics — FFVV Vida Individual (RIMAC): conocimiento construido]] — la iteración 5 corrige cifras que ese proyecto usaba para su piloto.
 - [[diseno-servicios-politicas-salud|Diseño de servicios, políticas públicas y salud: qué impacto está medido]] — el recorrido del cliente (§13.10) continúa en el dominio de servicios.
+- [[palancas-captura-valor-seguros|Palancas de captura de valor en una aseguradora]] — ese nodo usa esta evidencia para estimar cuánto valor mueve cada palanca y cómo medirlo
