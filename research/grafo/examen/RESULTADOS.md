@@ -27,8 +27,9 @@
 | 2026-12-05 | recuperacion |  | nodo correcto 100% · fuente clave 100% |
 | 2026-12-08 | recuperacion | 2026-12-08 cifras verificadas + iteraciones IA y diseño estratégico | nodo correcto 100% · fuente clave 100% |
 | 2026-12-08 | recuperacion | 2026-12-08 tras merge con main: cifras verificadas + iteraciones IA y diseño estratégico | nodo correcto 100% · fuente clave 100% |
+| 2026-12-09 | recuperacion | interfaz brutalista afinada | nodo correcto 100% · fuente clave 100% |
 
-## Última corrida de recuperacion (2026-12-08)
+## Última corrida de recuperacion (2026-12-09)
 
 | Pregunta | Nodo correcto | Fuente clave | Nodos recuperados |
 |---|---|---|---|
