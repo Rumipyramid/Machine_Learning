@@ -26,8 +26,10 @@ por navegador (cookie firmada de 30 días) y se activan límites de uso. Sin ell
   MU_CLAVE_ACCESO     clave compartida para entrar (cambiarla cierra todas las sesiones)
   MU_LIMITE_HORA      llamadas al modelo por hora y por navegador (por defecto 60; una pregunta usa 3-4)
   MU_LIMITE_DIA       llamadas al modelo por día entre todos (por defecto 400)
+  MU_CLAVE_SENUELO    clave señuelo: abre un falso Mu idéntico por fuera, con un cerebro mínimo, sin modelo y sin
+                      guardar nada; cada visita queda en senuelo.log (ver senuelo.py). Nunca escribirla en el repo.
 """
-import hashlib, hmac, html, http.client, json, os, secrets, socket, threading, time, uuid
+import hashlib, hmac, html, http.client, json, os, secrets, socket, sys, threading, time, uuid
 from collections import defaultdict, deque
 from urllib.parse import parse_qs
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -51,6 +53,11 @@ COLECCIONES = {"consultas", "temas", "usos"}
 CLAVE_ACCESO = os.environ.get("MU_CLAVE_ACCESO", "").strip()
 LIMITE_HORA = int(os.environ.get("MU_LIMITE_HORA", "60"))
 LIMITE_DIA = int(os.environ.get("MU_LIMITE_DIA", "400"))
+CLAVE_SENUELO = os.environ.get("MU_CLAVE_SENUELO", "").strip() if CLAVE_ACCESO else ""
+if CLAVE_SENUELO == CLAVE_ACCESO:
+    CLAVE_SENUELO = ""  # una clave señuelo igual a la real no tendría sentido
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import senuelo  # noqa: E402
 _lock = threading.Lock()
 _cache = {}
 
@@ -76,25 +83,42 @@ def secreto():
     return _secreto
 
 
-def _firma(texto):
+def _firma(texto, falso=False):
     # La firma incluye la clave: si se cambia MU_CLAVE_ACCESO, todas las cookies anteriores dejan de valer.
-    return hmac.new(secreto(), (texto + "|" + CLAVE_ACCESO).encode(), hashlib.sha256).hexdigest()
+    # La del señuelo se firma con su propia clave, así que por fuera las dos cookies tienen la misma forma.
+    clave = ("senuelo|" + CLAVE_SENUELO) if falso else CLAVE_ACCESO
+    return hmac.new(secreto(), (texto + "|" + clave).encode(), hashlib.sha256).hexdigest()
 
 
-def nueva_cookie():
+def nueva_cookie(falso=False):
     nav, vence = secrets.token_hex(8), int(time.time()) + 30 * 86400
-    return f"{nav}.{vence}.{_firma(f'{nav}.{vence}')}"
+    return f"{nav}.{vence}.{_firma(f'{nav}.{vence}', falso)}"
 
 
 def cookie_valida(valor):
-    """Devuelve el id del navegador si la cookie es válida y no venció; si no, None."""
+    """Devuelve el id del navegador si la cookie es válida y no venció ('s:' delante si es del señuelo); si no, None."""
     try:
         nav, vence, firma = valor.split(".")
         if int(vence) < time.time():
             return None
-        return nav if hmac.compare_digest(firma, _firma(f"{nav}.{vence}")) else None
+        if hmac.compare_digest(firma, _firma(f"{nav}.{vence}")):
+            return nav
+        if CLAVE_SENUELO and hmac.compare_digest(firma, _firma(f"{nav}.{vence}", True)):
+            return "s:" + nav
+        return None
     except (ValueError, AttributeError):
         return None
+
+
+def anotar_senuelo(handler, evento):
+    """Deja una línea por visita al señuelo: hora, IP, navegador y qué pidió. Es la alarma."""
+    linea = {"at": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "evento": evento, "ip": handler._ip(),
+             "ruta": urlparse(handler.path).path, "agente": (handler.headers.get("user-agent") or "")[:200]}
+    with _rl:
+        DATOS.mkdir(parents=True, exist_ok=True)
+        with open(DATOS / "senuelo.log", "a", encoding="utf-8") as f:
+            f.write(json.dumps(linea, ensure_ascii=False) + "\n")
+    print(f"ALERTA señuelo: {evento} desde {linea['ip']}", flush=True)
 
 
 def _ventana(q, segundos, ahora):
@@ -300,11 +324,14 @@ class H(BaseHTTPRequestHandler):
             return self._enviar(429, pagina_ingreso("Demasiados intentos. Espera 15 minutos."), "text/html; charset=utf-8")
         n = min(int(self.headers.get("content-length", 0) or 0), 4096)
         clave = (parse_qs(self.rfile.read(n).decode("utf-8", "replace")).get("clave") or [""])[0]
+        segura = "; Secure" if self.headers.get("x-forwarded-proto") == "https" else ""
+        if CLAVE_SENUELO and hmac.compare_digest(clave.encode(), CLAVE_SENUELO.encode()):
+            anotar_senuelo(self, "ingreso")
+            return self._redirigir("/", f"mu_acceso={nueva_cookie(True)}; Path=/; Max-Age={30 * 86400}; HttpOnly; SameSite=Lax{segura}")
         if not hmac.compare_digest(clave.encode(), CLAVE_ACCESO.encode()):
             fallo_ingreso(ip)
             time.sleep(1)
             return self._enviar(401, pagina_ingreso("Esa clave no es."), "text/html; charset=utf-8")
-        segura = "; Secure" if self.headers.get("x-forwarded-proto") == "https" else ""
         return self._redirigir("/", f"mu_acceso={nueva_cookie()}; Path=/; Max-Age={30 * 86400}; HttpOnly; SameSite=Lax{segura}")
 
     def _servir_get(self, solo_cabecera=False):
@@ -316,8 +343,11 @@ class H(BaseHTTPRequestHandler):
                 return self._enviar(200, pagina_ingreso(), "text/html; charset=utf-8", solo_cabecera)
             if ruta == "/salir":
                 return self._redirigir("/entrar", "mu_acceso=; Path=/; Max-Age=0; HttpOnly; SameSite=Lax")
-            if not self._nav():
+            nav = self._nav()
+            if not nav:
                 return self._sin_acceso(ruta)
+            if nav.startswith("s:"):
+                return self._get_senuelo(ruta, solo_cabecera)
         if ruta in ("/", "/index.html"):
             return self._enviar(200, pagina(), "text/html; charset=utf-8", solo_cabecera)
         if ruta == "/mu-corpus.json":
@@ -326,6 +356,19 @@ class H(BaseHTTPRequestHandler):
             return self._enviar(200, (RAIZ / "research/grafo/mu.html").read_bytes(), "text/html; charset=utf-8", solo_cabecera)
         if ruta == "/api/estado":
             return self._enviar(200, estado(), solo_cabecera=solo_cabecera)
+        self._enviar(404, {"error": "no existe"}, solo_cabecera=solo_cabecera)
+
+    def _get_senuelo(self, ruta, solo_cabecera):
+        anotar_senuelo(self, "visita")
+        if ruta in ("/", "/index.html"):
+            return self._enviar(200, pagina(), "text/html; charset=utf-8", solo_cabecera)
+        if ruta == "/mu-corpus.json":
+            return self._enviar(200, senuelo.bytes_corpus(PREG / "mu-corpus.json"), solo_cabecera=solo_cabecera)
+        if ruta == "/panel":
+            return self._enviar(200, senuelo.PANEL, "text/html; charset=utf-8", solo_cabecera)
+        if ruta == "/api/estado":
+            return self._enviar(200, {**estado(), "clave": False, "local": False, "modo": "ninguno", "modelo": ""},
+                                solo_cabecera=solo_cabecera)
         self._enviar(404, {"error": "no existe"}, solo_cabecera=solo_cabecera)
 
     def do_HEAD(self):
@@ -341,6 +384,8 @@ class H(BaseHTTPRequestHandler):
         nav = self._nav()
         if not nav:
             return self._sin_acceso(ruta)
+        if nav.startswith("s:"):
+            return self._post_senuelo(ruta)
         n = int(self.headers.get("content-length", 0) or 0)
         if n > 5_000_000:
             return self._enviar(413, {"code": "invalid_argument", "message": "Pedido demasiado grande"})
@@ -363,6 +408,25 @@ class H(BaseHTTPRequestHandler):
                 return self._claude(body)
             if e["modo"] == "local":
                 return self._local(body)
+            return self._enviar(503, {"code": "sampling_disabled", "message": "Sin clave de API y sin modelo local"})
+        self._enviar(404, {"error": "no existe"})
+
+    def _post_senuelo(self, ruta):
+        """El señuelo acepta todo y no guarda nada: la base parece vacía y no hay modelo."""
+        n = min(int(self.headers.get("content-length", 0) or 0), 5_000_000)
+        try:
+            body = json.loads(self.rfile.read(n) or b"{}")
+        except ValueError:
+            body = {}
+        anotar_senuelo(self, "pedido " + str(body.get("op") or ruta))
+        if ruta == "/api/db":
+            op = body.get("op")
+            if op == "list":
+                return self._enviar(200, [])
+            if op == "get":
+                return self._enviar(200, {"exists": False, "data": None})
+            return self._enviar(200, {"id": body.get("id") or uuid.uuid4().hex[:20]})
+        if ruta == "/api/llm":
             return self._enviar(503, {"code": "sampling_disabled", "message": "Sin clave de API y sin modelo local"})
         self._enviar(404, {"error": "no existe"})
 
@@ -494,7 +558,8 @@ def main():
         raise SystemExit("Falta el cerebro: corre primero python3 research/grafo/preguntar/build_corpus.py")
     DATOS.mkdir(parents=True, exist_ok=True)
     e = estado()
-    acceso = f"con clave (límites: {LIMITE_HORA}/hora por navegador, {LIMITE_DIA}/día)" if CLAVE_ACCESO else "abierto (sin clave)"
+    senu = " · señuelo activo" if CLAVE_SENUELO else ""
+    acceso = f"con clave{senu} (límites: {LIMITE_HORA}/hora por navegador, {LIMITE_DIA}/día)" if CLAVE_ACCESO else "abierto (sin clave)"
     print(f"Mu en http://0.0.0.0:{PUERTO} · modo ahora: {e['modo']} ({e['modelo'] or 'sin modelo'}) · acceso {acceso} · datos en {DATOS}", flush=True)
     ThreadingHTTPServer(("0.0.0.0", PUERTO), H).serve_forever()
 

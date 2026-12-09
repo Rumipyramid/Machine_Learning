@@ -50,6 +50,7 @@ El instalador pide la clave de la API y la guarda en `/etc/mu-pi.env` (solo la l
 
 - `servidor.py`: el servidor (solo Python estándar). Sirve la página, hace de puente con Claude u Ollama y guarda los datos.
 - `shim.js`: conecta la página con el servidor del Pi.
+- `senuelo.py`: el falso Mu que abre la clave señuelo (`MU_CLAVE_SENUELO`, solo con clave de acceso). Ver `mu-web/README.md`.
 - `instalar.sh` y `actualizar.sh`: instalación y actualización nocturna.
 
 ## Ponerlo en internet

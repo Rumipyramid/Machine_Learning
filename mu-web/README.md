@@ -54,8 +54,25 @@ workflow no hace nada. A mano: el mismo `fly deploy` de arriba.
 |---|---|
 | Cambiar la clave (cierra todas las sesiones) | `fly secrets set -a mu-cerebro MU_CLAVE_ACCESO='nueva-frase'` |
 | Ver qué pasa | `fly logs -a mu-cerebro` |
+| Ver quién entró al falso Mu | `fly ssh console -a mu-cerebro -C "cat /data/senuelo.log"` |
 | Bajar los registros para medir impacto | `fly ssh console -a mu-cerebro -C "tar czf /tmp/mu.tgz -C /data consultas temas usos"` y luego `fly ssh sftp get /tmp/mu.tgz mu.tgz -a mu-cerebro`; descomprimir en `mu-datos/` y correr `python research/grafo/impacto.py --db mu-datos` |
 | Apagarlo | `fly scale count 0 -a mu-cerebro` |
+
+## Falso Mu (señuelo)
+
+Si alguien consigue una clave y no es la real, puede caer en un falso Mu. Con `MU_CLAVE_SENUELO` definida, esa
+segunda clave abre la misma página, con la misma forma de cookie, pero con un cerebro mínimo: dos nodos genéricos,
+tres libros clásicos, nivel N1, sin modelo que redacte y sin guardar nada. Cada ingreso y cada pedido queda en
+`/data/senuelo.log` y en `fly logs` como `ALERTA señuelo`, con hora, IP y navegador.
+
+```bash
+fly secrets set -a mu-cerebro MU_CLAVE_SENUELO='la-clave-señuelo'
+fly ssh console -a mu-cerebro -C "cat /data/senuelo.log"   # quién entró al señuelo
+```
+
+La clave señuelo nunca va en el repo. Solo funciona si también hay `MU_CLAVE_ACCESO`, y se ignora si es igual a ella.
+No protege el contenido real, que sigue público en GitHub y en la página de claude.ai: sirve para distraer y para
+avisarte de que alguien está probando claves.
 
 ## Costo aproximado
 
