@@ -1,0 +1,32 @@
+# Gestión del equipo (interno RIMAC)
+
+Espacio **aislado de Mu** para la gestión del equipo: sprints, historias y tareas, capacidad, vacaciones y ausencias.
+Todo va cifrado (AES-GCM, clave derivada con PBKDF2-SHA256) en `equipo.boveda.json`, en entradas `E-n`.
+
+- **No es parte de Mu.** Ningún script de `research/` lo lee: no entra al corpus de "Pregúntale a Mu", ni al grafo, ni
+  al ojo. La interfaz para consultarlo se construirá aparte.
+- **Contraseña:** va solo en la variable `EQUIPO_CLAVE` al correr el comando (o se pide por teclado). Nunca se escribe
+  en el repositorio, un commit ni un nodo.
+- **Se guarda tal cual:** los nombres, fechas y tipos de ausencia se registran como los da el usuario.
+
+```bash
+python equipo/equipo.py listar
+python equipo/equipo.py leer E-1
+python equipo/equipo.py buscar "Felipe"
+python equipo/equipo.py agregar --tema "Equipo y capacidad" --titulo "…" --archivo notas.md
+python equipo/equipo.py reemplazar E-2 --archivo notas.md
+python equipo/equipo.py check      # sin contraseña: estructura; con EQUIPO_CLAVE: además descifra
+```
+
+⚠️ El repositorio es público: el archivo cifrado se puede descargar e intentar abrir sin conexión. Una contraseña de
+una sola palabra resiste poco a un ataque de diccionario.
+
+## Qué guarda y cómo se relaciona con Mu
+
+- E-1 sprint SP5-Q4 · E-2 vacaciones y ausencias · E-3 prioridades Q1 2027 · E-4 precisiones sobre esas iniciativas ·
+  E-5 tabla de captura de valor y KPI. E-3 a E-5 venían de la antigua bóveda RIMAC de Mu (`research/boveda/`), que se
+  deshizo el 2026-12-09.
+- Mu guarda de RIMAC solo insumos de conocimiento, investigaciones y datos que suman al cerebro (tras el ojo). La gestión
+  del equipo vive aquí.
+- Se puede pedir que el segundo cerebro y las skills contrasten temas del equipo: la sesión lee estas entradas y las cruza
+  con Mu, pero no copia datos del equipo a nodos, ledger ni corpus.

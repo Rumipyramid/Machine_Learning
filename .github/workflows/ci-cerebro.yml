@@ -98,7 +98,7 @@ jobs:
           fi
           if [ -f research/grafo/privacidad.py ]; then
             python3 research/grafo/privacidad.py check
-            python3 research/boveda/boveda.py check
+            python3 equipo/equipo.py check
           fi
 
       - name: Validar calibración estadística de usuarios sintéticos (lapuerta)

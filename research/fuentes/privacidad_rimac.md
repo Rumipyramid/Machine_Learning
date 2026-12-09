@@ -13,7 +13,7 @@ Documentos del repositorio que contienen información interna de RIMAC: proyecto
 - Marcadores que delatan contenido interno: `Playbook del [Aa]sesor`, `Back to Basics`, `FFVV`, `documento maestro`, `Estrategia [0-9]+ de RIMAC`, `\bAIDA\b`, `Milagros`, `\bVP\b`, `decks? internos?`, `capacitación interna`, `_fuentes_internas`, `\bAlejo\b`.
 - Fuente de verdad: `research/fuentes/privacidad.json`. `python research/grafo/privacidad.py etiquetar` pone las etiquetas, `check` (corre en CI) falla si falta alguna.
 - El código del ojo nunca se escribe en el repositorio. Se pasa solo al regenerar el corpus: `MU_CODIGO_OJO=… python research/grafo/preguntar/build_corpus.py`. Sin esa variable, el corpus sale sin el conocimiento restringido.
-- **Desde el 2026-12-09, el código del ojo es la contraseña de la bóveda RIMAC** (`research/boveda/`). Con ese código, el corpus suma la bóveda como el nodo «Bóveda RIMAC», conectado a los nodos con los que más vocabulario comparte; si el código no abre la bóveda, la bóveda no viaja. Quien abre el ojo ve los nodos internos, sus relaciones del grafo y la bóveda.
+- La gestión del equipo (sprints, tareas, ausencias, prioridades y su captura de valor) **no va en Mu**: vive cifrada en `equipo/`, que Mu no lee (regla del usuario, 2026-12-09). El conocimiento interno de RIMAC que sí suma al cerebro (investigaciones, insumos, datos) va en nodos etiquetados aquí y viaja tras el ojo.
 
 ## Riesgo alto
 

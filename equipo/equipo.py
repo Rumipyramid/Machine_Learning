@@ -1,17 +1,20 @@
 #!/usr/bin/env python3
-"""Bóveda RIMAC: conocimiento interno de RIMAC guardado cifrado en el repositorio.
+"""Gestión del equipo (RIMAC, interno): sprints, tareas, capacidad y ausencias, cifrados en el repositorio.
+
+Espacio AISLADO de Mu: ningún script de research/ lo lee, no entra al corpus de "Pregúntale a Mu" ni al grafo.
+La interfaz para consultarlo se construirá aparte.
 
 Cada entrada se cifra con AES-GCM. La clave sale de la contraseña con PBKDF2-SHA256. En GitHub solo se ve texto
 cifrado: sin la contraseña no se lee ni el título.
 
 La contraseña NUNCA se escribe en el repositorio ni se pasa como argumento (quedaría en el historial de la terminal).
-Se lee de la variable de entorno MU_BOVEDA o se pide por teclado.
+Se lee de la variable de entorno EQUIPO_CLAVE o se pide por teclado.
 
-  agregar --tema "…" --titulo "…" (--texto "…" | --archivo ruta | -)   agrega una entrada R-n
+  agregar --tema "…" --titulo "…" (--texto "…" | --archivo ruta | -)   agrega una entrada E-n
   listar                                                            id, fecha, tema y título
   leer [ID …]                                                       muestra las entradas (todas si no se da ID)
   buscar "término"                                                  entradas que contienen el término
-  check                                                             estructura válida (sin contraseña); con MU_BOVEDA,
+  check                                                             estructura válida (sin contraseña); con EQUIPO_CLAVE,
                                                                     además verifica que todo descifre
 """
 import argparse
@@ -23,9 +26,10 @@ import os
 import sys
 from pathlib import Path
 
-ARCHIVO = Path(__file__).with_name("rimac.boveda.json")
+ARCHIVO = Path(__file__).with_name("equipo.boveda.json")
 ITER = 1_000_000
-VERIFICADOR = "boveda-rimac-ok"
+VERIFICADOR = "equipo-rimac-ok"
+PREFIJO = "E-"
 
 
 def _b(x):
@@ -54,9 +58,9 @@ def _descifrar(clave, caja):
 
 
 def _password():
-    pw = os.environ.get("MU_BOVEDA") or (getpass.getpass("Contraseña de la bóveda: ") if sys.stdin.isatty() else "")
+    pw = os.environ.get("EQUIPO_CLAVE") or (getpass.getpass("Contraseña de la bóveda: ") if sys.stdin.isatty() else "")
     if not pw:
-        sys.exit("falta la contraseña: define MU_BOVEDA en el entorno")
+        sys.exit("falta la contraseña: define EQUIPO_CLAVE en el entorno")
     return pw
 
 
@@ -106,9 +110,28 @@ def cmd_agregar(a):
     n = 1 + max([int(e["id"][2:]) for e in datos["entradas"]] or [0])
     entrada = {"fecha": a.fecha or datetime.date.today().isoformat(), "tema": a.tema, "titulo": a.titulo,
                "origen": a.origen, "contenido": texto.strip()}
-    datos["entradas"].append(dict(_cifrar(clave, entrada), id=f"R-{n}"))
+    datos["entradas"].append(dict(_cifrar(clave, entrada), id=f"{PREFIJO}{n}"))
     guardar(datos)
-    print(f"ok: R-{n} agregada ({len(datos['entradas'])} entradas en la bóveda)")
+    print(f"ok: {PREFIJO}{n} agregada ({len(datos['entradas'])} entradas en la bóveda)")
+
+
+def cmd_reemplazar(a):
+    """Reescribe el contenido de una entrada existente; conserva id, fecha, tema y título salvo que se den."""
+    texto = sys.stdin.read() if a.archivo == "-" else Path(a.archivo).read_text(encoding="utf-8")
+    datos, clave = abrir()
+    for i, caja in enumerate(datos["entradas"]):
+        if caja["id"] == a.id:
+            e = _descifrar(clave, caja)
+            e["contenido"] = texto.strip()
+            for k in ("tema", "titulo", "origen"):
+                if getattr(a, k):
+                    e[k] = getattr(a, k)
+            e["actualizado"] = datetime.date.today().isoformat()
+            datos["entradas"][i] = dict(_cifrar(clave, e), id=a.id)
+            guardar(datos)
+            print(f"ok: {a.id} reemplazada")
+            return
+    sys.exit(f"no existe {a.id}")
 
 
 def cmd_listar(a):
@@ -147,7 +170,7 @@ def cmd_check(a):
             err.append(f"{e.get('id')}: campos inesperados (¿texto sin cifrar?)")
     if err:
         sys.exit("bóveda inválida: " + "; ".join(err))
-    if os.environ.get("MU_BOVEDA"):
+    if os.environ.get("EQUIPO_CLAVE"):
         print(f"ok: {len(entradas())} entradas descifradas")
     else:
         print(f"ok: {len(ids)} entradas cifradas, estructura válida")
@@ -164,6 +187,13 @@ def main():
     g.add_argument("--origen", default="conversación con el usuario")
     g.add_argument("--fecha")
     g.set_defaults(f=cmd_agregar)
+    m = s.add_parser("reemplazar")
+    m.add_argument("id")
+    m.add_argument("--archivo", required=True)
+    m.add_argument("--tema")
+    m.add_argument("--titulo")
+    m.add_argument("--origen")
+    m.set_defaults(f=cmd_reemplazar)
     s.add_parser("listar").set_defaults(f=cmd_listar)
     r = s.add_parser("leer")
     r.add_argument("ids", nargs="*")

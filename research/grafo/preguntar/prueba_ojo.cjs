@@ -1,6 +1,6 @@
 // Prueba de punta a punta del ojo de "Pregúntale a Mu" en la página real, sin conexión.
 // Comprueba que: (1) lo público responde siempre; (2) lo interno de RIMAC no aparece sin la clave;
-// (3) una clave equivocada no abre nada; (4) la clave correcta abre los nodos internos, sus relaciones y la bóveda.
+// (3) una clave equivocada no abre nada; (4) la clave correcta abre los nodos internos y sus relaciones.
 // Uso: MU_CODIGO_OJO=<clave> node research/grafo/preguntar/prueba_ojo.cjs   (la clave nunca se escribe en el repo)
 const fs = require('fs'), path = require('path'), http = require('http');
 let pw;
@@ -15,10 +15,10 @@ const MOCK = `window.claude = { use: async n => n === 'db' ? { collection: () =>
   async get() { return { docs: [], size: 0 } }, async add() { return { id: 'x' } },
   doc() { return { async get() { return { exists: false, data: () => null } }, async set() {}, async update() {} } } }) }
   : n === 'user' ? { id: async () => 'u', can: async () => true } : null };`;
-const INTERNOS = ['boveda-rimac', 'proyecto-back-to-basics-ffvv-vida', 'matriz-productos-vida-rimac'];
+const INTERNOS = ['proyecto-back-to-basics-ffvv-vida', 'matriz-productos-vida-rimac'];
 const PREG = {
   publica: '¿Qué evidencia hay de que la gamificación aumente la retención?',
-  rimac: 'Prioridades del Q1 2027: renovación de salud colectiva, implants y captura de valor',
+  rimac: 'Matriz de productos de vida de RIMAC: qué productos y para quién',
   btb: '¿Qué encontró la encuesta a los asesores de Back to Basics sobre AIDA?',
 };
 let fallas = 0;
@@ -61,7 +61,7 @@ const ok = (c, m) => { console.log((c ? 'OK   ' : 'FALLA') + ' ' + m); if (!c) f
   ok(despues.nodos > antes.nodos && despues.rels > antes.rels,
     `abre nodos y grafo: nodos ${antes.nodos}→${despues.nodos}, fragmentos ${antes.frag}→${despues.frag}, relaciones ${antes.rels}→${despues.rels}, fuentes ${antes.fuentes}→${despues.fuentes}`);
   const r = await nodos(PREG.rimac);
-  ok(r.includes('boveda-rimac'), `con clave, «rimac» trae la bóveda (${r.slice(0, 4).join(', ')})`);
+  ok(r.includes('matriz-productos-vida-rimac'), `con clave, «rimac» trae la matriz de productos de vida (${r.slice(0, 4).join(', ')})`);
   const bt = await nodos(PREG.btb);
   ok(bt.includes('proyecto-back-to-basics-ffvv-vida'), `con clave, «btb» trae Back to Basics (${bt.slice(0, 4).join(', ')})`);
   const dup = await pg.evaluate(() => { const d = window.__corpus(), ids = [];
