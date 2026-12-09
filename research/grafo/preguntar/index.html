@@ -102,6 +102,15 @@ details.dd summary:hover small,details.dd summary:focus-visible small{color:var(
 .bl li.prot{background:var(--acc);color:var(--on-acc);border-left-color:var(--fg)}
 .bl .t{font-weight:700;overflow-wrap:anywhere}.bl .n{font:900 22px var(--display);text-align:right}
 .bl .m{grid-column:1/-1;font-size:11px;color:var(--g2);overflow-wrap:anywhere}.bl li.prot .m{color:var(--on-acc)}
+.co{list-style:none;margin:0;padding:0;border-top:2px solid var(--fg)}
+.co li{border-bottom:2px solid var(--fg)}
+.co label{display:grid;grid-template-columns:22px minmax(0,1fr);gap:4px 10px;padding:10px 12px;cursor:pointer;align-items:start}
+.co input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--fg)}
+.co b{font:900 16px/1.15 var(--display);letter-spacing:.02em}
+.co small{grid-column:2;font-size:11px;color:var(--g2)}
+.co .ob{background:var(--acc);color:#000;padding:0 4px;font-size:10px;text-transform:uppercase;letter-spacing:.06em;margin-left:6px;vertical-align:2px}
+.co-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 12px}
+.co-bar span{font-size:12px;color:var(--g2)}
 .bl-nota{font-size:11px;color:var(--g2);padding:8px 12px;margin:0}
 /* impacto: ¿te sirvió? + decisiones */
 .fb{border-top:2px solid var(--fg);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:11px}
@@ -194,6 +203,11 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
 
   <section class="reg" aria-label="Registro de uso">
     <p>Registro de Mu · para quien lo mantiene</p>
+  <details class="dd" id="cola" hidden><summary>COLA DE TRINIDAD <small id="co-sum">cargando…</small></summary>
+    <ul class="co" id="co-list"></ul>
+    <div class="co-bar" id="co-bar" hidden><button type="button" id="co-ok">Autorizar marcados</button><button type="button" class="ghost" id="co-no">Descartar marcados</button><span id="co-st"></span></div>
+    <p class="bl-nota">Preguntas que Mu no pudo respaldar. Trinidad solo investiga los temas que marques y autorices aquí (o en la revisión de los lunes); nada se investiga sin tu permiso. Lo que encuentre entra al cerebro: estudios y negocio al registro de fuentes, lo que se dice en redes al registro social.</p>
+  </details>
   <details class="dd" id="backlog"><summary>BACKLOG DE TEMAS <small id="bl-sum">cargando…</small></summary>
     <ul class="bl" id="bl-list"></ul>
     <p class="bl-nota">Cada pregunta se clasifica en un tema y se marca si el cerebro lo cubre (✓ cubierto · ~ parcial · ✗ sin cobertura). Si un tema sin cobertura se pregunta más de 3 veces, se activa el protocolo: Mu avisa que debe investigarse como conocimiento nuevo con /trinidad. Sin cobertura = Mu no tiene el tema guardado o su respuesta no cita ninguna fuente.</p>
@@ -644,7 +658,35 @@ Estado actual del cerebro (panel): ${estado}`;
     DB.collection("consultas").orderBy("at", "desc").limit(1000).onSnapshot(s => { CONS = s.docs.map(d => ({ id: d.id, ...d.data() })); renderBacklog(); }, () => { dbState = "error"; renderBacklog(); });
     DB.collection("temas").onSnapshot(s => { TEMAS = new Map(s.docs.map(d => [d.id, d.data()])); renderBacklog(); }, () => { });
     DB.collection("usos").orderBy("at", "desc").limit(1000).onSnapshot(s => { USOS = s.docs.map(d => ({ id: d.id, ...d.data() })); renderImpacto(); }, () => { });
+    // Cola de Trinidad: solo el dueño la ve y la autoriza (regla del usuario: nada se investiga sin su permiso).
+    let duenio = false; try { duenio = !!USER?.isOwner?.(); } catch { }
+    if (duenio) DB.collection("investigar").where("estado", "==", "pendiente").onSnapshot(s => renderCola(s.docs.map(d => ({ id: d.id, ...d.data() }))), () => { });
   }
+  // ---------- cola de Trinidad (checklist de autorización) ----------
+  let COLA = [];
+  function renderCola(docs) {
+    const g = new Map();
+    for (const d of docs) { const k = d.tema_id || d.tema || d.q; if (!g.has(k)) g.set(k, { tema: d.tema || d.q, docs: [], oblig: false }); const x = g.get(k); x.docs.push(d); if (d.tipo === "obligatoria") x.oblig = true; }
+    COLA = [...g.values()].sort((a, b) => (b.oblig - a.oblig) || (b.docs.length - a.docs.length));
+    const box = $("#cola"); box.hidden = false;
+    $("#co-sum").textContent = COLA.length ? `${COLA.length} tema(s) esperan tu autorización` : "vacía · nada que autorizar";
+    $("#co-bar").hidden = !COLA.length;
+    $("#co-list").innerHTML = COLA.map((t, i) => `<li><label><input type="checkbox" data-i="${i}"><span><b>${esc(t.tema)}</b>${t.oblig ? '<span class="ob">obligatoria</span>' : ""}</span><small>${t.docs.length} pregunta(s) · ej.: «${esc(t.docs[0].q || "")}» · ${esc(t.docs[0].motivo || "")}</small></label></li>`).join("");
+  }
+  async function decidirCola(estado) {
+    const marcados = [...document.querySelectorAll("#co-list input:checked")].map(x => COLA[+x.dataset.i]).filter(Boolean);
+    const st = $("#co-st");
+    if (!marcados.length) { st.textContent = "Marca al menos un tema."; return; }
+    st.textContent = "Guardando…";
+    const now = new Date().toISOString();
+    const campos = estado === "autorizado" ? { estado, autorizado_at: now } : { estado, motivo_descarte: "no autorizado por el usuario", descartado_at: now };
+    try {
+      for (const t of marcados) for (const d of t.docs) await DB.collection("investigar").doc(d.id).update(campos);
+      st.textContent = estado === "autorizado" ? `${marcados.length} tema(s) autorizado(s). Trinidad los investiga en la próxima revisión o con /trinidad cola.` : `${marcados.length} tema(s) descartado(s).`;
+    } catch { st.textContent = "No se pudo guardar. Intenta de nuevo."; }
+  }
+  $("#co-ok").addEventListener("click", () => decidirCola("autorizado"));
+  $("#co-no").addEventListener("click", () => decidirCola("descartado"));
   // ---------- impacto ----------
   function renderImpacto() {
     const sum = $("#im-sum"), cells = $("#im-cells"), dec = $("#im-dec");
