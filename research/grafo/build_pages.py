@@ -9,7 +9,8 @@ Ensambla en `dist/pages/` (ignorado por git vía `dist/`):
   - `mu_guia.html`      Arquitectura e identidad visual del sistema
   - `bolsillo.html`     Mu de bolsillo (si `preguntar/build_bolsillo.py` o `mu-bolsillo.html` existe en la rama)
   - `lapuerta/`         Simulador interactivo por reglas de consumidores sintéticos de seguros (Perú)
-  - `buenas-mierdas/`   Archivo 3D interactivo (si se pasa `--buenas-mierdas <dist_dir>`)
+  - `buenas-mierdas/`   Archivo 3D (si se pasa `--buenas-mierdas <dist_dir>`). No es parte de Mu: se publica en su
+                        propia ruta del sitio y el portal de Mu no lo lista.
   - `outputs/`          Todos los entregables `.html` vigentes en `research/_outputs/`
 
 Uso:
@@ -450,18 +451,12 @@ def main():
             "cta": "ABRIR SIMULADOR",
         })
 
-    # 7. Buenas Mierdas (3D)
+    # Buenas Mierdas (3D) no es parte de Mu: se copia a su propia ruta para que siga en línea,
+    # pero no aparece como instrumento en el portal de Mu.
     if args.buenas_mierdas:
         bm_src = Path(args.buenas_mierdas).resolve()
         if bm_src.exists() and (bm_src / "index.html").exists():
             shutil.copytree(bm_src, out_dir / "buenas-mierdas")
-            tools.append({
-                "title": "Buenas Mierdas (3D)",
-                "tag": "ARCHIVO WEBGL · R3F",
-                "desc": "Altar y archivo interactivo en tres dimensiones sobre web vernácula, ruinas digitales y estética recuperada.",
-                "href": "buenas-mierdas/index.html",
-                "cta": "ENTRAR AL ARCHIVO",
-            })
 
     # Entregables HTML en research/_outputs/
     html_outputs = []

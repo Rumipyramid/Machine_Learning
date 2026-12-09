@@ -7,7 +7,7 @@ La memoria operativa del proyecto vive en [`CLAUDE.md`](CLAUDE.md) y el mapa mae
 ## Portal en vivo (GitHub Pages)
 
 El portal estático publica los paneles e instrumentos interactivos del repositorio en:
-- **https://rumipyramid.github.io/Machine_Learning/** — Portal principal, panel **Mu**, **Mu de bolsillo**, visor del **Grafo**, red semántica de **Relaciones**, simulador **La Puerta** y **Buenas Mierdas**.
+- **https://rumipyramid.github.io/Machine_Learning/** — Portal principal, panel **Mu**, **Mu de bolsillo**, visor del **Grafo**, red semántica de **Relaciones**, simulador **La Puerta**. Buenas Mierdas, que no es parte de Mu, vive aparte en https://rumipyramid.github.io/Machine_Learning/buenas-mierdas/.
 
 ## Mapa del repositorio
 
