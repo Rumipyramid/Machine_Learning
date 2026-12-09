@@ -112,10 +112,10 @@ dialog label{display:block;margin:10px 0 3px;font-size:11px;text-transform:upper
   <div class="caja">
     <h1>Beholder<br>/ equipo</h1>
     <p class="meta">v2 · información interna de RIMAC · gestión del equipo · fuera de Mu</p>
-    <form id="fpuerta" class="fila">
-      <input id="clave" type="password" placeholder="contraseña" autocomplete="current-password" style="flex:1" autofocus>
-      <button>Abrir</button>
-    </form>
+    <div id="fpuerta" class="fila">
+      <input id="clave" type="password" placeholder="contraseña" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" style="flex:1" autofocus>
+      <button type="button" id="babrir">Abrir</button>
+    </div>
     <p id="puerta-msg" class="meta" style="margin-top:10px">Los datos viajan cifrados en este archivo. Nada sale del navegador.</p>
   </div>
 </div>
@@ -181,11 +181,12 @@ const pct = x => Math.round(x * 100) + '%';
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 
 function cargarEstado() {
-  try { S = JSON.parse(localStorage.getItem(LS)) || {}; } catch { S = {}; }
+  try { S = JSON.parse(localStorage.getItem(LS)) || {}; } catch { S = {}; SIN_LS = true; }
   S.alertas ??= {}; S.mensajes ??= []; S.iniciativas ??= {}; S.contactos ??= {}; S.checkins ??= {}; S.respaldos ??= {};
   S.fichas ??= JSON.parse(JSON.stringify(D.fichas || {})); S.historial ??= [];
 }
-const guardar = () => localStorage.setItem(LS, JSON.stringify(S));
+let SIN_LS = false;
+const guardar = () => { try { localStorage.setItem(LS, JSON.stringify(S)); } catch { SIN_LS = true; } };
 /* Historial del Beholder: todo cambio queda registrado; se conservan los últimos 15 días. */
 function log(clave, campo, antes, despues, tipo = 'normal') {
   const ahora = new Date(), lim = new Date(ahora - 15 * 864e5).toISOString();
@@ -195,22 +196,28 @@ function log(clave, campo, antes, despues, tipo = 'normal') {
 }
 
 /* ---------- puerta ---------- */
-$('#fpuerta').onsubmit = async e => {
-  e.preventDefault();
+$('#babrir').onclick = () => abrirPanel();
+$('#clave').addEventListener('keydown', e => { if (e.key === 'Enter') abrirPanel(); });
+async function abrirPanel() {
   const msg = $('#puerta-msg');
+  if (!(window.crypto && crypto.subtle)) { msg.textContent = 'Este visor no permite descifrar. Descarga el archivo y ábrelo en Chrome, Edge, Safari o Firefox.'; return; }
   if (!CAJA) { msg.textContent = 'Este archivo es la plantilla: corre build_panel.py para incrustar los datos.'; return; }
   msg.textContent = 'Abriendo…';
   try {
-    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode($('#clave').value), 'PBKDF2', false, ['deriveKey']);
+    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode($('#clave').value.trim()), 'PBKDF2', false, ['deriveKey']);
     const k = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64(CAJA.sal), iterations: CAJA.iter, hash: 'SHA-256' },
       base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
     const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(CAJA.iv) }, k, b64(CAJA.ct));
     D = JSON.parse(new TextDecoder().decode(pt));
-  } catch { msg.textContent = 'Contraseña incorrecta.'; $('#clave').select(); return; }
+  } catch (err) {
+    msg.textContent = err && err.name === 'OperationError'
+      ? 'Contraseña incorrecta. Distingue mayúsculas y minúsculas: revisa la primera letra.'
+      : 'No se pudo abrir en este visor (' + (err && err.name || 'error') + '). Descarga el archivo y ábrelo en el navegador.';
+    $('#clave').select(); return; }
   $('#clave').value = '';
   $('#puerta').hidden = true; $('#app').hidden = false;
   iniciar();
-};
+}
 function bloquear() { D = null; location.reload(); }
 
 /* ---------- reglas de alerta ---------- */
@@ -602,6 +609,7 @@ function iniciar() {
   $('#h-sub').textContent = `${D.sprint.id} · ${D.sprint.rango} · ${D.personas.length} personas`;
   $('#h-hoy').textContent = 'hoy ' + corta(HOY);
   $('#p-corte').textContent = corta(D.sprint.corte);
+  if (SIN_LS) $('#h-sub').textContent += ' · ⚠ este visor no guarda tus anotaciones: ábrelo en el navegador';
   render();
 }
 </script>
