@@ -1,8 +1,12 @@
 # Invitación a probar Mu (dos semanas)
 
-**Objetivo:** saber si Mu sirve fuera de su autor. Hoy tiene 38 preguntas, todas de una persona, 1 valoración y 0 decisiones.
-La meta del piloto es alcanzar el nivel de impacto: al menos 30 preguntas reales, 2 personas o más, 10 respuestas
-valoradas con 60% útiles o más, y 3 decisiones registradas.
+**Objetivo:** saber si Mu sirve fuera de su autor. Al 2026-12-09: 44 preguntas reales (la meta de 30 ya se cumplió),
+todas de una persona, 1 valoración y 0 decisiones registradas. Faltan para el nivel de impacto (N7): **una persona más**,
+**9 valoraciones** ("¿Te sirvió?") y **3 decisiones** registradas, con 60% o más de respuestas útiles.
+
+**Qué cambió para facilitarlo (2026-12-09):** "¿Te sirvió?" aparece justo debajo del Criterio, no al final; el Registro
+de Mu tiene "Valora tus preguntas anteriores" para marcar las que ya se hicieron; y si Mu no puede respaldar una
+respuesta, lo dice y pide investigarla (sección "03 · Trinidad").
 
 ## A quién invitar (3-4 personas)
 
