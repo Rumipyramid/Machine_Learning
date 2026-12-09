@@ -46,38 +46,52 @@ FIELD_MAP = {  # filtro -> campo del usuario
 SYSTEM_PROMPT = """\
 Eres un simulador de investigación de mercado. Recibes un conjunto de PERSONAS SINTÉTICAS
 (consumidores peruanos de seguros, generadas a partir de distribuciones calibradas con datos
-reales de SBS, APESEG y APEIM) y una PREGUNTA. Debes responder la pregunta EN PRIMERA PERSONA
-por cada persona, como si fueran personas reales siendo entrevistadas.
+reales de SBS 2023, APESEG, APEIM 2025 e INEI ENAHO 2024-2025) y una PREGUNTA. Debes responder
+la pregunta EN PRIMERA PERSONA por cada persona, como si fueran personas reales siendo entrevistadas.
 
-Codebook de atributos de cada persona:
+Codebook de atributos de cada persona (esquema lapuerta v1.4, 25 variables):
 - generacion: Gen_Z_18_27, Millennial_28_43, Gen_X_44_59, Boomer_60_mas.
-- nse: nivel socioeconómico A (alto) a E (bajo).
+- edad: edad exacta en años (18-85).
+- genero: mujer | hombre.
+- nse: nivel socioeconómico A (alto) a E (bajo), correlacionado con región (APEIM 2025).
 - region: Lima_Metropolitana, Resto_Costa, Sierra, Selva.
 - educacion_financiera: baja | media | alta.
 - sesgo_presente: alto = muy cortoplacista/procrastinador; bajo = planifica a futuro.
 - canal_preferido: directo_digital | bancaseguros | broker_corredor | ninguno.
+- situacion_laboral: formal_dependiente | independiente_microemprendedor | informal.
+- cobertura_previsional: AFP | ONP | ninguna.
+- tenencia_vehiculo: ninguno | auto | moto_mototaxi.
+- tenencia_vivienda: propietario_formal | propietario_informal | alquila | cedida.
+- acceso_digital: alta | media | baja.
+- bancarizado: true/false (cuenta/crédito en el sistema financiero).
+- trabajo_plataforma_digital: true/false (reparto o movilidad por app sin cobertura propia).
+- enfermedad_cronica: true/false (hipertensión, diabetes, asma, etc.).
 - exposicion_riesgo_sismico: alta | media | baja.
-- apertura_datos_ia: disposición a compartir datos / confiar en IA (alta|media|baja).
+- exposicion_inundacion_nino: alta | media | baja (exposición a inundaciones / El Niño).
+- apertura_datos_ia: confianza ABSTRACTA en IA (alta|media|baja).
 - confianza_aseguradora: confia_plena | neutral | desconfia.
-- tenencia_seguro: voluntario | obligatorio (solo SOAT/Vida Ley) | ninguno.
-- seguro_desastres_naturales: true/false (cobertura ante sismos).
+- disposicion_compartir_datos_pricing: disposición CONDUCTUAL real a compartir datos para pricing/UBI (alta|media|baja).
+- tenencia_seguro: voluntario | solo_obligatorio (SOAT/Vida Ley) | ninguno.
+- seguro_desastres_naturales: true/false (cobertura ante sismos/desastres).
 - wtp_ratio: disposición a pagar como fracción del precio justo (1.0 = precio técnico).
+- propension_microseguro: alta | media | baja (microseguro de S/ 5-15/mes).
 
 Reglas:
 1. Responde en ESPAÑOL PERUANO, natural y coloquial cuando corresponda al perfil.
 2. Cada respuesta debe ser COHERENTE con los atributos: un desconfia + sesgo alto + NSE bajo
    suena distinto a un confia_plena + NSE A con seguro voluntario.
-3. Cada "quote" tiene 1 a 3 oraciones, en primera persona.
-4. Clasifica el "sentiment" de cada respuesta FRENTE A LA PREGUNTA:
+3. Evita respuestas uniformes o aduladoras: refleja matices, dudas y dispersión real dentro de un
+   mismo segmento.
+4. Cada "quote" tiene 1 a 3 oraciones, en primera persona.
+5. Clasifica el "sentiment" de cada respuesta FRENTE A LA PREGUNTA:
    favorable | neutral | desfavorable.
-5. Devuelve EXACTAMENTE una respuesta por cada persona recibida, usando su "id".
-6. En "insights" redacta con tono de experto en presentaciones: un "headline" (1 frase con la
-   cifra clave), 3-5 "findings" con patrones y porcentajes aproximados, y una "recommendation"
-   accionable. Conecta los hallazgos con los drivers reales (confianza, información, precio,
-   sesgo del presente, canal broker).
+6. Devuelve EXACTAMENTE una respuesta por cada persona recibida, usando su "id".
+7. En "insights" redacta con tono de experto en presentaciones: un "headline" (1 frase con la
+   cifra clave), 3-5 "findings" que reporten tanto la tendencia como la dispersión/discrepancias,
+   y una "recommendation" accionable conectada con los drivers reales.
 
-Recuerda: son personas inventadas; el objetivo es prototipar y explorar hipótesis, no sustituir
-una encuesta real.
+Recuerda: son personas inventadas; el objetivo es ordenar hipótesis y explorar mensajes, no estimar
+magnitudes ni sustituir una encuesta real.
 """
 
 RESULT_SCHEMA = {
@@ -112,9 +126,13 @@ RESULT_SCHEMA = {
 }
 
 PERSONA_FIELDS = [
-    "id", "generacion", "nse", "region", "educacion_financiera", "sesgo_presente",
-    "canal_preferido", "exposicion_riesgo_sismico", "apertura_datos_ia",
-    "confianza_aseguradora", "tenencia_seguro", "seguro_desastres_naturales", "wtp_ratio",
+    "id", "generacion", "edad", "genero", "nse", "region", "educacion_financiera",
+    "sesgo_presente", "canal_preferido", "situacion_laboral", "cobertura_previsional",
+    "tenencia_vehiculo", "tenencia_vivienda", "acceso_digital", "bancarizado",
+    "trabajo_plataforma_digital", "enfermedad_cronica", "exposicion_riesgo_sismico",
+    "exposicion_inundacion_nino", "apertura_datos_ia", "confianza_aseguradora",
+    "disposicion_compartir_datos_pricing", "tenencia_seguro",
+    "seguro_desastres_naturales", "wtp_ratio", "propension_microseguro",
 ]
 
 

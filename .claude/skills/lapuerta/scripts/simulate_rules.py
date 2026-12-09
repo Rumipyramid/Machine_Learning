@@ -64,7 +64,15 @@ def _q_marca(u, brand=None):
 
 
 def _q_datos_ia(u, brand=None):
-    return u["apertura_datos_ia"]
+    return u["disposicion_compartir_datos_pricing"]
+
+
+def _q_microseguro(u, brand=None):
+    return u["propension_microseguro"]
+
+
+def _q_desastres(u, brand=None):
+    return "si" if u["seguro_desastres_naturales"] else "no"
 
 
 QUESTIONS = {
@@ -89,13 +97,28 @@ QUESTIONS = {
         "answer": _q_marca, "favorable": "positiva",
     },
     "datos_ia": {
-        "label": "¿Compartirías tus datos con una aseguradora que use IA?",
+        "label": "¿Compartirías tus datos de conducta con una aseguradora para pricing con IA?",
         "cats": [("alta", "Sí, sin problema"), ("media", "Con reservas"), ("baja", "No")],
         "answer": _q_datos_ia, "favorable": "alta",
     },
+    "microseguro": {
+        "label": "¿Contratarías un microseguro de S/ 5–15 al mes?",
+        "cats": [("alta", "Alta propensión"), ("media", "Propensión media"), ("baja", "Baja propensión")],
+        "answer": _q_microseguro, "favorable": "alta",
+    },
+    "desastres": {
+        "label": "¿Cuentas con seguro contra desastres naturales?",
+        "cats": [("si", "Sí"), ("no", "No")],
+        "answer": _q_desastres, "favorable": "si",
+    },
 }
 
-DIM_FIELDS = ["nse", "generacion", "region", "canal_preferido", "educacion_financiera", "sesgo_presente"]
+DIM_FIELDS = [
+    "nse", "generacion", "genero", "region", "canal_preferido",
+    "educacion_financiera", "sesgo_presente", "situacion_laboral",
+    "acceso_digital", "tenencia_vivienda", "enfermedad_cronica",
+    "exposicion_inundacion_nino",
+]
 
 
 def sample(n, seed, filters):

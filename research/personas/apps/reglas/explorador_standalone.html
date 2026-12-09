@@ -3,106 +3,163 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Explorador de Usuarios Sintéticos · Seguros Perú</title>
+<title>LA PUERTA · Usuarios Sintéticos · Seguros Perú</title>
 <style>
   :root{
-    --bg:#f5f7fa; --card:#ffffff; --ink:#1c2430; --muted:#6b7280;
-    --line:#e8ebf0; --accent:#2e5aac; --accent-2:#138a8a; --radius:16px;
-    --shadow:0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.06);
+    --bg:#ffffff; --fg:#000000; --acc:#ff3b00;
+    --g1:#f2f2f2; --g2:#666666; --g3:#cccccc;
+    --bar-hi:#111111; --bar-mid:#767676; --bar-lo:#d0d0d0;
+    --disp:Impact,'Arial Black',Helvetica,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   }
-  *{box-sizing:border-box}
-  html,body{margin:0}
-  body{
-    font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    background:var(--bg); color:var(--ink); line-height:1.5;
-    -webkit-font-smoothing:antialiased;
+  @media(prefers-color-scheme:dark){
+    :root{
+      --bg:#0a0a0a; --fg:#ffffff; --acc:#ff5a26;
+      --g1:#161616; --g2:#999999; --g3:#383838;
+      --bar-hi:#f2f2f2; --bar-mid:#888888; --bar-lo:#404040;
+    }
   }
-  .wrap{max-width:1180px; margin:0 auto; padding:32px 24px 64px}
-  header.app{margin-bottom:24px}
-  header.app h1{font-size:24px; font-weight:700; letter-spacing:-.01em; margin:0}
-  header.app p{margin:6px 0 0; color:var(--muted); font-size:14.5px; max-width:760px}
-  .grid{display:grid; grid-template-columns:340px 1fr; gap:24px; align-items:start}
-  @media(max-width:880px){.grid{grid-template-columns:1fr}}
-  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow)}
-  .card .pad{padding:22px}
-  .controls{position:sticky; top:24px}
-  .field{margin-bottom:18px}
-  .field:last-child{margin-bottom:0}
-  label.lab{display:block; font-size:12px; font-weight:600; text-transform:uppercase;
-    letter-spacing:.04em; color:var(--muted); margin-bottom:8px}
+  *{box-sizing:border-box; border-radius:0}
+  html,body{margin:0; padding:0; background:var(--bg); color:var(--fg)}
+  body{font-family:var(--mono); font-size:13px; line-height:1.45; -webkit-font-smoothing:antialiased}
+
+  .wrap{max-width:1280px; margin:0 auto; padding:20px 16px 56px}
+
+  /* Cabecera brutalista */
+  header.mast{border-top:8px solid var(--fg); border-bottom:8px solid var(--fg); padding:16px 0 14px; margin-bottom:0}
+  .mast-top{display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap}
+  .brand{font-family:var(--disp); font-weight:900; font-size:clamp(44px,8vw,86px); line-height:.84; letter-spacing:-.04em; margin:0; text-transform:uppercase}
+  .brand span{color:var(--acc)}
+  .mast-meta{text-align:right; font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--g2)}
+  .mast-meta b{color:var(--fg); display:block; font-size:12px; margin-bottom:2px}
+  .mast-sub{margin:12px 0 0; padding-top:10px; border-top:2px solid var(--fg); font-size:12px; color:var(--g2); max-width:820px}
+  .mast-sub b{color:var(--fg)}
+
+  /* Rejilla estructural (bordes solapados 2px) */
+  .grid{display:grid; grid-template-columns:340px 1fr; border-left:2px solid var(--fg); border-right:2px solid var(--fg); border-bottom:2px solid var(--fg)}
+  @media(max-width:900px){.grid{grid-template-columns:1fr}}
+
+  /* Panel de controles */
+  aside.controls{border-right:2px solid var(--fg); background:var(--bg)}
+  @media(max-width:900px){aside.controls{border-right:none; border-bottom:2px solid var(--fg)}}
+  .sec-bar{background:var(--fg); color:var(--bg); padding:7px 12px; font-family:var(--disp); font-size:15px; letter-spacing:.05em; text-transform:uppercase; display:flex; justify-content:space-between; align-items:center}
+  .sec-bar .tag{font-family:var(--mono); font-size:10px; letter-spacing:.08em; opacity:.8}
+  .pad{padding:16px}
+  .field{padding:12px 0; border-bottom:1px solid var(--g3)}
+  .field:first-child{padding-top:0}
+  .field:last-child{border-bottom:none; padding-bottom:0}
+  label.lab{display:flex; justify-content:space-between; align-items:center; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--g2); margin-bottom:8px}
+  label.lab span{color:var(--fg)}
+
   select,input[type=text]{
-    width:100%; padding:11px 12px; font-size:14.5px; color:var(--ink);
-    border:1px solid var(--line); border-radius:10px; background:#fff; outline:none;
+    width:100%; padding:9px 10px; font-family:var(--mono); font-size:12.5px; color:var(--fg);
+    background:var(--bg); border:2px solid var(--fg); outline:none; appearance:none;
   }
-  select:focus,input[type=text]:focus{border-color:var(--accent); box-shadow:0 0 0 3px rgba(46,90,172,.12)}
-  .range-row{display:flex; align-items:center; gap:12px}
-  .range-row input[type=range]{flex:1}
-  .range-val{font-variant-numeric:tabular-nums; font-weight:600; min-width:48px; text-align:right}
-  .chips{display:flex; flex-wrap:wrap; gap:8px}
+  select{background-image:linear-gradient(45deg,transparent 50%,var(--fg) 50%),linear-gradient(135deg,var(--fg) 50%,transparent 50%); background-position:calc(100% - 14px) 50%,calc(100% - 9px) 50%; background-size:5px 5px; background-repeat:no-repeat; padding-right:28px; cursor:pointer}
+  select:focus,input[type=text]:focus{border-color:var(--acc)}
+
+  .range-row{display:flex; align-items:center; gap:10px}
+  input[type=range]{flex:1; accent-color:var(--acc); cursor:pointer; height:6px}
+  .range-val{font-family:var(--disp); font-size:22px; min-width:54px; text-align:right; letter-spacing:-.02em}
+
+  .chips{display:flex; flex-wrap:wrap; gap:0}
   .chip{
-    padding:7px 12px; font-size:13px; border:1px solid var(--line); border-radius:999px;
-    background:#fff; color:var(--ink); cursor:pointer; user-select:none; transition:.12s;
+    padding:5px 9px; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.04em;
+    border:1px solid var(--fg); margin:-1px 0 0 -1px; background:var(--bg); color:var(--fg);
+    cursor:pointer; user-select:none;
   }
-  .chip:hover{border-color:#cdd5e2}
-  .chip.on{background:var(--accent); border-color:var(--accent); color:#fff}
+  .chip:hover{background:var(--g1)}
+  .chip.on{background:var(--fg); color:var(--bg)}
+
+  .actions{display:grid; grid-template-columns:1fr auto; gap:8px; margin-top:4px}
   .btn{
-    width:100%; padding:13px 16px; font-size:15px; font-weight:600; color:#fff;
-    background:var(--accent); border:none; border-radius:11px; cursor:pointer; transition:.12s;
+    padding:12px 14px; font-family:var(--disp); font-size:16px; letter-spacing:.06em; text-transform:uppercase;
+    background:var(--fg); color:var(--bg); border:2px solid var(--fg); cursor:pointer; text-align:left;
   }
-  .btn:hover{background:#274d93}
-  .hint{font-size:12px; color:var(--muted); margin-top:8px}
+  .btn:hover{background:var(--acc); border-color:var(--acc); color:#000}
+  .btn-ghost{
+    padding:12px 12px; font-family:var(--mono); font-size:11px; font-weight:700; text-transform:uppercase;
+    background:var(--bg); color:var(--fg); border:2px solid var(--fg); cursor:pointer;
+  }
+  .btn-ghost:hover{background:var(--g1)}
+  .hint{font-size:11px; color:var(--g2); margin-top:10px}
 
-  /* resultados */
-  .result-head{display:flex; justify-content:space-between; align-items:flex-start; gap:16px; flex-wrap:wrap}
-  .q-title{font-size:19px; font-weight:700; margin:0}
-  .q-sub{color:var(--muted); font-size:13.5px; margin:4px 0 0}
-  .pill{font-size:12px; font-weight:600; color:var(--accent); background:rgba(46,90,172,.08);
-    padding:6px 11px; border-radius:999px; white-space:nowrap}
-  .section-title{font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.05em;
-    color:var(--muted); margin:26px 0 14px}
+  /* Columna de resultados */
+  main.stage{min-width:0}
+  .q-head{padding:18px 20px; border-bottom:2px solid var(--fg); display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap}
+  .q-title{font-family:var(--disp); font-size:clamp(22px,3vw,30px); line-height:1.05; letter-spacing:-.01em; margin:0; text-transform:uppercase}
+  .q-sub{font-size:11px; color:var(--g2); text-transform:uppercase; letter-spacing:.06em; margin:6px 0 0}
+  .n-box{border:2px solid var(--fg); padding:6px 10px; font-size:11px; font-weight:700; text-transform:uppercase; white-space:nowrap}
+  .n-box b{font-family:var(--disp); font-size:20px; margin-left:6px}
 
-  /* barras distribución */
-  .bar-row{display:grid; grid-template-columns:150px 1fr 56px; align-items:center; gap:12px; margin:11px 0}
-  .bar-row .name{font-size:13.5px; display:flex; align-items:center; gap:8px}
-  .dot{width:11px; height:11px; border-radius:3px; flex:none}
-  .track{height:14px; background:#eef1f6; border-radius:7px; overflow:hidden}
-  .fill{height:100%; border-radius:7px; transition:width .5s ease}
-  .bar-row .val{font-variant-numeric:tabular-nums; font-weight:700; font-size:14px; text-align:right}
+  /* Franja KPI héroe */
+  .kpi-strip{display:grid; grid-template-columns:repeat(4,1fr); border-bottom:2px solid var(--fg)}
+  @media(max-width:700px){.kpi-strip{grid-template-columns:repeat(2,1fr)}}
+  .kpi{padding:14px 16px; border-right:2px solid var(--fg)}
+  .kpi:last-child{border-right:none}
+  @media(max-width:700px){.kpi{border-bottom:2px solid var(--fg)} .kpi:nth-child(2n){border-right:none}}
+  .kpi.alert{background:var(--acc); color:#000}
+  .kpi.alert .kpi-lab, .kpi.alert .kpi-note{color:#000; opacity:.85}
+  .kpi-lab{font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--g2)}
+  .kpi-num{font-family:var(--disp); font-size:clamp(30px,4vw,44px); line-height:1; letter-spacing:-.02em; margin:6px 0 4px}
+  .kpi-note{font-size:11px; color:var(--g2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
 
-  /* stacked breakdown */
-  .stack-row{display:grid; grid-template-columns:96px 1fr; align-items:center; gap:12px; margin:10px 0}
-  .stack-row .lv{font-size:13px; color:var(--ink)}
-  .stack-row .lv small{color:var(--muted)}
-  .stack{display:flex; height:22px; border-radius:6px; overflow:hidden; background:#eef1f6}
-  .seg{height:100%; display:flex; align-items:center; justify-content:center; color:#fff;
-    font-size:11px; font-weight:600; min-width:0}
-  .legend{display:flex; flex-wrap:wrap; gap:14px; margin-top:14px}
-  .legend span{display:flex; align-items:center; gap:7px; font-size:12.5px; color:var(--muted)}
+  /* Bloques de visualización */
+  .block{padding:18px 20px; border-bottom:2px solid var(--fg)}
+  .block:last-child{border-bottom:none}
+  .block-head{display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:14px}
+  .block-title{font-family:var(--disp); font-size:15px; letter-spacing:.05em; text-transform:uppercase; margin:0}
 
-  /* insights */
-  .insight-card{margin-top:24px; border-left:4px solid var(--accent-2)}
-  .insight-head{font-size:16.5px; font-weight:600; line-height:1.45; margin:0 0 14px}
-  .insight-card ul{margin:0; padding:0; list-style:none}
-  .insight-card li{position:relative; padding:9px 0 9px 26px; font-size:14px; border-top:1px solid var(--line)}
-  .insight-card li:before{content:"›"; position:absolute; left:6px; top:8px; color:var(--accent-2); font-weight:700; font-size:16px}
-  .reco{margin-top:16px; padding:14px 16px; background:rgba(19,138,138,.07); border-radius:11px; font-size:14px}
-  .reco b{color:var(--accent-2)}
-  .disclaimer{margin-top:18px; font-size:12px; color:var(--muted)}
-  .empty{color:var(--muted); font-size:14px; padding:30px 0; text-align:center}
-  .seg-dims{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:4px}
+  /* Barras planas */
+  .bar-row{display:grid; grid-template-columns:165px 1fr 64px; align-items:center; gap:12px; margin:10px 0}
+  @media(max-width:560px){.bar-row{grid-template-columns:115px 1fr 54px}}
+  .bar-row .name{font-size:12px; font-weight:700; display:flex; align-items:center; gap:8px}
+  .sw{width:10px; height:10px; flex:none; border:1px solid var(--fg)}
+  .track{height:18px; background:var(--g1); border:1px solid var(--fg); overflow:hidden}
+  .fill{height:100%; transition:width .25s linear}
+  .bar-row .val{font-family:var(--disp); font-size:18px; text-align:right; letter-spacing:-.01em}
+
+  /* Desglose apilado */
+  .stack-row{display:grid; grid-template-columns:145px 1fr; align-items:center; gap:12px; margin:8px 0}
+  @media(max-width:560px){.stack-row{grid-template-columns:105px 1fr}}
+  .stack-row .lv{font-size:11.5px; font-weight:700; text-transform:uppercase}
+  .stack-row .lv small{color:var(--g2); font-weight:400}
+  .stack{display:flex; height:22px; border:1px solid var(--fg); background:var(--g1); overflow:hidden}
+  .seg{height:100%; display:flex; align-items:center; justify-content:center; font-size:10.5px; font-weight:700; min-width:0; border-right:1px solid var(--bg)}
+  .seg:last-child{border-right:none}
+  .legend{display:flex; flex-wrap:wrap; gap:14px; margin-top:12px; padding-top:10px; border-top:1px solid var(--g3)}
+  .legend span{display:flex; align-items:center; gap:6px; font-size:11px; text-transform:uppercase; color:var(--g2)}
+
+  /* Lectura e insights */
+  .ins-head{font-family:var(--disp); font-size:19px; line-height:1.15; letter-spacing:.01em; margin:0 0 14px; text-transform:uppercase}
+  .ins-list{margin:0; padding:0; list-style:none; border-top:2px solid var(--fg)}
+  .ins-list li{padding:10px 0 10px 14px; border-bottom:1px solid var(--g3); border-left:6px solid var(--fg); margin-top:6px; font-size:12.5px}
+  .reco{margin-top:14px; padding:12px 14px; border:2px solid var(--fg); border-left:8px solid var(--acc); background:var(--g1); font-size:12.5px}
+  .reco b{text-transform:uppercase; letter-spacing:.05em}
+
+  .empty{padding:36px 20px; text-align:center; font-size:12px; color:var(--g2); text-transform:uppercase; letter-spacing:.06em}
+  footer.foot{border-top:8px solid var(--fg); padding-top:12px; margin-top:0; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:11px; color:var(--g2)}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header class="app">
-    <h1>Explorador de Usuarios Sintéticos · Seguros Perú</h1>
-    <p>Hazle una pregunta a una población sintética calibrada con datos reales (SBS, APESEG, APEIM)
-       y obtén la distribución de respuestas, el desglose por segmento y una lectura de hallazgos.</p>
+  <header class="mast">
+    <div class="mast-top">
+      <h1 class="brand">LA PUERTA<span>.</span></h1>
+      <div class="mast-meta">
+        <b>MOTOR POR REGLAS · v1.4 · 25 VARIABLES</b>
+        SBS 2023 · APEIM 2025 · INEI ENAHO 2024–2025 · APESEG
+      </div>
+    </div>
+    <p class="mast-sub">
+      <b>Instrumento de simulación poblacional (Perú).</b> Selecciona una pregunta, filtra un segmento y lee la distribución,
+      el desglose y la disposición a pagar sobre perfiles calibrados con datos nacionales.
+    </p>
   </header>
 
   <div class="grid">
-    <!-- Controles -->
-    <aside class="card controls">
+    <aside class="controls">
+      <div class="sec-bar">00 · PARÁMETROS <span class="tag">SIMULACIÓN</span></div>
       <div class="pad">
         <div class="field">
           <label class="lab" for="q">Pregunta</label>
@@ -113,75 +170,81 @@
           <input type="text" id="brand" placeholder="Ej. RIMAC Seguros" value="RIMAC Seguros" />
         </div>
         <div class="field">
-          <label class="lab">Tamaño de muestra</label>
+          <label class="lab">Muestra base <span id="nVal">1000</span></label>
           <div class="range-row">
-            <input type="range" id="n" min="50" max="3000" step="50" value="1000" />
-            <span class="range-val" id="nVal">1000</span>
+            <input type="range" id="n" min="100" max="5000" step="100" value="1000" />
           </div>
         </div>
         <div class="field">
-          <label class="lab" for="seed">Semilla (reproducibilidad)</label>
+          <label class="lab" for="seed">Semilla (reproducible)</label>
           <input type="text" id="seed" value="42" />
         </div>
         <div class="field">
-          <label class="lab">Segmento · NSE</label>
+          <label class="lab">Filtro · NSE</label>
           <div class="chips" id="f-nse"></div>
         </div>
         <div class="field">
-          <label class="lab">Segmento · Generación</label>
+          <label class="lab">Filtro · Generación</label>
           <div class="chips" id="f-generacion"></div>
         </div>
         <div class="field">
-          <label class="lab">Segmento · Región</label>
+          <label class="lab">Filtro · Región</label>
           <div class="chips" id="f-region"></div>
         </div>
         <div class="field">
-          <label class="lab">Segmento · Canal</label>
+          <label class="lab">Filtro · Canal</label>
           <div class="chips" id="f-canal"></div>
         </div>
         <div class="field">
-          <button class="btn" id="run">Preguntar a los usuarios</button>
-          <div class="hint">Sin filtros = población completa. Cambia la semilla para una nueva muestra.</div>
+          <div class="actions">
+            <button class="btn" id="run">EJECUTAR ↗</button>
+            <button class="btn-ghost" id="reset" title="Quitar filtros">LIMPIAR</button>
+          </div>
+          <div class="hint">Sin filtros = población adulta nacional. Cambia la semilla para otra extracción.</div>
         </div>
       </div>
     </aside>
 
-    <!-- Resultados -->
-    <main>
-      <section class="card">
-        <div class="pad">
-          <div class="result-head">
-            <div>
-              <p class="q-title" id="rTitle">—</p>
-              <p class="q-sub" id="rSub"></p>
-            </div>
-            <span class="pill" id="rPill"></span>
-          </div>
-
-          <div id="resultBody">
-            <div class="empty">Configura tu pregunta y pulsa <b>“Preguntar a los usuarios”</b>.</div>
-          </div>
+    <main class="stage">
+      <div class="sec-bar">01 · LECTURA DE POBLACIÓN <span class="tag" id="rMeta">SEMILLA 42</span></div>
+      <div class="q-head">
+        <div>
+          <p class="q-title" id="rTitle">—</p>
+          <p class="q-sub" id="rSub"></p>
         </div>
-      </section>
+        <div class="n-box">MUESTRA ACTIVA <b id="rPill">0</b></div>
+      </div>
 
-      <section class="card insight-card" id="insightCard" style="display:none">
-        <div class="pad">
-          <p class="section-title" style="margin-top:0">Hallazgos &amp; insights</p>
-          <p class="insight-head" id="insHead"></p>
-          <ul id="insList"></ul>
+      <div class="kpi-strip" id="kpiStrip"></div>
+
+      <div id="resultBody">
+        <div class="empty">Configura la consulta y pulsa EJECUTAR.</div>
+      </div>
+
+      <section id="insightCard" style="display:none">
+        <div class="sec-bar">03 · HALLAZGOS Y DECISIÓN <span class="tag">SÍNTESIS</span></div>
+        <div class="block">
+          <p class="ins-head" id="insHead"></p>
+          <ul class="ins-list" id="insList"></ul>
           <div class="reco" id="insReco"></div>
-          <p class="disclaimer">Datos sintéticos: no representan personas reales. Útiles para prototipado,
-            exploración de hipótesis y diseño de mensajes; no sustituyen una encuesta de mercado.</p>
         </div>
       </section>
     </main>
   </div>
+
+  <footer class="foot">
+    <span>LÍMITE DEL INSTRUMENTO: datos sintéticos, no personas reales. Sirven para explorar hipótesis y diseñar mensajes; no sustituyen encuestas ni prueban causalidad.</span>
+    <span>LAPUERTA v1.4 · STDLIB / VANILLA JS</span>
+  </footer>
 </div>
 
 <script>
 /* =============================================================================
- * Motor de usuarios sintéticos de seguros (Perú)
- * - Genera perfiles calibrados (port JS del schema en synthetic_user_schema.json)
+ * Motor de usuarios sintéticos de seguros (Perú) — lapuerta v1.4
+ * - Genera perfiles calibrados (port JS fiel de synthetic_user_schema.json v1.4)
+ * - Correlaciones base: NSE|región (APEIM 2025 F-1204), educación|NSE,
+ *   sesgo|NSE, canal|generación, logit ordenado estocástico en acceso digital
+ *   y propensión a microseguros, 25 variables
  * - Simula respuestas a preguntas según el perfil de cada persona
  * - Genera hallazgos / insights con redacción ejecutiva
  * Sin dependencias. Usable en navegador (window.SynthEngine) y en Node (require).
@@ -189,10 +252,10 @@
 (function (root) {
   "use strict";
 
-  // ---- Paleta de categorías ----
+  // ---- Paleta brutalista (tinta, grises estructurales, naranja señal) ----
   var C = {
-    green: "#2e8b57", teal: "#138a8a", amber: "#cf7a1f",
-    red: "#b23a48", gray: "#8a9099", blue: "#2e5aac"
+    green: "#111111", teal: "#555555", amber: "#8c8c8c",
+    red: "#ff3b00", gray: "#b8b8b8", blue: "#111111"
   };
 
   // ---- RNG reproducible (mulberry32) ----
@@ -215,15 +278,58 @@
     return keys[keys.length - 1];
   }
   function sigmoid(x) { return 1 / (1 + Math.exp(-x)); }
+  function orderedLogit(rng, score, uAlta, uMedia, escala) {
+    var pA = sigmoid((score - uAlta) / escala);
+    var pAM = sigmoid((score - uMedia) / escala);
+    var r = rng();
+    if (r < pA) return "alta";
+    if (r < pAM) return "media";
+    return "baja";
+  }
+  function sampleEdad(rng, gen) {
+    if (gen === "Gen Z (18-27)") return 18 + Math.floor(rng() * 10);
+    if (gen === "Millennial (28-43)") return 28 + Math.floor(rng() * 16);
+    if (gen === "Gen X (44-59)") return 44 + Math.floor(rng() * 16);
+    // Boomer 60-85 triangular (moda 64)
+    var lo = 60, hi = 85, mode = 64, u = rng(), c = (mode - lo) / (hi - lo);
+    var val = u < c ? lo + Math.sqrt(u * (hi - lo) * (mode - lo)) : hi - Math.sqrt((1 - u) * (hi - lo) * (hi - mode));
+    return Math.round(val);
+  }
 
-  // ---- Distribuciones (calibradas con SBS 2023, APESEG, APEIM) ----
+  // ---- Distribuciones v1.4 (ENAHO 2024-2025, APEIM 2025 F-1204, SBS 2023 F-1, INEI F-1205) ----
   var M = {
-    generacion: { "Gen Z (18-27)": .22, "Millennial (28-43)": .33, "Gen X (44-59)": .25, "Boomer (60+)": .20 },
-    nse: { A: .02, B: .11, C: .27, D: .26, E: .34 },
-    region: { "Lima Metro": .33, "Resto Costa": .25, "Sierra": .30, "Selva": .12 },
-    educacion: { baja: .50, media: .35, alta: .15 },
-    sesgo: { alto: .45, medio: .35, bajo: .20 },
-    canal: { "Directo/Digital": .35, "Bancaseguros": .30, "Broker": .25, "Ninguno": .10 }
+    generacion: { "Gen Z (18-27)": .197, "Millennial (28-43)": .279, "Gen X (44-59)": .270, "Boomer (60+)": .254 },
+    genero: { mujer: .505, hombre: .495 },
+    region: { "Lima Metro": .348, "Resto Costa": .231, "Sierra": .308, "Selva": .113 },
+    // Referencias agregadas (para controles UI)
+    nse: { A: .010, B: .094, C: .281, D: .313, E: .302 },
+    canal: { "Directo/Digital": .34, "Bancaseguros": .30, "Broker": .26, "Ninguno": .10 }
+  };
+  var NSE_BY_REG = {
+    "Lima Metro": { A: .026, B: .184, C: .455, D: .269, E: .066 },
+    "Resto Costa": { A: .004, B: .080, C: .285, D: .371, E: .260 },
+    "Sierra": { A: .001, B: .032, C: .155, D: .332, E: .480 },
+    "Selva": { A: .001, B: .025, C: .124, D: .290, E: .560 }
+  };
+  var EDU_BY_NSE = {
+    A: { alta: .65, media: .30, baja: .05 },
+    B: { alta: .42, media: .43, baja: .15 },
+    C: { alta: .22, media: .46, baja: .32 },
+    D: { alta: .10, media: .35, baja: .55 },
+    E: { alta: .04, media: .20, baja: .76 }
+  };
+  var SESGO_BY_NSE = {
+    A: { alto: .25, medio: .35, bajo: .40 },
+    B: { alto: .32, medio: .38, bajo: .30 },
+    C: { alto: .41, medio: .37, bajo: .22 },
+    D: { alto: .48, medio: .35, bajo: .17 },
+    E: { alto: .52, medio: .33, bajo: .15 }
+  };
+  var CANAL_BY_GEN = {
+    "Gen Z (18-27)": { "Directo/Digital": .50, "Bancaseguros": .25, "Broker": .15, "Ninguno": .10 },
+    "Millennial (28-43)": { "Directo/Digital": .42, "Bancaseguros": .30, "Broker": .20, "Ninguno": .08 },
+    "Gen X (44-59)": { "Directo/Digital": .28, "Bancaseguros": .32, "Broker": .30, "Ninguno": .10 },
+    "Boomer (60+)": { "Directo/Digital": .18, "Bancaseguros": .30, "Broker": .38, "Ninguno": .14 }
   };
   var EXPO = {
     "Lima Metro": { alta: .85, media: .13, baja: .02 },
@@ -231,59 +337,162 @@
     "Sierra": { alta: .40, media: .45, baja: .15 },
     "Selva": { alta: .20, media: .45, baja: .35 }
   };
+  var NINO = {
+    "Lima Metro": { alta: .45, media: .38, baja: .17 },
+    "Resto Costa": { alta: .78, media: .17, baja: .05 },
+    "Sierra": { alta: .50, media: .35, baja: .15 },
+    "Selva": { alta: .75, media: .20, baja: .05 }
+  };
   var APERTURA = {
     "Gen Z (18-27)": { alta: .55, media: .32, baja: .13 },
     "Millennial (28-43)": { alta: .45, media: .35, baja: .20 },
     "Gen X (44-59)": { alta: .32, media: .40, baja: .28 },
     "Boomer (60+)": { alta: .22, media: .40, baja: .38 }
   };
+  var CRONICA_P = { "Gen Z (18-27)": .24, "Millennial (28-43)": .38, "Gen X (44-59)": .58, "Boomer (60+)": .80 };
+  var VIVIENDA = {
+    A: { propietario_formal: .72, propietario_informal: .03, alquila: .20, cedida: .05 },
+    B: { propietario_formal: .62, propietario_informal: .08, alquila: .22, cedida: .08 },
+    C: { propietario_formal: .48, propietario_informal: .22, alquila: .20, cedida: .10 },
+    D: { propietario_formal: .34, propietario_informal: .36, alquila: .18, cedida: .12 },
+    E: { propietario_formal: .22, propietario_informal: .48, alquila: .12, cedida: .18 }
+  };
+  var LABORAL = {
+    A: { formal_dependiente: .70, independiente_microemprendedor: .20, informal: .10 },
+    B: { formal_dependiente: .55, independiente_microemprendedor: .25, informal: .20 },
+    C: { formal_dependiente: .35, independiente_microemprendedor: .30, informal: .35 },
+    D: { formal_dependiente: .20, independiente_microemprendedor: .28, informal: .52 },
+    E: { formal_dependiente: .10, independiente_microemprendedor: .25, informal: .65 }
+  };
+  var PREVISION = {
+    formal_dependiente: { AFP: .60, ONP: .30, ninguna: .10 },
+    independiente_microemprendedor: { AFP: .25, ONP: .10, ninguna: .65 },
+    informal: { AFP: .10, ONP: .05, ninguna: .85 }
+  };
+  var VEHICULO = {
+    "Lima Metro": { ninguno: .55, auto: .30, moto_mototaxi: .15 },
+    "Resto Costa": { ninguno: .50, auto: .18, moto_mototaxi: .32 },
+    "Sierra": { ninguno: .55, auto: .12, moto_mototaxi: .33 },
+    "Selva": { ninguno: .40, auto: .10, moto_mototaxi: .50 }
+  };
+  var DISP_DATOS = {
+    alta: {
+      confia: { alta: .45, media: .35, baja: .20 },
+      neutral: { alta: .30, media: .40, baja: .30 },
+      desconfia: { alta: .10, media: .30, baja: .60 }
+    },
+    media: {
+      confia: { alta: .25, media: .40, baja: .35 },
+      neutral: { alta: .15, media: .35, baja: .50 },
+      desconfia: { alta: .05, media: .20, baja: .75 }
+    },
+    baja: {
+      confia: { alta: .10, media: .25, baja: .65 },
+      neutral: { alta: .05, media: .15, baja: .80 },
+      desconfia: { alta: .02, media: .08, baja: .90 }
+    }
+  };
   var DRV = {
     nse: { A: 1.6, B: 1.0, C: 0.2, D: -0.4, E: -0.9 },
     edu: { alta: 0.9, media: 0.2, baja: -0.5 },
     sesgo: { alto: -0.7, medio: -0.1, bajo: 0.5 },
     conf: { confia: 0.6, neutral: 0.0, desconfia: -0.5 },
-    intercepto: 0.25
+    lab: { formal_dependiente: 0.5, independiente_microemprendedor: 0.1, informal: -0.5 },
+    banc: { true: 0.4, false: -0.2 },
+    veh: { auto: 0.5, moto_mototaxi: -0.1, ninguno: 0.0 },
+    prev: { AFP: 0.2, ONP: 0.0, ninguna: -0.2 },
+    intercepto: -0.05
   };
   var P_VOL = { A: .75, B: .60, C: .40, D: .25, E: .15 };
 
   function makeUser(rng, idx) {
     var generacion = pick(rng, M.generacion);
-    var nse = pick(rng, M.nse);
+    var edad = sampleEdad(rng, generacion);
+    var genero = pick(rng, M.genero);
     var region = pick(rng, M.region);
-    var edu = pick(rng, M.educacion);
-    var sesgo = pick(rng, M.sesgo);
-    var canal = pick(rng, M.canal);
+    var nse = pick(rng, NSE_BY_REG[region]);
+    var edu = pick(rng, EDU_BY_NSE[nse]);
+    var sesgo = pick(rng, SESGO_BY_NSE[nse]);
+    var canal = pick(rng, CANAL_BY_GEN[generacion]);
     var exposicion = pick(rng, EXPO[region]);
+    var nino = pick(rng, NINO[region]);
     var apertura = pick(rng, APERTURA[generacion]);
+    var cronica = rng() < CRONICA_P[generacion];
+    var vivienda = pick(rng, VIVIENDA[nse]);
+    var laboral = pick(rng, LABORAL[nse]);
+    var prevision = pick(rng, PREVISION[laboral]);
+    var vehiculo = pick(rng, VEHICULO[region]);
+
+    var sAcc = -0.1
+      + ({ "Lima Metro": 1.0, "Resto Costa": 0.4, "Sierra": -0.2, "Selva": -0.6 })[region]
+      + ({ A: 1.2, B: 0.8, C: 0.2, D: -0.4, E: -0.8 })[nse]
+      + ({ "Gen Z (18-27)": 0.8, "Millennial (28-43)": 0.5, "Gen X (44-59)": 0.0, "Boomer (60+)": -0.6 })[generacion]
+      + (genero === "mujer" ? -0.08 : 0.08);
+    var acceso = orderedLogit(rng, sAcc, 0.7, -0.4, 0.65);
+
+    var sBanc = 0.48
+      + ({ A: 2.0, B: 1.3, C: 0.4, D: -0.3, E: -0.9 })[nse]
+      + ({ "Lima Metro": 0.5, "Resto Costa": 0.1, "Sierra": -0.2, "Selva": -0.3 })[region]
+      + ({ alta: 0.8, media: 0.1, baja: -0.7 })[acceso]
+      + (genero === "mujer" ? -0.06 : 0.06);
+    var bancarizado = rng() < sigmoid(sBanc);
+
+    var sPlat = -3.15
+      + ({ informal: 0.6, independiente_microemprendedor: 0.8, formal_dependiente: -1.5 })[laboral]
+      + ({ "Gen Z (18-27)": 0.8, "Millennial (28-43)": 0.5, "Gen X (44-59)": -0.4, "Boomer (60+)": -1.5 })[generacion]
+      + ({ alta: 0.6, media: 0.0, baja: -1.0 })[acceso];
+    var plataforma = rng() < sigmoid(sPlat);
 
     // confianza (marginal + ajuste por canal)
     var cd = { desconfia: .48, neutral: .29, confia: .23 };
     if (canal === "Broker") { cd.confia += .15; cd.desconfia = Math.max(.01, cd.desconfia - .15); }
     else if (canal === "Directo/Digital") { cd.confia = Math.max(.01, cd.confia - .03); cd.desconfia += .03; }
     var confianza = pick(rng, cd);
+    var disposicionDatos = pick(rng, DISP_DATOS[apertura][confianza]);
 
-    // tenencia (score logístico)
-    var score = DRV.intercepto + DRV.nse[nse] + DRV.edu[edu] + DRV.sesgo[sesgo] + DRV.conf[confianza];
+    // tenencia (score logístico v1.4)
+    var score = DRV.intercepto + DRV.nse[nse] + DRV.edu[edu] + DRV.sesgo[sesgo] + DRV.conf[confianza]
+      + DRV.lab[laboral] + DRV.banc[bancarizado ? "true" : "false"] + DRV.veh[vehiculo] + DRV.prev[prevision];
     var tenencia;
     if (rng() >= sigmoid(score)) tenencia = "ninguno";
-    else tenencia = (rng() < P_VOL[nse]) ? "voluntario" : "obligatorio";
+    else {
+      var pv = P_VOL[nse];
+      if (laboral === "formal_dependiente") pv *= 0.7;
+      if (vehiculo === "auto") pv *= 0.85;
+      tenencia = (rng() < pv) ? "voluntario" : "obligatorio";
+    }
 
     // seguro desastres
-    var base = .033, mult = 1;
+    var base = .033 * 0.85, mult = 1;
     mult *= ({ A: 4, B: 2.5, C: 1, D: .4, E: .2 })[nse];
     mult *= ({ alta: 1.4, media: 1, baja: .6 })[exposicion];
+    mult *= ({ alta: 1.15, media: 1, baja: .85 })[nino];
     mult *= ({ voluntario: 3, obligatorio: .8, ninguno: .1 })[tenencia];
+    mult *= ({ propietario_formal: 1.6, propietario_informal: .5, alquila: .45, cedida: .35 })[vivienda];
     var desastres = rng() < Math.min(.95, base * mult);
 
     // WTP
-    var wtp = tenencia === "ninguno" ? gauss(rng, .66, .18) : gauss(rng, 1.05, .20);
+    var meanWtp = (tenencia === "ninguno" ? .66 : 1.05) + (cronica ? .08 : 0);
+    var wtp = gauss(rng, meanWtp, tenencia === "ninguno" ? .18 : .20);
     wtp = Math.max(0, Math.round(wtp * 1000) / 1000);
 
+    // propensión microseguro (logit ordenado estocástico)
+    var sMic = -0.1
+      + ({ A: -0.3, B: 0.0, C: 0.5, D: 0.4, E: -0.2 })[nse]
+      + ({ informal: 0.5, independiente_microemprendedor: 0.4, formal_dependiente: -0.2 })[laboral]
+      + ({ alta: 0.5, media: 0.1, baja: -0.5 })[acceso]
+      + (plataforma ? 0.6 : 0.0)
+      + ({ alto: -0.4, medio: 0.0, bajo: 0.3 })[sesgo];
+    var microseguro = orderedLogit(rng, sMic, 0.85, -0.45, 0.6);
+
     return {
-      id: "u" + idx, generacion: generacion, nse: nse, region: region,
-      educacion: edu, sesgo: sesgo, canal: canal, exposicion: exposicion,
-      apertura: apertura, confianza: confianza, tenencia: tenencia,
-      desastres: desastres, wtp: wtp
+      id: "u" + idx, generacion: generacion, edad: edad, genero: genero, nse: nse, region: region,
+      educacion: edu, sesgo: sesgo, canal: canal, situacion_laboral: laboral,
+      cobertura_previsional: prevision, tenencia_vehiculo: vehiculo, tenencia_vivienda: vivienda,
+      acceso_digital: acceso, bancarizado: bancarizado, trabajo_plataforma_digital: plataforma,
+      enfermedad_cronica: cronica, exposicion: exposicion, exposicion_inundacion_nino: nino,
+      apertura: apertura, confianza: confianza, disposicion_datos: disposicionDatos,
+      tenencia: tenencia, desastres: desastres, wtp: wtp, propension_microseguro: microseguro
     };
   }
 
@@ -304,8 +513,8 @@
       ],
       favorable: "confia",
       answer: function (u) { return u.confianza; },
-      lens: "La confianza sube con la intermediación de un corredor y con mayor educación financiera; la falta de información es el principal motor de la desconfianza.",
-      reco: "Priorizar transparencia y educación: explicar coberturas en lenguaje claro y apoyar el canal broker para los segmentos más escépticos."
+      lens: "La confianza sube con la intermediación de un corredor; entre quienes desconfían, el principal motivo es que no cumplen el servicio ofrecido (SBS 2023).",
+      reco: "Priorizar cumplimiento verificable en siniestros, lenguaje claro en coberturas y soporte del canal corredor en segmentos escépticos."
     },
     contratar: {
       label: "¿Contratarías un seguro hoy?",
@@ -338,8 +547,8 @@
       ],
       favorable: "voluntario",
       answer: function (u) { return u.tenencia; },
-      lens: "Cerca de 4 de cada 10 peruanos tiene o tuvo seguro; la tenencia voluntaria se concentra en NSE altos y personas con baja procrastinación.",
-      reco: "Diseñar productos de entrada (microseguros) para convertir a quienes hoy solo tienen cobertura obligatoria."
+      lens: "Cerca de 4 de cada 10 peruanos tiene o tuvo seguro; la tenencia voluntaria se concentra en NSE altos, Lima y personas con empleo formal.",
+      reco: "Diseñar productos de entrada (microseguros) para convertir a quienes hoy solo tienen cobertura obligatoria o ninguna."
     },
     marca: {
       label: "¿Qué piensas de {brand}?",
@@ -363,16 +572,28 @@
       reco: "Convertir el reconocimiento en confianza con garantías de servicio (tiempos de pago) y reforzar la atención en provincias."
     },
     datos_ia: {
-      label: "¿Compartirías tus datos con una aseguradora que use IA?",
+      label: "¿Compartirías tus datos de conducta con una aseguradora para pricing con IA?",
       cats: [
         { key: "alta", label: "Sí, sin problema", color: C.green },
         { key: "media", label: "Con reservas", color: C.amber },
         { key: "baja", label: "No", color: C.red }
       ],
       favorable: "alta",
-      answer: function (u) { return u.apertura; },
-      lens: "La apertura a compartir datos y a la IA es marcadamente generacional: alta en Gen Z y mucho menor en Boomers.",
-      reco: "Apalancar canales digitales con IA en segmentos jóvenes y reforzar garantías de privacidad para los mayores."
+      answer: function (u) { return u.disposicion_datos; },
+      lens: "Confiar en la IA en abstracto no implica compartir datos reales: la disposición conductual cae fuerte cuando hay desconfianza en la aseguradora.",
+      reco: "Construir primero transparencia verificable en siniestros y ofrecer beneficios tangibles y reversibles al pedir datos de conducta."
+    },
+    microseguro: {
+      label: "¿Contratarías un microseguro de S/ 5–15 al mes?",
+      cats: [
+        { key: "alta", label: "Alta propensión", color: C.green },
+        { key: "media", label: "Propensión media", color: C.amber },
+        { key: "baja", label: "Baja propensión", color: C.red }
+      ],
+      favorable: "alta",
+      answer: function (u) { return u.propension_microseguro; },
+      lens: "La propensión a microseguros corre en paralelo a la tenencia tradicional: despega en NSE C/D, trabajadores independientes/de plataformas y alto acceso digital.",
+      reco: "Distribuir vía billeteras digitales y apps de trabajo con suscripción sin trámites y cobertura inmediata de accidentes o salud ambulatoria."
     }
   };
 
@@ -397,7 +618,7 @@
   }
 
   var DIM = { nse: ["A", "B", "C", "D", "E"], generacion: Object.keys(M.generacion), region: Object.keys(M.region), canal: Object.keys(M.canal) };
-  function dimKey(dim) { return dim; } // user field name matches
+  function dimKey(dim) { return dim; }
 
   function breakdown(users, q, dim, brand) {
     var field = dimKey(dim);
@@ -423,14 +644,12 @@
     var favLabel = q.cats.filter(function (c) { return c.key === q.favorable; })[0].label;
     var fp = favPct(users, q, brand);
 
-    // variación por NSE
     var byNse = DIM.nse.map(function (lv) {
       var sub = users.filter(function (u) { return u.nse === lv; });
       return { lv: lv, n: sub.length, fp: favPct(sub, q, brand) };
     }).filter(function (r) { return r.n >= Math.max(3, n * 0.02); });
     byNse.sort(function (a, b) { return b.fp - a.fp; });
 
-    // variación por generación
     var byGen = DIM.generacion.map(function (lv) {
       var sub = users.filter(function (u) { return u.generacion === lv; });
       return { lv: lv, n: sub.length, fp: favPct(sub, q, brand) };
@@ -479,19 +698,26 @@
   var filters = {nse:[], generacion:[], region:[], canal:[]};
   var breakdownDim = "nse";
 
-  // poblar pregunta
+  function inkFor(bg){
+    return (bg === "#ff3b00" || bg === "#b8b8b8" || bg === "#8c8c8c") ? "#000000" : "#ffffff";
+  }
+
   var qSel = $("#q");
   Object.keys(E.QUESTIONS).forEach(function(id){
-    var o=document.createElement("option"); o.value=id; o.textContent=E.QUESTIONS[id].label.replace("{brand}","una marca");
+    var o=document.createElement("option");
+    o.value=id;
+    o.textContent=E.QUESTIONS[id].label.replace("{brand}","una marca");
     qSel.appendChild(o);
   });
   function syncBrand(){ $("#brandField").style.display = E.QUESTIONS[qSel.value].needsBrand ? "block":"none"; }
-  qSel.addEventListener("change", syncBrand); syncBrand();
+  qSel.addEventListener("change", function(){ syncBrand(); render(); });
+  syncBrand();
 
-  // sliders
   $("#n").addEventListener("input", function(){ $("#nVal").textContent=this.value; });
+  $("#n").addEventListener("change", render);
+  $("#seed").addEventListener("change", render);
+  $("#brand").addEventListener("change", render);
 
-  // chips de filtros
   function buildChips(dim){
     var box=$("#f-"+dim);
     E.DIM[dim].forEach(function(lv){
@@ -500,16 +726,23 @@
         c.classList.toggle("on");
         var i=filters[dim].indexOf(lv);
         if(i>=0) filters[dim].splice(i,1); else filters[dim].push(lv);
+        render();
       });
       box.appendChild(c);
     });
   }
   ["nse","generacion","region","canal"].forEach(buildChips);
 
+  $("#reset").addEventListener("click", function(){
+    filters = {nse:[], generacion:[], region:[], canal:[]};
+    Array.prototype.forEach.call(document.querySelectorAll("aside .chip.on"), function(c){ c.classList.remove("on"); });
+    render();
+  });
+
   function activeFiltersDesc(){
     var parts=[];
     ["nse","generacion","region","canal"].forEach(function(d){
-      if(filters[d].length) parts.push(filters[d].join("/"));
+      if(filters[d].length) parts.push(d.toUpperCase()+": "+filters[d].join("/"));
     });
     return parts.join(" · ");
   }
@@ -517,9 +750,9 @@
   function barChart(items){
     var max = Math.max.apply(null, items.map(function(i){return i.pct;}).concat([1]));
     return items.map(function(i){
-      var w = Math.max(2, (i.pct/max)*100);
+      var w = Math.max(1, (i.pct/max)*100);
       return '<div class="bar-row">'
-        + '<div class="name"><span class="dot" style="background:'+i.color+'"></span>'+i.label+'</div>'
+        + '<div class="name"><span class="sw" style="background:'+i.color+'"></span>'+i.label+'</div>'
         + '<div class="track"><div class="fill" style="width:'+w+'%;background:'+i.color+'"></div></div>'
         + '<div class="val">'+i.pct+'%</div></div>';
     }).join("");
@@ -531,62 +764,76 @@
         var cell = r.cats.filter(function(x){return x.key===c.key;})[0];
         var p = cell?cell.pct:0;
         if(p<=0) return "";
-        return '<div class="seg" style="width:'+p+'%;background:'+c.color+'" title="'+c.label+': '+p+'%">'
+        return '<div class="seg" style="width:'+p+'%;background:'+c.color+';color:'+inkFor(c.color)+'" title="'+c.label+': '+p+'%">'
           + (p>=11? Math.round(p)+'%':'') + '</div>';
       }).join("");
-      return '<div class="stack-row"><div class="lv">'+r.level+' <small>(n='+r.n+')</small></div>'
+      return '<div class="stack-row"><div class="lv">'+r.level+' <small>('+r.n+')</small></div>'
         + '<div class="stack">'+segs+'</div></div>';
     }).join("");
     var legend = '<div class="legend">'+cats.map(function(c){
-      return '<span><span class="dot" style="background:'+c.color+'"></span>'+c.label+'</span>';
+      return '<span><span class="sw" style="background:'+c.color+'"></span>'+c.label+'</span>';
     }).join("")+'</div>';
     return html+legend;
   }
 
   function dimSelector(){
     var dims=[["nse","NSE"],["generacion","Generación"],["region","Región"],["canal","Canal"]];
-    return '<div class="seg-dims">'+dims.map(function(d){
+    return '<div class="chips">'+dims.map(function(d){
       return '<div class="chip '+(d[0]===breakdownDim?"on":"")+'" data-dim="'+d[0]+'">'+d[1]+'</div>';
     }).join("")+'</div>';
   }
 
-  var lastCtx=null;
   function render(){
     var qid=qSel.value, q=E.QUESTIONS[qid];
     var brand = q.needsBrand ? ($("#brand").value||"la marca") : null;
     var n=parseInt($("#n").value,10), seed=parseInt($("#seed").value,10)||0;
     var all=E.generate(n, seed);
     var users=E.applyFilters(all, filters);
-    lastCtx={q:q, brand:brand, users:users};
 
     var label=q.label.replace("{brand}", brand||"");
     $("#rTitle").textContent=label;
     var fd=activeFiltersDesc();
-    $("#rSub").textContent = (fd? "Segmento: "+fd+" — ":"") + users.length+" de "+n+" usuarios";
-    $("#rPill").textContent = "n = "+users.length;
+    $("#rSub").textContent = (fd? fd+" · ":"POBLACIÓN NACIONAL · ") + users.length+" DE "+n+" PERFILES";
+    $("#rPill").textContent = users.length;
+    $("#rMeta").textContent = "SEMILLA " + seed;
 
-    if(!users.length){ $("#resultBody").innerHTML='<div class="empty">Ningún usuario cumple esos filtros. Prueba ampliando la muestra o relajando segmentos.</div>'; $("#insightCard").style.display="none"; return; }
+    if(!users.length){
+      $("#kpiStrip").innerHTML = "";
+      $("#resultBody").innerHTML='<div class="empty">0 usuarios cumplen esos filtros. Amplía la muestra o limpia segmentos.</div>';
+      $("#insightCard").style.display="none";
+      return;
+    }
 
     var dist=E.tally(users,q,brand);
     var bd=E.breakdown(users,q,breakdownDim,brand);
-    var html = '<p class="section-title">Distribución de respuestas</p>'+barChart(dist)
-      + '<p class="section-title">Desglose por segmento</p>'+dimSelector()+stacked(bd,q.cats);
+    var ins=E.insights(users,q,brand,fd);
+    var avgWtp = Math.round((users.reduce(function(s,u){return s+u.wtp;},0)/users.length)*100)/100;
+    var avgAge = Math.round(users.reduce(function(s,u){return s+u.edad;},0)/users.length);
+    var domIsAlert = ins.dominant.color === "#ff3b00";
+
+    $("#kpiStrip").innerHTML =
+      '<div class="kpi '+(domIsAlert?'alert':'')+'"><div class="kpi-lab">POSTURA DOMINANTE</div><div class="kpi-num">'+ins.dominant.pct+'%</div><div class="kpi-note">'+ins.dominant.label+'</div></div>'
+      + '<div class="kpi"><div class="kpi-lab">FAVORABLE</div><div class="kpi-num">'+ins.favPct+'%</div><div class="kpi-note">'+q.cats.filter(function(c){return c.key===q.favorable;})[0].label+'</div></div>'
+      + '<div class="kpi"><div class="kpi-lab">WTP PROMEDIO</div><div class="kpi-num">'+avgWtp+'×</div><div class="kpi-note">1.0× = precio justo</div></div>'
+      + '<div class="kpi"><div class="kpi-lab">EDAD MEDIA</div><div class="kpi-num">'+avgAge+'</div><div class="kpi-note">años en la muestra</div></div>';
+
+    var html = '<div class="block"><div class="block-head"><p class="block-title">Distribución global</p></div>'+barChart(dist)+'</div>'
+      + '<div class="sec-bar">02 · DESGLOSE POR SEGMENTO <span class="tag">'+breakdownDim.toUpperCase()+'</span></div>'
+      + '<div class="block"><div class="block-head"><p class="block-title">Cruce por dimensión</p>'+dimSelector()+'</div>'+stacked(bd,q.cats)+'</div>';
     $("#resultBody").innerHTML=html;
 
-    // dim selector handlers
     Array.prototype.forEach.call(document.querySelectorAll("[data-dim]"), function(el){
       el.addEventListener("click", function(){ breakdownDim=el.getAttribute("data-dim"); render(); });
     });
 
-    // insights
-    var ins=E.insights(users,q,brand,fd);
     $("#insHead").textContent=ins.headline;
     $("#insList").innerHTML=ins.bullets.map(function(b){return "<li>"+b+"</li>";}).join("");
-    $("#insReco").innerHTML="<b>Recomendación.</b> "+ins.recommendation;
+    $("#insReco").innerHTML="<b>Acción sugerida:</b> "+ins.recommendation;
     $("#insightCard").style.display="block";
   }
 
   $("#run").addEventListener("click", render);
+  render();
 })();
 </script>
 </body>

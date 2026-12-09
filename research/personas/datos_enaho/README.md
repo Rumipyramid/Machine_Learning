@@ -21,6 +21,7 @@
 | `ENAHO01-AAAA-100.csv` | 100 Vivienda | `tenencia_vivienda` (p105a) |
 | `ENAHO01-AAAA-200.csv` | 200 Miembros del hogar | dependientes / composición |
 | `ENAHO01-AAAA-300.csv` | 300 Educación | nivel educativo (p301a) |
+| `ENAHO01-AAAA-400.csv` | 400 Salud | `enfermedad_cronica` (p401), `seguro_salud` (p4191–p4198) para contraste por segmento |
 | `ENAHO01-AAAA-500.csv` | 500 Empleo e ingresos | `situacion_laboral` (ocu500/p507/p511a) |
 | `Sumaria-AAAA.csv` | Sumaria | `nse_proxy` (gasto per cápita: gashog2d/mieperho) |
 
@@ -33,6 +34,7 @@ Desde la raíz del repo, con los CSV ya en esta carpeta:
 # (a) ENAHO -> tabla conjunta ponderada (semilla con correlaciones reales)
 python research/personas/generador/enaho_loader.py \
   --modulo300 research/personas/datos_enaho/ENAHO01-2024-300.csv \
+  --modulo400 research/personas/datos_enaho/ENAHO01-2024-400.csv \
   --modulo100 research/personas/datos_enaho/ENAHO01-2024-100.csv \
   --sumaria   research/personas/datos_enaho/Sumaria-2024.csv \
   --dim region --dim nse_proxy --dim educacion --dim tenencia_vivienda \
@@ -49,9 +51,10 @@ python research/personas/generador/generate_synthetic_users.py \
   --n 2000 --joint research/personas/datos_enaho/fitted.csv \
   --out research/personas/datos_enaho/usuarios.csv
 
-# (d) Comprobar objetivamente si calibrar mejoró
+# (d) Comprobar objetivamente si calibrar mejoró (y contrastar contra tasas reales por segmento)
 python research/personas/generador/validate.py \
-  --joint research/personas/datos_enaho/fitted.csv
+  --joint research/personas/datos_enaho/fitted.csv --sensitivity
+# Opcional: --benchmark tasas_reales_segmento.csv (columnas: dimension,nivel,indicador,tasa_real)
 ```
 
 `targets.json` = las marginales objetivo (las que quieres imponer), formato:

@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Matriz de variables para generación de usuarios sintéticos - seguros (Perú)",
-    "version": "1.3",
-    "fecha": "2026-07-20",
-    "fuente_datos": "research/seguros_comportamiento_mundo_peru.md + research/updates/ + hallazgos /trinidad 2026-07-06 (research/fuentes/codice.md F-166..F-168)",
-    "nota": "Distribuciones mezclan datos reales (SBS 2023, APESEG, APEIM, BCRP/INEI, Gestión) con supuestos ilustrativos marcados con 'origen'. v1.1 añade situacion_laboral, tenencia_vehiculo, acceso_digital y bancarizado; v1.2 añade cobertura_previsional (reportes quincenales). v1.3 añade tres variables por dos vías independientes: disposicion_compartir_datos_pricing (hallazgos /trinidad 2026-07-06, separa la confianza ABSTRACTA en IA de la disposición CONDUCTUAL real a compartir datos para pricing UBI/telemetría) y trabajo_plataforma_digital + propension_microseguro (reportes quincenales, prioridad Alta, incorporación automática).",
+    "version": "1.4",
+    "fecha": "2026-12-09",
+    "fuente_datos": "research/_nodes/seguros-comportamiento-mundo-peru.md + research/updates/ + codice.md (F-1, F-166..F-168, F-735, F-736, F-740, F-772, F-1204, F-1205)",
+    "nota": "Distribuciones mezclan datos reales (SBS 2023, APESEG, APEIM 2025/ENAHO 2024, INEI ENAHO 2024-2025, BCRP) con supuestos ilustrativos marcados con 'origen'. v1.4 corrige la independencia de variables base (nse|region anclado a APEIM 2025 F-1204; educacion_financiera|nse; sesgo_presente|nse; canal_preferido|generacion), reemplaza cortes deterministas de acceso_digital y propension_microseguro por logit ordenado estocastico, incorpora 5 variables (edad, genero, enfermedad_cronica anclada a INEI F-1205, tenencia_vivienda, exposicion_inundacion_nino anclada a F-772) y agrega rangos de incertidumbre de parametros (RF6/PF6).",
     "leyenda_origen": {
       "dato": "anclado en una fuente citada en la investigación",
       "supuesto": "estimación ilustrativa para completar la matriz; ajustable"
@@ -21,15 +21,23 @@
         "Boomer_60_mas": 0.254
       }
     },
-    "nse": {
-      "descripcion": "Nivel socioeconomico (segmentacion APEIM urbana)",
-      "origen": "supuesto (aprox. APEIM Peru urbano)",
+    "edad": {
+      "descripcion": "Edad exacta en años (18-85), muestreada coherentemente dentro de la cohorte generacional",
+      "origen": "dato/supuesto (rangos de cohorte; Boomer 60+ con distribucion triangular decreciente 60-85)",
+      "condicional_de": "generacion",
+      "rangos": {
+        "Gen_Z_18_27": {"min": 18, "max": 27},
+        "Millennial_28_43": {"min": 28, "max": 43},
+        "Gen_X_44_59": {"min": 44, "max": 59},
+        "Boomer_60_mas": {"min": 60, "max": 85, "moda": 64}
+      }
+    },
+    "genero": {
+      "descripcion": "Genero del individuo adulto; modula levemente bancarizacion y habilita analisis de equidad",
+      "origen": "dato (INEI poblacion adulta ~50.5% mujer / 49.5% hombre; brecha inclusion financiera reporte 2026-07-06)",
       "categorias": {
-        "A": 0.02,
-        "B": 0.11,
-        "C": 0.27,
-        "D": 0.26,
-        "E": 0.34
+        "mujer": 0.505,
+        "hombre": 0.495
       }
     },
     "region": {
@@ -42,32 +50,101 @@
         "Selva": 0.113
       }
     },
+    "nse": {
+      "descripcion": "Nivel socioeconomico (APEIM 2025, condicionado por region para preservar la brecha Lima vs. provincias)",
+      "origen": "dato/supuesto (Lima Metropolitana y Peru Total exactos de APEIM 2025 / ENAHO 2024, F-1204; reparto Resto Costa/Sierra/Selva ajustado a marginal nacional)",
+      "condicional_de": "region",
+      "marginal_nacional_ref": {
+        "A": 0.01,
+        "B": 0.094,
+        "C": 0.281,
+        "D": 0.313,
+        "E": 0.302
+      },
+      "tabla": {
+        "Lima_Metropolitana": {
+          "A": 0.026,
+          "B": 0.184,
+          "C": 0.455,
+          "D": 0.269,
+          "E": 0.066
+        },
+        "Resto_Costa": {
+          "A": 0.004,
+          "B": 0.08,
+          "C": 0.285,
+          "D": 0.371,
+          "E": 0.26
+        },
+        "Sierra": {
+          "A": 0.001,
+          "B": 0.032,
+          "C": 0.155,
+          "D": 0.332,
+          "E": 0.48
+        },
+        "Selva": {
+          "A": 0.001,
+          "B": 0.025,
+          "C": 0.124,
+          "D": 0.29,
+          "E": 0.56
+        }
+      }
+    },
     "educacion_financiera": {
-      "descripcion": "Nivel de comprension de productos financieros y de seguros",
-      "origen": "supuesto (consistente con baja penetracion)",
-      "categorias": {
-        "baja": 0.5,
-        "media": 0.35,
-        "alta": 0.15
+      "descripcion": "Nivel de comprension de productos financieros y de seguros (condicionado por NSE)",
+      "origen": "supuesto (marginal nacional ~baja 0.50 / media 0.35 / alta 0.15 con gradiente por NSE)",
+      "condicional_de": "nse",
+      "tabla": {
+        "A": {"alta": 0.65, "media": 0.30, "baja": 0.05},
+        "B": {"alta": 0.42, "media": 0.43, "baja": 0.15},
+        "C": {"alta": 0.22, "media": 0.46, "baja": 0.32},
+        "D": {"alta": 0.10, "media": 0.35, "baja": 0.55},
+        "E": {"alta": 0.04, "media": 0.20, "baja": 0.76}
       }
     },
     "sesgo_presente": {
-      "descripcion": "Tendencia a posponer decisiones (present bias). Predictor negativo de tenencia",
-      "origen": "dato (literatura conductual)",
-      "categorias": {
-        "alto": 0.45,
-        "medio": 0.35,
-        "bajo": 0.2
+      "descripcion": "Tendencia a posponer decisiones (present bias). Predictor negativo de tenencia; gradiente moderado por NSE (F-740)",
+      "origen": "dato/supuesto (literatura conductual F-3, F-735, F-736, F-740; marginal nacional ~alto 0.45 / medio 0.35 / bajo 0.20)",
+      "condicional_de": "nse",
+      "tabla": {
+        "A": {"alto": 0.25, "medio": 0.35, "bajo": 0.40},
+        "B": {"alto": 0.32, "medio": 0.38, "bajo": 0.30},
+        "C": {"alto": 0.41, "medio": 0.37, "bajo": 0.22},
+        "D": {"alto": 0.48, "medio": 0.35, "bajo": 0.17},
+        "E": {"alto": 0.52, "medio": 0.33, "bajo": 0.15}
       }
     },
     "canal_preferido": {
-      "descripcion": "Canal por el que interactua o contrataria un seguro",
-      "origen": "supuesto",
-      "categorias": {
-        "directo_digital": 0.35,
-        "bancaseguros": 0.3,
-        "broker_corredor": 0.25,
-        "ninguno": 0.1
+      "descripcion": "Canal por el que interactua o contrataria un seguro (condicionado por generacion; reporte 2026-08-05)",
+      "origen": "dato/supuesto (directo digital crece en <40; mezcla agregada mantiene ~directo 0.34 / banca 0.30 / broker 0.26 / ninguno 0.10)",
+      "condicional_de": "generacion",
+      "tabla": {
+        "Gen_Z_18_27": {
+          "directo_digital": 0.50,
+          "bancaseguros": 0.25,
+          "broker_corredor": 0.15,
+          "ninguno": 0.10
+        },
+        "Millennial_28_43": {
+          "directo_digital": 0.42,
+          "bancaseguros": 0.30,
+          "broker_corredor": 0.20,
+          "ninguno": 0.08
+        },
+        "Gen_X_44_59": {
+          "directo_digital": 0.28,
+          "bancaseguros": 0.32,
+          "broker_corredor": 0.30,
+          "ninguno": 0.10
+        },
+        "Boomer_60_mas": {
+          "directo_digital": 0.18,
+          "bancaseguros": 0.30,
+          "broker_corredor": 0.38,
+          "ninguno": 0.14
+        }
       }
     },
     "exposicion_riesgo_sismico": {
@@ -75,53 +152,55 @@
       "origen": "dato (Peru pais altamente sismico)",
       "condicional_de": "region",
       "tabla": {
-        "Lima_Metropolitana": {
-          "alta": 0.85,
-          "media": 0.13,
-          "baja": 0.02
-        },
-        "Resto_Costa": {
-          "alta": 0.7,
-          "media": 0.25,
-          "baja": 0.05
-        },
-        "Sierra": {
-          "alta": 0.4,
-          "media": 0.45,
-          "baja": 0.15
-        },
-        "Selva": {
-          "alta": 0.2,
-          "media": 0.45,
-          "baja": 0.35
-        }
+        "Lima_Metropolitana": {"alta": 0.85, "media": 0.13, "baja": 0.02},
+        "Resto_Costa": {"alta": 0.70, "media": 0.25, "baja": 0.05},
+        "Sierra": {"alta": 0.40, "media": 0.45, "baja": 0.15},
+        "Selva": {"alta": 0.20, "media": 0.45, "baja": 0.35}
+      }
+    },
+    "exposicion_inundacion_nino": {
+      "descripcion": "Nivel de exposicion a inundaciones / Fenomeno El Nino (depende de region; anclado en 57.5% en riesgo alto/muy alto, F-772)",
+      "origen": "dato/supuesto (marginal nacional alta ~0.575 de F-772; gradiente regional mayor en Costa norte y Selva)",
+      "condicional_de": "region",
+      "tabla": {
+        "Lima_Metropolitana": {"alta": 0.45, "media": 0.38, "baja": 0.17},
+        "Resto_Costa": {"alta": 0.78, "media": 0.17, "baja": 0.05},
+        "Sierra": {"alta": 0.50, "media": 0.35, "baja": 0.15},
+        "Selva": {"alta": 0.75, "media": 0.20, "baja": 0.05}
       }
     },
     "apertura_datos_ia": {
-      "descripcion": "Confianza ABSTRACTA/general en la IA (depende de generacion). No mide disposicion conductual real a compartir datos de comportamiento para pricing -- ver disposicion_compartir_datos_pricing en modelos_derivados, que aplica la brecha actitud-conducta documentada por /trinidad 2026-07-06.",
+      "descripcion": "Confianza ABSTRACTA/general en la IA (depende de generacion). No mide disposicion conductual real a compartir datos de comportamiento para pricing -- ver disposicion_compartir_datos_pricing en modelos_derivados.",
       "origen": "dato (Gen Z 87% confia en IA vs Boomers 75%)",
       "condicional_de": "generacion",
       "tabla": {
-        "Gen_Z_18_27": {
-          "alta": 0.55,
-          "media": 0.32,
-          "baja": 0.13
-        },
-        "Millennial_28_43": {
-          "alta": 0.45,
-          "media": 0.35,
-          "baja": 0.2
-        },
-        "Gen_X_44_59": {
-          "alta": 0.32,
-          "media": 0.4,
-          "baja": 0.28
-        },
-        "Boomer_60_mas": {
-          "alta": 0.22,
-          "media": 0.4,
-          "baja": 0.38
-        }
+        "Gen_Z_18_27": {"alta": 0.55, "media": 0.32, "baja": 0.13},
+        "Millennial_28_43": {"alta": 0.45, "media": 0.35, "baja": 0.20},
+        "Gen_X_44_59": {"alta": 0.32, "media": 0.40, "baja": 0.28},
+        "Boomer_60_mas": {"alta": 0.22, "media": 0.40, "baja": 0.38}
+      }
+    },
+    "enfermedad_cronica": {
+      "descripcion": "Booleano: reporta padecer algun problema de salud cronico (hipertension, diabetes, asma, artritis, etc.). Empuja gasto de bolsillo y demanda de salud",
+      "origen": "dato (INEI ENAHO 3T 2024, F-1205: 39.4% en 15-49, 64.9% en 50-59, 79.8% en 60+)",
+      "condicional_de": "generacion",
+      "prob_por_generacion": {
+        "Gen_Z_18_27": 0.24,
+        "Millennial_28_43": 0.38,
+        "Gen_X_44_59": 0.58,
+        "Boomer_60_mas": 0.80
+      }
+    },
+    "tenencia_vivienda": {
+      "descripcion": "Regimen de tenencia y formalidad de la vivienda (define asegurabilidad de hogar y desastres; reporte 2026-07-21)",
+      "origen": "dato/supuesto (deficit habitacional 1.9M, 1.3M cualitativo/informal; Mivivienda/Banco Mundial)",
+      "condicional_de": "nse",
+      "tabla": {
+        "A": {"propietario_formal": 0.72, "propietario_informal": 0.03, "alquila": 0.20, "cedida": 0.05},
+        "B": {"propietario_formal": 0.62, "propietario_informal": 0.08, "alquila": 0.22, "cedida": 0.08},
+        "C": {"propietario_formal": 0.48, "propietario_informal": 0.22, "alquila": 0.20, "cedida": 0.10},
+        "D": {"propietario_formal": 0.34, "propietario_informal": 0.36, "alquila": 0.18, "cedida": 0.12},
+        "E": {"propietario_formal": 0.22, "propietario_informal": 0.48, "alquila": 0.12, "cedida": 0.18}
       }
     },
     "situacion_laboral": {
@@ -129,31 +208,11 @@
       "origen": "dato/supuesto (informalidad ~70%; OECD 2025)",
       "condicional_de": "nse",
       "tabla": {
-        "A": {
-          "formal_dependiente": 0.7,
-          "independiente_microemprendedor": 0.2,
-          "informal": 0.1
-        },
-        "B": {
-          "formal_dependiente": 0.55,
-          "independiente_microemprendedor": 0.25,
-          "informal": 0.2
-        },
-        "C": {
-          "formal_dependiente": 0.35,
-          "independiente_microemprendedor": 0.3,
-          "informal": 0.35
-        },
-        "D": {
-          "formal_dependiente": 0.2,
-          "independiente_microemprendedor": 0.28,
-          "informal": 0.52
-        },
-        "E": {
-          "formal_dependiente": 0.1,
-          "independiente_microemprendedor": 0.25,
-          "informal": 0.65
-        }
+        "A": {"formal_dependiente": 0.70, "independiente_microemprendedor": 0.20, "informal": 0.10},
+        "B": {"formal_dependiente": 0.55, "independiente_microemprendedor": 0.25, "informal": 0.20},
+        "C": {"formal_dependiente": 0.35, "independiente_microemprendedor": 0.30, "informal": 0.35},
+        "D": {"formal_dependiente": 0.20, "independiente_microemprendedor": 0.28, "informal": 0.52},
+        "E": {"formal_dependiente": 0.10, "independiente_microemprendedor": 0.25, "informal": 0.65}
       }
     },
     "tenencia_vehiculo": {
@@ -161,36 +220,16 @@
       "origen": "dato (Gestion: 2/10 con seguro voluntario; 4/5 motos sin SOAT)",
       "condicional_de": "region",
       "tabla": {
-        "Lima_Metropolitana": {
-          "ninguno": 0.55,
-          "auto": 0.3,
-          "moto_mototaxi": 0.15
-        },
-        "Resto_Costa": {
-          "ninguno": 0.5,
-          "auto": 0.18,
-          "moto_mototaxi": 0.32
-        },
-        "Sierra": {
-          "ninguno": 0.55,
-          "auto": 0.12,
-          "moto_mototaxi": 0.33
-        },
-        "Selva": {
-          "ninguno": 0.4,
-          "auto": 0.1,
-          "moto_mototaxi": 0.5
-        }
+        "Lima_Metropolitana": {"ninguno": 0.55, "auto": 0.30, "moto_mototaxi": 0.15},
+        "Resto_Costa": {"ninguno": 0.50, "auto": 0.18, "moto_mototaxi": 0.32},
+        "Sierra": {"ninguno": 0.55, "auto": 0.12, "moto_mototaxi": 0.33},
+        "Selva": {"ninguno": 0.40, "auto": 0.10, "moto_mototaxi": 0.50}
       }
     },
     "acceso_digital": {
-      "descripcion": "Acceso/uso digital y billetera movil. Score por region+nse+generacion -> {alta,media,baja}",
+      "descripcion": "Acceso/uso digital y billetera movil. Logit ordenado estocastico por region+nse+generacion+genero -> {alta,media,baja}",
       "origen": "dato (bancarizacion 59%; urbano 61% vs rural 37%; Yape/Plin)",
-      "condicional_de": [
-        "region",
-        "nse",
-        "generacion"
-      ],
+      "condicional_de": ["region", "nse", "generacion", "genero"],
       "score": {
         "region": {
           "Lima_Metropolitana": 1.0,
@@ -211,19 +250,20 @@
           "Gen_X_44_59": 0.0,
           "Boomer_60_mas": -0.6
         },
+        "genero": {
+          "mujer": -0.08,
+          "hombre": 0.08
+        },
         "intercepto": -0.1,
         "umbral_alta": 0.7,
-        "umbral_media": -0.4
+        "umbral_media": -0.4,
+        "escala": 0.65
       }
     },
     "bancarizado": {
       "descripcion": "Pertenece al sistema financiero (cuenta/credito). Habilita canal bancaseguros",
-      "origen": "dato (~59% de adultos; BCRP/INEI)",
-      "condicional_de": [
-        "nse",
-        "region",
-        "acceso_digital"
-      ],
+      "origen": "dato (~59% de adultos; BCRP/INEI; brecha genero -2 pp reporte 2026-07-06)",
+      "condicional_de": ["nse", "region", "acceso_digital", "genero"],
       "score": {
         "nse": {
           "A": 2.0,
@@ -243,7 +283,11 @@
           "media": 0.1,
           "baja": -0.7
         },
-        "intercepto": 0.45
+        "genero": {
+          "mujer": -0.06,
+          "hombre": 0.06
+        },
+        "intercepto": 0.48
       }
     },
     "cobertura_previsional": {
@@ -251,21 +295,9 @@
       "origen": "dato (8o retiro AFP 2025 Ley 32445; informalidad ~70% sin pension)",
       "condicional_de": "situacion_laboral",
       "tabla": {
-        "formal_dependiente": {
-          "AFP": 0.6,
-          "ONP": 0.3,
-          "ninguna": 0.1
-        },
-        "independiente_microemprendedor": {
-          "AFP": 0.25,
-          "ONP": 0.1,
-          "ninguna": 0.65
-        },
-        "informal": {
-          "AFP": 0.1,
-          "ONP": 0.05,
-          "ninguna": 0.85
-        }
+        "formal_dependiente": {"AFP": 0.60, "ONP": 0.30, "ninguna": 0.10},
+        "independiente_microemprendedor": {"AFP": 0.25, "ONP": 0.10, "ninguna": 0.65},
+        "informal": {"AFP": 0.10, "ONP": 0.05, "ninguna": 0.85}
       }
     },
     "trabajo_plataforma_digital": {
@@ -276,14 +308,14 @@
         "situacion_laboral": {"informal": 0.6, "independiente_microemprendedor": 0.8, "formal_dependiente": -1.5},
         "generacion": {"Gen_Z_18_27": 0.8, "Millennial_28_43": 0.5, "Gen_X_44_59": -0.4, "Boomer_60_mas": -1.5},
         "acceso_digital": {"alta": 0.6, "media": 0.0, "baja": -1.0},
-        "intercepto": -3.2
+        "intercepto": -3.15
       }
     }
   },
   "modelos_derivados": {
     "confianza_aseguradora": {
-      "descripcion": "Salida {desconfia, neutral, confia_plena}. Marginal objetivo ~ desconfia 0.48 (SBS/APESEG). El broker desplaza hacia confianza.",
-      "origen": "dato",
+      "descripcion": "Salida {desconfia, neutral, confia_plena}. Marginal objetivo ~ desconfia 0.48 (SBS 2023 F-1). El broker desplaza hacia confianza.",
+      "origen": "dato (SBS 2023 F-1: 48% desconfia, 25% confia, resto neutral)",
       "marginal_objetivo": {
         "desconfia": 0.48,
         "neutral": 0.29,
@@ -297,7 +329,7 @@
       }
     },
     "tenencia_seguro": {
-      "descripcion": "Salida {ninguno, solo_obligatorio, voluntario}. ~4/10 tiene/tuvo seguro (SBS). Score logistico. v1.1 suma situacion_laboral, bancarizado y tenencia_vehiculo; intercepto recalibrado.",
+      "descripcion": "Salida {ninguno, solo_obligatorio, voluntario}. ~4/10 tiene/tuvo seguro (SBS F-1). Score logistico recalibrado en v1.4 tras correlacionar nse|region, edu|nse y sesgo|nse.",
       "origen": "dato (SBS ~40%)",
       "marginal_objetivo_any_insurance": 0.4,
       "drivers": {
@@ -337,12 +369,12 @@
           "moto_mototaxi": -0.1,
           "ninguno": 0.0
         },
-        "intercepto": 0.0,
         "cobertura_previsional": {
           "AFP": 0.2,
           "ONP": 0.0,
           "ninguna": -0.2
-        }
+        },
+        "intercepto": -0.05
       },
       "split_voluntario": {
         "p_voluntario_por_nse": {
@@ -358,27 +390,29 @@
       }
     },
     "seguro_desastres_naturales": {
-      "descripcion": "Booleano. Marginal ~3.3% (APESEG). Mas probable con NSE alto + exposicion alta + seguro voluntario.",
+      "descripcion": "Booleano. Marginal ~3.3% (APESEG). Mas probable con NSE alto + exposicion sismica/inundacion alta + propietario_formal + seguro voluntario.",
       "origen": "dato (~3.3%)",
-      "marginal_objetivo": 0.033
-    },
-    "wtp_ratio": {
-      "descripcion": "Disposicion a pagar como fraccion del precio justo. No asegurados ~0.66; asegurados ~1.05.",
-      "origen": "dato",
-      "distribucion": {
-        "no_asegurado": {
-          "media": 0.66,
-          "sd": 0.18
-        },
-        "asegurado": {
-          "media": 1.05,
-          "sd": 0.2
-        }
+      "marginal_objetivo": 0.033,
+      "factor_calibracion": 0.85,
+      "multiplicadores_vivienda": {
+        "propietario_formal": 1.6,
+        "propietario_informal": 0.5,
+        "alquila": 0.45,
+        "cedida": 0.35
       }
     },
+    "wtp_ratio": {
+      "descripcion": "Disposicion a pagar como fraccion del precio justo. No asegurados ~0.66; asegurados ~1.05. Ajuste +0.08 si enfermedad_cronica (reporte 2026-07-06).",
+      "origen": "dato",
+      "distribucion": {
+        "no_asegurado": {"media": 0.66, "sd": 0.18},
+        "asegurado": {"media": 1.05, "sd": 0.2}
+      },
+      "ajuste_enfermedad_cronica": 0.08
+    },
     "disposicion_compartir_datos_pricing": {
-      "descripcion": "Disposicion CONDUCTUAL a compartir datos de comportamiento (telemetria, geolocalizacion, biometria) para pricing real tipo usage-based insurance (UBI) o triage con IA -- distinta de apertura_datos_ia, que solo mide confianza abstracta/general en la IA. Depende de apertura_datos_ia Y de confianza_aseguradora: la brecha actitud-conducta muestra que la confianza general en la IA no se traduce en compartir datos reales si no hay confianza especifica en el asegurador.",
-      "origen": "supuesto ajustado por analogia internacional (Reino Unido: 62% preocupado por compartir datos de manejo, solo 32% comodo con recoleccion telematica; adopcion real de telematica ~12% pese a intencion declarada mayor -- Insurance Business Mag 2026, Carrier Management 2026). Ajustado a la baja para Peru por su mayor desconfianza institucional en seguros (48% desconfia vs. mercados maduros). Fuentes: research/fuentes/codice.md F-166, F-167 (hallazgos /trinidad 2026-07-06).",
+      "descripcion": "Disposicion CONDUCTUAL a compartir datos de comportamiento (telemetria, geolocalizacion, biometria) para pricing real tipo usage-based insurance (UBI) o triage con IA -- distinta de apertura_datos_ia, que solo mide confianza abstracta/general en la IA.",
+      "origen": "supuesto ajustado por analogia internacional (F-166, F-167). Ajustado a la baja para Peru por su mayor desconfianza institucional en seguros.",
       "condicional_de": ["apertura_datos_ia", "confianza_aseguradora"],
       "marginal_implicita_aprox": 0.15,
       "tabla": {
@@ -398,11 +432,11 @@
           "desconfia": {"alta": 0.02, "media": 0.08, "baja": 0.9}
         }
       },
-      "nota_riesgo_reputacional_ia": "Un evento de comunicacion no transparente sobre IA en siniestros (caso Lemonade 2021: acusacion de 'fisonomia' algoritmica tras un hilo viral -- F-168) puede erosionar confianza_aseguradora de forma abrupta y arrastrar hacia abajo esta variable en el segmento expuesto a la noticia. No modelado dinamicamente (el generador no simula shocks temporales); documentado aqui como riesgo cualitativo a considerar en el diseno de producto."
+      "nota_riesgo_reputacional_ia": "Un evento de comunicacion no transparente sobre IA en siniestros (caso Lemonade 2021 -- F-168) puede erosionar confianza_aseguradora de forma abrupta. No modelado dinamicamente."
     },
     "propension_microseguro": {
-      "descripcion": "Propension a un microseguro de bajo costo (S/ 5-15/mes), eje independiente de la tenencia tradicional",
-      "origen": "dato/supuesto (Mordor Intelligence, BID Invest, MAPFRE: microseguros como frontera de crecimiento no explotada)",
+      "descripcion": "Propension a un microseguro de bajo costo (S/ 5-15/mes), eje independiente de la tenencia tradicional. Logit ordenado estocastico.",
+      "origen": "dato/supuesto (Mordor Intelligence, BID Invest, MAPFRE)",
       "salida": ["alta", "media", "baja"],
       "score": {
         "nse": {"A": -0.3, "B": 0.0, "C": 0.5, "D": 0.4, "E": -0.2},
@@ -411,8 +445,39 @@
         "trabajo_plataforma_digital": {"true": 0.6, "false": 0.0},
         "sesgo_presente": {"alto": -0.4, "medio": 0.0, "bajo": 0.3},
         "intercepto": -0.1,
-        "umbral_alta": 0.6,
-        "umbral_media": -0.3
+        "umbral_alta": 0.85,
+        "umbral_media": -0.45,
+        "escala": 0.6
+      }
+    }
+  },
+  "incertidumbre_parametros": {
+    "descripcion": "Rangos de incertidumbre epistemica sobre supuestos y efectos heterogeneos para analisis de sensibilidad (validate.py --sensitivity; RF6/PF6 de fenomenos-psicologicos.md).",
+    "rangos": {
+      "sesgo_presente_escala": {
+        "min": 0.4,
+        "max": 1.3,
+        "nota": "RF6/PF6 (F-735, F-736, F-740): el sesgo del presente varia fuertemente entre estudios y esta sobrerreportado; se perturba como factor multiplicativo sobre sus pesos."
+      },
+      "confianza_desconfia_delta": {
+        "min": -0.04,
+        "max": 0.04,
+        "nota": "SBS 2023 (F-1) cubre 5 regiones urbanas, no muestra nacional completa."
+      },
+      "tenencia_intercepto_delta": {
+        "min": -0.18,
+        "max": 0.18,
+        "nota": "Incertidumbre en la propension base de tenencia por pesos supuestos."
+      },
+      "bancarizado_intercepto_delta": {
+        "min": -0.2,
+        "max": 0.2,
+        "nota": "Variacion anual y definicion de cuenta/billetera en inclusion financiera."
+      },
+      "disposicion_datos_escala": {
+        "min": 0.6,
+        "max": 1.4,
+        "nota": "Variable mas especulativa (analogia internacional F-166, F-167): factor sobre probabilidad de disposicion 'alta'."
       }
     }
   }

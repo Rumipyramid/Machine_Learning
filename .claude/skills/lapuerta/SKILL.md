@@ -60,26 +60,34 @@ while len(grupo) < 30:                 # 30 usuarios NSE A
 
 Campos para filtrar: `generacion`, `nse`, `region`, `canal_preferido`, etc.
 
-## Las 17 variables (qué significa cada una)
+## Las 25 variables (v1.4, qué significa cada una)
 | Variable | Significado |
 |---|---|
-| `generacion` | Cohorte de edad: `Gen_Z_18_27`, `Millennial_28_43`, `Gen_X_44_59`, `Boomer_60_mas`. |
-| `nse` | Nivel socioeconómico A (alto) … E (bajo). Principal driver de tenencia. |
-| `region` | `Lima_Metropolitana`, `Resto_Costa`, `Sierra`, `Selva`. Define exposición sísmica. |
-| `educacion_financiera` | `baja` / `media` / `alta`. |
-| `sesgo_presente` | Tendencia a postergar la decisión (`alto`/`medio`/`bajo`); frena la compra. |
-| `canal_preferido` | `directo_digital`, `bancaseguros`, `broker_corredor`, `ninguno`. |
-| `situacion_laboral` | `formal_dependiente` / `independiente_microemprendedor` / `informal` (depende de NSE). Formal → Vida Ley. |
-| `cobertura_previsional` | `AFP` / `ONP` / `ninguna` (depende de situación laboral). `ninguna` → brecha en la vejez. |
-| `tenencia_vehiculo` | `ninguno` / `auto` / `moto_mototaxi` (depende de región). Base de SOAT y su cumplimiento. |
-| `acceso_digital` | `alta` / `media` / `baja` (región+NSE+generación). Billetera móvil / uso digital. |
+| `generacion` | Cohorte de edad: `Gen_Z_18_27`, `Millennial_28_43`, `Gen_X_44_59`, `Boomer_60_mas` (ENAHO 2025). |
+| `edad` | Edad exacta en años (`18`–`85`), muestreada coherentemente dentro de la generación. |
+| `genero` | `mujer` / `hombre` (INEI ~50.5% / 49.5%); modula levemente `acceso_digital` y `bancarizado`. |
+| `region` | `Lima_Metropolitana`, `Resto_Costa`, `Sierra`, `Selva` (ENAHO 2025). |
+| `nse` | Nivel socioeconómico `A` (alto) … `E` (bajo), condicionado por `region` (APEIM 2025, F-1204). |
+| `educacion_financiera` | `baja` / `media` / `alta` (condicionada por `nse`). |
+| `sesgo_presente` | Tendencia a postergar la decisión (`alto`/`medio`/`bajo`, gradiente por `nse`); frena la compra. |
+| `canal_preferido` | `directo_digital`, `bancaseguros`, `broker_corredor`, `ninguno` (condicionado por `generacion`). |
+| `situacion_laboral` | `formal_dependiente` / `independiente_microemprendedor` / `informal` (depende de `nse`). |
+| `cobertura_previsional` | `AFP` / `ONP` / `ninguna` (depende de `situacion_laboral`). |
+| `tenencia_vehiculo` | `ninguno` / `auto` / `moto_mototaxi` (depende de `region`). Base de SOAT y su cumplimiento. |
+| `tenencia_vivienda` | `propietario_formal` / `propietario_informal` / `alquila` / `cedida` (depende de `nse`). |
+| `acceso_digital` | `alta` / `media` / `baja` (logit ordenado estocástico por región+NSE+generación+género). |
 | `bancarizado` | `True`/`False`. Pertenece al sistema financiero (≈59%); habilita bancaseguros. |
-| `exposicion_riesgo_sismico` | `alta` / `media` / `baja` (depende de la región). |
-| `apertura_datos_ia` | Disposición a compartir datos y confiar en IA (mayor en jóvenes). |
-| `confianza_aseguradora` | `confia_plena` / `neutral` / `desconfia`. |
-| `tenencia_seguro` | `voluntario` / `solo_obligatorio` (SOAT/Vida Ley) / `ninguno`. |
-| `seguro_desastres_naturales` | `True`/`False` (cobertura ante sismos). |
-| `wtp_ratio` | Disposición a pagar como fracción del precio justo (1.0 = precio técnico). |
+| `trabajo_plataforma_digital` | `True`/`False`. Reparto o movilidad por app sin cobertura propia (≈7%). |
+| `enfermedad_cronica` | `True`/`False`. Condición crónica de salud (condicionada por generación; INEI 3T 2024, F-1205). |
+| `exposicion_riesgo_sismico` | `alta` / `media` / `baja` (depende de `region`). |
+| `exposicion_inundacion_nino` | `alta` / `media` / `baja` (depende de `region`; ≈57.5% alta, F-772). |
+| `apertura_datos_ia` | Confianza **abstracta** en la IA (depende de `generacion`). |
+| `confianza_aseguradora` | `confia_plena` / `neutral` / `desconfia` (SBS 2023 F-1; broker eleva confianza). |
+| `disposicion_compartir_datos_pricing` | Disposición **conductual** real a compartir datos para UBI/pricing con IA (`alta`/`media`/`baja`; ≈15% alta). |
+| `tenencia_seguro` | `voluntario` / `solo_obligatorio` (SOAT/Vida Ley) / `ninguno` (≈40% tiene seguro). |
+| `seguro_desastres_naturales` | `True`/`False` (cobertura ante sismos/desastres; ≈3.3%). |
+| `wtp_ratio` | Disposición a pagar como fracción del precio justo (`1.0` = precio técnico; sube con enfermedad crónica). |
+| `propension_microseguro` | `alta` / `media` / `baja` (logit ordenado estocástico; microseguro S/ 5–15/mes, eje paralelo). |
 
 ## Cómo simular respuestas (dos motores)
 A partir del perfil de cada persona se construye su respuesta:
@@ -92,47 +100,53 @@ A partir del perfil de cada persona se construye su respuesta:
    python scripts/simulate_rules.py --list                      # preguntas disponibles
    python scripts/simulate_rules.py --question confianza --n 1000 --seed 42
    python scripts/simulate_rules.py --question contratar --n 1000 --by nse
+   python scripts/simulate_rules.py --question datos_ia --n 1000 --by generacion
+   python scripts/simulate_rules.py --question microseguro --n 1000 --by nse
    python scripts/simulate_rules.py --question marca --brand "RIMAC" --filter nse=A --by generacion
    ```
-   Preguntas: `confianza`, `contratar`, `tenencia`, `marca` (`--brand`), `datos_ia`.
-   Banderas: `--n`, `--seed`, `--filter campo=valor` (repetible), `--by <dimensión>`.
+   Preguntas: `confianza`, `contratar`, `tenencia`, `marca` (`--brand`), `datos_ia` (usa `disposicion_compartir_datos_pricing`), `microseguro`, `desastres`.
+   Banderas: `--n`, `--seed`, `--filter campo=valor` (repetible), `--by <dimensión>`, `--bootstrap B`.
 2. **Con un LLM (Claude):** dale al modelo el perfil + el codebook de arriba y pídele
    responder en primera persona, coherente con los atributos, devolviendo `quote` +
-   `sentiment` (favorable/neutral/desfavorable). Útil para preguntas abiertas.
+   `sentiment` (favorable/neutral/desfavorable). Útil para ordenar hipótesis y explorar mensajes; reporta también la dispersión, no solo la media.
 
 Para clasificar/agregar: cuenta por `sentiment` o por categoría y reporta porcentajes y
 diferencias por segmento (NSE, generación, canal).
 
 ## De dónde sale cada parámetro (trazabilidad)
-- Confianza (confía/desconfía) → **SBS 2023** (encuesta de conocimiento y percepción).
-- Tenencia y penetración → **APESEG**.
-- Segmentación NSE (A–E) → **APEIM**.
-- Sesgo del presente y WTP → **economía conductual**.
-- Penetración macro (% PBI) → **MAPFRE Economics / OECD**.
+- Confianza (confía/desconfía) y tenencia → **SBS 2023** (F-1).
+- Penetración y desastres → **APESEG**.
+- Segmentación NSE por región (Lima vs. Perú total) → **APEIM 2025 / ENAHO 2024** (F-1204).
+- Cohorte, región y enfermedad crónica → **INEI ENAHO 2024–2025** (F-1205).
+- Exposición a inundaciones / El Niño → **F-772** (57.5% en riesgo alto/muy alto).
+- Sesgo del presente y WTP → **economía conductual** (tratado con incertidumbre epistémica, F-735, F-736, F-740).
 
 ## Validación (evidencia de que reproduce la realidad)
-Re-muestreo de n=5 000: las marginales simuladas ≈ las reales →
-tiene seguro 43% vs 40%, desconfía 45% vs 48%, seguro de desastres 2.9% vs 3.3%.
+Re-muestreo de n=20 000 (v1.4, semilla 42): tiene seguro **39.8%** vs 40%, desconfía **44.4%** vs 48%,
+seguro de desastres **3.3%** vs 3.3%, bancarizado **59.4%** vs 59%, trabajo en plataformas **7.0%** vs 7%,
+Lima NSE A/B **21.0%** vs 21.0% (APEIM 2025), enfermedad crónica en 60+ **79.6%** vs 79.8% (INEI 3T 2024).
 
-**Harness automático** (`scripts/validate.py`): mide los tres ejes de calidad —
-marginales vs objetivo con tolerancia, asociaciones por pares (monotonía + Cramér's V),
-intervalos bootstrap y curva de estabilidad (varianza vs n):
+**Harness automático** (`scripts/validate.py`): mide marginales vs objetivo, asociaciones y segmentos anclados,
+varianza intra-celda, intervalos bootstrap de muestreo, incertidumbre epistémica sobre supuestos (`--sensitivity`),
+curva de estabilidad (`--stability`) y contraste contra un CSV externo (`--benchmark`):
 ```bash
-python scripts/validate.py                 # reporte completo
-python scripts/validate.py --check         # pass/fail para CI (exit 1 si falla)
-python scripts/validate.py --stability     # incluye varianza vs n
+python scripts/validate.py                      # reporte completo
+python scripts/validate.py --check              # pass/fail para CI (exit 1 si falla)
+python scripts/validate.py --sensitivity        # rango por incertidumbre de parámetros (RF6/PF6)
+python scripts/validate.py --stability          # incluye varianza vs n
 python scripts/validate.py --joint fitted.csv   # validar sembrando desde IPF/ENAHO
+python scripts/validate.py --benchmark real.csv # contrastar tasas por segmento contra microdato real
 ```
+El generador acepta `--perturb-params` para muestrear con parámetros inciertos perturbados dentro de sus rangos.
 El motor de reglas reporta incertidumbre con `--bootstrap B` (IC 95% por categoría):
 ```bash
 python scripts/simulate_rules.py --question contratar --filter nse=A --bootstrap 1000
 ```
 
 ## Ajustar / recalibrar
-Edita `scripts/synthetic_user_schema.json`: marginales, tablas condicionales
-(`exposicion`, `apertura`), pesos del modelo logístico de tenencia (`drivers`),
-y la WTP. Cada variable marca su `origen` (`dato` vs `supuesto`). Recalibra con
-micro-datos locales (p. ej. ENAHO) antes de usar en decisiones reales.
+Edita `scripts/synthetic_user_schema.json`: marginales, tablas condicionales, pesos logísticos,
+rangos en `incertidumbre_parametros` y la WTP. Cada variable marca su `origen` (`dato` vs `supuesto`). Recalibra con
+micro-datos locales (ENAHO vía `scripts/enaho_loader.py` + `scripts/ipf.py`) antes de usar en decisiones reales.
 
 ## Límites
 Datos **sintéticos**: no representan personas reales. Aptos para prototipado,
