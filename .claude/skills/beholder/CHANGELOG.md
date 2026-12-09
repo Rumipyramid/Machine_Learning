@@ -3,6 +3,14 @@
 Todas las versiones notables de este skill. Formato basado en
 [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/).
 
+## [2.0.0] — 2026-12-09
+### Cambiado
+- **El tablero pasa a ser el panel `equipo/panel.html`** (HTML low-fi brutalista, datos cifrados, se abre con
+  contraseña): pulso, alertas con aviso a cada persona, tablero, personas, libro mayor de fichas, ausencias,
+  mensajes, iniciativas pendientes de comité con plan de investigación y diseño, historial de 15 días y archivo.
+- Los datos viven cifrados en `equipo/` (fuera de Mu). El tablero Markdown queda como modo portátil.
+- Los datos del v1 (`TABLERO_BEHOLDER.md`, historial, alertas y configuración) se archivaron cifrados.
+
 ## [1.2.2] — 2026-06-23
 ### Cambiado
 - Apertura simplificada: la pregunta obligatoria ahora **incluye el link al tablero** en el mismo

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Arma equipo/panel.html: el panel de seguimiento del equipo, con los datos cifrados adentro.
+"""Arma equipo/panel.html: el Beholder v2, panel de seguimiento del equipo, con los datos cifrados adentro.
 
 Lee las entradas de equipo.boveda.json (sprint, ausencias, iniciativas Q1), las convierte en datos estructurados,
 los cifra (PBKDF2-SHA256 250k + AES-GCM) y los incrusta en panel_plantilla.html. El HTML resultante solo muestra
@@ -91,6 +91,11 @@ def datos():
         "priorizacion": prior.group(1).strip() if prior else "",
         "precisiones": E["E-4"]["contenido"],
         "lecturas": E["E-5"]["contenido"].split("Lecturas clave:")[-1].strip(),
+        # Economía de fichas del Beholder: entrada con tema «Fichas» y contenido JSON {persona: {clave: n}}.
+        "fichas": next((json.loads(e["contenido"]) for e in reversed(list(E.values())) if e.get("tema") == "Fichas"), {}),
+        # Todo lo demás (archivo del Beholder v1, bitácoras) se muestra tal cual en la pestaña Archivo.
+        "archivo": [{"id": e["id"], "fecha": e["fecha"], "tema": e["tema"], "titulo": e["titulo"], "contenido": e["contenido"]}
+                    for e in E.values() if e["id"] not in ("E-1", "E-2", "E-3", "E-4", "E-5") and e.get("tema") != "Fichas"],
     }
 
 

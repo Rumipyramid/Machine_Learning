@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EQUIPO · panel de seguimiento</title>
+<title>BEHOLDER · panel del equipo</title>
 <style>
 :root{--n:#000;--b:#fff;--g:#efefef;--g2:#c8c8c8;--a:#ff3b00;--ok:#000}
 *{box-sizing:border-box}
@@ -110,8 +110,8 @@ dialog label{display:block;margin:10px 0 3px;font-size:11px;text-transform:upper
 
 <div id="puerta">
   <div class="caja">
-    <h1>Equipo<br>/ panel</h1>
-    <p class="meta">Información interna de RIMAC · gestión del equipo · fuera de Mu</p>
+    <h1>Beholder<br>/ equipo</h1>
+    <p class="meta">v2 · información interna de RIMAC · gestión del equipo · fuera de Mu</p>
     <form id="fpuerta" class="fila">
       <input id="clave" type="password" placeholder="contraseña" autocomplete="current-password" style="flex:1" autofocus>
       <button>Abrir</button>
@@ -124,7 +124,7 @@ dialog label{display:block;margin:10px 0 3px;font-size:11px;text-transform:upper
   <header class="top">
     <div>
       <div class="meta" id="h-sub"></div>
-      <h1 id="h-titulo">Equipo</h1>
+      <h1 id="h-titulo">Beholder</h1>
     </div>
     <div class="fila">
       <span class="meta" id="h-hoy"></span>
@@ -137,12 +137,15 @@ dialog label{display:block;margin:10px 0 3px;font-size:11px;text-transform:upper
   <section id="s-alertas"></section>
   <section id="s-tablero"></section>
   <section id="s-personas"></section>
+  <section id="s-fichas"></section>
   <section id="s-ausencias"></section>
   <section id="s-mensajes"></section>
   <section id="s-q1"></section>
+  <section id="s-historial"></section>
+  <section id="s-archivo"></section>
 
   <div class="pie meta">
-    <span>Panel v1 · low-fi · datos de Jira al <span id="p-corte"></span> · lo que anotas aquí se guarda solo en este navegador</span>
+    <span>Beholder v2 · low-fi · datos de Jira al <span id="p-corte"></span> · lo que anotas aquí se guarda solo en este navegador</span>
     <span class="fila">
       <button class="mini" onclick="exportar()">Exportar mis anotaciones</button>
       <label class="mini" style="border:2px solid #000;padding:1px 6px;cursor:pointer;font-weight:700">IMPORTAR<input type="file" accept="application/json" hidden onchange="importar(this)"></label>
@@ -180,8 +183,16 @@ const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 function cargarEstado() {
   try { S = JSON.parse(localStorage.getItem(LS)) || {}; } catch { S = {}; }
   S.alertas ??= {}; S.mensajes ??= []; S.iniciativas ??= {}; S.contactos ??= {}; S.checkins ??= {}; S.respaldos ??= {};
+  S.fichas ??= JSON.parse(JSON.stringify(D.fichas || {})); S.historial ??= [];
 }
 const guardar = () => localStorage.setItem(LS, JSON.stringify(S));
+/* Historial del Beholder: todo cambio queda registrado; se conservan los últimos 15 días. */
+function log(clave, campo, antes, despues, tipo = 'normal') {
+  const ahora = new Date(), lim = new Date(ahora - 15 * 864e5).toISOString();
+  S.historial.push({ at: ahora.toISOString(), autor: LIDER, clave, campo, antes: String(antes ?? '—') || '—', despues: String(despues ?? '—') || '—', tipo,
+    estado: tipo === 'fecha' ? 'aprobada (owner)' : 'aplicado' });
+  S.historial = S.historial.filter(h => h.at >= lim);
+}
 
 /* ---------- puerta ---------- */
 $('#fpuerta').onsubmit = async e => {
@@ -253,12 +264,15 @@ function alertas() {
   if (fs.length) add({ id: 'solape-' + fs[0], sev: 'media', tipo: 'Capacidad', para: LIDER,
     texto: `En los próximos 45 días hay ${fs.length} días con dos o más personas fuera: ${fs.slice(0, 6).map(corta).join(', ')}${fs.length > 6 ? '…' : ''}.`,
     msg: '', accion: 'ausencias' });
+  for (const p of COLAB()) { const n = fichasDe(p);
+    if (n > 8) add({ id: `fichas-${p}-${n}`, sev: 'alta', tipo: 'Fichas', para: LIDER, accion: 'fichas',
+      texto: `${p}: ${n} fichas comprometidas (${estadoF(n).t}). ${n > 10 ? 'Imposible: hay que corregirlo.' : `Usa ${n - 8} ficha(s) de su reserva de overhead.`}`, msg: '' }); }
   const orden = { alta: 0, media: 1 };
   return out.sort((a, b) => orden[a.sev] - orden[b.sev]);
 }
 
 /* ---------- vistas ---------- */
-const VISTAS = [['pulso', 'Pulso'], ['alertas', 'Alertas'], ['tablero', 'Tablero'], ['personas', 'Personas'], ['ausencias', 'Ausencias'], ['mensajes', 'Mensajes'], ['q1', 'Q1 2027']];
+const VISTAS = [['pulso', 'Pulso'], ['alertas', 'Alertas'], ['tablero', 'Tablero'], ['personas', 'Personas'], ['fichas', 'Fichas'], ['ausencias', 'Ausencias'], ['mensajes', 'Mensajes'], ['q1', 'Q1 2027'], ['historial', 'Historial'], ['archivo', 'Archivo']];
 function ir(v) {
   document.querySelectorAll('section').forEach(s => s.classList.toggle('on', s.id === 's-' + v));
   document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.v === v));
@@ -268,7 +282,7 @@ function nav() {
   const al = alertas().filter(a => !S.alertas[a.id]);
   const msgs = S.mensajes.filter(m => !m.atendido).length;
   const pend = D.iniciativas.filter(i => estadoIni(i) === 'pendiente_comite').length;
-  const c = { alertas: al.length, mensajes: msgs, q1: pend };
+  const c = { alertas: al.length, mensajes: msgs, q1: pend, fichas: COLAB().filter(p => fichasDe(p) > 8).length };
   $('#nav').innerHTML = VISTAS.map(([v, t], i) => `<button data-v="${v}" onclick="ir('${v}')">${String(i).padStart(2, '0')} ${t}${c[v] ? ` <span class="c">[${c[v]}]</span>` : ''}</button>`).join('');
   ir((location.hash || '#pulso').slice(1));
 }
@@ -290,6 +304,7 @@ function vPulso() {
       <div class="cifra ${al.some(a => a.sev === 'alta') ? 'a' : ''}"><b>${al.length}</b><span>alertas abiertas</span></div>
       <div class="cifra"><b>${aus}</b><span>días de ausencia en los próximos 30</span></div>
       <div class="cifra"><b>${D.iniciativas.filter(i => estadoIni(i) === 'pendiente_comite').length}</b><span>iniciativas Q1 pendientes de comité</span></div>
+      <div class="cifra ${COLAB().some(p => fichasDe(p) > 8) ? 'a' : ''}"><b>${COLAB().reduce((s, p) => s + fichasDe(p), 0)}/${COLAB().length * 8}</b><span>fichas comprometidas / capacidad</span></div>
     </div>
     <h3>Por persona</h3>
     <table><tr><th>Persona</th><th>Historias</th><th>SP</th><th>Subtareas</th><th>Avance</th><th>Próxima ausencia</th><th>Días libres en el sprint</th></tr>
@@ -330,9 +345,11 @@ function vAlertas() {
     <tr><td>Cobertura</td><td>Ausencia en los próximos 10 días hábiles con historias abiertas sin respaldo</td><td>Líder</td></tr>
     <tr><td>Capacidad</td><td>Dos o más personas fuera el mismo día (próximos 45 días)</td><td>Líder</td></tr>
     <tr><td>Cierre</td><td>Quedan 2 días o menos y hay subtareas abiertas</td><td>Dueña de la historia</td></tr>
+    <tr><td>Fichas</td><td>Alguien supera sus 8 fichas comprometidas (🔴 9-10, ⛔ más de 10). La holgura solo se informa</td><td>Líder</td></tr>
     <tr><td>Datos viejos</td><td>El corte de Jira tiene 2 días hábiles o más</td><td>Todo el equipo</td></tr></table>`;
 }
-function marcarAlerta(id, estado) { if (estado) S.alertas[id] = { estado, fecha: HOY }; else delete S.alertas[id]; guardar(); render(); }
+function marcarAlerta(id, estado) { log(id, 'Alerta', S.alertas[id]?.estado || 'abierta', estado || 'reabierta'); if (estado) S.alertas[id] = { estado, fecha: HOY }; else delete S.alertas[id]; guardar(); render(); }
+function setRespaldo(clave, v) { log(clave, 'Respaldo', S.respaldos[clave], v); S.respaldos[clave] = v; guardar(); render(); }
 
 function vTablero() {
   const cols = [['Por hacer', 'Por hacer'], ['En Progreso', 'En progreso'], ['Terminado', 'Terminado'], ['Desestimado', 'Desestimado']];
@@ -343,8 +360,9 @@ function vTablero() {
     <div class="meta">${esc(nombre(h.persona))} · ${esc(h.epica)} · ${esc(h.ans)}</div>
     <div class="barra" style="margin-top:4px">${barra(h.tareas.filter(t => t.estado === 'Terminado').length / (h.tareas.length || 1), 14)}</div>
     <ul>${h.tareas.map(t => `<li class="${t.estado.split(' ')[0]}">${esc(t.titulo)}</li>`).join('')}</ul>
+    ${h.estado !== 'Desestimado' ? `<div class="fila" style="margin-top:6px"><span class="meta">Fichas 🎟️</span>${[h.persona, S.respaldos[h.clave]].filter(Boolean).map(p => inputFicha(p, h.clave)).join('')}</div>` : ''}
     ${sinResp ? `<div style="margin-top:6px" class="fila"><span class="meta">Respaldo (sale ${corta(pa.fecha)}):</span>
-      <select onchange="S.respaldos['${h.clave}']=this.value;guardar();render()"><option value="">— nadie —</option>${D.personas.filter(p => p !== h.persona).concat([LIDER]).map(p => `<option ${S.respaldos[h.clave] === p ? 'selected' : ''}>${esc(p)}</option>`).join('')}</select></div>` : ''}
+      <select onchange="setRespaldo('${h.clave}',this.value)"><option value="">— nadie —</option>${D.personas.filter(p => p !== h.persona).concat([LIDER]).map(p => `<option ${S.respaldos[h.clave] === p ? 'selected' : ''}>${esc(p)}</option>`).join('')}</select></div>` : ''}
   </div>`; };
   $('#s-tablero').innerHTML = `<h2><span class="num">02</span> Tablero del sprint</h2>
     <div class="kanban">${cols.map(([k, t]) => { const hs = D.historias.filter(h => h.estado === k);
@@ -396,7 +414,7 @@ function vAusencias() {
   const filas = D.personas.map(p => `<tr><td class="p">${esc(p)}</td>${dias.map(f => { const a = ausente(p, f), c = code(a);
     const fer = D.sprint.feriados.includes(f); return `<td class="${fer ? 'fer' : c} ${f === HOY ? 'hoy' : ''}" title="${f}${a ? ' · ' + a.tipo : fer ? ' · feriado' : ''}">${c === 'C' ? (a.dias < 1 ? '½' : 'C') : c}</td>`; }).join('')}</tr>`).join('');
   const todas = D.personas.flatMap(p => agrupar(D.ausencias.filter(a => a.persona === p)).map(b => ({ ...b, persona: p })));
-  $('#s-ausencias').innerHTML = `<h2><span class="num">04</span> Ausencias y capacidad</h2>
+  $('#s-ausencias').innerHTML = `<h2><span class="num">05</span> Ausencias y capacidad</h2>
     <div class="leyenda meta" style="margin-bottom:8px"><span><i style="background:#000"></i>Vacaciones</span><span><i style="background:#c8c8c8"></i>Cupón (½ = medio día)</span><span><i style="outline:2px solid #000;outline-offset:-4px"></i>Descanso médico</span><span><i style="background:repeating-linear-gradient(45deg,#fff,#fff 3px,#bbb 3px,#bbb 4px)"></i>Feriado</span><span><i style="background:#ff3b00"></i>Dos o más fuera</span></div>
     <div class="cal"><table><tr><th class="p"></th>${filaMes}</tr><tr><th class="p">dic 2026 – mar 2027</th>${cab}</tr>${filas}</table></div>
     <h3>Registro completo (jul 2026 – jul 2027)</h3>
@@ -407,7 +425,7 @@ function vAusencias() {
 
 function vMensajes() {
   const ms = S.mensajes.slice().reverse();
-  $('#s-mensajes').innerHTML = `<h2><span class="num">05</span> Mensajes</h2>
+  $('#s-mensajes').innerHTML = `<h2><span class="num">06</span> Mensajes</h2>
     <div class="fila" style="margin-bottom:12px"><button onclick="componerLibre('','Aviso','')">Nuevo mensaje</button>
     <span class="meta">Registro de avisos entre el equipo: de ti a una persona, o de una persona a otra (por ejemplo, un pedido o un bloqueo que te contaron). Se guarda en este navegador; el envío real es por correo, Teams o copiando el texto.</span></div>
     ${ms.length ? ms.map(m => `<div class="msg ${m.atendido ? 'atendido' : ''}">
@@ -422,7 +440,7 @@ const estadoIni = i => (S.iniciativas[i.id] || {}).estado || i.estado;
 const PRIO = { '🔴': 'Prioridad', '🟡': 'Segunda ola', '⚪': 'Habilitador', '🔵': 'Condición previa' };
 function vQ1() {
   const abiertas_ = new Set([...document.querySelectorAll('.ini.abierta')].map(e => e.dataset.id));
-  $('#s-q1').innerHTML = `<h2><span class="num">06</span> Iniciativas Q1 2027</h2>
+  $('#s-q1').innerHTML = `<h2><span class="num">07</span> Iniciativas Q1 2027</h2>
     <div class="banda">Ninguna iniciativa pasó todavía por comité. Todas quedan como «Pendiente de comité» hasta que registres la decisión. Al aprobar una, se habilita su plan de investigación y diseño.</div>
     <div class="cifras" style="margin-bottom:16px">${Object.entries(EST).map(([k, t]) => `<div class="cifra ${k === 'pendiente_comite' ? 'a' : ''}"><b>${D.iniciativas.filter(i => estadoIni(i) === k).length}</b><span>${t}</span></div>`).join('')}</div>
     ${D.iniciativas.map(i => { const st = S.iniciativas[i.id] || {}, e = estadoIni(i);
@@ -455,6 +473,7 @@ function decidir(id) {
 }
 function guardarDecision(id) {
   const st = S.iniciativas[id] || (S.iniciativas[id] = {});
+  log(id, 'Decisión del comité', EST[st.estado || 'pendiente_comite'], EST[$('#d-e').value]);
   st.estado = $('#d-e').value; st.fecha = $('#d-f').value; st.nota = $('#d-n').value.trim();
   if (st.estado === 'aprobada' && !st.plan) { const i = D.iniciativas.find(x => x.id === id);
     st.plan = { pregunta: '', hipotesis: i.captura, kpi: i.kpi, base: '', metodos: [], muestra: '', responsables: [], riesgos: '', mu: '',
@@ -476,9 +495,10 @@ function planHTML(i) {
     <label>Participantes y muestra</label>${inp('muestra', 'Perfiles, cantidad, cómo se reclutan')}
     <label>Responsables</label><div class="fila">${D.personas.concat([LIDER]).map(r => `<label style="text-transform:none;font-weight:400;margin:0"><input type="checkbox" ${p.responsables.includes(r) ? 'checked' : ''} onchange="tog(${k}.responsables,'${r}',this.checked);render()"> ${esc(r)}</label>`).join(' · ')}</div>
     ${ausQ1.length ? `<div class="banda">Ausencias de los responsables en el Q1: ${ausQ1.map(x => `${nombre(x.r)}: ${x.b.map(b => corta(b.desde) + (b.hasta !== b.desde ? '–' + corta(b.hasta) : '')).join(', ')}`).join(' · ')}</div>` : ''}
+    <label>Fichas por responsable 🎟️</label><div class="fila">${p.responsables.length ? p.responsables.map(r => inputFicha(r, i.id)).join('') : '<span class="meta">Marca responsables para asignarles fichas.</span>'}</div>
     <label>Fases</label>
     <table class="fases"><tr><th>Fase</th><th>Desde</th><th>Hasta</th><th>Quién</th><th>Entregable</th></tr>
-    ${p.fases.map((f, n) => `<tr><td><b>${f.fase}</b></td>${['desde', 'hasta'].map(c => `<td><input type="date" value="${f[c]}" onchange="${k}.fases[${n}].${c}=this.value;guardar();render()"></td>`).join('')}
+    ${p.fases.map((f, n) => `<tr><td><b>${f.fase}</b></td>${['desde', 'hasta'].map(c => `<td><input type="date" value="${f[c]}" onchange="log('${i.id}','${f.fase} · ${c}',${k}.fases[${n}].${c},this.value,'fecha');${k}.fases[${n}].${c}=this.value;guardar();render()"></td>`).join('')}
       <td><select onchange="${k}.fases[${n}].quien=this.value;guardar()"><option value="">—</option>${D.personas.concat([LIDER]).map(r => `<option ${f.quien === r ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select></td>
       <td><input type="text" value="${esc(f.entregable)}" oninput="${k}.fases[${n}].entregable=this.value;guardar()"></td></tr>
       ${choque(f) ? `<tr><td colspan="5" style="color:#ff3b00">${choque(f)}</td></tr>` : ''}`).join('')}</table>
@@ -492,6 +512,43 @@ function choque(f) { if (!f.quien || !f.desde || !f.hasta) return '';
 function tog(arr, v, on) { const i = arr.indexOf(v); if (on && i < 0) arr.push(v); if (!on && i >= 0) arr.splice(i, 1); guardar(); }
 function planMD(id) { const i = D.iniciativas.find(x => x.id === id), p = S.iniciativas[id].plan;
   return `# Plan de investigación y diseño · ${i.nombre}\n\n- Decisión del comité: ${EST[estadoIni(i)]} (${S.iniciativas[id].fecha})\n- Pregunta de decisión: ${p.pregunta}\n- Hipótesis de valor: ${p.hipotesis}\n- KPI y meta: ${p.kpi}\n- Línea base: ${p.base}\n- Métodos: ${p.metodos.join(', ')}\n- Muestra: ${p.muestra}\n- Responsables: ${p.responsables.join(', ')}\n\n| Fase | Desde | Hasta | Quién | Entregable |\n|---|---|---|---|---|\n${p.fases.map(f => `| ${f.fase} | ${f.desde} | ${f.hasta} | ${f.quien} | ${f.entregable} |`).join('\n')}\n\n**Riesgos:** ${p.riesgos}\n\n**Contraste con Mu:** ${p.mu}\n`; }
+
+/* ---------- economía de fichas (Beholder) ---------- */
+const COLAB = () => D.personas.concat([LIDER]);
+const fichasDe = p => Object.values(S.fichas[p] || {}).reduce((s, n) => s + (+n || 0), 0);
+const estadoF = n => n > 10 ? { e: '⛔', t: 'Inválido' } : n >= 9 ? { e: '🔴', t: 'Sobreasignado' } : n === 8 ? { e: '🟢', t: 'Óptimo' } : { e: '⚪', t: 'Con holgura' };
+function etiqueta(clave) { const h = D.historias.find(x => x.clave === clave); if (h) return `${clave} ${h.titulo}`;
+  const i = D.iniciativas.find(x => x.id === clave); return i ? `${clave} ${i.nombre}` : clave; }
+function inputFicha(p, clave) { const v = (S.fichas[p] || {})[clave] ?? '';
+  return `<label class="meta" style="display:inline-flex;gap:4px;align-items:center">${esc(nombre(p))}<input type="number" min="0" max="10" value="${v}" style="width:54px" onchange="setFicha('${esc(p)}','${clave}',this.value)"></label>`; }
+function setFicha(p, clave, v) { const m = S.fichas[p] || (S.fichas[p] = {}), antes = m[clave];
+  if (v === '' || +v === 0) delete m[clave]; else m[clave] = Math.max(0, Math.min(10, +v));
+  log(clave, `Fichas · ${p}`, antes ?? 0, m[clave] ?? 0); guardar(); render(); }
+function vFichas() {
+  const vivos = D.historias.filter(h => !['Terminado', 'Desestimado'].includes(h.estado)).map(h => h.clave)
+    .concat(D.iniciativas.filter(i => estadoIni(i) === 'aprobada').map(i => i.id));
+  $('#s-fichas').innerHTML = `<h2><span class="num">04</span> Libro mayor de fichas</h2>
+    <div class="banda gris">Cada persona tiene 10 fichas. 8 van comprometidas en trabajo visible; las 2 restantes son reserva para correos, material, contexto e imprevistos. ⚪ menos de 8: holgura, solo se informa · 🟢 8: óptimo · 🔴 9-10: usa su reserva, es alerta · ⛔ más de 10: imposible, se corrige.</div>
+    <table><tr><th>Colaborador</th><th>Comprometidas (de 8)</th><th>Reserva (de 2)</th><th>Estado</th><th>Desglose</th></tr>
+    ${COLAB().map(p => { const n = fichasDe(p), e = estadoF(n), d = Object.entries(S.fichas[p] || {});
+      return `<tr><td><b>${esc(p)}</b></td><td class="barra">${'■'.repeat(Math.min(n, 10))}${'□'.repeat(Math.max(0, 8 - n))} ${n}</td><td>${Math.max(0, 2 - Math.max(0, n - 8))}</td><td>${e.e} ${e.t}</td><td>${d.length ? d.map(([c, k]) => `${esc(c)}: ${k}`).join(', ') : '—'}</td></tr>`; }).join('')}</table>
+    <h3>Asignar fichas</h3>
+    <p class="meta">Historias abiertas del sprint e iniciativas Q1 aprobadas por comité. Cada cambio queda en el Historial.</p>
+    <table><tr><th>Trabajo</th>${COLAB().map(p => `<th>${esc(nombre(p))}</th>`).join('')}</tr>
+    ${vivos.map(c => `<tr><td>${esc(etiqueta(c))}</td>${COLAB().map(p => `<td>${inputFicha(p, c).replace(/>[^<]*<input/, '><input')}</td>`).join('')}</tr>`).join('') || '<tr><td colspan="9">Nada abierto.</td></tr>'}</table>`;
+}
+function vHistorial() {
+  const hs = S.historial.slice().reverse();
+  $('#s-historial').innerHTML = `<h2><span class="num">08</span> Historial · últimos 15 días</h2>
+    <p class="meta">Cada cambio que haces en el panel queda aquí: fichas, respaldos, alertas, decisiones del comité y fechas de los planes. Lo que tiene más de 15 días se purga; para guardarlo, exporta tus anotaciones. Las fechas proyectadas son campos controlados: como owner, tu cambio queda aprobado.</p>
+    ${hs.length ? `<table><tr><th>Fecha/hora</th><th>Autor</th><th>Clave</th><th>Campo</th><th>Antes</th><th>Después</th><th>Tipo</th><th>Estado</th></tr>
+    ${hs.map(h => `<tr><td>${h.at.slice(0, 16).replace('T', ' ')}</td><td>${esc(h.autor)}</td><td>${esc(h.clave)}</td><td>${esc(h.campo)}</td><td>${esc(h.antes)}</td><td>${esc(h.despues)}</td><td>${esc(h.tipo)}</td><td>${esc(h.estado)}</td></tr>`).join('')}</table>` : '<div class="vacio">Sin cambios en los últimos 15 días.</div>'}`;
+}
+function vArchivo() {
+  $('#s-archivo').innerHTML = `<h2><span class="num">09</span> Archivo</h2>
+    <p class="meta">Registros guardados tal cual: el tablero del Beholder v1 (Roadmap Q3-2026), su historial y configuración, y las bitácoras que se sumen.</p>
+    ${D.archivo.length ? D.archivo.map(a => `<details class="caja"><summary><b>${esc(a.id)} · ${esc(a.titulo)}</b> <span class="meta">${esc(a.fecha)} · ${esc(a.tema)}</span></summary><div style="white-space:pre-wrap;margin-top:8px;overflow-x:auto">${esc(a.contenido)}</div></details>`).join('') : '<div class="vacio">Sin archivo.</div>'}`;
+}
 
 /* ---------- mensajes, check-ins ---------- */
 function abrirDlg(t, html) { $('#dlg-t').textContent = t; $('#dlg-c').innerHTML = html; dlg.showModal(); }
@@ -537,11 +594,11 @@ function exportar() { const a = document.createElement('a'); a.href = URL.create
 function importar(inp) { const f = inp.files[0]; if (!f) return; f.text().then(t => { S = JSON.parse(t); guardar(); cargarEstado(); render(); }); }
 
 /* ---------- arranque ---------- */
-function render() { vPulso(); vAlertas(); vTablero(); vPersonas(); vAusencias(); vMensajes(); vQ1(); nav(); }
+function render() { vPulso(); vAlertas(); vTablero(); vPersonas(); vFichas(); vAusencias(); vMensajes(); vQ1(); vHistorial(); vArchivo(); nav(); }
 function iniciar() {
   HOY = iso(new Date());
   cargarEstado();
-  $('#h-titulo').textContent = 'Equipo / ' + D.sprint.id.split('-').slice(0, 2).join('-');
+  $('#h-titulo').textContent = 'Beholder / ' + D.sprint.id.split('-').slice(0, 2).join('-');
   $('#h-sub').textContent = `${D.sprint.id} · ${D.sprint.rango} · ${D.personas.length} personas`;
   $('#h-hoy').textContent = 'hoy ' + corta(HOY);
   $('#p-corte').textContent = corta(D.sprint.corte);

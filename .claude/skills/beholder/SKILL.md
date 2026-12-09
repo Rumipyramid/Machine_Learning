@@ -12,7 +12,8 @@ description: >-
   describe en qué anda un proyecto y quiere estructurarlo, este skill aplica.
   También conduce actualizaciones conversacionales de los pendientes del equipo, con
   control de cambios de fecha (requieren aprobación del owner) y registro de los
-  cambios de los últimos 15 días.
+  cambios de los últimos 15 días. v2: donde exista `equipo/` (repo Machine_Learning), el
+  tablero es el panel HTML cifrado `equipo/panel.html` y los datos viven en `equipo/`.
 ---
 
 # 🐉 Beholder — Tablero de proyecto estilo Jira con economía de fichas
@@ -31,7 +32,56 @@ No improvises el formato de salida: la sección *Plantilla de salida* es el cont
 
 ---
 
+## 🐉 Beholder v2 — el panel del equipo (modo por defecto en este repo)
+
+Desde el 2026-12-09 (decisión del usuario), **el tablero del Beholder es el panel `equipo/panel.html`**, no un
+Markdown. Usa este modo siempre que el directorio de trabajo tenga `equipo/equipo.py`. El modo Markdown de más abajo
+queda como **modo portátil**, para repos que no tienen `equipo/`.
+
+**Por qué cambió:** la gestión del equipo (sprints, tareas, fichas, ausencias, prioridades) es información interna de
+RIMAC y el repo es público. En v2 vive **cifrada** en `equipo/equipo.boveda.json` (entradas `E-n`), **fuera de Mu**, y
+el panel solo se abre con la contraseña. Nada de gestión del equipo se escribe en texto plano en el repo, en nodos, en
+el ledger ni en el corpus de Mu.
+
+**Contraseña:** va solo en `EQUIPO_CLAVE` al correr los comandos. Si la sesión no la tiene, pídesela al usuario. Nunca
+la escribas en el repo, un commit ni la memoria.
+
+### Qué muestra el panel (el «tablero» v2)
+Pulso del sprint · Alertas (con aviso redactado a cada persona) · Tablero por estado (historias de Jira) · Personas
+(check-ins 1:1, contacto) · **Fichas** (libro mayor con la regla 8/2 y sus estados ⚪🟢🔴⛔) · Ausencias · Mensajes ·
+Iniciativas Q1 (pendientes de comité; al aprobarse, plan de investigación y diseño) · **Historial** de 15 días ·
+Archivo (el tablero v1, su historial y las bitácoras).
+
+### Flujo v2
+1. **Apertura:** la misma línea obligatoria de siempre (ver *Inicio de sesión*), con el panel adjunto en vez del link
+   al `.md`: regenera el panel y envíalo como archivo.
+2. **Entradas de datos → entradas cifradas** (`python equipo/equipo.py …`):
+   - Excel de Jira del sprint → reemplaza la entrada del sprint (`reemplazar E-1 --archivo …`, copia literal de las
+     hojas). Sprint nuevo → entrada nueva y ajusta `build_panel.py` si cambia el id.
+   - Vacaciones y ausencias → reemplaza la entrada de ausencias (E-2), tal cual, con los tipos como vienen.
+   - Prioridades, comité y captura de valor → E-3 a E-5 o entradas nuevas con el mismo tema.
+   - **Fichas acordadas en conversación** → una entrada con tema `Fichas` y contenido JSON
+     `{"Persona": {"CDDE-n o I-n": fichas}}`; el panel la toma como punto de partida. Valida la regla 8/2 igual que en
+     el modo portátil antes de guardarla.
+   - **Bitácora de la conversación** (qué avanzó, bloqueos, riesgos, cambios de fecha y su aprobación) → entrada con
+     tema `Bitácora Beholder`; aparece en Archivo.
+3. **Regenera** con `EQUIPO_CLAVE=<contraseña> python equipo/build_panel.py`, corre `python equipo/equipo.py check`,
+   commitea `equipo/` (solo texto cifrado) y **envía `equipo/panel.html` como archivo** al usuario. Un link al blob de
+   GitHub no sirve: el HTML no se renderiza ahí.
+4. **Gobernanza:** igual que en v1. Los cambios de fecha proyectada necesitan aprobación del owner (el líder, ver la
+   configuración archivada en E-7); se anotan en la bitácora con su estado. En el panel, lo que cambia el líder queda
+   aprobado y se registra en su Historial de 15 días. Lo que el líder anota en el panel vive en su navegador: si te
+   pasa el JSON exportado, puedes leerlo para actualizar las entradas.
+5. **Contrastar con Mu** está permitido cuando el usuario lo pida (`/pregunta`, `/razonar-mu`, `/trinidad`,
+   `/criterio`): lee `equipo/` en la sesión y crúzalo con el cerebro, sin copiar datos del equipo a Mu.
+
+Los datos del Beholder v1 (`TABLERO_BEHOLDER.md`, `reportes/`) se archivaron cifrados en E-6 y E-7.
+
+---
+
 ## Inicio de sesión (apertura obligatoria)
+
+> En v2, el «link al tablero» es el panel adjunto (`equipo/panel.html`). El resto de esta sección aplica igual.
 
 Cada vez que se invoque el Beholder, tu **primer mensaje** debe **empezar** con esta línea exacta
 (sin saludos ni preámbulos antes) e **incluir ahí mismo el link al tablero**:
@@ -219,7 +269,7 @@ del equipo; el historial completo siempre queda en el git log.
 
 ---
 
-## Plantilla de salida
+## Plantilla de salida (modo portátil, sin `equipo/`)
 
 Usa exactamente esta estructura. Rellena todo; si un dato no existe, escribe `—`
 (nunca dejes un campo obligatorio en blanco sin marcarlo).
