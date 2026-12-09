@@ -1,5 +1,8 @@
 # 🕊️ Glosario de seguro de vida en lenguaje claro — FAQ de cliente (investigación /trinidad)
 
+> **🔒 Privacidad RIMAC · riesgo medio.** Las secciones que tocan información interna de RIMAC solo se ven en Pregúntale a Mu con el código del ojo. Motivo: Glosario público, con secciones que describen cómo se insertó en el manual interno del asesor. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
 > Investigación de 360° (`/trinidad`, 2026-07-24) para completar la sección "Preguntas
 > frecuentes de producto" del Playbook del Asesor (proyecto Back to Basics — ver
 > Conexiones) con un glosario de FAQ de seguros de vida en lenguaje sencillo, dirigido al

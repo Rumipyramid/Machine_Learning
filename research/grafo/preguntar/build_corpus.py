@@ -8,7 +8,9 @@ del Mago (mago.py) más las Tesis vigentes y la Intuición acumulada de El Lobo 
 
 Uso: python3 research/grafo/preguntar/build_corpus.py
 """
+import base64
 import datetime as dt
+import os
 import json
 import re
 import subprocess
@@ -22,6 +24,7 @@ RUBRICA = ROOT / "research" / "grafo" / "chacal_rubrica.json"
 LOBO = ROOT / "research" / "lobo" / "opinion_experto.md"
 sys.path.insert(0, str(ROOT / "research" / "grafo"))
 import mago  # noqa: E402  (misma carpeta que chacal.py y mu.py)
+import privacidad  # noqa: E402  (documentos con riesgo de privacidad de RIMAC)
 
 # Mismo criterio que research/grafo/chacal.py: estos estados de resolución NO cuentan como resueltos
 ABIERTAS = {"en_disputa", "sin_verificar", "mecanismo_en_disputa"}
@@ -326,10 +329,71 @@ def estado():
     return {"lineas": lines}
 
 
+def separar_restringido(data):
+    """Saca del corpus público lo que toca información interna de RIMAC (research/fuentes/privacidad.json).
+
+    Lo separado viaja cifrado (AES-GCM, clave por PBKDF2-SHA256) solo si la variable de entorno MU_CODIGO_OJO trae el
+    código del ojo; sin ella se descarta y el corpus sale sin ese conocimiento. El código nunca se escribe en el repo.
+    """
+    pat, completos = privacidad.patron(), privacidad.nodos_completos()
+
+    def toca(x):
+        s = json.dumps(x, ensure_ascii=False)
+        return bool(pat.search(s)) or any(n in s for n in completos)
+
+    priv = {"tesis_nodos": {}, "listas": {}, "fuentes": [], "parches": {}}
+    for k in list(data["tesis_nodos"]):
+        if k in completos or toca(data["tesis_nodos"][k]):
+            priv["tesis_nodos"][k] = data["tesis_nodos"].pop(k)
+    rutas = [("nodes",), ("tensiones",), ("hipotesis",), ("reglas",), ("relaciones",), ("mago", "entidades"),
+             ("mago", "cadenas"), ("mago", "tensiones"), ("mago", "puentes"), ("mago", "intuiciones"),
+             ("mago", "tesis_lobo")]
+    for r in rutas:
+        cont = data if len(r) == 1 else data[r[0]]
+        lista = cont.get(r[-1]) or []
+        fuera = [x for x in lista if (x.get("node") in completos if isinstance(x, dict) and x.get("node") else False)
+                 or toca(x)]
+        if fuera:
+            cont[r[-1]] = [x for x in lista if x not in fuera]
+            priv["listas"][".".join(r)] = fuera
+    publicas = []
+    for f in data["fuentes"]:
+        if toca(f"{f.get('titulo', '')} {f.get('resumen', '')} {f.get('autor', '')}"):
+            priv["fuentes"].append(f)
+            continue
+        parche = {}
+        for campo in ("uso", "rigor"):
+            if toca(f.get(campo) or ""):
+                parche[campo] = f[campo]
+                f[campo] = ""
+        if any(n in completos for n in f.get("nodos", [])):
+            parche["nodos"] = f["nodos"]
+            f["nodos"] = [n for n in f["nodos"] if n not in completos]
+        if parche:
+            priv["parches"][f["id"]] = parche
+        publicas.append(f)
+    data["fuentes"] = publicas
+    n = len(priv["tesis_nodos"]) + sum(map(len, priv["listas"].values())) + len(priv["fuentes"]) + len(priv["parches"])
+    codigo = os.environ.get("MU_CODIGO_OJO", "")
+    if not codigo:
+        print(f"privacidad: {n} piezas restringidas fuera del corpus (sin MU_CODIGO_OJO no viajan)")
+        return None
+    from cryptography.hazmat.primitives import hashes
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    sal, iv, it = os.urandom(16), os.urandom(12), 250000
+    clave = PBKDF2HMAC(algorithm=hashes.SHA256(), length=32, salt=sal, iterations=it).derive(codigo.encode())
+    ct = AESGCM(clave).encrypt(iv, json.dumps(priv, ensure_ascii=False).encode(), None)
+    b = lambda x: base64.b64encode(x).decode()
+    print(f"privacidad: {n} piezas restringidas cifradas para el ojo")
+    return {"v": 1, "kdf": "PBKDF2-SHA256", "iter": it, "sal": b(sal), "iv": b(iv), "ct": b(ct)}
+
+
 def main():
     chunks, tesis = [], {}
     for p in sorted(NODES.glob("*.md")):
         raw = p.read_text(encoding="utf-8")
+        raw = re.sub(r"^> \*\*🔒 Privacidad RIMAC.*\n(?:>.*\n)*\n?", "", raw, flags=re.M)  # etiqueta, no conocimiento
         tesis[p.stem] = tesis_nodo(p.stem, raw)
         chunks += split_node(p.stem, raw)
     fuentes = ledger_rows()
@@ -349,10 +413,11 @@ def main():
         "relaciones": relaciones(),
         "rubrica": {k: {"def": v["def"], "verde": v["verde"], "amarillo": v["amarillo"]} for k, v in rub.items()},
     }
+    data["restringido"] = separar_restringido(data)
     OUT.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     cand = sum(len(v) for k, v in data["mago"].items() if k not in ("intuiciones", "tesis_lobo"))
     print(
-        f"ok: {len(chunks)} fragmentos de {len(tesis)} nodes (con tesis), {len(fuentes)} fuentes, "
+        f"ok: {len(data['nodes'])} fragmentos de {len(data['tesis_nodos'])} nodes (con tesis), {len(data['fuentes'])} fuentes, "
         f"{len(tens)} contradicciones ({sum(t['abierta'] for t in tens)} abiertas), "
         f"{len(data['hipotesis'])} hipótesis, {len(data['reglas'])} reglas operativas, "
         f"mesa del Mago {cand} candidatos + {len(data['mago']['tesis_lobo'])} tesis del Lobo + "

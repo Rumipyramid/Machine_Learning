@@ -1,5 +1,8 @@
 # 🐉 Tablero Beholder — Behavioral Design (RIMAC)
 
+> **🔒 Privacidad RIMAC · riesgo alto.** Información interna de RIMAC. En Pregúntale a Mu solo se ve con el código del ojo. Motivo: Tablero interno del equipo de Behavioral Design: proyectos, fechas y carga de trabajo de personas con nombre. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
 **Estado del proyecto:** WIP  ·  **Ciclo/Sprint:** Roadmap Q3-2026 (Chapter SD1, 22/06–11/09)  ·  **Fecha:** 2026-06-23
 
 > Sincronizado con la matriz Excel (`reportes/Status_Proyectos_Behavioral_Design.xlsx`) y el

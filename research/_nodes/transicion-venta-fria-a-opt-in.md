@@ -1,5 +1,8 @@
 # Transición de venta fría a venta opt-in: cómo lo hacen las organizaciones
 
+> **🔒 Privacidad RIMAC · riesgo medio.** Las secciones que tocan información interna de RIMAC solo se ven en Pregúntale a Mu con el código del ojo. Motivo: Investigación externa, pero varias secciones describen estrategias internas de contacto de RIMAC y su documento maestro. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
 > Fecha de elaboración: 2026-07-14 · Última actualización: 2026-10-25 · Versión: v1.0
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio)

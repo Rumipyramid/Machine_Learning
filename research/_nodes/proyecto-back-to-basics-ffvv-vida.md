@@ -1,5 +1,8 @@
 # Proyecto Back to Basics — FFVV Vida Individual (RIMAC): conocimiento construido
 
+> **🔒 Privacidad RIMAC · riesgo alto.** Información interna de RIMAC. En Pregúntale a Mu solo se ve con el código del ojo. Motivo: Estado y decisiones internas de un proyecto de RIMAC: presentación al VP, diagnóstico, plan piloto, estrategias de contacto y nombres de personas. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
 > Node. Fuente de verdad de este tema: consolida el conocimiento interno del proyecto (modelo de
 > experiencia de venta, mapa sistémico, estrategias de contacto, playbook del asesor, y su cruce
 > contra la evidencia ya vetada del proyecto). Complementa, no reemplaza, a los nodes de

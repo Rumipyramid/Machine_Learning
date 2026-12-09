@@ -1,5 +1,8 @@
 # Matriz de productos Vida RIMAC — catálogo y coberturas
 
+> **🔒 Privacidad RIMAC · riesgo alto.** Información interna de RIMAC. En Pregúntale a Mu solo se ve con el código del ojo. Motivo: Catálogo de productos de vida construido con decks internos de RIMAC, con decisiones del equipo sobre nombres comerciales. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
 > Node. Fuente de verdad de este tema: catálogo de productos de Seguro de Vida Individual de
 > RIMAC (qué existe, qué coberturas trae cada uno, con qué nivel de confianza y de qué fuente),
 > más el trabajo de reconciliación de nombres comerciales duplicados. Complementa al node del

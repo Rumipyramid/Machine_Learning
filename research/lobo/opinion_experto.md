@@ -1,5 +1,8 @@
 # 🐺 El Lobo — Opinión de negocio acumulada
 
+> **🔒 Privacidad RIMAC · riesgo medio.** Las secciones que tocan información interna de RIMAC solo se ven en Pregúntale a Mu con el código del ojo. Motivo: Algunas tesis y lecciones de El Lobo hablan del deck al VP y del manual interno. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
 > No vengo a resumir papers. Vengo a decir dónde hay plata, dónde se quema plata,
 > y qué jugada haría yo con lo que el `cronista` ya verificó. Cada tesis carga su
 > evidencia (F-n del ledger `research/fuentes/codice.md`) y un nivel de confianza

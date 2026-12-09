@@ -23,6 +23,21 @@ h1{font:900 clamp(72px,18vw,150px)/.82 var(--display);letter-spacing:-.04em;marg
 #puerta:hover .hoja,#puerta:focus-visible .hoja{transform:scaleX(.45)}
 #puerta:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){#puerta .hoja{transition:none}}
+#ojo{display:block;width:30px;height:22px;padding:0;margin:0;border:0;background:none;color:var(--fg);line-height:0;cursor:pointer}
+#ojo svg{width:100%;height:100%;overflow:visible}
+#ojo .iris{fill:var(--fg);opacity:.25;transition:opacity .3s,fill .3s}
+#ojo .parpado{fill:currentColor;transform-box:fill-box;transform-origin:center top;transition:transform .3s}
+#ojo:hover .parpado,#ojo:focus-visible .parpado{transform:scaleY(.35)}
+#ojo:hover .iris,#ojo:focus-visible .iris{fill:var(--acc);opacity:1}
+#ojo.abierto .parpado{transform:scaleY(0)}
+#ojo.abierto .iris{fill:var(--acc);opacity:1}
+#ojo:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){#ojo .parpado,#ojo .iris{transition:none}}
+.ojo-form{border:3px solid var(--fg);border-left:8px solid var(--acc);padding:12px 14px;margin:0 0 16px}
+.ojo-fila{display:flex;gap:8px}
+.ojo-fila[hidden]{display:none}
+.ojo-fila input{flex:1;min-width:0;font:inherit;font-family:var(--mono,monospace);padding:8px;border:3px solid var(--fg);background:var(--bg);color:var(--fg);border-radius:0}
+.ojo-msg{margin:8px 0 0;font-size:13px}
 header p{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;max-width:34ch}
 .st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:2px solid var(--fg)}
 .st div{border-right:2px solid var(--fg);padding:8px 10px;min-width:0}
@@ -182,10 +197,16 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
     <h1>MU</h1>
     <p>Pregúntale al segundo cerebro. Responde solo con lo que tiene guardado y cita cada fuente.</p>
     <div class="hd-acc">
+      <button type="button" id="ojo" aria-label="Abrir el conocimiento interno de RIMAC con un código" aria-controls="ojo-form" title="Conocimiento restringido"><svg viewBox="0 0 30 22" aria-hidden="true"><path class="ceja" d="M1 11C6 3 24 3 29 11C24 19 6 19 1 11Z" fill="none" stroke="currentColor" stroke-width="2"/><circle class="iris" cx="15" cy="11" r="5"/><circle class="pupila" cx="15" cy="11" r="2" fill="#000"/><path class="parpado" d="M1 11C6 3 24 3 29 11C24 6 6 6 1 11Z"/></svg></button>
       <a id="puerta" href="https://rumipyramid.github.io/Machine_Learning/lapuerta/index.html" target="_blank" rel="noopener" aria-label="Abrir La Puerta, el simulador de personas sintéticas" title="La Puerta"><svg viewBox="0 0 22 30" aria-hidden="true"><rect x="1" y="1" width="20" height="28" fill="none" stroke="currentColor" stroke-width="2"/><rect x="3" y="3" width="16" height="26" fill="currentColor"/><g class="hoja"><rect x="3" y="3" width="16" height="26"/><rect x="14" y="15" width="2.5" height="2.5" fill="#000"/></g></svg></a>
       <button type="button" id="tema" class="ghost" aria-label="Cambiar a modo oscuro">MODO OSCURO</button>
     </div>
   </header>
+  <form id="ojo-form" class="ojo-form" hidden autocomplete="off">
+    <label class="lab" for="ojo-codigo">CÓDIGO DEL OJO</label>
+    <div class="ojo-fila"><input id="ojo-codigo" type="password" autocomplete="off" spellcheck="false" maxlength="80"><button type="submit">ABRIR</button></div>
+    <p id="ojo-msg" class="ojo-msg" role="status" aria-live="polite"></p>
+  </form>
 
   <div class="st" id="st" aria-label="Estado de Mu">
     <div class="lv"><b id="st-n">N6/7</b><span>nivel</span></div>
@@ -1452,8 +1473,9 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
 
   // ---------- carga ----------
   go.disabled = true; hint.textContent = "Cargando el índice del cerebro…";
-  fetch("mu-corpus.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+  function indexar(d) {
     CORPUS = d;
+    FUENTES = new Map();
     for (const f of d.fuentes) FUENTES.set(f.id, f);
     TENS = d.tensiones || [];
     POR_ENTIDAD = new Map();
@@ -1482,6 +1504,49 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     IDX.intu = buildIndex(M.intuiciones || [], i => `${i.titulo} ${i.titulo} ${i.texto}`);
     IDX.casos = buildIndex((M.intuiciones || []).flatMap(i => (i.casos || []).map(c => ({ ...c, m: i.n }))), c => c.t);
     IDX.tesisLobo = buildIndex(M.tesis_lobo || [], tl => `${tl.titulo} ${tl.titulo} ${tl.texto}`);
+  }
+
+  // ---------- ojo: conocimiento con riesgo de privacidad de RIMAC, cifrado en el corpus ----------
+  const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+  async function abrirOjo(codigo) {
+    const R = CORPUS && CORPUS.restringido;
+    if (!R) throw new Error("vacio");
+    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(codigo), "PBKDF2", false, ["deriveKey"]);
+    const clave = await crypto.subtle.deriveKey({ name: "PBKDF2", hash: "SHA-256", salt: b64(R.sal), iterations: R.iter }, base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+    const plano = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(R.iv) }, clave, b64(R.ct));
+    const P = JSON.parse(new TextDecoder().decode(plano)), d = CORPUS;
+    Object.assign(d.tesis_nodos, P.tesis_nodos || {});
+    for (const [ruta, items] of Object.entries(P.listas || {})) {
+      const partes = ruta.split("."), cont = partes.length > 1 ? (d[partes[0]] = d[partes[0]] || {}) : d, k = partes[partes.length - 1];
+      cont[k] = (cont[k] || []).concat(items);
+    }
+    for (const f of d.fuentes) if (P.parches && P.parches[f.id]) Object.assign(f, P.parches[f.id]);
+    d.fuentes = d.fuentes.concat(P.fuentes || []);
+    d.restringido = null;
+    indexar(d);
+  }
+  const ojo = $("#ojo"), ojoForm = $("#ojo-form"), ojoFila = $("#ojo-form .ojo-fila"), ojoIn = $("#ojo-codigo"), ojoMsg = $("#ojo-msg");
+  ojo.addEventListener("click", () => {
+    if (ojo.classList.contains("abierto")) { ojoMsg.textContent = "El conocimiento interno de RIMAC ya está abierto en esta visita."; ojoForm.hidden = false; ojoFila.hidden = true; return; }
+    ojoForm.hidden = !ojoForm.hidden; ojoMsg.textContent = "";
+    if (!ojoForm.hidden) ojoIn.focus();
+  });
+  ojoForm.addEventListener("submit", async e => {
+    e.preventDefault();
+    const c = ojoIn.value; ojoIn.value = "";
+    if (!c) return;
+    if (!CORPUS) { ojoMsg.textContent = "Espera a que cargue el cerebro."; return; }
+    if (!CORPUS.restringido) { ojoMsg.textContent = "Este Mu no trae conocimiento restringido."; return; }
+    ojoMsg.textContent = "Abriendo…";
+    try {
+      await abrirOjo(c);
+      ojo.classList.add("abierto"); ojo.setAttribute("aria-label", "Conocimiento interno de RIMAC abierto");
+      ojoFila.hidden = true; ojoMsg.textContent = "Listo: Mu ahora también responde con el conocimiento interno de RIMAC (solo en esta visita).";
+    } catch (err) { ojoMsg.textContent = err.message === "vacio" ? "Este Mu no trae conocimiento restringido." : "Código incorrecto."; }
+  });
+
+  fetch("mu-corpus.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+    indexar(d);
     $("#gen").textContent = d.generado;
     const L = (d.estado.lineas || []).join(" ");
     const m1 = L.match(/N(\d)\/7/); if (m1) $("#st-n").textContent = `N${m1[1]}/7`;

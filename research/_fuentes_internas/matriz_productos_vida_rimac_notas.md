@@ -1,5 +1,8 @@
 # Matriz de productos Vida RIMAC — Notas y catálogo de coberturas
 
+> **🔒 Privacidad RIMAC · riesgo alto.** Información interna de RIMAC. En Pregúntale a Mu solo se ve con el código del ojo. Motivo: Notas armadas con decks internos de capacitación y de repricing de productos de vida de RIMAC. Registro: `research/fuentes/privacidad_rimac.md`.
+
+
 Documentación complementaria a `matriz_productos_vida_rimac.csv`. Última actualización: a partir de 6 documentos fuente (3 decks internos + 3 fichas comerciales vigentes).
 
 ## 1. Alcance y estado
