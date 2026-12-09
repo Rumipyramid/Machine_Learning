@@ -1,6 +1,6 @@
 # 🕸️ Grafo del segundo cerebro — ESTADO
 
-*Generado: 2026-12-08 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
+*Generado: 2026-12-09 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
 
 > **Transparencia:** cada cifra de este reporte sale de contar archivos del repo. Lo que no se puede medir está listado en §7. Un número alto aquí significa *más material y mejor enlazado*, **no** que el conocimiento sea *verdadero* ni que haya tenido impacto fuera del repo.
 
@@ -8,13 +8,13 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 31 | 9,997 líneas |
+| Nodes (`_nodes/`) | 31 | 10,006 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1193 | 🟢A 391 · 🔵B 208 · 🟡C 267 · 🟠D 262 · 🔴E 50 · otras/sin clasificar 15 |
+| Fuentes en el ledger | 1200 | 🟢A 396 · 🔵B 208 · 🟡C 269 · 🟠D 262 · 🔴E 50 · otras/sin clasificar 15 |
 | Aristas wikilink (node→node) | 238 | recíprocas: 238 de 238 (100%) |
-| Fuentes citadas por ≥1 node | 1151 de 1193 | 96% del ledger; **42 viven solo en el ledger** |
+| Fuentes citadas por ≥1 node | 1158 de 1200 | 96% del ledger; **42 viven solo en el ledger** |
 | Fuentes citadas por ≥2 nodes (transversales) | 228 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1193 fuentes (93%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1200 fuentes (93%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -23,8 +23,8 @@
 |---|---|---|
 | Iteraciones de bitácora | 9 (2026-07-26, 2026-07-29, 2026-08-02, 2026-10-02, 2026-10-12) | cuántas veces se confrontó el node |
 | Tamaño | 1,125 líneas | crecimiento ≠ calidad; ver trazabilidad |
-| Fuentes citadas explícitamente | 478 | F-n individuales dentro del node |
-| …de rigor A/B | 236 (49%) | solidez de la base |
+| Fuentes citadas explícitamente | 485 | F-n individuales dentro del node |
+| …de rigor A/B | 241 (50%) | solidez de la base |
 | Hipótesis vivas | 36: abierta 16 · parcial 14 · respaldada 2 · refutada 4 | tablero §6 |
 | **Falsabilidad ejercida** | 56% (20/36) | hipótesis que ya se movieron de `abierta` |
 | **Tasa de autocorrección** | 20% (4/20) | de las resueltas, cuántas se refutaron: 0% sostenido sería señal de confirmación sesgada |
@@ -38,11 +38,11 @@
 
 | Node | F-n compartidas | Jaccard | Enlazado |
 |---|---|---|---|
-| `conducta-humano-ia` | 27 | 0.05 | ✅ |
-| `proyecto-back-to-basics-ffvv-vida` | 19 | 0.039 | ✅ |
-| `convergencia-psicologia-economia-ia` | 11 | 0.019 | ✅ |
+| `conducta-humano-ia` | 27 | 0.049 | ✅ |
+| `proyecto-back-to-basics-ffvv-vida` | 19 | 0.038 | ✅ |
+| `convergencia-psicologia-economia-ia` | 11 | 0.018 | ✅ |
 | `fenomenos-psicologicos` | 10 | 0.017 | ✅ |
-| `behavioral-design-estado-disciplina` | 9 | 0.019 | ✅ |
+| `behavioral-design-estado-disciplina` | 9 | 0.018 | ✅ |
 | `evaluacion-calidad-agentes-conversacionales-ia` | 8 | 0.016 | ✅ |
 | `material-visual-venta-consultiva` | 8 | 0.016 | ✅ |
 | `mecanismos-seguros-salud` | 7 | 0.013 | ✅ |
@@ -100,6 +100,7 @@
 | 2026-12-06 | 2 | 1119 | 2 | █ |
 | 2026-12-07 | 4 | 1123 | 4 | █ |
 | 2026-12-08 | 70 | 1193 | 29 | ██████████████████ |
+| 2026-12-09 | 7 | 1200 | 5 | ██ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -158,7 +159,7 @@
 | 2026-12-05 | `16f064d` | 1117 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-06 | `7cfee77` | 1119 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-07 | `5bd2912` | 1123 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
-| 2026-12-08 | `34f8d9a` | 1193 | 31 | 5 | 238 | 1151 | 1125 | 16 | 20 | 22 |
+| 2026-12-08 | `556164a` | 1193 | 31 | 5 | 238 | 1151 | 1125 | 16 | 20 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -205,13 +206,13 @@
 | `seguros-comportamiento-mundo-peru` | 359 | 35 | 18 | 20/20 | 2026-12-08 | 2026-12-08 v1.1 |
 | `proyecto-back-to-basics-ffvv-vida` | 984 | 34 | 30 | 15/15 | 2026-11-30 | 2026-11-30 v1.4 |
 | `transicion-venta-fria-a-opt-in` | 415 | 31 | 12 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
+| `diseno-sostenibilidad-circularidad` | 67 | 23 | 13 | 4/4 | 2026-10-25 | 2026-12-09 v1.0 |
 | `futuro-asesores-seguros-venta-digital` | 392 | 23 | 2 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |
 | `rentabilidad-modelos-seguros` | 86 | 19 | 4 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |
 | `evaluacion-calidad-agentes-conversacionales-ia` | 256 | 17 | 11 | 4/4 | 2026-10-04 | 2026-10-04 v1.0 |
 | `material-visual-venta-consultiva` | 379 | 17 | 12 | 10/10 | 2026-10-12 | 2026-10-12 v1.1 |
 | `diseno-espacios-ciudad` | 87 | 15 | 10 | 4/4 | 2026-10-25 | 2026-10-25 v1.0 |
 | `diseno-producto-fisico-industrial` | 52 | 15 | 10 | 4/4 | 2026-10-25 | 2026-10-25 v1.0 |
-| `diseno-sostenibilidad-circularidad` | 58 | 15 | 7 | 4/4 | 2026-10-25 | 2026-10-25 v1.0 |
 | `diseno-social-participativo` | 59 | 14 | 9 | 3/3 | 2026-10-25 | 2026-10-25 v1.0 |
 | `behavioral-design-estado-disciplina` | 328 | 13 | 12 | 14/14 | 2026-11-30 | 2026-11-30 v1.1 |
 | `recomendaciones-acciones-2026` | 72 | 11 | 2 | 3/3 | 2026-11-30 | 2026-11-30 v1.0 |

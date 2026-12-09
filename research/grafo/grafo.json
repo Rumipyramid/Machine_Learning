@@ -73,8 +73,8 @@
   {
    "id": "diseno-sostenibilidad-circularidad",
    "type": "node",
-   "lines": 58,
-   "cites": 15,
+   "lines": 67,
+   "cites": 23,
    "design": false
   },
   {
@@ -10983,6 +10983,69 @@
    "autor": "Estado de California (SB 243), vía TechCrunch y firmas jurídicas",
    "anio": "2025",
    "huerfana": false
+  },
+  {
+   "id": "F-1195",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Domestic uptake of green energy promoted by opt-out tariffs (Nature Climate Change 5, 868-871)",
+   "autor": "Ebeling, F. y Lotz, S.",
+   "anio": "2015",
+   "huerfana": false
+  },
+  {
+   "id": "F-1196",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Large and persistent effects of green energy defaults in the household and business sectors (Nature Human Behaviour 5, 576-585)",
+   "autor": "Liebe, U., Gewinner, J. y Diekmann, A.",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1197",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Meta-analysis of randomised controlled trials testing behavioural interventions to promote household action on climate change (Nature Commun",
+   "autor": "Nisa, C. F., Bélanger, J. J., Schumpe, B. M. y Faller, D. G.",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1198",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Impact of Environmental Sustainability Labels on Willingness-to-Pay for Foods: A Systematic Review and Meta-Analysis of Discrete Choice ",
+   "autor": "Bastounis, A., Buckell, J., Hartmann-Boyce, J., Cook, B., King, S., Potter, C., Bianchi, F., Rayner, M. y Jebb, S. A.",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1199",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Effects of Environmental Sustainability Labels on Selection, Purchase, and Consumption of Food and Drink Products: A Systematic Review (",
+   "autor": "Potter, C., Bastounis, A., Hartmann-Boyce, J. y otros (grupo de Jebb, Oxford)",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1200",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Primera evaluación de impacto del índice de reparabilidad francés sobre las ventas",
+   "autor": "Behavioural Insights Team (para la DITP y el CGDD del gobierno francés)",
+   "anio": "2023",
+   "huerfana": false
+  },
+  {
+   "id": "F-1201",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Ensayo aleatorizado del índice de reparabilidad en la tienda en línea (más de 140.000 clientes)",
+   "autor": "Behavioural Insights Team con Fnac Darty",
+   "anio": "2020-2021",
+   "huerfana": false
   }
  ],
  "edges": [
@@ -12671,6 +12734,11 @@
   },
   {
    "s": "diseno-servicios-politicas-salud",
+   "t": "F-17",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-sostenibilidad-circularidad",
    "t": "F-17",
    "k": "cita"
   },
@@ -19748,10 +19816,45 @@
    "s": "conducta-humano-ia",
    "t": "F-1194",
    "k": "cita"
+  },
+  {
+   "s": "diseno-sostenibilidad-circularidad",
+   "t": "F-1195",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-sostenibilidad-circularidad",
+   "t": "F-1196",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-sostenibilidad-circularidad",
+   "t": "F-1197",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-sostenibilidad-circularidad",
+   "t": "F-1198",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-sostenibilidad-circularidad",
+   "t": "F-1199",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-sostenibilidad-circularidad",
+   "t": "F-1200",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-sostenibilidad-circularidad",
+   "t": "F-1201",
+   "k": "cita"
   }
  ],
  "meta": {
-  "generado": "2026-12-08",
+  "generado": "2026-12-09",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -20124,6 +20227,16 @@
      "B": 10,
      "C": 27,
      "E": 4
+    }
+   },
+   {
+    "fecha": "2026-12-09",
+    "nuevas": 7,
+    "acumuladas": 1200,
+    "AB": 5,
+    "rigor": {
+     "A": 5,
+     "C": 2
     }
    }
   ],
@@ -25564,7 +25677,45 @@
      "cites": 478
     },
     "fecha": "2026-12-08",
-    "commit": "34f8d9a",
+    "commit": "556164a",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1193,
+    "rigor": {
+     "B": 208,
+     "A": 391,
+     "C": 267,
+     "D": 262,
+     "?": 15,
+     "E": 50
+    },
+    "nodes": 31,
+    "outputs": 5,
+    "wikilinks": 238,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1151,
+    "diseno": {
+     "hyp": {
+      "abierta": 16,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 9,
+     "lines": 1125,
+     "cites": 478
+    },
+    "fecha": "2026-12-09",
+    "commit": "7dd1df6",
     "fuente": "git"
    }
   ],

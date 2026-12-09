@@ -28,6 +28,7 @@
 | 2026-12-08 | recuperacion | 2026-12-08 cifras verificadas + iteraciones IA y diseño estratégico | nodo correcto 100% · fuente clave 100% |
 | 2026-12-08 | recuperacion | 2026-12-08 tras merge con main: cifras verificadas + iteraciones IA y diseño estratégico | nodo correcto 100% · fuente clave 100% |
 | 2026-12-09 | recuperacion | interfaz brutalista afinada | nodo correcto 100% · fuente clave 100% |
+| 2026-12-09 | recuperacion | sostenibilidad: diseño de la elección | nodo correcto 100% · fuente clave 100% |
 
 ## Última corrida de recuperacion (2026-12-09)
 
@@ -36,7 +37,7 @@
 | Q01 | sí | sí | fenomenos-psicologicos, diseno-estrategico-organizacional, tendencias-diseno-innovacion |
 | Q02 | sí | sí | fenomenos-psicologicos |
 | Q03 | sí | sí | fenomenos-psicologicos |
-| Q04 | sí | sí | convergencia-psicologia-economia-ia, behavioral-design-estado-disciplina, diseno-servicios-politicas-salud |
+| Q04 | sí | sí | diseno-sostenibilidad-circularidad, convergencia-psicologia-economia-ia, behavioral-design-estado-disciplina |
 | Q05 | sí | sí | conducta-humano-ia, convergencia-psicologia-economia-ia, evaluacion-calidad-agentes-conversacionales-ia |
 | Q06 | sí | — | seguros-comportamiento-mundo-peru, venta-vida-digital-hibrida-latam, material-visual-venta-consultiva |
 | Q07 | sí | sí | seguros-comportamiento-mundo-peru, modelo-salud-ia-farmacias-peru, tendencias-diseno-innovacion |
