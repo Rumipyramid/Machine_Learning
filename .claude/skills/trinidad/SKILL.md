@@ -159,6 +159,13 @@ Trinidad también es el paso que Mu da cuando no sabe lo suficiente. La regla qu
 **La cola de la página.** Cuando la página decide escalar, deja la pregunta en la colección `investigar` del artefacto
 "Pregúntale a Mu" (https://claude.ai/artifact/3564MJATLFeuP7soFwpPSm), con `q`, `tema_id`, `tema`, `nivel`, `tipo`,
 `motivo`, `estado: "pendiente"`, `at`. Para procesarla desde Claude Code (`/trinidad cola`):
+
+**Regla del usuario (2026-12-09): siempre pedir autorización antes de investigar la cola.** Primero lista los
+temas pendientes (tema, cuántas preguntas, obligatoria o sugerida, una pregunta de ejemplo, motivo) y pregunta cuáles
+autoriza. Investiga solo los autorizados de forma explícita; los rechazados se marcan `descartado` con
+`motivo_descarte: "no autorizado por el usuario"`; sin respuesta, no se hace nada. La rutina de los lunes ("Protocolo
+de temas e impacto de Mu") lista la cola y pregunta.
+
 1. `ArtifactData list` de `investigar`; toma las pendientes y agrúpalas por tema (una investigación por tema, no
    por pregunta). Primero las obligatorias, luego las que más se repiten.
 2. Corre el modo Mu por cada tema.
