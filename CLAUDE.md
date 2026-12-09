@@ -160,8 +160,8 @@ busca.
   base", "solo heurística" o sin ninguna fuente citada; **sugerida** con respaldo parcial y flojo (fuentes de otro
   contexto, ninguna directa o mayoría débiles). En `/pregunta` la obligatoria corre sola; en la página, la sección
   "03 · Trinidad" deja el pedido en la colección `investigar` del artefacto, que se procesa con `/trinidad cola`. **La cola nunca se investiga sin autorización del usuario, y la autorización es un
-  checklist:** en la página ("Cola de Trinidad", solo para el dueño) o en la rutina de los lunes (AskUserQuestion con
-  casillas). Solo se investiga lo marcado.
+  checklist:** en la página ("Cola de Trinidad", solo para el dueño), con **`/babilonia`** desde Claude Code
+  (`.claude/skills/babilonia/`) o en la rutina de los lunes (AskUserQuestion con casillas). Solo se investiga lo marcado.
 - **Registro social (2026-12-09).** La pista social de Trinidad ya no va al códice: va a
   `research/fuentes/registro_social.md` (IDs `S-n`, escala 🔥 🌡️ 💬 🧊, validación confirma/desmiente/mixta), con
   `python research/grafo/registro_social.py agregar|listar|check`. Una señal social nunca es respaldo en el Criterio.
