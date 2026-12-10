@@ -1,6 +1,6 @@
 # Palancas de captura de valor en una aseguradora: qué evidencia hay para cada una
 
-*Node · v1.0 · creado 2026-12-09 (`/trinidad`: empírica + social + negocio) · fuentes F-1206 a F-1224 y señales S-1 a S-3, más fuentes ya registradas en otros nodos.*
+*Node · v1.0 · creado 2026-12-09 · actualizado 2026-12-10 (F-357 corregido) (`/trinidad`: empírica + social + negocio) · fuentes F-1206 a F-1224 y señales S-1 a S-3, más fuentes ya registradas en otros nodos.*
 
 > **Para qué sirve.** Reúne la evidencia pública sobre cuánto valor mueven las palancas típicas de un equipo de diseño
 > y experiencia en seguros: renovación de cuentas corporativas, conocimiento compartido, comunicación de cambios a la
@@ -31,7 +31,7 @@
 
 | Palanca | Qué se sabe | Solidez |
 |---|---|---|
-| Retención por defecto | La inscripción automática retuvo cobertura en el mercado de salud de Massachusetts (F-1211). El formato de exclusión voluntaria (opt-out) sube la adopción frente al de inclusión voluntaria (opt-in) en salud (F-357) | 🟢 A |
+| Retención por defecto | La inscripción automática retuvo cobertura en el mercado de salud de Massachusetts (F-1211). Ojo: el formato de exclusión voluntaria (opt-out) no superó al de inclusión voluntaria (opt-in) en un ensayo de monitoreo remoto de presión (F-357); la opción por defecto no funciona igual en todo | 🟢 A |
 | Costo de buscar información | ~1,8 h/día (F-1208), con atribución disputada; IDC habla de ~2,5 h | 🟡 C |
 | Comunicación interna a primera línea | Aumenta la identificación y la satisfacción del personal, y con ellas la conducta orientada al cliente (F-1214) | 🟢 A, correlacional |
 | Copiloto de IA | +14% de productividad en soporte, mayor en novatos (F-580); RCT en escritura (F-581); la frontera irregular: mejora dentro de lo que la IA hace bien y empeora fuera (F-582); en ventas, de 0 a +16% (F-1221) | 🟢 A fuera de seguros |
