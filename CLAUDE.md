@@ -239,6 +239,14 @@ Desde 2026-10-04 el impacto de Mu fuera del repo se mide (antes N7 era inalcanza
   sirvió); si hubo decisión se anota qué y dónde. Va a la colección `usos` (doc_id = id de la consulta: `consulta_id`,
   `tema_id`, `node`, `fuentes`, `valor` decision/util/no_util, `decision`, `donde`, `at`, `quien`). Panel "IMPACTO MEDIDO"
   en la página.
+- **Ficha de feedback (2026-12-10):** "¿Te sirvió?" pasó a ser "¿Qué tal esta respuesta?": ¿sirve? (obligatoria, alimenta
+  `valor`), ¿es correcta?, ¿se entiende?, qué falló (dato equivocado, la fuente no dice eso, faltó algo, no respondió,
+  demasiado larga), hasta 5 frases marcadas en la respuesta y "¿qué esperabas?". Guarda además la respuesta, el nivel del
+  Criterio y los nodos buscados (`v: 2` en `usos`). Sin permiso de escritura (comentaristas, invitados) la ficha va como
+  comentario que empieza con "Feedback a Mu". `python research/grafo/feedback.py resumen|propuestas|aplicar` convierte el
+  feedback en propuestas (revisar fichas, pregunta nueva al examen). **Regla del usuario: nada del feedback cambia a Mu
+  sin su aprobación en checklist** (rutina de los lunes, paso 5 bis); las decisiones quedan en
+  `research/garaje/feedback_decisiones.jsonl` (solo claves) y el resumen en `research/garaje/feedback_mu.md` (solo conteos).
 - **Fuera del artefacto:** si el usuario cuenta en una sesión que usó a Mu para decidir algo (reunión, propuesta,
   producto), agrégalo como una línea JSON en `research/grafo/impacto_manual.jsonl` (`fecha`, `decision`, `donde`, `node`,
   `fuentes`, `evidencia`).

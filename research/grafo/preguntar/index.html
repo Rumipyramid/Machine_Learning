@@ -38,6 +38,10 @@ h1{font:900 clamp(72px,18vw,150px)/.82 var(--display);letter-spacing:-.04em;marg
 .ojo-fila[hidden]{display:none}
 .ojo-fila input{flex:1;min-width:0;font:inherit;font-family:var(--mono,monospace);padding:8px;border:3px solid var(--fg);background:var(--bg);color:var(--fg);border-radius:0}
 .ojo-msg{margin:8px 0 0;font-size:13px}
+.ojo-rec{display:flex;gap:8px;align-items:flex-start;margin:10px 0 0;font-size:12px;cursor:pointer}
+.ojo-rec[hidden]{display:none}
+.ojo-rec input{width:16px;height:16px;margin:1px 0 0;flex:none;accent-color:var(--fg)}
+#ojo-olvidar{margin-top:8px}
 header p{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;max-width:34ch}
 .st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:2px solid var(--fg)}
 .st div{border-right:2px solid var(--fg);padding:8px 10px;min-width:0}
@@ -150,6 +154,22 @@ details.dd summary:hover small,details.dd summary:focus-visible small{color:var(
 .fb form input:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
 .fb form .fbar{display:flex;justify-content:flex-end;gap:6px;padding:6px 8px}
 .fb .ok{color:var(--g2)}
+.fb2{display:block}
+.fb2 > b{display:block;margin:0 0 6px}
+.fbf{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:4px 0}
+.fbf > span{flex-basis:100%;font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.fbd{border:2px solid var(--fg);margin:4px 0}
+.fbd label{display:block;font-size:11px;text-transform:uppercase;padding:6px 8px 0}
+.fbd textarea,.fbd input{display:block;width:100%;border:0;border-bottom:2px solid var(--fg);background:var(--bg);color:var(--fg);font:14px/1.4 var(--mono);padding:6px 8px;min-height:0}
+.fbd textarea{min-height:52px}
+.fbd :focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+.fbm{flex-basis:100%;margin:4px 0 0;padding:0;list-style:none}
+.fbm li{border-left:6px solid var(--acc);padding:4px 8px;margin:4px 0;font-size:13px}
+.fbm li button{padding:1px 6px;font-size:11px}
+.fb2 .fbar{display:flex;justify-content:flex-end;padding:6px 0 0}
+.fb2 .fbar button{background:var(--fg);color:var(--bg)}
+.fb2 .fbar button:hover,.fb2 .fbar button:focus-visible{background:var(--acc);color:var(--on-acc)}
+.fb2 pre.ped{white-space:pre-wrap;border:2px dashed var(--fg);padding:8px;font-size:12px;margin:6px 0 0}
 .im{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr));border-top:2px solid var(--fg)}
 .im div{border-right:2px solid var(--fg);border-bottom:2px solid var(--fg);margin-bottom:-2px;padding:8px 10px;min-width:0}
 .im b{display:block;font:900 24px/1 var(--display)}.im span{font-size:11px;text-transform:uppercase;color:var(--g2)}
@@ -205,7 +225,9 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
   <form id="ojo-form" class="ojo-form" hidden autocomplete="off">
     <label class="lab" for="ojo-codigo">CÓDIGO DEL OJO</label>
     <div class="ojo-fila"><input id="ojo-codigo" type="password" autocomplete="off" spellcheck="false" maxlength="80"><button type="submit">ABRIR</button></div>
+    <label class="ojo-rec" id="ojo-rec" hidden><input type="checkbox" id="ojo-recordar"> Recordar en mi cuenta de Claude: la próxima vez el ojo se abre solo. Solo tu cuenta puede leerlo.</label>
     <p id="ojo-msg" class="ojo-msg" role="status" aria-live="polite"></p>
+    <button type="button" class="ghost" id="ojo-olvidar" hidden>OLVIDAR EN MI CUENTA</button>
   </form>
 
   <div class="st" id="st" aria-label="Estado de Mu">
@@ -710,8 +732,10 @@ Estado actual del cerebro (panel): ${estado}`;
     DB.collection("temas").onSnapshot(s => { TEMAS = new Map(s.docs.map(d => [d.id, d.data()])); renderBacklog(); }, () => { });
     DB.collection("usos").orderBy("at", "desc").limit(1000).onSnapshot(s => { USOS = s.docs.map(d => ({ id: d.id, ...d.data() })); renderImpacto(); }, () => { });
     // Cola de Trinidad: solo el dueño la ve y la autoriza (regla del usuario: nada se investiga sin su permiso).
-    let duenio = false; try { duenio = !!USER?.isOwner?.(); } catch { }
+    // isOwner() devuelve una promesa: sin await, cualquier visitante contaba como dueño.
+    let duenio = false; try { duenio = (await USER?.isOwner?.()) ?? false; } catch { }
     if (duenio) DB.collection("investigar").where("estado", "==", "pendiente").onSnapshot(s => renderCola(s.docs.map(d => ({ id: d.id, ...d.data() }))), () => { });
+    ojoCuenta();
   }
   // ---------- cola de Trinidad (checklist de autorización) ----------
   let COLA = [];
@@ -779,34 +803,119 @@ Estado actual del cerebro (panel): ${estado}`;
     // Justo debajo del Criterio, donde se lee; antes quedaba al final de todo y casi nadie lo veía.
     entry.cr.after(crearFeedback(cid, meta));
   }
+  // Ficha de feedback (2026-12-10): tres notas de un clic, qué falló, frases marcadas y qué esperaba el tester.
+  // Guarda además la respuesta tal como salió, el nivel del Criterio y los nodos que encontró la búsqueda, para saber
+  // si el error fue de búsqueda, de redacción o de falta de conocimiento. Sin permiso de escritura (comentaristas e
+  // invitados), la ficha viaja como comentario en la respuesta.
+  const FB_PREG = [
+    ["valor", "¿Te sirve para decidir algo?", [["decision", "SÍ, DECIDÍ O HICE ALGO"], ["util", "ÚTIL, SIN DECISIÓN"], ["no_util", "NO ME SIRVIÓ"]]],
+    ["correcta", "¿Es correcta?", [["si", "SÍ"], ["parcial", "EN PARTE"], ["no", "NO"], ["no_se", "NO SÉ"]]],
+    ["clara", "¿Se entiende?", [["si", "SÍ"], ["regular", "REGULAR"], ["no", "NO"]]],
+  ];
+  const FB_FALLAS = [["dato", "Dato equivocado"], ["fuente", "La fuente no dice eso"], ["falto", "Faltó algo importante"], ["no_respondio", "No respondió lo que pregunté"], ["larga", "Demasiado larga"]];
+  function textoFicha(d) {
+    const et = (k, v) => (FB_PREG.find(p => p[0] === k)?.[2].find(o => o[0] === v)?.[1] || "—").toLowerCase();
+    return ["Feedback a Mu", `Pregunta: ${d.q || "—"}`, `¿Sirve?: ${et("valor", d.valor)}${d.decision ? " — " + d.decision : ""}${d.donde ? " (" + d.donde + ")" : ""}`,
+      `¿Correcta?: ${et("correcta", d.correcta)} · ¿Se entiende?: ${et("clara", d.clara)}`,
+      `Qué falló: ${d.fallas.length ? d.fallas.map(f => FB_FALLAS.find(x => x[0] === f)?.[1] || f).join(", ") : "nada marcado"}`,
+      ...d.frases.map((f, n) => `Frase ${n + 1}: «${f}»`), d.esperaba ? `Esperaba: ${d.esperaba}` : ""].filter(Boolean).join("\n");
+  }
   function crearFeedback(cid, meta, alGuardar) {
-    const box = document.createElement("div"); box.className = "fb";
+    const box = document.createElement("div"); box.className = "fb fb2"; box.dataset.commentTarget = "";
+    const st = { valor: "", correcta: "", clara: "", fallas: [], frases: [], esperaba: "", decision: "", donde: "" };
+    const msg = document.createElement("p"); msg.className = "ok";
     const pintar = guardado => {
+      if (guardado) Object.assign(st, { ...guardado, fallas: [...(guardado.fallas || [])], frases: [...(guardado.frases || [])] });
       box.replaceChildren();
-      const b = document.createElement("b"); b.textContent = "¿Te sirvió?"; box.append(b);
-      const opts = [["decision", "SÍ, DECIDÍ O HICE ALGO"], ["util", "ÚTIL, SIN DECISIÓN"], ["no_util", "NO ME SIRVIÓ"]];
-      for (const [v, l] of opts) {
-        const bt = document.createElement("button"); bt.type = "button"; bt.textContent = l; if (guardado?.valor === v) bt.className = "on";
-        bt.addEventListener("click", () => v === "decision" ? formDecision(guardado) : guardar({ valor: v }));
-        box.append(bt);
+      const t = document.createElement("b"); t.textContent = "¿Qué tal esta respuesta?"; box.append(t);
+      for (const [k, l, opts] of FB_PREG) {
+        const fila = document.createElement("div"); fila.className = "fbf";
+        const e = document.createElement("span"); e.textContent = l; fila.append(e);
+        for (const [v, lb] of opts) {
+          const bt = document.createElement("button"); bt.type = "button"; bt.textContent = lb; bt.setAttribute("aria-pressed", st[k] === v);
+          if (st[k] === v) bt.className = "on";
+          bt.addEventListener("click", () => { st[k] = st[k] === v ? "" : v; pintar(); });
+          fila.append(bt);
+        }
+        box.append(fila);
+        if (k === "valor" && st.valor === "decision") {
+          const f = document.createElement("div"); f.className = "fbd";
+          f.innerHTML = `<label>¿Qué decidiste o hiciste con esto?</label><textarea maxlength="400" placeholder="Ej.: descartamos el nudge X en la propuesta de onboarding"></textarea><label>¿Dónde? (opcional)</label><input maxlength="120" placeholder="reunión, propuesta, producto, presentación…">`;
+          const [ta, inp] = [f.querySelector("textarea"), f.querySelector("input")];
+          ta.value = st.decision; inp.value = st.donde;
+          ta.addEventListener("input", () => st.decision = ta.value.slice(0, 400)); inp.addEventListener("input", () => st.donde = inp.value.slice(0, 120));
+          box.append(f);
+        }
       }
-      if (guardado) { const ok = document.createElement("span"); ok.className = "ok"; ok.textContent = "Registrado. Puedes cambiarlo."; box.append(ok); }
+      const ff = document.createElement("div"); ff.className = "fbf";
+      const ef = document.createElement("span"); ef.textContent = "¿Qué falló? (puedes marcar varias)"; ff.append(ef);
+      for (const [v, lb] of FB_FALLAS) {
+        const bt = document.createElement("button"); bt.type = "button"; bt.textContent = lb; const on = st.fallas.includes(v);
+        bt.setAttribute("aria-pressed", on); if (on) bt.className = "on";
+        bt.addEventListener("click", () => { st.fallas = on ? st.fallas.filter(x => x !== v) : [...st.fallas, v]; pintar(); });
+        ff.append(bt);
+      }
+      box.append(ff);
+      const fm = document.createElement("div"); fm.className = "fbf";
+      const em = document.createElement("span"); em.textContent = "Selecciona en la respuesta la frase que está mal y márcala"; fm.append(em);
+      const bm = document.createElement("button"); bm.type = "button"; bm.textContent = "MARCAR FRASE"; fm.append(bm);
+      bm.addEventListener("pointerdown", e => e.preventDefault()); // no perder la selección al tocar el botón
+      bm.addEventListener("click", () => {
+        const sel = window.getSelection(), txt = String(sel || "").replace(/\s+/g, " ").trim();
+        const dentro = meta.respEl && sel.rangeCount && meta.respEl.contains(sel.getRangeAt(0).commonAncestorContainer);
+        if (!txt || (meta.respEl && !dentro)) { msg.textContent = "Primero selecciona con el cursor una frase de la respuesta."; return; }
+        if (st.frases.length >= 5) { msg.textContent = "Hasta 5 frases por respuesta."; return; }
+        st.frases.push(txt.slice(0, 300)); msg.textContent = ""; pintar();
+      });
+      if (st.frases.length) {
+        const ul = document.createElement("ul"); ul.className = "fbm";
+        st.frases.forEach((f, n) => {
+          const li = document.createElement("li"); li.textContent = `«${f}» `;
+          const x = document.createElement("button"); x.type = "button"; x.textContent = "QUITAR"; x.setAttribute("aria-label", "Quitar frase " + (n + 1));
+          x.addEventListener("click", () => { st.frases.splice(n, 1); pintar(); });
+          li.append(x); ul.append(li);
+        });
+        fm.append(ul);
+      }
+      box.append(fm);
+      const fe = document.createElement("div"); fe.className = "fbd";
+      fe.innerHTML = `<label>¿Qué esperabas que dijera? (opcional)</label><textarea maxlength="600" placeholder="Lo que te habría servido, o la respuesta correcta si la sabes"></textarea>`;
+      const te = fe.querySelector("textarea"); te.value = st.esperaba; te.addEventListener("input", () => st.esperaba = te.value.slice(0, 600));
+      box.append(fe);
+      const bar = document.createElement("div"); bar.className = "fbar";
+      const g = document.createElement("button"); g.type = "button"; g.textContent = "ENVIAR FEEDBACK"; g.addEventListener("click", guardar);
+      bar.append(g); box.append(bar, msg);
+      if (guardado) msg.textContent = "Registrado. Puedes cambiarlo y volver a enviar.";
     };
-    const formDecision = prev => {
-      box.querySelector("form")?.remove();
-      const f = document.createElement("form");
-      f.innerHTML = `<label>¿Qué decidiste o hiciste con esto?</label><textarea maxlength="400" required placeholder="Ej.: descartamos el nudge X en la propuesta de onboarding"></textarea><label>¿Dónde? (opcional)</label><input maxlength="120" placeholder="reunión, propuesta, producto, presentación…"><div class="fbar"><button type="button" class="cancel">CANCELAR</button><button type="submit">GUARDAR</button></div>`;
-      const [ta, inp] = [f.querySelector("textarea"), f.querySelector("input")];
-      if (prev?.valor === "decision") { ta.value = prev.decision || ""; inp.value = prev.donde || ""; }
-      f.querySelector(".cancel").addEventListener("click", () => f.remove());
-      f.addEventListener("submit", e => { e.preventDefault(); if (ta.value.trim()) guardar({ valor: "decision", decision: ta.value.trim().slice(0, 400), donde: inp.value.trim().slice(0, 120) }); });
-      box.append(f); ta.focus();
-    };
-    const guardar = async v => {
-      const data = { consulta_id: cid, tema_id: meta.tema_id, node: meta.node, fuentes: meta.fuentes, valor: v.valor, decision: v.decision || "", donde: v.donde || "", at: new Date().toISOString(), quien: meta.quien };
-      box.querySelectorAll("button").forEach(b => b.disabled = true);
-      try { await DB.collection("usos").doc(cid).set(data); pintar(data); alGuardar?.(); }
-      catch { box.querySelectorAll("button").forEach(b => b.disabled = false); const er = document.createElement("span"); er.className = "ok"; er.textContent = "No se pudo guardar. Intenta de nuevo."; box.append(er); }
+    const guardar = async () => {
+      if (!st.valor) { msg.textContent = "Responde al menos si te sirve para decidir algo; lo demás es opcional."; return; }
+      if (st.valor === "decision" && !st.decision.trim()) { msg.textContent = "Cuenta en una línea qué decidiste o hiciste."; return; }
+      const data = { consulta_id: cid, tema_id: meta.tema_id ?? null, node: meta.node || "", fuentes: meta.fuentes || [], valor: st.valor, decision: st.decision.trim(), donde: st.donde.trim(),
+        correcta: st.correcta, clara: st.clara, fallas: st.fallas, frases: st.frases, esperaba: st.esperaba.trim(),
+        q: (meta.q || "").slice(0, 300), respuesta: (meta.respuesta || "").slice(0, 6000), criterio: meta.criterio || null, nodos_buscados: meta.nodos_buscados || [],
+        revision: "pendiente", v: 2, at: new Date().toISOString(), quien: meta.quien ?? null };
+      box.querySelectorAll("button").forEach(b => b.disabled = true); msg.textContent = "Enviando…";
+      if (cid && DB && canWrite !== false) {
+        try { await DB.collection("usos").doc(cid).set(data); pintar(data); alGuardar?.(); return; }
+        catch (e) { if (e?.code === "invalid_argument" || e?.code === "permission_denied") canWrite = false; }
+      }
+      // Sin permiso de escritura: la ficha va como comentario en la respuesta.
+      const texto = textoFicha(data), com = await comentarios(), anc = meta.anchorEl || box;
+      box.querySelectorAll("button").forEach(b => b.disabled = false);
+      if (com) {
+        try { await com.create({ anchor: await com.anchorFor(anc), text: texto }); msg.textContent = "Enviado como comentario en esta respuesta. Gracias."; return; }
+        catch (e) {
+          if (e?.code === "consent_required") { msg.textContent = "No se envió: falta que permitas a la página comentar por ti. Vuelve a tocar ENVIAR y acepta."; return; }
+          if (e?.code === "rate_limited") { msg.textContent = "Demasiados comentarios seguidos. Espera un momento y vuelve a enviar."; return; }
+        }
+      }
+      try { await navigator.clipboard.writeText(texto); } catch { }
+      let abierto = false;
+      if (com) { try { abierto = (await com.openComposer({ element: anc })).opened; } catch { } }
+      box.querySelector("pre.ped")?.remove();
+      const pre = document.createElement("pre"); pre.className = "ped"; pre.textContent = texto; box.append(pre);
+      msg.textContent = abierto ? "Se abrió un comentario: pega tu feedback (ya está copiado) y envíalo."
+        : "Copia este feedback y déjalo como comentario en esta respuesta (modo comentarios de claude.ai).";
     };
     pintar(null);
     return box;
@@ -849,7 +958,9 @@ Estado actual del cerebro (panel): ${estado}`;
     } else al.hidden = true;
   }
   async function registrar(entry, q, text, r, nivel) {
-    if (!DB || !sample || !canWrite) return;
+    const base = { q, respuesta: text, criterio: nivel || null, nodos_buscados: [...new Set((r?.nodes || []).map(c => c.node))].slice(0, 12), respEl: entry.body, anchorEl: entry.box };
+    const sinRegistro = () => { if (!entry.fbHecho) { entry.fbHecho = true; entry.cr.after(crearFeedback(null, { ...base, fuentes: [...new Set([...text.matchAll(/\bF-(\d{1,4})\b/g)].map(m => "F-" + m[1]))].slice(0, 40) })); } };
+    if (!DB || !sample || !canWrite) return sinRegistro();
     const citedIds = [...new Set([...text.matchAll(/\bF-(\d{1,4})\b/g)].map(m => "F-" + m[1]).filter(id => FUENTES.has(id)))];
     const cited = citedIds.length;
     const existentes = agregados().slice(0, 80).map(a => `${a.id}: ${a.tema}`).join("\n") || "(ninguno todavía)";
@@ -874,9 +985,9 @@ Devuelve SOLO un objeto JSON con estas claves:
 - "tema": nombre corto del tema en español (3 a 8 palabras).
 - "cubierto": "si" si Mu respondió con evidencia de sus nodos y fuentes; "parcial" si respondió una parte y dijo que le falta otra; "no" si dijo que no lo tiene guardado o no pudo responder con sus fuentes.
 - "node": el archivo del nodo de Mu que mejor cubre el tema (sin .md), o "" si ninguno.`, { modelTier: "quick" });
-    } catch { return; }
+    } catch { return sinRegistro(); }
     const tema_id = String(cls?.tema_id || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9_]+/g, "_").replace(/^_+|_+$/g, "").slice(0, 60);
-    if (tema_id.length < 3) return;
+    if (tema_id.length < 3) return sinRegistro();
     const tema = String(cls?.tema || tema_id.replace(/_/g, " ")).slice(0, 80);
     let cubierto = ["si", "parcial", "no"].includes(cls?.cubierto) ? cls.cubierto : "parcial";
     if (cited === 0) cubierto = "no"; // regla fija: sin fuentes citadas no hay cobertura
@@ -886,7 +997,8 @@ Devuelve SOLO un objeto JSON con estas claves:
       const uid = USER ? await USER.id() : null;
       const node = String(cls?.node || "").slice(0, 80);
       const cref = await DB.collection("consultas").add({ q: q.slice(0, 300), tema_id, tema, cubierto, node, fuentes_citadas: cited, criterio: nivel || null, at: now, quien: uid || null });
-      feedback(entry, cref.id, { tema_id, node, fuentes: citedIds.slice(0, 40), quien: uid || null });
+      entry.fbHecho = true;
+      feedback(entry, cref.id, { ...base, tema_id, node, fuentes: citedIds.slice(0, 40), quien: uid || null });
       entry.reg = { consulta_id: cref.id, tema_id, tema, quien: uid || null };
       const ref = DB.collection("temas").doc(tema_id);
       const snap = await ref.get();
@@ -898,7 +1010,7 @@ Devuelve SOLO un objeto JSON con estas claves:
         const t = (await ref.get()).data() || {};
         if (qs.size > UMBRAL && !t.protocolo) await ref.update({ protocolo: true, protocolo_fecha: now, protocolo_consultas: qs.size, tema });
       }
-    } catch (e) { if (e && e.code === "invalid_argument") { canWrite = false; renderBacklog(); } }
+    } catch (e) { if (e && e.code === "invalid_argument") { canWrite = false; renderBacklog(); } sinRegistro(); }
   }
 
   // ---------- preguntar ----------
@@ -1541,9 +1653,44 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     ojoMsg.textContent = "Abriendo…";
     try {
       await abrirOjo(c);
-      ojo.classList.add("abierto"); ojo.setAttribute("aria-label", "Conocimiento interno de RIMAC abierto");
-      ojoFila.hidden = true; ojoMsg.textContent = "Listo: Mu ahora también responde con el conocimiento interno de RIMAC (solo en esta visita).";
+      ojoAbierto();
+      const recordar = $("#ojo-recordar").checked && await ojoGuardar(c);
+      ojoMsg.textContent = recordar ? "Listo: Mu ahora también responde con el conocimiento interno de RIMAC. Tu cuenta lo recordará en las próximas visitas."
+        : "Listo: Mu ahora también responde con el conocimiento interno de RIMAC (solo en esta visita).";
+      $("#ojo-olvidar").hidden = !recordar;
     } catch (err) { ojoMsg.textContent = err.message === "vacio" ? "Este Mu no trae conocimiento restringido." : "Código incorrecto."; }
+  });
+  function ojoAbierto() {
+    ojo.classList.add("abierto"); ojo.setAttribute("aria-label", "Conocimiento interno de RIMAC abierto");
+    ojoFila.hidden = true; $("#ojo-rec").hidden = true;
+  }
+  // El código recordado vive en data/users/<id>/: la base del artefacto solo deja leer esa ruta a la misma cuenta.
+  let OJO_REF = null;
+  async function ojoRef() {
+    if (OJO_REF) return OJO_REF;
+    if (!DB || !USER) return null;
+    try { OJO_REF = DB.collection("data/users/" + await USER.id()).doc("ojo"); } catch { OJO_REF = null; }
+    return OJO_REF;
+  }
+  async function ojoGuardar(c) {
+    try { const r = await ojoRef(); if (!r) return false; await r.set({ codigo: c, at: new Date().toISOString() }); return true; } catch { return false; }
+  }
+  async function ojoCuenta() {
+    const r = await ojoRef(); if (!r) return;
+    if (CORPUS && CORPUS.restringido) $("#ojo-rec").hidden = false;
+    let snap = null; try { snap = await r.get(); } catch { return; }
+    const c = snap && snap.exists ? (snap.data() || {}).codigo : "";
+    if (!c || !CORPUS || !CORPUS.restringido || ojo.classList.contains("abierto")) return;
+    try {
+      await abrirOjo(c);
+      ojoAbierto(); $("#ojo-olvidar").hidden = false;
+      ojoMsg.textContent = "Tu cuenta abrió el conocimiento interno de RIMAC.";
+    } catch { ojoMsg.textContent = "El código guardado en tu cuenta ya no sirve. Escribe el nuevo."; }
+  }
+  $("#ojo-olvidar").addEventListener("click", async () => {
+    try { const r = await ojoRef(); if (r) await r.delete(); } catch { }
+    $("#ojo-olvidar").hidden = true;
+    ojoMsg.textContent = "Tu cuenta ya no recuerda el código. El ojo sigue abierto solo en esta visita.";
   });
 
   fetch("mu-corpus.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
