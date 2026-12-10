@@ -105,3 +105,6 @@
 
 | 2026-12-09 | F-160 | El informe especial de AM Best (jun-2026) da ratio combinado reportado de 92,0% (no 91,9%) y US$16.300 millones de ganancia de suscripción (no 22.100); verificar qué corte cita Carrier Management y anotar el ratio del año de accidente (96,6%) | abierto |  |
 | 2026-12-09 | F-1137 | Completar autoría y referencia: Lestan y Clausen, «Innovation Capabilities and Firm Performance: A Meta-analysis of the Schumpeter's Hypothesis», *Journal of Innovation & Knowledge* 13 (2026), art. 100943, DOI 10.1016/j.jik.2026.100943 | abierto |  |
+| 2026-12-10 | F-1225 | Completar volumen, número de artículo y DOI de Li, Maniadis y Sedikides (2021, JBEE); leído por la página del documento de trabajo de Southampton | abierto |  |
+| 2026-12-10 | F-1214 | Completar la autoría del artículo del *European Journal of Marketing* (DOI 10.1108/EJM-10-2019-0750); la ficha dice «autoría no capturada» | abierto |  |
+| 2026-12-10 | F-1017 | Anotar la cifra exacta: razón de tasas de homicidio 0,33 (IC95% 0,18-0,61), es decir, una caída 66% mayor que en los barrios de comparación; violencia reportada por residentes OR 0,25 (IC95% 0,11-0,67); encuestas 2003 y 2008 | abierto |  |

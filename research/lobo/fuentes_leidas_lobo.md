@@ -396,3 +396,6 @@
 | F-160 | 🟠 D | 2026-12-09 | Intuición 370 — el récord de suscripción del 1T 2026 se apoya en reservas liberadas y pocas catástrofes; el año de accidente da 96,6% (AM Best en Business Wire; lectura débil) |
 | F-1137 | 🟢 A | 2026-12-09 | Intuición 371 — el efecto de la innovación es un techo para el diseño, no un aval (página de Elsevier; lectura débil) |
 | F-1019 | 🟢 A | 2026-12-09 | Intuición 372 — la atmósfera mueve el agrado más que la compra, y más en servicios (repositorios y EurekAlert; lectura débil) |
+| F-34 | 🟠 D | 2026-12-10 | Intuición 373 — un ROE récord es la foto del pico, no la promesa del año siguiente (ficha del ledger; lectura débil) |
+| F-389 | 🔵 B | 2026-12-10 | Intuición 374 — la adopción de IA en diseño va por delante de la empresa: 60% con cuentas personales (ficha del ledger; lectura débil) |
+| F-1017 | 🟢 A | 2026-12-10 | Intuición 375 — la obra física bajó la violencia, pero viene en paquete con otras inversiones (resumen y PDF de EAFIT vía búsqueda; lectura débil) |

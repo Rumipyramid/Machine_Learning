@@ -6547,3 +6547,31 @@ F-1019 (Roschk, Loureiro y Breitsohl, *Journal of Retailing* 93(2):228-240, 2017
 - **Conexión razonada, no forzada:** toca la tesis 9 (farmacia como frente de atención: el ambiente del punto de servicio sí pesa en servicios) y la tesis 28 (lealtad retail: lo que se mide es agrado, no compra). No cambia ninguna confianza.
 - **Heurística madre:** 6 (Laboratorio, campo y negocio son tres pruebas distintas)
 - **Lectura:** débil
+
+### 373. Un ROE récord es la foto del pico, no la promesa del año siguiente
+F-34 (Intelligent Insurer, 2026). Las cuatro grandes reaseguradoras europeas (Munich Re, Swiss Re, Hannover Re y Scor) cerraron 2025 con un ROE conjunto de 19,6%, récord por encima del 17,1% de 2023; el mismo titular ya advierte que la perspectiva de 2026 se debilita.
+**Heurística:** cuando el mejor año de la historia y el aviso de enfriamiento salen en la misma nota, el dato útil es el aviso. Para un comprador de reaseguro, un récord del vendedor anuncia capital que busca colocarse y precios a la baja, no un ciclo que sigue.
+- **Fuente:** F-34 (🟠D según el ledger; prensa especializada que agrega resultados oficiales)
+- **Leído a fondo:** 2026-12-10 (solo la ficha del ledger; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la versión reformulada de la tesis 11 (el pico ya pasó; comprar capacidad barata) y la predicción P1. No cambia ninguna confianza.
+- **Heurística madre:** 19 (La utilidad de un trimestre dice dónde está el ciclo, no cuánto dura)
+- **Lectura:** débil
+
+### 374. La IA en diseño ya se usa casi en todas partes; lo que falta es la empresa
+F-389 (Môre Design e IBPAD, 2025). Encuesta a 823 diseñadores brasileños: 94% usa IA y 66% a diario, sobre todo para redactar, idear y buscar referencias. Solo 14% recibió capacitación de su empresa, 51% aprendió solo y 60% usa cuentas personales sin lineamientos. La coproduce una consultora de diseño, interesada en el resultado.
+**Heurística:** cuando la adopción va de abajo hacia arriba, la pregunta estratégica no es si adoptar sino quién gobierna lo que ya pasó: datos de clientes en cuentas personales, criterio dispar y ningún aprendizaje compartido. El valor del diseño estratégico hoy está en ordenar eso, no en evangelizar la herramienta.
+- **Fuente:** F-389 (🔵B según el ledger; estudio con instituto de datos, N=823, emisor interesado)
+- **Leído a fondo:** 2026-12-10 (solo la ficha del ledger; lectura débil, declarada)
+- **Conexión razonada, no forzada:** responde en parte el tema del backlog de Mu sobre la relevancia actual del diseño estratégico y toca el riesgo de la IA como costo variable. No cambia ninguna confianza.
+- **Heurística madre:** 7 (Quien publica la cifra tiene un interés: rebajarla, no descartarla)
+- **Lectura:** débil
+
+### 375. La obra física bajó la violencia en Medellín, pero llegó en paquete
+F-1017 (Cerdá y colegas, *American Journal of Epidemiology* 175(10):1045-1053, 2012). Experimento natural: 25 barrios con Metrocable y mejoras urbanas frente a 23 comparables, con encuestas en 2003 y 2008 y registros de homicidios. La razón de tasas de homicidio fue 0,33 (IC95% 0,18-0,61): una caída 66% mayor que en los barrios de comparación, no un 66% absoluto. La violencia reportada por los vecinos bajó todavía más (OR 0,25). La obra vino con otras inversiones sociales y policiales que el diseño no separa.
+**Heurística:** un cuasiexperimento bien hecho prueba que el paquete funcionó, no cuál pieza. Antes de vender «el diseño del espacio reduce la violencia», preguntar qué más llegó al barrio ese año; y leer siempre si el porcentaje es relativo o absoluto.
+- **Fuente:** F-1017 (🟢A según el ledger; experimento natural con pareamiento, revisado por pares)
+- **Leído a fondo:** 2026-12-10 (`WebSearch`; resumen y PDF alojado por EAFIT; tablas no vistas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** toca la tesis 21 (el valor del diseño se argumenta por mecanismo) y la madre del contrafactual. No cambia ninguna confianza.
+- **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
+- **Lectura:** débil
+

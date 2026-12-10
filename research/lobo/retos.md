@@ -22,7 +22,7 @@
 | 12 | "Menos opciones convierte más" es folklore de UX, no un efecto confiable | 2026-12-06 | **Cae en parte:** en seguros sí hay techo de opciones (Medicare Advantage, >30 planes, F-1120) y los planes dominados cuestan 24% de prima (F-1119). La jugada (estructurar la comparación) se sostiene y suma podar lo dominado. Confianza Alta → Media en el diagnóstico. |
 | 13 | La divulgación progresiva de datos convierte mejor | 2026-12-07 | **Cae en parte:** el pie en la puerta es un efecto chico e inconsistente (F-1121), la preocupación por la privacidad sí predice algo (F-1122, F-1123) y ante pedidos sensibles la gente falsea datos (F-1124). La jugada se sostiene si mide veracidad, no solo llenado. Confianza Alta → Media. |
 | 14 | La subaseguración tiene dos mecanismos conductuales específicos y accionables | — | — |
-| 15 | Una cifra headline de retorno en % no es solo una elección de diseño | — | — |
+| 15 | Una cifra headline de retorno en % no es solo una elección de diseño | 2026-12-10 | **Resiste con matiz:** el ancla existe y resiste réplicas (F-1226), pero su efecto es moderado y es un techo (F-1225); no aparece sanción del INDECOPI por porcentaje frente a monto. Alta → Media-alta en el ancla; Baja en la sanción por porcentaje; Alta en el costo del dato «a confirmar». |
 | 16 | El asesor de seguros no desaparece con la venta digital | — | — |
 | 17 | La rentabilidad real del seguro de salud no viene de suscribir riesgo | — | — |
 | 18 | El playbook de venta de RIMAC mezclaba una técnica real de persuasión conductual con una h | — | — |
@@ -84,3 +84,15 @@
   «cuello de botella #1» se achica. Simplificar el coaseguro no arregla la elección si el tope y el deducible siguen
   opacos. Y nada de esto se midió en Perú. Confianza: Alta en el ranking (EE. UU.), Media en el efecto sobre la
   elección, Baja en Perú. Predicción asociada: P12.
+
+- **2026-12-10 · tesis 15 (la cifra de retorno en % es ancla y riesgo regulatorio).** Contraevidencia buscada:
+  réplicas o meta-análisis donde el anclaje en precios no aparezca o sea chico, y casos del INDECOPI que muestren que
+  el porcentaje por sí solo no se sanciona. En el ledger: el anclaje replica en los proyectos de réplica masiva
+  (F-713). En la web: un meta-análisis de 53 estudios de disposición a pagar da un efecto moderado, menor que el de
+  los primeros trabajos, y lo trata como techo (Li, Maniadis y Sedikides, 2021, F-1225); las réplicas de Yoon, Fong y
+  Dimoka resisten cambios de procedimiento y población (2019, F-1226); los incentivos no lo apagan y fuera del
+  laboratorio pesa más. En el INDECOPI, los casos de aseguradoras que aparecen son por llamadas sin consentimiento,
+  exclusiones sin sustento técnico y demoras en pagar; ninguno por anunciar retorno en porcentaje. Veredicto: el
+  ancla resiste, pero más chica; el riesgo regulatorio real es de idoneidad (que la pieza prometa lo que el cliente
+  recibe), no del formato. Confianza: Alta → Media-alta en el ancla; Baja en la sanción por porcentaje; Alta en el
+  costo del dato «a confirmar». Predicción asociada: P13.

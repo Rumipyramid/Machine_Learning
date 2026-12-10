@@ -245,15 +245,21 @@ se quedó con ella al menos cuatro años (F-1196, 🟢A). Y un meta-análisis de
 promedio muy pequeño (d ≈ −0,09) que se apaga al terminar, salvo el cambio de arquitectura de la elección (F-1197,
 🟢A). Para Rimac: preseleccionar una cobertura con salida libre vale más que diez mensajes; y es también la
 palanca con más riesgo regulatorio si el cliente no la ve (tesis 8).
+**[Ledger 2026-12-10]** El primer dato del ledger de opción por defecto dentro de seguros de salud: en el mercado de
+Massachusetts, mantener inscrita por defecto a la gente que iba a perder su plan redujo la pérdida de cobertura
+(F-1211, 🟢A, cuasiexperimento). Y en vida individual, las primas por débito automático caducan menos (F-1210, 🔵B),
+aunque eso es correlación: quien elige débito puede ser otro tipo de cliente. Para la renovación: dejar la
+continuidad y el pago automático como opción por defecto, con salida fácil, es la palanca con mejor evidencia.
 - **Evidencia:** F-19 (🟢A, marco i-frame/s-frame), F-23 (🟢A, RCT de campo
   telemático, N=1,449, preregistrado — re-registrado también como F-442, mismo estudio),
-  F-166/F-167 (🟠D, techo de adopción/confianza en UK)
+  F-166/F-167 (🟠D, techo de adopción/confianza en UK), F-1195 a F-1197 (🟢A, opción por defecto),
+  F-1211 (🟢A, retención por defecto en seguro de salud), F-1210 (🔵B, débito automático y caducidad, correlacional)
 - **Confianza:** Alta en que el producto funciona donde se adopta y en que el efecto persiste
   más allá de la ventana activa de monitoreo; Media en la velocidad de adopción masiva sin
   trabajar antes la confianza de entrada. El mecanismo validado es feedback+incentivo, no
   pricing dinámico real — no generalizar automáticamente de uno a otro. Pendiente: verificar
   conflicto de interés del financiador del RCT antes de usarlo como prueba neutral en un deck.
-- **Actualizado:** 2026-12-09
+- **Actualizado:** 2026-12-10
 
 ### 8. El riesgo regulatorio por contacto comercial no consentido en seguros peruanos ya no es teórico — es expediente activo, y ya tocó a Rimac directamente
 INDECOPI fiscaliza con IA más de 7 millones de audios de llamadas comerciales al
@@ -546,17 +552,32 @@ hipotético. Información "a confirmar" (montos/plazos sin cerrar) visible en pi
 llegan al cliente reduce de forma medible tanto la confianza en la fuente como la
 disposición a comprar: no es un detalle de producción pendiente, es una fuga de
 conversión y un riesgo regulatorio a la vez, con el mismo origen.
+**Reto del 2026-12-10 (resiste con matiz):** el ancla existe, pero es más chica de lo que
+sugiere el titular. Un meta-análisis de 53 estudios sobre disposición a pagar da un efecto
+moderado, menor que el de los primeros estudios, y los autores piden leerlo como techo
+(F-1225); las réplicas resisten cambios de procedimiento y población (F-1226). Que el efecto
+sea mayor fuera del laboratorio y con anclas no aleatorias juega a favor de la tesis: un
+«170%» puesto a propósito es justo ese caso. Lo que no apareció es una sanción del INDECOPI
+por expresar retorno en porcentaje en vez de monto: los casos que se encuentran en seguros son
+por llamadas sin consentimiento, exclusiones sin sustento o demoras en pagar. Jugada que
+queda: el riesgo real no es el porcentaje en sí, es la distancia entre lo que promete la pieza
+y lo que recibe el cliente (idoneidad). Mostrar siempre el monto en soles junto al porcentaje
+cierra ese hueco sin perder el ancla.
 - **Evidencia:** F-175 (🟢A, efecto de anclaje), F-172 (🔵B, modelo NAIC, EE.UU. — no
   aplicable directo en Perú), F-173 (🔵B, lineamientos Indecopi, sí aplicable), F-174
   (🟠D, caso BBVA vía prensa sobre resolución oficial), F-176 (🟢A, info incompleta →
-  menos confianza y disposición a comprar), F-177 (🟠D, cifra direccional de abandono)
-- **Confianza:** Alta en que el patrón (cifra % headline + condición chica + dato "a
+  menos confianza y disposición a comprar), F-177 (🟠D, cifra direccional de abandono),
+  F-1225 (🟢A, meta-análisis: anclaje moderado, techo), F-1226 (🟢A, réplicas: el ancla resiste)
+- **Confianza (2026-12-10):** Media-alta en el poder persuasivo del ancla (existe y resiste,
+  pero su tamaño es moderado); Alta en que el dato «a confirmar» visible resta confianza;
+  Baja en que el INDECOPI sancione el porcentaje por sí mismo (no hay caso peruano). Texto
+  anterior: Alta en que el patrón (cifra % headline + condición chica + dato "a
   confirmar" visible) es simultáneamente el de mayor poder persuasivo y el de mayor
   riesgo regulatorio-reputacional. Media en si Indecopi sancionaría específicamente el
   caso "% vs. monto" — F-173 no se investigó al mismo nivel de detalle que F-172 (que es
   de EE.UU.); no tratar como bloqueante legal cierto en Perú sin verificación adicional
   del marco peruano en ese punto específico.
-- **Actualizado:** 2026-07-21
+- **Actualizado:** 2026-12-10
 
 ### 16. El asesor de seguros no desaparece con la venta digital — se redistribuye por complejidad de producto, y el reclamo (no la venta) es donde lo 100%-digital falla más
 Investigación 360° (`/trinidad`) sobre si la tecnología elimina al intermediario da un
@@ -639,6 +660,10 @@ no la conversión digital pura; un 20% de cierre digital no es fracaso del canal
   que el patrón (confianza sube con broker, bancaseguros domina, digital-first vía
   corredores gana sobre D2C puro) ya está documentado en tres mercados/regiones
   independientes (Corea/China, EE.UU./HK, LATAM).
+- **[Ledger 2026-12-10]** Sobre el asesor con IA: BCG estima 30-50% más productividad (F-1220, 🟡C, sin estudio
+  controlado), pero los únicos experimentos de campo dan de cero a +16% según cuánto agregue la IA a lo que ya se
+  hacía, y en comercio electrónico, no en seguros (F-1221, 🟡C, preprint). El asesor se queda; cuánto rinde con IA
+  está por medir. No cambia la confianza.
 - **Actualizado:** 2026-12-01 (sube la transferencia a Perú con F-1115; la confianza no cambia: sigue Alta en la dirección y Media en las cifras, porque el dato nuevo es gremial y de alcance mixto)
 
 ### 17. La rentabilidad real del seguro de salud no viene de suscribir riesgo — viene de integrarse verticalmente con farmacia/PBM, y el costo especializado (GLP-1) es hoy el driver más agudo
@@ -669,7 +694,11 @@ planes de salud lo rankean como prioridad #1 de manejo de costo.
   prensa/consultora); la extrapolación a que el mismo mecanismo aplicaría en Perú es
   **instinto** — no hay dato peruano de márgenes de aseguradora de salud vs. margen de
   farmacia en este ledger todavía.
-- **Actualizado:** 2026-07-23
+**[Ledger 2026-12-10]** Primera señal latinoamericana del mismo patrón: en Porto Seguro (Brasil), salud, banco y
+servicios ya son cerca de la mitad del resultado de 2025, mientras el seguro tradicional creció 3% en el cuarto
+trimestre (F-1222, 🟡C, resultados leídos por prensa). No es integración con farmacia, pero sí la misma lógica: la
+utilidad se mueve al negocio adyacente. No cambia la confianza: es un caso y viene por prensa.
+- **Actualizado:** 2026-12-10
 
 ### 18. El playbook de venta de RIMAC mezclaba una técnica real de persuasión conductual con una heurística de ventas sin base científica, vendidas como si fueran del mismo tipo
 Auditoría dedicada (2026-07-24, a pedido del usuario) del Bloque 4 del Playbook del Asesor —
@@ -1331,11 +1360,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 372 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 375 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 369 débiles,
+> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 372 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1374,10 +1403,10 @@ Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen med
 ### 5. Asociación no es efecto: buscar la selección y el contrafactual
 Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalonados que no controlan la tendencia del tiempo y paneles que comparan estímulos distintos: muchas cifras de impacto son selección o diseño, no efecto. Cuando dos análisis serios del mismo dato discrepan, lo honesto es decir «en disputa».
 **Cómo se usa:** ¿Con quién se compara y quién no recibió la intervención? Sin contrafactual creíble, la cifra es un techo, no un efecto.
-- **Casos (8):** 15, 55, 71, 87, 180, 218, 269, 338
+- **Casos (9):** 15, 55, 71, 87, 180, 218, 269, 338, 375
 - **Fuentes más sólidas:** F-59 (A), F-237 (A), F-420 (A), F-434 (A), F-514 (A), F-646 (A)
-- **Solidez:** provisional — 0 de 8 casos con lectura completa
-- **Último caso:** 338 (2026-11-28)
+- **Solidez:** provisional — 0 de 9 casos con lectura completa
+- **Último caso:** 375 (2026-12-10)
 
 ### 6. Laboratorio, campo y negocio son tres pruebas distintas
 Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua fría, milisegundos) puede desaparecer cuando el cliente vive el producto o cuando la decisión tiene consecuencia real. La disposición simulada sobreestima la real, y un estudio en una sola empresa puede ser riguroso por dentro y no viajar.
@@ -1390,10 +1419,10 @@ Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua
 ### 7. Quien publica la cifra tiene un interés: rebajarla, no descartarla
 Un resultado auditado por obligación vale más que una cifra que la empresa publica sobre sí misma. El riesgo que una empresa confiesa en su prospecto suele ser honesto. El ahorro calculado por quien dictó la regla es autoevaluación, y el precio de una venta mide la apuesta del comprador, no el desempeño del activo.
 **Cómo se usa:** Separar el dato del incentivo de quien lo publica y buscar la medición de un tercero.
-- **Casos (11):** 74, 75, 108, 114, 135, 136, 170, 293, 353, 361, 367
+- **Casos (12):** 74, 75, 108, 114, 135, 136, 170, 293, 353, 361, 367, 374
 - **Fuentes más sólidas:** F-115 (A), F-305 (A), F-306 (A), F-429 (A), F-591 (A), F-104 (B)
-- **Solidez:** provisional — 0 de 11 casos con lectura completa
-- **Último caso:** 367 (2026-12-08)
+- **Solidez:** provisional — 0 de 12 casos con lectura completa
+- **Último caso:** 374 (2026-12-10)
 
 ### 8. Un marco, un mapa o una revisión no son un efecto
 Los marcos con nombre propio (CFIR, design thinking, cognición encarnada), las revisiones bibliométricas y las teorías canónicas ordenan un campo, pero no prueban que algo funcione. Muchos ya tienen su literatura de malentendidos o una teoría rival que les ganó en una prueba directa.
@@ -1486,10 +1515,10 @@ Dar elección, fijar precio, cobertura o red de proveedores atrae a unos cliente
 ### 19. La utilidad de un trimestre dice dónde está el ciclo, no cuánto dura
 Un combined ratio sano, un salto de utilidad o el crecimiento de un segmento pueden ser ciclo, mezcla de productos o una partida de una sola vez. La disciplina de suscripción compra tiempo, no valuación, y la dilución o el churn no publicado desmienten titulares de crecimiento.
 **Cómo se usa:** Comparar contra el año anterior y el promedio de cinco, abrir la línea que generó el número y pedir la cohorte.
-- **Casos (12):** 14, 33, 39, 43, 77, 162, 166, 172, 351, 352, 364, 370
+- **Casos (13):** 14, 33, 39, 43, 77, 162, 166, 172, 351, 352, 364, 370, 373
 - **Fuentes más sólidas:** F-198 (A), F-303 (A), F-304 (A), F-428 (A), F-449 (A), F-33 (B)
-- **Solidez:** provisional — 0 de 12 casos con lectura completa
-- **Último caso:** 370 (2026-12-09)
+- **Solidez:** provisional — 0 de 13 casos con lectura completa
+- **Último caso:** 373 (2026-12-10)
 
 ### 20. El ahorro depende del incentivo del proveedor, no del canal
 Mover volumen a un canal barato puede ser fricción disfrazada de éxito. El intermediario financia funciones de mercado, la decisión de seguros grandes la toma el hogar, y la infraestructura no sirve sin el personal que la opera.
@@ -1577,3 +1606,7 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-09** — Entran 74 fuentes (F-1128 a F-1201): Mapfre Perú con pérdida técnica (tesis 11 y 25), diseño
   estratégico y recortes (tesis 21), adulación de la IA (tesis 22 y riesgo nuevo del asesor que adula) y opción por
   defecto (tesis 7, 1 y 5). Reto a la tesis 2: **resiste con matiz** (F-1202, F-1203); P12. Casos 370-372 (F-160, F-1137, F-1019).
+- **2026-12-10** — Entran 21 fuentes (F-1204 a F-1224, sobre todo palancas de valor en seguros): la opción por
+  defecto ya tiene prueba en seguro de salud (tesis 7, F-1211), Porto Seguro repite el patrón del negocio adyacente
+  (tesis 17) y el asesor con IA queda sin medir (tesis 16). Reto a la tesis 15: **resiste con matiz** (F-1225,
+  F-1226); P13. Casos 373-375 (F-34, F-389, F-1017).
