@@ -11260,6 +11260,24 @@
    "autor": "Digital Insurance LatAm (patrocinado por Mapfre)",
    "anio": "2021",
    "huerfana": false
+  },
+  {
+   "id": "F-1225",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Anchoring in Economics: A Meta-Analysis of Studies on Willingness-To-Pay and Willingness-To-Accept (Journal of Behavioral and Experimental E",
+   "autor": "Li, L.; Maniadis, Z.; Sedikides, C.",
+   "anio": "2021",
+   "huerfana": true
+  },
+  {
+   "id": "F-1226",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The robustness of anchoring effects on preferential judgments (Judgment and Decision Making, 14(4):470-487)",
+   "autor": "Yoon, S.; Fong, N. M.; Dimoka, A.",
+   "anio": "2019",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -20285,7 +20303,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-09",
+  "generado": "2026-12-10",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -20670,6 +20688,15 @@
      "C": 15,
      "B": 3,
      "D": 4
+    }
+   },
+   {
+    "fecha": "2026-12-10",
+    "nuevas": 2,
+    "acumuladas": 1225,
+    "AB": 2,
+    "rigor": {
+     "A": 2
     }
    }
   ],
@@ -26148,7 +26175,45 @@
      "cites": 485
     },
     "fecha": "2026-12-09",
-    "commit": "e9e228c",
+    "commit": "f4415e2",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1225,
+    "rigor": {
+     "B": 211,
+     "A": 401,
+     "C": 282,
+     "D": 266,
+     "?": 15,
+     "E": 50
+    },
+    "nodes": 32,
+    "outputs": 5,
+    "wikilinks": 250,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1178,
+    "diseno": {
+     "hyp": {
+      "abierta": 16,
+      "parcial": 14,
+      "refutada": 4,
+      "respaldada": 2
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 9,
+     "lines": 1128,
+     "cites": 485
+    },
+    "fecha": "2026-12-10",
+    "commit": "03e1131",
     "fuente": "git"
    }
   ],
