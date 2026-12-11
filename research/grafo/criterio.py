@@ -4,7 +4,8 @@
 Herramienta determinista del **Criterio de Mu** (`.claude/skills/criterio/`). No redacta ni opina: pesa.
 Dada la pregunta y la primera respuesta, calcula con reglas fijas:
 
-  1. QUÉ CITÓ    fuentes citadas que existen, códigos inventados, rigor y profundidad de lectura de lo citado
+  1. QUÉ CITÓ    fuentes citadas que existen, códigos inventados, rigor, cómo se leyó cada una y si sigue vigente
+                 (research/fuentes/fichas_meta.json: reemplazadas, cifras que no deben usarse, preprints, coyuntura vencida)
   2. QUÉ ESTIRÓ  frases con cifras o palabras absolutas sin ninguna fuente al lado
   3. QUÉ HAY     lo que el cerebro tiene sobre la pregunta: fuentes, hipótesis, desacuerdos abiertos, lecciones
                  (heurísticas) de El Lobo y temas del backlog de Mu sin buena respuesta
@@ -27,7 +28,7 @@ import build_corpus as bc  # noqa: E402
 import papisa  # noqa: E402  (mismo filtro por palabras clave: raices + puntaje)
 
 NIVELES = {
-    "firme": "Firme: la respuesta se apoya en 3 o más fuentes del registro, al menos la mitad de rigor A o B y al menos 2 directamente relevantes para la pregunta, sin códigos inventados, sin desacuerdos abiertos sobre lo citado y con a lo más una afirmación fuerte sin fuente.",
+    "firme": "Firme: la respuesta se apoya en 3 o más fuentes vigentes del registro, al menos la mitad de rigor A o B (un preprint no cuenta como A o B) y leídas al menos en su resumen oficial, y al menos 2 directamente relevantes para la pregunta; sin citar fuentes reemplazadas ni cifras que el registro dice no usar, sin códigos inventados, sin desacuerdos abiertos sobre lo citado y con a lo más una afirmación fuerte sin fuente.",
     "parcial": "Parcial: hay respaldo, pero incompleto (pocas fuentes, fuentes débiles, desacuerdos abiertos o la respuesta no usó lo que el cerebro tiene).",
     "heuristica": "Solo heurística: el cerebro no tiene fuentes sobre esto; solo lecciones de criterio del equipo. Se puede ofrecer como intuición declarada, nunca como respuesta.",
     "sin_base": "Sin base: el cerebro no tiene fuentes, lecciones ni hipótesis sobre esto. Lo honesto es decir que no hay respuesta.",
@@ -86,9 +87,16 @@ def balanza(pregunta, respuesta):
     citadas = list(dict.fromkeys(re.findall(r"\bF-\d{1,4}\b", respuesta)))
     validas = [c for c in citadas if c in fuentes]
     inventadas = [c for c in citadas if c not in fuentes]
-    ab = [c for c in validas if fuentes[c]["rig"] in ("A", "B")]
+    # Calidad por ficha: una fuente reemplazada o cuya cifra el registro dice no usar no cuenta como respaldo
+    no_vigentes = [c for c in validas if fuentes[c].get("est", "vigente") != "vigente"]
+    utiles = [c for c in validas if c not in no_vigentes]
+    ab = [c for c in utiles if fuentes[c]["rig"] in ("A", "B") and not fuentes[c].get("pre")]
+    preprints = [c for c in utiles if fuentes[c].get("pre")]
     debiles = [c for c in validas if fuentes[c]["rig"] in ("D", "E")]
-    a_medias = [c for c in validas if not fuentes[c]["deep"]]
+    poco_leidas = [c for c in ab if fuentes[c].get("lec", "sin_dato") in ("fragmento", "ficha", "sin_dato")]
+    a_medias = [c for c in utiles if fuentes[c].get("lec", "sin_dato") == "resumen"]
+    hoy = dt.date.today().isoformat()
+    vencidas = [c for c in utiles if fuentes[c].get("rev") and fuentes[c]["rev"] < hoy]
     disp = [t for t in tens if t["abierta"] and t["f"] in set(validas)]
     claves5 = {w[:5] for w in papisa.raices(pregunta)} - {g[:5] for g in GENERICAS}
     anio = dt.date.today().year
@@ -123,7 +131,8 @@ def balanza(pregunta, respuesta):
         nivel = "sin_base"
     elif not pertinentes and rel == 0:
         nivel = "heuristica"
-    elif (len(validas) >= 3 and len(ab) >= math.ceil(len(validas) / 2) and len(directas) >= 2
+    elif (len(utiles) >= 3 and len(ab) >= math.ceil(len(utiles) / 2) and len([c for c in directas if c in utiles]) >= 2
+          and len(poco_leidas) <= len(ab) / 2 and not no_vigentes
           and not disp and not inventadas and len(sin_fuente) <= 1):
         nivel = "firme"
     else:
@@ -134,6 +143,18 @@ def balanza(pregunta, respuesta):
         camino.append(f"Corregir la respuesta: cita {', '.join(inventadas)}{', que no existe' if len(inventadas) == 1 else ', que no existen'} en el registro de fuentes.")
     if lejanas:
         camino.append(f"Retirar o reemplazar {', '.join(lejanas[:3])}: no estudia{'n' if len(lejanas) > 1 else ''} lo que se pregunta.")
+    for c in no_vigentes[:2]:
+        f = fuentes[c]
+        if f.get("est") == "reemplazada" and f.get("rpor"):
+            camino.append(f"Citar {f['rpor']} en vez de {c}: el registro la marca como reemplazada por un dato más nuevo.")
+        else:
+            camino.append(f"Retirar {c} como dato: su ficha advierte que esa cifra no debe usarse (eco de cita o premisa sin estudio).")
+    if vencidas:
+        camino.append(f"Comprobar si {', '.join(vencidas[:3])} sigue{'n' if len(vencidas) > 1 else ''} vigente{'s' if len(vencidas) > 1 else ''}: es un dato de coyuntura registrado hace más de un año.")
+    if poco_leidas:
+        camino.append(f"Leer al menos el resumen oficial de {', '.join(poco_leidas[:3])}: hoy solo se tiene su ficha o un fragmento, y así no sostiene una respuesta firme.")
+    if preprints:
+        camino.append(f"Tratar {', '.join(preprints[:3])} como preliminar: no ha pasado revisión por pares.")
     if validas and not directas:
         ctx = [c for c in CONTEXTOS if any(c[0] in relev[v][1] for v in pertinentes)]
         if ctx:
@@ -154,7 +175,7 @@ def balanza(pregunta, respuesta):
     if validas and len(debiles) > len(validas) / 2:
         camino.append(f"Buscar la fuente primaria detrás de {', '.join(debiles[:3])}: hoy son notas de prensa u opiniones.")
     if a_medias:
-        camino.append(f"Leer a fondo {', '.join(a_medias[:3])}: solo se leyó su resumen o no pasó por el análisis de relaciones.")
+        camino.append(f"Leer a fondo {', '.join(a_medias[:3])}: solo se leyó su resumen.")
     for t in disp[:1]:
         camino.append(f"Resolver el desacuerdo abierto de {t['f']} (\"{t['s']}\" {t['p']} \"{t['o']}\") antes de afirmar en esa dirección.")
     for h in L["vivo"][:1]:
@@ -162,7 +183,8 @@ def balanza(pregunta, respuesta):
             camino.append(f"Correr la prueba pendiente de la idea {h['id']}: {h['prueba'][:160]}")
 
     return {"pregunta": pregunta, "nivel": nivel, "nivel_txt": NIVELES[nivel],
-            "citadas": {"validas": validas, "inventadas": inventadas, "ab": ab, "debiles": debiles, "a_medias": a_medias},
+            "citadas": {"validas": validas, "inventadas": inventadas, "ab": ab, "debiles": debiles, "a_medias": a_medias,
+                        "no_vigentes": no_vigentes, "poco_leidas": poco_leidas, "preprints": preprints, "vencidas": vencidas},
             "relevancia": {"global": rel_global, "directas": directas, "cercanas": cercanas, "lejanas": lejanas,
                            "detalle": {c: {"grado": g, "motivo": m} for c, (g, m) in relev.items()}},
             "disputas": [{"f": t["f"], "s": t["s"], "p": t["p"], "o": t["o"], "estado": t["estado"]} for t in disp],
@@ -186,7 +208,9 @@ def main():
     C, K = B["citadas"], B["cerebro"]
     print(f"# Balanza del Criterio — {a.pregunta}\n")
     print(f"**Nivel (techo): {B['nivel'].upper()}** — {B['nivel_txt']}\n")
-    print(f"## 1. Qué citó la respuesta\n- válidas: {', '.join(C['validas']) or 'ninguna'} · A-B: {len(C['ab'])} · D-E: {len(C['debiles'])} · leídas solo en resumen: {len(C['a_medias'])}")
+    print(f"## 1. Qué citó la respuesta\n- válidas: {', '.join(C['validas']) or 'ninguna'} · A-B: {len(C['ab'])} · D-E: {len(C['debiles'])} · leídas solo en resumen: {len(C['a_medias'])} · A-B sin resumen leído: {len(C['poco_leidas'])}")
+    if C["no_vigentes"]:
+        print(f"- ⚠️ reemplazadas o con cifra que no debe usarse: {', '.join(C['no_vigentes'])}")
     if C["inventadas"]:
         print(f"- ⚠️ códigos que NO existen en el registro: {', '.join(C['inventadas'])}")
     RV = B["relevancia"]

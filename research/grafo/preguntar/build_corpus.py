@@ -30,6 +30,7 @@ import privacidad  # noqa: E402  (documentos con riesgo de privacidad de RIMAC)
 ABIERTAS = {"en_disputa", "sin_verificar", "mecanismo_en_disputa"}
 NODES = ROOT / "research" / "_nodes"
 LEDGER = ROOT / "research" / "fuentes" / "codice.md"
+META = ROOT / "research" / "fuentes" / "fichas_meta.json"  # calidad por ficha (fichas_meta.py)
 OUT = Path(__file__).resolve().parent / "mu-corpus.json"
 MAX = 1800
 # Secciones que son índice, traslado administrativo o registro, no conocimiento sustantivo
@@ -162,6 +163,14 @@ def nodos_por_fuente():
     return {k: sorted(v) for k, v in mapa.items()}
 
 
+def meta_fichas():
+    """Calidad por ficha (cómo se leyó, si sigue vigente, si es preprint). Sin el archivo, ninguna ficha trae metadatos."""
+    try:
+        return json.loads(META.read_text(encoding="utf-8"))["fichas"]
+    except (OSError, ValueError, KeyError):
+        return {}
+
+
 def grafo(fuentes):
     """Anota cada ficha con lo que el grafo sabe de ella y devuelve contradicciones y discrepancias."""
     tri = [json.loads(l) for l in (REL / "triples.jsonl").read_text(encoding="utf-8").splitlines() if l]
@@ -191,12 +200,19 @@ def grafo(fuentes):
             "abierta": e == "sin_resolver" or e in ABIERTAS,
         })
     por_fuente = nodos_por_fuente()
+    meta = meta_fichas()
     for f in fuentes:
         f["rig"] = rigor(f["rigor"])
         f["y"] = year(f["anio"])
         f["sem"] = f["id"] in sem
         f["deep"] = bool(lec.get(f["id"], {"ficha"}) - {"ficha"})
         f["nodos"] = por_fuente.get(f["id"], [])
+        m = meta.get(f["id"], {})
+        f["lec"] = m.get("lectura", "sin_dato")  # completa · resumen · fragmento · ficha · sin_dato
+        f["est"] = m.get("estado", "vigente")  # vigente · reemplazada · no_usar_como_dato
+        f["rpor"] = m.get("reemplazada_por") or ""
+        f["pre"] = bool(m.get("preprint"))
+        f["rev"] = m.get("revisar_antes") or ""  # dato de coyuntura: revisar si sigue vigente después de esta fecha
     disc = [{"f": d["f"], "detalle": d["detalle"]} for d in est["discrepancias"] if d.get("estado") != "cerrada"]
     return tens, disc
 

@@ -127,3 +127,8 @@ jobs:
 
       - name: Probar el motor automático de Mu (cascada de modelos sin clave)
         run: node research/grafo/preguntar/prueba_motor.cjs research/grafo/preguntar/motor.js
+
+      - name: Criterio de Mu - la página y criterio.py pesan igual, y una fuente no vigente nunca sale firme
+        run: |
+          python3 research/grafo/preguntar/build_corpus.py
+          python3 research/grafo/preguntar/prueba_criterio.py
