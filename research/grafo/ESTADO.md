@@ -10,11 +10,11 @@
 |---|---|---|
 | Nodes (`_nodes/`) | 32 | 10,231 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1244 | 🟢A 403 · 🔵B 215 · 🟡C 289 · 🟠D 272 · 🔴E 50 · otras/sin clasificar 15 |
+| Fuentes en el ledger | 1247 | 🟢A 404 · 🔵B 216 · 🟡C 289 · 🟠D 273 · 🔴E 50 · otras/sin clasificar 15 |
 | Aristas wikilink (node→node) | 250 | recíprocas: 250 de 250 (100%) |
-| Fuentes citadas por ≥1 node | 1197 de 1244 | 96% del ledger; **47 viven solo en el ledger** |
+| Fuentes citadas por ≥1 node | 1197 de 1247 | 96% del ledger; **50 viven solo en el ledger** |
 | Fuentes citadas por ≥2 nodes (transversales) | 241 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1244 fuentes (90%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1247 fuentes (89%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -103,7 +103,7 @@
 | 2026-12-08 | 70 | 1193 | 29 | ██████████████████ |
 | 2026-12-09 | 30 | 1223 | 11 | ████████ |
 | 2026-12-10 | 2 | 1225 | 2 | █ |
-| 2026-12-11 | 19 | 1244 | 6 | █████ |
+| 2026-12-11 | 22 | 1247 | 8 | ██████ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -165,7 +165,7 @@
 | 2026-12-08 | `c41954a` | 1200 | 31 | 5 | 238 | 1158 | 1125 | 16 | 20 | 22 |
 | 2026-12-09 | `f4415e2` | 1223 | 32 | 5 | 250 | 1178 | 1128 | 16 | 20 | 22 |
 | 2026-12-10 | `bb53e3b` | 1225 | 32 | 5 | 250 | 1178 | 1128 | 16 | 20 | 22 |
-| 2026-12-11 | `49c1c7e` | 1244 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
+| 2026-12-11 | `10f5914` | 1247 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -179,7 +179,7 @@
 | M4 Falsabilidad ejercida (diseño) | 75% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
 | M6 Integración (diseño↔resto) | 17/23 nodes enlazados; 16 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
-| M7 Lectura profunda (Lobo) | 376 fuentes leídas = 30% del ledger (0 con texto completo); 375 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
+| M7 Lectura profunda (Lobo) | 379 fuentes leídas = 30% del ledger (0 con texto completo); 378 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
 | M8 Uso externo (`impacto.json`) | 44 preguntas · 1 personas · 1 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
 ## 5. Auditoría de integridad (fallas reales, sin maquillar)

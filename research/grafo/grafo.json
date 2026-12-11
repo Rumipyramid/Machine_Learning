@@ -11449,6 +11449,33 @@
    "autor": "Infragistics (documento técnico de proveedor de componentes de interfaz)",
    "anio": "s.f.",
    "huerfana": false
+  },
+  {
+   "id": "F-1306",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Reply to Maier et al., Szaszi et al., and Bakdash and Marusich: The present and future of choice architecture research (*PNAS* 119(31); DOI ",
+   "autor": "Mertens, S.; Herberz, M.; Hahnel, U. J. J.; Brosch, T.",
+   "anio": "2022",
+   "huerfana": true
+  },
+  {
+   "id": "F-1307",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Scaling Nudges: The Roles of Baseline Motivation and Substitution Effects (documento de trabajo; versión SSRN «Scaling Nudges: Who Moves and",
+   "autor": "Saccardo, S.; Dai, H. et al.",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1308",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Fitch downgrades US P&C outlook to deteriorating for 2027 / Fitch keeps global reinsurance outlook deteriorating for 2027",
+   "autor": "Fitch Ratings (vía Reinsurance News, Insurance Journal y Captive.com)",
+   "anio": "2026",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -21007,14 +21034,14 @@
    },
    {
     "fecha": "2026-12-11",
-    "nuevas": 19,
-    "acumuladas": 1244,
-    "AB": 6,
+    "nuevas": 22,
+    "acumuladas": 1247,
+    "AB": 8,
     "rigor": {
      "C": 7,
-     "D": 6,
-     "B": 4,
-     "A": 2
+     "D": 7,
+     "B": 5,
+     "A": 3
     }
    }
   ],
@@ -26535,12 +26562,12 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1244,
+    "fuentes": 1247,
     "rigor": {
-     "B": 215,
-     "A": 403,
+     "B": 216,
+     "A": 404,
      "C": 289,
-     "D": 272,
+     "D": 273,
      "?": 15,
      "E": 50
     },
@@ -26570,7 +26597,7 @@
      "cites": 492
     },
     "fecha": "2026-12-11",
-    "commit": "49c1c7e",
+    "commit": "10f5914",
     "fuente": "git"
    }
   ],

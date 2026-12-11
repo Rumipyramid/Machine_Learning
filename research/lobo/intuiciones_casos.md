@@ -6575,3 +6575,30 @@ F-1017 (Cerdá y colegas, *American Journal of Epidemiology* 175(10):1045-1053, 
 - **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
 - **Lectura:** débil
 
+
+### 376. Cuando el vendedor de capacidad está «en deterioro», el comprador negocia
+F-1116 (Fitch, vía prensa especializada, 2026). Fitch mantiene la perspectiva «en deterioro» del reaseguro global para 2027: las primas netas del reaseguro de daños cayeron 6% en el primer semestre de 2026 y espera más bajas de precio, menores que las de 2026, por capital abundante. En diciembre sumó a los daños de EE. UU., con un ratio combinado que pasaría de 92,6% a 96%-97% (F-1308). El sector sigue bien capitalizado: lo que se deteriora es el margen, no la solvencia.
+**Heurística:** «en deterioro» en la boca de una calificadora es una mala noticia para el accionista del reasegurador y una buena para quien le compra. Leer siempre de qué lado de la mesa está uno antes de alarmarse con la perspectiva de un sector.
+- **Fuente:** F-1116 (🟠D según el ledger; prensa especializada sobre informe de calificadora), con F-1308 (🟠D) que la actualiza
+- **Leído a fondo:** 2026-12-11 (`WebSearch`; notas de Insurance Business, Reinsurance News y Captive.com; informe original no abierto; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la jugada reformulada de la tesis 11 (comprar capacidad barata para el paramétrico) y la predicción P1. No cambia ninguna confianza.
+- **Heurística madre:** 19 (La utilidad de un trimestre dice dónde está el ciclo, no cuánto dura)
+- **Lectura:** débil
+
+### 377. El taller de diseño enseña; adoptar es otra cosa
+F-1134 (Azzolini, Doppio, Mion, Quarto Russo y Tomelleri; FBK-IRVAPP, documento de trabajo 2024-01). Ensayo aleatorio con 190 pymes de 7 países europeos en 2021: las sorteadas a un sprint de diseño de dos días supieron más del método (+19% según el resumen del proyecto), pero no aumentó de forma significativa su intención de usarlo en la empresa. Los autores lo atribuyen a límites organizacionales y financieros de las pymes. Hay una versión posterior arbitrada del mismo ensayo.
+**Heurística:** una capacitación en diseño mide lo que la gente aprende, y lo que importa es lo que la empresa cambia. Si el estudio solo puede mostrar conocimiento, el éxito del programa está por probar; y el freno suele estar en quién paga y quién decide, no en el método.
+- **Fuente:** F-1134 (🔵B según el ledger; ensayo registrado, resultados autodeclarados)
+- **Leído a fondo:** 2026-12-11 (`WebSearch`; resumen del documento de trabajo en IRVAPP y CORDIS; tablas no vistas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** responde en parte el tema del backlog de Mu sobre la relevancia actual del diseño estratégico: el diseño se aprende rápido y se adopta despacio, y eso apoya la tesis 21 (argumentar por mecanismo y por poder). No cambia ninguna confianza.
+- **Heurística madre:** 24 (Probar si funciona y si se puede implementar, a la vez y antes de escalar)
+- **Lectura:** débil
+
+### 378. La fricción de comparar vale más que la información disponible
+F-1125 (Kling, Mullainathan, Shafir, Vermeulen y Wrobel, *QJE* 127(1), 2012). En Medicare Parte D, a un grupo de jubilados se le mandó una carta con el costo personalizado de su plan y del más barato; al control, solo la dirección del sitio web donde estaba la misma información. Cambiaron de plan 28% contra 17%, y el costo esperado bajó unos US$100 al año. La información era pública para los dos grupos; lo que cambió fue quién hacía la cuenta.
+**Heurística:** «la información ya está en la web» no es un argumento: el costo de comparar es en sí la barrera. En seguros, la renovación es el momento de mandar la cuenta hecha, en dinero y para esa persona, no un enlace.
+- **Fuente:** F-1125 (🟢A según el ledger; experimento de campo aleatorio, revista arbitrada)
+- **Leído a fondo:** 2026-12-11 (ficha del ledger y resumen NBER ya visto en el reto del 12-08; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la versión matizada de la tesis 1 (la divulgación personalizada en dinero sí mueve) y la predicción P11. No cambia ninguna confianza.
+- **Heurística madre:** 9 (Informar no convierte: la estructura y la tarea sí)
+- **Lectura:** débil

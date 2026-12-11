@@ -207,7 +207,23 @@ nuevos, ninguno cambia la dirección de la tesis, pero la profundizan:
 - **Confianza:** Alta — ahora sostenida por tres metodologías independientes que convergen
   en la misma conclusión, con el caveat explícito de que el corpus agregado más reciente
   (Hu et al.) es de calidad mediocre.
-- **Actualizado:** 2026-07-22
+**[Reto 2026-12-11: resiste con matiz en sus dos mitades]** Busqué evidencia en contra de las dos frases de la tesis.
+Contra «no hay efecto promedio»: los autores del meta-análisis original responden que, aun con sesgo de publicación
+severo, el efecto queda en d=0,08, no en cero, y que la variación entre estudios sigue siendo grande después de
+corregir (Mertens y colegas, *PNAS* 2022, F-1306); y los 1,4 puntos de las unidades de gobierno (F-21) son chicos pero
+reales. Contra «testear en la propia población es el estándar»: la prueba propia también miente si se detiene al ver
+el primer resultado bonito (los falsos descubrimientos pasan de 33% a 40% en 2.101 pruebas reales, F-918), y el
+efecto es menor en la gente con poca motivación de partida y se encoge cuando se mide el resultado amplio en vez del
+clic, porque la conducta se traslada de un lado a otro (Saccardo, Dai y colegas, 2025, 111 ensayos con ~22 millones
+de personas, F-1307). Veredicto: «el efecto promedio es casi nulo, salvo la opción por defecto (F-910, d=0,68)» y
+«probar en casa, pero con la prueba registrada antes, tamaño fijado, resultado amplio y cortes por motivación». Lo
+que cae es la versión ingenua de la prueba propia, no la tesis.
+- **Evidencia del reto:** F-1306 (🟢A, réplica revisada por pares), F-1307 (🔵B, documento de trabajo con datos de
+  campo masivos), F-918 (🔵B), F-910 (🟢A)
+- **Confianza (2026-12-11):** Alta en «no copiar el tamaño del efecto de un paper». Media-alta en «no hay efecto
+  promedio»: es casi nulo, no nulo, y la opción por defecto es la excepción robusta. Media en que la prueba propia
+  sea suficiente sin protocolo: sin registro previo y sin resultado amplio, repite los errores del paper.
+- **Actualizado:** 2026-12-11 (reto)
 
 ### 7. El diseño de producto embebido (s-frame) gana sobre el nudge cosmético (i-frame) — pero la telemática tiene techo de confianza incluso donde funciona
 El caso UBI (seguro por uso) con outcome telemático real —no autoreportado—
@@ -441,6 +457,11 @@ testeo** que esta tesis exige, no solo la precisión del modelo:
 - **Confianza:** Alta (sin cambio — el mecanismo central de la tesis se sostiene; lo nuevo es que
   cada estrategia de testeo del piloto tiene su propio costado de rigor/controversia que había que
   declarar, no solo citarla como "la literatura ya tiene el playbook")
+- **[Ledger 2026-12-11]** La complacencia con la automatización aparece en novatos y en expertos, no se cura con
+  práctica simple y produce errores por omisión y por comisión cuando la ayuda falla a veces (Parasuraman y Manzey,
+  2010, F-1302, 🟢A). Para el triage: el riesgo no es solo prometer precisión, es que el químico farmacéutico deje de
+  mirar. El piloto tiene que medir cuántas veces el humano corrige a la IA, no solo cuántas acierta la IA. Confianza
+  sin cambio.
 
 ### 11. El ciclo de rentabilidad del seguro global ya pasó su pico y el reaseguro se ablanda — es momento de comprar capacidad barata, no de jugar defensivo
 Combined ratio P&C de EE.UU. en 91.9% con la mayor ganancia de suscripción en 25
@@ -468,7 +489,14 @@ catástrofe en el segundo semestre endurezca otra vez el mercado.
 - **Confianza:** Baja en «el ciclo está en su mejor momento» (dato vencido: el pico ya pasó y el reaseguro
   se ablanda). Media en la jugada reformulada: comprar reaseguro barato para lanzar el paramétrico ahora,
   que se apoya en prensa (D) y en la lectura de negocio, no en una fuente A o B.
-- **Actualizado:** 2026-12-09
+**[Ledger 2026-12-11]** El ciclo peruano confirma la lectura reformulada. El sistema ganó 9% menos en 2025 que en
+2024 (F-1227, 🟡C) y rebota en 2026: +13,4% a setiembre, pero lo sostienen las inversiones y el alza se concentra en
+Pacífico (F-1229, F-1230, 🟠D, cifras de la SBS por un analista en red social). Mapfre en Latinoamérica sube su ratio
+combinado a 101% por clima (F-1234, 🟡C), y Fitch pasa a «en deterioro» a los daños de EE. UU. para 2027, con ratio
+de 96%-97% frente a 92,6% en 2026 (F-1308, 🟠D). Sobre el crecimiento: el «~12% anual hasta 2031» que circula viene de
+una consultora sin método publicado y otra proyecta 8% (F-1235, F-1236, 🟠D); no planificar sobre ninguna de las dos.
+La jugada no cambia y la apuesta P3 (la utilidad viene más de invertir que de suscribir) gana probabilidad.
+- **Actualizado:** 2026-12-11
 
 ### 12. "Menos opciones convierte más" no es una ley general, pero en seguros sí hay un techo — la palanca principal es que el cliente entienda la comparación, y la segunda es quitar opciones dominadas
 **Reformulada el 2026-12-06 tras su primer reto.** En promedio, el efecto de sobrecarga es casi cero (meta-análisis de
@@ -664,7 +692,14 @@ no la conversión digital pura; un 20% de cierre digital no es fracaso del canal
   controlado), pero los únicos experimentos de campo dan de cero a +16% según cuánto agregue la IA a lo que ya se
   hacía, y en comercio electrónico, no en seguros (F-1221, 🟡C, preprint). El asesor se queda; cuánto rinde con IA
   está por medir. No cambia la confianza.
-- **Actualizado:** 2026-12-01 (sube la transferencia a Perú con F-1115; la confianza no cambia: sigue Alta en la dirección y Media en las cifras, porque el dato nuevo es gremial y de alcance mixto)
+- **[Ledger 2026-12-11]** El reclamo es donde se está jugando la supervisión. El INDECOPI confirmó en segunda
+  instancia una sanción a Rímac por no pagar a tiempo una indemnización del SOAT sin haber informado bien al
+  consumidor (F-1237, 🟡C), y la SBS prepublicó reglas para siniestros en estados de emergencia y reportes que separan
+  los rechazos no sustentados (F-1238, 🔵B leído por prensa). Con El Niño encima, el asesor humano en el siniestro
+  deja de ser un costo de servicio y pasa a ser control de riesgo regulatorio. La segunda mitad de la tesis (el reclamo es
+  el punto débil) se apoyaba en evidencia de otros mercados (F-183, 🟡C); ahora tiene caso y norma peruanos y sube
+  a Alta en Perú.
+- **Actualizado:** 2026-12-11 (reclamo bajo supervisión, F-1237 y F-1238). Antes: 2026-12-01 (sube la transferencia a Perú con F-1115; la confianza no cambia: sigue Alta en la dirección y Media en las cifras, porque el dato nuevo es gremial y de alcance mixto)
 
 ### 17. La rentabilidad real del seguro de salud no viene de suscribir riesgo — viene de integrarse verticalmente con farmacia/PBM, y el costo especializado (GLP-1) es hoy el driver más agudo
 Datos oficiales de EE.UU. (mercado que concentra ~80% de las primas de salud privadas
@@ -845,7 +880,15 @@ cauteloso. Esto refuerza, con un dato adicional propio, el patrón central de es
 confirma que las cinco cifras de ROI de diseño ya desmontadas siguen circulando sin que nadie las
 retire — "no rota, acumula". El mercado no se autocorrige; el filtro tiene que ser interno, cada vez
 que una cifra bonita entra al ledger.
-- **Actualizado:** 2026-12-09
+**[Ledger 2026-12-11]** Tres piezas nuevas, las tres a favor del mecanismo. Primera, una cifra que sí resiste: un
+estudio de eventos con 264 premios de diseño encontró que la bolsa sube alrededor de 1% en dos días, más en
+empresas chicas (Xia, Singhal y Zhang, 2016, F-1301, 🟢A). Es chica, pero es causal y es lo que se puede defender en
+un comité. Segunda, el «$1 en UX rinde $100» se rastrea hasta un reporte de Forrester de 2013 y antes a Tom Gilb e
+IBM, no al de 2016 que se suele citar (F-1305, 🟠D): otra cifra viajera. Tercera, el mercado de la profesión se
+estrecha: la proyección oficial de empleo de diseñadores gráficos en EE. UU. pasa de +2% a −2% (F-1304, 🔵B), y
+Figma cae en bolsa porque la IA le baja el margen de 86% a 82% (F-1300, 🟠D). El valor del diseño se defiende hoy con
+efecto medido y con quién captura el margen, no con multiplicadores. Confianza sin cambio (Alta).
+- **Actualizado:** 2026-12-11
 
 ### 22. La personalización con IA puede reducir la conversión en vez de aumentarla cuando el dato es sensible — riesgo directo para telemática/UBI y para cualquier asesor conversacional de Rimac
 La misma investigación 360° encuentra evidencia de campo (no solo laboratorio) de que el consejo
@@ -978,6 +1021,9 @@ quien la lea como éxito del negocio asegurador lee mal.
 - **[Matiz 2026-10-04]** F-481/F-509/F-510 (Q2 2026): Root 92,1% pero prima −1%, acción −10%; Lemonade loss ratio
   bruto 60% (7 pp de desarrollo favorable) con pérdida neta de US$43 M y acción −24%. El mercado exige crecimiento
   rentable, no solo ratio sano. Confianza sin cambio (Alta en divergencia, Media-baja en causa).
+- **[Ledger 2026-12-11]** El patrón «la utilidad la pone la inversión» ya es del sistema peruano entero a setiembre de
+  2026 (F-1230, 🟠D), con Interseguro como ejemplo: ingresos por inversiones de S/278 M con rendimiento de 6,6%
+  (F-1232, 🟡C). Confirma la lectura de la tesis 11; no cambia esta.
 
 ### 26. Ante El Niño 2026-27 el hueco de RIMAC no está en los activos corporativos sino en la liquidez del hogar — y solo se cubre por B2B2C, no vendiendo índice al hogar directo
 El node `fenomeno-el-nino-impacto-personas.md` (F-742 a F-801) deja una lectura de negocio con dos patas de calidad distinta. **Pata sólida (🟢A):**
@@ -993,7 +1039,12 @@ reaseguro endurezca no están medidos en el ledger; el riesgo de base y la antis
 - **Evidencia:** F-791, F-799, F-800 (🟢A); F-786, F-774, F-784 (🔵B); F-797, F-785, F-801 (🟠D/🔵B de competencia)
 - **Confianza:** Media-alta en que el índice B2C directo no escala (A, aunque de otro país); Media en que B2B2C sea la vía correcta (inferida de la evidencia de demanda, no
   probada en Perú); Baja en el dimensionamiento.
-- **Actualizado:** 2026-10-08
+- **[Ledger 2026-12-11]** Los grupos financieros ya provisionan El Niño: Credicorp (con Pacífico) e IFS (con
+  Interbank e Interseguro) restaron provisiones anticipadas a su 3T 2026; IFS habría ganado S/544 M sin ellas, frente
+  a ~S/455 M (F-1231, F-1232, 🟡C). El banco teme la cartera de crédito del hogar; eso es justo el comprador de la
+  protección de cartera que propone esta tesis. El PNUD publicó un diagnóstico de microseguros centrado en desastres
+  (F-1239, 🔵B, sin cifras vistas). Sube a Media-alta que el canal B2B2C tenga comprador; el tamaño sigue sin medir.
+- **Actualizado:** 2026-12-11
 
 ### 27. Las muestras sintéticas generadas por LLM sirven para ordenar hipótesis, no para estimar efectos ni elegir segmentos — y calibrar con dato humano de la categoría es lo que funciona
 El node `convergencia-psicologia-economia-ia.md` (F-543 a F-645) reúne un patrón consistente: varianza comprimida frente a encuestas reales (F-552, 🟢A, comparación con ANES),
@@ -1360,11 +1411,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 375 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 378 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 372 débiles,
+> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 375 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1435,10 +1486,10 @@ Los marcos con nombre propio (CFIR, design thinking, cognición encarnada), las 
 ### 9. Informar no convierte: la estructura y la tarea sí
 Explicar mejor sube la comprensión, no la compra, y el fracaso de la divulgación se repite en muchas industrias. Lo que mueve la conducta es estructurar la comparación o hacer que el cliente opere con sus propios números. Cuando conviene que el cliente escrute antes de decidir, la fricción deliberada sirve más que la claridad.
 **Cómo se usa:** Si la palanca propuesta es «explicar mejor», preguntar qué conducta cambia y con qué evidencia.
-- **Casos (10):** 4, 44, 52, 63, 73, 88, 117, 150, 164, 176
+- **Casos (11):** 4, 44, 52, 63, 73, 88, 117, 150, 164, 176, 378
 - **Fuentes más sólidas:** F-3 (A), F-6 (A), F-9 (A), F-10 (A), F-19 (A), F-225 (A)
-- **Solidez:** provisional — 0 de 10 casos con lectura completa
-- **Último caso:** 176 (2026-10-05)
+- **Solidez:** provisional — 0 de 11 casos con lectura completa
+- **Último caso:** 378 (2026-12-11)
 
 ### 10. Los sesgos existen, pero su tamaño depende del menú, del cliente y de la moneda
 El ancla, el efecto certeza, el encuadre, la aversión a la pérdida, el sesgo del presente y la comparación por proporción operan, pero sin magnitud fija. Cambian con el tiempo para decidir, con lo que sabe el cliente, con el rango de opciones mostrado y con si se mide en dinero o en esfuerzo. Un aviso de que la cifra es «referencial» no neutraliza el ancla.
@@ -1515,10 +1566,10 @@ Dar elección, fijar precio, cobertura o red de proveedores atrae a unos cliente
 ### 19. La utilidad de un trimestre dice dónde está el ciclo, no cuánto dura
 Un combined ratio sano, un salto de utilidad o el crecimiento de un segmento pueden ser ciclo, mezcla de productos o una partida de una sola vez. La disciplina de suscripción compra tiempo, no valuación, y la dilución o el churn no publicado desmienten titulares de crecimiento.
 **Cómo se usa:** Comparar contra el año anterior y el promedio de cinco, abrir la línea que generó el número y pedir la cohorte.
-- **Casos (13):** 14, 33, 39, 43, 77, 162, 166, 172, 351, 352, 364, 370, 373
+- **Casos (14):** 14, 33, 39, 43, 77, 162, 166, 172, 351, 352, 364, 370, 373, 376
 - **Fuentes más sólidas:** F-198 (A), F-303 (A), F-304 (A), F-428 (A), F-449 (A), F-33 (B)
-- **Solidez:** provisional — 0 de 13 casos con lectura completa
-- **Último caso:** 373 (2026-12-10)
+- **Solidez:** provisional — 0 de 14 casos con lectura completa
+- **Último caso:** 376 (2026-12-11)
 
 ### 20. El ahorro depende del incentivo del proveedor, no del canal
 Mover volumen a un canal barato puede ser fricción disfrazada de éxito. El intermediario financia funciones de mercado, la decisión de seguros grandes la toma el hogar, y la infraestructura no sirve sin el personal que la opera.
@@ -1555,10 +1606,10 @@ Las cifras de retorno del diseño que más circulan no tienen fuente primaria. L
 ### 24. Probar si funciona y si se puede implementar, a la vez y antes de escalar
 Un piloto mide efectividad e implementación desde el primer día, y justifica por qué no usó el diseño más riguroso. Una validación pasada no es permanente. Un efecto chico vale la pena si el canal cuesta casi cero, y una réplica que se detiene temprano mide un indicador, no el resultado final.
 **Cómo se usa:** Antes del piloto, escribir qué resultado lo mata, qué resultado lo escala y cuándo se repite la prueba.
-- **Casos (11):** 10, 11, 23, 53, 72, 120, 122, 132, 145, 309, 362
+- **Casos (12):** 10, 11, 23, 53, 72, 120, 122, 132, 145, 309, 362, 377
 - **Fuentes más sólidas:** F-21 (A), F-54 (A), F-55 (A), F-56 (A), F-58 (A), F-110 (A)
-- **Solidez:** provisional — 0 de 11 casos con lectura completa
-- **Último caso:** 362 (2026-12-06)
+- **Solidez:** provisional — 0 de 12 casos con lectura completa
+- **Último caso:** 377 (2026-12-11)
 
 ## 📔 Bitácora
 
@@ -1610,3 +1661,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
   defecto ya tiene prueba en seguro de salud (tesis 7, F-1211), Porto Seguro repite el patrón del negocio adyacente
   (tesis 17) y el asesor con IA queda sin medir (tesis 16). Reto a la tesis 15: **resiste con matiz** (F-1225,
   F-1226); P13. Casos 373-375 (F-34, F-389, F-1017).
+- **2026-12-11** — Entran 19 fuentes (mercado peruano a setiembre, El Niño en los bancos, reclamo bajo supervisión,
+  valor del diseño): suben la tesis 16 (el reclamo, a Alta en Perú) y la 26 (el B2B2C tiene comprador); la 11 confirma
+  que la utilidad la pone la inversión. Reto a la tesis 6: **resiste con matiz** (F-1306, F-1307); P14. Casos 376-378 (F-1116, F-1134, F-1125).
