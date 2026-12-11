@@ -165,7 +165,7 @@
 | 2026-12-08 | `c41954a` | 1200 | 31 | 5 | 238 | 1158 | 1125 | 16 | 20 | 22 |
 | 2026-12-09 | `f4415e2` | 1223 | 32 | 5 | 250 | 1178 | 1128 | 16 | 20 | 22 |
 | 2026-12-10 | `bb53e3b` | 1225 | 32 | 5 | 250 | 1178 | 1128 | 16 | 20 | 22 |
-| 2026-12-11 | `e105003` | 1244 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
+| 2026-12-11 | `eba88e8` | 1244 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -189,7 +189,7 @@
 - ✅ Wikilinks **rotos** (destino inexistente): **0**
 - ✅ Nodes **aislados** (sin enlaces): **0**
 - ✅ Nodes **ausentes** de la tabla de `alma.md`: **0**
-- ⚠️ Nodes **más nuevos que su fecha en `alma.md`** (solo se juzga si el último commit es posterior al inicio del historial visible, 2023-04-26; antes es indeterminable): **1** — palancas-captura-valor-seguros (alma 2026-12-09 < git 2026-12-10)
+- ✅ Nodes **más nuevos que su fecha en `alma.md`** (solo se juzga si el último commit es posterior al inicio del historial visible, 2023-04-26; antes es indeterminable): **0**
 - ✅ Outputs que **no citan ningún node** (viola regla 4): **0**
 
 ## 6. Tabla por node
@@ -212,7 +212,7 @@
 | `diseno-servicios-politicas-salud` | 57 | 41 | 22 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
 | `proyecto-back-to-basics-ffvv-vida` | 987 | 34 | 30 | 15/15 | 2026-12-09 | 2026-12-09 v1.4 |
 | `transicion-venta-fria-a-opt-in` | 418 | 31 | 12 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
-| `palancas-captura-valor-seguros` | 87 | 25 | 10 | 6/6 | 2026-12-10 | 2026-12-09 v1.0 |
+| `palancas-captura-valor-seguros` | 87 | 25 | 10 | 6/6 | 2026-12-10 | 2026-12-10 v1.0 |
 | `diseno-sostenibilidad-circularidad` | 67 | 23 | 13 | 4/4 | 2026-12-09 | 2026-12-09 v1.0 |
 | `futuro-asesores-seguros-venta-digital` | 393 | 23 | 2 | 10/10 | 2026-12-09 | 2026-12-09 v1.0 |
 | `rentabilidad-modelos-seguros` | 86 | 19 | 4 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |

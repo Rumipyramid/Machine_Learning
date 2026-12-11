@@ -49,7 +49,7 @@ _res = {r["triple"]: r["estado"] for r in est.get("resoluciones", [])}
 tens_open = sum(1 for t in tri if t["p"] in ("contradice", "refuta") and t["id"] not in _res)
 tens_real = sum(1 for t in tri if t["p"] in ("contradice", "refuta") and _res.get(t["id"]) == "alcance_distinto")
 rig = Counter(r["rigor"] for r in ledger.values())
-hy = des["hyp"]; htot = sum(hy.values()); hres = htot - hy.get("abierta", 0)
+hy = des["hyp"]; htot = sum(hy.values()); hres = htot - hy.get("abierta", 0) - hy.get("cerrada sin veredicto", 0)  # sin veredicto no cuenta como confrontada (2026-12-11)
 cit_all = M["allc"] & set(ledger)
 dcit = M["dcit"] & set(ledger)
 orphans = sorted(M["in_range"] - M["dcit"])
