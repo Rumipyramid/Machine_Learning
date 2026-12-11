@@ -16828,6 +16828,45 @@
    "coyuntura": false,
    "revisar_antes": null,
    "revisado": []
+  },
+  "F-1306": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1307": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1308": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "seguros"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
   }
  }
 }
