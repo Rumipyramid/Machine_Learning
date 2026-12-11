@@ -1,6 +1,6 @@
 # 🕸️ Grafo del segundo cerebro — ESTADO
 
-*Generado: 2026-12-10 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
+*Generado: 2026-12-11 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
 
 > **Transparencia:** cada cifra de este reporte sale de contar archivos del repo. Lo que no se puede medir está listado en §7. Un número alto aquí significa *más material y mejor enlazado*, **no** que el conocimiento sea *verdadero* ni que haya tenido impacto fuera del repo.
 
@@ -8,26 +8,26 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 32 | 10,132 líneas |
+| Nodes (`_nodes/`) | 32 | 10,231 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1225 | 🟢A 401 · 🔵B 211 · 🟡C 282 · 🟠D 266 · 🔴E 50 · otras/sin clasificar 15 |
+| Fuentes en el ledger | 1244 | 🟢A 403 · 🔵B 215 · 🟡C 289 · 🟠D 272 · 🔴E 50 · otras/sin clasificar 15 |
 | Aristas wikilink (node→node) | 250 | recíprocas: 250 de 250 (100%) |
-| Fuentes citadas por ≥1 node | 1178 de 1225 | 96% del ledger; **47 viven solo en el ledger** |
-| Fuentes citadas por ≥2 nodes (transversales) | 234 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1225 fuentes (91%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| Fuentes citadas por ≥1 node | 1197 de 1244 | 96% del ledger; **47 viven solo en el ledger** |
+| Fuentes citadas por ≥2 nodes (transversales) | 241 | evidencia reutilizada entre temas |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1244 fuentes (90%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
 
 | Indicador | Valor | Cómo leerlo |
 |---|---|---|
-| Iteraciones de bitácora | 9 (2026-07-26, 2026-07-29, 2026-08-02, 2026-10-02, 2026-10-12) | cuántas veces se confrontó el node |
-| Tamaño | 1,128 líneas | crecimiento ≠ calidad; ver trazabilidad |
-| Fuentes citadas explícitamente | 485 | F-n individuales dentro del node |
-| …de rigor A/B | 241 (50%) | solidez de la base |
-| Hipótesis vivas | 36: abierta 16 · parcial 14 · respaldada 2 · refutada 4 | tablero §6 |
-| **Falsabilidad ejercida** | 56% (20/36) | hipótesis que ya se movieron de `abierta` |
-| **Tasa de autocorrección** | 20% (4/20) | de las resueltas, cuántas se refutaron: 0% sostenido sería señal de confirmación sesgada |
+| Iteraciones de bitácora | 10 (2026-07-26, 2026-07-29, 2026-08-02, 2026-10-02, 2026-10-12, 2026-12-11) | cuántas veces se confrontó el node |
+| Tamaño | 1,129 líneas | crecimiento ≠ calidad; ver trazabilidad |
+| Fuentes citadas explícitamente | 492 | F-n individuales dentro del node |
+| …de rigor A/B | 245 (50%) | solidez de la base |
+| Hipótesis vivas | 36: abierta 7 · parcial 18 · respaldada 3 · refutada 6 · cerrada sin veredicto 2 | tablero §6 |
+| **Falsabilidad ejercida** | 75% (27/36) | hipótesis que ya se movieron de `abierta` |
+| **Tasa de autocorrección** | 22% (6/27) | de las resueltas, cuántas se refutaron: 0% sostenido sería señal de confirmación sesgada |
 | Reglas de criterio | 22 | §7 |
 | **Trazabilidad de reglas** | 100% (22/22) | reglas con ≥1 F-n en su propio párrafo |
 | Escala de madurez §5 | 🟢 16 · 🟡 10 · 🔴 15 · ⚔️ 4 | dónde está el peso de la evidencia |
@@ -38,15 +38,15 @@
 
 | Node | F-n compartidas | Jaccard | Enlazado |
 |---|---|---|---|
-| `conducta-humano-ia` | 27 | 0.049 | ✅ |
-| `proyecto-back-to-basics-ffvv-vida` | 19 | 0.038 | ✅ |
+| `conducta-humano-ia` | 28 | 0.051 | ✅ |
+| `proyecto-back-to-basics-ffvv-vida` | 19 | 0.037 | ✅ |
 | `convergencia-psicologia-economia-ia` | 11 | 0.018 | ✅ |
 | `fenomenos-psicologicos` | 10 | 0.017 | ✅ |
 | `behavioral-design-estado-disciplina` | 9 | 0.018 | ✅ |
 | `evaluacion-calidad-agentes-conversacionales-ia` | 8 | 0.016 | ✅ |
 | `material-visual-venta-consultiva` | 8 | 0.016 | ✅ |
 | `mecanismos-seguros-salud` | 7 | 0.013 | ✅ |
-| `seguros-comportamiento-mundo-peru` | 5 | 0.01 | ✅ |
+| `seguros-comportamiento-mundo-peru` | 5 | 0.009 | ✅ |
 | `glosario-seguro-vida-peru` | 4 | 0.008 | ✅ |
 | `transicion-venta-fria-a-opt-in` | 4 | 0.008 | ✅ |
 | `glosario-seguro-salud-peru` | 3 | 0.006 | ✅ |
@@ -103,6 +103,7 @@
 | 2026-12-08 | 70 | 1193 | 29 | ██████████████████ |
 | 2026-12-09 | 30 | 1223 | 11 | ████████ |
 | 2026-12-10 | 2 | 1225 | 2 | █ |
+| 2026-12-11 | 19 | 1244 | 6 | █████ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -163,7 +164,8 @@
 | 2026-12-07 | `5bd2912` | 1123 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-08 | `c41954a` | 1200 | 31 | 5 | 238 | 1158 | 1125 | 16 | 20 | 22 |
 | 2026-12-09 | `f4415e2` | 1223 | 32 | 5 | 250 | 1178 | 1128 | 16 | 20 | 22 |
-| 2026-12-10 | `798f820` | 1225 | 32 | 5 | 250 | 1178 | 1128 | 16 | 20 | 22 |
+| 2026-12-10 | `bb53e3b` | 1225 | 32 | 5 | 250 | 1178 | 1128 | 16 | 20 | 22 |
+| 2026-12-11 | `ee877f3` | 1238 | 32 | 5 | 250 | 1191 | 1128 | 16 | 20 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -174,10 +176,10 @@
 | M1 Base sólida (A+B / ledger) | 50% | proporción de evidencia primaria/oficial | no que el hallazgo sea cierto |
 | M2 Cobertura de citación | 96% | cuánto del ledger sostiene algún node | un node puede citar mal |
 | M3 Reciprocidad de enlaces | 100% | cumplimiento de la regla 5 de `alma.md` | calidad del enlace |
-| M4 Falsabilidad ejercida (diseño) | 56% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
+| M4 Falsabilidad ejercida (diseño) | 75% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
 | M6 Integración (diseño↔resto) | 17/23 nodes enlazados; 16 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
-| M7 Lectura profunda (Lobo) | 376 fuentes leídas = 31% del ledger (0 con texto completo); 375 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
+| M7 Lectura profunda (Lobo) | 376 fuentes leídas = 30% del ledger (0 con texto completo); 375 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
 | M8 Uso externo (`impacto.json`) | 44 preguntas · 1 personas · 1 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
 ## 5. Auditoría de integridad (fallas reales, sin maquillar)
@@ -194,7 +196,7 @@
 
 | Node | Líneas | F-n citadas | A/B | Enlaces ent./sal. | Última modif. visible (git) | alma |
 |---|---|---|---|---|---|---|
-| `tendencias-diseno-innovacion` | 1128 | 276 | 141 | 25/25 | 2026-12-09 | 2026-12-09 v4.1 |
+| `tendencias-diseno-innovacion` | 1129 | 290 | 146 | 25/25 | 2026-12-09 | 2026-12-11 v4.1 |
 | `diseno-producto-digital` | 782 | 149 | 60 | 6/6 | 2026-12-09 | 2026-12-09 v1.0 |
 | `convergencia-psicologia-economia-ia` | 262 | 123 | 53 | 14/14 | 2026-11-30 | 2026-11-30 v1.0 |
 | `fenomenos-psicologicos` | 562 | 115 | 112 | 11/11 | 2026-11-30 | 2026-11-30 v1.0 |
@@ -203,11 +205,11 @@
 | `fenomeno-el-nino-impacto-personas` | 413 | 59 | 32 | 6/6 | 2026-10-25 | 2026-10-25 v1.1 |
 | `mecanismos-seguros-salud` | 360 | 57 | 35 | 14/14 | 2026-12-09 | 2026-12-09 v1.2 |
 | `innovacion-evidencia` | 329 | 55 | 22 | 2/2 | 2026-10-25 | 2026-10-25 v1.0 |
+| `seguros-comportamiento-mundo-peru` | 457 | 48 | 20 | 20/20 | 2026-12-11 | 2026-12-11 v1.1 |
 | `modelo-salud-ia-farmacias-peru` | 675 | 47 | 28 | 8/8 | 2026-12-09 | 2026-12-09 v1.0 |
 | `diseno-estrategico-organizacional` | 136 | 44 | 14 | 3/3 | 2026-12-08 | 2026-12-08 v1.0 |
 | `lealtad-gamificacion-recompensas-retail` | 223 | 44 | 17 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
 | `diseno-servicios-politicas-salud` | 57 | 41 | 22 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
-| `seguros-comportamiento-mundo-peru` | 359 | 35 | 18 | 20/20 | 2026-12-08 | 2026-12-08 v1.1 |
 | `proyecto-back-to-basics-ffvv-vida` | 987 | 34 | 30 | 15/15 | 2026-12-09 | 2026-12-09 v1.4 |
 | `transicion-venta-fria-a-opt-in` | 418 | 31 | 12 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
 | `palancas-captura-valor-seguros` | 87 | 25 | 10 | 6/6 | 2026-12-10 | 2026-12-09 v1.0 |

@@ -63,7 +63,7 @@ def parse_design(text):
         m = re.match(r"\|\s*\*\*H(\d+)\*\*\s*\|(.*?)\|(.*?)\|", l)
         if m:
             s = m.group(3)
-            _pos = {k: s[:140].find(k) for k in ("refutada", "respaldada", "parcial", "abierta") if k in s[:140]}
+            _pos = {k: s[:140].find(k) for k in ("refutada", "respaldada", "parcial", "abierta", "cerrada sin veredicto") if k in s[:140]}
             st = min(_pos, key=_pos.get) if _pos else "otra"  # gana el estado que aparece primero (corregido 2026-10-03: "`parcial` — respaldada por F-n" se leía como respaldada)
             hyp[int(m.group(1))] = st
             h[st] += 1
@@ -305,14 +305,14 @@ def report(nodes, outs, ledger, M, hist, tl, lobo, alma):
     # 2 diseño
     w("## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)\n")
     if des:
-        hy = des["hyp"]; tot = sum(hy.values()); res = tot - hy.get("abierta", 0)
+        hy = des["hyp"]; tot = sum(hy.values()); res = tot - hy.get("abierta", 0) - hy.get("cerrada sin veredicto", 0)  # sin veredicto no cuenta como resuelta (2026-12-11)
         dab = M["ab"](dcit)
         w("| Indicador | Valor | Cómo leerlo |\n|---|---|---|")
         w(f"| Iteraciones de bitácora | {des['iterations']} ({', '.join(sorted(set(des['iter_dates'])))}) | cuántas veces se confrontó el node |")
         w(f"| Tamaño | {des['lines']:,} líneas | crecimiento ≠ calidad; ver trazabilidad |")
         w(f"| Fuentes citadas explícitamente | {len(dcit & set(ledger))} | F-n individuales dentro del node |")
         w(f"| …de rigor A/B | {dab} ({pct(dab,len(dcit & set(ledger)))}) | solidez de la base |")
-        w(f"| Hipótesis vivas | {tot}: abierta {hy.get('abierta',0)} · parcial {hy.get('parcial',0)} · respaldada {hy.get('respaldada',0)} · refutada {hy.get('refutada',0)} | tablero §6 |")
+        w(f"| Hipótesis vivas | {tot}: abierta {hy.get('abierta',0)} · parcial {hy.get('parcial',0)} · respaldada {hy.get('respaldada',0)} · refutada {hy.get('refutada',0)} · cerrada sin veredicto {hy.get('cerrada sin veredicto',0)} | tablero §6 |")
         w(f"| **Falsabilidad ejercida** | {pct(res,tot)} ({res}/{tot}) | hipótesis que ya se movieron de `abierta` |")
         w(f"| **Tasa de autocorrección** | {pct(hy.get('refutada',0),res)} ({hy.get('refutada',0)}/{res}) | de las resueltas, cuántas se refutaron: 0% sostenido sería señal de confirmación sesgada |")
         w(f"| Reglas de criterio | {des['rules']} | §7 |")
@@ -357,7 +357,7 @@ def report(nodes, outs, ledger, M, hist, tl, lobo, alma):
     w(f"| M2 Cobertura de citación | {pct(len(M['allc'] & set(ledger)),len(ledger))} | cuánto del ledger sostiene algún node | un node puede citar mal |")
     w(f"| M3 Reciprocidad de enlaces | {pct(len(M['recip']),len(M['links']))} | cumplimiento de la regla 5 de `alma.md` | calidad del enlace |")
     if des:
-        w(f"| M4 Falsabilidad ejercida (diseño) | {pct(sum(des['hyp'].values())-des['hyp'].get('abierta',0), sum(des['hyp'].values()))} | el node confronta, no solo acumula | que las pruebas fueran rigurosas |")
+        w(f"| M4 Falsabilidad ejercida (diseño) | {pct(sum(des['hyp'].values())-des['hyp'].get('abierta',0)-des['hyp'].get('cerrada sin veredicto',0), sum(des['hyp'].values()))} | el node confronta, no solo acumula | que las pruebas fueran rigurosas |")
         w(f"| M5 Trazabilidad de reglas (diseño) | {pct(des['rules_cited'],des['rules'])} | las reglas se apoyan en fuentes | que la fuente sea la correcta |")
         w(f"| M6 Integración (diseño↔resto) | {sum(1 for j in M['jacc'] if j['enlazado_dir'])}/{len(M['jacc'])} nodes enlazados; {sum(1 for j in M['jacc'] if j['compartidas']>0)} comparten evidencia | el diseño informa a los demás temas | uso real por personas |")
     w(f"| M7 Lectura profunda (Lobo) | {lobo['fuentes_leidas']} fuentes leídas = {pct(lobo['fuentes_leidas'],len(ledger))} del ledger ({lobo['completas']} con texto completo); {lobo['intuiciones']} casos en {lobo['madres']} heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |")
