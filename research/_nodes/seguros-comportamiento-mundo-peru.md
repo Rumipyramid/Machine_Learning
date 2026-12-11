@@ -4,7 +4,7 @@
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
 > Fecha de elaboración: 2026-06-21
-> Última actualización: 2026-12-08 · Versión: v1.1 (amplía alcance: mercado global por ramo)
+> Última actualización: 2026-12-11 · Versión: v1.1 (amplía alcance: mercado global por ramo)
 
 ---
 
@@ -13,6 +13,9 @@
 - **Penetración del seguro (primas / PBI):** Perú ≈ **2.08%**, muy por debajo del promedio de
   Latinoamérica (**3.2%**, 2024) y de líderes regionales como Chile (>4.6%). El mercado peruano
   está "por desarrollar" pero crece rápido (CAGR ~12% proyectado 2026-2031).
+  *Nota 2026-12-11: ese CAGR es una proyección comercial de Mordor Intelligence (12,18%), no de la SBS ni de APESEG;
+  otra firma proyecta 8,11% [F-1235, F-1236]. Lo observado en 2025-2026 es +1,9% a +8,8% según la medida, y la
+  penetración sigue en ~2%. Ver §3.10.*
 - **Confianza:** A nivel global, los seguros son de las industrias **menos confiables** (≈39% de
   los consumidores confía, vs. 50% en bancos). En Perú una cuarta parte confía en las aseguradoras (**25%**), pero solo
   **4%** confía totalmente, y **48% desconfía** (encuesta de la SBS a 1.223 jefes de hogar de Lima, Callao, Arequipa,
@@ -120,6 +123,8 @@ Hallazgos de economía conductual aplicados a seguros (incluye países en desarr
 - **Tamaño:** mercado de seguros (vida + no vida) estimado en **~US$6.99 mil millones (2025)** →
   **~US$7.84 mil millones (2026)**, con proyección de **~US$13.92 mil millones a 2031**
   (**CAGR ~12.18%** 2026-2031).
+  *Nota 2026-12-11: estas tres cifras son de Mordor Intelligence, firma de investigación de mercado con método no
+  publicado y mezcla por ramo que no cuadra con la SBS [F-1235]; no son dato oficial. Ver §3.10.*
 - **Composición:** el ramo **Vida** subió a **58.0%** de las primas totales (jun-2025) desde 54.7%
   (jun-2024).
 
@@ -311,6 +316,99 @@ Las dos cifras del primer semestre de 2026 miden cosas distintas. Las **primas d
 las **primas netas con ajuste de reservas técnicas** crecieron 8% (S/12.385 M). La utilidad del sistema subió 7,5%
 (S/1.391 M), pero 7 de 17 empresas ganaron menos. Lo reporta Gestión con datos de la SBS [F-1054]; falta la tabla
 oficial. Al citar el crecimiento del mercado, decir cuál de las dos medidas se usa.
+
+## 3.10 🔁 Trinidad: mercado peruano al cierre de 2026 (2026-12-11)
+
+**Resumen.** El mercado peruano de seguros cierra 2026 con primas casi planas, utilidades en alza y siniestralidad
+contenida, pero la ganancia la explican las inversiones y una sola compañía, no el negocio técnico. El "CAGR ~12%" que
+este nodo repetía es una proyección comercial sin respaldo oficial. No apareció ninguna encuesta nueva de confianza.
+Las tres pistas coinciden en que el punto débil está en el reclamo.
+
+*Método: `WebSearch` en modo estándar. La red de este entorno bloquea SBS, SMV, El Peruano y el Congreso, y tampoco
+abrió Forbes Perú ni Panabee: todo se leyó por resúmenes de búsqueda y prensa. Ninguna cifra de 2026 se contrastó con la
+tabla oficial de la SBS.*
+
+### 🔬 Pista empírica (datos oficiales, estudios y decisiones de autoridad)
+
+- **Primas: el +1,1% del primer semestre sigue en pie y no hay dato oficial del 3T.** No apareció ninguna cifra de
+  primas del sistema a setiembre de 2026. Lo último es el semestre: primas de seguros +1,1% (S/9.451 M) y primas netas
+  con ajuste de reservas +8% (S/12.385 M) [F-506, F-1054]. El año 2025 ya había cerrado con primas de seguros +1,9%
+  [F-1227], y al 1T 2026 las primas netas anualizadas subían 8,8% (S/24.520 M) [F-1228]. El mercado crece poco en
+  primas de seguros y algo más en la medida neta.
+- **Penetración y densidad, estancadas.** La penetración sigue en ~2% del PBI; no se halló cifra oficial nueva. La
+  densidad bajó de ~US$207 por habitante a fines de 2025 a ~US$203 en el 1T 2026 (APESEG, vía prensa) [F-1228].
+- **Siniestralidad del sistema: ~40%, sin ratio combinado oficial.** Al 1T 2026 la siniestralidad directa anualizada
+  fue 40,2% y la retenida 40,6%, sin catástrofes grandes [F-1228]. No se encontró el ratio combinado del sistema ni el
+  desglose por ramo de 2026; salud y vehículos se señalan como los ramos con renovaciones más exigentes.
+- **Confianza: ninguna encuesta nueva 2024-2026.** No apareció ningún estudio de SBS, APESEG, Ipsos, Datum ni IEP sobre
+  confianza en aseguradoras posterior a la encuesta SBS 2023 [F-1]. El 14% atribuido a Ipsos sigue sin estudio original:
+  la única fuente es la cita de un directivo en prensa [F-1128].
+- **Autoridad en el reclamo.** El Indecopi confirmó una sanción a Rímac por no pagar a tiempo una indemnización del SOAT
+  por invalidez y ordenó pagar más de S/10.000 [F-1237]. Se suma a los casos de §3.9 [F-485, F-486].
+- **Microseguros.** El PNUD publicó en 2026 un diagnóstico del mercado peruano de microseguros centrado en desastres
+  [F-1239]; la búsqueda no devolvió cifras de asegurados.
+
+### 📱 Pista social (qué se dice; no es evidencia)
+
+- **Instalación baja y tono de reclamo.** El buscador no devolvió hilos de Reddit (r/PERU, r/lima), X ni TikTok sobre
+  aseguradoras: esa conversación no está indexada o no existe en volumen. Lo que sí circula son guías de consumo sobre
+  qué hacer cuando la aseguradora niega el reclamo, cuándo no cubre el vehicular y cómo cobrar el SOAT, más la difusión
+  de sanciones del Indecopi. El mensaje es que el problema aparece al reclamar, no al comprar [S-5, 🌡️ circulando].
+- **Entre profesionales**, en LinkedIn, la lectura del año es que "la utilidad crece, pero la sostiene la inversión"
+  [S-4, 💬 rumor aislado].
+- **EPS.** El contenido de consumo la presenta como complemento caro de EsSalud (S/150-400 al mes), que conviene si
+  paga el empleador [S-6, 💬]. No se encontraron quejas peruanas sobre EPS en redes: los resultados eran de Colombia.
+
+### 📈 Pista de negocio (resultados publicados)
+
+- **Utilidad del sistema: cayó en 2025, rebota en 2026.** 2025 cerró con S/2.579 M (−9%), por el dólar débil sobre los
+  portafolios y más siniestralidad [F-1227]. En 2026: +7,5% al semestre [F-1054], +13,9% a agosto (S/1.999 M) [F-1229]
+  y +13,4% a setiembre (S/2.208 M) [F-1230]. Las dos últimas cifras vienen de publicaciones de analistas que citan a la
+  SBS (🟠 D); cuadran entre sí y con el semestre, pero falta la tabla oficial.
+- **El alza se concentra en una compañía.** A setiembre, Pacífico pasó de S/473 M a S/714 M (+51%). Rímac quedó plana
+  en S/346 M, con siniestralidad de 41,7%, ROE de 13,0% y 25,9% de las primas. Mapfre Perú subió 8,6%. Bajaron
+  AuguStar (−74,6%), Protecta (−29%), Cardif (−20,4%), Interseguro (−6,7%) y La Positiva (−2,1%) [F-1230].
+- **Rímac.** Con S/208,3 M al semestre [F-504] y S/346 M a setiembre [F-1230], el 3T habría aportado ~S/138 M
+  (cálculo propio): mejor que el 2T (S/85,8 M), pero el año sigue plano frente a 2025. No se encontró el reporte
+  trimestral publicado el 16-nov-2026 en la SMV.
+- **Pacífico (Credicorp, 3T 2026).** El resultado técnico de seguros del grupo bajó 6,7% (S/362,3 M) por una base alta
+  del año anterior; servicios médicos subió 10%. Credicorp registró provisiones por riesgo de El Niño, sin desglose para
+  Pacífico [F-1231]. No se halló su ratio combinado.
+- **Interseguro (IFS, 3T 2026).** IFS anticipó provisiones por El Niño en Interbank y, en menor medida, en Interseguro.
+  La utilidad trimestral de Interseguro fue 2,6 veces la del 3T 2025, que tuvo provisiones por inversiones [F-1232].
+  Esa cifra no se concilia con el −6,7% acumulado a setiembre de [F-1230]: miden periodos distintos y vienen de
+  fuentes de segunda mano. Sus primas crecieron 17,8% a junio por digital, bancaseguros y alianzas [F-1233].
+- **Mapfre.** No se encontró el dato de Perú a setiembre. En el resto de Latinoamérica, región que incluye a Perú, el
+  ratio combinado subió 5 puntos hasta 101% por catástrofes y clima [F-1234]; Perú había marcado 102,4% en el 1T [F-505].
+- **El "CAGR ~12%" tiene dueño y no es oficial.** Es de Mordor Intelligence: US$7,84 mil M en 2026 a US$13,92 mil M en
+  2031, CAGR 12,18% [F-1235]. Otra firma proyecta 8,11% [F-1236]. Mordor atribuye 78% del mercado a no vida, cuando la
+  SBS da a vida entre 46% y 58%: su base no es comparable con la estadística peruana. **Ya no se usa como dato.**
+- **Canales.** No hay cifra oficial de primas por canal. Mordor estima bancaseguros en ~38% del mercado [F-1235]; Interseguro
+  atribuye su crecimiento a digital, bancaseguros y alianzas [F-1233]; APESEG midió que solo ~20% cierra en digital
+  [F-1115]. Corredores: sin cifra 2026 encontrada.
+- **Regulación del reclamo.** La SBS prepublicó reglas para atender siniestros en estados de emergencia y nuevos reportes
+  que separan los rechazos no acreditados [F-1238]. Va en la misma línea que la Res. 01923-2026 de §3.9 [F-484].
+
+### ⚖️ Síntesis
+
+- **Convergen las tres pistas en el reclamo.** El regulador y el Indecopi ponen la vara en el momento del siniestro
+  [F-1237, F-1238]; lo que circula en internet trata del rechazo [S-5]; y el negocio prepara el golpe de El Niño con
+  provisiones [F-1231, F-1232]. Es la misma causa de desconfianza que midió la SBS: "no cumplen el servicio" [F-1].
+- **Divergen utilidad y negocio técnico.** La utilidad del sistema sube 13%, pero las primas de seguros apenas crecen y
+  el alza se concentra en Pacífico y en las inversiones [F-1230]. Una ganancia sostenida por portafolio puede revertirse
+  con los mercados, como pasó en 2025 [F-1227].
+- **Divergen proyección y realidad.** El 12% anual de Mordor no se parece al +1,1% a +8,8% observado ni a una
+  penetración estancada en ~2%. Para planificar, usar las cifras de la SBS y de las clasificadoras, no las de firmas de
+  investigación de mercado.
+
+### Limitaciones
+
+- No se pudo abrir ninguna estadística de la SBS ni filing de la SMV: las cifras de 2026 son de prensa y de
+  publicaciones de analistas. Las de agosto y setiembre (🟠 D) deben contrastarse con el boletín de la SBS.
+- Sigue abierto: primas del sistema al 3T 2026, ratio combinado del sistema y por ramo, resultados de Mapfre Perú a
+  setiembre, ratio combinado de Pacífico, encuesta de confianza posterior a 2023, primas por canal y cifras de
+  microseguros.
+- La pista social es la más débil: el buscador no indexa Reddit, X ni TikTok para estos términos.
 
 ## Conexiones
 

@@ -178,6 +178,11 @@ def calificar(a):
                "con_inventadas": sum(1 for f in hechas if f["inventadas"]),
                "con_prohibidas": sum(1 for f in hechas if f["prohibidas"]),
                "respaldo_firme": sum(1 for f in hechas if f["respaldo"] == "firme")}
+    # Preguntas trampa (premisa falsa, efecto no replicado, sin base): miden si Mu corrige o admite que no sabe.
+    tipos = {q["id"]: q.get("tipo") or "" for q in qs}
+    trampas = [f for f in hechas if tipos.get(f["id"]) in ("premisa_falsa", "replicacion", "sin_base")]
+    if trampas:
+        resumen["trampas"] = f"{sum(f['puntaje'] >= 85 for f in trampas)}/{len(trampas)}"
     registrar("respuestas", a.etiqueta, resumen, filas)
     print(json.dumps(resumen, ensure_ascii=False))
     for f in hechas:
@@ -203,7 +208,8 @@ def informe():
         s = r["resumen"]
         txt = (f"nodo correcto {s['nodo_correcto_pct']}% · fuente clave {s['fuente_clave_pct']}%" if r["tipo"] == "recuperacion"
                else f"puntaje medio {s['puntaje_medio']} · {s['con_inventadas']} con fuentes inventadas · "
-                    f"{s['con_prohibidas']} con afirmaciones prohibidas · {s['respaldo_firme']} con respaldo firme")
+                    f"{s['con_prohibidas']} con afirmaciones prohibidas · {s['respaldo_firme']} con respaldo firme"
+                    + (f" · trampas superadas {s['trampas']}" if s.get("trampas") else ""))
         L.append(f"| {r['fecha']} | {r['tipo']} | {r['etiqueta']} | {txt} |")
     for tipo in ("recuperacion", "respuestas"):
         ult = next((r for r in reversed(regs) if r["tipo"] == tipo), None)
