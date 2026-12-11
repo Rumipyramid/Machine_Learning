@@ -140,7 +140,7 @@ details.dd summary:hover small,details.dd summary:focus-visible small{color:var(
 .co-bar span{font-size:12px;color:var(--g2)}
 .bl-nota{font-size:11px;color:var(--g2);padding:8px 12px;margin:0}
 /* impacto: ¿te sirvió? + decisiones */
-.va-q{padding:10px 12px 0;border-top:2px solid var(--fg);font-size:13px}.va-r{padding:8px 12px;font-size:13px;max-height:320px;overflow:auto;border-left:4px solid var(--fg);margin:8px 12px}.va-r.va-sin{color:var(--g2);font-size:12px;max-height:none}.va-r.va-sin button{display:block;margin-top:8px}.va-q small{display:block;color:var(--g2);font-size:11px}
+.va-q{padding:10px 12px 0;border-top:2px solid var(--fg);font-size:13px}.va-r{padding:8px 12px;font-size:13px;max-height:320px;overflow:auto;border-left:4px solid var(--fg);margin:8px 12px}.fbn{display:block;flex-basis:100%;color:var(--g2);font-size:11px;text-transform:none;font-weight:400}.fbx .fbr{font-size:12px;margin:6px 0}.va-q small{display:block;color:var(--g2);font-size:11px}
 #va-list .fb{border-top:0;padding-top:6px}
 .fb{border-top:2px solid var(--fg);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:11px}
 .fb > b{text-transform:uppercase;letter-spacing:.05em;margin-right:4px}
@@ -266,9 +266,9 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
     <div class="co-bar" id="co-bar" hidden><button type="button" id="co-ok">Autorizar marcados</button><button type="button" class="ghost" id="co-no">Descartar marcados</button><span id="co-st"></span></div>
     <p class="bl-nota">Preguntas que Mu no pudo respaldar. Trinidad solo investiga los temas que marques y autorices aquí (o en la revisión de los lunes); nada se investiga sin tu permiso. Lo que encuentre entra al cerebro: estudios y negocio al registro de fuentes, lo que se dice en redes al registro social.</p>
   </details>
-  <details class="dd" id="valorar" hidden><summary>VALORA TUS PREGUNTAS ANTERIORES <small id="va-sum">cargando…</small></summary>
+  <details class="dd" id="valorar" hidden><summary><span id="va-t">VALORA TUS RESPUESTAS PENDIENTES</span> <small id="va-sum">cargando…</small></summary>
     <div id="va-list"></div>
-    <p class="bl-nota">Tus 3 preguntas más recientes a Mu que todavía no marcaste, con la respuesta que dio. Léela y, si recuerdas si la respuesta te sirvió o te ayudó a decidir algo, márcalo; si no lo recuerdas, déjala sin marcar. Cada valoración cuenta para el nivel de impacto (N7).</p>
+    <p class="bl-nota">Las 3 respuestas más recientes de Mu que todavía no tienen feedback, guardadas tal como salieron. Puedes valorarlas ahora con la misma ficha que bajo cada respuesta; cada respuesta acepta un solo feedback. Cada valoración cuenta para el nivel de impacto (N7).</p>
   </details>
   <details class="dd" id="backlog"><summary>BACKLOG DE TEMAS <small id="bl-sum">cargando…</small></summary>
     <ul class="bl" id="bl-list"></ul>
@@ -768,28 +768,25 @@ Estado actual del cerebro (panel): ${estado}`;
     const box = $("#valorar"); if (!DB || !canWrite || !USER) return;
     if (!UID) { try { UID = await USER.id(); } catch { return; } }
     if (!UID) return;
+    let editor = false; try { editor = !!(await USER.canEdit?.()) || !!(await USER.isOwner?.()); } catch { }
+    // Pendientes de valoración: las 3 respuestas guardadas más recientes sin feedback. Cada quien ve las suyas;
+    // los editores ven las de todos, para poder calificarlas en desfase (pedido del usuario, 2026-12-11).
     const hechas = new Set(USOS.map(u => u.consulta_id || u.id));
-    // Solo las 3 consultas propias más recientes sin valorar, con su respuesta a la vista (pedido del usuario, 2026-12-11).
-    const mias = CONS.filter(c => c.quien === UID && !hechas.has(c.id)).sort((a, b) => String(b.at || "").localeCompare(String(a.at || ""))).slice(0, 3);
+    const mias = CONS.filter(c => c.respuesta && !hechas.has(c.id) && !EN_VIVO.has(c.id) && (editor || c.quien === UID))
+      .sort((a, b) => String(b.at || "").localeCompare(String(a.at || ""))).slice(0, 3);
     box.hidden = false;
-    $("#va-sum").textContent = mias.length ? `tus ${mias.length} últimas sin valorar` : "todas valoradas";
+    $("#va-t").textContent = editor ? "RESPUESTAS PENDIENTES DE VALORAR" : "VALORA TUS RESPUESTAS PENDIENTES";
+    $("#va-sum").textContent = mias.length ? `${mias.length} pendiente${mias.length === 1 ? "" : "s"}` : "ninguna pendiente";
     const list = $("#va-list");
     const firma = mias.map(c => c.id).join(",");
-    if (list.dataset.firma === firma) return; // no repintar mientras alguien escribe una decisión
+    if (list.dataset.firma === firma) return; // no repintar mientras alguien llena una ficha
     list.dataset.firma = firma; list.replaceChildren();
     for (const c of mias) {
       const q = document.createElement("div"); q.className = "va-q";
       q.textContent = c.q || "(sin texto)";
-      const sm = document.createElement("small"); sm.textContent = (c.at || "").slice(0, 10) + (c.tema ? " · " + c.tema : ""); q.append(sm);
-      const r = document.createElement("div"); r.className = "va-r";
-      if (c.respuesta) r.innerHTML = md(c.respuesta);
-      else {
-        r.classList.add("va-sin");
-        r.textContent = "Esta respuesta no se guardó: es de antes de que Mu guardara las respuestas. Puedes valorarla si la recuerdas, o volver a preguntar.";
-        const b = document.createElement("button"); b.type = "button"; b.className = "ghost"; b.textContent = "VOLVER A PREGUNTAR";
-        b.addEventListener("click", () => { if (!go.disabled) ask(c.q); }); r.append(b);
-      }
-      list.append(q, r, crearFeedback(c.id, { q: c.q, respuesta: c.respuesta || null, criterio: c.criterio || null, tema_id: c.tema_id || null, node: c.node || "", fuentes: c.respuesta ? [...new Set([...c.respuesta.matchAll(/\bF-(\d{1,4})\b/g)].map(m => "F-" + m[1]))].slice(0, 40) : [], quien: UID, respEl: c.respuesta ? r : null, anchorEl: r }));
+      const sm = document.createElement("small"); sm.textContent = (c.at || "").slice(0, 10) + (c.tema ? " · " + c.tema : "") + (editor && c.quien !== UID ? " · de otra persona" : ""); q.append(sm);
+      const r = document.createElement("div"); r.className = "va-r"; r.innerHTML = md(c.respuesta);
+      list.append(q, r, crearFeedback(c.id, { q: c.q, respuesta: c.respuesta, criterio: c.criterio || null, tema_id: c.tema_id || null, node: c.node || "", fuentes: [...new Set([...c.respuesta.matchAll(/\bF-(\d{1,4})\b/g)].map(m => "F-" + m[1]))].slice(0, 40), quien: UID, respEl: r, anchorEl: r }));
     }
   }
   function renderImpacto() {
@@ -813,108 +810,135 @@ Estado actual del cerebro (panel): ${estado}`;
     // Justo debajo del Criterio, donde se lee; antes quedaba al final de todo y casi nadie lo veía.
     entry.cr.after(crearFeedback(cid, meta));
   }
-  // Ficha de feedback (2026-12-10): tres notas de un clic, qué falló, frases marcadas y qué esperaba el tester.
-  // Guarda además la respuesta tal como salió, el nivel del Criterio y los nodos que encontró la búsqueda, para saber
-  // si el error fue de búsqueda, de redacción o de falta de conocimiento. Sin permiso de escritura (comentaristas e
-  // invitados), la ficha viaja como comentario en la respuesta.
+  // Ficha de feedback v3 (2026-12-11, pedido del usuario): mide lo que un lector puede juzgar sin verificar fuentes:
+  // si le sirve, si entiende la respuesta, si la lógica le hace sentido y qué saltos de inferencia ve. Un solo envío por
+  // respuesta: después queda cerrada. Guarda además la respuesta, el nivel del Criterio y los nodos buscados. Sin permiso
+  // de escritura (comentaristas e invitados), la ficha viaja como comentario en la respuesta.
   const FB_PREG = [
     ["valor", "¿Te sirve para decidir algo?", [["decision", "SÍ, DECIDÍ O HICE ALGO"], ["util", "ÚTIL, SIN DECISIÓN"], ["no_util", "NO ME SIRVIÓ"]]],
-    ["correcta", "¿Es correcta?", [["si", "SÍ"], ["parcial", "EN PARTE"], ["no", "NO"], ["no_se", "NO SÉ"]]],
-    ["clara", "¿Se entiende?", [["si", "SÍ"], ["regular", "REGULAR"], ["no", "NO"]]],
+    ["comprension", "¿Entiendes qué responde y por qué?", [["si", "SÍ"], ["a_medias", "A MEDIAS"], ["no", "NO"]]],
+    ["logica", "¿El razonamiento te hace sentido?", [["si", "SÍ, SE SIGUE"], ["en_parte", "EN PARTE"], ["no", "NO SE SIGUE"]]],
   ];
-  const FB_FALLAS = [["dato", "Dato equivocado"], ["fuente", "La fuente no dice eso"], ["falto", "Faltó algo importante"], ["no_respondio", "No respondió lo que pregunté"], ["larga", "Demasiado larga"]];
+  const FB_INFER = [
+    ["sobregeneraliza", "Concluye más de lo que muestra la evidencia"],
+    ["otro_contexto", "Aplica a Perú o a seguros algo estudiado en otro contexto sin decirlo"],
+    ["causa", "Trata como causa algo que solo va junto"],
+    ["no_se_sigue", "La recomendación no sale de lo que explica"],
+    ["contradice", "Se contradice"],
+    ["ninguno", "No veo saltos"],
+  ];
+  const FB_OTRAS = [["no_respondio", "No respondió lo que pregunté"], ["falto", "Faltó algo importante"], ["dudoso", "Un dato me parece dudoso"], ["larga", "Demasiado larga o confusa"]];
+  const etq = (lista, v) => lista.find(x => x[0] === v)?.[1] || v;
   function textoFicha(d) {
     const et = (k, v) => (FB_PREG.find(p => p[0] === k)?.[2].find(o => o[0] === v)?.[1] || "—").toLowerCase();
     return ["Feedback a Mu", `Pregunta: ${d.q || "—"}`, `¿Sirve?: ${et("valor", d.valor)}${d.decision ? " — " + d.decision : ""}${d.donde ? " (" + d.donde + ")" : ""}`,
-      `¿Correcta?: ${et("correcta", d.correcta)} · ¿Se entiende?: ${et("clara", d.clara)}`,
-      `Qué falló: ${d.fallas.length ? d.fallas.map(f => FB_FALLAS.find(x => x[0] === f)?.[1] || f).join(", ") : "nada marcado"}`,
+      `¿Se entiende?: ${et("comprension", d.comprension)} · ¿La lógica se sigue?: ${et("logica", d.logica)}`,
+      `Saltos de inferencia: ${d.inferencias.length ? d.inferencias.map(v => etq(FB_INFER, v)).join(", ") : "nada marcado"}`,
+      `Otros problemas: ${d.otras.length ? d.otras.map(v => etq(FB_OTRAS, v)).join(", ") : "nada marcado"}`,
       ...d.frases.map((f, n) => `Frase ${n + 1}: «${f}»`), d.esperaba ? `Esperaba: ${d.esperaba}` : ""].filter(Boolean).join("\n");
   }
+  const EN_VIVO = new Set(); // consultas hechas en esta visita: su ficha ya está bajo la respuesta, no se repite en pendientes
+  const FB_ENVIADOS = new Set(); // respuestas con feedback enviado en esta visita (también las que no tienen consulta registrada)
   function crearFeedback(cid, meta, alGuardar) {
     const box = document.createElement("div"); box.className = "fb fb2"; box.dataset.commentTarget = "";
-    const st = { valor: "", correcta: "", clara: "", fallas: [], frases: [], esperaba: "", decision: "", donde: "" };
+    const clave = cid || meta.clave || null;
+    const st = { valor: "", comprension: "", logica: "", inferencias: [], otras: [], frases: [], esperaba: "", decision: "", donde: "" };
     const msg = document.createElement("p"); msg.className = "ok";
-    const pintar = guardado => {
-      if (guardado) Object.assign(st, { ...guardado, fallas: [...(guardado.fallas || [])], frases: [...(guardado.frases || [])] });
+    const boton = (lb, on, fn) => { const bt = document.createElement("button"); bt.type = "button"; bt.textContent = lb; bt.setAttribute("aria-pressed", on); if (on) bt.className = "on"; bt.addEventListener("click", fn); return bt; };
+    const fila = (titulo, nota) => { const d = document.createElement("div"); d.className = "fbf"; const e = document.createElement("span"); e.textContent = titulo; d.append(e); if (nota) { const n = document.createElement("small"); n.className = "fbn"; n.textContent = nota; d.append(n); } return d; };
+    // Ficha cerrada: resumen de lo enviado, sin botones. No se puede volver a enviar.
+    const cerrada = (d, como) => {
+      box.replaceChildren(); box.classList.add("fbx");
+      const t = document.createElement("b"); t.textContent = "Feedback enviado"; box.append(t);
+      const p = document.createElement("p"); p.className = "fbr";
+      const et = (k, v) => FB_PREG.find(x => x[0] === k)?.[2].find(o => o[0] === v)?.[1]?.toLowerCase();
+      p.textContent = [et("valor", d.valor) && "Sirve: " + et("valor", d.valor), et("comprension", d.comprension) && "se entiende: " + et("comprension", d.comprension), et("logica", d.logica) && "lógica: " + et("logica", d.logica),
+        d.inferencias?.length && "saltos: " + d.inferencias.map(v => etq(FB_INFER, v).toLowerCase()).join("; ")].filter(Boolean).join(" · ");
+      const n = document.createElement("p"); n.className = "ok"; n.textContent = como || "Solo se acepta un feedback por respuesta. Gracias.";
+      box.append(p, n);
+    };
+    const pintar = () => {
       box.replaceChildren();
       const t = document.createElement("b"); t.textContent = "¿Qué tal esta respuesta?"; box.append(t);
       for (const [k, l, opts] of FB_PREG) {
-        const fila = document.createElement("div"); fila.className = "fbf";
-        const e = document.createElement("span"); e.textContent = l; fila.append(e);
-        for (const [v, lb] of opts) {
-          const bt = document.createElement("button"); bt.type = "button"; bt.textContent = lb; bt.setAttribute("aria-pressed", st[k] === v);
-          if (st[k] === v) bt.className = "on";
-          bt.addEventListener("click", () => { st[k] = st[k] === v ? "" : v; pintar(); });
-          fila.append(bt);
-        }
-        box.append(fila);
+        const f = fila(l + (k === "valor" ? " (obligatoria)" : ""));
+        for (const [v, lb] of opts) f.append(boton(lb, st[k] === v, () => { st[k] = st[k] === v ? "" : v; pintar(); }));
+        box.append(f);
         if (k === "valor" && st.valor === "decision") {
-          const f = document.createElement("div"); f.className = "fbd";
-          f.innerHTML = `<label>¿Qué decidiste o hiciste con esto?</label><textarea maxlength="400" placeholder="Ej.: descartamos el nudge X en la propuesta de onboarding"></textarea><label>¿Dónde? (opcional)</label><input maxlength="120" placeholder="reunión, propuesta, producto, presentación…">`;
-          const [ta, inp] = [f.querySelector("textarea"), f.querySelector("input")];
+          const d = document.createElement("div"); d.className = "fbd";
+          d.innerHTML = `<label>¿Qué decidiste o hiciste con esto?</label><textarea maxlength="400" placeholder="Ej.: descartamos el nudge X en la propuesta de onboarding"></textarea><label>¿Dónde? (opcional)</label><input maxlength="120" placeholder="reunión, propuesta, producto, presentación…">`;
+          const [ta, inp] = [d.querySelector("textarea"), d.querySelector("input")];
           ta.value = st.decision; inp.value = st.donde;
           ta.addEventListener("input", () => st.decision = ta.value.slice(0, 400)); inp.addEventListener("input", () => st.donde = inp.value.slice(0, 120));
-          box.append(f);
+          box.append(d);
         }
       }
-      const ff = document.createElement("div"); ff.className = "fbf";
-      const ef = document.createElement("span"); ef.textContent = "¿Qué falló? (puedes marcar varias)"; ff.append(ef);
-      for (const [v, lb] of FB_FALLAS) {
-        const bt = document.createElement("button"); bt.type = "button"; bt.textContent = lb; const on = st.fallas.includes(v);
-        bt.setAttribute("aria-pressed", on); if (on) bt.className = "on";
-        bt.addEventListener("click", () => { st.fallas = on ? st.fallas.filter(x => x !== v) : [...st.fallas, v]; pintar(); });
-        ff.append(bt);
+      const fi = fila("¿Ves algún salto entre lo que muestra y lo que concluye?", "Marca las que veas; no hace falta revisar las fuentes.");
+      for (const [v, lb] of FB_INFER) {
+        const on = st.inferencias.includes(v);
+        fi.append(boton(lb, on, () => {
+          if (v === "ninguno") st.inferencias = on ? [] : ["ninguno"];
+          else st.inferencias = on ? st.inferencias.filter(x => x !== v) : [...st.inferencias.filter(x => x !== "ninguno"), v];
+          pintar();
+        }));
       }
-      box.append(ff);
-      const fm = document.createElement("div"); fm.className = "fbf";
-      const em = document.createElement("span"); em.textContent = "Selecciona en la respuesta la frase que está mal y márcala"; fm.append(em);
-      const bm = document.createElement("button"); bm.type = "button"; bm.textContent = "MARCAR FRASE"; fm.append(bm);
-      bm.addEventListener("pointerdown", e => e.preventDefault()); // no perder la selección al tocar el botón
-      bm.addEventListener("click", () => {
+      box.append(fi);
+      const fo = fila("¿Algo más? (opcional)");
+      for (const [v, lb] of FB_OTRAS) { const on = st.otras.includes(v); fo.append(boton(lb, on, () => { st.otras = on ? st.otras.filter(x => x !== v) : [...st.otras, v]; pintar(); })); }
+      box.append(fo);
+      const fm = fila("Si ves un salto o un dato dudoso, selecciona esa frase en la respuesta y márcala");
+      const bm = boton("MARCAR FRASE", false, () => {
         const sel = window.getSelection(), txt = String(sel || "").replace(/\s+/g, " ").trim();
         const dentro = meta.respEl && sel.rangeCount && meta.respEl.contains(sel.getRangeAt(0).commonAncestorContainer);
         if (!txt || (meta.respEl && !dentro)) { msg.textContent = "Primero selecciona con el cursor una frase de la respuesta."; return; }
         if (st.frases.length >= 5) { msg.textContent = "Hasta 5 frases por respuesta."; return; }
         st.frases.push(txt.slice(0, 300)); msg.textContent = ""; pintar();
       });
+      bm.addEventListener("pointerdown", e => e.preventDefault()); // no perder la selección al tocar el botón
+      fm.append(bm);
       if (st.frases.length) {
         const ul = document.createElement("ul"); ul.className = "fbm";
         st.frases.forEach((f, n) => {
           const li = document.createElement("li"); li.textContent = `«${f}» `;
-          const x = document.createElement("button"); x.type = "button"; x.textContent = "QUITAR"; x.setAttribute("aria-label", "Quitar frase " + (n + 1));
-          x.addEventListener("click", () => { st.frases.splice(n, 1); pintar(); });
+          const x = boton("QUITAR", false, () => { st.frases.splice(n, 1); pintar(); }); x.setAttribute("aria-label", "Quitar frase " + (n + 1));
           li.append(x); ul.append(li);
         });
         fm.append(ul);
       }
       box.append(fm);
       const fe = document.createElement("div"); fe.className = "fbd";
-      fe.innerHTML = `<label>¿Qué esperabas que dijera? (opcional)</label><textarea maxlength="600" placeholder="Lo que te habría servido, o la respuesta correcta si la sabes"></textarea>`;
+      fe.innerHTML = `<label>¿Qué esperabas que dijera, o dónde falla el razonamiento? (opcional)</label><textarea maxlength="600" placeholder="Ej.: concluye que conviene X, pero solo mostró que X y Y van juntos"></textarea>`;
       const te = fe.querySelector("textarea"); te.value = st.esperaba; te.addEventListener("input", () => st.esperaba = te.value.slice(0, 600));
       box.append(fe);
       const bar = document.createElement("div"); bar.className = "fbar";
-      const g = document.createElement("button"); g.type = "button"; g.textContent = "ENVIAR FEEDBACK"; g.addEventListener("click", guardar);
-      bar.append(g); box.append(bar, msg);
-      if (guardado) msg.textContent = "Registrado. Puedes cambiarlo y volver a enviar.";
+      const g = boton("ENVIAR FEEDBACK", false, guardar);
+      const av = document.createElement("small"); av.className = "fbn"; av.textContent = "Se envía una sola vez por respuesta.";
+      bar.append(av, g); box.append(bar, msg);
     };
     const guardar = async () => {
+      if (clave && FB_ENVIADOS.has(clave)) return cerrada(st);
       if (!st.valor) { msg.textContent = "Responde al menos si te sirve para decidir algo; lo demás es opcional."; return; }
       if (st.valor === "decision" && !st.decision.trim()) { msg.textContent = "Cuenta en una línea qué decidiste o hiciste."; return; }
       const data = { consulta_id: cid, tema_id: meta.tema_id ?? null, node: meta.node || "", fuentes: meta.fuentes || [], valor: st.valor, decision: st.decision.trim(), donde: st.donde.trim(),
-        correcta: st.correcta, clara: st.clara, fallas: st.fallas, frases: st.frases, esperaba: st.esperaba.trim(),
+        comprension: st.comprension, logica: st.logica, inferencias: st.inferencias, otras: st.otras, frases: st.frases, esperaba: st.esperaba.trim(),
         q: (meta.q || "").slice(0, 300), respuesta: (meta.respuesta || "").slice(0, 6000), criterio: meta.criterio || null, nodos_buscados: meta.nodos_buscados || [],
-        revision: "pendiente", v: 2, at: new Date().toISOString(), quien: meta.quien ?? null };
+        revision: "pendiente", v: 3, at: new Date().toISOString(), quien: meta.quien ?? null };
       box.querySelectorAll("button").forEach(b => b.disabled = true); msg.textContent = "Enviando…";
       if (cid && DB && canWrite !== false) {
-        try { await DB.collection("usos").doc(cid).set(data); pintar(data); alGuardar?.(); return; }
+        try {
+          const ref = DB.collection("usos").doc(cid);
+          const ya = await ref.get();
+          if (ya.exists) { FB_ENVIADOS.add(clave); cerrada(ya.data(), "Esta respuesta ya tenía feedback; solo se acepta uno por respuesta."); alGuardar?.(); return; }
+          await ref.set(data); FB_ENVIADOS.add(clave); cerrada(data); alGuardar?.(); return;
+        }
         catch (e) { if (e?.code === "invalid_argument" || e?.code === "permission_denied") canWrite = false; }
       }
       // Sin permiso de escritura: la ficha va como comentario en la respuesta.
       const texto = textoFicha(data), com = await comentarios(), anc = meta.anchorEl || box;
-      box.querySelectorAll("button").forEach(b => b.disabled = false);
       if (com) {
-        try { await com.create({ anchor: await com.anchorFor(anc), text: texto }); msg.textContent = "Enviado como comentario en esta respuesta. Gracias."; return; }
+        try { await com.create({ anchor: await com.anchorFor(anc), text: texto }); if (clave) FB_ENVIADOS.add(clave); cerrada(data, "Enviado como comentario en esta respuesta. Solo se acepta uno por respuesta."); return; }
         catch (e) {
+          box.querySelectorAll("button").forEach(b => b.disabled = false);
           if (e?.code === "consent_required") { msg.textContent = "No se envió: falta que permitas a la página comentar por ti. Vuelve a tocar ENVIAR y acepta."; return; }
           if (e?.code === "rate_limited") { msg.textContent = "Demasiados comentarios seguidos. Espera un momento y vuelve a enviar."; return; }
         }
@@ -922,12 +946,14 @@ Estado actual del cerebro (panel): ${estado}`;
       try { await navigator.clipboard.writeText(texto); } catch { }
       let abierto = false;
       if (com) { try { abierto = (await com.openComposer({ element: anc })).opened; } catch { } }
-      box.querySelector("pre.ped")?.remove();
+      if (clave) FB_ENVIADOS.add(clave);
+      cerrada(data, abierto ? "Se abrió un comentario: pega tu feedback (ya está copiado) y envíalo." : "Copia este feedback y déjalo como comentario en esta respuesta (modo comentarios de claude.ai).");
       const pre = document.createElement("pre"); pre.className = "ped"; pre.textContent = texto; box.append(pre);
-      msg.textContent = abierto ? "Se abrió un comentario: pega tu feedback (ya está copiado) y envíalo."
-        : "Copia este feedback y déjalo como comentario en esta respuesta (modo comentarios de claude.ai).";
     };
-    pintar(null);
+    // Si esta respuesta ya tiene feedback (en esta visita o en la base), la ficha nace cerrada.
+    const previo = cid ? USOS.find(u => (u.consulta_id || u.id) === cid) : null;
+    if (previo || (clave && FB_ENVIADOS.has(clave))) cerrada(previo || st, "Esta respuesta ya tiene feedback; solo se acepta uno por respuesta.");
+    else pintar();
     return box;
   }
   function agregados() {
@@ -1007,7 +1033,7 @@ Devuelve SOLO un objeto JSON con estas claves:
       const uid = USER ? await USER.id() : null;
       const node = String(cls?.node || "").slice(0, 80);
       const cref = await DB.collection("consultas").add({ q: q.slice(0, 300), tema_id, tema, cubierto, node, fuentes_citadas: cited, criterio: nivel || null, at: now, quien: uid || null, respuesta: text.slice(0, 12000) }); // la respuesta se guarda para poder valorarla después
-      entry.fbHecho = true;
+      EN_VIVO.add(cref.id); entry.fbHecho = true;
       feedback(entry, cref.id, { ...base, tema_id, node, fuentes: citedIds.slice(0, 40), quien: uid || null });
       entry.reg = { consulta_id: cref.id, tema_id, tema, quien: uid || null };
       const ref = DB.collection("temas").doc(tema_id);
