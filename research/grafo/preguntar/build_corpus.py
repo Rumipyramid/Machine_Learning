@@ -212,6 +212,7 @@ def grafo(fuentes):
         f["est"] = m.get("estado", "vigente")  # vigente · reemplazada · no_usar_como_dato
         f["rpor"] = m.get("reemplazada_por") or ""
         f["pre"] = bool(m.get("preprint"))
+        f["dup"] = m.get("duplicado_de") or ""  # mismo estudio registrado antes con este F-n: cuenta una sola vez
         f["rev"] = m.get("revisar_antes") or ""  # dato de coyuntura: revisar si sigue vigente después de esta fecha
     disc = [{"f": d["f"], "detalle": d["detalle"]} for d in est["discrepancias"] if d.get("estado") != "cerrada"]
     return tens, disc

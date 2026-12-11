@@ -17,6 +17,8 @@ le agrega a cada F-n lo que hace falta para que Mu pese mejor la evidencia:
   preprint     true si es un preprint o documento de trabajo sin revisión por pares
   coyuntura    true si es una cifra que caduca (mercado, resultados de un trimestre, proyecciones)
   revisar_antes  para las de coyuntura: un año después de registrada
+  duplicado_de  el F-n anterior cuando la ficha registra el mismo estudio, informe o artículo por segunda vez; el
+               Criterio cuenta el grupo una sola vez. No decide cuál rigor vale: eso queda en la ficha y en su dueño
   revisado     campos que una persona confirmó; `prellenar` nunca los pisa
   nota         por qué se fijó a mano un valor
 
@@ -66,6 +68,24 @@ MANUAL = {
               "nota": "El ratio combinado de 91,4% lo actualiza F-481; la propia ficha ya registra la corrección."},
     "F-193": {"estado": "reemplazada", "reemplazada_por": "F-480",
               "nota": "El margen de 1,8% del primer semestre de 2025 lo actualiza el dato del primer trimestre de 2026."},
+}
+# Mismo estudio registrado dos veces (Claude, 2026-12-11): mismo título o mismo documento, leídos ficha por ficha.
+# La ficha más antigua queda como la canónica. Se excluyen los pares que ya son un reemplazo (F-308 → F-1304) y los que
+# comparten enlace solo porque el enlace es la página donde se vio la cita (F-984/F-985, F-1043/F-1044, F-1122/F-1123).
+DUPLICADOS = {
+    "F-997": "F-237",    # Hertenstein, Platt y Veryzer (2005); rigor A en una, B en la otra
+    "F-518": "F-253",    # Kim y Han (2025), efecto bumerán de la personalización; rigor A en una, B en la otra
+    "F-382": "F-256",    # "Looks Good, But Is It Usable?" (mismo DOI)
+    "F-381": "F-258",    # Chen y colegas, "Generative Interfaces for Language Models" (dos versiones del preprint)
+    "F-385": "F-260",    # Cifliku, deuda técnica en interfaces generativas (mismo arXiv)
+    "F-536": "F-268",    # Forrester, "The Six Steps For Justifying Better UX"
+    "F-426": "F-320",    # TechCrunch sobre la valuación de Lovable; rigor D en una, C en la otra
+    "F-589": "F-500",    # Ye, Kraut y Rathje (2026), advertir sobre la adulación de la IA (mismo arXiv)
+    "F-1054": "F-506",   # Gestión sobre utilidades de las aseguradoras; rigor C en una, D en la otra
+    "F-880": "F-876",    # gráfico del mismo informe de McKinsey y Skift sobre viajes
+    "F-992": "F-317",    # Fast Company sobre los recortes de IDEO
+    "F-1170": "F-516",   # Vaccaro, Almaatouq y Malone (2024), metaanálisis de humanos con IA
+    "F-1050": "F-993",   # Vinsel (2017), crítica al design thinking
 }
 NO_USAR = {  # la propia ficha advierte que su cifra no debe usarse como dato
     "F-15": "Registrada para advertir que la cifra no debe citarse.",
@@ -139,6 +159,7 @@ def por_regla(fid, r, lec):
         "temas": temas,
         "estado": "no_usar_como_dato" if fid in NO_USAR else "vigente",
         "reemplazada_por": None,
+        "duplicado_de": DUPLICADOS.get(fid),
         "preprint": bool(re.search(PREPRINT, f"{nota} {r['url']}", re.I)),
         "coyuntura": coy,
         "revisar_antes": (reg.replace(year=reg.year + 1).isoformat() if reg and coy else None),
@@ -200,6 +221,9 @@ def check(_):
             err.append(f"{fid}: estado inválido {e.get('estado')!r}")
         if e.get("estado") == "reemplazada" and e.get("reemplazada_por") not in L:
             err.append(f"{fid}: reemplazada por {e.get('reemplazada_por')!r}, que no existe")
+        d = e.get("duplicado_de")
+        if d and (d not in L or d == fid or int(d[2:]) > int(fid[2:]) or F.get(d, {}).get("duplicado_de")):
+            err.append(f"{fid}: duplicado de {d!r}, que no existe, es posterior o también es duplicado")
         if any(t not in TEMAS for t in e.get("temas", [])):
             err.append(f"{fid}: tema desconocido en {e.get('temas')}")
     faltan = sorted(set(L) - set(F), key=lambda x: int(x[2:]))
@@ -217,7 +241,8 @@ def resumen(_):
     for campo in ("lectura", "contexto", "estado"):
         print(f"{campo}: " + ", ".join(f"{k} {v}" for k, v in Counter(e[campo] for e in F.values()).most_common()))
     print("temas: " + ", ".join(f"{k} {v}" for k, v in Counter(t for e in F.values() for t in e["temas"]).most_common()))
-    print(f"preprint {sum(e['preprint'] for e in F.values())} · coyuntura {sum(e['coyuntura'] for e in F.values())} · "
+    print(f"duplicadas {sum(bool(e.get('duplicado_de')) for e in F.values())} · "
+          f"preprint {sum(e['preprint'] for e in F.values())} · coyuntura {sum(e['coyuntura'] for e in F.values())} · "
           f"revisadas a mano {sum(bool(e['revisado']) for e in F.values())}")
 
 

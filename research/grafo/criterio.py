@@ -86,6 +86,15 @@ def balanza(pregunta, respuesta):
     tens, _ = bc.grafo(list(fuentes.values()))
     citadas = list(dict.fromkeys(re.findall(r"\bF-\d{1,4}\b", respuesta)))
     validas = [c for c in citadas if c in fuentes]
+    # El mismo estudio registrado dos veces cuenta una sola vez: se queda la primera cita de cada grupo
+    vistos, repetidas = {}, []
+    for c in list(validas):
+        k = fuentes[c].get("dup") or c
+        if k in vistos:
+            repetidas.append((c, vistos[k]))
+            validas.remove(c)
+        else:
+            vistos[k] = c
     inventadas = [c for c in citadas if c not in fuentes]
     # Calidad por ficha: una fuente reemplazada o cuya cifra el registro dice no usar no cuenta como respaldo
     no_vigentes = [c for c in validas if fuentes[c].get("est", "vigente") != "vigente"]
@@ -97,7 +106,7 @@ def balanza(pregunta, respuesta):
     a_medias = [c for c in utiles if fuentes[c].get("lec", "sin_dato") == "resumen"]
     hoy = dt.date.today().isoformat()
     vencidas = [c for c in utiles if fuentes[c].get("rev") and fuentes[c]["rev"] < hoy]
-    disp = [t for t in tens if t["abierta"] and t["f"] in set(validas)]
+    disp = [t for t in tens if t["abierta"] and t["f"] in set(validas) | {c for c, _ in repetidas}]
     claves5 = {w[:5] for w in papisa.raices(pregunta)} - {g[:5] for g in GENERICAS}
     anio = dt.date.today().year
     relev = {c: relevancia(fuentes[c], pregunta, claves5, anio) for c in validas}
@@ -121,7 +130,7 @@ def balanza(pregunta, respuesta):
         if not re.search(r"F-\d", o) and (re.search(r"\d", o) or re.search(ABSOLUTAS, o, re.I)):
             sin_fuente.append(o[:220])
 
-    L = papisa.libro(pregunta, validas, top=8)  # lo que el cerebro tiene sobre la pregunta (sin mirar la respuesta)
+    L = papisa.libro(pregunta, validas + [c for c, _ in repetidas], top=8)  # lo que el cerebro tiene sobre la pregunta (sin mirar la respuesta)
     claves = papisa.raices(pregunta)
     claves_tema = claves - GENERICAS
     intu = [i for i in bc.mago_mesa()["intuiciones"] if papisa.puntaje(claves_tema, i["titulo"], i["texto"]) > 0]
@@ -141,6 +150,8 @@ def balanza(pregunta, respuesta):
     camino = []
     if inventadas:
         camino.append(f"Corregir la respuesta: cita {', '.join(inventadas)}{', que no existe' if len(inventadas) == 1 else ', que no existen'} en el registro de fuentes.")
+    for c, otra in repetidas[:2]:
+        camino.append(f"Contar {c} y {otra} como una sola fuente: el registro tiene el mismo estudio dos veces.")
     if lejanas:
         camino.append(f"Retirar o reemplazar {', '.join(lejanas[:3])}: no estudia{'n' if len(lejanas) > 1 else ''} lo que se pregunta.")
     for c in no_vigentes[:2]:
@@ -184,7 +195,7 @@ def balanza(pregunta, respuesta):
 
     return {"pregunta": pregunta, "nivel": nivel, "nivel_txt": NIVELES[nivel],
             "citadas": {"validas": validas, "inventadas": inventadas, "ab": ab, "debiles": debiles, "a_medias": a_medias,
-                        "no_vigentes": no_vigentes, "poco_leidas": poco_leidas, "preprints": preprints, "vencidas": vencidas},
+                        "no_vigentes": no_vigentes, "repetidas": [c for c, _ in repetidas], "poco_leidas": poco_leidas, "preprints": preprints, "vencidas": vencidas},
             "relevancia": {"global": rel_global, "directas": directas, "cercanas": cercanas, "lejanas": lejanas,
                            "detalle": {c: {"grado": g, "motivo": m} for c, (g, m) in relev.items()}},
             "disputas": [{"f": t["f"], "s": t["s"], "p": t["p"], "o": t["o"], "estado": t["estado"]} for t in disp],
@@ -209,6 +220,8 @@ def main():
     print(f"# Balanza del Criterio — {a.pregunta}\n")
     print(f"**Nivel (techo): {B['nivel'].upper()}** — {B['nivel_txt']}\n")
     print(f"## 1. Qué citó la respuesta\n- válidas: {', '.join(C['validas']) or 'ninguna'} · A-B: {len(C['ab'])} · D-E: {len(C['debiles'])} · leídas solo en resumen: {len(C['a_medias'])} · A-B sin resumen leído: {len(C['poco_leidas'])}")
+    if C["repetidas"]:
+        print(f"- mismo estudio registrado dos veces (cuenta una sola): {', '.join(C['repetidas'])}")
     if C["no_vigentes"]:
         print(f"- ⚠️ reemplazadas o con cifra que no debe usarse: {', '.join(C['no_vigentes'])}")
     if C["inventadas"]:

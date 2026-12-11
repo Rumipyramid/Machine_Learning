@@ -1244,13 +1244,16 @@ Si algo conviene no afirmarlo todavía porque llega evidencia en una fecha conoc
   }
   function balanza(q, respuesta) {
     const citadas = [...new Set([...respuesta.matchAll(/\bF-\d{1,4}\b/g)].map(m => m[0]))];
-    const validas = citadas.filter(id => FUENTES.has(id)), inventadas = citadas.filter(id => !FUENTES.has(id));
-    const F = id => FUENTES.get(id), debiles = validas.filter(id => "DE".includes(F(id).rig));
+    const inventadas = citadas.filter(id => !FUENTES.has(id)), F = id => FUENTES.get(id);
+    // El mismo estudio registrado dos veces cuenta una sola vez: se queda la primera cita de cada grupo
+    const vistos = new Map(), repetidas = [], validas = [];
+    for (const id of citadas.filter(id => FUENTES.has(id))) { const k = F(id).dup || id; if (vistos.has(k)) repetidas.push([id, vistos.get(k)]); else { vistos.set(k, id); validas.push(id); } }
+    const debiles = validas.filter(id => "DE".includes(F(id).rig));
     // Calidad por ficha (fichas_meta.json): una fuente reemplazada o cuya cifra no debe usarse no cuenta como respaldo
     const no_vigentes = validas.filter(id => (F(id).est || "vigente") !== "vigente"), utiles = validas.filter(id => !no_vigentes.includes(id));
     const ab = utiles.filter(id => "AB".includes(F(id).rig) && !F(id).pre), preprints = utiles.filter(id => F(id).pre);
     const poco_leidas = ab.filter(id => ["fragmento", "ficha", "sin_dato"].includes(F(id).lec || "sin_dato"));
-    const a_medias = utiles.filter(id => (F(id).lec || "sin_dato") === "resumen"), vs = new Set(validas);
+    const a_medias = utiles.filter(id => (F(id).lec || "sin_dato") === "resumen"), vs = new Set([...validas, ...repetidas.map(([id]) => id)]);
     const hoy = new Date().toISOString().slice(0, 10), vencidas = utiles.filter(id => F(id).rev && F(id).rev < hoy);
     const disp = TENS.filter(t => t.abierta && vs.has(t.f));
     const G5 = new Set([...GENERICAS].map(g => g.slice(0, 5))), claves5 = new Set([...raices5(q)].filter(k => !G5.has(k)));
@@ -1274,6 +1277,7 @@ Si algo conviene no afirmarlo todavía porque llega evidencia en una fecha conoc
     else nivel = "parcial";
     const camino = [];
     if (inventadas.length) camino.push(`Corregir la respuesta: cita ${inventadas.join(", ")}, ${inventadas.length === 1 ? "que no existe" : "que no existen"} en el registro de fuentes.`);
+    for (const [id, otra] of repetidas.slice(0, 2)) camino.push(`Contar ${id} y ${otra} como una sola fuente: el registro tiene el mismo estudio dos veces.`);
     if (lejanas.length) camino.push(`Retirar o reemplazar ${lejanas.slice(0, 3).join(", ")}: no estudia${lejanas.length > 1 ? "n" : ""} lo que se pregunta.`);
     for (const id of no_vigentes.slice(0, 2)) camino.push(F(id).est === "reemplazada" && F(id).rpor ? `Citar ${F(id).rpor} en vez de ${id}: el registro la marca como reemplazada por un dato más nuevo.` : `Retirar ${id} como dato: su ficha advierte que esa cifra no debe usarse (eco de cita o premisa sin estudio).`);
     if (vencidas.length) camino.push(`Comprobar si ${vencidas.slice(0, 3).join(", ")} sigue${vencidas.length > 1 ? "n" : ""} vigente${vencidas.length > 1 ? "s" : ""}: es un dato de coyuntura registrado hace más de un año.`);
@@ -1293,7 +1297,7 @@ Si algo conviene no afirmarlo todavía porque llega evidencia en una fecha conoc
     if (a_medias.length) camino.push(`Leer a fondo ${a_medias.slice(0, 3).join(", ")}: solo se leyó su resumen.`);
     if (disp[0]) camino.push(`Resolver el desacuerdo abierto de ${disp[0].f} antes de afirmar en esa dirección.`);
     const hp = hips.find(h => h.prueba); if (hp) camino.push(`Correr la prueba pendiente de la idea "${hp.texto.slice(0, 90)}": ${limpio(hp.prueba).slice(0, 140)}`);
-    return { nivel, relGlobal, relev, directas, cercanas, lejanas, validas, inventadas, ab, debiles, a_medias, no_vigentes, poco_leidas, preprints, vencidas, disp, sin_fuente, rel, noCit, hips, lecc, huecos, camino: camino.slice(0, 5) };
+    return { nivel, relGlobal, relev, directas, cercanas, lejanas, validas, repetidas: repetidas.map(([id]) => id), inventadas, ab, debiles, a_medias, no_vigentes, poco_leidas, preprints, vencidas, disp, sin_fuente, rel, noCit, hips, lecc, huecos, camino: camino.slice(0, 5) };
   }
   const CRITERIO_PROMPT = `Eres EL CRITERIO DE MU: la parte del segundo cerebro que, después de la primera respuesta, razona la pregunta contra lo que el cerebro realmente sabe y escribe la respuesta más directa posible. Tu virtud es la prudencia: no inventas ni fuerzas.
 

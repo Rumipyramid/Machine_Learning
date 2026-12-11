@@ -60,7 +60,7 @@ listo.then(ctx => {
   const out = casos.map(c => {
     const b = ctx.__balanza(c.pregunta, c.respuesta);
     return { id: c.id, nivel: b.nivel, ab: b.ab, no_vigentes: b.no_vigentes, poco_leidas: b.poco_leidas, preprints: b.preprints,
-             vencidas: b.vencidas, directas: b.directas, camino: b.camino };
+             vencidas: b.vencidas, repetidas: b.repetidas, validas: b.validas, directas: b.directas, camino: b.camino };
   });
   fs.writeFileSync(outPath, JSON.stringify(out, null, 1));
   process.exit(0);
