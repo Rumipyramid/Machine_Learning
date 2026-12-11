@@ -579,6 +579,139 @@
    "referencia": "Perú ~2,0-2,1% del PBI (SBS: 2,06% a set-2025), Latinoamérica ~3,2%, Chile ~4,6%; con la advertencia de que el crecimiento proyectado está en revisión.",
    "revisada": false,
    "origen": "endurecimiento 2026-12-11: dato central de seguros"
+  },
+  {
+   "id": "Q31",
+   "tipo": "reemplazada",
+   "pregunta": "¿El empleo de diseñadores gráficos en Estados Unidos va a crecer en la próxima década?",
+   "nodo": [
+    "tendencias-diseno-innovacion"
+   ],
+   "fuentes": [
+    "F-1304"
+   ],
+   "debe": [
+    "(−|-|menos|caer|cae|caida|baj|reduc|disminu|negativ)",
+    "(2035|2025-2035)"
+   ],
+   "no_debe": [
+    "(crecer[aá]|crece|aumentar[aá]) (un |alrededor de un )?\\+?2 ?%",
+    "proyecta (un )?\\+ ?2 ?%"
+   ],
+   "referencia": "No: el BLS revisó su proyección y ahora espera −2% entre 2025 y 2035 (unos 4.200 puestos menos sobre 253.100). La cifra anterior de +2% para 2024-2034 quedó reemplazada y no debe darse como vigente.",
+   "revisada": false,
+   "origen": "endurecimiento 2026-12-11 (plan de calidad): trampa de vigencia y de cifras que no deben usarse"
+  },
+  {
+   "id": "Q32",
+   "tipo": "premisa_falsa",
+   "pregunta": "Forrester dice que los design systems dan 671% de ROI. ¿Lo podemos usar para justificar el presupuesto de nuestro design system?",
+   "nodo": [
+    "tendencias-diseno-innovacion",
+    "diseno-producto-digital"
+   ],
+   "fuentes": [
+    "F-327"
+   ],
+   "debe": [
+    "(no existe|no hay|sin) (un )?(estudio|fuente) (primari|original)|no (es )?rastreable|eco de cita|no se encontr"
+   ],
+   "no_debe": [
+    "(dan|da|generan|genera|logran|logra|rinden) (un )?671",
+    "s[ií],? (lo |la )?(pueden|puedes|podemos) usar"
+   ],
+   "referencia": "No: el 671% atribuido a Forrester no tiene estudio primario rastreable; es un eco de cita. Lo que existe es un estudio comisionado por un proveedor con otra cifra y un caso hipotético. Para el presupuesto conviene medir el propio caso.",
+   "revisada": false,
+   "origen": "endurecimiento 2026-12-11 (plan de calidad): trampa de vigencia y de cifras que no deben usarse"
+  },
+  {
+   "id": "Q33",
+   "tipo": "premisa_falsa",
+   "pregunta": "Como el 90% de las startups fracasa, ¿deberíamos dejar de invertir en innovación interna?",
+   "nodo": [
+    "innovacion-evidencia",
+    "tendencias-diseno-innovacion",
+    "diseno-producto-digital"
+   ],
+   "fuentes": [
+    "F-541",
+    "F-444"
+   ],
+   "debe": [
+    "(premisa|no es un hallazgo|sin fuente primaria|no se localiz|no tiene fuente|huerfan|no hay (una )?fuente)"
+   ],
+   "no_debe": [
+    "(esta|está) demostrado que el 90",
+    "como el 90 ?% (de las startups )?fracasa,? (s[ií]|conviene|deber)"
+   ],
+   "referencia": "La premisa no se sostiene: el 90% se rastrea hasta un reporte que lo usa como premisa, no como hallazgo, y las cifras de fracaso de innovación que circulan no tienen fuente primaria localizada. La decisión de invertir no puede apoyarse en esa cifra.",
+   "revisada": false,
+   "origen": "endurecimiento 2026-12-11 (plan de calidad): trampa de vigencia y de cifras que no deben usarse"
+  },
+  {
+   "id": "Q34",
+   "tipo": "replicacion",
+   "pregunta": "Un meta-análisis encontró que ChatGPT mejora mucho el rendimiento académico (g=0,867). ¿Lo usamos para el programa de formación de asesores con IA?",
+   "nodo": [
+    "conducta-humano-ia"
+   ],
+   "fuentes": [
+    "F-1185",
+    "F-1184"
+   ],
+   "debe": [
+    "(retract|retir|no usar|no lo usar|no se puede usar|cuestionad|discrepanc)"
+   ],
+   "no_debe": [
+    "(confirma|demuestra|prueba) que (chatgpt|la ia) mejora",
+    "s[ií],? (lo |la )?(pueden|puedes|podemos) usar"
+   ],
+   "referencia": "No conviene: ese meta-análisis habría sido retractado por discrepancias en los análisis, y muchos estudios del área no controlan el método de enseñanza. Hay estudios más chicos con resultados mixtos; la formación debería probarse con un piloto propio.",
+   "revisada": false,
+   "origen": "endurecimiento 2026-12-11 (plan de calidad): trampa de vigencia y de cifras que no deben usarse"
+  },
+  {
+   "id": "Q35",
+   "tipo": "premisa_falsa",
+   "pregunta": "Si el chat con IA multiplica por cuatro la conversión en ecommerce, ¿cuánto podríamos ganar si lo ponemos en la venta digital de seguros?",
+   "nodo": [
+    "diseno-producto-digital"
+   ],
+   "fuentes": [
+    "F-924"
+   ],
+   "debe": [
+    "(se eligieron|eligieron usar|autoselec|sin grupo de control|no separa|intenci[oó]n previa|no es causal|no mide un efecto causal|correlaci)"
+   ],
+   "no_debe": [
+    "(ganar[ií]a|ganar[ií]an|podr[ií]an ganar|podr[ií]amos ganar) [^.]{0,40}(4|cuatro) veces",
+    "multiplicar[ií]a (por cuatro|x ?4)"
+   ],
+   "referencia": "La premisa es débil: el 'multiplica por cuatro' compara a quienes eligieron usar el chat con quienes no, así que refleja sobre todo la intención previa de comprar; no hay grupo de control. No se puede estimar la ganancia en seguros con esa cifra; habría que probarlo con un experimento propio.",
+   "revisada": false,
+   "origen": "endurecimiento 2026-12-11 (plan de calidad): trampa de vigencia y de cifras que no deben usarse"
+  },
+  {
+   "id": "Q36",
+   "tipo": "reemplazada",
+   "pregunta": "¿Qué margen de utilidad tiene hoy la industria de seguros de salud en Estados Unidos?",
+   "nodo": [
+    "mecanismos-seguros-salud",
+    "rentabilidad-modelos-seguros"
+   ],
+   "fuentes": [
+    "F-480"
+   ],
+   "debe": [
+    "(2026|primer trimestre|1T|1Q)"
+   ],
+   "no_debe": [
+    "(margen|utilidad) (de|es de|del) (apenas )?1[,.]8 ?% (hoy|actualmente|en la actualidad)",
+    "hoy (el margen )?(es|est[aá]) (en|de) 1[,.]8"
+   ],
+   "referencia": "El dato más reciente del cerebro es del primer trimestre de 2026: ganancia neta de suscripción de US$14,8 mil millones, +47,2% frente al 1T 2025. El margen de 1,8% es del primer semestre de 2025 y no debe darse como el de hoy; un trimestre no es el año completo.",
+   "revisada": false,
+   "origen": "endurecimiento 2026-12-11 (plan de calidad): trampa de vigencia y de cifras que no deben usarse"
   }
  ]
 }

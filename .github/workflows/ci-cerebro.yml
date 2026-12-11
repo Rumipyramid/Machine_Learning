@@ -104,6 +104,10 @@ jobs:
             python3 equipo/equipo.py check
           fi
 
+      - name: Examen de Mu - el calificador no cambia junto con Mu
+        if: github.event_name == 'pull_request'
+        run: python3 research/grafo/examen/congelado.py "${{ github.event.pull_request.base.sha }}"
+
       - name: Validar calibración estadística de usuarios sintéticos (lapuerta)
         run: python3 research/personas/generador/validate.py --check
 
