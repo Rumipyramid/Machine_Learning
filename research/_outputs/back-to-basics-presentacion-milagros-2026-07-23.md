@@ -131,7 +131,7 @@ Organizar en 3 columnas, no en lista larga:
 
 ### Slide 8 — Qué falta para cerrar la V1: los pilotos y el plan puente sin IA
 Calibración inicial → prueba en campo → segunda calibración con esa evidencia → validación técnica
-de que el copiloto de IA reproduce fielmente el modelo calibrado. *(Nota de actualización oct-2026, `proyecto-back-to-basics-ffvv-vida` §9: ante las revisiones corporativas de seguridad sobre uso de IA, el despliegue arranca con un **plan puente sin IA** — talleres + Playbook — mientras el prototipo y AIDA completan su aprobación técnica.)*
+de que el copiloto de IA reproduce fielmente el modelo calibrado. *(Nota de actualización oct-2026, `proyecto-back-to-basics-ffvv-vida` §9: como el área de GenAI bloqueó el prototipo publicado en Vercel, el despliegue arranca con un **plan puente sin IA** — talleres + Playbook. Precisión 2026-12-11: la carga del Playbook en AIDA no está bloqueada por seguridad; depende de presupuesto y refactoring.)*
 > *Mensaje clave: no se despliega a ciegas ni se frena el negocio por el trámite de IA — el modelo sale primero en talleres y se calibra con datos reales antes de escalar.*
 
 ### Slide 9 — Qué viene después (siguientes pasos, resumido)

@@ -10,7 +10,7 @@
 > la capa de **estado y decisiones internas de RIMAC**, esos otros son la capa de **evidencia
 > externa**.
 >
-> Fecha de elaboración: 2026-07-23 · Última actualización: 2026-10-12 · Versión: v1.4
+> Fecha de elaboración: 2026-07-23 · Última actualización: 2026-12-11 · Versión: v1.4
 > (v1.0: mapa sistémico + estrategias de contacto + playbook + su cruce con evidencia/Lobo.
 > v1.1 antepone el marco que faltaba — el "Modelo de Experiencia de Venta Vida" presentado al VP,
 > con el diagnóstico Dx1-Dx3 ya formalizado — cambio estructural, no incremental, porque reordena
@@ -852,7 +852,15 @@ palancas de la Mesa Back to Basics (§1) pasan de preliminares a priorizadas.
 **(Agregado 2026-10-12, incremental, compartido por el usuario.)** Las propuestas con capacidades de
 IA quedaron detenidas por cambios en las políticas de seguridad sobre uso de IA. El proyecto ganó
 visibilidad y ahora lo regula el equipo de capacidades, con trabas de trámite y de tiempo. Lo que
-sale primero es un **plan puente**: despliegue y piloto, sin el prototipo ni AIDA. Los pedidos llegan
+sale primero es un **plan puente**: despliegue y piloto, sin el prototipo ni AIDA.
+
+> **Precisión (2026-12-11, del usuario):** lo que bloqueó el área de GenAI fue el **prototipo publicado
+> en Vercel**, no AIDA. La carga del Playbook en AIDA **no está bloqueada** por los lineamientos de
+> seguridad de IA; depende de presupuesto, refactoring y de quién la ejecuta (ver dependencias abajo).
+> Donde este node o sus outputs digan que AIDA quedó detenida por la política de seguridad, leer esta
+> precisión.
+
+Los pedidos llegan
 filtrados y priorizados por el equipo de clientes (que recoge a Producto, Canales, Learning y
 Marketing).
 
