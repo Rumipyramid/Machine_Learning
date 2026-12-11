@@ -35,6 +35,7 @@
 | 2026-12-11 | respuestas | trampas: patrones ampliados a frases equivalentes | puntaje medio 100 · 0 con fuentes inventadas · 0 con afirmaciones prohibidas · 0 con respaldo firme · trampas superadas 5/5 |
 | 2026-12-11 | recuperacion | base antes del plan de calidad, con 6 preguntas trampa nuevas (motor sin navegador, corpus público) | nodo correcto 100% · fuente clave 100% · nodo esperado primero 85% · fuente clave entre las 10 primeras 84% · cobertura de fuentes clave en las 10 primeras 0.65 · posición media (MRR) 0.47 · no vigentes en las 10 primeras 6 · A-B sin resumen en las 10 primeras 36 |
 | 2026-12-11 | regresión | base: preguntas reales del artefacto (55 de usuario, sin copiarlas al repo) | 55 preguntas reales · mismo nodo entre los 3 primeros 84% · fuente citada entre las 10 primeras None% |
+| 2026-12-11 | recuperacion |  | nodo correcto 100% · fuente clave 100% · nodo esperado primero 85% · fuente clave entre las 10 primeras 84% · cobertura de fuentes clave en las 10 primeras 0.65 · posición media (MRR) 0.47 · no vigentes en las 10 primeras 6 · A-B sin resumen en las 10 primeras 36 |
 
 ## Última corrida de recuperacion (2026-12-11)
 
