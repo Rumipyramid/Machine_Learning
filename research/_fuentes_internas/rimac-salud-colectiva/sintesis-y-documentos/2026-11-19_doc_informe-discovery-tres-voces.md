@@ -3,7 +3,7 @@ titulo: "2026-11-19_doc_informe-discovery-tres-voces"
 fecha: "2026-11-19"
 fecha_confianza: "consta en el documento"
 tipo: "Documento de trabajo interno (síntesis)"
-tema: "Informe de discovery «Tres voces, una falla de traspaso» (Flor, Kevin, Cecilia)"
+tema: "Informe de discovery «Tres voces, una falla de traspaso» ([Jefa comercial de Adquisición de Empresas], [Gerente de Producto de Salud Colectiva], [Gerente de Pagos y Operaciones Empresa])"
 participantes:
   - "Equipo de Diseño CX y Behavioral Design (autor)"
 proyecto: "Transformación de procesos de Salud Colectiva (EPS y AMC) · RIMAC"
@@ -11,7 +11,7 @@ clasificacion: "Conocimiento interno RIMAC — no circular fuera del equipo"
 fuente_original: "2026-11-19_informe_salud_colectiva_tres_voces.md"
 nombre_previo: "2026-11-19_informe_salud_colectiva_tres_voces.md"
 ---
-# Informe de discovery «Tres voces, una falla de traspaso» (Flor, Kevin, Cecilia)
+# Informe de discovery «Tres voces, una falla de traspaso» ([Jefa comercial de Adquisición de Empresas], [Gerente de Producto de Salud Colectiva], [Gerente de Pagos y Operaciones Empresa])
 
 > **🔒 Privacidad RIMAC · riesgo alto.** Información interna de RIMAC. En Pregúntale a Mu solo se ve con el código del ojo. Motivo: Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación. Registro: `research/fuentes/privacidad_rimac.md`.
 
@@ -26,9 +26,9 @@ nombre_previo: "2026-11-19_informe_salud_colectiva_tres_voces.md"
 19 de noviembre de 2026 · Equipo de Diseño CX y Behavioral Design · Documento de trabajo interno
 
 > **Fuentes.** Tres entrevistas exploratorias transcritas con Granola:
-> **Flor**, jefa comercial de adquisición de empresas;
-> **Kevin**, gerente de Producto de Salud Colectiva;
-> **Cecilia**, gerente de Pagos y Operaciones Empresa.
+> **[Jefa comercial de Adquisición de Empresas]**, jefa comercial de adquisición de empresas;
+> **[Gerente de Producto de Salud Colectiva]**, gerente de Producto de Salud Colectiva;
+> **[Gerente de Pagos y Operaciones Empresa]**, gerente de Pagos y Operaciones Empresa.
 >
 > **Advertencia.** Las transcripciones mezclan hablantes y deforman nombres propios y cifras (Sanna aparece como «Zana»; Teams, como «tiros»). Las citas están levemente editadas. Ninguna cifra está verificada. Validar nombres, montos y casos con las personas entrevistadas antes de circular este documento fuera del equipo.
 
@@ -40,9 +40,9 @@ nombre_previo: "2026-11-19_informe_salud_colectiva_tres_voces.md"
 1. Resumen ejecutivo
 2. Cifras de contexto
 3. Análisis caso por caso
-   - 3.1 Flor
-   - 3.2 Kevin
-   - 3.3 Cecilia
+   - 3.1 [Jefa comercial de Adquisición de Empresas]
+   - 3.2 [Gerente de Producto de Salud Colectiva]
+   - 3.3 [Gerente de Pagos y Operaciones Empresa]
 4. Lectura cruzada: dónde coinciden las voces
 5. Ocho comportamientos críticos
 6. Tensiones entre las voces
@@ -93,18 +93,18 @@ nombre_previo: "2026-11-19_informe_salud_colectiva_tres_voces.md"
 
 **Lo que proponemos.** Ir a fondo en la columna vertebral (venta, implementación, primera factura, primera renovación) y cubrir el resto de procesos con una encuesta rápida. Empezar con un análisis sin culpables del incidente de anulaciones de noviembre, que es el mapa más fresco de reglas, sistemas y traspasos.
 
-**El riesgo principal** lo nombró Cecilia: mejorar la pantalla del broker sin tocar configuración, facturación y cobranza. En sus palabras: «no es la mascarita», es la cirugía.
+**El riesgo principal** lo nombró [Gerente de Pagos y Operaciones Empresa]: mejorar la pantalla del broker sin tocar configuración, facturación y cobranza. En sus palabras: «no es la mascarita», es la cirugía.
 
 ---
 
 ## 2. Cifras de contexto
 
-Todas dichas por Kevin, salvo indicación. **No verificadas.**
+Todas dichas por [Gerente de Producto de Salud Colectiva], salvo indicación. **No verificadas.**
 
 | Cifra | Qué es | Comentario |
 | --- | --- | --- |
 | ≈1,700 millones | Cartera total de salud colectiva | Moneda no explícita; probablemente soles |
-| ≈40 millones / año | Venta nueva anual | ≈3% de la cartera; Kevin estima su margen en ≈1.5% |
+| ≈40 millones / año | Venta nueva anual | ≈3% de la cartera; [Gerente de Producto de Salud Colectiva] estima su margen en ≈1.5% |
 | 11% | Ajuste promedio objetivo 2027 en planes médicos | Supone inflación médica de 8%; busca +3 pp de resultado técnico por año |
 | ≈9% | Ajuste promedio con que cierra 2026 | Tras un año previo de ajustes de 20–30% en muchas empresas |
 | Top 30 = 35% | Peso de las corporativas en la prima | Todas con subvención del empleador mayor al 80% |
@@ -112,13 +112,13 @@ Todas dichas por Kevin, salvo indicación. **No verificadas.**
 | 480k / 100k | Asegurados en EPS / en oncológico colectivo | Aspiración de producto: +10% en oncológico |
 | ≈30 | Implants en empresas cliente | Dos supervisores, 15 implants cada uno |
 | 5 días | Entre el cierre normativo del concurso y la vigencia | En venta nueva |
-| AMC PYME | Piloto 2027: ≈8,000 asegurados, ≈130 soles por persona | **Inconsistencia:** Kevin menciona 3 millones de venta nueva presupuestada y también «30 millones». Aclarar |
+| AMC PYME | Piloto 2027: ≈8,000 asegurados, ≈130 soles por persona | **Inconsistencia:** [Gerente de Producto de Salud Colectiva] menciona 3 millones de venta nueva presupuestada y también «30 millones». Aclarar |
 
 ---
 
 ## 3. Análisis caso por caso
 
-### 3.1 Flor · Jefa comercial de adquisición de empresas
+### 3.1 [Jefa comercial de Adquisición de Empresas] · Jefa comercial de adquisición de empresas
 
 #### Perfil y posición
 
@@ -146,7 +146,7 @@ Todas dichas por Kevin, salvo indicación. **No verificadas.**
 - **Qué contó.** Algunos clientes tienen la política de poner a todos en el plan adicional 1. El broker no se acuerda, la trama llega desbalanceada y el cliente reclama: «yo estaba desde un inicio en el plan adicional 1». Los brokers chicos suelen anotar estas cosas porque es su cliente principal; los grandes las olvidan, y menciona a un equipo de broker en particular.
 - **Qué revela.** Hay reglas de cliente que podrían aplicarse en bloque y hoy se verifican persona por persona. También muestra que la calidad del dato depende de la atención del broker, no solo de su tamaño.
 - **Marco.** Agente-principal: el broker no gana nada por cuidar ese dato.
-- **Implicación.** Reglas a nivel de cuenta («todos en el adicional 1») que corrijan la trama en vez de rechazarla. La lista de chequeo que pide Flor nace aquí: «este cliente factura el 2.25% aparte, pide validar control de afiliados antes, no quiere factura automática…».
+- **Implicación.** Reglas a nivel de cuenta («todos en el adicional 1») que corrijan la trama en vez de rechazarla. La lista de chequeo que pide [Jefa comercial de Adquisición de Empresas] nace aquí: «este cliente factura el 2.25% aparte, pide validar control de afiliados antes, no quiere factura automática…».
 
 #### F4 · El maestro de afiliados que no llega
 
@@ -161,12 +161,12 @@ Todas dichas por Kevin, salvo indicación. **No verificadas.**
 - **Qué revela.** La decisión no la toma solo RRHH: la toman también los trabajadores en una votación, y ahí pesa la clínica y el médico que ya conocen.
 - **Marcos.** Sesgo de statu quo y costos de cambio del trabajador; elección colectiva; aversión a la pérdida.
 - **Crítica a su propuesta.** Sanna en el base solo el primer año reproduce el mismo patrón que ella critica en F7: un precio o condición de entrada que el cliente después vive como trampa. Hay que evaluarlo con la norma de justicia de precios (Kahneman, Knetsch y Thaler).
-- **Implicación.** Antes de cotizar, mirar el uso de red de la población que llega. Revisar convenios con las clínicas económicas más usadas, porque para Flor es un problema de negociación de producto.
+- **Implicación.** Antes de cotizar, mirar el uso de red de la población que llega. Revisar convenios con las clínicas económicas más usadas, porque para [Jefa comercial de Adquisición de Empresas] es un problema de negociación de producto.
 
 #### F6 · La continuidad de cobertura que suscripción niega
 
-- **Qué contó.** Según Flor, suscripción a veces niega la continuidad de cobertura a personas que pueden acreditar que vienen de otra compañía con un diagnóstico atendido. Para ella es un tema normativo con riesgo de multa, no una decisión discrecional. Siente que al equipo le falta conocimiento de leyes y criterio comercial: «se lava un poco las manos», «no procede».
-- **Qué revela.** Una tensión entre una cultura de regla («no está en mi cuadro») y una cultura comercial. Si Flor tiene razón, también hay un riesgo regulatorio.
+- **Qué contó.** Según [Jefa comercial de Adquisición de Empresas], suscripción a veces niega la continuidad de cobertura a personas que pueden acreditar que vienen de otra compañía con un diagnóstico atendido. Para ella es un tema normativo con riesgo de multa, no una decisión discrecional. Siente que al equipo le falta conocimiento de leyes y criterio comercial: «se lava un poco las manos», «no procede».
+- **Qué revela.** Una tensión entre una cultura de regla («no está en mi cuadro») y una cultura comercial. Si [Jefa comercial de Adquisición de Empresas] tiene razón, también hay un riesgo regulatorio.
 - **Marcos.** Burocracia de ventanilla (Lipsky): la regla como protección personal.
 - **Implicación.** **Validar con Legal** el alcance de la obligación de continuidad. Si existe, debe estar en la política y no depender de la negociación.
 
@@ -183,11 +183,11 @@ Todas dichas por Kevin, salvo indicación. **No verificadas.**
 - **Qué contó.** Si la cuenta no supera cierto nivel de siniestralidad, debería renovar con sus condiciones aunque tenga personas mayores. Menciona que la competencia dio 2% de ajuste a una cuenta no siniestrosa con asegurados de 68–70 años. Propone revisar el resultado del algoritmo por bandas: estas cuentas se retienen, a estas un doble chequeo, a estas un poco más y que el broker ayude a negociar. Dice que negocio debería hacerlo, pero «siempre dicen que están muy colapsados», y que hoy cada caso requiere un correo con el RT de todos los ramos.
 - **Qué revela.** Hay demanda de una regla de retención explícita, que hoy no existe o no se aplica, y la carga cae sobre la iniciativa comercial individual.
 - **Marcos.** Racionalidad limitada (Simon): el algoritmo simplifica y nadie revisa los casos frontera.
-- **Implicación.** Una política de retención por bandas de siniestralidad y rentabilidad, con criterios conocidos por comercial. Validar con Kevin si la estrategia «empresa por empresa» que describe (K6) cubre las cuentas de este tamaño.
+- **Implicación.** Una política de retención por bandas de siniestralidad y rentabilidad, con criterios conocidos por comercial. Validar con [Gerente de Producto de Salud Colectiva] si la estrategia «empresa por empresa» que describe (K6) cubre las cuentas de este tamaño.
 
 #### F9 · La cuenta con terapia biológica
 
-- **Qué contó.** Un cliente traía riesgos laborales por cerca de 1 millón y una EPS chica (≈40 mil). Un afiliado con terapia biológica para artritis disparaba la proyección. El cliente amenazó con llevarse todo a otra aseguradora. Flor armó un esquema: el laboratorio cubre 30% (negociado vía Cuida Pharma), RIMAC 30% y el paciente 40%, menos de lo que pagaba antes. En el camino descubrió que Cuida Pharma compraba los dos inyectables a unos 6,500 y los facturaba a RIMAC por unos 9,000. Varios brokers le dijeron que Cuida Pharma es la farmacia más cara del mercado.
+- **Qué contó.** Un cliente traía riesgos laborales por cerca de 1 millón y una EPS chica (≈40 mil). Un afiliado con terapia biológica para artritis disparaba la proyección. El cliente amenazó con llevarse todo a otra aseguradora. [Jefa comercial de Adquisición de Empresas] armó un esquema: el laboratorio cubre 30% (negociado vía Cuida Pharma), RIMAC 30% y el paciente 40%, menos de lo que pagaba antes. En el camino descubrió que Cuida Pharma compraba los dos inyectables a unos 6,500 y los facturaba a RIMAC por unos 9,000. Varios brokers le dijeron que Cuida Pharma es la farmacia más cara del mercado.
 - **Qué revela.** Tres cosas. Primero, la palanca del paquete multi-ramo (una cuenta de riesgos laborales sostiene una EPS). Segundo, una capacidad de estructurar soluciones que depende de una persona. Tercero, un indicio interno de que el relato del broker sobre la integración vertical (K3) tiene base.
 - **Marcos.** Solución heroica de primer orden (Tucker y Edmondson); precios de transferencia entre empresas del grupo; justicia de precios.
 - **Implicación.** **Validar con datos** el precio de medicamentos de alto costo en la red propia frente a otras redes. Documentar el esquema como protocolo replicable para casos de alto costo, con criterios.
@@ -198,7 +198,7 @@ Todas dichas por Kevin, salvo indicación. **No verificadas.**
 - **Qué contó.** Consigue prioridad en operaciones porque conoce a las jefas desde su etapa en broker: les escribe y «le dan prioridad». Escribe temprano y por Teams, porque a las 5 de la tarde no le responden. Reconoce que el resto del equipo no tiene esos contactos. Describe a operaciones como «hormiguitas»: reciben y atienden sin sentido de urgencia. Imagina un asistente de IA que priorice la bandeja. Cuenta que el canal promete a los clientes «si pasa algo me avisas y yo te apoyo con el pase de atención», porque saben que las solicitudes no siempre salen a tiempo.
 - **Qué revela.** El servicio depende de quién escala. Lo que para ella es eficacia, para el sistema es una lotería de servicio.
 - **Marcos.** Capital social y agujeros estructurales (Burt); solución de primer orden; normalización de la desviación (Vaughan); **error fundamental de atribución**: atribuye a la actitud de operaciones lo que explica la falta de una señal de prioridad en las solicitudes.
-- **Implicación.** Toda solicitud debe llevar fecha de vigencia y tipo (venta nueva, renovación, stock). Medir el porcentaje de casos que requieren escalamiento informal. Hacer sombra a Flor: su proceso real es un buen candidato a proceso estándar.
+- **Implicación.** Toda solicitud debe llevar fecha de vigencia y tipo (venta nueva, renovación, stock). Medir el porcentaje de casos que requieren escalamiento informal. Hacer sombra a [Jefa comercial de Adquisición de Empresas]: su proceso real es un buen candidato a proceso estándar.
 
 #### F11 · Brokers que bloquean el contacto directo
 
@@ -212,17 +212,17 @@ Todas dichas por Kevin, salvo indicación. **No verificadas.**
 - **Qué revela.** El criterio de éxito de la implementación es binario y temporal: activo el día 1, con el plan correcto.
 - **Implicación.** Una métrica de implementación: porcentaje de afiliados activos el día 1 con el plan y la versión correctos.
 
-#### Patrones en el relato de Flor
+#### Patrones en el relato de [Jefa comercial de Adquisición de Empresas]
 
 - **Atribución hacia afuera.** Las causas están en el broker, la aseguradora saliente, operaciones y suscripción. Cuando se le pregunta por el proceso propio, reconoce fricción interna (F4), lo que sugiere que con preguntas sobre casos concretos aparece más.
-- **Discreción como valor.** Casi todas sus soluciones piden más criterio caso a caso (F5, F6, F8, F9). Es valioso para retener, pero choca con la estandarización que buscan Kevin y Cecilia (ver sección 6).
+- **Discreción como valor.** Casi todas sus soluciones piden más criterio caso a caso (F5, F6, F8, F9). Es valioso para retener, pero choca con la estandarización que buscan [Gerente de Producto de Salud Colectiva] y [Gerente de Pagos y Operaciones Empresa] (ver sección 6).
 - **Riqueza de casos.** Es la fuente más rica de casos concretos con montos y mecanismos.
 
-#### Lo que Flor no mencionó
+#### Lo que [Jefa comercial de Adquisición de Empresas] no mencionó
 
 Facturación mensual y cobranza después de la primera factura; el Hub de Soluciones; incentivos y metas de la fuerza comercial.
 
-#### Preguntas de seguimiento para Flor
+#### Preguntas de seguimiento para [Jefa comercial de Adquisición de Empresas]
 
 1. ¿Qué porcentaje de sus implementaciones del último trimestre tuvo alguna particularidad no registrada? ¿Cuáles?
 2. ¿Cómo se mide su desempeño: prima nueva, cuentas, permanencia?
@@ -231,7 +231,7 @@ Facturación mensual y cobranza después de la primera factura; el Hub de Soluci
 
 ---
 
-### 3.2 Kevin · Gerente de Producto, Salud Colectiva
+### 3.2 [Gerente de Producto de Salud Colectiva] · Gerente de Producto, Salud Colectiva
 
 #### Perfil y posición
 
@@ -255,8 +255,8 @@ Facturación mensual y cobranza después de la primera factura; el Hub de Soluci
 
 #### K3 · La integración vertical y el relato del broker
 
-- **Qué contó.** El P&L de la EPS incluye los ingresos de Clínica Internacional y Cuida Pharma. Los brokers dicen: «tú me subes el precio porque clínica te sube a ti el precio, pero eres dueño de clínica… quieres ganar por acá y por acá». Kevin dice que no es cierto, pero reconoce que la clínica tiene un costo medio más alto. La comparación es con Pacífico y Sanna, que tiene centros médicos primarios que atienden la baja complejidad a menor costo; en RIMAC, casos simples se atienden en una clínica pensada para casos complejos.
-- **Qué revela.** Hay una explicación estructural (modelo de red sin primer nivel) y un relato que el broker explota. El caso F9 de Flor aporta un indicio contrario a la posición de Kevin.
+- **Qué contó.** El P&L de la EPS incluye los ingresos de Clínica Internacional y Cuida Pharma. Los brokers dicen: «tú me subes el precio porque clínica te sube a ti el precio, pero eres dueño de clínica… quieres ganar por acá y por acá». [Gerente de Producto de Salud Colectiva] dice que no es cierto, pero reconoce que la clínica tiene un costo medio más alto. La comparación es con Pacífico y Sanna, que tiene centros médicos primarios que atienden la baja complejidad a menor costo; en RIMAC, casos simples se atienden en una clínica pensada para casos complejos.
+- **Qué revela.** Hay una explicación estructural (modelo de red sin primer nivel) y un relato que el broker explota. El caso F9 de [Jefa comercial de Adquisición de Empresas] aporta un indicio contrario a la posición de [Gerente de Producto de Salud Colectiva].
 - **Marcos.** Justicia de precios (Kahneman, Knetsch y Thaler): una subida se acepta si traslada un costo, pero si el costo de uno es el ingreso del otro, el argumento pierde fuerza.
 - **Implicación.** Tener datos de costo comparables para responder al broker. Es un tema estratégico que excede el proyecto, pero condiciona la renovación.
 
@@ -276,21 +276,21 @@ Facturación mensual y cobranza después de la primera factura; el Hub de Soluci
 
 #### K6 · El ajuste del 11% y el journey de renovación
 
-- **Qué contó.** Primer año: ajustes de 20–30% que los clientes aceptaron por la insuficiencia de prima. Segundo año: ajustes de 10–14% con mucha fricción («¿por qué me ajustas 14% si la inflación en salud es 8%?»). Para 2027 buscan 11% promedio, con clientes que esperan 0%, 3% o 5%, y una competencia que sale a ganar share con precios «antitécnicos». La defensa: anticiparse a la renovación (comunicar desde el mes siguiente a renovar, propuesta normativa tres meses antes, journey de seis meses que armó Ross) y barreras de salida en el ecosistema (Cuídate exclusivo, clínica, programas de salud) para que el asegurado «sienta que lo va a perder» y defienda a RIMAC en la votación. Hay estrategia empresa por empresa en el top 30, con casos que se darán por perdidos. Sindicatos y nivel de subvención modulan el margen.
+- **Qué contó.** Primer año: ajustes de 20–30% que los clientes aceptaron por la insuficiencia de prima. Segundo año: ajustes de 10–14% con mucha fricción («¿por qué me ajustas 14% si la inflación en salud es 8%?»). Para 2027 buscan 11% promedio, con clientes que esperan 0%, 3% o 5%, y una competencia que sale a ganar share con precios «antitécnicos». La defensa: anticiparse a la renovación (comunicar desde el mes siguiente a renovar, propuesta normativa tres meses antes, journey de seis meses que armó [Responsable del journey de renovación]) y barreras de salida en el ecosistema (Cuídate exclusivo, clínica, programas de salud) para que el asegurado «sienta que lo va a perder» y defienda a RIMAC en la votación. Hay estrategia empresa por empresa en el top 30, con casos que se darán por perdidos. Sindicatos y nivel de subvención modulan el margen.
 - **Qué revela.** Una estrategia de precio razonable que choca con la referencia que el cliente ya fijó.
 - **Marcos.** Dependencia de la referencia y aversión a la pérdida (Kahneman y Tversky); efecto dotación (las barreras de salida buscan que el asegurado sienta como suyo lo que perdería); sesgo de statu quo en la votación.
-- **Implicación.** Anticipar es correcto, porque la sorpresa convierte un ajuste en agravio. Anclar la conversación en la inflación de siniestros del propio cliente, no en el porcentaje final. Pedir el journey de Ross y revisar qué parte depende de operaciones (datos de siniestralidad a tiempo, por ejemplo).
+- **Implicación.** Anticipar es correcto, porque la sorpresa convierte un ajuste en agravio. Anclar la conversación en la inflación de siniestros del propio cliente, no en el porcentaje final. Pedir el journey de [Responsable del journey de renovación] y revisar qué parte depende de operaciones (datos de siniestralidad a tiempo, por ejemplo).
 
 #### K7 · Segmento y canal: dos equipos para un cliente
 
-- **Qué contó.** Cada cliente corporativo tiene dos interlocutores. **Segmento** (gerentes comerciales como Marina) gestiona al decisor del cliente: CFO, RRHH o gerente general, según la empresa. **Canal** (equipo de Fernando: gerente comercial, jefe comercial, ejecutivo comercial, ejecutivo de servicio) gestiona al broker y el día a día, con equipos dedicados por broker. **Estado** funciona distinto: una sola gerente hace de segmento y canal. **PYME** se gestiona como bloque. El modelo de relacionamiento se está redefiniendo y «todavía no está 100% alineado».
+- **Qué contó.** Cada cliente corporativo tiene dos interlocutores. **Segmento** (gerentes comerciales como [Gerente de cuenta corporativo 1]) gestiona al decisor del cliente: CFO, RRHH o gerente general, según la empresa. **Canal** (equipo de [VP comercial del canal corredores]: gerente comercial, jefe comercial, ejecutivo comercial, ejecutivo de servicio) gestiona al broker y el día a día, con equipos dedicados por broker. **Estado** funciona distinto: una sola gerente hace de segmento y canal. **PYME** se gestiona como bloque. El modelo de relacionamiento se está redefiniendo y «todavía no está 100% alineado».
 - **Caso.** En una minera, la decisora de seguros cambió y venía de una empresa con larga relación con la competencia. La gerente de segmento ya no conectaba con ella y tuvo que escalar a su jefe y al gerente general.
 - **Qué revela.** Mucha estructura de relación y poca claridad de responsabilidad operativa. El vínculo depende de personas concretas y se rompe cuando cambian.
 - **Implicación.** El mapa de actores debe distinguir relación (segmento), intermediación (canal) y ejecución (operaciones). Prever el cambio de decisor como un momento de riesgo del journey.
 
 #### K8 · ¿Con quién va el reclamo?
 
-- **Qué contó.** Un trabajador insatisfecho elige a quién escribir según a quién recuerda y a quién cree resolutivo: la implant, el ejecutivo del broker, alguien de RRHH o la asistenta social. El broker replica la misma cadena hacia arriba hasta llamar al VP de canal si es crítico. Kevin plantea una pregunta sin respuesta: si al gerente comercial le reclaman una carta de garantía demorada, ¿a quién va? «Hasta ahí no está nadie del negocio. Nadie, ni siquiera Dirección Médica.»
+- **Qué contó.** Un trabajador insatisfecho elige a quién escribir según a quién recuerda y a quién cree resolutivo: la implant, el ejecutivo del broker, alguien de RRHH o la asistenta social. El broker replica la misma cadena hacia arriba hasta llamar al VP de canal si es crítico. [Gerente de Producto de Salud Colectiva] plantea una pregunta sin respuesta: si al gerente comercial le reclaman una carta de garantía demorada, ¿a quién va? «Hasta ahí no está nadie del negocio. Nadie, ni siquiera Dirección Médica.»
 - **Qué revela.** Múltiples canales paralelos, elegidos por memoria y percepción de eficacia, sin un dueño claro de la resolución.
 - **Marcos.** Heurística de disponibilidad (se escribe a quien se recuerda); búsqueda del foro más favorable.
 - **Implicación.** Una puerta de entrada única por tipo de caso, conocida por todos. Ver K10.
@@ -316,9 +316,9 @@ Facturación mensual y cobranza después de la primera factura; el Hub de Soluci
 
 #### K12 · PYME: el frente más golpeado
 
-- **Qué contó.** PYME pesa ≈12% del portafolio y debería dar el mayor margen (RT de 12% hacia 20%). Es el que más provisión de cobranza dudosa genera, por el proceso, la comunicación, la emisión y las reglas de facturación. Las PYME directas, sin broker, las gestiona un responsable con dos analistas, 100% por correo; una de ellas tuvo dos semanas de descanso médico y «reventó todo». Las PYME con broker caen en el equipo de canal, saturado con consultas de brokers pequeños que no conocen salud. Kevin menciona además el reciente fin de semana de anulaciones incorrectas: si un cliente paga entre el día 2 y el 5 y el proceso de anulación ya corrió, hay que rehabilitar la póliza y sus asegurados a mano.
+- **Qué contó.** PYME pesa ≈12% del portafolio y debería dar el mayor margen (RT de 12% hacia 20%). Es el que más provisión de cobranza dudosa genera, por el proceso, la comunicación, la emisión y las reglas de facturación. Las PYME directas, sin broker, las gestiona un responsable con dos analistas, 100% por correo; una de ellas tuvo dos semanas de descanso médico y «reventó todo». Las PYME con broker caen en el equipo de canal, saturado con consultas de brokers pequeños que no conocen salud. [Gerente de Producto de Salud Colectiva] menciona además el reciente fin de semana de anulaciones incorrectas: si un cliente paga entre el día 2 y el 5 y el proceso de anulación ya corrió, hay que rehabilitar la póliza y sus asegurados a mano.
 - **Qué revela.** Un segmento que debería ser automático funciona artesanalmente. Su fragilidad es un caso de manual de teoría de colas y de dependencia de personas clave.
-- **Divergencia relevante.** Kevin y Cecilia explican el incidente de anulaciones con causas distintas (ver C3). Probablemente hubo más de un modo de falla.
+- **Divergencia relevante.** [Gerente de Producto de Salud Colectiva] y [Gerente de Pagos y Operaciones Empresa] explican el incidente de anulaciones con causas distintas (ver C3). Probablemente hubo más de un modo de falla.
 - **Implicación.** PYME es el mejor candidato para un flujo estandarizado y autogestionado. Entrevistar al responsable de PYME directo.
 
 #### K13 · Promesas organizacionales no ejecutadas
@@ -327,17 +327,17 @@ Facturación mensual y cobranza después de la primera factura; el Hub de Soluci
 - **Qué revela.** Hay antecedentes de rediseños que quedaron en anuncio. Puede generar escepticismo en los equipos frente a este proyecto.
 - **Implicación.** Preguntar por qué no se ejecutó y qué aprendieron. Entregar victorias visibles temprano.
 
-#### Patrones en el relato de Kevin
+#### Patrones en el relato de [Gerente de Producto de Salud Colectiva]
 
 - **Mirada estructural.** Explica por estructuras, productos y P&L más que por personas. Es la voz más útil para entender restricciones.
 - **Distancia de la operación.** La operación aparece como algo que «hay que levantar». Su descripción del modelo comercial es muy precisa, pero de organigrama.
 - **Mucho en construcción.** Journey de renovación, Hub, rol de implants, modelo de relacionamiento: buena parte del sistema se está rediseñando en paralelo. El proyecto debe coordinarse con esos frentes para no duplicar ni chocar.
 
-#### Lo que Kevin no mencionó
+#### Lo que [Gerente de Producto de Salud Colectiva] no mencionó
 
 El censo recortado en la cotización (F7); los incentivos de la fuerza comercial; la calidad de la trama del broker como causa (sí los rebotes); el rol de TI.
 
-#### Preguntas para la segunda parte con Kevin (martes, 10 a 12)
+#### Preguntas para la segunda parte con [Gerente de Producto de Salud Colectiva] (martes, 10 a 12)
 
 1. ¿Quién es dueño del traspaso de venta a implementación? ¿Existe una definición de «implementación exitosa»?
 2. ¿Cómo se incentiva a la fuerza comercial: prima nueva, permanencia, rentabilidad?
@@ -345,11 +345,11 @@ El censo recortado en la cotización (F7); los incentivos de la fuerza comercial
 4. ¿Por qué se priorizan por separado la EPS y el oncológico al emitir? ¿Se puede emitir como paquete?
 5. ¿Qué muestran hoy los datos del Hub: volumen, categorías, tiempos?
 6. ¿Cuándo se decide entre Salesforce y Microsoft para la gestión de casos?
-7. ¿Nos pueden compartir el journey de renovación de Ross y el estudio de caja del año pasado?
+7. ¿Nos pueden compartir el journey de renovación de [Responsable del journey de renovación] y el estudio de caja del año pasado?
 
 ---
 
-### 3.3 Cecilia · Gerente de Pagos y Operaciones Empresa
+### 3.3 [Gerente de Pagos y Operaciones Empresa] · Gerente de Pagos y Operaciones Empresa
 
 #### Perfil y posición
 
@@ -373,9 +373,9 @@ El censo recortado en la cotización (F7); los incentivos de la fuerza comercial
 
 #### C3 · El incidente de las anulaciones
 
-- **Qué contó.** La regla anterior anulaba la póliza recién al emitir la cuarta factura impaga (≈120 días), y el cliente pagaba una y arrastraba la deuda. En mesas de trabajo con negocio, cobranzas y facturación se cambió: aviso con 30 días de anticipación y resolución al día 91 tras tres meses impagos, consecutivos o no. Unos tres meses después, al correr las anulaciones de noviembre, el equipo de TI contó como cuotas impagas no solo la renovación principal sino también los endosos pendientes de altas. Nadie había especificado esa distinción: «todos estuvimos definiendo y a nadie se le ocurrió». Con Legal se aclaró que solo cuenta la prima de renovación. Siguió un fin de semana de rehabilitaciones, con casos que siguen apareciendo. TI dice no tener cómo diferenciar renovación de endoso. Cecilia propone una ficha de requerimiento que marque inclusión y exclusión para que el sistema pueda distinguir. Tras el incidente, «empezaron a buscar los culpables».
+- **Qué contó.** La regla anterior anulaba la póliza recién al emitir la cuarta factura impaga (≈120 días), y el cliente pagaba una y arrastraba la deuda. En mesas de trabajo con negocio, cobranzas y facturación se cambió: aviso con 30 días de anticipación y resolución al día 91 tras tres meses impagos, consecutivos o no. Unos tres meses después, al correr las anulaciones de noviembre, el equipo de TI contó como cuotas impagas no solo la renovación principal sino también los endosos pendientes de altas. Nadie había especificado esa distinción: «todos estuvimos definiendo y a nadie se le ocurrió». Con Legal se aclaró que solo cuenta la prima de renovación. Siguió un fin de semana de rehabilitaciones, con casos que siguen apareciendo. TI dice no tener cómo diferenciar renovación de endoso. [Gerente de Pagos y Operaciones Empresa] propone una ficha de requerimiento que marque inclusión y exclusión para que el sistema pueda distinguir. Tras el incidente, «empezaron a buscar los culpables».
 - **Qué revela.** Es el caso más rico del discovery. Muestra en un solo episodio cómo una regla de negocio bien intencionada se traduce mal a sistema por falta de especificación, cómo el sistema no distingue tipos de movimiento, cómo el costo cae en operaciones y en el cliente, y cómo la organización responde buscando culpables.
-- **Divergencia.** Kevin explica el mismo fin de semana por pagos que entraron entre el día 2 y el 5 después de correr la anulación (K12). Probablemente coexistieron dos modos de falla.
+- **Divergencia.** [Gerente de Producto de Salud Colectiva] explica el mismo fin de semana por pagos que entraron entre el día 2 y el 5 después de correr la anulación (K12). Probablemente coexistieron dos modos de falla.
 - **Marcos.** Seguridad psicológica (Edmondson); normalización de la desviación (Vaughan); Ley de Conway.
 - **Implicación.** **Primer entregable recomendado:** un análisis sin culpables del incidente. Reconstruir la línea de tiempo, las reglas, los sistemas y los traspasos. Sirve como mapa de la columna vertebral y como forma de entrar al área como aliados.
 
@@ -405,7 +405,7 @@ El censo recortado en la cotización (F7); los incentivos de la fuerza comercial
 
 #### C8 · La cuenta minera y la factura que nadie podía subir
 
-- **Qué contó.** Una cuenta grande de riesgos laborales (≈500 mil dólares mensuales, según ella) se ganó con mucho esfuerzo. Al ver la operación, se necesitaba una persona dedicada a perseguir correos y subir la factura al portal del cliente. El broker le había prometido al cliente que alguien subiría la factura, pero su compliance (casa matriz en el extranjero) no se lo permitía. RIMAC pidió una excepción a la Gerencia General para hacerlo durante cuatro meses mientras el broker obtenía la aprobación. Hubo facturas pendientes por meses. Cecilia se molestó con el área de segmento: «qué bacán traer la cuenta, pero invítanos a saber cómo es la operativa».
+- **Qué contó.** Una cuenta grande de riesgos laborales (≈500 mil dólares mensuales, según ella) se ganó con mucho esfuerzo. Al ver la operación, se necesitaba una persona dedicada a perseguir correos y subir la factura al portal del cliente. El broker le había prometido al cliente que alguien subiría la factura, pero su compliance (casa matriz en el extranjero) no se lo permitía. RIMAC pidió una excepción a la Gerencia General para hacerlo durante cuatro meses mientras el broker obtenía la aprobación. Hubo facturas pendientes por meses. [Gerente de Pagos y Operaciones Empresa] se molestó con el área de segmento: «qué bacán traer la cuenta, pero invítanos a saber cómo es la operativa».
 - **Qué revela.** Una promesa hecha entre cliente y broker que termina como costo operativo y excepción de alta gerencia para RIMAC.
 - **Marcos.** Externalidad; contratos relacionales; búsqueda del aprobador más alto.
 - **Implicación.** Para cuentas sobre un umbral, operaciones participa antes del cierre y revisa la operativa del cliente. Las promesas fuera de estándar se registran con su costo y un responsable.
@@ -429,19 +429,19 @@ El censo recortado en la cotización (F7); los incentivos de la fuerza comercial
 
 #### Nota sobre la conversación interna del equipo
 
-Al final de la sesión con Cecilia, el equipo comentó que la dirección espera cubrir «todos los macromomentos con detalle», que hay alrededor de 40 procesos y que levantar cada uno toma al menos una semana. También que en la dirección se percibe que en los brokers chicos «hay muchos millones». Esto no es testimonio de Cecilia, pero define el riesgo de alcance (sección 7).
+Al final de la sesión con [Gerente de Pagos y Operaciones Empresa], el equipo comentó que la dirección espera cubrir «todos los macromomentos con detalle», que hay alrededor de 40 procesos y que levantar cada uno toma al menos una semana. También que en la dirección se percibe que en los brokers chicos «hay muchos millones». Esto no es testimonio de [Gerente de Pagos y Operaciones Empresa], pero define el riesgo de alcance (sección 7).
 
-#### Patrones en el relato de Cecilia
+#### Patrones en el relato de [Gerente de Pagos y Operaciones Empresa]
 
 - **Identidad operativa fuerte.** Reclama que operaciones esté en la mesa antes de vender. Su enojo con segmento es una demanda de reconocimiento y de participación.
 - **Lectura sistémica.** Rechaza las soluciones puntuales y piensa en flujo completo.
 - **Sesgo de recencia.** El incidente de noviembre colorea su lectura de TI y de la organización. Hay que contrastarla con TI.
 
-#### Lo que Cecilia no mencionó
+#### Lo que [Gerente de Pagos y Operaciones Empresa] no mencionó
 
 Precio y renovación; el Hub de Soluciones; la calidad de la cotización como origen (sí las promesas de venta).
 
-#### Preguntas de seguimiento para Cecilia
+#### Preguntas de seguimiento para [Gerente de Pagos y Operaciones Empresa]
 
 1. ¿Podemos reconstruir juntos la línea de tiempo del incidente de anulaciones?
 2. ¿Cuántas rehabilitaciones hubo y cuánto tiempo tomó cada una?
@@ -452,7 +452,7 @@ Precio y renovación; el Hub de Soluciones; la calidad de la cotización como or
 
 ## 4. Lectura cruzada: dónde coinciden las voces
 
-| Tema | Flor | Kevin | Cecilia | Evidencia |
+| Tema | [Jefa comercial de Adquisición de Empresas] | [Gerente de Producto de Salud Colectiva] | [Gerente de Pagos y Operaciones Empresa] | Evidencia |
 | --- | --- | --- | --- | --- |
 | Información del cliente que se pierde entre venta e implementación | F1, F2, F3 | K4, K11 | C7, C8 | **Fuerte** · 3/3 |
 | Trama o maestro de afiliados tardío o rechazado | F4, F12 | K2 | C4 | **Fuerte** · 3/3 |
@@ -529,7 +529,7 @@ El equipo que es el único que entiende un sistema heredado tiene poder, lo busq
 Tras dos años de ajustes, la referencia del cliente es 0% o la inflación. La integración vertical debilita el argumento del costo. Las propuestas de «precio de entrada» reproducen el shock.
 
 **Marcos:** dependencia de la referencia y aversión a la pérdida (Kahneman y Tversky); justicia de precios (Kahneman, Knetsch y Thaler); efecto dotación y sesgo de statu quo.
-**Diseño:** anticipar seis meses, como plantea Kevin; anclar en la inflación de siniestros del propio cliente; datos de costo del grupo; evitar diseños de primer año que generen shock en el segundo.
+**Diseño:** anticipar seis meses, como plantea [Gerente de Producto de Salud Colectiva]; anclar en la inflación de siniestros del propio cliente; datos de costo del grupo; evitar diseños de primer año que generen shock en el segundo.
 
 ### 8. El broker optimiza su contrato, no nuestro proceso
 
@@ -544,12 +544,12 @@ Al broker se le paga por colocar, no por la calidad del dato. La aseguradora sal
 
 ## 6. Tensiones entre las voces
 
-1. **La causa está siempre en el área del lado.** Flor señala al broker, la aseguradora saliente, operaciones y suscripción. Cecilia señala a TI y a segmento. Kevin es el más estructural, aunque opera desde el diseño. En el campo hay que pedir casos con fecha, no opiniones sobre otras áreas.
-2. **Flexibilidad comercial o estandarización operativa.** Flor pide más discreción (F5, F6, F8, F9). Kevin empuja reglas, el Hub y un PYME sin excepciones (K10, K12). Cecilia pide reglas que el sistema pueda ejecutar (C3). Es la decisión de diseño de fondo: **dónde se absorbe la variedad del cliente**. Puede ser en la venta, con un menú cerrado de particularidades; en el sistema, con configurabilidad; o en las personas, como hoy.
-3. **Brokers chicos: ¿mejor dato o menos capacidad?** Flor dice que anotan mejor las particularidades (F3); Kevin, que les falta conocimiento de salud (K12). Probablemente miden dimensiones distintas: atención por cliente y capacidad técnica. Hay que separarlas en las entrevistas.
-4. **El relato de la integración vertical.** Kevin lo llama percepción (K3). Flor aporta un indicio de que tiene base (F9). Se resuelve con datos.
-5. **Dos explicaciones del mismo incidente.** Cecilia lo atribuye a endosos contados como cuotas (C3); Kevin, a pagos que entraron después de correr la anulación (K12). Probablemente hubo dos modos de falla.
-6. **Velocidad del proyecto y del sistema.** Cecilia advierte que entregar algo puntual deja todo quieto (C10). El equipo estima ~40 procesos a una semana cada uno, y la dirección espera todos los macromomentos.
+1. **La causa está siempre en el área del lado.** [Jefa comercial de Adquisición de Empresas] señala al broker, la aseguradora saliente, operaciones y suscripción. [Gerente de Pagos y Operaciones Empresa] señala a TI y a segmento. [Gerente de Producto de Salud Colectiva] es el más estructural, aunque opera desde el diseño. En el campo hay que pedir casos con fecha, no opiniones sobre otras áreas.
+2. **Flexibilidad comercial o estandarización operativa.** [Jefa comercial de Adquisición de Empresas] pide más discreción (F5, F6, F8, F9). [Gerente de Producto de Salud Colectiva] empuja reglas, el Hub y un PYME sin excepciones (K10, K12). [Gerente de Pagos y Operaciones Empresa] pide reglas que el sistema pueda ejecutar (C3). Es la decisión de diseño de fondo: **dónde se absorbe la variedad del cliente**. Puede ser en la venta, con un menú cerrado de particularidades; en el sistema, con configurabilidad; o en las personas, como hoy.
+3. **Brokers chicos: ¿mejor dato o menos capacidad?** [Jefa comercial de Adquisición de Empresas] dice que anotan mejor las particularidades (F3); [Gerente de Producto de Salud Colectiva], que les falta conocimiento de salud (K12). Probablemente miden dimensiones distintas: atención por cliente y capacidad técnica. Hay que separarlas en las entrevistas.
+4. **El relato de la integración vertical.** [Gerente de Producto de Salud Colectiva] lo llama percepción (K3). [Jefa comercial de Adquisición de Empresas] aporta un indicio de que tiene base (F9). Se resuelve con datos.
+5. **Dos explicaciones del mismo incidente.** [Gerente de Pagos y Operaciones Empresa] lo atribuye a endosos contados como cuotas (C3); [Gerente de Producto de Salud Colectiva], a pagos que entraron después de correr la anulación (K12). Probablemente hubo dos modos de falla.
+6. **Velocidad del proyecto y del sistema.** [Gerente de Pagos y Operaciones Empresa] advierte que entregar algo puntual deja todo quieto (C10). El equipo estima ~40 procesos a una semana cada uno, y la dirección espera todos los macromomentos.
 
 ---
 
@@ -590,10 +590,10 @@ Al broker se le paga por colocar, no por la calidad del dato. La aseguradora sal
 ### Los próximos diez días
 
 1. **Análisis sin culpables del incidente de anulaciones** (C3, K12). Línea de tiempo, reglas, sistemas, traspasos y número de rehabilitaciones. Es el mapa más fresco de la columna vertebral y una forma de entrar como aliados.
-2. **Encuesta de diez minutos** a ejecutivas de servicio, operaciones y cobranzas, como propuso Cecilia (Anexo B).
+2. **Encuesta de diez minutos** a ejecutivas de servicio, operaciones y cobranzas, como propuso [Gerente de Pagos y Operaciones Empresa] (Anexo B).
 3. **Mapa de actores y de decisiones:** segmento, canal, implants, Hub, operaciones EPS y Seguros, TI, broker (línea comercial y operativa), decisor del cliente y asegurado. Para cada uno, qué decide y por dónde escala.
 4. **Rastreo de 20 cuentas de venta nueva** de octubre y noviembre, desde la adjudicación hasta la primera factura, con fechas y motivos de cada vuelta atrás. Incluir variables de implant, pagador y broker.
-5. **Pedido de datos:** censo cotizado vs. real; casos del Hub; rebotes de carga; anulaciones y rehabilitaciones; estudio de caja del año pasado; journey de renovación de Ross.
+5. **Pedido de datos:** censo cotizado vs. real; casos del Hub; rebotes de carga; anulaciones y rehabilitaciones; estudio de caja del año pasado; journey de renovación de [Responsable del journey de renovación].
 6. **Validaciones puntuales:** con Legal, la obligación de continuidad (F6); con Finanzas, las cifras de la sección 2.
 
 ### Entrevistas siguientes, en orden de prioridad
@@ -603,7 +603,7 @@ Al broker se le paga por colocar, no por la calidad del dato. La aseguradora sal
 3. Responsable de PYME directo
 4. Jefa del Hub de Soluciones
 5. Equipo de TI del sistema de salud
-6. Ross, por el journey de renovación
+6. [Responsable del journey de renovación], por el journey de renovación
 7. Gerencia de canal
 8. Una implant
 9. Dos brokers contrastantes (uno grande y uno chico abierto), cada uno con su línea comercial y operativa
@@ -664,42 +664,42 @@ Al broker se le paga por colocar, no por la calidad del dato. La aseguradora sal
 
 | Código | Perfil | Caso | Comportamiento crítico |
 | --- | --- | --- | --- |
-| F1 | Flor | La factura partida por el 2.25% | 1 |
-| F2 | Flor | La cobertura especial del gerente general | 1, 4 |
-| F3 | Flor | «Todos están en el plan adicional 1» | 1, 8 |
-| F4 | Flor | El maestro de afiliados que no llega | 3, 8 |
-| F5 | Flor | El plan estándar y la votación de los trabajadores | 7 |
-| F6 | Flor | La continuidad de cobertura que suscripción niega | 4 |
-| F7 | Flor | El censo recortado y el shock de la renovación | 2, 7 |
-| F8 | Flor | Renovar con criterio de siniestralidad | 2, 4 |
-| F9 | Flor | La cuenta con terapia biológica | 4, 5, 7 |
-| F10 | Flor | La prioridad por red personal | 3, 5 |
-| F11 | Flor | Brokers que bloquean el contacto directo | 8 |
-| F12 | Flor | La activación del día 1 | 3 |
-| K1 | Kevin | El stock pesa más que la venta nueva | — |
-| K2 | Kevin | La venta nueva: cinco días y todos el mismo día | 3 |
-| K3 | Kevin | La integración vertical y el relato del broker | 7 |
-| K4 | Kevin | El oncológico: vendido en paquete, emitido después | 1, 6 |
-| K5 | Kevin | AMC PYME | 3 |
-| K6 | Kevin | El ajuste del 11% y el journey de renovación | 7 |
-| K7 | Kevin | Segmento y canal: dos equipos para un cliente | 4 |
-| K8 | Kevin | ¿Con quién va el reclamo? | 4, 5 |
-| K9 | Kevin | Las implants | 8 |
-| K10 | Kevin | El Hub de Soluciones | 4 |
-| K11 | Kevin | La validación previa a la factura | 1 |
-| K12 | Kevin | PYME: el frente más golpeado | 3, 5 |
-| K13 | Kevin | Promesas organizacionales no ejecutadas | — |
-| C1 | Cecilia | El mes de renovación sin neteo | 1 |
-| C2 | Cecilia | El equipo de TI heredado | 6 |
-| C3 | Cecilia | El incidente de las anulaciones | 5, 6 |
-| C4 | Cecilia | Los dos monstruos | 1, 6 |
-| C5 | Cecilia | Lo que distingue a salud del resto de colectivos | — |
-| C6 | Cecilia | ¿Segmentar el proceso por tipo de cliente? | — |
-| C7 | Cecilia | Beneficios prometidos que no se materializan | 1 |
-| C8 | Cecilia | La cuenta minera y la factura que nadie podía subir | 1, 4, 5 |
-| C9 | Cecilia | Marsh y los brokers chicos | 8 |
-| C10 | Cecilia | «No es la mascarita» | — |
-| C11 | Cecilia | El método que propone | — |
+| F1 | [Jefa comercial de Adquisición de Empresas] | La factura partida por el 2.25% | 1 |
+| F2 | [Jefa comercial de Adquisición de Empresas] | La cobertura especial del gerente general | 1, 4 |
+| F3 | [Jefa comercial de Adquisición de Empresas] | «Todos están en el plan adicional 1» | 1, 8 |
+| F4 | [Jefa comercial de Adquisición de Empresas] | El maestro de afiliados que no llega | 3, 8 |
+| F5 | [Jefa comercial de Adquisición de Empresas] | El plan estándar y la votación de los trabajadores | 7 |
+| F6 | [Jefa comercial de Adquisición de Empresas] | La continuidad de cobertura que suscripción niega | 4 |
+| F7 | [Jefa comercial de Adquisición de Empresas] | El censo recortado y el shock de la renovación | 2, 7 |
+| F8 | [Jefa comercial de Adquisición de Empresas] | Renovar con criterio de siniestralidad | 2, 4 |
+| F9 | [Jefa comercial de Adquisición de Empresas] | La cuenta con terapia biológica | 4, 5, 7 |
+| F10 | [Jefa comercial de Adquisición de Empresas] | La prioridad por red personal | 3, 5 |
+| F11 | [Jefa comercial de Adquisición de Empresas] | Brokers que bloquean el contacto directo | 8 |
+| F12 | [Jefa comercial de Adquisición de Empresas] | La activación del día 1 | 3 |
+| K1 | [Gerente de Producto de Salud Colectiva] | El stock pesa más que la venta nueva | — |
+| K2 | [Gerente de Producto de Salud Colectiva] | La venta nueva: cinco días y todos el mismo día | 3 |
+| K3 | [Gerente de Producto de Salud Colectiva] | La integración vertical y el relato del broker | 7 |
+| K4 | [Gerente de Producto de Salud Colectiva] | El oncológico: vendido en paquete, emitido después | 1, 6 |
+| K5 | [Gerente de Producto de Salud Colectiva] | AMC PYME | 3 |
+| K6 | [Gerente de Producto de Salud Colectiva] | El ajuste del 11% y el journey de renovación | 7 |
+| K7 | [Gerente de Producto de Salud Colectiva] | Segmento y canal: dos equipos para un cliente | 4 |
+| K8 | [Gerente de Producto de Salud Colectiva] | ¿Con quién va el reclamo? | 4, 5 |
+| K9 | [Gerente de Producto de Salud Colectiva] | Las implants | 8 |
+| K10 | [Gerente de Producto de Salud Colectiva] | El Hub de Soluciones | 4 |
+| K11 | [Gerente de Producto de Salud Colectiva] | La validación previa a la factura | 1 |
+| K12 | [Gerente de Producto de Salud Colectiva] | PYME: el frente más golpeado | 3, 5 |
+| K13 | [Gerente de Producto de Salud Colectiva] | Promesas organizacionales no ejecutadas | — |
+| C1 | [Gerente de Pagos y Operaciones Empresa] | El mes de renovación sin neteo | 1 |
+| C2 | [Gerente de Pagos y Operaciones Empresa] | El equipo de TI heredado | 6 |
+| C3 | [Gerente de Pagos y Operaciones Empresa] | El incidente de las anulaciones | 5, 6 |
+| C4 | [Gerente de Pagos y Operaciones Empresa] | Los dos monstruos | 1, 6 |
+| C5 | [Gerente de Pagos y Operaciones Empresa] | Lo que distingue a salud del resto de colectivos | — |
+| C6 | [Gerente de Pagos y Operaciones Empresa] | ¿Segmentar el proceso por tipo de cliente? | — |
+| C7 | [Gerente de Pagos y Operaciones Empresa] | Beneficios prometidos que no se materializan | 1 |
+| C8 | [Gerente de Pagos y Operaciones Empresa] | La cuenta minera y la factura que nadie podía subir | 1, 4, 5 |
+| C9 | [Gerente de Pagos y Operaciones Empresa] | Marsh y los brokers chicos | 8 |
+| C10 | [Gerente de Pagos y Operaciones Empresa] | «No es la mascarita» | — |
+| C11 | [Gerente de Pagos y Operaciones Empresa] | El método que propone | — |
 
 ---
 

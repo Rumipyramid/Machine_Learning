@@ -71,8 +71,7 @@ estipuladas
 
 No
 
-Liz Ocampo o Alexander
-Bustamante responsables de
+[Responsable de implementación 1] o [Responsable de implementación 2] responsables de
 implementar las cuentas
 ganadas (Asistentes de
 soporte al área de ventas)
@@ -136,7 +135,7 @@ por ejem. Casos de Oncología
 - Detalle de Siniestros
 - Maestro de afiliados
 
-Jorge Blass
+[Analista comercial Empresas]
 Analista
 comercial Empresas
 
@@ -155,9 +154,9 @@ Se asigna un gerente
 corporativo ve la
 cuenta en 360°. Es el
 owner de la cuenta
-Alejandro Nuñez
-Marina Leon
-Santiago Olaechea
+[Owner de cuenta corporativa]
+[Gerente de cuenta corporativo 1]
+[Gerente de cuenta corporativo 3]
 
 Notificación de
 creación de
@@ -171,12 +170,12 @@ equipo comercial
 Ejecutivo de
 servicio:
 Preguntar a
-Mario o Luis
+[Ejecutivo comercial de corredores 1] o [Ejecutivo comercial de corredores 2]
 
 Gerente de cuenta
 (Gestor comercial):
-Carla Mori
-Yahaira Cartagena
+[Subgerente comercial de Empresas]
+[Gestor de prospección]
 Prospección de
 cuentas
 
@@ -190,7 +189,7 @@ Sí
 Descargar la información
 adjunta para análisis
 
-Administrador de Cuenta (Milena Sanchez)
+Administrador de Cuenta ([Administradora de cuentas sénior, equipo Marsh])
 Renovación, contacto del cliente - Contratos (WF de
 Renovación)
 Ejecutivo de Servicio se encargan del postventa
@@ -210,14 +209,14 @@ El Gerente de Cuenta / Jefe de Cuenta(Tribu
 Empresas) son comerciales que van directo al cliente
 que les ayuda a conectar para convencer la migración
 (Prospección)
-Ejecutivos Comerciales - Mario y Luis Valdez
+Ejecutivos Comerciales - [Ejecutivo comercial de corredores 1] y [Ejecutivo comercial de corredores 2]
 
 MYS
 División de
 inteligencia
 comercial
-Alejandro
-Herrera
+[Entrevistador de Behavioral Design]
+[nombre]
 
 WF
 
@@ -327,7 +326,7 @@ Enviar comunicado de
 cuenta con los acuerdos
 pactados vía workflow
 
-Eliana Muñoz
+[nombre]
 buscar el
 equipo
 
@@ -402,14 +401,13 @@ meses fuera del periodo cerrado (últimos 03 meses desde el periodo actual)
 
 Recepcionar y validar la solicitud
 
-Kenny
-Plascencia
+[Analista comercial Corporativo]
 Analista
 comercial Corporativo
 
 Administrador de
 cuenta:
-Mario Polastri
+[Ejecutivo comercial de corredores 1]
 Ventas
 Acercamiento con
 el corredor
@@ -579,9 +577,9 @@ Configuración de planes. Cambio en
 datos del trámite de WF (Inicio de
 Vigencia)
 El trámite de Lotus lo envía suscripción.
-(Eduardo Campos y Julia Franco)
-Paola Odar de Comercial - Ej. Comercial
-Sandra del Pino - Ej Comercial
+([Suscripción 1] y [Suscripción 2])
+[Ejecutiva comercial] de Comercial - Ej. Comercial
+[Ejecutiva comercial de corredores Gallagher y Howden 1] - Ej Comercial
 Personalizado
 
 PPT lo revisa el
@@ -649,24 +647,24 @@ por ejem. Casos de Oncología
 - Detalle de Siniestros
 - Maestro de afiliados
 
-Marina Leon
-Rosas -> Equipo
+[Gerente de cuenta corporativo 1]
+[nombre] -> Equipo
 Corporativo
 
 PMPM: Prima
 Por Miembro
 Por Mes
 
-Liz Ocampo Se
+[Responsable de implementación 1] Se
 encarga de armar el
 cronograma de
-tiempos - Jorge Flores
+tiempos - [Responsable del cronograma]
 
 Equipo comercial
 corporativo o
 empresas
 
-Jhon Sanchez Marquina de
+[Responsable de PYME directa] de
 la tribu de empresas.
 Carteriza a las empresas
 Asigna un gestor de
@@ -844,7 +842,7 @@ Solicitud se llenan con
 datos del cliente,
 cuántas horas, qué se
 necesita como ODV?
-Milena Sanchez
+[Administradora de cuentas sénior, equipo Marsh]
 
 Elaborar la ficha de
 Formato de Solicitud de
@@ -861,11 +859,11 @@ el proveedor y envía
 confirmación al gerente
 de cuenta
 
-Rosa Sarmiento
+[Coordinadora de proveedores]
 coordina entre los
 proveedores y el canal
 comercial y los clientes
-Rosa Valida la oferta
+[nombre] Valida la oferta
 de valor ofrecida
 
 Configuración de Producto
@@ -988,7 +986,7 @@ Estos moldes se crean
 mensualmente, el equipo de
 pricing, unidad médica y producto
 
-Usuario: RQUISPEQ
+Usuario: [usuario SAS]
 
 Ingresar a la carpeta y
 procesar los prospectos
@@ -1277,8 +1275,8 @@ desde el portal
 web empresas y
 desde la SUNAT
 
-Karina
-Gamarra
+[nombre]
+[nombre]
 Coordinador
 
 Anular la liquidación
@@ -1440,7 +1438,7 @@ a una factura directa
 
 Bandeja de
 Requerimientos
-(Angeles Angulo)
+([Responsable de requerimientos de Cobranza])
 es quien anula las
 facturas y tmb
 genera
@@ -1613,7 +1611,7 @@ GCP
 Cuenta 12: Clientes
 pendientes de pago
 
-Renzo Tello
+[Responsable de clientes pendientes de pago]
 
 Compartir el link del archivo
 excel a los ejecutivos de
@@ -1624,7 +1622,7 @@ excluyen (que no les
 gusta que les llegue
 una carta o deben muy
 poco) y se excluyen Cartera de Ejecutivos
-Juan y Karina
+[nombre] y [nombre]
 
 Criterios:
 Clientes TOP
@@ -1648,7 +1646,7 @@ de cuenta
 El corredor se contacta
 con la bandeja de
 requerimiento???
-(Angeles Angulo)
+([Responsable de requerimientos de Cobranza])
 aplicaciones,
 facturaciones...
 
@@ -1846,7 +1844,7 @@ creación de contrato luego
 de emitir la póliza
 
 Proveedores:
-Jorge*
+[nombre]*
 Inputs:
 - Correos de comunicados
 manual "Proceso Rimac EPS"

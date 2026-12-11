@@ -16,11 +16,12 @@ El proyecto empezó como la transformación del modelo operativo de **emisión**
 
 ## Convención de nombres
 
-`AAAA-MM-DD_tipo_tema[_nombre_rol].md`
+`AAAA-MM-DD_tipo_tema[_rol].md`
 
 - **tipo:** `entrevista` (una persona), `sesion-as-is` (validación grupal del AS IS) o `doc` (síntesis, plan, mapa).
 - **Fecha:** día exacto si consta. Si solo se conoce el mes, `AAAA-MM`. Cada archivo explica en `fecha_confianza` de dónde sale la fecha. No se inventaron días.
-- **Entrevistas individuales:** llevan nombre y rol en el nombre del archivo y en la cabecera (`entrevistado`, `rol`).
+- **Entrevistas individuales:** llevan solo el rol en el nombre del archivo y en la cabecera (`entrevistado`, `rol`).
+- **Nombres de personas:** retirados el 2026-12-11 a pedido del usuario. Cada persona aparece con una etiqueta de rol entre corchetes, p. ej. `[Supervisora de Cobranza]`. `[nombre]` marca a una persona sin rol conocido o una palabra que el transcriptor tomó por nombre.
 - **Sesiones grupales:** llevan la lista de `participantes` con su rol.
 - **Cuerpo:** copiado sin editar. Las cabeceras previas se reemplazaron por una cabecera homologada que conserva el nombre previo y la fuente original.
 
@@ -30,20 +31,20 @@ El proyecto empezó como la transformación del modelo operativo de **emisión**
 
 | Fecha | Entrevistado · rol | Tema | Archivo |
 | --- | --- | --- | --- |
-| 2026-11-11 | Cecilia · gerente de Pagos y Operaciones Empresa | Emisión, facturación, cobranza; incidente de anulaciones | `entrevistas/2026-11-11_entrevista_cecilia_gerente-pagos-operaciones-empresa.md` |
-| 2026-11-17 | Flor · jefa comercial de Adquisición de Empresas | Traspaso a implementación, trama, renovación | `entrevistas/2026-11-17_entrevista_flor_jefa-comercial-adquisicion-empresas.md` |
-| 2026-11-18 | Kevin · gerente de Producto de Salud Colectiva (atribución inferida) | Relacionamiento comercial, venta nueva vs. stock | `entrevistas/2026-11-18_entrevista_kevin_gerente-producto-salud-colectiva_relacionamiento-comercial.md` |
-| 2026-11-23 | Karla Mori · subgerente comercial, gerente de cuenta del segmento empresarial | Onboarding de cuentas ganadas, capacidad de emisión | `entrevistas/2026-11-23_entrevista_karla-mori_subgerente-comercial-segmento-empresas.md` |
-| 2026-12-07 | Edita Galessio · jefa de la operación con Marsh (área comercial de empresas: fidelización, mantenimiento y venta nueva) | Atención al bróker, soporte interno, renovación frente a Pacífico, comunicación interna | `entrevistas/2026-12-07_entrevista_edita-galessio_jefa-operacion-marsh.md` |
+| 2026-11-11 | [Gerente de Pagos y Operaciones Empresa] · gerente de Pagos y Operaciones Empresa | Emisión, facturación, cobranza; incidente de anulaciones | `entrevistas/2026-11-11_entrevista_gerente-pagos-operaciones-empresa.md` |
+| 2026-11-17 | [Jefa comercial de Adquisición de Empresas] · jefa comercial de Adquisición de Empresas | Traspaso a implementación, trama, renovación | `entrevistas/2026-11-17_entrevista_jefa-comercial-adquisicion-empresas.md` |
+| 2026-11-18 | [Gerente de Producto de Salud Colectiva] · gerente de Producto de Salud Colectiva (atribución inferida) | Relacionamiento comercial, venta nueva vs. stock | `entrevistas/2026-11-18_entrevista_gerente-producto-salud-colectiva_relacionamiento-comercial.md` |
+| 2026-11-23 | [Subgerente comercial de Empresas] · subgerente comercial, gerente de cuenta del segmento empresarial | Onboarding de cuentas ganadas, capacidad de emisión | `entrevistas/2026-11-23_entrevista_subgerente-comercial-segmento-empresas.md` |
+| 2026-12-07 | [Jefa de la operación con Marsh] · jefa de la operación con Marsh (área comercial de empresas: fidelización, mantenimiento y venta nueva) | Atención al bróker, soporte interno, renovación frente a Pacífico, comunicación interna | `entrevistas/2026-12-07_entrevista_jefa-operacion-marsh.md` |
 
 ### Sesiones de validación del AS IS (equipo de Procesos)
 
 | Fecha | Quién explica · rol | Tema | Archivo |
 | --- | --- | --- | --- |
-| 2026-11 | Rut Quispe Quispe · Configuración de planes | Prospectos, moldes, SAS y Rímac Salud | `sesiones-validacion-as-is/2026-11_sesion-as-is_configuracion-de-planes.md` |
-| 2026-11 | Cecilia León Gil · ejecutiva de Operaciones de Emisión | Tramas, renovación, movimientos | `sesiones-validacion-as-is/2026-11_sesion-as-is_emision.md` (antes «Configuración parte 2») |
-| 2026-11 (¿18?) | Francisco Vidal Minchola · Facturación | Masiva, no masiva, endosos, provisiones | `sesiones-validacion-as-is/2026-11_sesion-as-is_facturacion.md` |
-| 2026-11 | Less Rubén Ayala Jahuar y Yoli Oporto Campos · Cobranza | Cartera, gestión, conciliación | `sesiones-validacion-as-is/2026-11_sesion-as-is_cobranza-empresas.md` |
+| 2026-11 | [Analista de Configuración de planes] · Configuración de planes | Prospectos, moldes, SAS y Rímac Salud | `sesiones-validacion-as-is/2026-11_sesion-as-is_configuracion-de-planes.md` |
+| 2026-11 | [Ejecutiva de Operaciones de Emisión] · ejecutiva de Operaciones de Emisión | Tramas, renovación, movimientos | `sesiones-validacion-as-is/2026-11_sesion-as-is_emision.md` (antes «Configuración parte 2») |
+| 2026-11 (¿18?) | [Responsable de Facturación EPS y AMC] · Facturación | Masiva, no masiva, endosos, provisiones | `sesiones-validacion-as-is/2026-11_sesion-as-is_facturacion.md` |
+| 2026-11 | [Analista de Cobranza] y [Supervisora de Cobranza] · Cobranza | Cartera, gestión, conciliación | `sesiones-validacion-as-is/2026-11_sesion-as-is_cobranza-empresas.md` |
 
 Las cuatro sesiones parecen del mismo periodo: los facilitadores citan lo que oyeron «en la mañana» o «temprano» en otra sesión. El cruce del 24-nov ya las da por existentes.
 
@@ -62,41 +63,41 @@ Las cuatro sesiones parecen del mismo periodo: los facilitadores citan lo que oy
 
 El índice de nombres previo (`00_indice_nombres.md`) lista tres archivos que no llegaron en esta entrega:
 
-- `2026-11-18_kevin_gerente_producto_salud_colectiva.md` (transcripción con hablantes).
-- `sin-fecha_kevin_gerente_producto_salud_colectiva_parte_2.md`.
+- `2026-11-18_gerente_producto_salud_colectiva.md` (transcripción con hablantes).
+- `sin-fecha_gerente_producto_salud_colectiva_parte_2.md`.
 - `sin-fecha_validacion_as_is_alineamiento_inicial.md`.
 
-## Directorio de personas (nombres homologados)
+## Directorio de roles (sin nombres)
 
-| Nombre homologado | Rol | Variantes en las transcripciones | Dónde aparece |
+| Etiqueta | Rol | Variantes en las transcripciones | Dónde aparece |
 | --- | --- | --- | --- |
-| Cecilia Vásquez Ruiz | Liderazgo de Operaciones; probablemente la gerente de Pagos y Operaciones Empresa entrevistada el 11-nov (confirmar) | «Ceci» | Sesiones de configuración, emisión y cobranza |
-| Cecilia León Gil | Ejecutiva de Operaciones de Emisión | «Ceci León» | Sesión de emisión; Karla la menciona |
-| Rut Quispe Quispe | Configuración de planes (usuario SAS RQUISPEQ) | «Ruth», «root», «Ferrut» | Sesión de configuración; diagrama 2023 |
-| Francisco Vidal Minchola | Facturación EPS y AMC; lidera la masiva | — | Sesión de facturación; Cobranza lo llama supervisor |
-| Less Rubén Ayala Jahuar | Cobranza / Soluciones de pago (cartera) | «Les», «Luis», «Rubén» | Sesión de cobranza |
-| Yoli Oporto Campos | Supervisora del equipo interno de Cobranza | «Joely», «Julia», «Jolie», «Yoli» | Sesión de cobranza |
-| Karla Mori | Subgerente comercial; gerente de cuenta del segmento empresarial | «Carla», «Carla Morioco», «Karla Moniz», «Carla Morris»; «Carla Mori» en el diagrama 2023 | Entrevista 23-nov |
-| Flor | Jefa comercial de Adquisición de Empresas | — | Entrevista 17-nov |
-| Kevin | Gerente de Producto de Salud Colectiva | — | Entrevista 18-nov; informe Tres voces |
-| Carlos Enrique Calderón Alarcón | Equipo de Procesos, facilitador | «Carlitos» | Sesiones de configuración, facturación y cobranza |
-| Claudia Martínez Villarreal | Equipo de Procesos, facilitadora | «Claudita» | Las cuatro sesiones |
-| Milagros Justo Polo · Julio Medina Puelles | Rol no consta | «Mili» | Cobranza · Emisión |
-| Priscila | Coordinadora de Emisión y Facturación (dueña de la volumetría) | «Pris» | Citada en todas las sesiones |
-| Luis Concha | Soporte de Cobranza: cartera desde GCP, aplicación de pagos, conciliación, resoluciones | — | Citado en Cobranza |
-| Ángeles Angulo | Bandeja de requerimientos de Cobranza (anulación y emisión de facturas) | «Angels» | Citada en Cobranza; diagrama 2023 |
-| Bruno Roncal | Unidad de negocio: visto bueno de cambios de fecha de facturación y provisiones | — | Citado en Facturación; Edita nombra a «Bruno, que es mi gerente» (¿la misma persona? confirmar) |
-| David Zúñiga | Datos de interconexión y portal corredores | — | Citado en Facturación |
-| Lisbeth Torres | Especialista en endosos retroactivos | — | Citada en Facturación |
-| Mario Polastri · Luis Valdez | Comerciales del canal corredores: generan los trámites | «Mario Colastri», «Andy Valdés» | Karla; diagrama 2023 |
-| John Sánchez | PYME directa (un responsable y dos analistas, por correo) | «Jhon Sánchez Marquina» | Kevin vía cruce; diagrama 2023 |
-| Daniel Prado · Rocío Zegarra | Liderazgo del estudio (CoE) | — | Plan y cruce |
-| Edita Galessio | Jefa de la operación con Marsh, área comercial de empresas; más de 20 años con EPS | «Edith», «Editha», «Edira» | Entrevista 7-dic |
-| Fernando | VP del área comercial de Edita (apellido no consta) | — | Citado por Edita |
-| Milena Sánchez | Administradora de cuentas con más experiencia del equipo Marsh; lleva BBVA y DP World | — | Citada por Edita (sugerida para entrevistar; de vacaciones al 7-dic) |
-| Paola | Administradora de cuentas; lleva Antamina (apellido no consta) | — | Citada por Edita (sugerida) |
-| Ana Quispe | Ejecutiva de servicio con mucha experiencia, equipo Marsh | «Anita Quispe» | Citada por Edita (sugerida) |
-| Carola Rivera | Ejecutiva de servicio con más experiencia del equipo Marsh | «Carolina» | Citada por Edita; no sugerida por ahora por una situación personal (no registrar detalles) |
+| [Gerente de Pagos y Operaciones Empresa] | Liderazgo de Operaciones; probablemente la gerente de Pagos y Operaciones Empresa entrevistada el 11-nov (confirmar) | — | Sesiones de configuración, emisión y cobranza |
+| [Ejecutiva de Operaciones de Emisión] | Ejecutiva de Operaciones de Emisión | — | Sesión de emisión; [Subgerente comercial de Empresas] la menciona |
+| [Analista de Configuración de planes] | Configuración de planes (usuario SAS [usuario SAS]) | — | Sesión de configuración; diagrama 2023 |
+| [Responsable de Facturación EPS y AMC] | Facturación EPS y AMC; lidera la masiva | — | Sesión de facturación; Cobranza lo llama supervisor |
+| [Analista de Cobranza] | Cobranza / Soluciones de pago (cartera) | — | Sesión de cobranza |
+| [Supervisora de Cobranza] | Supervisora del equipo interno de Cobranza | — | Sesión de cobranza |
+| [Subgerente comercial de Empresas] | Subgerente comercial; gerente de cuenta del segmento empresarial | — | Entrevista 23-nov |
+| [Jefa comercial de Adquisición de Empresas] | Jefa comercial de Adquisición de Empresas | — | Entrevista 17-nov |
+| [Gerente de Producto de Salud Colectiva] | Gerente de Producto de Salud Colectiva | — | Entrevista 18-nov; informe Tres voces |
+| [Facilitador de Procesos] | Equipo de Procesos, facilitador | — | Sesiones de configuración, facturación y cobranza |
+| [Facilitadora de Procesos] | Equipo de Procesos, facilitadora | — | Las cuatro sesiones |
+| [Participante de Cobranza] · [Participante de Emisión] | Rol no consta | — | Cobranza · Emisión |
+| [Coordinadora de Emisión y Facturación] | Coordinadora de Emisión y Facturación (dueña de la volumetría) | — | Citada en todas las sesiones |
+| [Soporte de Cobranza] | Soporte de Cobranza: cartera desde GCP, aplicación de pagos, conciliación, resoluciones | — | Citado en Cobranza |
+| [Responsable de requerimientos de Cobranza] | Bandeja de requerimientos de Cobranza (anulación y emisión de facturas) | — | Citada en Cobranza; diagrama 2023 |
+| [Responsable de unidad de negocio (facturación)] | Unidad de negocio: visto bueno de cambios de fecha de facturación y provisiones | — | Citado en Facturación; [Jefa de la operación con Marsh] nombra a «[Gerente del canal corredores], que es mi gerente» (¿la misma persona? confirmar) |
+| [Responsable de interconexión y portal corredores] | Datos de interconexión y portal corredores | — | Citado en Facturación |
+| [Especialista en endosos retroactivos] | Especialista en endosos retroactivos | — | Citada en Facturación |
+| [Ejecutivo comercial de corredores 1] · [Ejecutivo comercial de corredores 2] | Comerciales del canal corredores: generan los trámites | — | [Subgerente comercial de Empresas]; diagrama 2023 |
+| [Responsable de PYME directa] | PYME directa (un responsable y dos analistas, por correo) | — | [Gerente de Producto de Salud Colectiva] vía cruce; diagrama 2023 |
+| [Líder del estudio, CoE 1] · [Líder del estudio, CoE 2] | Liderazgo del estudio (CoE) | — | Plan y cruce |
+| [Jefa de la operación con Marsh] | Jefa de la operación con Marsh, área comercial de empresas; más de 20 años con EPS | — | Entrevista 7-dic |
+| [VP comercial del canal corredores] | VP del área comercial de [Jefa de la operación con Marsh] | — | Citado por [Jefa de la operación con Marsh] |
+| [Administradora de cuentas sénior, equipo Marsh] | Administradora de cuentas con más experiencia del equipo Marsh; lleva BBVA y DP World | — | Citada por [Jefa de la operación con Marsh] (sugerida para entrevistar; de vacaciones al 7-dic) |
+| [Administradora de cuentas, equipo Marsh] | Administradora de cuentas; lleva Antamina | — | Citada por [Jefa de la operación con Marsh] (sugerida) |
+| [Ejecutiva de servicio, equipo Marsh] | Ejecutiva de servicio con mucha experiencia, equipo Marsh | — | Citada por [Jefa de la operación con Marsh] (sugerida) |
+| [Ejecutiva de servicio sénior, equipo Marsh] | Ejecutiva de servicio con más experiencia del equipo Marsh | — | Citada por [Jefa de la operación con Marsh]; no sugerida por ahora por una situación personal (no registrar detalles) |
 
 ## Glosario de variantes (sistemas y términos)
 

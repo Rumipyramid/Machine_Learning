@@ -1530,7 +1530,7 @@ Abonos aplicados, deuda, resolución y rehabilitación.
 
 ## Fuentes y alcance
 
-Las marcas de tiempo señalan el inicio de la intervención o el rango del relato. El archivo de la sesión EM lleva el rótulo «Configuración · Parte 2». Su objetivo declarado y su contenido corresponden a Emisión. En las referencias D, F corresponde a Flor, K a Kevin y C a Cecilia.
+Las marcas de tiempo señalan el inicio de la intervención o el rango del relato. El archivo de la sesión EM lleva el rótulo «Configuración · Parte 2». Su objetivo declarado y su contenido corresponden a Emisión. En las referencias D, F corresponde a [Jefa comercial de Adquisición de Empresas], K a [Gerente de Producto de Salud Colectiva] y C a [Gerente de Pagos y Operaciones Empresa].
 
 Comercialización, reclamos y algunos incidentes se reconstruyen desde el informe de discovery, con menor detalle operativo. Queda por observar directamente Postemisión, el soporte de Cobranza y la recepción por clientes, y por contrastar los tiempos, la frecuencia y las reglas con expedientes reales.
 
@@ -1568,61 +1568,61 @@ Las grabaciones, pantallas, diagramas, archivos de trabajo y logs no forman part
 
 | Prefijo | Sesión y perspectiva principal | Duración |
 | --- | --- | --- |
-| CF | Configuración. Rut Quispe explica la operación, acompañada por Cecilia Vásquez, Carlos Calderón y Claudia Martínez. | 51:34 |
-| EM | Emisión. Cecilia León explica y verbaliza el uso del sistema. El encabezado dice «Configuración · Parte 2», pero el objetivo de la sesión en 0:14 y el contenido identifican Emisión. | 41:24 |
-| FA | Facturación. Francisco Vidal describe la operación, con Carlos y Claudia. | 50:21 |
-| CB | Cobranza empresas. Less Ayala y Yoli Oporto cubren cartera y gestión, con aportes de Cecilia Vásquez. | 42:23 |
+| CF | Configuración. [Analista de Configuración de planes] explica la operación, acompañada por [Gerente de Pagos y Operaciones Empresa], [Facilitador de Procesos] y [Facilitadora de Procesos]. | 51:34 |
+| EM | Emisión. [Ejecutiva de Operaciones de Emisión] explica y verbaliza el uso del sistema. El encabezado dice «Configuración · Parte 2», pero el objetivo de la sesión en 0:14 y el contenido identifican Emisión. | 41:24 |
+| FA | Facturación. [Responsable de Facturación EPS y AMC] describe la operación, con [Facilitador de Procesos] y [Facilitadora de Procesos]. | 50:21 |
+| CB | Cobranza empresas. [Analista de Cobranza] y [Supervisora de Cobranza] cubren cartera y gestión, con aportes de [Gerente de Pagos y Operaciones Empresa]. | 42:23 |
 
 ### 1. Configuración
 
 **AS IS reconstruido.** Suscripción envía el requerimiento y el PDF vigente cuando aplica. Configuración trabaja el prospecto en SAS, genera el PDF, registra o migra el plan aceptado a Rímac Salud y relaciona plan con cliente. La carpeta compartida y el sistema alimentan salidas distintas. Suscripción da el visto bueno descrito en sesión antes de Emisión. Conviene distinguir prospectos, registro de planes, modificaciones y actualización de moldes.
 
 #### CF1 · La renovación empieza en Configuración antes de entrar en negociación
-**Fuente:** Rut, 6:04, 21:53–23:42.
+**Fuente:** [Analista de Configuración de planes], 6:04, 21:53–23:42.
 
 - **Qué se reportó.** En renovación se elabora un prospecto con anticipación para que Suscripción y Comercial lo lleven a negociación. Una vez aceptado, vuelve a Configuración para registrar el plan y migrarlo a Rímac Salud. En venta nueva, el equipo recibe las condiciones ya negociadas sobre un estándar, genera el prospecto para producir el PDF y lo migra.
 - **Lectura.** El prospecto y el plan operativo son estados distintos del mismo acuerdo. La renovación introduce una vuelta donde pueden cambiar condiciones o quedar vigentes versiones distintas en manos de cada equipo.
 - **Implicación y validación.** Modelar las dos rutas y rastrear versión propuesta, versión aceptada, códigos registrados y PDF entregado en una cuenta de cada tipo.
 
 #### CF2 · El calendario concentra prospectos y también limita cuánto conviene anticipar
-**Fuente:** Rut, 6:28–10:08 y 50:36.
+**Fuente:** [Analista de Configuración de planes], 6:28–10:08 y 50:36.
 
-- **Qué se reportó.** El pico de prospectos se ubica entre el 7 y el 21 y se menciona el 23 como fecha límite para EPS. Los registros y cambios llegan durante todo el mes e incluso fuera de vigencia. Rut describe que cargas de nuevos prestadores pueden dejar desfases en renovaciones procesadas muy temprano y requerir pases o autorizaciones.
+- **Qué se reportó.** El pico de prospectos se ubica entre el 7 y el 21 y se menciona el 23 como fecha límite para EPS. Los registros y cambios llegan durante todo el mes e incluso fuera de vigencia. [Analista de Configuración de planes] describe que cargas de nuevos prestadores pueden dejar desfases en renovaciones procesadas muy temprano y requerir pases o autorizaciones.
 - **Lectura.** Hay dos restricciones de tiempo: entregar el prospecto y publicar una versión coherente con la vigencia de la red. Adelantar indiscriminadamente puede trasladar trabajo a atención.
 - **Implicación y validación.** Cruzar fechas de solicitud, vigencia, actualización de prestadores e incidencias de acreditación. Confirmar cortes por producto y su fundamento con los dueños del proceso.
 
 #### CF3 · Las dos puertas reciben trabajo similar y conservan distinta continuidad
-**Fuente:** Rut, 12:11, 15:01–19:38.
+**Fuente:** [Analista de Configuración de planes], 12:11, 15:01–19:38.
 
 - **Qué se reportó.** Workflow Salud sigue un expediente por estaciones y se describe como exclusivo de EPS. Back Office recibe también otros productos y funciona como alternativa para EPS con fallas, fechas no admitidas o retroactividad. Sus trámites son independientes. Un Excel local organiza asignaciones.
 - **Lectura.** La continuidad del expediente depende del canal. Back Office permite atender casos que el workflow no absorbe, con el costo potencial de perder el vínculo entre propuesta, modificación y registro final.
 - **Implicación y validación.** Rastrear un EPS desviado a Back Office y un AMC desde origen hasta registro. Ver qué identificador permite reconstruir las versiones y la relación entre trámites.
 
 #### CF4 · Copiar un plan conserva trabajo y transmite dependencias
-**Fuente:** Rut, 25:29–28:11 y 40:14–41:38.
+**Fuente:** [Analista de Configuración de planes], 25:29–28:11 y 40:14–41:38.
 
-- **Qué se reportó.** Se crea desde una copia de otro plan o vigencia. La copia completa arrastra parentescos, costos, coberturas, copagos y memos. Se puede copiar una cobertura completa, mientras que una sola red requiere otra intervención. Rut describe componentes de partida desactualizados que habría que editar si se partiera de cero.
+- **Qué se reportó.** Se crea desde una copia de otro plan o vigencia. La copia completa arrastra parentescos, costos, coberturas, copagos y memos. Se puede copiar una cobertura completa, mientras que una sola red requiere otra intervención. [Analista de Configuración de planes] describe componentes de partida desactualizados que habría que editar si se partiera de cero.
 - **Lectura.** La copia contiene conocimiento operativo valioso. Su riesgo está en conservar atributos heredados cuyo cambio no aparece como una tarea explícita en el requerimiento.
 - **Implicación y validación.** Comparar plan fuente, condiciones requeridas y plan resultante en una cuenta compleja. Clasificar qué se debe heredar, qué debe recalcularse y qué requiere confirmación.
 
 #### CF5 · El molde mensual es parte de la operación
-**Fuente:** Rut, 31:15–33:31 y 35:59–36:43.
+**Fuente:** [Analista de Configuración de planes], 31:15–33:31 y 35:59–36:43.
 
 - **Qué se reportó.** Los moldes cambian por proveedores, redes, coberturas, copagos y reglas de impresión. Producto consolida cambios coordinados con Contrataciones y otros equipos. Hay reuniones, una revisión de la propuesta y un objetivo de comunicación mensual.
 - **Lectura.** La estandarización depende de mantener una base vigente, con responsables y fechas de publicación. El molde es un insumo del proceso y también un producto de mantenimiento.
 - **Implicación y validación.** Revisar dos publicaciones consecutivas. Verificar quién puede aprobar cambios, qué fecha los hace efectivos y cómo se identifica el molde usado en cada cotización.
 
 #### CF6 · El control visual cubre el PDF y deja reglas internas fuera
-**Fuente:** Rut, 44:16–45:19 y 48:42–49:47.
+**Fuente:** [Analista de Configuración de planes], 44:16–45:19 y 48:42–49:47.
 
-- **Qué se reportó.** Rut compara visualmente el PDF generado con el de referencia. Un agente de uso reciente apoya la comparación entre documentos. Hay reglas internas que no aparecen en el PDF, como una condición que debe coincidir entre redes, y Plan–Cliente debe quedar vinculado para operaciones posteriores.
+- **Qué se reportó.** [Analista de Configuración de planes] compara visualmente el PDF generado con el de referencia. Un agente de uso reciente apoya la comparación entre documentos. Hay reglas internas que no aparecen en el PDF, como una condición que debe coincidir entre redes, y Plan–Cliente debe quedar vinculado para operaciones posteriores.
 - **Lectura.** El PDF documenta una parte del acuerdo. La clínica, Emisión y Postemisión dependen también de valores, códigos y vigencias que corren en el sistema.
 - **Implicación y validación.** Definir controles para las dos salidas. Contrastarlas con un caso autorizado hasta la acreditación y el despacho. Medir cobertura del agente con una muestra etiquetada antes de interpretar su utilidad como tasa de detección.
 
 #### CF7 · Corregir en SAS puede obligar a reconstruir cambios ya hechos
-**Fuente:** Rut, 10:08–10:53 y 46:11–47:31.
+**Fuente:** [Analista de Configuración de planes], 10:08–10:53 y 46:11–47:31.
 
-- **Qué se reportó.** Una cuenta compleja puede tomar hasta dos días. Rut describe copias con cobertura nula, redes duplicadas y casos en los que, después de soporte, no aparecen prestadores que recuerda haber modificado. La causa técnica queda abierta.
+- **Qué se reportó.** Una cuenta compleja puede tomar hasta dos días. [Analista de Configuración de planes] describe copias con cobertura nula, redes duplicadas y casos en los que, después de soporte, no aparecen prestadores que recuerda haber modificado. La causa técnica queda abierta.
 - **Lectura.** Un error difícil de localizar convierte parte del trabajo en reconstrucción. El problema se amplifica cuando también cuesta distinguir qué cambios se guardaron o se revirtieron.
 - **Implicación y validación.** Rastrear tickets SAS de tres cuentas complejas contra versiones, logs y horas de espera/retrabajo. Verificar si se perdieron cambios, hubo fallas de guardado o existían otras diferencias.
 
@@ -1635,49 +1635,49 @@ Las grabaciones, pantallas, diagramas, archivos de trabajo y logs no forman part
 **AS IS reconstruido.** En venta nueva, Emisión recibe comunicado y trama por Workflow Salud o por trámite, estructura el archivo, genera TXT, valida y afilia en Rímac Salud. Para renovar usa el comunicado y migra la población activa por correspondencia de planes. Después deriva a Postemisión. Las inclusiones, exclusiones y cambios durante la vigencia siguen una operativa individual.
 
 #### EM1 · El Excel del cliente requiere una traducción operativa
-**Fuente:** Cecilia León, 2:54–5:47 y 12:38–13:48.
+**Fuente:** [Ejecutiva de Operaciones de Emisión], 2:54–5:47 y 12:38–13:48.
 
 - **Qué se reportó.** Emisión vuelca la trama a su formato, organiza identidad, titular/dependiente, plan, fecha y póliza, y usa una macro para producir el TXT. Si falta una columna necesaria, devuelve la solicitud con observaciones. El trabajo interno es similar por workflow o por trámite.
 - **Lectura.** El punto de entrada entrega un Excel que exige adaptación antes de ser ejecutable. Los defectos de completitud y los defectos de validez aparecen en momentos diferentes.
 - **Implicación y validación.** Probar una validación de estructura al ingreso con tramas previamente anonimizadas. Medir devoluciones, campos que faltan y tiempo entre recepción inicial y carga apta.
 
 #### EM2 · Avanzar con los aptos limita el impacto del lote y abre una cola de pendientes
-**Fuente:** Cecilia León, 5:47, 15:43–19:19 y 23:42.
+**Fuente:** [Ejecutiva de Operaciones de Emisión], 5:47, 15:43–19:19 y 23:42.
 
 - **Qué se reportó.** «Vigente» puede significar apto para cargar. La operadora activa primero a quienes pasaron la validación si hay urgencia y separa observados. Corrige datos de trama que están bajo su control o escala duplicados y otros problemas de base a Verificación de Datos. Para pocos observados puede corregir antes de cargar a todos.
 - **Lectura.** El avance parcial evita que un error bloquee a toda la población. Requiere saber cuántos quedaron pendientes, quién los tiene y qué estado comunicar al cliente.
 - **Implicación y validación.** Conciliar filas recibidas, aptas, activadas y pendientes por trámite y medir tiempo a activación completa, además de la proporción activa el día de vigencia con el plan correcto.
 
 #### EM3 · La letra Ñ se resuelve con afiliación manual
-**Fuente:** Cecilia León, 21:53–22:22.
+**Fuente:** [Ejecutiva de Operaciones de Emisión], 21:53–22:22.
 
 - **Qué se reportó.** La operadora reporta observaciones en nombres con Ñ desde una migración. Elevó el problema y mientras tanto registra esos casos manualmente.
 - **Lectura.** Una incompatibilidad de transformación puede crear un subflujo más lento para un grupo identificable. La atribución a la migración se puede reproducir y comprobar.
 - **Implicación y validación.** Probar caracteres con datos sintéticos en cada transformación e identificar en qué punto aparece el rechazo. Medir el esfuerzo y verificar la integridad del nombre en el registro final.
 
 #### EM4 · El cierre concentra la afiliación nueva, con poca visibilidad del volumen de errores
-**Fuente:** Cecilia León, 19:47–22:22 y 40:26–41:06.
+**Fuente:** [Ejecutiva de Operaciones de Emisión], 19:47–22:22 y 40:26–41:06.
 
-- **Qué se reportó.** La operadora dice que recibe más tramas cerca del cierre. La asignación al equipo es manual. El sistema permite exportar observados por carga y la sesión remite a Priscila para la volumetría. «Tres de cinco» aparece como ejemplo de tramas con inconvenientes.
+- **Qué se reportó.** La operadora dice que recibe más tramas cerca del cierre. La asignación al equipo es manual. El sistema permite exportar observados por carga y la sesión remite a [Coordinadora de Emisión y Facturación] para la volumetría. «Tres de cinco» aparece como ejemplo de tramas con inconvenientes.
 - **Lectura.** Hay señales de concentración y una fuente parcial de motivos de rechazo. La sesión permite plantear una hipótesis de capacidad, sin calcular una tasa ni una relación entre picos y errores.
 - **Implicación y validación.** Instrumentar llegadas, tamaño del lote, urgencia, tiempo de servicio y causas por día. Usar como denominadores separados las tramas y los afiliados.
 
 #### EM5 · Un código mal elegido puede mover a toda una población
-**Fuente:** Cecilia León, 24:47–29:08 y 34:59–36:23.
+**Fuente:** [Ejecutiva de Operaciones de Emisión], 24:47–29:08 y 34:59–36:23.
 
 - **Qué se reportó.** En renovación, la persona relaciona códigos anteriores y nuevos a partir del comunicado, revisa vigencia y datos, y activa. La misma persona hace la última revisión. Si cambian códigos, el sistema genera movimientos adicionales según la demostración verbalizada.
 - **Lectura.** Una decisión manual de correspondencia se propaga masivamente. El impacto potencial se concentra en las renovaciones con cambios de código.
 - **Implicación y validación.** Probar una previsualización de plan anterior, plan nuevo, vigencia y población afectada. Verificar con logs cuándo se requiere una segunda revisión y qué movimientos corresponden a cada escenario.
 
 #### EM6 · Postemisión necesita el trámite procesado y el PDF correcto
-**Fuente:** Claudia Martínez y Cecilia León, 29:39–30:52 y 34:59–36:23.
+**Fuente:** [Facilitadora de Procesos] y [Ejecutiva de Operaciones de Emisión], 29:39–30:52 y 34:59–36:23.
 
 - **Qué se reportó.** Emisión genera movimientos y deriva el trámite. Según la explicación de la sesión, Postemisión encuentra los movimientos y usa los PDF que Configuración subió al compartido para armar la póliza electrónica. La operadora de Emisión describe a grandes rasgos la ruta de Postemisión.
 - **Lectura.** El estado en el sistema y la documentación viajan por rutas distintas. Cerrar el movimiento de Emisión no acredita por sí mismo que el paquete documental esté listo o haya llegado.
 - **Implicación y validación.** Hacer sombra a Postemisión y cruzar código, versión, fecha, destinatario y resultado de despacho en un alta y una renovación. Confirmar responsable de cada salida.
 
 #### EM7 · Los movimientos durante la vigencia tienen su propia carga
-**Fuente:** Cecilia León, 5:47, 38:08–40:26.
+**Fuente:** [Ejecutiva de Operaciones de Emisión], 5:47, 38:08–40:26.
 
 - **Qué se reportó.** Luego de la carga inicial, broker o cliente envían solicitudes y respaldos por buzón. El equipo valida la política y opera inclusiones, exclusiones y cambios de plan por asegurado. La sesión menciona estándares de 3 minutos para exclusión, 5 para inclusión y 4 para cambio de plan.
 - **Lectura.** Estos estándares describen operaciones puntuales. El tiempo que percibe el cliente también incluye recepción, asignación, observaciones y devoluciones.
@@ -1685,65 +1685,65 @@ Las grabaciones, pantallas, diagramas, archivos de trabajo y logs no forman part
 
 **Patrones.** La lógica operativa cambia entre afiliar desde una trama, migrar una población activa y atender movimientos individuales. Para cada variante, completar ejecución, cobertura efectiva y despacho representan hitos distintos.
 
-**Vacíos y seguimiento.** ¿Cuántos quedan sin activar al día de vigencia y por qué motivo? ¿Qué errores se agregan desde la base histórica? ¿Cuándo se comunica el estado parcial? Pedir a Priscila cargas y rechazos, y validar Postemisión con quien ejecuta el despacho.
+**Vacíos y seguimiento.** ¿Cuántos quedan sin activar al día de vigencia y por qué motivo? ¿Qué errores se agregan desde la base histórica? ¿Cuándo se comunica el estado parcial? Pedir a [Coordinadora de Emisión y Facturación] cargas y rechazos, y validar Postemisión con quien ejecuta el despacho.
 
 ### 3. Facturación
 
-**AS IS reconstruido.** El lote masivo EPS arranca el primer día hábil con filtros de elegibilidad y cargas en Rímac Salud. Usa el lote para generar facturas en CDX y prepara el despacho en otro recorrido. En paralelo existen barridos, cuentas no masivas con diversas condiciones, primera facturación, endosos y provisiones. Francisco distingue el trabajo de su equipo del trabajo de Emisión, ambos bajo la misma coordinación.
+**AS IS reconstruido.** El lote masivo EPS arranca el primer día hábil con filtros de elegibilidad y cargas en Rímac Salud. Usa el lote para generar facturas en CDX y prepara el despacho en otro recorrido. En paralelo existen barridos, cuentas no masivas con diversas condiciones, primera facturación, endosos y provisiones. [Responsable de Facturación EPS y AMC] distingue el trabajo de su equipo del trabajo de Emisión, ambos bajo la misma coordinación.
 
 #### FA1 · Dos archivos externos condicionan el inicio de la masiva
-**Fuente:** Francisco, 2:28–7:36 y 10:10–10:56.
+**Fuente:** [Responsable de Facturación EPS y AMC], 2:28–7:36 y 10:10–10:56.
 
 - **Qué se reportó.** Facturación cruza dos Excel con datos del sistema. Cobranza confirma morosidad y Portal/Interconexión identifica movimientos pendientes. También se excluyen cuentas sin población, anuladas, vencidas sin renovación o prórroga y cuentas incompatibles con factura automática. Los barridos recuperan parte de las excluidas. En un cierre, un insumo llegó hacia las 4–4:30 p. m. y el trabajo terminó cerca de las 10 p. m.
 - **Lectura.** Las exclusiones protegen de generar documentos con estados incompletos. El control depende de que dos áreas entreguen una foto oportuna y comparable del lote.
 - **Implicación y validación.** Registrar hora de corte, disponibilidad y frescura por fuente, motivo de exclusión y reincorporación. Comparar corridas con y sin atraso del insumo.
 
 #### FA2 · Generar el documento y despacharlo tienen cuellos distintos
-**Fuente:** Francisco, 7:36–8:09 y 11:45–15:54.
+**Fuente:** [Responsable de Facturación EPS y AMC], 7:36–8:09 y 11:45–15:54.
 
-- **Qué se reportó.** Los lotes se procesan en paralelo. Rímac Salud tiene un tope reportado de 1,000 cuentas por descarga. Francisco divide resultados, descarga controles y liquidaciones, copia PDF a una carpeta y prepara el despacho. El copiado reciente se estima en 2.5–3 días y el proceso completo en 6–7 días hábiles frente a un objetivo de 5. Los cambios de descarga y despacho estaban pendientes al momento del relato.
+- **Qué se reportó.** Los lotes se procesan en paralelo. Rímac Salud tiene un tope reportado de 1,000 cuentas por descarga. [Responsable de Facturación EPS y AMC] divide resultados, descarga controles y liquidaciones, copia PDF a una carpeta y prepara el despacho. El copiado reciente se estima en 2.5–3 días y el proceso completo en 6–7 días hábiles frente a un objetivo de 5. Los cambios de descarga y despacho estaban pendientes al momento del relato.
 - **Lectura.** Una mejora en la carga o en la generación del lote puede dejar intacta la espera hasta el envío. El contacto correcto y el resultado de entrega también forman parte de ese tiempo.
 - **Implicación y validación.** Medir por separado generación, disponibilidad documental, despacho y entrega. Comparar el impacto de ampliar lotes con el de eliminar copias, manteniendo mecanismos de control de destinatarios y errores.
 
 #### FA3 · La ruta no masiva concentra acuerdos que el cliente necesita para pagar
-**Fuente:** Francisco, 6:53–9:17 y 17:04–25:36.
+**Fuente:** [Responsable de Facturación EPS y AMC], 6:53–9:17 y 17:04–25:36.
 
-- **Qué se reportó.** La masiva cubre aproximadamente 80% de las cuentas EPS según Francisco. Según su estimación, el grueso de prima está en la no masiva. Algunas cuentas esperan visto bueno, orden de compra o fecha especial. Las manuales reciben un control y declaran cómo partir los importes; si no cuadran con la prima neta, el trámite se cierra. El 2.25% tiene declaración y trámite propios cuando aplica.
+- **Qué se reportó.** La masiva cubre aproximadamente 80% de las cuentas EPS según [Responsable de Facturación EPS y AMC]. Según su estimación, el grueso de prima está en la no masiva. Algunas cuentas esperan visto bueno, orden de compra o fecha especial. Las manuales reciben un control y declaran cómo partir los importes; si no cuadran con la prima neta, el trámite se cierra. El 2.25% tiene declaración y trámite propios cuando aplica.
 - **Lectura.** El volumen y el valor siguen distribuciones distintas. La manualidad absorbe parte de lo que el sistema no parametriza. Las aprobaciones también responden a condiciones de cliente que pueden ser necesarias para ingresar el documento a pago.
 - **Implicación y validación.** Segmentar por volumen, importe, motivo de excepción y demora. Separar requisitos necesarios para pagar, parametrizaciones posibles y excepciones heredadas. Rastrear el 2.25% desde la condición acordada hasta el documento.
 
 #### FA4 · El alcance de «Facturación» cambia por producto
-**Fuente:** Francisco, 20:48 y 26:43–29:35.
+**Fuente:** [Responsable de Facturación EPS y AMC], 20:48 y 26:43–29:35.
 
 - **Qué se reportó.** En AMC el equipo genera el control y la liquidación. El despacho de esos documentos usa un mecanismo por lote y la factura queda en Cobranza. Para EPS, el equipo describe también generación de factura. Las cuentas pueden tener liquidación del periodo en curso, anterior o siguiente, con condiciones y autorizaciones de negocio.
 - **Lectura.** El mismo nombre de etapa puede ocultar responsables, documentos y calendarios diferentes. Eso importa si el cliente programa varios productos juntos.
 - **Implicación y validación.** Crear una matriz por producto y modalidad con propietario de liquidación, factura y entrega. Confirmar fechas efectivas de emisión y programación de pago con Cobranza.
 
 #### FA5 · El endoso posterior a la liquidación principal abre otro circuito
-**Fuente:** Francisco, 32:49–37:52.
+**Fuente:** [Responsable de Facturación EPS y AMC], 32:49–37:52.
 
 - **Qué se reportó.** Se describen una corrida nocturna programada y otra masiva diurna. La diurna separa archivos por tipo de documento y autorización. El equipo trabaja además solicitudes por trámite. Se revisan logs y se repite el proceso si falla la generación de PDF.
 - **Lectura.** Un movimiento legítimo ingresado fuera del corte puede terminar en un documento adicional. La multiplicación de documentos se vuelve un problema cuando la empresa exige consolidarlos para su registro y pago.
 - **Implicación y validación.** Junto con la especialista en endosos, medir movimientos posteriores al corte, documentos resultantes y reversiones por cliente. Evaluar cortes o agrupación para las cuentas que lo requieren.
 
 #### FA6 · La provisión del cierre tiene un ciclo propio
-**Fuente:** Francisco, 38:06–39:54.
+**Fuente:** [Responsable de Facturación EPS y AMC], 38:06–39:54.
 
-- **Qué se reportó.** Facturación y Negocio revisan cuentas que no liquidaron, con exclusiones como morosidad. Generan liquidaciones temporales para cierre y las anulan masivamente el primer día hábil. Francisco explica que no deben facturarse ni cobrarse.
+- **Qué se reportó.** Facturación y Negocio revisan cuentas que no liquidaron, con exclusiones como morosidad. Generan liquidaciones temporales para cierre y las anulan masivamente el primer día hábil. [Responsable de Facturación EPS y AMC] explica que no deben facturarse ni cobrarse.
 - **Lectura.** Una liquidación puede servir al cierre interno y permanecer fuera de la relación de cobro. Compartir un mismo tipo de artefacto exige estados diferenciables en reportes y controles.
 - **Implicación y validación.** Verificar con Negocio y Finanzas cómo se identifican esas liquidaciones y cómo quedan excluidas de despacho y cartera. Confirmar la regla contable con su dueño.
 
 #### FA7 · La primera factura ya tiene una ventana para revisar lo acordado
-**Fuente:** Francisco, 41:39–43:25.
+**Fuente:** [Responsable de Facturación EPS y AMC], 41:39–43:25.
 
 - **Qué se reportó.** Cerca del día 20 se generan control y liquidación para cuentas nuevas. La factura sale el último día hábil. En ese intervalo, el cliente puede revisar por web y pedir, vía ejecutiva, que se incorporen movimientos o se rehagan divisiones.
 - **Lectura.** La revisión puede detectar errores antes de emitir la factura. También puede funcionar como el primer momento en que se formaliza una condición que pudo capturarse al vender.
 - **Implicación y validación.** Clasificar los pedidos de esa ventana en error, preferencia ya pactada y cambio nuevo. Medir qué requisitos podrían resolverse antes sin eliminar la oportunidad de revisión.
 
 #### FA8 · Rehacer una factura puede mover el cobro al siguiente mes
-**Fuente:** Francisco, 44:44–49:30.
+**Fuente:** [Responsable de Facturación EPS y AMC], 44:44–49:30.
 
-- **Qué se reportó.** Si la liquidación tiene factura vigente, se solicita primero anular esa factura con Cobranza y luego se revierte la liquidación. Si el problema es de datos, Emisión puede intervenir. El nuevo documento reinicia el plazo de 30 días en el escenario descrito. Se reportan 4–5 días para anular por la vía regular y 3 días de atención del trámite en Facturación, con reducciones por prioridad. Francisco estima que 5–6 de cada 10 casos que les llegan pueden corresponder a reversiones en las situaciones que describe.
+- **Qué se reportó.** Si la liquidación tiene factura vigente, se solicita primero anular esa factura con Cobranza y luego se revierte la liquidación. Si el problema es de datos, Emisión puede intervenir. El nuevo documento reinicia el plazo de 30 días en el escenario descrito. Se reportan 4–5 días para anular por la vía regular y 3 días de atención del trámite en Facturación, con reducciones por prioridad. [Responsable de Facturación EPS y AMC] estima que 5–6 de cada 10 casos que les llegan pueden corresponder a reversiones en las situaciones que describe.
 - **Lectura.** La secuencia de dependencias y la nueva fecha de vencimiento hacen que una corrección documental pueda afectar caja más allá de su tiempo operativo. La estimación se refiere a casos recibidos, no a toda la facturación.
 - **Implicación y validación.** Medir frecuencia, tiempos reales y días de cobro desplazados por causa. Distinguir error de emisión, dato incorrecto de origen, solicitud posterior y preferencia de consolidación.
 
@@ -1756,53 +1756,53 @@ Las grabaciones, pantallas, diagramas, archivos de trabajo y logs no forman part
 **AS IS reconstruido.** El frente recibe una cartera desde GCP preparada por analistas, consulta el estado vigente en CDX y registra gestiones en Salesforce según el flujo descrito. Contacta al broker o cliente, gestiona documentos o deriva correcciones. Soporte aplica y concilia pagos y atiende procesos relacionados, incluidos avisos y resoluciones de contratos EPS según la sesión. La conciliación puede ocurrir sin pasar por el frente.
 
 #### CB1 · Estar en cartera es una señal para gestionar, con varias causas posibles
-**Fuente:** Less, 0:10–2:56 y 13:18. Yoli, 22:19–23:53. Cecilia Vásquez, 41:02.
+**Fuente:** [Analista de Cobranza], 0:10–2:56 y 13:18. [Supervisora de Cobranza], 22:19–23:53. [Gerente de Pagos y Operaciones Empresa], 41:02.
 
 - **Qué se reportó.** El foco son obligaciones pendientes, incluidas cuentas con contrato anulado. En el tramo inicial también se atienden montos relevantes y documentos con vencimiento en el mes. Parte del seguimiento preventivo ocurre antes del vencimiento. El equipo reconoce que la capacidad de contacto no alcanza para todos.
 - **Lectura.** Una cola por saldo y vencimiento sirve para priorizar, pero agrupa clientes que podrían pagar con un recordatorio y casos cuya causa requiere otra área.
 - **Implicación y validación.** Etiquetar una muestra de pendientes por falta de documento, disconformidad, falta de aplicación, negociación y deuda confirmada. Comparar el costo y resultado de gestión para cada causa.
 
 #### CB2 · Un documento de otro producto puede detener el pago del paquete
-**Fuente:** Less, 2:56 y 31:11. Yoli, 14:51–15:55.
+**Fuente:** [Analista de Cobranza], 2:56 y 31:11. [Supervisora de Cobranza], 14:51–15:55.
 
-- **Qué se reportó.** Algunas empresas programan EPS junto con otros productos. Los documentos de FOLA u Oncológico requieren circuitos distintos. Less relata un caso en que una factura EPS de alrededor de S/ 200 mil quedó esperando una FOLA de alrededor de S/ 20 mil. También hay cuentas que validan su nómina antes del despacho.
+- **Qué se reportó.** Algunas empresas programan EPS junto con otros productos. Los documentos de FOLA u Oncológico requieren circuitos distintos. [Analista de Cobranza] relata un caso en que una factura EPS de alrededor de S/ 200 mil quedó esperando una FOLA de alrededor de S/ 20 mil. También hay cuentas que validan su nómina antes del despacho.
 - **Lectura.** El cliente organiza el pago por una unidad que cruza productos y equipos. Optimizar cada factura por separado puede dejar intacta la espera por el paquete.
 - **Implicación y validación.** Rastrear la última factura necesaria, la recepción por cliente y la fecha de programación. Confirmar con broker y cuentas por pagar de la empresa qué se agrupa, cuándo y bajo qué requisito.
 
 #### CB3 · La cantidad de documentos también añade trabajo del lado del cliente
-**Fuente:** Less, 8:17, 12:21 y 31:11. Yoli, 29:32.
+**Fuente:** [Analista de Cobranza], 8:17, 12:21 y 31:11. [Supervisora de Cobranza], 29:32.
 
-- **Qué se reportó.** Less describe un intento de acordar una entrega principal y un segundo corte para endosos que no avanzó por la capacidad del sistema según el relato. Yoli menciona el registro uno por uno, con facturas que pueden quedar fuera aun después de enviadas.
+- **Qué se reportó.** [Analista de Cobranza] describe un intento de acordar una entrega principal y un segundo corte para endosos que no avanzó por la capacidad del sistema según el relato. [Supervisora de Cobranza] menciona el registro uno por uno, con facturas que pueden quedar fuera aun después de enviadas.
 - **Lectura.** Parte del retraso puede originarse en la carga de conciliar y registrar documentos que RIMAC traslada al broker o a la empresa. «Enviado» y «registrado para pago» son estados distintos.
 - **Implicación y validación.** Medir documentos al mes, omisiones de registro y fecha de programación. Comparar un paquete ordenado en una fecha con la entrega actual, previa comprobación de reglas por producto.
 
 #### CB4 · Cartera orienta el contacto y CDX valida el saldo antes de gestionar
-**Fuente:** Less, 13:18. Yoli, 18:46–22:19.
+**Fuente:** [Analista de Cobranza], 13:18. [Supervisora de Cobranza], 18:46–22:19.
 
 - **Qué se reportó.** Analistas preparan la cartera de GCP, que se comparte con actualización diaria y rezago respecto del estado en línea. Antes de contactar, el frente revisa CDX, ya que la cartera puede omitir saldos a favor y pagos recientes. El estado de cuenta actualizado es el que se envía.
 - **Lectura.** Los datos cumplen dos funciones. Una fuente arma la lista de gestión y otra valida el saldo al contacto. La comprobación manual reduce el riesgo de cobrar un documento recién pagado.
 - **Implicación y validación.** Tomar una muestra del mismo día y cuantificar discrepancias antes de contacto. Distinguir rezago, saldo a favor, pago no aplicado y diferencias de universo.
 
 #### CB5 · La factura puede reflejar fielmente un dato incorrecto de origen
-**Fuente:** Yoli, 23:53, 27:22 y 32:31.
+**Fuente:** [Supervisora de Cobranza], 23:53, 27:22 y 32:31.
 
 - **Qué se reportó.** Si el cliente cuestiona prima o vigencia, el frente revisa cómo se pidió y cómo se emitió, porque la factura hereda datos de la póliza. Se deriva el detalle de reprocesos al equipo que gestiona la bandeja de requerimientos. Algunos casos involucran visto bueno de Tributación.
 - **Lectura.** La etiqueta «factura incorrecta» describe dónde se manifiesta el problema. Su origen puede estar en una solicitud, en Emisión o en la elaboración del documento.
 - **Implicación y validación.** Usar categorías de síntoma y causa por separado. Trazar reclamo, documento, movimiento y dato acordado con ejemplos de cada equipo.
 
 #### CB6 · Un abono sin aplicación puede volver al frente como deuda
-**Fuente:** Yoli, 28:51 y 35:55. Less, 33:14. Cecilia Vásquez, 34:48.
+**Fuente:** [Supervisora de Cobranza], 28:51 y 35:55. [Analista de Cobranza], 33:14. [Gerente de Pagos y Operaciones Empresa], 34:48.
 
 - **Qué se reportó.** El pago cierra cuando queda aplicado al documento. Si una empresa abona y el monto no concilia, el documento puede reaparecer al siguiente mes. Algunos pagos llegan directo al soporte sin que el frente intervenga.
 - **Lectura.** Diseñar la cobranza como un único paso oculta el retorno desde conciliación y puede atribuir a la empresa un problema interno de aplicación.
 - **Implicación y validación.** Mapear frente y soporte con una rama directa de pago y una de excepción. Medir tiempo entre abono y aplicación, además de pendientes devueltos por diferencia de importe o referencia.
 
 #### CB7 · Salesforce registra la gestión y aún queda por conectar el estado del soporte
-**Fuente:** Cecilia Vásquez, 36:46 y 41:02. Yoli, 37:40 y 39:18–40:32.
+**Fuente:** [Gerente de Pagos y Operaciones Empresa], 36:46 y 41:02. [Supervisora de Cobranza], 37:40 y 39:18–40:32.
 
 - **Qué se reportó.** El frente usa Salesforce para registrar contactos y compromisos. La carga de cartera se describe como reciente y con incidencias de ajuste. La sesión plantea reunir el rastro de notificaciones de resolución, conciliación y operaciones que hoy el frente consulta por otras vías.
 - **Lectura.** El CRM mejora la memoria del frente. Su cobertura de cartera mide el universo que puede gestionarse, mientras que contactabilidad efectiva y visibilidad del soporte requieren evidencias propias.
-- **Implicación y validación.** Recorrer un caso con aviso, un pago sin aplicar y un caso sin contacto. Confirmar qué se registra, dónde y quién puede verificarlo con Luis Concha y Ángeles Angulo.
+- **Implicación y validación.** Recorrer un caso con aviso, un pago sin aplicar y un caso sin contacto. Confirmar qué se registra, dónde y quién puede verificarlo con [Soporte de Cobranza] y [Responsable de requerimientos de Cobranza].
 
 **Patrones.** El frente distingue negociación, problemas de documentación y correcciones de origen. El cierre requiere ver el documento aplicado, y algunos factores que condicionan el cobro están fuera de la bandeja del frente.
 
@@ -1851,7 +1851,7 @@ Las grabaciones, pantallas, diagramas, archivos de trabajo y logs no forman part
 #### Qué levantar primero
 
 1. **Reconstruir tres recorridos con evidencia de sistema.** Venta nueva EPS con carga parcial, renovación con nuevo código de plan y cuenta con paquete multiproducto. Usar códigos internos destinados al análisis y registrar eventos de acuerdo, plan vigente, activación, liquidación, entrega, abono y aplicación.
-2. **Completar los equipos que aparecen por referencia.** Postemisión por paquete y destinatario, especialista de endosos por corte y reversión, y soporte de Cobranza por aplicación, conciliación y notificación. Solicitar a Priscila logs y volumetría, y contrastar con el diagnóstico previo citado en Cobranza.
+2. **Completar los equipos que aparecen por referencia.** Postemisión por paquete y destinatario, especialista de endosos por corte y reversión, y soporte de Cobranza por aplicación, conciliación y notificación. Solicitar a [Coordinadora de Emisión y Facturación] logs y volumetría, y contrastar con el diagnóstico previo citado en Cobranza.
 3. **Verificar con un broker y un responsable de cuentas por pagar.** Pedir que reconstruyan la última programación exitosa y una que quedó pendiente. Llevar los documentos, fechas y criterios de recepción de cada caso.
 4. **Definir las primeras métricas del AS IS.** Porcentaje de afiliados activos al día de vigencia con plan correcto, tiempo hasta primera factura utilizable, tiempo hasta paquete completo y tiempo entre abono y aplicación. Desglosar por producto, modalidad y motivo de excepción.
 

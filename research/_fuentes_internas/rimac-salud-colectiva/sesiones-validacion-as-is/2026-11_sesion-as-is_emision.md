@@ -5,10 +5,10 @@ fecha_confianza: "mes inferido del contenido (póliza «nueva en noviembre» que
 tipo: "Sesión grupal de validación AS IS (transcripción Teams verbatim)"
 tema: "Emisión: carga de tramas, renovación por correspondencia de planes, movimientos en vigencia"
 participantes:
-  - "Cecilia León Gil — Ejecutiva de Operaciones de Emisión (explica; también asigna la carga al equipo)"
-  - "Claudia Martínez Villarreal (equipo de Procesos, facilitadora)"
-  - "Cecilia Vásquez Ruiz (liderazgo de Operaciones; probable gerente de Pagos y Operaciones Empresa — confirmar)"
-  - "Julio Medina Puelles (rol no consta)"
+  - "[Ejecutiva de Operaciones de Emisión] — Ejecutiva de Operaciones de Emisión (explica; también asigna la carga al equipo)"
+  - "[Facilitadora de Procesos] (equipo de Procesos, facilitadora)"
+  - "[Gerente de Pagos y Operaciones Empresa] (liderazgo de Operaciones; probable gerente de Pagos y Operaciones Empresa — confirmar)"
+  - "[Participante de Emisión] (rol no consta)"
 proyecto: "Transformación de procesos de Salud Colectiva (EPS y AMC) · RIMAC"
 clasificacion: "Conocimiento interno RIMAC — no circular fuera del equipo"
 fuente_original: "Salud_Colectivos_Configuración_Validación_AS_IS_Parte_2.docx"
@@ -26,31 +26,31 @@ nota: "El archivo se llamaba .docx pero era texto plano (formato Teams). Nota: p
 
 ---
 
-Claudia Martinez Villareal  0:03
+[Facilitadora de Procesos]  0:03
 
 Cambiar, sí.
 
-Cecilia Leon Gil  0:04
+[Ejecutiva de Operaciones de Emisión]  0:04
 
 Yesterday.
 
-Claudia Martinez Villareal  0:05
+[Facilitadora de Procesos]  0:05
 
 Ahí voy a creo que ya está grabando, ¿no?
 
-Cecilia Leon Gil  0:08
+[Ejecutiva de Operaciones de Emisión]  0:08
 
 Sí.
 
-Claudia Martinez Villareal  0:08
+[Facilitadora de Procesos]  0:08
 
 Sí, mira, voy a compartir, voy a compartir para que pueda mostrar lo que ya.
 
-Julio Medina Puelles  0:09
+[Participante de Emisión]  0:09
 
 Sí, ya está más grande.
 
-Claudia Martinez Villareal  0:14
+[Facilitadora de Procesos]  0:14
 
 ¿Qué ha visto?
 
@@ -58,81 +58,81 @@ El motivo de la sesión es poder justamente revalidar todo el proceso end to end
 
 vimos ya la parte de configuración de planes ahora queremos este revisar el proceso de emisión como tal y la idea es poder que nos cuenten que nos nos muestren no cuáles son los inputs para poder para poder emitir las pólizas para estos productos colectivos no tanto EPS
 
-Cecilia Leon Gil  0:47
+[Ejecutiva de Operaciones de Emisión]  0:47
 
 Ajá.
 
-Claudia Martinez Villareal  1:00
+[Facilitadora de Procesos]  1:00
 
 AMC oncológico, cuáles son los perfiles, los roles que intervienen, qué retrocesos hay, no en el proceso también este volumetría, no tiempos, todo ello poder conversarlo porque estamos haciendo primero un levantamiento de manera macro y ya van a haber gestiones ya más.
 
-Cecilia Leon Gil  1:00
+[Ejecutiva de Operaciones de Emisión]  1:00
 
 Yeah.
 
-Claudia Martinez Villareal  1:20
+[Facilitadora de Procesos]  1:20
 
 Más a este a detalle para poder ver la funcionalidad, no, entonces ahorita es principalmente que me nos cuenten ello, ¿no?
 
-Cecilia Leon Gil  1:28
+[Ejecutiva de Operaciones de Emisión]  1:28
 
 O K, por lo que dice, el la lámina es para venta nueva este proceso.
 
-Claudia Martinez Villareal  1:35
+[Facilitadora de Procesos]  1:35
 
 O sea, lo queremos es en general, lo ha puesto en general el proceso, pero sí queremos como que a ver qué diferencias hay en el proceso cuando sea venta nueva, renovación, porque entiendo que renovación es más una migración de afiliados y endosos, no. ¿Qué diferencias hay, no?
 
-Cecilia Leon Gil  1:46
+[Ejecutiva de Operaciones de Emisión]  1:46
 
 Sí.
 
 Claro, lo menciono para partir de allí, no, ya que nosotros tenemos diferentes tipos de operaciones dentro de la póliza. Entonces, si vamos a iniciar con lo que le corresponde a emisión.
 
-Claudia Martinez Villareal  2:05
+[Facilitadora de Procesos]  2:05
 
 Comenta nueva si no iniciamos, sí.
 
-Cecilia Leon Gil  2:09
+[Ejecutiva de Operaciones de Emisión]  2:09
 
 Parte desde la creación de la póliza. Entonces esta creación de la póliza me parece que ya tienes mapeado, que pasa primero por suscripción comercial, carga de planes. Cuando carga de planes ya termina de configurar, cargar los planes en el sistema, crear la póliza y lo demás comercial.
 
 Genera un trámite y nos adjunta. Bueno, este es este es el proceso mediante un trámite porque hay otro canal para el mismo proceso.
 
-Claudia Martinez Villareal  2:30
+[Facilitadora de Procesos]  2:30
 
 Okay.
 
 ¿Mediante trámite que puede ser por el back office o el WhatsApp, verdad?
 
-Cecilia Leon Gil  2:44
+[Ejecutiva de Operaciones de Emisión]  2:44
 
 El workflow salud, el workflow salud, a ver, si inicio del workflow salud es una sola solicitud que recorre todo el proceso.
 
-Claudia Martinez Villareal  2:53
+[Facilitadora de Procesos]  2:53
 
 Okay.
 
-Cecilia Leon Gil  2:54
+[Ejecutiva de Operaciones de Emisión]  2:54
 
 Ya ese mismo proceso que pasa de una estación a otra, lo coloco de esta manera, cuando culmina carga de planes su proceso, este esta solicitud en el workflow pasa a comercial para que comercial.
 
 Adjunta el comunicado de la póliza nueva. Una vez con el comunicado adjunto, también nos adjunta el la trama para las afiliaciones de los asegurados. de Es un Excel. Es un formato específico de datos que nos deben de enviar.
 
-Claudia Martinez Villareal  3:24
+[Facilitadora de Procesos]  3:24
 
 La trama es un Excel, perdóname.
 
 Okay.
 
-Cecilia Leon Gil  3:34
+[Ejecutiva de Operaciones de Emisión]  3:34
 
 Con esta solicitud, una vez que ellos adjuntan comercial o suscripción adjunta, es derivado hacia emisión. La solicitud pasa a la siguiente estación emisión y este nosotros hacemos la descarga del archivo del de la trama y empezamos el proceso operativo de las afiliaciones de los asegurados. Tenemos un.
 
-Claudia Martinez Villareal  3:53
+[Facilitadora de Procesos]  3:53
 
 Okay.
 
-Cecilia Leon Gil  3:58
+[Ejecutiva de Operaciones de Emisión]  3:58
 
 Formato específico donde nosotros empezamos a estructurar la trama en base a la información que nos envían, nombres de asegurados, apellidos, datos, fechas de nacimiento, documento de identidad, los datos de la póliza, la fecha de afiliación.
 
@@ -140,7 +140,7 @@ Todos esos detalles que tiene que estar en la trama, nosotros empezamos a la est
 
 ¿Cuántos asegurados pueden enviarme? No hay un máximo, no tiene un tope, pueden enviarme 20 como me pueden enviar 1009, 1010, 1000 asegurados.
 
-Claudia Martinez Villareal  4:29
+[Facilitadora de Procesos]  4:29
 
 O K.
 
@@ -148,7 +148,7 @@ Yeah.
 
 O K, ya y el salud entiendo que procesa independientemente o tienen que partirlo por partes.
 
-Cecilia Leon Gil  4:42
+[Ejecutiva de Operaciones de Emisión]  4:42
 
 Ya entonces.
 
@@ -156,7 +156,7 @@ Depende mucho de la cantidad. Sí, hemos llegado a recurrir al tema de partir la
 
 1000 para arriba, perdón, de 10000 para arriba es ajá, es muy poco usual. Ya podríamos hacer este ejercicio que mencionas de partir las tramas para que el sistema no tenga tanto peso. Es un proceso operativo que sí se toma más tiempo, incluso, pero sí.
 
-Claudia Martinez Villareal  5:14
+[Facilitadora de Procesos]  5:14
 
 Yeah.
 
@@ -164,19 +164,19 @@ Dormir para arriba.
 
 Okay.
 
-Cecilia Leon Gil  5:35
+[Ejecutiva de Operaciones de Emisión]  5:35
 
-Tomamos el ejemplo sobre una trama de 300 asegurados nosotros una vez estructurada. Hola Ceci, buenas tardes.
+Tomamos el ejemplo sobre una trama de 300 asegurados nosotros una vez estructurada. Hola [Gerente de Pagos y Operaciones Empresa], buenas tardes.
 
-Cecilia Vasquez Ruiz  5:41
+[Gerente de Pagos y Operaciones Empresa]  5:41
 
 Hola.
 
-Claudia Martinez Villareal  5:43
+[Facilitadora de Procesos]  5:43
 
-Hola, Ceci, ¿qué tal, cómo estás?
+Hola, [Gerente de Pagos y Operaciones Empresa], ¿qué tal, cómo estás?
 
-Cecilia Leon Gil  5:47
+[Ejecutiva de Operaciones de Emisión]  5:47
 
 Una vez que nosotros estructuramos la carga, validamos que toda la información esté correcta, completa, que no nos falte nada. Empezamos a hacer el proceso en Rimatsalud, subimos, tenemos unas rutas en Rimatsalud donde subimos este un TXT que genera es una macro.
 
@@ -200,81 +200,81 @@ Una vez que nosotros tenemos ya activos los asegurados en el trayecto, el broker
 
 Pero ya no ingresa mediante trama. La trama es solamente para la carga inicial. Luego envía las fichas de afiliaciones, los documentos correspondientes, sus dnisy nosotros ya hacemos la validación de estos documentos junto con nuestras políticas que tenemos asignados para los casos.
 
-Claudia Martinez Villareal  9:26
+[Facilitadora de Procesos]  9:26
 
 Okay.
 
-Cecilia Leon Gil  9:42
+[Ejecutiva de Operaciones de Emisión]  9:42
 
 Y somos quienes determinamos si la solicitud va a proceder tal cual el cliente lo requiere, o puede solicitar incluso cambios de planes, no el asegurado que ha sido inicialmente registrado con en la trama inicial, no sé unos meses después, o quizás más tiempo, puede pedir que.
 
 Suba o baje de plan. Todos estos tipos de movimientos que nosotros vemos es el broker o el cliente quien lo envía a las casillas para que ingresen mediante un trámite hacia nosotros y empezamos a hacer todo el proceso en Rimat Salud.
 
-Claudia Martinez Villareal  10:19
+[Facilitadora de Procesos]  10:19
 
 Ahí es de manera individual, no por cada sí, tal vez.
 
-Cecilia Vasquez Ruiz  10:20
+[Gerente de Pagos y Operaciones Empresa]  10:20
 
 Deseo una consulta.
 
-Cecilia Leon Gil  10:22
+[Ejecutiva de Operaciones de Emisión]  10:22
 
 Sí.
 
-Cecilia Vasquez Ruiz  10:24
+[Gerente de Pagos y Operaciones Empresa]  10:24
 
 ¿Estás mostrando alguna pantalla de cómo haces este proceso de inclusión y también de exclusión? ¿Y si haces algún cálculo de por medio, si haces algún cálculo para?
 
-Cecilia Leon Gil  10:30
+[Ejecutiva de Operaciones de Emisión]  10:30
 
 No.
 
-Claudia Martinez Villareal  10:31
+[Facilitadora de Procesos]  10:31
 
 No, sí.
 
 Ahorita de manera general, sí, ahorita me estoy explicando de manera general, pero sí sería bueno entrar ya al sistema, no de manera un ejemplo de cuáles son los pasos que se hacen, no, sí sería bueno.
 
-Cecilia Leon Gil  10:33
+[Ejecutiva de Operaciones de Emisión]  10:33
 
 No hacemos.
 
-Cecilia Vasquez Ruiz  10:38
+[Gerente de Pagos y Operaciones Empresa]  10:38
 
 Yeah.
 
-Cecilia Leon Gil  10:41
+[Ejecutiva de Operaciones de Emisión]  10:41
 
 Uh-huh, claro.
 
 El proceso operativo del paso a paso de cada uno de nuestras operaciones lo podemos incluso ver mediante un trámite, no sé, trabajo, una inclusión, una exclusión, qué paso tiene cada uno y cómo culmina o sale de nuestra área si se puede realizar. Solamente este no sé, daba el alcance o no sé si gustas y ahora muestro y para hacer uno, ustedes me dirán.
 
-Claudia Martinez Villareal  11:13
+[Facilitadora de Procesos]  11:13
 
 Sí, creo que así de manera general podemos ir viendo las pantallas y ahí más o menos ya me va quedando claro el proceso solamente la parte de que te comentabas de que lo mandan en Excel no con la solicitud eso hay una macro para convertirlo en formato TXT en base al formato que necesita Rimax Alud para hacer esas inclusiones masivas
 
-Cecilia Leon Gil  11:27
+[Ejecutiva de Operaciones de Emisión]  11:27
 
 Uh-huh.
 
 Sí.
 
-Claudia Martinez Villareal  11:36
+[Facilitadora de Procesos]  11:36
 
 ¿Esas, esa carga toda amacida, verdad?
 
-Cecilia Leon Gil  11:38
+[Ejecutiva de Operaciones de Emisión]  11:38
 
 Sí, ahorita eso sí lo puedo mostrar porque tengo casos anteriores, con eso no tengo problema, ahorita voy a mostrar pantalla.
 
-Claudia Martinez Villareal  11:40
+[Facilitadora de Procesos]  11:40
 
 Ay, es así, a ver.
 
 A ver, pero puedes verlo.
 
-Cecilia Leon Gil  11:55
+[Ejecutiva de Operaciones de Emisión]  11:55
 
 Voy a buscarme un caso, ay.
 
@@ -282,45 +282,45 @@ Por ejemplo, acá tengo unas tramas que ya están armadas de algunos casos anter
 
 A demorar, eso sí.
 
-Cecilia Vasquez Ruiz  12:23
+[Gerente de Pagos y Operaciones Empresa]  12:23
 
 Si tus 2 puertas de ingresos son el workflow de salud y solo ese y el.
 
-Cecilia Leon Gil  12:30
+[Ejecutiva de Operaciones de Emisión]  12:30
 
 La silla de recepción.
 
-Claudia Martinez Villareal  12:30
+[Facilitadora de Procesos]  12:30
 
 You got coffee, no?
 
-Cecilia Vasquez Ruiz  12:32
+[Gerente de Pagos y Operaciones Empresa]  12:32
 
 Ah.
 
-Cecilia Leon Gil  12:33
+[Ejecutiva de Operaciones de Emisión]  12:33
 
 Sí.
 
 Ya esto es.
 
-Claudia Martinez Villareal  12:35
+[Facilitadora de Procesos]  12:35
 
 Transmite la cosa.
 
-Cecilia Vasquez Ruiz  12:35
+[Gerente de Pagos y Operaciones Empresa]  12:35
 
 Yeah.
 
-Cecilia Leon Gil  12:38
+[Ejecutiva de Operaciones de Emisión]  12:38
 
 Sí, ese es nuestro formato que nosotros utilizamos, lo que el cliente nos envía es simplemente un Excel con el detalle que vemos ahorita, pero este toda esa información que nosotros necesitamos, volcamos sobre este formato.
 
-Claudia Martinez Villareal  12:50
+[Facilitadora de Procesos]  12:50
 
 Mhm.
 
-Cecilia Leon Gil  12:57
+[Ejecutiva de Operaciones de Emisión]  12:57
 
 Para precisamente hacer la conversión en la macro, ahorita voy a mostrarles cómo quiero primero este mencionarles los datos que nos envían, los nombres, apellidos, fechas de nacimiento, sexo, documento, tipo de documento, el parentesco, el plan, la fecha de afiliación, a qué póliza, razón social.
 
@@ -328,11 +328,11 @@ El trámite con el que han hacen el pedido y este la estructura de que tiene la 
 
 Correcto, este formato lo que hace es convertir toda esa información en un TXT.
 
-Claudia Martinez Villareal  13:48
+[Facilitadora de Procesos]  13:48
 
 Sí, si mandaran un Excel con alguna columna faltante, se devuelve el trámite, se devuelve la solicitud para que lo completen correctamente.
 
-Cecilia Leon Gil  13:53
+[Ejecutiva de Operaciones de Emisión]  13:53
 
 Sí.
 
@@ -348,11 +348,11 @@ Por ejemplo, solamente hasta cierto punto puedo llegar.
 
 Normal, parte del sistema.
 
-Claudia Martinez Villareal  14:41
+[Facilitadora de Procesos]  14:41
 
 La demora es la rima.
 
-Cecilia Leon Gil  14:43
+[Ejecutiva de Operaciones de Emisión]  14:43
 
 T.
 
@@ -360,11 +360,11 @@ Yeah.
 
 Aquí selecciona estos campos, lo que tenemos aquí, por ejemplo, en pantalla, es lo que se va procesando de manera diaria. del.
 
-Claudia Martinez Villareal  15:03
+[Facilitadora de Procesos]  15:03
 
 En las tramas que va subiendo.
 
-Cecilia Leon Gil  15:04
+[Ejecutiva de Operaciones de Emisión]  15:04
 
 Mhm.
 
@@ -376,11 +376,11 @@ Ok, entonces vamos aquí, yo jalo aquí mi archivo.
 
 Mi TXT que tiene que estar guardado. Hago todo este proceso, selecciono el TXT, por ejemplo, tengo varios. Puedo llegar hasta ahí, no para no generar algún problema en el sistema. Genero el sistema lo que hace es leerlo.
 
-Claudia Martinez Villareal  15:37
+[Facilitadora de Procesos]  15:37
 
 claro.
 
-Cecilia Leon Gil  15:43
+[Ejecutiva de Operaciones de Emisión]  15:43
 
 Y empiezo yo.
 
@@ -396,61 +396,61 @@ Digamos que subí esta carga.
 
 El sistema valida, estos son una data de 83 asegurados.
 
-Claudia Martinez Villareal  16:06
+[Facilitadora de Procesos]  16:06
 
 Ay, no.
 
-Cecilia Leon Gil  16:11
+[Ejecutiva de Operaciones de Emisión]  16:11
 
 Los rechazados son estos.
 
 Que vemos aquí pintados en rojo, lo que dice vigente es lo que está por cargarse, por ejemplo, no todos estos son los rechazados.
 
-Claudia Martinez Villareal  16:21
+[Facilitadora de Procesos]  16:21
 
 ¿Lo que ha pasado correctamente, lo que ha pasado ha validado correctamente, no?
 
-Cecilia Leon Gil  16:26
+[Ejecutiva de Operaciones de Emisión]  16:26
 
 Claro, dice vigente, pero no porque estén activos, sino como que ya está apto para cargarse y los rechazados son los que nosotros tenemos que validar, qué problema tuvo, cuáles fueron las observaciones del sistema, pero mientras mientras hacemos esa validación.
 
-Claudia Martinez Villareal  16:35
+[Facilitadora de Procesos]  16:35
 
 Okay.
 
-Cecilia Leon Gil  16:46
+[Ejecutiva de Operaciones de Emisión]  16:46
 
 Nosotros vamos aquí, hacemos la carga de los asegurados que no están. este.
 
-Claudia Martinez Villareal  16:54
+[Facilitadora de Procesos]  16:54
 
 En estado de rechazo.
 
-Cecilia Leon Gil  16:55
+[Ejecutiva de Operaciones de Emisión]  16:55
 
 Observados y el sistema carga, los asegurados pasan a afiliarse a reflejarse en Rimat Salud.
 
-Claudia Martinez Villareal  16:56
+[Facilitadora de Procesos]  16:56
 
 O K.
 
-Cecilia Leon Gil  17:04
+[Ejecutiva de Operaciones de Emisión]  17:04
 
 Vamos a colocar uno aquí.
 
-Claudia Martinez Villareal  17:05
+[Facilitadora de Procesos]  17:05
 
 Vino con celtas, este el detalle de estos rechazados te lo da el sistema o tú tienes que entrar caso por caso para validar cuál es el te lo da el sistema.
 
-Cecilia Leon Gil  17:12
+[Ejecutiva de Operaciones de Emisión]  17:12
 
 Me lo da el sistema, sí, ahí vamos, ahí vamos a ir para validar.
 
-Claudia Martinez Villareal  17:15
+[Facilitadora de Procesos]  17:15
 
 Thank you.
 
-Cecilia Leon Gil  17:18
+[Ejecutiva de Operaciones de Emisión]  17:18
 
 Que raro con este.
 
@@ -466,17 +466,17 @@ Aquí está.
 
 Esos son los movimientos que se han realizado con este trámite. Se hizo la carga el usuario que sale el día que se activó. Tenemos el detalle de los asegurados en sus movimientos, las observaciones que me da el sistema. Voy aquí, validaciones y tengo este detalle de los asegurados observados.
 
-Claudia Martinez Villareal  18:20
+[Facilitadora de Procesos]  18:20
 
 Okay.
 
-Cecilia Leon Gil  18:22
+[Ejecutiva de Operaciones de Emisión]  18:22
 
 Entonces, sobre ello yo los descargo.
 
 Hay una opción para descargar.
 
-Saba.
+[nombre].
 
 Este bloque es.
 
@@ -486,53 +486,53 @@ Aparentemente se está tratando de afilar como titular, o sea, cosas que en mi t
 
 Que por la cantidad es un poco complicado que se visualice todo. Digamos que a este dependiente de 5 años por error dice titular, no. Entonces, estas cosas que nosotros sí podemos corregir en la trama nos los observa el sistema.
 
-Claudia Martinez Villareal  19:15
+[Facilitadora de Procesos]  19:15
 
 What are you?
 
 Okay.
 
-Cecilia Leon Gil  19:19
+[Ejecutiva de Operaciones de Emisión]  19:19
 
 Podemos corregirlo y lo que ya va relacionado a este códigos duplicados, parentescos que ya van para la base de datos Axel X, ya volteamos con verificación de datos.
 
-Claudia Martinez Villareal  19:34
+[Facilitadora de Procesos]  19:34
 
 ¿Y una consulta dice en cantidad más o menos de la operativa que hacen diaria, cuántos casos así caen en el error de la totalidad de las tramas que atienden el 10%.
 
-Cecilia Leon Gil  19:47
+[Ejecutiva de Operaciones de Emisión]  19:47
 
 El diario.
 
 Diario no tenemos tanto cargas. Por ejemplo, el día de hoy no nos ha ingresado tramas de afiliación para la EPS. Tenemos más de estos casos cerca al cierre por el por los ingresos de las pólizas nuevas del mes siguiente. ¿Cuántos casos tenemos de rechazos? Creo que te escuché o entendí mal.
 
-Claudia Martinez Villareal  20:04
+[Facilitadora de Procesos]  20:04
 
 Okay.
 
 Sí, o sea, en cantidad de las tramas que nos que nos mandan los corredores, los clientes, ¿cuántas todo caen en error, no? Al menos en volumetría, o sea, de lo que procesan.
 
-Cecilia Leon Gil  20:24
+[Ejecutiva de Operaciones de Emisión]  20:24
 
 Todo va a depender de la cantidad de los asegurados de la trama.
 
-Claudia Martinez Villareal  20:28
+[Facilitadora de Procesos]  20:28
 
 The field guy.
 
-Cecilia Leon Gil  20:31
+[Ejecutiva de Operaciones de Emisión]  20:31
 
 Sí, por ejemplo, en esta no he tenido observaciones por ser una trama pequeña, o puede que sea una trama pequeña y voy a tener inconvenientes por los códigos. No vamos a saber hasta que lo empecemos a ejecutar. Si hablamos de un número aproximado, el detalle de la cantidad de.
 
-Claudia Martinez Villareal  20:34
+[Facilitadora de Procesos]  20:34
 
 Yes.
 
 Da tu peña.
 
-Cecilia Leon Gil  20:52
+[Ejecutiva de Operaciones de Emisión]  20:52
 
-De pólizas nuevas con como trama que nos ingresan, está en un documento, un Excel aparte que sería cuestión de cuando ingrese Priscila a consultar con ella para dar un número exacto. este.
+De pólizas nuevas con como trama que nos ingresan, está en un documento, un Excel aparte que sería cuestión de cuando ingrese [Coordinadora de Emisión y Facturación] a consultar con ella para dar un número exacto. este.
 
 Pero a nivel de.
 
@@ -540,73 +540,73 @@ Esfuerzo podría decirse sobre los errores que el sistema tiene. Sí, siempre va
 
 Proceso de 5 tramas, proceso de 5 tramas. Vamos a colocarlo de esa manera, 3 de ellas pueden generarnos inconvenientes.
 
-Claudia Martinez Villareal  21:34
+[Facilitadora de Procesos]  21:34
 
 Okay, yeah.
 
 ¿Que te salga el detalle de esos errores, no?
 
-Cecilia Leon Gil  21:39
+[Ejecutiva de Operaciones de Emisión]  21:39
 
 Sí.
 
-Claudia Martinez Villareal  21:40
+[Facilitadora de Procesos]  21:40
 
 O KY el error así igual capaz de y nos puedan compartir la data de cuál es la cantidad de errores que hay, cuál es el más el top que que siempre aparece con error, que siempre hay errores en las trabas.
 
-Cecilia Leon Gil  21:53
+[Ejecutiva de Operaciones de Emisión]  21:53
 
 Que siempre va a ser un error para nosotros, este el la consonante Ñ.
 
 Es el Algo sucedió al momento, al momento de que hicieron las migraciones a Osi, nuestra macro ya como que está desconociendo la consonante Ñ y cualquier asegurado de nuestra carga que tenga la consonante Ñ nos lo va a observar.
 
-Claudia Martinez Villareal  22:03
+[Facilitadora de Procesos]  22:03
 
 Ajá.
 
-Cecilia Leon Gil  22:22
+[Ejecutiva de Operaciones de Emisión]  22:22
 
 Es lo más puntual al día de hoy, que sí puedo mencionar que siempre va a salir hasta que ya hemos levantado la mano para que hagan las correcciones y lo demás. Aún no tenemos respuesta sobre ello, pero mientras tanto tenemos que hacer este esas afiliaciones de manera manual.
 
-Claudia Martinez Villareal  22:39
+[Facilitadora de Procesos]  22:39
 
 O K, pero sí podríamos sacar del sistema. Como hay un ítem y un detalle de descripción de error, sacar cuál es los el top de errores que siempre se presentan al momento de procesar la trama. No, si podríamos llegar a esa información, entiendo.
 
-Cecilia Leon Gil  22:54
+[Ejecutiva de Operaciones de Emisión]  22:54
 
 Lo que sí no sabría decirte bajo qué rutas descargar todo eso de manera masiva o si es por tiempos. En este podría ser aquí es este botoncito, pero es para esta para este proceso puntual, pero de manera general me parece que no tenemos.
 
-Claudia Martinez Villareal  23:04
+[Facilitadora de Procesos]  23:04
 
 El importe de error en excel.
 
-Cecilia Leon Gil  23:13
+[Ejecutiva de Operaciones de Emisión]  23:13
 
 ¿Cómo realizarlo?
 
-Claudia Martinez Villareal  23:15
+[Facilitadora de Procesos]  23:15
 
 O, K, ya podríamos retrozar, sino con el equipo de Remax Salud, no para poder tener esa información.
 
-Cecilia Leon Gil  23:22
+[Ejecutiva de Operaciones de Emisión]  23:22
 
 Yeah.
 
-Claudia Martinez Villareal  23:24
+[Facilitadora de Procesos]  23:24
 
 Ya listo, entonces ahí comienzan a entrar y corregir cada uno de esos errores. No procesan, validan y ya se se corrige para poder volver a subir, no de esos de esa población.
 
-Cecilia Leon Gil  23:30
+[Ejecutiva de Operaciones de Emisión]  23:30
 
 Funny dog, cloud.
 
 Sí, de los rezagados.
 
-Claudia Martinez Villareal  23:40
+[Facilitadora de Procesos]  23:40
 
 De los rezagados, porque lo otro ya se ya se procesó los que pasaron correctamente.
 
-Cecilia Leon Gil  23:42
+[Ejecutiva de Operaciones de Emisión]  23:42
 
 Mhm.
 
@@ -614,13 +614,13 @@ Claro, nosotros.
 
 Sí, porque nos piden más que nada por la prioridad que nos que nos solicitan. Preferimos dar como que el avance y tener un poco más de tiempo para las correcciones o si son mínimas, las correcciones, digamos, son pocas manejables. No activo a nadie, regularizo y vuelvo a cargar para que el sistema active a todos.
 
-Claudia Martinez Villareal  24:10
+[Facilitadora de Procesos]  24:10
 
 O K, me queda claro.
 
 Eso es en el proceso entonces de carga de tramas, no de venta nueva carga de tramas y en la parte de la parte de renovación, ahí es migración de afiliado, ¿no?
 
-Cecilia Leon Gil  24:18
+[Ejecutiva de Operaciones de Emisión]  24:18
 
 De venta nueva, sí, este es de venta nueva, sí.
 
@@ -628,11 +628,11 @@ Yeah.
 
 Sí, ahora te muestro, partimos del mismo ejemplo como para tener este el la ilación de todo las pólizas, esta póliza que se ha creado como nueva, la que hemos estado viendo hace un momento, todas las pólizas en EPS y asistencia médicas.
 
-Claudia Martinez Villareal  24:29
+[Facilitadora de Procesos]  24:29
 
 Okay.
 
-Cecilia Leon Gil  24:47
+[Ejecutiva de Operaciones de Emisión]  24:47
 
 Renuevan al año, tienen una vigencia anual, digamos, esta póliza que tengo ahorita en pantalla es nueva en noviembre y estaría renovando al 01/11/2027. Cuando nos llega la renovación, también tenemos los mismos canales workflow salud.
 
@@ -646,29 +646,29 @@ Digamos esta.
 
 Yo lleno todos los campos que estoy llenando ahora, que es el este lo que el sistema me pide para poder procesar y que reconozca también este la póliza. Necesito tener la vigencia, el producto, el contratante, con qué trámite lo estoy trabajando, la póliza. Hay contratantes que tienen más de una póliza activa, tenemos que seleccionarlas.
 
-Claudia Martinez Villareal  26:06
+[Facilitadora de Procesos]  26:06
 
 Okay.
 
-Cecilia Leon Gil  26:18
+[Ejecutiva de Operaciones de Emisión]  26:18
 
 ¿Y qué es lo que hacemos en esta ventana al momento de renovar? Nosotros tenemos una población activa al momento de la renovación, que serían estos asegurados, estos asegurados que tenemos en pantalla. Claro que hay cuentas que tienen menos población y hay otras que tienen mucho mayor población.
 
 Y el sistema lo identifica, pero esta vez son por planes. Aquí me indica cuántos asegurados tengo activos en un plan base, en un adicional uno. Entonces me da como que el detalle solo por plan y al momento de renovar, si yo estoy renovando con nuevos planes.
 
-Claudia Martinez Villareal  26:47
+[Facilitadora de Procesos]  26:47
 
 Mhm.
 
-Cecilia Leon Gil  26:59
+[Ejecutiva de Operaciones de Emisión]  26:59
 
 Yo tengo que colocar de este lado en el mismo nivel de plan del base. En este lado yo tengo que colocar también el plan base, pero del código actual, vamos, o sea, uno así.
 
-Claudia Martinez Villareal  27:12
+[Facilitadora de Procesos]  27:12
 
 ¿Es que es el es el código y el código en el comunicado que te han enviado, verdad? No o k.
 
-Cecilia Leon Gil  27:16
+[Ejecutiva de Operaciones de Emisión]  27:16
 
 El comunicado, así es, nosotros trabajamos con la información del comunicado.
 
@@ -678,11 +678,11 @@ Y también a nivel de.
 
 De asegurado, entonces voy a buscar a uno de unas pólizas que hayan renovado como para que se pueda visualizar cómo quedan los movimientos. Voy a cerrar aquí.
 
-Claudia Martinez Villareal  27:58
+[Facilitadora de Procesos]  27:58
 
 Ay, sí, discúlpame una pregunta, ¿y si yo colocara este un plan que no le que no le corresponde?
 
-Cecilia Leon Gil  28:00
+[Ejecutiva de Operaciones de Emisión]  28:00
 
 Sí.
 
@@ -690,39 +690,39 @@ Un plan errado.
 
 Malogramos una población, sí.
 
-Claudia Martinez Villareal  28:08
+[Facilitadora de Procesos]  28:08
 
 O sea, toda la toda la población se pasa a ese plan que no le que no le corresponde.
 
-Cecilia Leon Gil  28:13
+[Ejecutiva de Operaciones de Emisión]  28:13
 
 Sí, por eso es que el tema de las renovaciones para nosotros sí tenemos que estar bastante atentos y antes de darle activar, hacer una última revisión de que no existe ese error.
 
-Claudia Martinez Villareal  28:22
+[Facilitadora de Procesos]  28:22
 
 De los numeritos, claro, de los numeritos que sean los correctos, no en base en base, que es nuevo base, no adicional uno.
 
-Cecilia Vasquez Ruiz  28:27
+[Gerente de Pagos y Operaciones Empresa]  28:27
 
 Good.
 
-Cecilia Leon Gil  28:29
+[Ejecutiva de Operaciones de Emisión]  28:29
 
 Base, base, adicional uno, adicional, sí.
 
-Cecilia Vasquez Ruiz  28:30
+[Gerente de Pagos y Operaciones Empresa]  28:30
 
-Ceci, y hacen una validación cruzada o la misma persona hace la validación.
+[Gerente de Pagos y Operaciones Empresa], y hacen una validación cruzada o la misma persona hace la validación.
 
-Claudia Martinez Villareal  28:31
+[Facilitadora de Procesos]  28:31
 
 No.
 
-Cecilia Leon Gil  28:37
+[Ejecutiva de Operaciones de Emisión]  28:37
 
 Nosotros mismos, por ejemplo, yo ahorita ya voy a activar la renovación, digamos, no, ya tengo todos los datos llenos y antes de darle aquí válido vigencia, válido datos, válido que no me haya pasado nada y le doy activar.
 
-Cecilia Vasquez Ruiz  28:44
+[Gerente de Pagos y Operaciones Empresa]  28:44
 
 Ajá.
 
@@ -730,7 +730,7 @@ Espérate.
 
 Terminando lo que es la validación, te sale un PDF final de emisión, correcto, no, nada.
 
-Cecilia Leon Gil  28:57
+[Ejecutiva de Operaciones de Emisión]  28:57
 
 Eso es el día de hoy.
 
@@ -738,15 +738,15 @@ No.
 
 no para la renovación.
 
-Cecilia Vasquez Ruiz  29:06
+[Gerente de Pagos y Operaciones Empresa]  29:06
 
 No para la validación.
 
-Cecilia Leon Gil  29:08
+[Ejecutiva de Operaciones de Emisión]  29:08
 
 No para renovar, para renovar no me arroja un PDF del movimiento que estoy realizando.
 
-Cecilia Vasquez Ruiz  29:09
+[Gerente de Pagos y Operaciones Empresa]  29:09
 
 Sí.
 
@@ -754,99 +754,99 @@ No.
 
 En póliza nueva, sí.
 
-Cecilia Leon Gil  29:16
+[Ejecutiva de Operaciones de Emisión]  29:16
 
 No, en el momento que nosotros hacemos las cargas no nos descargamos un PDF. Eso es ya para el lado de post emisión con el tema de las pólizas electrónicas. Ellos sí tienen el PDF, ellos sí tienen los planes y entiendo que lo asocias con los PDFs que suben a.
 
-Cecilia Vasquez Ruiz  29:18
+[Gerente de Pagos y Operaciones Empresa]  29:18
 
 Tampoco.
 
 What?
 
-Cecilia Leon Gil  29:35
+[Ejecutiva de Operaciones de Emisión]  29:35
 
 Al compartido, al G.
 
-Claudia Martinez Villareal  29:37
+[Facilitadora de Procesos]  29:37
 
 A la carpeta G, sí.
 
-Cecilia Leon Gil  29:39
+[Ejecutiva de Operaciones de Emisión]  29:39
 
 Ya esto se hace mucho antes de que pase a emisión, suben los planes al compartido.
 
-Cecilia Vasquez Ruiz  29:45
+[Gerente de Pagos y Operaciones Empresa]  29:45
 
 Thank you.
 
-Cecilia Leon Gil  29:47
+[Ejecutiva de Operaciones de Emisión]  29:47
 
 Aquí.
 
-Cecilia Vasquez Ruiz  29:50
+[Gerente de Pagos y Operaciones Empresa]  29:50
 
 Y un gramo.
 
-Cecilia Leon Gil  29:51
+[Ejecutiva de Operaciones de Emisión]  29:51
 
 Lo suben aquí y aquí tenemos los PDFs, incluso de las renovaciones. Mira, justo no va uno aquí voy a ingresar.
 
-Cecilia Vasquez Ruiz  29:52
+[Gerente de Pagos y Operaciones Empresa]  29:52
 
 Good.
 
-Cecilia Leon Gil  29:58
+[Ejecutiva de Operaciones de Emisión]  29:58
 
 Y aquí lo suben.
 
 Para que al momento que yo derive mi trámite que acabo de trabajar, pueda el equipo de post emisión hacer los despachos.
 
-Cecilia Vasquez Ruiz  30:00
+[Gerente de Pagos y Operaciones Empresa]  30:00
 
 P.
 
 Ellas entran a este compartido y lo jalan.
 
-Cecilia Leon Gil  30:12
+[Ejecutiva de Operaciones de Emisión]  30:12
 
 Y bajo, sí.
 
 Ajá.
 
-Claudia Martinez Villareal  30:18
+[Facilitadora de Procesos]  30:18
 
 Cuando ya ya terminas el equipo de emisión de hacer todas sus cargas, llega el trámite del equipo de post emisión, ellos entran a Rimaxalud y hay una opción para procesar póliza electrónica. Entonces lo que hace póliza electrónica es busca justamente esos planes que están en el compartido para hacer el armado del PAC y enviárselo a los afiliados, al contratante y afiliados.
 
-Cecilia Vasquez Ruiz  30:27
+[Gerente de Pagos y Operaciones Empresa]  30:27
 
 I.
 
 Pero una consulta, cuando hace el guardado de acá, este check se va en automático a ese compartido. o.
 
-Claudia Martinez Villareal  30:49
+[Facilitadora de Procesos]  30:49
 
 Los planes.
 
-Cecilia Vasquez Ruiz  30:50
+[Gerente de Pagos y Operaciones Empresa]  30:50
 
 No.
 
-Cecilia Leon Gil  30:50
+[Ejecutiva de Operaciones de Emisión]  30:50
 
 A.
 
-Cecilia Vasquez Ruiz  30:52
+[Gerente de Pagos y Operaciones Empresa]  30:52
 
 Tú acá le das check correcto y activas en todo caso.
 
-Cecilia Leon Gil  30:52
+[Ejecutiva de Operaciones de Emisión]  30:52
 
 O sea.
 
 Yo genero los movimientos a nivel de contratante y de asegurados. Esos movimientos que yo realizo es este check para que se genere todos esos movimientos. Y una vez que yo culmino con esto, mi trámite es el que va a este, no sé, pues acá tengo uno, por ejemplo.
 
-Cecilia Vasquez Ruiz  31:00
+[Gerente de Pagos y Operaciones Empresa]  31:00
 
 Ya, claro.
 
@@ -854,53 +854,53 @@ Exacto, ajá.
 
 Ajá.
 
-Cecilia Leon Gil  31:16
+[Ejecutiva de Operaciones de Emisión]  31:16
 
 Mi trámite es el que va a post emisión, compagino y ellos lo que hacen ingresan a otra ruta. Más o menos es eso, no me la sé bien, ya, pero más o menos doy la idea donde se entraba, creo que se ingresaba aquí.
 
-Cecilia Vasquez Ruiz  31:27
+[Gerente de Pagos y Operaciones Empresa]  31:27
 
 Yeah.
 
-Cecilia Leon Gil  31:35
+[Ejecutiva de Operaciones de Emisión]  31:35
 
 Voy a colocar esto.
 
-Cecilia Vasquez Ruiz  31:36
+[Gerente de Pagos y Operaciones Empresa]  31:36
 
 Hello.
 
-Cecilia Leon Gil  31:37
+[Ejecutiva de Operaciones de Emisión]  31:37
 
 Más o menos así, ellos ingresan.
 
-Cecilia Vasquez Ruiz  31:39
+[Gerente de Pagos y Operaciones Empresa]  31:39
 
 Nothing again.
 
-Cecilia Leon Gil  31:42
+[Ejecutiva de Operaciones de Emisión]  31:42
 
 Acá.
 
-Claudia Martinez Villareal  31:45
+[Facilitadora de Procesos]  31:45
 
 Sí, misión de carnet, pero pues.
 
-Cecilia Leon Gil  31:46
+[Ejecutiva de Operaciones de Emisión]  31:46
 
 Ajá, ingresan acá.
 
 Este demora.
 
-Cecilia Vasquez Ruiz  31:50
+[Gerente de Pagos y Operaciones Empresa]  31:50
 
 ¿Qué es el uso?
 
-Cecilia Leon Gil  31:53
+[Ejecutiva de Operaciones de Emisión]  31:53
 
 O Ky empiezan a llenar los datos. Ahorita no me va a jalar nada porque no se ha realizado nada en esta póliza, solamente muestro la pantalla, llenan los datos y lo que hace el sistema. Una vez que lleno todo, le doy buscar y me va a jalar una ventana con la relación de movimientos que el usuario ha.
 
-Cecilia Vasquez Ruiz  31:54
+[Gerente de Pagos y Operaciones Empresa]  31:54
 
 Yeah.
 
@@ -908,139 +908,139 @@ No sé.
 
 Okay.
 
-Cecilia Leon Gil  32:14
+[Ejecutiva de Operaciones de Emisión]  32:14
 
 ¿Ha lanzado para imprimir entonces ese check?
 
-Cecilia Vasquez Ruiz  32:16
+[Gerente de Pagos y Operaciones Empresa]  32:16
 
 Y.
 
-Claudia Martinez Villareal  32:16
+[Facilitadora de Procesos]  32:16
 
 Correcto.
 
-Cecilia Vasquez Ruiz  32:19
+[Gerente de Pagos y Operaciones Empresa]  32:19
 
 ¿Pero es el proceso de que sí?
 
-Cecilia Leon Gil  32:19
+[Ejecutiva de Operaciones de Emisión]  32:19
 
 Este check lanza o se queda como que no sé cómo explicarte. En una ventana genera una lista que al momento que procesan de esta manera aparece esa lista con el número de trámite, con los nuevos planes que yo acabo de generar en el sistema.
 
-Cecilia Vasquez Ruiz  32:35
+[Gerente de Pagos y Operaciones Empresa]  32:35
 
 O.
 
-Cecilia Leon Gil  32:39
+[Ejecutiva de Operaciones de Emisión]  32:39
 
 Y ellos empiezan a darle un botoncito para que empiece a imprimirse las pólizas.
 
-Cecilia Vasquez Ruiz  32:45
+[Gerente de Pagos y Operaciones Empresa]  32:45
 
 Otra.
 
-Cecilia Leon Gil  32:47
+[Ejecutiva de Operaciones de Emisión]  32:47
 
 No sé si por ahí me deja entender.
 
-Cecilia Vasquez Ruiz  32:47
+[Gerente de Pagos y Operaciones Empresa]  32:47
 
 Give me more.
 
 Es bien, pasa muchas gracias.
 
-Claudia Martinez Villareal  32:58
+[Facilitadora de Procesos]  32:58
 
 Creo que su internet no sé si se colgó, no sé sin internet.
 
-Cecilia Vasquez Ruiz  33:01
+[Gerente de Pagos y Operaciones Empresa]  33:01
 
 Yeah.
 
-Cecilia Leon Gil  33:02
+[Ejecutiva de Operaciones de Emisión]  33:02
 
 Ay, yo sí estoy escuchando, pero no sé si sobre ello tengan alguna duda u observación.
 
-Claudia Martinez Villareal  33:04
+[Facilitadora de Procesos]  33:04
 
 And yeah.
 
-Cecilia Vasquez Ruiz  33:04
+[Gerente de Pagos y Operaciones Empresa]  33:04
 
 ¿Quién?
 
 Este.
 
-Claudia Martinez Villareal  33:19
+[Facilitadora de Procesos]  33:19
 
 Por mi parte no, o sea, igual entiendo que lo la carga de los planes que están en el compartido lo hace el equipo de configuración de planes, ¿no?
 
-Cecilia Leon Gil  33:21
+[Ejecutiva de Operaciones de Emisión]  33:21
 
 Ajá.
 
-Cecilia Vasquez Ruiz  33:23
+[Gerente de Pagos y Operaciones Empresa]  33:23
 
 Es lo mismo que.
 
-Cecilia Leon Gil  33:28
+[Ejecutiva de Operaciones de Emisión]  33:28
 
 No lo hace pues en mis ya del compartido, sí, configuración sube los PDFs de los planes al compartido.
 
-Cecilia Vasquez Ruiz  33:29
+[Gerente de Pagos y Operaciones Empresa]  33:29
 
 What's that?
 
-Claudia Martinez Villareal  33:32
+[Facilitadora de Procesos]  33:32
 
 Sí.
 
-Cecilia Vasquez Ruiz  33:34
+[Gerente de Pagos y Operaciones Empresa]  33:34
 
 El.
 
-Claudia Martinez Villareal  33:34
+[Facilitadora de Procesos]  33:34
 
 Los planes, los planes, correcto, sí, correcto.
 
-Cecilia Vasquez Ruiz  33:36
+[Gerente de Pagos y Operaciones Empresa]  33:36
 
 Mhm.
 
-Cecilia Leon Gil  33:37
+[Ejecutiva de Operaciones de Emisión]  33:37
 
 Sí, iba a buscarte una póliza renovada.
 
-Cecilia Vasquez Ruiz  33:38
+[Gerente de Pagos y Operaciones Empresa]  33:38
 
 O.
 
-Cecilia Leon Gil  33:42
+[Ejecutiva de Operaciones de Emisión]  33:42
 
 Sí, hay una que ha renovado hace un hoy día, no veo una.
 
-Cecilia Vasquez Ruiz  33:47
+[Gerente de Pagos y Operaciones Empresa]  33:47
 
 Sí.
 
-Cecilia Leon Gil  33:48
+[Ejecutiva de Operaciones de Emisión]  33:48
 
 Para poderte mostrar cómo es que se generan los movimientos, acá tengo una.
 
 Pero me voy a sacar los datos.
 
-Cecilia Vasquez Ruiz  33:58
+[Gerente de Pagos y Operaciones Empresa]  33:58
 
 Six.
 
 I'm ******* so here.
 
-Cecilia Leon Gil  34:04
+[Ejecutiva de Operaciones de Emisión]  34:04
 
 Instituto de Educación Superior Privado de Comercio, vamos a cerrar acá.
 
-Cecilia Vasquez Ruiz  34:05
+[Gerente de Pagos y Operaciones Empresa]  34:05
 
 ¿Qué?
 
@@ -1052,29 +1052,29 @@ Nadie se hace todo.
 
 Sí, como.
 
-Cecilia Leon Gil  34:39
+[Ejecutiva de Operaciones de Emisión]  34:39
 
 Instituto de educación superior.
 
 Pero no me jala.
 
-Claudia Martinez Villareal  34:47
+[Facilitadora de Procesos]  34:47
 
 A ver cómo con el recapaz.
 
-Cecilia Leon Gil  34:47
+[Ejecutiva de Operaciones de Emisión]  34:47
 
 Algo está mal con el ruco, 201174.
 
-Cecilia Vasquez Ruiz  34:50
+[Gerente de Pagos y Operaciones Empresa]  34:50
 
 What?
 
-Cecilia Leon Gil  34:59
+[Ejecutiva de Operaciones de Emisión]  34:59
 
 89371 ahí está ya. Ese es el que yo renové hoy, por ejemplo, hice todo el proceso que les mostré y el resultado en el sistema es este. Este es el movimiento de renovación que se genera a nivel de contratante.
 
-Cecilia Vasquez Ruiz  35:02
+[Gerente de Pagos y Operaciones Empresa]  35:02
 
 A.
 
@@ -1084,27 +1084,27 @@ Can you start?
 
 Hello!
 
-Cecilia Leon Gil  35:18
+[Ejecutiva de Operaciones de Emisión]  35:18
 
 Aquí está la fecha y el usuario que lo trabaja.
 
-Cecilia Vasquez Ruiz  35:23
+[Gerente de Pagos y Operaciones Empresa]  35:23
 
 No.
 
-Cecilia Leon Gil  35:24
+[Ejecutiva de Operaciones de Emisión]  35:24
 
 Y a nivel de asegurados.
 
-Cecilia Vasquez Ruiz  35:26
+[Gerente de Pagos y Operaciones Empresa]  35:26
 
 Hola.
 
-Cecilia Leon Gil  35:29
+[Ejecutiva de Operaciones de Emisión]  35:29
 
 Vamos a buscar la población porque no se tiene la información así a la mano, sino hay que descargarla.
 
-Cecilia Vasquez Ruiz  35:31
+[Gerente de Pagos y Operaciones Empresa]  35:31
 
 Cortana.
 
@@ -1116,59 +1116,59 @@ A ver.
 
 Pero.
 
-Cecilia Leon Gil  35:49
+[Ejecutiva de Operaciones de Emisión]  35:49
 
 Gracias.
 
-Cecilia Vasquez Ruiz  35:50
+[Gerente de Pagos y Operaciones Empresa]  35:50
 
 Soy.
 
-Cecilia Leon Gil  35:53
+[Ejecutiva de Operaciones de Emisión]  35:53
 
 Yeah, we got thing all.
 
-Cecilia Vasquez Ruiz  35:55
+[Gerente de Pagos y Operaciones Empresa]  35:55
 
 Sí.
 
-Cecilia Leon Gil  35:55
+[Ejecutiva de Operaciones de Emisión]  35:55
 
 Ese es a nivel de asegurados, la parte donde relacionamos los planes, ese es el movimiento que se genera.
 
-Cecilia Vasquez Ruiz  36:01
+[Gerente de Pagos y Operaciones Empresa]  36:01
 
 No.
 
 A ti.
 
-Cecilia Leon Gil  36:03
+[Ejecutiva de Operaciones de Emisión]  36:03
 
 En este caso, por ejemplo, la renovación se ha realizado con los mismos códigos de planes de la vigencia anterior. Cuando es así, el sistema solo le genera a los asegurados solo un movimiento de renovación. ¿Pero qué pasa si cambian de código de plan?
 
-Claudia Martinez Villareal  36:04
+[Facilitadora de Procesos]  36:04
 
 Puede ser algo así.
 
-Cecilia Vasquez Ruiz  36:10
+[Gerente de Pagos y Operaciones Empresa]  36:10
 
 ¿Qué?
 
 Pero no.
 
-Cecilia Leon Gil  36:23
+[Ejecutiva de Operaciones de Emisión]  36:23
 
 Se le genera adicional a este movimiento 2 movimientos más que son el de cambio de plan para los asegurados. En conclusión, se le genera 3 movimientos al en la renovación para toda la población.
 
-Cecilia Vasquez Ruiz  36:34
+[Gerente de Pagos y Operaciones Empresa]  36:34
 
 Sí.
 
-Claudia Martinez Villareal  36:39
+[Facilitadora de Procesos]  36:39
 
 Pero cuando cambia el número de plan.
 
-Cecilia Leon Gil  36:40
+[Ejecutiva de Operaciones de Emisión]  36:40
 
 Cortana.
 
@@ -1176,19 +1176,19 @@ Sí, cuando cambie el número de plan sería cuestión de ingresar.
 
 Este.
 
-Cecilia Vasquez Ruiz  36:50
+[Gerente de Pagos y Operaciones Empresa]  36:50
 
 Pues.
 
-Cecilia Leon Gil  36:51
+[Ejecutiva de Operaciones de Emisión]  36:51
 
 ¿Qué póliza es antigua?
 
-Cecilia Vasquez Ruiz  36:54
+[Gerente de Pagos y Operaciones Empresa]  36:54
 
 Ya.
 
-Cecilia Leon Gil  36:56
+[Ejecutiva de Operaciones de Emisión]  36:56
 
 Un asegurado.
 
@@ -1198,15 +1198,15 @@ Por ejemplo, aquí.
 
 Estos son los movimientos de renovaciones cuando cambian de hoy se colgó.
 
-Claudia Martinez Villareal  37:20
+[Facilitadora de Procesos]  37:20
 
 Cuando cambia el número de plan y dice no cambia de plan.
 
-Cecilia Vasquez Ruiz  37:20
+[Gerente de Pagos y Operaciones Empresa]  37:20
 
 Up today.
 
-Cecilia Leon Gil  37:25
+[Ejecutiva de Operaciones de Emisión]  37:25
 
 Aquí.
 
@@ -1216,75 +1216,75 @@ Y este es el de renovación.
 
 Se generan estos 3 movimientos al momento de renovar con planes con códigos de planes nuevos.
 
-Claudia Martinez Villareal  37:46
+[Facilitadora de Procesos]  37:46
 
 Diferentes, okey.
 
-Cecilia Leon Gil  37:48
+[Ejecutiva de Operaciones de Emisión]  37:48
 
 Sí, entonces este básicamente ese es el proceso que nosotros realizamos en las renovaciones.
 
-Cecilia Vasquez Ruiz  37:48
+[Gerente de Pagos y Operaciones Empresa]  37:48
 
 Sí.
 
-Cecilia Leon Gil  37:55
+[Ejecutiva de Operaciones de Emisión]  37:55
 
 Luego compaginamos y ya pasa para post emisión.
 
-Claudia Martinez Villareal  37:55
+[Facilitadora de Procesos]  37:55
 
 Y entiendo ya hacer misión y en el caso de este de los que están en día a día de inclusión y de baja, es decir, uno 1 en el sistema, ¿no?
 
-Cecilia Leon Gil  38:00
+[Ejecutiva de Operaciones de Emisión]  38:00
 
 T.
 
 Sí.
 
-Cecilia Vasquez Ruiz  38:06
+[Gerente de Pagos y Operaciones Empresa]  38:06
 
 No.
 
-Cecilia Leon Gil  38:08
+[Ejecutiva de Operaciones de Emisión]  38:08
 
 Es de manera individual en el sistema nos ingresan los movimientos. Por ejemplo, acá tengo un cambio de plan, yo ingreso a la solicitud y ya con la póliza activa, los asegurados vigentes, las coberturas este actualizadas, todo ello ingreso a.
 
-Cecilia Vasquez Ruiz  38:12
+[Gerente de Pagos y Operaciones Empresa]  38:12
 
 Audi.
 
-Cecilia Leon Gil  38:28
+[Ejecutiva de Operaciones de Emisión]  38:28
 
 Pero estamos mal con los sistemas, ingreso al asegurado.
 
-Cecilia Vasquez Ruiz  38:33
+[Gerente de Pagos y Operaciones Empresa]  38:33
 
-Soto.
+[nombre].
 
-Cecilia Leon Gil  38:34
+[Ejecutiva de Operaciones de Emisión]  38:34
 
 Acá, por ejemplo, ingreso y le genero su movimiento de cambio de plan. Tenemos opciones para generar el movimiento de cambio de plan, movimiento de afiliación, movimiento de exclusión. Incluso reactivamos la póliza, lo que el cliente nos solicite.
 
-Cecilia Vasquez Ruiz  38:42
+[Gerente de Pagos y Operaciones Empresa]  38:42
 
 Sister.
 
 O sea.
 
-Claudia Martinez Villareal  38:55
+[Facilitadora de Procesos]  38:55
 
 Claro, tipo de endoso que te estoy pidiendo.
 
-Cecilia Leon Gil  38:59
+[Ejecutiva de Operaciones de Emisión]  38:59
 
 Sí.
 
-Claudia Martinez Villareal  39:05
+[Facilitadora de Procesos]  39:05
 
 Y una consulta y en tiempo y en y en tiempos una cuenta nueva. ¿Cuánto? ¿Cuánto te manda una renovación y un movimiento? Entiendo que puede variar por la volumetría, no, pero sí en promedio en tiempos.
 
-Cecilia Vasquez Ruiz  39:06
+[Gerente de Pagos y Operaciones Empresa]  39:06
 
 Todos son esos.
 
@@ -1292,11 +1292,11 @@ No.
 
 Yeah.
 
-Cecilia Leon Gil  39:21
+[Ejecutiva de Operaciones de Emisión]  39:21
 
 Ya sí, tenemos tiempos para los procesos operativos. Tenemos unos tiempos estándar. Mira, te los voy a mostrar. Nosotros lo tenemos aquí. Por ejemplo, en los movimientos de anulación tenemos el estándar de 7 minutos por las bajas masivas que realizamos. Una exclusión tiene un máximo de 3 minutos.
 
-Cecilia Vasquez Ruiz  39:27
+[Gerente de Pagos y Operaciones Empresa]  39:27
 
 También.
 
@@ -1304,118 +1304,118 @@ No.
 
 Sí.
 
-Cecilia Leon Gil  39:42
+[Ejecutiva de Operaciones de Emisión]  39:42
 
 Una inclusión de 5 minutos, cambios de plan, 4 minutos, agenciamiento. Tenemos todos los tiempos para los tipos de operaciones que nosotros manejamos en las pólizas.
 
-Claudia Martinez Villareal  39:45
+[Facilitadora de Procesos]  39:45
 
-Mata.
+[nombre].
 
-Cecilia Vasquez Ruiz  39:53
+[Gerente de Pagos y Operaciones Empresa]  39:53
 
 Si.
 
-Claudia Martinez Villareal  39:56
+[Facilitadora de Procesos]  39:56
 
 O K, lo máximo.
 
-Cecilia Vasquez Ruiz  39:57
+[Gerente de Pagos y Operaciones Empresa]  39:57
 
-Ponce.
+[nombre].
 
-Cecilia Leon Gil  39:58
+[Ejecutiva de Operaciones de Emisión]  39:58
 
 Mhm.
 
 sí, la tenemos, sí.
 
-Cecilia Vasquez Ruiz  40:04
+[Gerente de Pagos y Operaciones Empresa]  40:04
 
 Sí, eso sí se tiene.
 
 Sí.
 
-Cecilia Leon Gil  40:22
+[Ejecutiva de Operaciones de Emisión]  40:22
 
 No.
 
-Claudia Martinez Villareal  40:23
+[Facilitadora de Procesos]  40:23
 
 Se descarga y se asigna manualmente a cada uno.
 
-Cecilia Leon Gil  40:26
+[Ejecutiva de Operaciones de Emisión]  40:26
 
 Así es, se descarga y se asigna manualmente a todo el equipo.
 
-Claudia Martinez Villareal  40:30
+[Facilitadora de Procesos]  40:30
 
 A todo el equipo o k lo hace el supervisor, entiendo.
 
-Cecilia Leon Gil  40:33
+[Ejecutiva de Operaciones de Emisión]  40:33
 
 Sí.
 
-Cecilia Vasquez Ruiz  40:33
+[Gerente de Pagos y Operaciones Empresa]  40:33
 
 Es que.
 
-Cecilia Leon Gil  40:35
+[Ejecutiva de Operaciones de Emisión]  40:35
 
 Lo realizo yo.
 
-Claudia Martinez Villareal  40:37
+[Facilitadora de Procesos]  40:37
 
 O K, tú ya lo máximo, ya y el perfil de rol que ejecuta todas estas operaciones, este ejecutivo de operaciones, ¿verdad?
 
-Cecilia Leon Gil  40:46
+[Ejecutiva de Operaciones de Emisión]  40:46
 
 Sí, ejecutivo de operaciones.
 
-Claudia Martinez Villareal  40:49
+[Facilitadora de Procesos]  40:49
 
 O K, mira, me queda, me queda, me queda claro.
 
-Cecilia Leon Gil  40:54
+[Ejecutiva de Operaciones de Emisión]  40:54
 
 Yeah.
 
-Claudia Martinez Villareal  40:55
+[Facilitadora de Procesos]  40:55
 
 Ahí este este más bien, muchísimas gracias, ahí nos llevamos esta información. Ahí vamos a pasar un correíto así también para pedir volumetría, no de tiempos, ahí lo compartimos para que nos puedan enviar.
 
-Cecilia Leon Gil  41:06
+[Ejecutiva de Operaciones de Emisión]  41:06
 
-Porfa, colóquenle a Priscila en copia para esa información que ya tiene todo ese detalle.
+Porfa, colóquenle a [Coordinadora de Emisión y Facturación] en copia para esa información que ya tiene todo ese detalle.
 
-Claudia Martinez Villareal  41:09
+[Facilitadora de Procesos]  41:09
 
 Yeah.
 
 Ya lo máximo.
 
-Cecilia Leon Gil  41:15
+[Ejecutiva de Operaciones de Emisión]  41:15
 
 Y.
 
-Claudia Martinez Villareal  41:17
+[Facilitadora de Procesos]  41:17
 
 No me acuerdo.
 
 Muchísimas gracias.
 
-Cecilia Leon Gil  41:20
+[Ejecutiva de Operaciones de Emisión]  41:20
 
-Liso de nada.
+[nombre] de nada.
 
-Claudia Martinez Villareal  41:22
+[Facilitadora de Procesos]  41:22
 
 Hasta luego.
 
-Cecilia Vasquez Ruiz  41:22
+[Gerente de Pagos y Operaciones Empresa]  41:22
 
 Gracias, chao.
 
-Cecilia Leon Gil  41:24
+[Ejecutiva de Operaciones de Emisión]  41:24
 
 Cha chao.

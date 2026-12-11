@@ -40,7 +40,7 @@ CoE Diseño Estratégico · RIMAC · Versión de trabajo, noviembre 2026
 
 **Necesidad del negocio vs. necesidad de la investigación.** El negocio necesita productividad y menor riesgo. La investigación responde a otro vacío: hoy no sabemos qué necesitan, esperan y sufren las empresas y los brokers en ese proceso. Ambas cosas no son equivalentes; un proceso más productivo para RIMAC no es necesariamente mejor para el cliente o el broker, y viceversa.
 
-`[Pendiente]` Describir el dolor inicial que levantó negocio (qué duele hoy en la emisión y por qué la transformación es prioritaria ahora). Comentario abierto de Rocío Zegarra y Daniel Prado en el doc de trabajo.
+`[Pendiente]` Describir el dolor inicial que levantó negocio (qué duele hoy en la emisión y por qué la transformación es prioritaria ahora). Comentario abierto de [Líder del estudio, CoE 2] y [Líder del estudio, CoE 1] en el doc de trabajo.
 
 ---
 
@@ -56,7 +56,7 @@ CoE Diseño Estratégico · RIMAC · Versión de trabajo, noviembre 2026
 
 ## 3. Objetivos específicos (estudio completo)
 
-El doc de trabajo tenía objetivos descriptivos del framework. El comentario de Daniel propone formularlos según lo que el To Be tiene que decidir. Esta es la versión integrada, que aplica a empresas y brokers:
+El doc de trabajo tenía objetivos descriptivos del framework. El comentario de [Líder del estudio, CoE 1] propone formularlos según lo que el To Be tiene que decidir. Esta es la versión integrada, que aplica a empresas y brokers:
 
 1. Mapear cómo viven hoy empresas y brokers el proceso, desde la negociación hasta la póliza operando, incluida la renovación.
 2. Identificar actores, touchpoints, artefactos, tiempos y traspasos desde la perspectiva externa.
