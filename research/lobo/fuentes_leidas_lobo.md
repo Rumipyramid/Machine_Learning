@@ -399,3 +399,6 @@
 | F-34 | 🟠 D | 2026-12-10 | Intuición 373 — un ROE récord es la foto del pico, no la promesa del año siguiente (ficha del ledger; lectura débil) |
 | F-389 | 🔵 B | 2026-12-10 | Intuición 374 — la adopción de IA en diseño va por delante de la empresa: 60% con cuentas personales (ficha del ledger; lectura débil) |
 | F-1017 | 🟢 A | 2026-12-10 | Intuición 375 — la obra física bajó la violencia, pero viene en paquete con otras inversiones (resumen y PDF de EAFIT vía búsqueda; lectura débil) |
+| F-1116 | 🟠 D | 2026-12-11 | Intuición 376 — «en deterioro» para el reasegurador es poder de negociación para el comprador (prensa especializada y F-1308; lectura débil) |
+| F-1134 | 🔵 B | 2026-12-11 | Intuición 377 — el sprint de diseño enseña pero no sube la intención de adoptar (resumen IRVAPP y CORDIS; lectura débil) |
+| F-1125 | 🟢 A | 2026-12-11 | Intuición 378 — la fricción de comparar pesa más que la información disponible (ficha y resumen NBER; lectura débil) |

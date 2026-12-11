@@ -13,7 +13,7 @@
 | 3 | El problema de comprensión es estructural, no generacional | — | — |
 | 4 | La brecha de aseguramiento sísmico en Perú es una categoría de producto casi vacía | — | — |
 | 5 | ESG como diferenciador de marca | — | — |
-| 6 | La era del "nudge de catálogo" terminó | — | — |
+| 6 | La era del "nudge de catálogo" terminó | 2026-12-11 | **Resiste con matiz:** el efecto promedio es casi nulo, no nulo (d=0,08 con sesgo severo, F-1306), y la opción por defecto es la excepción robusta (F-910). La prueba propia también falla si se detiene antes de tiempo (F-918) o mide el clic y no el resultado amplio (F-1307). Alta en no copiar efectos; Media-alta en «no hay efecto promedio»; Media en la prueba propia sin protocolo. |
 | 7 | El diseño de producto embebido (s-frame) gana sobre el nudge cosmético (i-frame) | — | — |
 | 8 | El riesgo regulatorio por contacto comercial no consentido en seguros peruanos ya no es te | — | — |
 | 9 | El modelo farmacia-frente-primario + triage IA + derivación tiene tracción estatal y de in | — | — |
@@ -96,3 +96,15 @@
   ancla resiste, pero más chica; el riesgo regulatorio real es de idoneidad (que la pieza prometa lo que el cliente
   recibe), no del formato. Confianza: Alta → Media-alta en el ancla; Baja en la sanción por porcentaje; Alta en el
   costo del dato «a confirmar». Predicción asociada: P13.
+
+- **2026-12-11 · tesis 6 (se acabó el «nudge de catálogo»; probar en la propia población).** Contraevidencia
+  buscada: respuestas al re-análisis que dio el efecto promedio por nulo, y fallas de la prueba propia. En el ledger:
+  la opción por defecto mueve la decisión con d=0,68 (F-910) y las pruebas A/B reales se detienen antes de tiempo,
+  con 40% de falsos descubrimientos (F-918). En la web: los autores del meta-análisis original responden que con sesgo
+  de publicación severo el efecto queda en d=0,08, no en cero, y que la variación entre estudios persiste (Mertens y
+  colegas, 2022, F-1306); el efecto es menor en la gente con poca motivación de partida y se achica al medir el
+  resultado amplio, porque la conducta se traslada (Saccardo, Dai y colegas, 2025, F-1307). Veredicto: resiste con
+  matiz. El efecto promedio es casi nulo, no nulo, y la opción por defecto es la excepción; probar en casa sigue
+  siendo el estándar, pero solo con registro previo, tamaño fijado, resultado amplio y cortes por motivación.
+  Confianza: Alta en no copiar efectos de papers; Media-alta en «no hay efecto promedio»; Media en la prueba propia
+  sin protocolo. Predicción asociada: P14.
