@@ -26535,12 +26535,12 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1238,
+    "fuentes": 1244,
     "rigor": {
-     "B": 213,
-     "A": 401,
+     "B": 215,
+     "A": 403,
      "C": 289,
-     "D": 270,
+     "D": 272,
      "?": 15,
      "E": 50
     },
@@ -26548,13 +26548,14 @@
     "outputs": 5,
     "wikilinks": 250,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1191,
+    "fuentes_citadas_en_nodes": 1197,
     "diseno": {
      "hyp": {
-      "abierta": 16,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
      },
      "rules": 22,
      "rules_cited": 22,
@@ -26564,12 +26565,12 @@
       "🔴": 15,
       "⚔️": 4
      },
-     "iterations": 9,
-     "lines": 1128,
-     "cites": 485
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 492
     },
     "fecha": "2026-12-11",
-    "commit": "ee877f3",
+    "commit": "e105003",
     "fuente": "git"
    }
   ],
