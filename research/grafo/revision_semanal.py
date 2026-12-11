@@ -4,7 +4,9 @@
 
   novedades --db DIR   Dice, en JSON, qué cambió desde la última foto (research/grafo/impacto.json):
                        consultas y valoraciones nuevas, decisiones, respuestas "no me sirvió", protocolos sin avisar,
-                       y si toca el resumen mensual. "hay_novedades": false significa que no hace falta regenerar nada.
+                       y si toca el resumen mensual. También lo que El Lobo le dejó a Mu en los últimos 7 días
+                       y las fichas que marcó como no vigentes y esperan que el usuario las confirme o las revierta
+                       (research/lobo/aportes_mu.md): van en el checklist de la revisión. "hay_novedades": false significa que no hace falta regenerar nada.
   backlog --db DIR     Regenera research/garaje/backlog_temas.md completo, ordenado por consultas sin cobertura.
   resumen-hecho        Anota hoy como fecha del último resumen mensual (research/grafo/revision_estado.json).
 """
@@ -16,6 +18,7 @@ H = Path(__file__).resolve().parent
 RAIZ = H.parent.parent
 IMPACTO, ESTADO = H / "impacto.json", H / "revision_estado.json"
 BACKLOG = RAIZ / "research/garaje/backlog_temas.md"
+APORTES_LOBO = RAIZ / "research/lobo/aportes_mu.md"
 UMBRAL = 3          # igual que la página: protocolo con MÁS de 3 consultas sin cobertura
 DIAS_RESUMEN = 28   # cada cuántos días va el resumen mensual aunque no haya novedades
 
@@ -35,6 +38,21 @@ def leer(db):
 
 def estado():
     return json.loads(ESTADO.read_text(encoding="utf-8")) if ESTADO.exists() else {}
+
+
+def lobo(hoy):
+    """Lo que El Lobo le dejó a Mu: conteo de la semana y vigencias por confirmar."""
+    filas = []
+    if APORTES_LOBO.exists():
+        for l in APORTES_LOBO.read_text(encoding="utf-8").splitlines():
+            c = [x.strip() for x in l.strip().strip("|").split("|")]
+            if len(c) == 5 and c[0][:2] == "20":
+                filas.append(dict(zip(("fecha", "tipo", "fuente", "que", "estado"), c)))
+    desde = (hoy - dt.timedelta(days=7)).isoformat()
+    semana = Counter(f["tipo"] for f in filas if f["fecha"] >= desde)
+    pend = [{"fecha": f["fecha"], "fuente": f["fuente"], "que": f["que"]} for f in filas
+            if f["tipo"] == "vigencia" and f["estado"] == "por confirmar"]
+    return {"semana": dict(semana), "vigencias_por_confirmar": pend}
 
 
 def novedades(db):
@@ -57,7 +75,8 @@ def novedades(db):
             1 for c in cons.values() if str(c.get("at", "")) >= (hoy - dt.timedelta(days=7)).isoformat()),
          "decisiones_nuevas": [{"decision": u.get("decision", ""), "donde": u.get("donde", ""), "node": u.get("node", "")} for u in decisiones],
          "no_util": no_util, "protocolos_sin_avisar": sin_avisar,
-         "hay_novedades": bool(nuevas or nuevas_val or decisiones or no_util or sin_avisar),
+         "lobo": lobo(hoy),
+         "hay_novedades": bool(nuevas or nuevas_val or decisiones or no_util or sin_avisar or lobo(hoy)["vigencias_por_confirmar"]),
          "toca_resumen_mensual": toca, "ultimos_28_dias": mes}
     print(json.dumps(r, ensure_ascii=False, indent=1))
 

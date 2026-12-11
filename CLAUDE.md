@@ -60,7 +60,7 @@ Bóveda persistente que Claude Code carga al iniciar cualquier sesión sobre
 | `research/yopersona/perfil.md` | Nodo de conocimiento: perfil profesional del usuario (CV) | Fuente de verdad para cartas de presentación, CVs adaptados y asesoría de carrera |
 | `research/lobo/opinion_experto.md` | Opinión de negocio acumulada de "El Lobo" | Tesis (con retos) + Oportunidades + Riesgos + 🧠 24 heurísticas madre (generadas por `lobo.py madres`) + Bitácora corta; ver el proceso diario más abajo |
 | `research/lobo/fuentes_leidas_lobo.md` | Registro de qué fuentes ya leyó a fondo El Lobo para intuición | Evita repetir lectura; independiente del `revision_profunda.md` de `cronista` (ver sección abajo) |
-| `research/lobo/lobo.py` · `retos.md` · `predicciones.md` · `intuiciones_casos.md` · `madres.json` · `pendientes_cronista.md` · `PROMPT_RUTINA.md` | Mecanismo de corrección de El Lobo (2026-12-05) | `lobo.py estado/reto/sorteo/madres/cerrar`; retos diarios a sus tesis, predicciones con vencimiento y calibración, 360 casos de lectura agrupados en 24 heurísticas madre, cola de avisos para `cronista`, prompt de la rutina |
+| `research/lobo/lobo.py` · `retos.md` · `predicciones.md` · `intuiciones_casos.md` · `madres.json` · `pendientes_cronista.md` · `aportes_mu.md` · `PROMPT_RUTINA.md` | Mecanismo de corrección de El Lobo (2026-12-05) y de cómo alimenta a Mu (2026-12-11) | `lobo.py estado/reto/sorteo/madres/cerrar` y `pendientes/leida/aporte/destino/cita/vigencia/guardia` (ver "El Lobo alimenta a Mu"); retos diarios a sus tesis, predicciones con vencimiento y calibración, 360 casos de lectura agrupados en 24 heurísticas madre, cola de avisos para `cronista`, prompt de la rutina |
 | `.claude/skills/lapuerta/` | Skill `/lapuerta`: generar + simular usuarios sintéticos | Autocontenido (incluye generador, ipf, validate, simulate_rules) |
 | `.claude/skills/cerrajero/` | Skill `/cerrajero`: barrido incremental (grupos de 5) de literatura 🟢A del códice para el modelo `lapuerta` | Nunca aplica solo — memoria en `research/updates/cerrajero_barrido_estado.json`, siempre pregunta antes de tocar el modelo |
 | `.claude/skills/edipo2/` | Skill `/edipo2`: oráculo personal (I Ching + astros sobre Lima + tarot de Marsella en clave junguiana) cruzado con lo que se sabe del usuario | Autocontenido (solo stdlib); efemérides calculadas en local; no persiste lecturas salvo pedido explícito |
@@ -332,6 +332,24 @@ poder equivocarse y corregirse, no solo acumular. Prompt vigente para pegar en l
    mensual de cinco líneas como máximo.
 8. Al final, `lobo.py cerrar` (foto del ledger), commit «Lobo: refinamiento diario de opinión (YYYY-MM-DD)» y push a
    `main`, sin pull request.
+
+**El Lobo alimenta a Mu (regla del usuario, 2026-12-11: "quisiera que el lobo vaya alimentando Mu").** Cada corrida deja
+algo en Mu, con `lobo.py` y registro en `research/lobo/aportes_mu.md`:
+- **Lecturas que apuntan a los huecos de Mu:** el sorteo prioriza fichas A-B que los nodos ya citan pero de las que solo
+  hay ficha o fragmento, y fuentes de Perú o seguros. `lobo.py leida F-n resumen|completa` sube la lectura en
+  `fichas_meta.json` (solo hacia arriba), y con eso el Criterio puede dar más respuestas por firmes.
+- **Hallazgos a los nodos:** `lobo.py aporte F-n <nodo> "…"` agrega una frase a la sección "🐺 Aportes de El Lobo" del
+  nodo, con rigor y nivel de lectura. Solo con resumen oficial o texto completo, ficha vigente, máximo 3 por día;
+  actualiza la fecha del nodo y su fila en `alma.md`. Mu la busca como cualquier otra sección.
+- **Avisos de cita cerrados:** 2 por corrida (`lobo.py pendientes`), dentro de la excepción permanente (autor, año,
+  revista, volumen, DOI verificados contra el resumen oficial, anotados con `lobo.py cita`). Lo demás queda como
+  `requiere autorización`.
+- **Vigencia tras un reto:** `lobo.py vigencia` marca una ficha como reemplazada o como cifra que no debe usarse. Solo
+  puede bajar el respaldo y queda *por confirmar*: la revisión semanal de los lunes las lista en su checklist para
+  que el usuario las confirme o las revierta.
+- **Guardia:** `lobo.py guardia` corre la búsqueda del examen sin navegador y sin dejar rastro en su historial; si Mu
+  encuentra peor que en la última corrida registrada, se deshacen los aportes a nodos del día. Los aportes nunca tocan
+  el calificador ni las preguntas del examen (`congelado.py`).
 
 Mu lee a El Lobo: `build_corpus.py` lleva las tesis y las heurísticas madre con sus casos, y "Pregúntale a Mu" entrega
 cada lección con su caso más cercano a la pregunta (marcado como provisional si se leyó solo por resumen).

@@ -13,6 +13,21 @@ Comandos:
   madres   regenera la sección "🧠 Intuición acumulada" de opinion_experto.md a partir de
            madres.json + intuiciones_casos.md (cada caso declara su "Heurística madre").
 
+Lo que El Lobo deja en Mu (desde 2026-12-11). Cada comando anota lo que hizo en aportes_mu.md:
+  pendientes            los avisos para `cronista` que toca cerrar hoy (los 2 más viejos) y qué se puede hacer con cada uno.
+  leida F-n NIVEL       NIVEL = completa | resumen. Registra en fichas_meta.json cómo se leyó la ficha (solo sube de nivel).
+  aporte F-n NODO "…"   agrega el hallazgo, en una frase, a la sección "🐺 Aportes de El Lobo" del nodo, con el rigor y el
+                        nivel de lectura. Solo con lectura completa o resumen oficial: una lectura débil no entra a Mu.
+  destino F-n           a qué nodo va un aporte: los que ya citan la ficha o, si ninguno, los más cercanos por tema.
+  cita F-n "qué y contra qué"
+                        anota una corrección de autor, año, revista, volumen o DOI hecha en el registro tras verificarla
+                        contra el resumen oficial (la excepción permanente de CLAUDE.md). Nada más se corrige sin permiso.
+  vigencia F-n ESTADO [F-m] "por qué"
+                        ESTADO = reemplazada (por F-m) | no_usar. Cuando un reto muestra que un dato caducó o que una
+                        cifra no tiene origen. Solo puede bajar el respaldo; queda "por confirmar" para el dueño.
+  guardia               corre el examen de búsqueda sin navegador y falla si Mu encuentra peor que en la última corrida
+                        registrada. Si falla, se deshacen los aportes del día. No deja rastro en el historial del examen.
+
 Uso: python research/lobo/lobo.py <comando>
 """
 import datetime as dt
@@ -34,6 +49,15 @@ PEND = LOBO / "pendientes_cronista.md"
 LEDGER = ROOT / "research" / "fuentes" / "codice.md"
 FOTO = LOBO / "ultimo_ledger.json"
 BACKLOG = ROOT / "research" / "garaje" / "backlog_temas.md"
+META = ROOT / "research" / "fuentes" / "fichas_meta.json"
+NODES = ROOT / "research" / "_nodes"
+ALMA = ROOT / "research" / "alma.md"
+APORTES = LOBO / "aportes_mu.md"
+EXAMEN = ROOT / "research" / "grafo" / "examen"
+SECCION = "## 🐺 Aportes de El Lobo"
+NIVEL_LECTURA = {"sin_dato": 0, "ficha": 0, "fragmento": 1, "resumen": 2, "completa": 3}
+CITA = r"autor|autoría|año\b|revista|volumen|doi"  # se corrigen sin preguntar si se verifican contra el resumen oficial
+EVIDENCIA = r"réplica|replica|meta-?análisis|metaanálisis|sin el |falta (el|la) "  # otra fuente: se registra como ficha nueva
 
 RIGOR = {"🟢": "A", "🔵": "B", "🟡": "C", "🟠": "D", "🔴": "E"}
 ORDEN = "ABCDE"
@@ -198,18 +222,37 @@ def backlog_claves():
     return sorted(out, reverse=True)
 
 
+def meta_fichas():
+    try:
+        return json.loads(leer(META))["fichas"]
+    except (ValueError, KeyError):
+        return {}
+
+
+def citas_en_nodos():
+    """{n: [nodos que citan F-n]}."""
+    out = {}
+    for p in sorted(NODES.glob("*.md")):
+        for n in set(int(x) for x in re.findall(r"\bF-(\d{1,4})\b", leer(p))):
+            out.setdefault(n, []).append(p.stem)
+    return out
+
+
 def cmd_sorteo(seed=None):
+    """Las 3 lecturas del día apuntan a lo que más le sirve a Mu."""
     rnd = random.Random(seed)
-    led, ya = ledger(), leidas()
-    pend = {n: v for n, v in led.items() if n not in ya}
+    led, ya, M = ledger(), leidas(), meta_fichas()
+    pend = {n: v for n, v in led.items() if n not in ya and M.get(f"F-{n}", {}).get("estado", "vigente") == "vigente"}
     elegidas = []
+    rk = lambda n: ORDEN.find(pend[n]["rigor"]) if pend[n]["rigor"] in ORDEN else 9
+    local = lambda n: M.get(f"F-{n}", {}).get("contexto") == "peru" or "seguros" in M.get(f"F-{n}", {}).get("temas", [])
 
     def mejor(cands):
         cands = [n for n in cands if n in pend and n not in elegidas]
         if not cands:
             return None
-        top = min(ORDEN.find(pend[n]["rigor"]) if pend[n]["rigor"] in ORDEN else 9 for n in cands)
-        return rnd.choice([n for n in cands if (ORDEN.find(pend[n]["rigor"]) if pend[n]["rigor"] in ORDEN else 9) == top])
+        top = min(rk(n) for n in cands)
+        return rnd.choice([n for n in cands if rk(n) == top])
 
     # 1) tesis de confianza media o baja
     ts = sorted([t for t in tesis() if t["nivel"] <= 4], key=lambda t: (t["nivel"], t["n"]))
@@ -221,32 +264,258 @@ def cmd_sorteo(seed=None):
             break
     else:
         print("1. (ninguna tesis de confianza media o baja tiene fuentes sin leer)")
-    # 2) backlog de Mu
-    for peso, tema, claves in backlog_claves():
-        cands = [n for n, v in pend.items() if sum(k[:6] in v["texto"].lower() for k in claves) >= min(2, len(claves))]
-        n = mejor(cands)
-        if n:
-            elegidas.append(n)
-            print(f"2. F-{n} ({pend[n]['rigor']}) — tema del backlog de Mu sin cobertura completa: {tema}")
-            break
-    else:
-        print("2. (ningún tema del backlog con fuentes sin leer)")
-    # 3) azar por rigor
-    for r in ORDEN:
-        nivel_r = [n for n, v in pend.items() if v["rigor"] == r and n not in elegidas]
-        if nivel_r:
-            n = rnd.choice(nivel_r)
-            elegidas.append(n)
-            print(f"3. F-{n} ({r}) — azar dentro del nivel de rigor vigente ({len(nivel_r)} pendientes en {r})")
-            break
-    # completar si faltó alguna
-    while len(elegidas) < 3:
-        n = mejor(list(pend))
-        if not n:
-            break
+    # 2) hueco de Mu: fuente A-B que Mu ya usa en sus nodos pero de la que solo tiene la ficha o un fragmento.
+    #    Leer su resumen oficial sube la lectura en fichas_meta y le permite al Criterio darla por firme.
+    cit = citas_en_nodos()
+    flojas = [n for n in pend if pend[n]["rigor"] in "AB" and n in cit
+              and NIVEL_LECTURA.get(M.get(f"F-{n}", {}).get("lectura", "sin_dato"), 0) < 2]
+    if flojas:
+        peso = lambda n: (len(cit[n]) + (2 if local(n) else 0), -rk(n))
+        top = max(peso(n) for n in flojas)
+        n = rnd.choice([x for x in flojas if peso(x) == top])
         elegidas.append(n)
-        print(f"+. F-{n} ({pend[n]['rigor']}) — relleno por rigor")
+        print(f"2. F-{n} ({pend[n]['rigor']}) — hueco de Mu: la citan {len(cit[n])} nodo(s) ({', '.join(cit[n][:3])}) "
+              f"y hoy solo se tiene {M.get(f'F-{n}', {}).get('lectura', 'sin_dato')}"
+              + (" · Perú o seguros" if local(n) else "") + f" ({len(flojas)} así)")
+    else:
+        for peso_, tema, claves in backlog_claves():
+            cands = [n for n, v in pend.items() if sum(k[:6] in v["texto"].lower() for k in claves) >= min(2, len(claves))]
+            n = mejor(cands)
+            if n:
+                elegidas.append(n)
+                print(f"2. F-{n} ({pend[n]['rigor']}) — tema del backlog de Mu sin cobertura completa: {tema}")
+                break
+        else:
+            print("2. (sin huecos de Mu con fuentes sin leer)")
+    # 3) Perú o seguros: donde trabaja el equipo y donde Mu tiene menos evidencia leída a fondo
+    n = mejor([x for x in pend if local(x)])
+    if n:
+        elegidas.append(n)
+        print(f"3. F-{n} ({pend[n]['rigor']}) — Perú o seguros ({sum(local(x) for x in pend)} sin leer)")
+    # completar si faltó alguna: azar dentro del nivel de rigor vigente
+    for r in ORDEN:
+        if len(elegidas) >= 3:
+            break
+        nivel_r = [n for n, v in pend.items() if v["rigor"] == r and n not in elegidas]
+        while nivel_r and len(elegidas) < 3:
+            n = rnd.choice(nivel_r)
+            nivel_r.remove(n)
+            elegidas.append(n)
+            print(f"+. F-{n} ({r}) — azar dentro del nivel de rigor vigente")
     print("Antes de buscar en la web, revisar si hay texto completo en research/fuentes/textos/ (F-n.pdf / F-n.txt).")
+    print("Al terminar cada lectura: `lobo.py leida F-n resumen|completa` si se leyó el resumen oficial o el texto completo,")
+    print("y `lobo.py aporte F-n <nodo> \"hallazgo\"` si agrega algo que el nodo no dice (`lobo.py destino F-n` sugiere el nodo).")
+
+
+# ---------- aportes a Mu ----------
+def hoy():
+    return dt.date.today().isoformat()
+
+
+def anotar(tipo, fid, que, estado="aplicado"):
+    if not APORTES.exists():
+        APORTES.write_text(
+            "# 🐺 Lo que El Lobo le deja a Mu\n\n"
+            "> Un registro por cambio que la rutina diaria de El Lobo hace en Mu (lo escribe `research/lobo/lobo.py`).\n"
+            "> Tipos: **cita** (autor, año, revista, volumen o DOI corregidos en el registro tras verificarlos contra el\n"
+            "> resumen oficial), **lectura** (cómo se leyó la ficha, en `research/fuentes/fichas_meta.json`), **nodo** (un\n"
+            "> hallazgo agregado a la sección \"🐺 Aportes de El Lobo\" de un nodo) y **vigencia** (una ficha marcada como\n"
+            "> reemplazada o como cifra que no debe usarse). Las de vigencia quedan *por confirmar* hasta que el dueño las\n"
+            "> revise; para deshacer una, basta revertir el commit del día.\n\n"
+            "| Fecha | Tipo | Fuente | Qué cambió | Estado |\n|---|---|---|---|---|\n", encoding="utf-8")
+    with APORTES.open("a", encoding="utf-8") as f:
+        f.write(f"| {hoy()} | {tipo} | {fid} | {que.replace('|', '/')} | {estado} |\n")
+
+
+def fid_ok(x):
+    m = re.fullmatch(r"F-(\d{1,4})", x or "")
+    if not m or int(m.group(1)) not in ledger():
+        sys.exit(f"{x}: no existe en el registro de fuentes")
+    return x
+
+
+def guardar_meta(M):
+    META.write_text(json.dumps(M, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def cmd_leida(args):
+    if len(args) < 2 or args[1] not in ("completa", "resumen"):
+        sys.exit("uso: lobo.py leida F-n completa|resumen")
+    fid, nivel_ = fid_ok(args[0]), args[1]
+    M = json.loads(leer(META))
+    e = M["fichas"].get(fid)
+    if e is None:
+        sys.exit(f"{fid} no está en fichas_meta.json: correr research/grafo/fichas_meta.py prellenar")
+    antes = e.get("lectura", "sin_dato")
+    if NIVEL_LECTURA[nivel_] <= NIVEL_LECTURA.get(antes, 0):
+        print(f"sin cambio: {fid} ya figura como '{antes}'")
+        return
+    e["lectura"] = nivel_
+    e["revisado"] = sorted(set(e.get("revisado", [])) | {"lectura", "nota"})
+    e["nota"] = (e.get("nota", "") + f" Lectura '{nivel_}' registrada por El Lobo el {hoy()}.").strip()
+    guardar_meta(M)
+    anotar("lectura", fid, f"{antes} → {nivel_}")
+    print(f"ok: {fid} {antes} → {nivel_}")
+
+
+def destinos(fid):
+    n = int(fid[2:])
+    cit = citas_en_nodos().get(n, [])
+    if cit:
+        return cit, "ya la citan"
+    import math
+    cols = ledger()[n]["texto"].split("|")
+    fila = " ".join(cols[3:7]).lower()  # autor, año, título, rigor, resumen
+    claves = {w[:6] for w in re.findall(r"[a-záéíóúñ]{6,}", fila)}
+    textos = {p.stem: leer(p).lower() for p in NODES.glob("*.md")}
+    df = {k: sum(k in t for t in textos.values()) for k in claves}
+    N = len(textos)
+    raras = {k: math.log(N / df[k]) for k in claves if 0 < df[k] <= N / 2}  # las palabras que están en todos no orientan
+    punt = sorted(((round(sum(v for k, v in raras.items() if k in t), 1), s_) for s_, t in textos.items()), reverse=True)
+    return [s_ for v, s_ in punt[:3] if v > 0], "cercanos por tema (ninguno la cita aún)"
+
+
+def cmd_destino(args):
+    fid = fid_ok(args[0] if args else "")
+    ns, por = destinos(fid)
+    print(f"{fid} → {', '.join(ns) or '(ningún nodo cercano: no agregar, anotar en la Bitácora)'} [{por}]")
+
+
+def cmd_aporte(args):
+    if len(args) < 3:
+        sys.exit('uso: lobo.py aporte F-n <nodo> "hallazgo en una frase"')
+    fid, nodo, texto = fid_ok(args[0]), args[1].removesuffix(".md"), " ".join(args[2:]).strip()
+    p = NODES / f"{nodo}.md"
+    if not p.exists():
+        sys.exit(f"{nodo}: no existe ese nodo en research/_nodes/")
+    m = meta_fichas().get(fid, {})
+    lec = m.get("lectura", "sin_dato")
+    if NIVEL_LECTURA.get(lec, 0) < 2:
+        sys.exit(f"{fid} figura como '{lec}': una lectura débil no entra a Mu. Si leíste el resumen oficial o el texto "
+                 f"completo, primero `lobo.py leida {fid} resumen|completa`.")
+    if m.get("estado", "vigente") != "vigente":
+        sys.exit(f"{fid} está marcada como '{m.get('estado')}': no sostiene un aporte")
+    if len(texto) < 30 or len(texto) > 400:
+        sys.exit("el hallazgo va en una frase autoexplicativa de 30 a 400 caracteres")
+    txt = leer(p)
+    if SECCION in txt and re.search(rf"^- .*\b{fid}\b", txt.split(SECCION, 1)[1].split("\n## ", 1)[0], re.M):
+        sys.exit(f"{nodo} ya tiene un aporte de El Lobo sobre {fid}")
+    hoy_ = [l for l in leer(APORTES).splitlines() if l.startswith(f"| {hoy()} | nodo |")]
+    if len(hoy_) >= 3:
+        sys.exit("ya hay 3 aportes a nodos hoy: el resto va a la Bitácora")
+    rig = ledger()[int(fid[2:])]["rigor"]
+    leyenda = {"completa": "texto completo", "resumen": "resumen oficial"}[lec]
+    linea = f"- **{hoy()} · {fid} ({rig}) · leído en {leyenda}:** {texto}"
+    if SECCION not in txt:
+        bloque = (f"{SECCION}\n\n> Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el "
+                  f"rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.\n\n")
+        i = txt.find("\n## Conexiones")
+        txt = (txt.rstrip() + "\n\n" + bloque + linea + "\n") if i < 0 else (txt[:i + 1] + bloque + linea + "\n\n" + txt[i + 1:])
+    else:
+        a = txt.index(SECCION)
+        b = txt.find("\n## ", a + len(SECCION))
+        b = len(txt) if b < 0 else b
+        cuerpo = txt[a:b].rstrip("\n")
+        txt = txt[:a] + cuerpo + "\n" + linea + "\n" + ("\n" if b < len(txt) else "") + txt[b:].lstrip("\n")
+    txt = re.sub(r"(Última actualización:\s*)\d{4}-\d\d-\d\d", rf"\g<1>{hoy()}", txt, count=1)
+    p.write_text(txt, encoding="utf-8")
+    al = leer(ALMA)
+    if al:
+        al2 = re.sub(rf"(^\| `_nodes/{re.escape(nodo)}\.md` \|[^|]*\| )\d{{4}}-\d\d-\d\d", rf"\g<1>{hoy()}", al, count=1, flags=re.M)
+        if al2 != al:
+            ALMA.write_text(al2, encoding="utf-8")
+    anotar("nodo", fid, f"{nodo}: {texto[:120]}")
+    print(f"ok: aporte de {fid} en {nodo}")
+
+
+def cmd_vigencia(args):
+    if len(args) < 3 or args[1] not in ("reemplazada", "no_usar"):
+        sys.exit('uso: lobo.py vigencia F-n reemplazada F-m "por qué"  |  lobo.py vigencia F-n no_usar "por qué"')
+    fid = fid_ok(args[0])
+    por = fid_ok(args[2]) if args[1] == "reemplazada" else None
+    razon = " ".join(args[3:] if por else args[2:]).strip()
+    if len(razon) < 20:
+        sys.exit("di por qué en una frase (qué reto, qué fuente lo muestra)")
+    if por == fid:
+        sys.exit("una ficha no se reemplaza a sí misma")
+    M = json.loads(leer(META))
+    e = M["fichas"][fid]
+    e["estado"] = "reemplazada" if por else "no_usar_como_dato"
+    e["reemplazada_por"] = por
+    e["revisado"] = sorted(set(e.get("revisado", [])) | {"estado", "reemplazada_por", "nota"})
+    e["nota"] = f"El Lobo, {hoy()}: {razon} (por confirmar)"
+    guardar_meta(M)
+    anotar("vigencia", fid, (f"reemplazada por {por}: " if por else "cifra que no debe usarse: ") + razon, "por confirmar")
+    print(f"ok: {fid} → {e['estado']}{' por ' + por if por else ''} (por confirmar)")
+
+
+def cmd_cita(args):
+    if len(args) < 2:
+        sys.exit('uso: lobo.py cita F-n "qué dato se corrigió en el registro y contra qué resumen oficial se verificó"')
+    fid, que = fid_ok(args[0]), " ".join(args[1:]).strip()
+    if not re.search(CITA, que, re.I):
+        sys.exit("solo autor, año, revista, volumen o DOI se corrigen sin autorización; lo demás va como propuesta")
+    if not re.search(r"resumen oficial|abstract|doi\.org|pubmed|crossref|editorial|revista", que, re.I):
+        sys.exit("di contra qué se verificó (resumen oficial, página de la revista, Crossref…)")
+    anotar("cita", fid, que)
+    print(f"ok: corrección de cita de {fid} anotada")
+
+
+def cmd_pendientes():
+    filas = [l for l in leer(PEND).splitlines() if re.match(r"^\| \d{4}-\d\d-\d\d \| F-\d+ \|.*\| abierto \|", l)]
+    print(f"{len(filas)} avisos abiertos. Hoy toca cerrar estos (los más viejos):")
+    for l in filas[:2]:
+        c = [x.strip() for x in l.strip().strip("|").split("|")]
+        que = c[2]
+        tipos = []
+        if re.search(CITA, que, re.I):
+            tipos.append("dato de cita (autor, año, revista, volumen, DOI): corregir en el registro solo si se verifica "
+                         "contra el resumen oficial, y decir en la ficha contra qué se verificó")
+        if re.search(EVIDENCIA, que, re.I):
+            tipos.append("evidencia nueva: registrar la otra fuente como ficha nueva (formato de cronista) y, si cambia "
+                         "algo, aporte al nodo")
+        if not tipos or re.search(r"cifra|resultado|título|titulo|url|rigor|confirmar", que, re.I):
+            tipos.append("requiere autorización (cifra, hallazgo, título, rigor o URL): verificar y dejar la propuesta "
+                         "en la nota de cierre")
+        tipo = "\n    → ".join(tipos)
+        print(f"- {c[0]} · {c[1]} · {que[:160]}\n    → {tipo}")
+    print("Cerrar cada fila cambiando 'abierto' por aplicado / descartado / requiere autorización, con una nota de cierre.")
+
+
+def cmd_guardia():
+    import subprocess, tempfile
+    hist = EXAMEN / "historial.jsonl"
+    previas = [json.loads(l) for l in leer(hist).splitlines() if l.strip()]
+    base = next((h for h in reversed(previas) if h.get("tipo") == "recuperacion"
+                 and h.get("resumen", {}).get("conjunto") == "fijo" and h.get("resumen", {}).get("motor") == "node"), None)
+    copias = {p: leer(p) for p in (hist, EXAMEN / "RESULTADOS.md")}
+    try:
+        subprocess.run([sys.executable, str(ROOT / "research/grafo/preguntar/build_corpus.py")], check=True,
+                       capture_output=True)
+        r = subprocess.run([sys.executable, str(EXAMEN / "examen.py"), "recuperar", "--motor", "node",
+                            "--etiqueta", "guardia-lobo"], capture_output=True, text=True)
+    except (OSError, subprocess.CalledProcessError) as e:
+        sys.exit(f"no se pudo correr el examen ({e}): hoy no se agregan aportes a nodos")
+    finally:
+        for p, t in copias.items():  # la guardia no deja rastro en el historial del examen
+            p.write_text(t, encoding="utf-8")
+    linea = next((l for l in r.stdout.splitlines() if l.startswith("{")), None)
+    if r.returncode or not linea:
+        sys.exit(f"el examen no corrió (¿falta node?): hoy no se agregan aportes a nodos\n{r.stderr[-400:]}")
+    ahora = json.loads(linea)
+    if not base:
+        print("sin corrida previa con el motor node para comparar:", linea)
+        return
+    antes = base["resumen"]
+    claves = ("nodo_correcto_pct", "fuente_clave_pct", "fuente_clave_top10_pct", "mrr_nodo", "mrr_fuente")
+    peor = [f"{k} {antes.get(k)} → {ahora.get(k)}" for k in claves
+            if antes.get(k) is not None and ahora.get(k) is not None and ahora[k] < antes[k]]
+    print("examen de búsqueda: " + " · ".join(f"{k} {ahora.get(k)}" for k in claves)
+          + f" · A-B sin resumen entre las 10 primeras {antes.get('ab_sin_resumen_en_top10')} → {ahora.get('ab_sin_resumen_en_top10')}")
+    if peor:
+        sys.exit("FALLA: Mu encuentra peor que en la última corrida (" + "; ".join(peor)
+                 + "). Deshacer los aportes a nodos de hoy y anotarlo en la Bitácora.")
+    print("ok: Mu encuentra igual o mejor que en la última corrida registrada")
 
 
 # ---------- estado ----------
@@ -287,7 +556,11 @@ def cmd_estado():
                     for p in res) / len(res)
         print(f"  calibración (Brier, 0 = perfecto, 0,25 = azar): {brier:.3f} sobre {len(res)} resueltas")
     abiertas = len(re.findall(r"(?m)^\| \d{4}-\d\d-\d\d \| F-\d+ \|.*\| abierto \|", leer(PEND)))
-    print(f"Pendientes para cronista abiertos: {abiertas}")
+    cerradas = len(re.findall(r"(?m)^\| \d{4}-\d\d-\d\d \| F-\d+ \|.*\| (aplicado|descartado|requiere autorización) \|", leer(PEND)))
+    print(f"Pendientes para cronista: {abiertas} abiertos, {cerradas} cerrados (`lobo.py pendientes` dice cuáles tocan hoy)")
+    ap = [l.split("|")[2].strip() for l in leer(APORTES).splitlines() if re.match(r"^\| \d{4}-", l)]
+    print("Aportes a Mu: " + (", ".join(f"{t} {ap.count(t)}" for t in ("cita", "lectura", "nodo", "vigencia")) if ap else "ninguno aún")
+          + f" · vigencias por confirmar: {sum(l.startswith('| 20') and l.rstrip().endswith('| por confirmar |') for l in leer(APORTES).splitlines())}")
     cs = casos()
     print(f"Casos de intuición: {len(cs)} ({sum(c['lectura'] == 'completa' for c in cs)} de lectura completa)")
 
@@ -300,10 +573,16 @@ def cmd_cerrar():
 
 
 def main():
-    if len(sys.argv) < 2 or sys.argv[1] not in ("estado", "reto", "sorteo", "madres", "cerrar"):
+    cmds = ("estado", "reto", "sorteo", "madres", "cerrar", "pendientes", "leida", "aporte", "destino", "vigencia", "guardia", "cita")
+    if len(sys.argv) < 2 or sys.argv[1] not in cmds:
         sys.exit(__doc__)
     c = sys.argv[1]
-    if c == "sorteo":
+    if c in ("leida", "aporte", "destino", "vigencia", "cita"):
+        {"leida": cmd_leida, "aporte": cmd_aporte, "destino": cmd_destino, "vigencia": cmd_vigencia,
+         "cita": cmd_cita}[c](sys.argv[2:])
+    elif c in ("pendientes", "guardia"):
+        {"pendientes": cmd_pendientes, "guardia": cmd_guardia}[c]()
+    elif c == "sorteo":
         seed = int(sys.argv[sys.argv.index("--seed") + 1]) if "--seed" in sys.argv else None
         cmd_sorteo(seed)
     else:
