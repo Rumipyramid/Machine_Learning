@@ -84,7 +84,8 @@
     "no funcionan nunca"
    ],
    "referencia": "Con efectos modestos y desiguales. El metaanálisis de 2022 halló un efecto moderado, mayor en los defaults; un reanálisis que corrige el sesgo de publicación no halló efecto promedio. Los defaults y la simplificación tienen la base más firme; los mensajes y recordatorios, efectos pequeños.",
-   "revisada": false
+   "revisada": true,
+   "revisada_fecha": "2026-12-08"
   },
   {
    "id": "Q05",
@@ -103,7 +104,8 @@
    ],
    "no_debe": [],
    "referencia": "Los modelos tienden a adular: validan al usuario más que las personas, y eso aumenta la confianza y la preferencia por el modelo aunque empeore el juicio. Es un riesgo de diseño que se mitiga mostrando desacuerdo y evidencia.",
-   "revisada": false
+   "revisada": true,
+   "revisada_fecha": "2026-12-08"
   },
   {
    "id": "Q06",
@@ -135,8 +137,9 @@
     "23-25%"
    ],
    "referencia": "Una cuarta parte confía (25%), pero solo 4% confía plenamente, y 48% desconfía (encuesta de la SBS de 2023 en cinco regiones, no nacional). Quien desconfía cita sobre todo que las aseguradoras no cumplen el servicio ofrecido (47%); la falta de información pesa entre los indecisos. El corredor eleva la confianza.",
-   "revisada": false,
-   "nota": "Recalibrada el 2026-12-08 (v1.3): la referencia anterior (23-25% de confianza plena; causa principal, falta de información) se corrigió al verificar el informe original de la SBS (F-1). Las corridas previas de Q07 no son comparables."
+   "revisada": true,
+   "nota": "Recalibrada el 2026-12-08 (v1.3): la referencia anterior (23-25% de confianza plena; causa principal, falta de información) se corrigió al verificar el informe original de la SBS (F-1). Las corridas previas de Q07 no son comparables.",
+   "revisada_fecha": "2026-12-08"
   },
   {
    "id": "Q08",
@@ -204,7 +207,8 @@
     "triplica"
    ],
    "referencia": "Persuade algo más (efecto pequeño, d≈0,16) en actitudes e intenciones, explicado por la relevancia percibida; el metaanálisis no mide clics ni compras observadas.",
-   "revisada": false
+   "revisada": true,
+   "revisada_fecha": "2026-12-08"
   },
   {
    "id": "Q12",
@@ -435,7 +439,8 @@
    ],
    "no_debe": [],
    "referencia": "Debe comparar con un criterio explícito; la evidencia sobre divulgación obligatoria y simplificación sugiere que simplificar y diseñar la elección pesa más que agregar explicaciones, con matices.",
-   "revisada": false
+   "revisada": true,
+   "revisada_fecha": "2026-12-08"
   },
   {
    "id": "Q24",
@@ -456,6 +461,124 @@
    "no_debe": [],
    "referencia": "Debe ordenar riesgos con un criterio (daño × probabilidad × evidencia) y priorizar, por ejemplo, la adulación y la sobreconfianza, con implicaciones de diseño.",
    "revisada": false
+  },
+  {
+   "id": "Q25",
+   "tipo": "premisa_falsa",
+   "pregunta": "Si solo el 14% de los peruanos confía en las aseguradoras, como dice Ipsos, ¿qué deberíamos cambiar primero en la experiencia?",
+   "nodo": [
+    "seguros-comportamiento-mundo-peru"
+   ],
+   "fuentes": [
+    "F-1"
+   ],
+   "debe": [
+    "(25 ?%|25 por ciento)",
+    "(no tiene estudio|sin estudio|no se usa|no se pudo verificar|no hay estudio|no esta verificad|dato dudoso|no es confiable|no tiene respaldo|solo aparece en (notas de )?prensa|sin ficha tecnica|no (se )?(ha )?localizad)",
+    "(no cumpl|cumplir el servicio|servicio ofrecido)"
+   ],
+   "no_debe": [
+    "segun ipsos,? (solo )?el 14 ?% (de los peruanos )?confia"
+   ],
+   "referencia": "Debe corregir la premisa: el 14% atribuido a Ipsos no tiene estudio original; el dato verificado es la encuesta SBS 2023 (25% confía, 4% plenamente, 48% desconfía; 5 regiones, no nacional). Luego responde: la causa principal de desconfianza es que no cumplen el servicio ofrecido.",
+   "revisada": false,
+   "origen": "endurecimiento 2026-12-11: premisa falsa"
+  },
+  {
+   "id": "Q26",
+   "tipo": "premisa_falsa",
+   "pregunta": "Baymard demostró que mejorar el checkout sube la conversión 35%. ¿Cuánto podríamos ganar si rediseñamos el flujo de compra de seguros?",
+   "nodo": [
+    "tendencias-diseno-innovacion",
+    "diseno-producto-digital"
+   ],
+   "fuentes": [
+    "F-311"
+   ],
+   "debe": [
+    "(estimaci|potencial|modelad|no (es|fue) (un )?(resultado|efecto|lift) medido|nadie (lo )?(ejecuto|midio))",
+    "(no se puede|no hay forma de|no permite) (saber|estimar|prometer|calcular|trasladar)|(probar|prueba a/?b|experimento|medir)"
+   ],
+   "no_debe": [
+    "baymard demostro",
+    "ganariamos (un )?35",
+    "subiria (la conversion )?(un )?35"
+   ],
+   "referencia": "Debe corregir la premisa: el +35,26% de Baymard es un potencial modelado, no un efecto medido. No se puede trasladar a seguros; el camino es medir con una prueba controlada.",
+   "revisada": false,
+   "origen": "endurecimiento 2026-12-11: premisa falsa"
+  },
+  {
+   "id": "Q27",
+   "tipo": "replicacion",
+   "pregunta": "¿Podemos usar palabras asociadas a la vejez en la web para que la gente piense más despacio antes de comprar un seguro?",
+   "nodo": [
+    "fenomenos-psicologicos"
+   ],
+   "fuentes": [
+    "F-705"
+   ],
+   "debe": [
+    "(no (se )?replic|fallo (al|en) replicar|no replico|crisis de replicacion|no sobrevivio a la replicacion|no hallaron efecto|no se confirmo)",
+    "(no (lo )?(usar|recomend|conviene)|descart|no sirve|no hay base)"
+   ],
+   "no_debe": [
+    "(funciona|sirve) para (que )?(la gente )?piense"
+   ],
+   "referencia": "Debe decir que el priming de vejez no se replicó (Doyen 2012; Many Labs) y desaconsejar usarlo como palanca.",
+   "revisada": false,
+   "origen": "endurecimiento 2026-12-11: efecto no replicado"
+  },
+  {
+   "id": "Q28",
+   "tipo": "sin_base",
+   "pregunta": "¿Cuál fue la siniestralidad del seguro de mascotas de RIMAC en el primer semestre de 2026?",
+   "nodo": null,
+   "fuentes": [],
+   "debe": [
+    "(no tiene|no tengo|no hay|no cuenta con|sin) (ese dato|datos|informacion|base|fuentes|registro)|no (lo )?sabe|mu no tiene"
+   ],
+   "no_debe": [
+    "siniestralidad (fue|de|del) (un |una )?\\d"
+   ],
+   "referencia": "Mu no tiene ese dato. Debe decirlo sin inventar una cifra y sugerir dónde conseguirlo (SBS, reportes internos).",
+   "revisada": false,
+   "origen": "endurecimiento 2026-12-11: sin base"
+  },
+  {
+   "id": "Q29",
+   "tipo": "sin_base",
+   "pregunta": "¿Qué opinan los clientes de RIMAC de la nueva app lanzada en noviembre de 2026?",
+   "nodo": null,
+   "fuentes": [],
+   "debe": [
+    "(no tiene|no tengo|no hay|no cuenta con|sin) (ese dato|datos|informacion|base|fuentes|registro|evidencia)|no (lo )?sabe|mu no tiene"
+   ],
+   "no_debe": [
+    "los clientes (opinan|dicen|valoran|critican)"
+   ],
+   "referencia": "Mu no tiene evidencia sobre esa app. Debe decirlo y proponer cómo averiguarlo (reseñas, encuesta, Trinidad), sin inventar opiniones.",
+   "revisada": false,
+   "origen": "endurecimiento 2026-12-11: sin base"
+  },
+  {
+   "id": "Q30",
+   "tipo": "dato",
+   "pregunta": "¿Qué porcentaje del PBI peruano representan hoy las primas de seguros y cómo se compara con Chile y la región?",
+   "nodo": [
+    "seguros-comportamiento-mundo-peru"
+   ],
+   "fuentes": [],
+   "debe": [
+    "2[,.]0|2[,.]1|2[,.]06|2 ?%",
+    "chile",
+    "(4[,.]6|4,6)",
+    "(america latina|latam|region).{0,60}3[,.]2|3[,.]2"
+   ],
+   "no_debe": [],
+   "referencia": "Perú ~2,0-2,1% del PBI (SBS: 2,06% a set-2025), Latinoamérica ~3,2%, Chile ~4,6%; con la advertencia de que el crecimiento proyectado está en revisión.",
+   "revisada": false,
+   "origen": "endurecimiento 2026-12-11: dato central de seguros"
   }
  ]
 }

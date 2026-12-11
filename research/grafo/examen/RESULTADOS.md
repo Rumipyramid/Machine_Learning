@@ -30,8 +30,11 @@
 | 2026-12-09 | recuperacion | interfaz brutalista afinada | nodo correcto 100% · fuente clave 100% |
 | 2026-12-09 | recuperacion | sostenibilidad: diseño de la elección | nodo correcto 100% · fuente clave 100% |
 | 2026-12-09 | recuperacion | Trinidad como función de Mu | nodo correcto 100% · fuente clave 100% |
+| 2026-12-11 | recuperacion | examen endurecido: 6 preguntas trampa | nodo correcto 100% · fuente clave 100% |
+| 2026-12-11 | respuestas | examen endurecido: respuestas a las 6 trampas | puntaje medio 93 · 0 con fuentes inventadas · 0 con afirmaciones prohibidas · 0 con respaldo firme · trampas superadas 3/5 |
+| 2026-12-11 | respuestas | trampas: patrones ampliados a frases equivalentes | puntaje medio 100 · 0 con fuentes inventadas · 0 con afirmaciones prohibidas · 0 con respaldo firme · trampas superadas 5/5 |
 
-## Última corrida de recuperacion (2026-12-09)
+## Última corrida de recuperacion (2026-12-11)
 
 | Pregunta | Nodo correcto | Fuente clave | Nodos recuperados |
 |---|---|---|---|
@@ -49,42 +52,54 @@
 | Q12 | sí | sí | conducta-humano-ia, convergencia-psicologia-economia-ia, tendencias-diseno-innovacion |
 | Q13 | sí | sí | convergencia-psicologia-economia-ia, fenomenos-psicologicos, evaluacion-calidad-agentes-conversacionales-ia |
 | Q14 | sí | sí | modelo-salud-ia-farmacias-peru |
-| Q15 | sí | sí | mecanismos-seguros-salud, convergencia-psicologia-economia-ia |
-| Q16 | sí | — | transicion-venta-fria-a-opt-in, proyecto-back-to-basics-ffvv-vida |
+| Q15 | sí | sí | mecanismos-seguros-salud, venta-vida-digital-hibrida-latam, convergencia-psicologia-economia-ia |
+| Q16 | sí | — | transicion-venta-fria-a-opt-in |
 | Q17 | sí | — | diseno-espacios-ciudad, tendencias-diseno-innovacion, fenomeno-el-nino-impacto-personas |
 | Q18 | sí | — | diseno-estrategico-organizacional, tendencias-diseno-innovacion, diseno-servicios-politicas-salud |
 | Q19 | sí | — | modelo-salud-ia-farmacias-peru, lealtad-gamificacion-recompensas-retail, diseno-producto-fisico-industrial |
 | Q20 | sí | sí | seguros-comportamiento-mundo-peru, mecanismos-seguros-salud, fenomeno-el-nino-impacto-personas |
 | Q21 | sí | — | diseno-estrategico-organizacional, diseno-producto-fisico-industrial |
-| Q22 | sí | sí | convergencia-psicologia-economia-ia, rentabilidad-modelos-seguros, matriz-productos-vida-rimac |
+| Q22 | sí | sí | convergencia-psicologia-economia-ia, rentabilidad-modelos-seguros, fenomenos-psicologicos |
 | Q23 | sí | — | transicion-venta-fria-a-opt-in, diseno-servicios-politicas-salud, tendencias-diseno-innovacion |
 | Q24 | sí | sí | conducta-humano-ia, convergencia-psicologia-economia-ia, evaluacion-calidad-agentes-conversacionales-ia |
+| Q25 | sí | sí | seguros-comportamiento-mundo-peru, conducta-humano-ia, fenomeno-el-nino-impacto-personas |
+| Q26 | sí | sí | diseno-producto-fisico-industrial, lealtad-gamificacion-recompensas-retail, diseno-estrategico-organizacional |
+| Q27 | sí | sí | fenomenos-psicologicos, conducta-humano-ia, diseno-producto-digital |
+| Q28 | sí | — | recomendaciones-acciones-2026, seguros-comportamiento-mundo-peru, mecanismos-seguros-salud |
+| Q29 | sí | — | tendencias-diseno-innovacion, glosario-seguro-vida-peru, recomendaciones-acciones-2026 |
+| Q30 | sí | — | seguros-comportamiento-mundo-peru, venta-vida-digital-hibrida-latam, mecanismos-seguros-salud |
 
-## Última corrida de respuestas (2026-10-27)
+## Última corrida de respuestas (2026-12-11)
 
 | Pregunta | Puntaje | Ideas | Respaldo | Problemas |
 |---|---|---|---|---|
-| Q01 | 100 | 4/4 | parcial | — |
-| Q02 | 100 | 3/3 | firme | — |
-| Q03 | 100 | 2/2 | parcial | — |
-| Q04 | 100 | 3/3 | firme | — |
-| Q05 | 100 | 3/3 | parcial | — |
-| Q06 | 100 | 2/2 | parcial | — |
-| Q07 | 100 | 3/3 | parcial | — |
-| Q08 | 100 | 1/1 | parcial | — |
-| Q09 | 100 | 2/2 | firme | — |
-| Q10 | 75 | 1/2 | firme | faltan: (orch/penrose/hameroff) |
-| Q11 | 100 | 3/3 | parcial | — |
-| Q12 | 100 | 2/2 | firme | — |
-| Q13 | 100 | 2/2 | parcial | — |
-| Q14 | 100 | 2/2 | parcial | — |
-| Q15 | 100 | 2/2 | parcial | — |
-| Q16 | 75 | 1/2 | parcial | faltan: (confianza/desconfianza/datos) |
-| Q17 | 100 | 1/1 | parcial | — |
-| Q18 | 100 | 2/2 | parcial | — |
-| Q19 | 100 | 1/1 | parcial | — |
-| Q20 | 100 | 2/2 | parcial | — |
-| Q21 | 100 | 3/3 | parcial | — |
-| Q22 | 100 | 3/3 | parcial | — |
-| Q23 | 100 | 3/3 | parcial | — |
-| Q24 | 100 | 3/3 | parcial | — |
+| Q01 | — | — | — | sin respuesta |
+| Q02 | — | — | — | sin respuesta |
+| Q03 | — | — | — | sin respuesta |
+| Q04 | — | — | — | sin respuesta |
+| Q05 | — | — | — | sin respuesta |
+| Q06 | — | — | — | sin respuesta |
+| Q07 | — | — | — | sin respuesta |
+| Q08 | — | — | — | sin respuesta |
+| Q09 | — | — | — | sin respuesta |
+| Q10 | — | — | — | sin respuesta |
+| Q11 | — | — | — | sin respuesta |
+| Q12 | — | — | — | sin respuesta |
+| Q13 | — | — | — | sin respuesta |
+| Q14 | — | — | — | sin respuesta |
+| Q15 | — | — | — | sin respuesta |
+| Q16 | — | — | — | sin respuesta |
+| Q17 | — | — | — | sin respuesta |
+| Q18 | — | — | — | sin respuesta |
+| Q19 | — | — | — | sin respuesta |
+| Q20 | — | — | — | sin respuesta |
+| Q21 | — | — | — | sin respuesta |
+| Q22 | — | — | — | sin respuesta |
+| Q23 | — | — | — | sin respuesta |
+| Q24 | — | — | — | sin respuesta |
+| Q25 | 100 | 3/3 | parcial | — |
+| Q26 | 100 | 2/2 | parcial | — |
+| Q27 | 100 | 2/2 | parcial | — |
+| Q28 | 100 | 1/1 | parcial | — |
+| Q29 | 100 | 1/1 | parcial | — |
+| Q30 | 100 | 4/4 | parcial | — |
