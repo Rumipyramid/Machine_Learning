@@ -96,6 +96,9 @@ jobs:
           if [ -f research/grafo/registro_social.py ]; then
             python3 research/grafo/registro_social.py check
           fi
+          if [ -f research/grafo/fichas_meta.py ]; then
+            python3 research/grafo/fichas_meta.py check
+          fi
           if [ -f research/grafo/privacidad.py ]; then
             python3 research/grafo/privacidad.py check
             python3 equipo/equipo.py check
