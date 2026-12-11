@@ -2,7 +2,8 @@
 """Feedback de los testers de Mu → resumen y propuestas que el dueño aprueba (solo stdlib).
 
 La ficha "¿Qué tal esta respuesta?" de Pregúntale a Mu guarda cada valoración en la colección `usos` del artefacto
-(versión 2: correcta, clara, fallas, frases marcadas, qué esperaba, respuesta, Criterio y nodos buscados). Quien no
+(versión 3, desde el 2026-12-11: comprensión, lógica, saltos de inferencia, otros problemas, frases marcadas, qué esperaba,
+respuesta, Criterio y nodos buscados; la versión 2 usaba correcta, clara y fallas y se sigue leyendo). Quien no
 puede escribir en la base (comentaristas, invitados) la manda como comentario que empieza con "Feedback a Mu".
 
   python research/grafo/feedback.py resumen    --db DIR [--comentarios FILE]
@@ -28,9 +29,17 @@ DEC = ROOT / "research" / "garaje" / "feedback_decisiones.jsonl"
 RES = ROOT / "research" / "garaje" / "feedback_mu.md"
 FALLAS = {"dato": "Dato equivocado", "fuente": "La fuente no dice eso", "falto": "Faltó algo importante",
           "no_respondio": "No respondió lo que pregunté", "larga": "Demasiado larga"}
+INFER = {"sobregeneraliza": "Concluye más de lo que muestra la evidencia",
+         "otro_contexto": "Aplica a Perú o a seguros algo estudiado en otro contexto sin decirlo",
+         "causa": "Trata como causa algo que solo va junto", "no_se_sigue": "La recomendación no sale de lo que explica",
+         "contradice": "Se contradice", "ninguno": "No veo saltos"}
+OTRAS = {"no_respondio": "No respondió lo que pregunté", "falto": "Faltó algo importante",
+         "dudoso": "Un dato me parece dudoso", "larga": "Demasiado larga o confusa"}
 ET = {"valor": {"sí, decidí o hice algo": "decision", "útil, sin decisión": "util", "no me sirvió": "no_util"},
       "correcta": {"sí": "si", "en parte": "parcial", "no": "no", "no sé": "no_se"},
-      "clara": {"sí": "si", "regular": "regular", "no": "no"}}
+      "clara": {"sí": "si", "regular": "regular", "no": "no"},
+      "comprension": {"sí": "si", "a medias": "a_medias", "no": "no"},
+      "logica": {"sí, se sigue": "si", "en parte": "en_parte", "no se sigue": "no"}}
 
 
 def usos_db(d):
@@ -53,7 +62,7 @@ def usos_comentarios(f):
         t = c.get("text", "")
         if not t.startswith("Feedback a Mu"):
             continue
-        u = {"_id": "c-" + str(c.get("id", n)), "v": 2, "origen": "comentario", "fallas": [], "frases": []}
+        u = {"_id": "c-" + str(c.get("id", n)), "v": 2, "origen": "comentario", "fallas": [], "frases": [], "inferencias": [], "otras": []}
         for l in t.splitlines()[1:]:
             k, _, v = l.partition(": ")
             if k == "Pregunta":
@@ -66,6 +75,15 @@ def usos_comentarios(f):
             elif k == "Qué falló" and v != "nada marcado":
                 inv = {b: a for a, b in FALLAS.items()}
                 u["fallas"] = [inv[x.strip()] for x in v.split(",") if x.strip() in inv]
+            elif k == "¿Se entiende?":
+                a, _, b = v.partition(" · ¿La lógica se sigue?: ")
+                u["v"], u["comprension"], u["logica"] = 3, ET["comprension"].get(a.strip(), ""), ET["logica"].get(b.strip(), "")
+            elif k == "Saltos de inferencia" and v != "nada marcado":
+                inv = {b: a for a, b in INFER.items()}
+                u["inferencias"] = [inv[x.strip()] for x in v.split(",") if x.strip() in inv]
+            elif k == "Otros problemas" and v != "nada marcado":
+                inv = {b: a for a, b in OTRAS.items()}
+                u["otras"] = [inv[x.strip()] for x in v.split(",") if x.strip() in inv]
             elif k.startswith("Frase "):
                 u["frases"].append(v.strip("«»"))
             elif k == "Esperaba":
@@ -75,7 +93,16 @@ def usos_comentarios(f):
 
 
 def cargar(a):
-    return [u for u in usos_db(a.db) + usos_comentarios(a.comentarios) if u.get("v") == 2 or u.get("origen")]
+    return [u for u in usos_db(a.db) + usos_comentarios(a.comentarios) if u.get("v") in (2, 3) or u.get("origen")]
+
+
+def saltos(u):
+    return [x for x in (u.get("inferencias") or []) if x != "ninguno"]
+
+
+def problemas(u):
+    """Problemas de contenido en un solo conjunto, para fichas v2 (fallas) y v3 (otras)."""
+    return set(u.get("fallas") or []) | set(u.get("otras") or [])
 
 
 def decididas():
@@ -85,18 +112,24 @@ def decididas():
 def resumen(a):
     us = cargar(a)
     fal, nod, cri = Counter(), Counter(), Counter()
-    cor, cla, val = Counter(u.get("correcta") or "—" for u in us), Counter(u.get("clara") or "—" for u in us), Counter(u.get("valor") or "—" for u in us)
+    val = Counter(u.get("valor") or "—" for u in us)
+    v3 = [u for u in us if u.get("v") == 3]
+    com, log, inf = Counter(u.get("comprension") or "—" for u in v3), Counter(u.get("logica") or "—" for u in v3), Counter()
+    for u in v3:
+        inf.update(u.get("inferencias") or [])
     for u in us:
-        fal.update(u.get("fallas") or [])
+        fal.update(problemas(u))
         nod.update((u.get("nodos_buscados") or [u.get("node") or "(sin nodo)"])[:1])
         cri[u.get("criterio") or "—"] += 1
     marcadas = sum(len(u.get("frases") or []) for u in us)
     L = [f"# Feedback de los testers de Mu", "", f"Foto del {dt.date.today().isoformat()}: {len(us)} fichas, {marcadas} frases marcadas. "
          "Solo conteos: el texto de los testers no se guarda en el repo.", "",
          "| ¿Sirve? | n |", "|---|---|", *[f"| {k} | {v} |" for k, v in val.most_common()], "",
-         "| ¿Es correcta? | n |", "|---|---|", *[f"| {k} | {v} |" for k, v in cor.most_common()], "",
-         "| ¿Se entiende? | n |", "|---|---|", *[f"| {k} | {v} |" for k, v in cla.most_common()], "",
-         "| Qué falló | n |", "|---|---|", *[f"| {FALLAS.get(k, k)} | {v} |" for k, v in fal.most_common()], "",
+         f"Comprensión, lógica y saltos: solo fichas de la versión 3 ({len(v3)}).", "",
+         "| ¿Entiende qué responde? | n |", "|---|---|", *[f"| {k} | {v} |" for k, v in com.most_common()], "",
+         "| ¿La lógica se sigue? | n |", "|---|---|", *[f"| {k} | {v} |" for k, v in log.most_common()], "",
+         "| Salto de inferencia | n |", "|---|---|", *[f"| {INFER.get(k, k)} | {v} |" for k, v in inf.most_common()], "",
+         "| Otros problemas | n |", "|---|---|", *[f"| {OTRAS.get(k, FALLAS.get(k, k))} | {v} |" for k, v in fal.most_common()], "",
          "| Nodo principal de la búsqueda | fichas |", "|---|---|", *[f"| {k} | {v} |" for k, v in nod.most_common(15)], "",
          "| Respaldo del Criterio | fichas |", "|---|---|", *[f"| {k} | {v} |" for k, v in cri.most_common()], ""]
     RES.write_text("\n".join(L), encoding="utf-8")
@@ -107,15 +140,23 @@ def resumen(a):
 def propuestas(a):
     us, ya, out = cargar(a), decididas(), []
     for u in us:
-        fal = set(u.get("fallas") or [])
-        if fal & {"dato", "fuente"} or u.get("correcta") == "no":
+        fal = problemas(u)
+        sal = saltos(u)
+        if sal or u.get("logica") == "no":
+            clave = f"razonamiento:{u['_id']}"
+            if clave not in ya:
+                out.append({"clave": clave, "tipo": "revisar_razonamiento", "pregunta": u.get("q", ""),
+                            "saltos": sal, "logica": u.get("logica") or "", "frases": u.get("frases") or [],
+                            "fuentes": u.get("fuentes") or re.findall(r"F-\d+", u.get("respuesta", ""))[:12],
+                            "que_hacer": "Releer la respuesta guardada y ver si el salto es real. Si lo es y se repite, proponer una regla al prompt de Mu o una afirmación prohibida en el examen (con aprobación del dueño)."})
+        if fal & {"dato", "fuente", "dudoso"} or u.get("correcta") == "no":
             clave = f"ficha:{u['_id']}"
             if clave not in ya:
                 out.append({"clave": clave, "tipo": "revisar_fichas", "pregunta": u.get("q", ""),
                             "fuentes": u.get("fuentes") or re.findall(r"F-\d+", u.get("respuesta", ""))[:12],
                             "frases": u.get("frases") or [], "fallas": sorted(fal),
                             "que_hacer": "Contrastar las frases marcadas con las fichas citadas. Si la ficha está mal, la corrección se pide aparte (regla del registro de fuentes)."})
-        malo = u.get("correcta") in ("no", "parcial") or u.get("valor") == "no_util" or fal
+        malo = u.get("correcta") in ("no", "parcial") or u.get("logica") in ("no", "en_parte") or u.get("valor") == "no_util" or fal or sal
         if (u.get("esperaba") or "").strip() and u.get("q") and malo:
             clave = f"examen:{u['_id']}"
             if clave not in ya:
@@ -127,6 +168,7 @@ def propuestas(a):
         p["id"] = f"P{n}"
     Path(a.out).write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(out)} propuestas pendientes ({sum(p['tipo'] == 'revisar_fichas' for p in out)} de fichas, "
+          f"{sum(p['tipo'] == 'revisar_razonamiento' for p in out)} de razonamiento, "
           f"{sum(p['tipo'] == 'pregunta_examen' for p in out)} de examen) → {a.out}")
     for p in out:
         print(f"  {p['id']} · {p['tipo']} · {p['pregunta'][:90]}")
@@ -156,7 +198,10 @@ def aplicar(a):
             f.write(json.dumps({"clave": ps[pid]["clave"], "decision": "aprobada" if pid in ok else "rechazada", "fecha": hoy}) + "\n")
     print(f"{n_ex} preguntas nuevas en el examen · {len(no)} rechazadas")
     for p in fichas:
-        print(f"Revisar en la sesión: {', '.join(p['fuentes']) or '(sin fuentes)'} · frases: {p['frases']}")
+        if p["tipo"] == "revisar_razonamiento":
+            print(f"Revisar el razonamiento en la sesión: saltos {p['saltos'] or '(lógica no se sigue)'} · frases: {p['frases']}")
+        else:
+            print(f"Revisar en la sesión: {', '.join(p['fuentes']) or '(sin fuentes)'} · frases: {p['frases']}")
 
 
 if __name__ == "__main__":
