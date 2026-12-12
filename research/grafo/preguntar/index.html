@@ -17,13 +17,13 @@ header{border-bottom:8px solid var(--fg);padding-block:14px 12px;display:flex;fl
 h1{font:900 clamp(72px,18vw,150px)/.82 var(--display);letter-spacing:-.04em;margin:0}
 .hd-acc{margin:0 0 6px auto;align-self:flex-start;display:flex;align-items:center;gap:10px}
 #tema{margin:0;font-size:12px;padding:5px 10px;letter-spacing:.06em}
-#puerta{display:block;width:22px;height:30px;color:var(--fg);line-height:0}
+#puerta{display:block;width:44px;height:44px;padding:7px 11px;color:var(--fg);line-height:0}
 #puerta svg{width:100%;height:100%;overflow:visible}
 #puerta .hoja{fill:var(--acc);transform-box:fill-box;transform-origin:left center;transition:transform .3s}
 #puerta:hover .hoja,#puerta:focus-visible .hoja{transform:scaleX(.45)}
 #puerta:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){#puerta .hoja{transition:none}}
-#ojo{display:block;width:30px;height:22px;padding:0;margin:0;border:0;background:none;color:var(--fg);line-height:0;cursor:pointer}
+#ojo{display:block;width:44px;height:44px;padding:11px 7px;margin:0;border:0;background:none;color:var(--fg);line-height:0;cursor:pointer}
 #ojo svg{width:100%;height:100%;overflow:visible}
 #ojo .iris{fill:var(--fg);opacity:.25;transition:opacity .3s,fill .3s}
 #ojo .parpado{fill:currentColor;transform-box:fill-box;transform-origin:center top;transition:transform .3s}
@@ -47,14 +47,14 @@ header p{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.
 .st div{border-right:2px solid var(--fg);padding:8px 10px;min-width:0}
 .st div:last-child{border-right:0}
 .st b{display:block;font:900 26px/1 var(--display);letter-spacing:.01em}
-.st span{font-size:11px;text-transform:uppercase;color:var(--g2)}
+.st span{font-size:12px;text-transform:uppercase;color:var(--g2)}
 .st .lv b{color:var(--acc)}
 form{margin-top:22px;border:4px solid var(--fg)}
 label.lab{display:block;background:var(--fg);color:var(--bg);font:900 18px var(--display);letter-spacing:.05em;padding:6px 12px}
 textarea{display:block;width:100%;min-height:96px;resize:vertical;border:0;background:var(--bg);color:var(--fg);font:16px/1.45 var(--mono);padding:12px}
 textarea:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;border-top:2px solid var(--fg);padding:8px}
-.bar small{color:var(--g2);font-size:11px;min-width:0}
+.bar small{color:var(--g2);font-size:12px;min-width:0}
 button{font:900 18px var(--display);letter-spacing:.05em;border:0;cursor:pointer;padding:8px 16px;background:var(--fg);color:var(--bg)}
 button:hover,button:focus-visible{background:var(--acc);color:var(--on-acc);outline:none}
 button[disabled]{opacity:.45;cursor:not-allowed;background:var(--fg);color:var(--bg)}
@@ -63,15 +63,18 @@ button.ghost{background:transparent;color:var(--fg);border:2px solid var(--fg);f
 .sug button{font:700 13px/1.35 var(--mono);letter-spacing:0;text-transform:none;background:transparent;color:var(--fg);border:0;border-right:2px solid var(--fg);border-bottom:2px solid var(--fg);padding:10px 12px;text-align:left;min-height:48px}
 .sug button:before{content:"→ ";color:var(--g2)}
 .sug button:hover,.sug button:focus-visible{background:var(--fg);color:var(--bg)}
-.how{font-size:11px;color:var(--g2);margin-top:10px;max-width:72ch}
+.how{font-size:12px;color:var(--g2);margin-top:10px;max-width:72ch}
 #thread{margin-top:32px;display:grid;gap:0}
 #thread article{padding-block:0 32px}
 #thread article+article{border-top:8px solid var(--fg);padding-top:24px}
 .q{font:900 clamp(24px,4vw,32px)/1.08 var(--display);letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance;max-width:28ch}
+.q:focus{outline:none}
+#thread article{scroll-margin-top:12px}
+#hint button{margin-left:6px;font-size:12px;padding:2px 8px}
 .a{border:4px solid var(--fg)}
 .a .h,.cr .h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;background:var(--fg);color:var(--bg);padding:6px 14px}
 .a .h>span:first-child,.cr .h>span:first-child{font:900 17px/1.1 var(--display);letter-spacing:.05em}
-.cr .h>span:last-child{font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.cr .h>span:last-child{font-size:12px;text-transform:uppercase;letter-spacing:.06em}
 .a .h button{font-size:12px;padding:2px 8px;background:var(--bg);color:var(--fg)}
 .a>.b{padding:14px 16px;min-width:0;overflow-wrap:anywhere}
 .a .b{min-width:0;overflow-wrap:anywhere}
@@ -85,7 +88,7 @@ button.ghost{background:transparent;color:var(--fg);border:2px solid var(--fg);f
 @media (prefers-reduced-motion:reduce){.think:after{animation:none}}
 .f{display:inline-block;font:700 11px var(--mono);background:var(--fg);color:var(--bg);border:0;padding:0 5px;margin:0 1px;letter-spacing:0;vertical-align:1px;cursor:pointer}
 .f:hover,.f:focus-visible{background:var(--acc);color:var(--on-acc)}
-.ev{border-top:2px solid var(--fg);padding:8px 16px;font-size:11px;color:var(--g2)}
+.ev{border-top:2px solid var(--fg);padding:8px 16px;font-size:12px;color:var(--g2)}
 .ev b{color:var(--fg);text-transform:uppercase}
 #src{border:6px solid var(--fg);background:var(--bg);color:var(--fg);padding:0;width:min(560px,calc(100vw - 24px));max-height:80vh;overflow:auto;font:13px/1.45 var(--mono)}
 #src::backdrop{background:rgba(0,0,0,.5)}
@@ -93,12 +96,12 @@ button.ghost{background:transparent;color:var(--fg);border:2px solid var(--fg);f
 #src .h b{font:900 22px var(--display)}
 #src .h button{background:var(--bg);color:var(--fg);font-size:13px;padding:3px 9px}
 #src dl{margin:0;padding:10px 12px;display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:6px 10px}
-#src dt{font-size:11px;text-transform:uppercase;color:var(--g2)}
+#src dt{font-size:12px;text-transform:uppercase;color:var(--g2)}
 #src dd{margin:0;overflow-wrap:anywhere}
 #src a{color:var(--fg)}
 
 .sem{border-top:2px solid var(--fg)}
-.sem .sh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding:6px 14px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;border-bottom:2px solid var(--fg)}
+.sem .sh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding:6px 14px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;border-bottom:2px solid var(--fg)}
 .sem .sh b{font:900 15px var(--display);letter-spacing:.04em;text-transform:none}
 .sem .cells{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
 .sem .cell{border-right:2px solid var(--fg);padding:8px 10px;min-width:0}
@@ -106,12 +109,12 @@ button.ghost{background:transparent;color:var(--fg);border:2px solid var(--fg);f
 .sem .cell .v{font:900 16px var(--display);letter-spacing:.03em}
 .sem .cell.rojo{background:var(--acc);color:var(--on-acc)}
 .sem .cell.rojo .m,.sem .cell.rojo .d{color:var(--on-acc)}
-.sem .cell .d{font-size:11px;font-weight:700;text-transform:uppercase;margin-top:2px}
-.sem .cell .m{font-size:11px;color:var(--g2);margin-top:2px}
+.sem .cell .d{font-size:12px;font-weight:700;text-transform:uppercase;margin-top:2px}
+.sem .cell .m{font-size:12px;color:var(--g2);margin-top:2px}
 .sem .tn{padding:8px 14px;font-size:12px;border-top:2px solid var(--fg)}
 .sem .tn ul{margin:4px 0 0;padding:0;list-style:none}
 .sem .tn li{border-left:6px solid var(--acc);padding-left:8px;margin:4px 0}
-.sem .nt{padding:6px 14px 8px;font-size:11px;color:var(--g2);border-top:2px solid var(--fg)}
+.sem .nt{padding:6px 14px 8px;font-size:12px;color:var(--g2);border-top:2px solid var(--fg)}
 /* backlog de temas y protocolo (alerta = único uso del naranja) */
 .alerta{margin-top:22px;background:var(--acc);color:var(--on-acc);border:4px solid var(--fg);padding:10px 12px}
 .alerta b{font:900 20px var(--display);letter-spacing:.03em;display:block}
@@ -120,7 +123,7 @@ details.dd{margin-top:22px;border:2px solid var(--fg)}
 details.dd summary{cursor:pointer;list-style:none;display:block;padding:8px 12px;font:900 18px var(--display);letter-spacing:.04em}
 details.dd summary::-webkit-details-marker{display:none}
 details.dd summary:before{content:"▸ "}details.dd[open] summary:before{content:"▾ "}
-details.dd summary small{display:block;margin-top:2px;font:11px var(--mono);color:var(--g2);letter-spacing:0;text-transform:uppercase}
+details.dd summary small{display:block;margin-top:2px;font:12px var(--mono);color:var(--g2);letter-spacing:0;text-transform:uppercase}
 details.dd summary:hover,details.dd summary:focus-visible{background:var(--fg);color:var(--bg);outline:none}
 details.dd summary:hover small,details.dd summary:focus-visible small{color:var(--bg)}
 .bl{list-style:none;margin:0;padding:0;border-top:2px solid var(--fg)}
@@ -128,27 +131,27 @@ details.dd summary:hover small,details.dd summary:focus-visible small{color:var(
 .bl li.si{border-left-color:var(--fg)}.bl li.no{border-left-color:var(--acc)}
 .bl li.prot{background:var(--acc);color:var(--on-acc);border-left-color:var(--fg)}
 .bl .t{font-weight:700;overflow-wrap:anywhere}.bl .n{font:900 22px var(--display);text-align:right}
-.bl .m{grid-column:1/-1;font-size:11px;color:var(--g2);overflow-wrap:anywhere}.bl li.prot .m{color:var(--on-acc)}
+.bl .m{grid-column:1/-1;font-size:12px;color:var(--g2);overflow-wrap:anywhere}.bl li.prot .m{color:var(--on-acc)}
 .co{list-style:none;margin:0;padding:0;border-top:2px solid var(--fg)}
 .co li{border-bottom:2px solid var(--fg)}
 .co label{display:grid;grid-template-columns:22px minmax(0,1fr);gap:4px 10px;padding:10px 12px;cursor:pointer;align-items:start}
 .co input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--fg)}
 .co b{font:900 16px/1.15 var(--display);letter-spacing:.02em}
-.co small{grid-column:2;font-size:11px;color:var(--g2)}
+.co small{grid-column:2;font-size:12px;color:var(--g2)}
 .co .ob{background:var(--acc);color:#000;padding:0 4px;font-size:10px;text-transform:uppercase;letter-spacing:.06em;margin-left:6px;vertical-align:2px}
 .co-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 12px}
 .co-bar span{font-size:12px;color:var(--g2)}
-.bl-nota{font-size:11px;color:var(--g2);padding:8px 12px;margin:0}
+.bl-nota{font-size:12px;color:var(--g2);padding:8px 12px;margin:0}
 /* impacto: ¿te sirvió? + decisiones */
-.va-q{padding:10px 12px 0;border-top:2px solid var(--fg);font-size:13px}.va-r{padding:8px 12px;font-size:13px;max-height:320px;overflow:auto;border-left:4px solid var(--fg);margin:8px 12px}.fbn{display:block;flex-basis:100%;color:var(--g2);font-size:11px;text-transform:none;font-weight:400}.fbx .fbr{font-size:12px;margin:6px 0}.va-q small{display:block;color:var(--g2);font-size:11px}
+.va-q{padding:10px 12px 0;border-top:2px solid var(--fg);font-size:13px}.va-r{padding:8px 12px;font-size:13px;max-height:320px;overflow:auto;border-left:4px solid var(--fg);margin:8px 12px}.fbn{display:block;flex-basis:100%;color:var(--g2);font-size:12px;text-transform:none;font-weight:400}.fbx .fbr{font-size:12px;margin:6px 0}.va-q small{display:block;color:var(--g2);font-size:12px}
 #va-list .fb{border-top:0;padding-top:6px}
-.fb{border-top:2px solid var(--fg);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:11px}
+.fb{border-top:2px solid var(--fg);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:12px}
 .fb > b{text-transform:uppercase;letter-spacing:.05em;margin-right:4px}
 .fb button{font:700 12px var(--mono);letter-spacing:0;background:transparent;color:var(--fg);border:2px solid var(--fg);padding:4px 8px}
 .fb button:hover,.fb button:focus-visible{background:var(--fg);color:var(--bg)}
 .fb button.on{background:var(--fg);color:var(--bg)}
 .fb form{flex-basis:100%;margin:4px 0 0;border:2px solid var(--fg)}
-.fb form label{display:block;font-size:11px;text-transform:uppercase;padding:6px 8px 0}
+.fb form label{display:block;font-size:12px;text-transform:uppercase;padding:6px 8px 0}
 .fb form textarea,.fb form input{display:block;width:100%;border:0;border-bottom:2px solid var(--fg);background:var(--bg);color:var(--fg);font:14px/1.4 var(--mono);padding:6px 8px;min-height:0}
 .fb form textarea{min-height:56px}
 .fb form input:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
@@ -157,25 +160,25 @@ details.dd summary:hover small,details.dd summary:focus-visible small{color:var(
 .fb2{display:block}
 .fb2 > b{display:block;margin:0 0 6px}
 .fbf{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:4px 0}
-.fbf > span{flex-basis:100%;font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.fbf > span{flex-basis:100%;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
 .fbd{border:2px solid var(--fg);margin:4px 0}
-.fbd label{display:block;font-size:11px;text-transform:uppercase;padding:6px 8px 0}
+.fbd label{display:block;font-size:12px;text-transform:uppercase;padding:6px 8px 0}
 .fbd textarea,.fbd input{display:block;width:100%;border:0;border-bottom:2px solid var(--fg);background:var(--bg);color:var(--fg);font:14px/1.4 var(--mono);padding:6px 8px;min-height:0}
 .fbd textarea{min-height:52px}
 .fbd :focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
 .fbm{flex-basis:100%;margin:4px 0 0;padding:0;list-style:none}
 .fbm li{border-left:6px solid var(--acc);padding:4px 8px;margin:4px 0;font-size:13px}
-.fbm li button{padding:1px 6px;font-size:11px}
+.fbm li button{padding:1px 6px;font-size:12px}
 .fb2 .fbar{display:flex;justify-content:flex-end;padding:6px 0 0}
 .fb2 .fbar button{background:var(--fg);color:var(--bg)}
 .fb2 .fbar button:hover,.fb2 .fbar button:focus-visible{background:var(--acc);color:var(--on-acc)}
 .fb2 pre.ped{white-space:pre-wrap;border:2px dashed var(--fg);padding:8px;font-size:12px;margin:6px 0 0}
 .im{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr));border-top:2px solid var(--fg)}
 .im div{border-right:2px solid var(--fg);border-bottom:2px solid var(--fg);margin-bottom:-2px;padding:8px 10px;min-width:0}
-.im b{display:block;font:900 24px/1 var(--display)}.im span{font-size:11px;text-transform:uppercase;color:var(--g2)}
+.im b{display:block;font:900 24px/1 var(--display)}.im span{font-size:12px;text-transform:uppercase;color:var(--g2)}
 .dec{list-style:none;margin:0;padding:0;border-top:2px solid var(--fg)}
 .dec li{border-left:8px solid var(--fg);border-bottom:2px solid var(--fg);padding:8px 12px;overflow-wrap:anywhere}
-.dec li small{display:block;font-size:11px;color:var(--g2)}
+.dec li small{display:block;font-size:12px;color:var(--g2)}
 /* mentes: lectura opcional del Mago (.claude/skills/mentes/) */
 .cr{border-top:4px solid var(--fg)}
 .cr .h.sin_base,.cr .h.heuristica{background:var(--acc);color:var(--on-acc)}
@@ -186,34 +189,34 @@ details.dd summary:hover small,details.dd summary:focus-visible small{color:var(
 .tr{border-top:4px solid var(--fg)}
 .tr .h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;background:var(--acc);color:#000;padding:6px 14px}
 .tr .h>span:first-child{font:900 17px/1.1 var(--display);letter-spacing:.05em}
-.tr .h>span:last-child{font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.tr .h>span:last-child{font-size:12px;text-transform:uppercase;letter-spacing:.06em}
 .tr .b{padding:12px 16px}.tr .b p{margin:0 0 10px;max-width:72ch}.tr .b p:last-child{margin-bottom:0}
 .tr .st2{font-size:12px;color:var(--g2)}
 .tr pre.ped{white-space:pre-wrap;font:12px/1.4 var(--mono);border:2px solid var(--fg);padding:8px 10px;margin:8px 0 0;max-width:72ch}
-.tr .nt{padding:6px 16px 8px;font-size:11px;color:var(--g2);border-top:2px solid var(--fg);margin:0}
+.tr .nt{padding:6px 16px 8px;font-size:12px;color:var(--g2);border-top:2px solid var(--fg);margin:0}
 .mg{border-top:2px solid var(--fg)}
-.mg .ask{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:8px 14px;font-size:11px;color:var(--g2)}
+.mg .ask{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:8px 14px;font-size:12px;color:var(--g2)}
 .mg .ask > b{color:var(--fg);text-transform:uppercase;letter-spacing:.05em}
 .mg .ask button{font-size:14px;padding:5px 10px}
 .mg .ask button[disabled]{background:transparent;color:var(--g2);border-color:var(--g3);opacity:1}
 .mg .ask .ex{flex-basis:100%;max-width:72ch}
 .mg .rd{border-top:2px solid var(--fg)}
-.mg .h{display:flex;justify-content:space-between;gap:8px;background:var(--fg);color:var(--bg);padding:4px 10px;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.mg .h{display:flex;justify-content:space-between;gap:8px;background:var(--fg);color:var(--bg);padding:4px 10px;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
 .mg .b{padding:12px 14px;min-width:0;overflow-wrap:anywhere}
 .mg .b p{margin:0 0 10px;max-width:72ch}.mg .b p:last-child{margin-bottom:0}
 .mg .b ul{margin:0 0 10px;padding:0;list-style:none}
 .mg .b li{border-left:6px solid var(--fg);padding:1px 0 1px 10px;margin:6px 0;max-width:72ch}
-.mg .nt{padding:6px 14px 8px;font-size:11px;color:var(--g2);border-top:2px solid var(--fg)}
+.mg .nt{padding:6px 14px 8px;font-size:12px;color:var(--g2);border-top:2px solid var(--fg)}
 .reg{margin-top:40px;border-top:8px solid var(--fg);padding-top:6px}
-.reg>p{margin:0;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--g2)}
+.reg>p{margin:0;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--g2)}
 .reg details.dd{margin-top:10px}
-footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:11px;color:var(--g2)}
+footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:12px;color:var(--g2)}
 /* Señales (Black Horse): hechos recientes sobre lo más consultado. Van aparte de las respuestas: nunca son respaldo.
    Naranja solo como alerta: la señal que está por salir de Mu. */
 .sn{margin-top:36px;border:4px solid var(--fg)}
 .sn-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 14px;background:var(--fg);color:var(--bg);padding:6px 14px 8px}
 .sn-h h2{margin:0;font:900 clamp(30px,6vw,44px)/.95 var(--display);letter-spacing:.01em}
-.sn-h span{font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.sn-h span{font-size:12px;text-transform:uppercase;letter-spacing:.06em}
 .sn-in{margin:0;padding:8px 14px;font-size:12px;border-bottom:2px solid var(--fg);max-width:none;color:var(--g2)}
 .sn-in b{color:var(--fg)}
 .sn-temas{display:flex;flex-wrap:wrap;border-bottom:4px solid var(--fg)}
@@ -225,7 +228,7 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
 .sn-temas button:hover,.sn-temas button:focus-visible{background:var(--acc);color:var(--on-acc);outline:none}
 .sn-det{display:grid;grid-template-columns:minmax(0,1fr) 220px;border-bottom:4px solid var(--fg)}
 .sn-main{padding:14px 16px;min-width:0;border-right:2px solid var(--fg)}
-.sn-tag{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.sn-tag{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
 .sn-tag b{background:var(--fg);color:var(--bg);padding:0 6px;font:700 12px var(--mono);letter-spacing:0}
 .sn-que{margin:0 0 12px;font:700 17px/1.5 var(--mono);max-width:62ch;overflow-wrap:anywhere}
 .sn-quien{margin:0;font-size:13px;color:var(--g2);max-width:62ch}
@@ -233,7 +236,7 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
 .sn-meta{margin:0;display:grid;align-content:start}
 .sn-meta>div{padding:8px 12px;border-bottom:2px solid var(--fg);min-width:0}
 .sn-meta>div:last-child{border-bottom:0}
-.sn-meta dt{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--g2)}
+.sn-meta dt{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--g2)}
 .sn-meta dd{margin:2px 0 0;font-size:13px;overflow-wrap:anywhere}
 .sn-meta dd big{display:block;font:900 22px/1.05 var(--display);letter-spacing:.01em}
 .sn-meta .alerta-v{background:var(--acc);color:var(--on-acc)}
@@ -254,7 +257,7 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
 .sn-pg button{font-size:14px;padding:6px 10px;min-width:40px}
 .sn-ban{padding:0}
 .sn-ban h3{margin:0;padding:8px 14px;font:900 16px var(--display);letter-spacing:.05em;border-bottom:2px solid var(--fg);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.sn-ban h3 small{font:11px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--g2);align-self:center}
+.sn-ban h3 small{font:12px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--g2);align-self:center}
 .sn-lista{list-style:none;margin:0;padding:0}
 .sn-lista li{border-bottom:2px solid var(--fg)}
 .sn-lista li:last-child{border-bottom:0}
@@ -262,17 +265,17 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
 .sn-lista button:hover{background:var(--fg);color:var(--bg)}
 .sn-lista button:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
 .sn-lista button[aria-current="true"]{border-left-color:var(--fg);font-weight:700}
-.sn-lista .fe{font-size:11px;text-transform:uppercase;padding-top:2px}
+.sn-lista .fe{font-size:12px;text-transform:uppercase;padding-top:2px}
 .sn-lista .tx{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.sn-lista .tx small{display:block;font-size:11px;font-weight:400;color:var(--g2);text-transform:uppercase}
+.sn-lista .tx small{display:block;font-size:12px;font-weight:400;color:var(--g2);text-transform:uppercase}
 .sn-lista button:hover .tx small{color:var(--bg)}
 .sn-lista .dq{font:900 16px var(--display);text-align:right;white-space:nowrap}
 .sn-lista .dq.pronto{background:var(--acc);color:var(--on-acc);padding:0 4px}
 .sn-vacio{padding:14px 16px;margin:0;max-width:72ch}
-.sn-nota{font-size:11px;color:var(--g2);padding:8px 14px;margin:0;border-top:2px solid var(--fg)}
+.sn-nota{font-size:12px;color:var(--g2);padding:8px 14px;margin:0;border-top:2px solid var(--fg)}
 /* aviso bajo una respuesta: línea discontinua = fuera del respaldo */
 .sa{margin-top:10px;border:2px dashed var(--fg);padding:8px 12px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;font-size:12px}
-.sa b{font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.sa b{font-size:12px;text-transform:uppercase;letter-spacing:.06em}
 .sa span{flex:1 1 30ch;min-width:0}
 .sa button{font-size:13px;padding:4px 10px}
 @media (max-width:760px){.sn-det{grid-template-columns:minmax(0,1fr)}.sn-main{border-right:0;border-bottom:2px solid var(--fg)}.sn-meta{grid-template-columns:repeat(2,minmax(0,1fr))}.sn-meta>div{border-right:2px solid var(--fg)}.sn-meta>div:nth-child(2n){border-right:0}.sn-meta>div:nth-last-child(-n+2){border-bottom:0}}
@@ -300,17 +303,17 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
   </form>
 
   <div class="st" id="st" aria-label="Estado de Mu">
-    <div class="lv"><b id="st-n">N6/7</b><span>nivel</span></div>
-    <div><b id="st-f">542</b><span>fuentes</span></div>
-    <div><b id="st-no">31</b><span>nodos</span></div>
-    <div><b id="st-s">9/9</b><span>salud</span></div>
+    <div class="lv"><b id="st-n">—</b><span>nivel</span></div>
+    <div><b id="st-f">—</b><span>fuentes</span></div>
+    <div><b id="st-no">—</b><span>nodos</span></div>
+    <div><b id="st-s">—</b><span>salud</span></div>
   </div>
 
   <form id="ask" autocomplete="off">
     <label class="lab" for="qbox">TU PREGUNTA</label>
     <textarea id="qbox" placeholder="Ej.: ¿Qué hace que un cliente abandone la cotización de un seguro?" maxlength="1200"></textarea>
     <div class="bar">
-      <small id="hint">Mu busca en sus nodos y en su registro de fuentes antes de responder.</small>
+      <small id="hint" role="status" aria-live="polite">Mu busca en sus nodos y en su registro de fuentes antes de responder.</small>
       <span style="display:flex;gap:8px"><button type="button" class="ghost" id="stop" hidden>DETENER</button><button type="submit" id="go">PREGUNTAR ↗</button></span>
     </div>
   </form>
@@ -326,7 +329,7 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
   <p class="how">Cada pregunta usa tu cuenta de Claude: la primera vez te pedirá permiso. Las etiquetas negras (<span class="f" style="cursor:default">F-16</span>) son fuentes del registro: tócalas para ver autor, año y rigor.</p>
 
   <div class="alerta" id="alerta" hidden role="status"></div>
-  <div id="thread" aria-live="polite"></div>
+  <div id="thread"></div>
 
   <section class="sn" id="senales" aria-labelledby="sn-t" hidden>
     <div class="sn-h"><h2 id="sn-t" tabindex="-1">SEÑALES</h2><span id="sn-n">—</span></div>
@@ -735,7 +738,8 @@ Estado actual del cerebro (panel): ${estado}`;
 
   function newEntry(q) {
     const art = document.createElement("article");
-    art.innerHTML = `<div class="q"></div><div class="a"><div class="h"><span>01 · RESPUESTA</span></div><div class="b"><p class="think">Buscando en el cerebro</p></div><div class="cr" hidden></div><div class="tr" hidden></div><div class="sem" hidden></div><div class="ev" hidden></div><div class="mg" hidden></div></div>`;
+    art.setAttribute("aria-busy", "true");
+    art.innerHTML = `<h2 class="q" tabindex="-1"></h2><div class="a"><div class="h"><span>01 · RESPUESTA</span></div><div class="b"><p class="think">Buscando en el cerebro</p></div><div class="cr" hidden></div><div class="tr" hidden></div><div class="sem" hidden></div><div class="ev" hidden></div><div class="mg" hidden></div></div>`;
     art.querySelector(".q").textContent = q;
     thread.prepend(art);
     return { art, body: art.querySelector(".b"), ev: art.querySelector(".ev"), sem: art.querySelector(".sem"), cr: art.querySelector(".cr"), tr: art.querySelector(".tr"), mg: art.querySelector(".mg"), box: art.querySelector(".a") };
@@ -1755,6 +1759,10 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
   async function ask(q) {
     q = q.trim(); if (!q || !CORPUS) return;
     const entry = newEntry(q);
+    // Lleva la vista y el foco a la pregunta nueva: en móvil la respuesta queda debajo de las sugerencias.
+    entry.art.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    entry.art.querySelector(".q").focus({ preventScroll: true });
+    const listo = () => entry.art.removeAttribute("aria-busy");
     // La pregunta anterior solo se suma a la búsqueda cuando la nueva es un seguimiento corto ("¿y en Perú?"):
     // si el usuario cambia de tema, arrastrarla trae contexto equivocado.
     const previa = toks(q).length < 4 ? turns.filter(t => t.role === "user").slice(-1).map(t => t.q).join(" ") : "";
@@ -1762,7 +1770,7 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     evidence(entry.ev, r, r.salto2?.length ? `${r.salto2.length} puente(s) de 2.º salto` : "");
     avisoSenales(entry, r);
     if (!sampleChecked) { try { sample = await window.claude?.use?.("sample"); } catch { sample = null; } sampleChecked = true; try { toolsOk = !!(sample && (await sample.limits()).tools); } catch { toolsOk = false; } }
-    if (!sample) { offline(entry, r, "Para que Mu redacte una respuesta, abre esta página en claude.ai con tu sesión iniciada."); return; }
+    if (!sample) { offline(entry, r, "Para que Mu redacte una respuesta, abre esta página en claude.ai con tu sesión iniciada."); listo(); return; }
     const estado = (CORPUS.estado.lineas || []).join(" / ");
     let ctx = contextBlock(r);
     ctl = new AbortController(); go.disabled = true; stop.hidden = false; hint.textContent = "Mu está pensando y conectando nodos (paso 1 de 2: razonar).";
@@ -1778,7 +1786,7 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
         evidence(entry.ev, r, `amplió en el cerebro: "${ampliadas.join('", "')}"`);
       }
       plan = planTexto(planObj);
-    } catch (e) { if (e?.code === "cancelled") { entry.body.innerHTML = "<p><i>Detenida.</i></p>"; go.disabled = false; stop.hidden = true; ctl = null; hint.textContent = "Mu busca en sus nodos y en su registro de fuentes antes de responder."; return; } }
+    } catch (e) { if (e?.code === "cancelled") { entry.body.innerHTML = "<p><i>Detenida.</i></p>"; go.disabled = false; stop.hidden = true; ctl = null; hint.textContent = "Mu busca en sus nodos y en su registro de fuentes antes de responder."; listo(); return; } }
     hint.textContent = plan ? "Mu está redactando la síntesis conectada (paso 2 de 2)." : "Mu está redactando.";
     const guia = guiaBalanza(q, r);
     const msg = `${ctx}\n\n${guia}\n\n${plan ? plan + "\n\n" : ""}PREGUNTA: ${q}`;
@@ -1804,8 +1812,13 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
       const code = e && e.code;
       if (code === "cancelled") { entry.body.innerHTML = e.text ? md(e.text) + "<p><i>Detenida.</i></p>" : "<p><i>Detenida.</i></p>"; }
       else if (code === "not_granted" || code === "sampling_disabled" || code === "not_declared" || code === "capability_disabled") { sample = null; offline(entry, r, COPY[code] || COPY.not_granted); }
-      else { entry.box.classList.add("err"); entry.body.innerHTML = (e && e.text ? md(e.text) : "") + `<p>${esc(COPY[code] || "Algo falló al conectar con el modelo. Puedes volver a preguntar.")}</p>`; }
+      else {
+        entry.box.classList.add("err");
+        entry.body.innerHTML = (e && e.text ? md(e.text) : "") + `<p>${esc(COPY[code] || "Algo falló al conectar con el modelo.")}</p><p><button type="button" class="ghost re">VOLVER A PREGUNTAR</button></p>`;
+        entry.body.querySelector(".re").addEventListener("click", () => { if (go.disabled) return; entry.art.remove(); ask(q); });
+      }
     } finally {
+      listo();
       go.disabled = false; stop.hidden = true; ctl = null; hint.textContent = "Mu busca en sus nodos y en su registro de fuentes antes de responder.";
     }
   }
@@ -1924,7 +1937,7 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     ojoMsg.textContent = "Tu cuenta ya no recuerda el código. El ojo sigue abierto solo en esta visita.";
   });
 
-  fetch("mu-corpus.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+  const cargar = () => fetch("mu-corpus.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
     indexar(d);
     $("#gen").textContent = d.generado;
     try { initSenales(d); } catch (err) { console.warn("señales", err); }
@@ -1935,6 +1948,12 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     const m4 = L.match(/SALUD (\d+\/\d+)/); if (m4) $("#st-s").textContent = m4[1];
     go.disabled = false; hint.textContent = "Mu busca en sus nodos y en su registro de fuentes antes de responder.";
     initDb();
-  }).catch(() => { hint.textContent = "No se pudo cargar el índice del cerebro. Recarga la página."; });
+  }).catch(() => {
+    hint.textContent = "No se pudo cargar el índice del cerebro, así que Mu todavía no puede responder. ";
+    const b = document.createElement("button"); b.type = "button"; b.className = "ghost"; b.textContent = "REINTENTAR";
+    b.addEventListener("click", () => { hint.textContent = "Cargando el índice del cerebro…"; cargar(); });
+    hint.append(b);
+  });
+  cargar();
 })();
 </script>
