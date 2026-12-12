@@ -23,6 +23,7 @@ Bóveda persistente que Claude Code carga al iniciar cualquier sesión sobre
 | `research/_nodes/diseno-*.md` · `innovacion-evidencia.md` | **Nodos de dominio del diseño** (2026-10-25): `diseno-producto-digital` (iteraciones 2, 3, 5-7), `innovacion-evidencia` (4 y 8), `diseno-servicios-politicas-salud` (9), y cinco dominios nuevos por /trinidad: `diseno-estrategico-organizacional` (iteración 2 el 2026-12-08: relevancia actual, F-1132 a F-1155), `diseno-producto-fisico-industrial`, `diseno-espacios-ciudad`, `diseno-sostenibilidad-circularidad`, `diseno-social-participativo` (F-986 a F-1053) | El nodo `tendencias-diseno-innovacion` (v5.0) queda como **índice y criterio común**: alcance §0, escala §5, hipótesis §6, reglas §7, bitácora §8; las secciones movidas conservan su numeración (§10-17). Las métricas de diseño de `build_grafo.py` cuentan la familia completa |
 | `research/_nodes/rentabilidad-modelos-seguros.md` · `recomendaciones-acciones-2026.md` | Nodos **rescatados del registro de fuentes** (2026-10-25): investigaciones /trinidad de julio que nunca se guardaron como nodo | Escritos solo con las fichas; el de acciones es una foto fechada, no asesoría |
 | `research/grafo/examen/` | **Examen fijo de calidad de Mu** (2026-10-25): `preguntas.json` (20 preguntas con nodo esperado, fuentes clave, ideas obligatorias y prohibidas; las respuestas de referencia esperan revisión del usuario), `examen.py recuperar` (corre la página real sin conexión con `recuperar.cjs`) y `examen.py calificar --respuestas` | Correrlo antes y después de cada cambio a la búsqueda o al prompt de Mu; resultados en `RESULTADOS.md` e `historial.jsonl`. Agregar preguntas en vez de editarlas |
+| `research/fuentes/fichas_meta.json` · `research/grafo/fichas_meta.py` | **Calidad por ficha** (2026-12-11): cómo se leyó cada fuente (completa, resumen, fragmento, ficha), contexto, temas, si sigue vigente (reemplazada o cifra que no debe usarse), preprint y fecha para revisar datos de coyuntura. Prellenado por reglas; lo que fija una persona va en `revisado` y no se sobrescribe | `fichas_meta.py prellenar|check|resumen` (`check` corre en CI). Lo usan el Criterio (`criterio.py` y la página: una fuente no vigente nunca sostiene "firme"; prueba de paridad `preguntar/prueba_criterio.py`) y el examen. El examen corre también sin navegador (`examen.py recuperar --motor node`), mide en qué puesto sale la fuente clave, y `examen/congelado.py` impide en CI cambiar el calificador junto con Mu o editar preguntas existentes |
 | `research/fuentes/registro_social.md` · `research/grafo/registro_social.py` · `research/grafo/escalar.py` | **Registro social de Mu** (2026-12-09): señales de la pista social de Trinidad (`S-n`), aparte del códice. Y la regla que decide cuándo Mu llama a Trinidad | `registro_social.py agregar --json …`, `check` (corre en CI); `escalar.py --criterio <json>`. Ver "Trinidad como función de Mu" abajo |
 | `research/fuentes/privacidad.json` (regla de RIMAC en Mu) | **Qué de RIMAC entra a Mu** (regla del usuario, 2026-12-09): solo los **insumos de conocimiento, investigaciones y datos** de RIMAC que sumen al segundo cerebro, como nodos o secciones etiquetadas en `privacidad.json`; viajan cifrados en el corpus y se abren con el código del **ojo** de Pregúntale a Mu. **La gestión del equipo nunca entra a Mu**, ni tras el ojo | El código del ojo va solo en `MU_CODIGO_OJO` al regenerar (`MU_CODIGO_OJO=<código> python research/grafo/preguntar/build_corpus.py`) y se republica `mu-corpus.json`; nunca se escribe en el repo. Lo público siempre queda abierto. Prueba: `MU_CODIGO_OJO=<código> node research/grafo/preguntar/prueba_ojo.cjs`. La antigua bóveda `research/boveda/` se deshizo el 2026-12-09: su contenido era gestión del equipo y pasó a `equipo/` |
 | `equipo/` (`equipo.py`, `equipo.boveda.json`, `build_panel.py` → `panel.html`) | **Gestión del equipo, interna de RIMAC** (2026-12-09): sprints, historias y tareas, capacidad, vacaciones y ausencias, prioridades del equipo y su captura de valor; cifrados (AES-GCM, entradas `E-n`) y guardados tal cual los da el usuario | **Regla del usuario:** todo lo de gestión del equipo va solo aquí; ningún script de `research/` lo lee. La contraseña va en `EQUIPO_CLAVE` solo al correr el comando, nunca en el repo; si la sesión no la tiene, pedírsela al usuario. **Sí se puede** usar el segundo cerebro y las skills (`/pregunta`, `/razonar-mu`, `/trinidad`, `/criterio`…) para contrastar temas del equipo cuando el usuario lo pida: se lee `equipo/` en la sesión y se cruza con Mu, sin escribir datos del equipo en nodos, ledger ni corpus. **Es el Beholder v2** (2026-12-09, decisión del usuario; `/beholder` abre solo esta versión; la anterior, tablero en Markdown, quedó como `/beholder-beta`): panel del líder: `EQUIPO_CLAVE=<contraseña> python equipo/build_panel.py` → `panel.html`, datos cifrados adentro (se abre con la contraseña), anotaciones cifradas en la cuenta del líder. Artefacto privado: https://claude.ai/artifact/J4aahP3aGMvbHqom6GHbmk (republicar `panel.html` como `index.html` tras regenerarlo). Ver `equipo/README.md` |
@@ -59,7 +60,8 @@ Bóveda persistente que Claude Code carga al iniciar cualquier sesión sobre
 | `research/yopersona/perfil.md` | Nodo de conocimiento: perfil profesional del usuario (CV) | Fuente de verdad para cartas de presentación, CVs adaptados y asesoría de carrera |
 | `research/lobo/opinion_experto.md` | Opinión de negocio acumulada de "El Lobo" | Tesis (con retos) + Oportunidades + Riesgos + 🧠 24 heurísticas madre (generadas por `lobo.py madres`) + Bitácora corta; ver el proceso diario más abajo |
 | `research/lobo/fuentes_leidas_lobo.md` | Registro de qué fuentes ya leyó a fondo El Lobo para intuición | Evita repetir lectura; independiente del `revision_profunda.md` de `cronista` (ver sección abajo) |
-| `research/lobo/lobo.py` · `retos.md` · `predicciones.md` · `intuiciones_casos.md` · `madres.json` · `pendientes_cronista.md` · `PROMPT_RUTINA.md` | Mecanismo de corrección de El Lobo (2026-12-05) | `lobo.py estado/reto/sorteo/madres/cerrar`; retos diarios a sus tesis, predicciones con vencimiento y calibración, 360 casos de lectura agrupados en 24 heurísticas madre, cola de avisos para `cronista`, prompt de la rutina |
+| `research/lobo/lobo.py` · `retos.md` · `predicciones.md` · `intuiciones_casos.md` · `madres.json` · `pendientes_cronista.md` · `aportes_mu.md` · `PROMPT_RUTINA.md` | Mecanismo de corrección de El Lobo (2026-12-05) y de cómo alimenta a Mu (2026-12-11) | `lobo.py estado/reto/sorteo/madres/cerrar` y `pendientes/leida/aporte/destino/cita/vigencia/guardia` (ver "El Lobo alimenta a Mu"); retos diarios a sus tesis, predicciones con vencimiento y calibración, 360 casos de lectura agrupados en 24 heurísticas madre, cola de avisos para `cronista`, prompt de la rutina |
+| `research/black_horse/` (`black_horse.py`, `senales.json` → `SENALES.md`, `PROMPT_RUTINA.md`) | **Black Horse** (2026-12-12): rutina cada 2 días que busca señales recientes (últimos 60 días) sobre los 5 temas más consultados en Mu | `black_horse.py temas|turno|entrega|senal|buscado|resumen|guardia|check|md`; ver "Black Horse" abajo. No toca el registro de fuentes, los nodos ni a El Lobo |
 | `.claude/skills/lapuerta/` | Skill `/lapuerta`: generar + simular usuarios sintéticos | Autocontenido (incluye generador, ipf, validate, simulate_rules) |
 | `.claude/skills/cerrajero/` | Skill `/cerrajero`: barrido incremental (grupos de 5) de literatura 🟢A del códice para el modelo `lapuerta` | Nunca aplica solo — memoria en `research/updates/cerrajero_barrido_estado.json`, siempre pregunta antes de tocar el modelo |
 | `.claude/skills/edipo2/` | Skill `/edipo2`: oráculo personal (I Ching + astros sobre Lima + tarot de Marsella en clave junguiana) cruzado con lo que se sabe del usuario | Autocontenido (solo stdlib); efemérides calculadas en local; no persiste lecturas salvo pedido explícito |
@@ -332,8 +334,58 @@ poder equivocarse y corregirse, no solo acumular. Prompt vigente para pegar en l
 8. Al final, `lobo.py cerrar` (foto del ledger), commit «Lobo: refinamiento diario de opinión (YYYY-MM-DD)» y push a
    `main`, sin pull request.
 
+**El Lobo alimenta a Mu (regla del usuario, 2026-12-11: "quisiera que el lobo vaya alimentando Mu").** Cada corrida deja
+algo en Mu, con `lobo.py` y registro en `research/lobo/aportes_mu.md`:
+- **Lecturas que apuntan a los huecos de Mu:** el sorteo prioriza fichas A-B que los nodos ya citan pero de las que solo
+  hay ficha o fragmento, y fuentes de Perú o seguros. `lobo.py leida F-n resumen|completa` sube la lectura en
+  `fichas_meta.json` (solo hacia arriba), y con eso el Criterio puede dar más respuestas por firmes.
+- **Hallazgos a los nodos:** `lobo.py aporte F-n <nodo> "…"` agrega una frase a la sección "🐺 Aportes de El Lobo" del
+  nodo, con rigor y nivel de lectura. Solo con resumen oficial o texto completo, ficha vigente, máximo 3 por día;
+  actualiza la fecha del nodo y su fila en `alma.md`. Mu la busca como cualquier otra sección.
+- **Avisos de cita cerrados:** 2 por corrida (`lobo.py pendientes`), dentro de la excepción permanente (autor, año,
+  revista, volumen, DOI verificados contra el resumen oficial, anotados con `lobo.py cita`). Lo demás queda como
+  `requiere autorización`.
+- **Vigencia tras un reto:** `lobo.py vigencia` marca una ficha como reemplazada o como cifra que no debe usarse. Solo
+  puede bajar el respaldo. **Cuenta desde el primer día** (decisión del usuario, 2026-12-11: "Que cuente ya"): el
+  Criterio deja de usar la ficha como respaldo en cuanto se marca. Queda *por confirmar*: la revisión semanal de los
+  lunes las lista en su checklist para que el usuario las confirme o las revierta.
+- **Guardia:** `lobo.py guardia` corre la búsqueda del examen sin navegador y sin dejar rastro en su historial; si Mu
+  encuentra peor que en la última corrida registrada, se deshacen los aportes a nodos del día. Los aportes nunca tocan
+  el calificador ni las preguntas del examen (`congelado.py`).
+
 Mu lee a El Lobo: `build_corpus.py` lleva las tesis y las heurísticas madre con sus casos, y "Pregúntale a Mu" entrega
 cada lección con su caso más cercano a la pregunta (marcado como provisional si se leyó solo por resumen).
+
+### 📌 Black Horse: señales sobre lo más consultado en Mu
+Regla del usuario (2026-12-12): "Crea otra capacidad llamada black horse que cada 2 días busque señales sobre los
+principales temas consultados en mu". El Lobo sigue igual; Black Horse es aparte. Lo dispara una tarea programada de
+la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta sección manda si difieren.
+
+- **Temas:** `black_horse.py temas --db <dir>` ordena los temas de la base del artefacto "Pregúntale a Mu" (colección
+  `consultas`) por número de consultas, y las de los últimos 60 días pesan doble. Sin la base, usa la foto
+  `research/garaje/backlog_temas.md`. Vigila los 5 primeros; `turno` da los 3 buscados hace más tiempo. Al repo solo
+  van conteos y nombres de tema, nunca las preguntas.
+- **Qué es una señal:** un hecho publicado en los últimos 60 días, leído en la página misma, nuevo frente al nodo y que
+  cambia algo que Mu respondería o una decisión de negocio. Lleva tema, nodo, qué pasó, quién lo dice, fecha, enlace,
+  solidez (🏛️ oficial · 📊 con método · 📰 prensa · 💬 social) y qué cambia. Máximo 5 por día. Lo social se registra
+  antes en el registro social (`S-n`). Desde el 2026-12-12 lleva además la **cita** literal de la página (toda cifra de
+  la señal debe estar en ella o en el enlace), el **efecto** (contradice, actualiza o amplía) y, si contradice o
+  actualiza, la frase del nodo que cambia copiada tal cual (`nodo_dice`); `reemplaza` deja vieja una señal anterior.
+- **Cómo se guarda:** la rutina no puede escribir en GitHub. Busca y termina con un bloque «Para guardar:» (un JSON
+  con `buscados` y `senales`); una sesión fija con acceso al repositorio abre cada enlace, confirma la cita y lo guarda
+  con `black_horse.py entrega --json <archivo> --verificada`, que valida todo antes. `turno` avisa si pasaron más de 3
+  días sin una corrida guardada.
+- **Dónde queda:** `research/black_horse/senales.json` (IDs `B-n`), con vista por tema en `SENALES.md`. Black Horse no escribe
+  en el registro de fuentes, en los nodos, en `alma.md` ni en `research/lobo/`. Si una señal oficial o con método
+  debería entrar al registro, queda marcada `al_codice` y la revisión de los lunes la propone (`revision_semanal.py`
+  la lista en `black_horse.propuestas_al_registro`); la registra `cronista`, con la autorización de siempre.
+- **Cómo llega a Mu:** `build_corpus.py` agrega cada señal de los últimos 60 días como fragmento del nodo que toca,
+  con la sección "🐎 Señal reciente B-n". Al cumplir 60 días sale de Mu sola. No lleva código `F-n`, así que el
+  Criterio nunca la cuenta como respaldo.
+- **Guardia:** `black_horse.py guardia` corre la búsqueda del examen sin dejar rastro; si Mu encuentra peor que en la
+  última corrida registrada, saca de Mu las señales del día (quedan guardadas con `en_mu: false`).
+- **Informe:** si no hay nada que valga, la corrida termina con «Black Horse: sin señales que valgan la pena» y no se
+  le avisa al usuario. Si hay, una línea y hasta 3 viñetas: qué pasó, quién y cuándo, solidez y qué cambia para él.
 
 ### 📌 Criterio de Mu (`/criterio`, razonar la primera respuesta)
 Regla del usuario (2026-10-11): toda respuesta de Mu termina con el **Criterio**: uno o dos párrafos con la respuesta

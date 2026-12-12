@@ -93,13 +93,23 @@ jobs:
             echo "  Grafo semántico: $OUT"
             test "$OUT" = "sin problemas"
           fi
+          if [ -f research/black_horse/black_horse.py ]; then
+            python3 research/black_horse/black_horse.py check
+          fi
           if [ -f research/grafo/registro_social.py ]; then
             python3 research/grafo/registro_social.py check
+          fi
+          if [ -f research/grafo/fichas_meta.py ]; then
+            python3 research/grafo/fichas_meta.py check
           fi
           if [ -f research/grafo/privacidad.py ]; then
             python3 research/grafo/privacidad.py check
             python3 equipo/equipo.py check
           fi
+
+      - name: Examen de Mu - el calificador no cambia junto con Mu
+        if: github.event_name == 'pull_request'
+        run: python3 research/grafo/examen/congelado.py "${{ github.event.pull_request.base.sha }}"
 
       - name: Validar calibración estadística de usuarios sintéticos (lapuerta)
         run: python3 research/personas/generador/validate.py --check
@@ -120,3 +130,8 @@ jobs:
 
       - name: Probar el motor automático de Mu (cascada de modelos sin clave)
         run: node research/grafo/preguntar/prueba_motor.cjs research/grafo/preguntar/motor.js
+
+      - name: Criterio de Mu - la página y criterio.py pesan igual, y una fuente no vigente nunca sale firme
+        run: |
+          python3 research/grafo/preguntar/build_corpus.py
+          python3 research/grafo/preguntar/prueba_criterio.py
