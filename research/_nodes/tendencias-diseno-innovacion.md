@@ -7,7 +7,7 @@
 > 📌 *Este node se llamaba `tendencias-diseno.md` hasta el 2026-08-02, cuando el alcance se amplió
 > de **diseño** a **diseño e innovación** (ver §0). Las iteraciones 1 a 3 (§1 a §11) cubren solo la
 > mitad de diseño; la mitad de innovación arranca en §12.*
-> Fecha de elaboración: 2026-07-26 · Última actualización: 2026-12-11 (iteración 10 del tablero: 9 hipótesis movidas, F-1300 a F-1305) · Versión: **v5.0 (2026-10-25: el nodo pasa a ser índice y criterio común; las iteraciones 2 a 9 se movieron a nodos de dominio, ver §10-17; iteración 10 abre cinco dominios nuevos)**
+> Fecha de elaboración: 2026-07-26 · Última actualización: 2026-12-12 (síntesis corta de lo más relevante hoy en diseño, al inicio del nodo; antes, 2026-12-11: iteración 10 del tablero, 9 hipótesis movidas, F-1300 a F-1305) · Versión: **v5.0 (2026-10-25: el nodo pasa a ser índice y criterio común; las iteraciones 2 a 9 se movieron a nodos de dominio, ver §10-17; iteración 10 abre cinco dominios nuevos)**
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio)
 > Pregunta permanente: **¿qué tendencias de diseño y de innovación tienen impacto tangible
 > demostrado y cuáles son propuestas todavía sin respaldo?**
@@ -38,6 +38,31 @@
 > atribuyen a un Gartner que nunca las publicó), **H5, H10, H11 y H15 pasan a `parcial`**, y el
 > **desmentido oficial de MercadoLibre** vuelve contestado el caso testigo con el que la
 > iteración 2 refutó H17. Ver §11.
+
+## ⭐ Lo más relevante hoy en diseño: síntesis corta (2026-12-12)
+
+> Respuesta directa a la pregunta que más se le hace a Mu sobre diseño. Reúne lo que ya está en este índice y en los nodos de dominio; no agrega fuentes nuevas. Casi todo se leyó por resumen, así que los tamaños de efecto son los que reporta cada ficha.
+
+**En pocas palabras.** Lo más relevante hoy no es lo que más se discute. El gremio habla de la IA en el proceso y del nuevo rol del diseñador; la evidencia más firme está en tres cosas menos vistosas: cómo se estructura cada decisión (qué opción viene por defecto, dónde está la fricción), cómo se calibra la confianza en las interfaces con IA y el diseño de reglas, empaques y espacios que cambian conducta a escala. El valor financiero del diseño existe, pero es pequeño y está mal medido; los multiplicadores que circulan no se sostienen.
+
+**Qué tiene efecto medido, por dominio.**
+- **Decisiones y producto digital.** La opción por defecto tiene un efecto grande en experimentos (F-910) y duradero en el campo: cerca de 80% de los hogares suizos se quedó con energía verde cuando venía preseleccionada, al menos cuatro años (F-1196). A escala real, en cambio, los nudges rinden mucho menos que en los artículos: 1,4 puntos frente a 8,7 (F-21). Los patrones oscuros mueven decisiones y un aviso de transparencia no los corrige (F-881, F-882). La velocidad de carga afecta las ventas, sobre todo en el pago (F-914). Personalizar el orden de los productos funciona (F-915); adaptar el mensaje a la personalidad casi no tiene efecto (F-911).
+- **Interfaces con IA.** Más señales de incertidumbre no calibran mejor la confianza: aumentan el acuerdo con respuestas equivocadas (F-520). En decisiones, la dupla humano e IA rinde en promedio peor que el mejor de los dos por separado; en tareas de creación, gana (F-516).
+- **Servicios y políticas públicas.** La información bien enmarcada y la ayuda personal suben el uso de beneficios sociales en la mayoría de 93 intervenciones (F-948), y en Lima un recordatorio simple en la carta del impuesto predial aumentó el pago (F-955). El contacto barato tiene techo: seis experimentos con cartas no movieron un crédito tributario (F-949).
+- **Producto físico y empaque.** Es el dominio con efectos más duros: el envase a prueba de niños se asocia con 34% menos muertes infantiles por aspirina (F-1000), y tras los sellos de advertencia en Perú, entre las bebidas más vendidas, las que llevaban sello bajaron de 59% a 31% (F-1006).
+- **Espacios y ciudad.** Limpiar terrenos baldíos redujo cerca de 9% las balaceras graves en un ensayo aleatorio en toda una ciudad de EE. UU. (F-1016). La planta abierta redujo cerca de 70% la conversación cara a cara (F-1012).
+- **Sostenibilidad.** La norma europea de ecodiseño energético ahorra unos 210 euros por hogar al año, según la propia Comisión (F-1032); la circularidad voluntaria pierde parte de su beneficio por efecto rebote (F-1028).
+- **Seguros, el único ensayo preregistrado del campo.** El seguro por uso con datos de manejo redujo 11-13% el exceso de velocidad y 16-21% el frenado brusco (F-442). Cambia el producto, no solo la pantalla.
+
+**Qué está cambiando en el oficio.** La IA recorta tareas de producción: tras la IA de imágenes, los encargos de creación de imagen en plataformas freelance cayeron cerca de 17% (F-521), y el organismo oficial de empleo de EE. UU. proyecta ahora −2% para diseñadores gráficos entre 2025 y 2035 (F-1304, proyección). En la dirección, el diseño rinde cuando la alta dirección lo entiende y se usa para experimentar temprano (F-1132, F-1133, ambos observacionales). Lo que cae es el método empaquetado y la consultora externa; lo que sube es el juicio y la experimentación.
+
+**Qué circula sin respaldo y conviene no usar.** El "671% de retorno" de los sistemas de diseño no tiene estudio original (F-327), y el "135%" sale de un modelo de ahorro estimado, no de una medición (F-397). El "+35% de conversión" de Baymard es un potencial modelado (F-311). El "chat con IA multiplica por cuatro la conversión" compara a quienes eligieron usarlo (F-924). La mejor prueba bursátil disponible da un efecto pequeño: alrededor de 1% en dos días tras un premio de diseño (F-1301).
+
+**Qué no sabemos.** No hay ningún estudio causal reciente del diseño estratégico sobre ingresos o márgenes (F-1134 mide conocimiento, no dinero), ni un meta-análisis del diseño sobre el desempeño de la empresa (F-1137). El diseño de servicios casi no tiene evaluaciones de impacto (F-252, F-387). Fuera de los sellos de advertencia y del impuesto predial, nada de esto es de Perú, y solo el seguro por uso es de seguros.
+
+**Para un equipo de diseño en una aseguradora.** Lo que más se transfiere es la estructura de la decisión (opciones por defecto, menos fricción en el momento del siniestro y del pago) y la calibración de la confianza cuando hay IA de por medio. Ninguna de estas cifras se puede trasladar tal cual: cada cambio conviene probarlo con grupo de control y medir conducta real, no intención. Solo una de cada ocho pruebas A/B gana en su métrica principal (F-922).
+
+---
 
 ## 0. 🎯 Alcance del node (ampliado el 2026-08-02)
 
