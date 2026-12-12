@@ -1,6 +1,6 @@
 # Palancas de captura de valor en una aseguradora: qué evidencia hay para cada una
 
-*Node · v1.0 · creado 2026-12-09 · actualizado 2026-12-10 (F-357 corregido) (`/trinidad`: empírica + social + negocio) · fuentes F-1206 a F-1224 y señales S-1 a S-3, más fuentes ya registradas en otros nodos.*
+*Node · v1.0 · creado 2026-12-09 · actualizado 2026-12-12 (mentoría e incentivos de venta, F-1309 a F-1311) (`/trinidad`: empírica + social + negocio) · fuentes F-1206 a F-1224 y señales S-1 a S-3, más fuentes ya registradas en otros nodos.*
 
 > **Para qué sirve.** Reúne la evidencia pública sobre cuánto valor mueven las palancas típicas de un equipo de diseño
 > y experiencia en seguros: renovación de cuentas corporativas, conocimiento compartido, comunicación de cambios a la
@@ -35,6 +35,8 @@
 | Costo de buscar información | ~1,8 h/día (F-1208), con atribución disputada; IDC habla de ~2,5 h | 🟡 C |
 | Comunicación interna a primera línea | Aumenta la identificación y la satisfacción del personal, y con ellas la conducta orientada al cliente (F-1214) | 🟢 A, correlacional |
 | Copiloto de IA | +14% de productividad en soporte, mayor en novatos (F-580); RCT en escritura (F-581); la frontera irregular: mejora dentro de lo que la IA hace bien y empeora fuera (F-582); en ventas, de 0 a +16% (F-1221) | 🟢 A fuera de seguros |
+| Mentoría de nuevos vendedores | La mentoría obligatoria subió 19% los ingresos diarios de los nuevos en sus dos primeros meses; la voluntaria no tuvo efecto (F-1310). Reuniones con un compañero de alto desempeño subieron las ventas más de 15%, con efecto duradero (F-1309). Call centers de ventas, no seguros | 🟢 A fuera de seguros |
+| Incentivos de venta | Pasar de bonos a comisiones subió ~24% la productividad, más en los de menor desempeño (F-1311, farmacéutica). Incentivos por producción conjunta suben ventas solo mientras se pagan y casi no suman a la mentoría (F-1309) | 🟢 A fuera de seguros |
 | Sobre-confianza en IA | Ver el nodo de conducta humano-IA: la explicación reduce la sobre-confianza solo en tareas difíciles (F-246) | 🟢 A |
 | Lealtad y gamificación | Efecto real pero ~7 veces menor que el ingenuo; sin evidencia causal en LATAM (ver el nodo de lealtad, F-1069, F-1071) | 🟢 A |
 
