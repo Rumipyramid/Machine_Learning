@@ -21,7 +21,7 @@ h1{font:900 clamp(72px,18vw,150px)/.82 var(--display);letter-spacing:-.04em;marg
 #puerta svg{width:100%;height:100%;overflow:visible}
 #puerta .hoja{fill:var(--acc);transform-box:fill-box;transform-origin:left center;transition:transform .3s}
 #puerta:hover .hoja,#puerta:focus-visible .hoja{transform:scaleX(.45)}
-#puerta:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+#puerta:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){#puerta .hoja{transition:none}}
 #ojo{display:block;width:44px;height:44px;padding:11px 7px;margin:0;border:0;background:none;color:var(--fg);line-height:0;cursor:pointer}
 #ojo svg{width:100%;height:100%;overflow:visible}
@@ -31,9 +31,9 @@ h1{font:900 clamp(72px,18vw,150px)/.82 var(--display);letter-spacing:-.04em;marg
 #ojo:not(.abierto) .iris,#ojo:not(.abierto) .pupila,#ojo:not(.abierto) .parpado{display:none}
 #ojo.abierto .parpado{transform:scaleY(0)}
 #ojo.abierto .iris{fill:var(--acc);opacity:1}
-#ojo:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+#ojo:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){#ojo .parpado,#ojo .iris{transition:none}}
-.ojo-form{border:3px solid var(--fg);border-left:8px solid var(--acc);padding:12px 14px;margin:0 0 16px}
+.ojo-form{border:3px solid var(--fg);border-left:8px solid var(--fg);padding:12px 14px;margin:0 0 16px}
 .ojo-fila{display:flex;gap:8px}
 .ojo-fila[hidden]{display:none}
 .ojo-fila input{flex:1;min-width:0;font:inherit;font-family:var(--mono,monospace);padding:8px;border:3px solid var(--fg);background:var(--bg);color:var(--fg);border-radius:0}
@@ -52,12 +52,15 @@ header p{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.
 form{margin-top:22px;border:4px solid var(--fg)}
 label.lab{display:block;background:var(--fg);color:var(--bg);font:900 18px var(--display);letter-spacing:.05em;padding:6px 12px}
 textarea{display:block;width:100%;min-height:96px;resize:vertical;border:0;background:var(--bg);color:var(--fg);font:16px/1.45 var(--mono);padding:12px}
-textarea:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+textarea:focus-visible{outline:3px solid var(--fg);outline-offset:-3px}
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;border-top:2px solid var(--fg);padding:8px}
 .bar small{color:var(--g2);font-size:12px;min-width:0}
 button{font:900 18px var(--display);letter-spacing:.05em;border:0;cursor:pointer;padding:8px 16px;background:var(--fg);color:var(--bg)}
-button:hover,button:focus-visible{background:var(--acc);color:var(--on-acc);outline:none}
-button[disabled]{opacity:.45;cursor:not-allowed;background:var(--fg);color:var(--bg)}
+/* Interacción en tinta: al pasar se invierte, al enfocar con teclado lleva contorno grueso. El naranja queda para alertas. */
+button:hover{background:var(--bg);color:var(--fg);box-shadow:inset 0 0 0 3px var(--fg)}
+button:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+button.ghost:hover{background:var(--fg);color:var(--bg);box-shadow:none}
+button[disabled]{opacity:.45;cursor:not-allowed;background:var(--fg);color:var(--bg);box-shadow:none}
 button.ghost{background:transparent;color:var(--fg);border:2px solid var(--fg);font-size:14px;padding:5px 10px}
 .sug{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-left:2px solid var(--fg);margin-top:-4px}
 .sug button{font:700 13px/1.35 var(--mono);letter-spacing:0;text-transform:none;background:transparent;color:var(--fg);border:0;border-right:2px solid var(--fg);border-bottom:2px solid var(--fg);padding:10px 12px;text-align:left;min-height:48px}
@@ -83,11 +86,11 @@ button.ghost{background:transparent;color:var(--fg);border:2px solid var(--fg);f
 .a .b li{border-left:6px solid var(--g3);padding:1px 0 1px 10px;margin:4px 0;max-width:72ch}
 .a.err .b{border-left:8px solid var(--acc)}
 .think{color:var(--g2)}
-.think:after{content:"▮";animation:blink 1s steps(1) infinite;margin-left:4px;color:var(--acc)}
+.think:after{content:"▮";animation:blink 1s steps(1) infinite;margin-left:4px;color:var(--fg)}
 @keyframes blink{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.think:after{animation:none}}
 .f{display:inline-block;font:700 11px var(--mono);background:var(--fg);color:var(--bg);border:0;padding:0 5px;margin:0 1px;letter-spacing:0;vertical-align:1px;cursor:pointer}
-.f:hover,.f:focus-visible{background:var(--acc);color:var(--on-acc)}
+.f:hover,.f:focus-visible{background:var(--bg);color:var(--fg);box-shadow:inset 0 0 0 2px var(--fg);outline:none}
 .ev{border-top:2px solid var(--fg);padding:8px 16px;font-size:12px;color:var(--g2)}
 /* veredicto: la primera línea de cada respuesta. Naranja solo si no hay base (alerta). */
 .vd{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin:0;padding:8px 16px;border-bottom:2px solid var(--fg);font-size:13px}
@@ -169,7 +172,7 @@ details.dd summary:hover small,details.dd summary:focus-visible small{color:var(
 .fb form label{display:block;font-size:12px;text-transform:uppercase;padding:6px 8px 0}
 .fb form textarea,.fb form input{display:block;width:100%;border:0;border-bottom:2px solid var(--fg);background:var(--bg);color:var(--fg);font:14px/1.4 var(--mono);padding:6px 8px;min-height:0}
 .fb form textarea{min-height:56px}
-.fb form input:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+.fb form input:focus-visible{outline:3px solid var(--fg);outline-offset:-3px}
 .fb form .fbar{display:flex;justify-content:flex-end;gap:6px;padding:6px 8px}
 .fb .ok{color:var(--g2)}
 .fb2{display:block}
@@ -180,13 +183,13 @@ details.dd summary:hover small,details.dd summary:focus-visible small{color:var(
 .fbd label{display:block;font-size:12px;text-transform:uppercase;padding:6px 8px 0}
 .fbd textarea,.fbd input{display:block;width:100%;border:0;border-bottom:2px solid var(--fg);background:var(--bg);color:var(--fg);font:14px/1.4 var(--mono);padding:6px 8px;min-height:0}
 .fbd textarea{min-height:52px}
-.fbd :focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+.fbd :focus-visible{outline:3px solid var(--fg);outline-offset:-3px}
 .fbm{flex-basis:100%;margin:4px 0 0;padding:0;list-style:none}
-.fbm li{border-left:6px solid var(--acc);padding:4px 8px;margin:4px 0;font-size:13px}
+.fbm li{border-left:6px solid var(--fg);padding:4px 8px;margin:4px 0;font-size:13px}
 .fbm li button{padding:1px 6px;font-size:12px}
 .fb2 .fbar{display:flex;justify-content:flex-end;padding:6px 0 0}
 .fb2 .fbar button{background:var(--fg);color:var(--bg)}
-.fb2 .fbar button:hover,.fb2 .fbar button:focus-visible{background:var(--acc);color:var(--on-acc)}
+.fb2 .fbar button:hover{background:var(--bg);color:var(--fg);box-shadow:inset 0 0 0 3px var(--fg)}
 .fb2 pre.ped{white-space:pre-wrap;border:2px dashed var(--fg);padding:8px;font-size:12px;margin:6px 0 0}
 .im{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr));border-top:2px solid var(--fg)}
 .im div{border-right:2px solid var(--fg);border-bottom:2px solid var(--fg);margin-bottom:-2px;padding:8px 10px;min-width:0}
@@ -240,7 +243,9 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
 .sn-temas button.vacio i{color:var(--g2)}
 .sn-temas button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
 .sn-temas button[aria-pressed="true"] i{color:var(--bg)}
-.sn-temas button:hover,.sn-temas button:focus-visible{background:var(--acc);color:var(--on-acc);outline:none}
+.sn-temas button:hover{background:var(--fg);color:var(--bg)}
+.sn-temas button:hover i{color:var(--bg)}
+.sn-temas button:focus-visible{outline:3px solid var(--fg);outline-offset:-3px}
 .sn-det{display:grid;grid-template-columns:minmax(0,1fr) 220px;border-bottom:4px solid var(--fg)}
 .sn-main{padding:14px 16px;min-width:0;border-right:2px solid var(--fg)}
 .sn-tag{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
@@ -266,7 +271,8 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
 .sn-cambia p{margin:0;max-width:72ch}
 .sn-acc{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-top:2px solid var(--fg);padding:8px}
 .sn-acc a.bt{font:900 16px var(--display);letter-spacing:.05em;background:var(--fg);color:var(--bg);padding:8px 14px;text-decoration:none}
-.sn-acc a.bt:hover,.sn-acc a.bt:focus-visible{background:var(--acc);color:var(--on-acc);outline:none}
+.sn-acc a.bt:hover{background:var(--bg);color:var(--fg);box-shadow:inset 0 0 0 3px var(--fg)}
+.sn-acc a.bt:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
 .sn-acc button{font-size:16px}
 .sn-pg{margin-left:auto;display:flex;gap:6px;align-items:center;font-size:12px}
 .sn-pg button{font-size:14px;padding:6px 10px;min-width:40px}
@@ -278,7 +284,7 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
 .sn-lista li:last-child{border-bottom:0}
 .sn-lista button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:6.2em minmax(0,1fr) auto;gap:2px 12px;align-items:start;padding:9px 14px 9px 8px;border-left:8px solid transparent;font:13px/1.4 var(--mono)}
 .sn-lista button:hover{background:var(--fg);color:var(--bg)}
-.sn-lista button:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+.sn-lista button:focus-visible{outline:3px solid var(--fg);outline-offset:-3px}
 .sn-lista button[aria-current="true"]{border-left-color:var(--fg);font-weight:700}
 .sn-lista .fe{font-size:12px;text-transform:uppercase;padding-top:2px}
 .sn-lista .tx{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -356,7 +362,7 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
   </section>
 
   <section class="reg" aria-label="Registro de uso">
-    <p>Registro de Mu · para quien lo mantiene</p>
+    <p id="reg-t" hidden>Registro de Mu · solo lo ves tú, como dueño de la página</p>
   <details class="dd" id="cola" hidden><summary>COLA DE TRINIDAD <small id="co-sum">cargando…</small></summary>
     <ul class="co" id="co-list"></ul>
     <div class="co-bar" id="co-bar" hidden><button type="button" id="co-ok">Autorizar marcados</button><button type="button" class="ghost" id="co-no">Descartar marcados</button><span id="co-st"></span></div>
@@ -366,11 +372,11 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
     <div id="va-list"></div>
     <p class="bl-nota">Las 3 respuestas más recientes de Mu que todavía no tienen feedback, guardadas tal como salieron. Puedes valorarlas ahora con la misma ficha que bajo cada respuesta; cada respuesta acepta un solo feedback. Cada valoración cuenta para el nivel de impacto (N7).</p>
   </details>
-  <details class="dd" id="backlog"><summary>BACKLOG DE TEMAS <small id="bl-sum">cargando…</small></summary>
+  <details class="dd" id="backlog" hidden><summary>BACKLOG DE TEMAS <small id="bl-sum">cargando…</small></summary>
     <ul class="bl" id="bl-list"></ul>
     <p class="bl-nota">Cada pregunta se clasifica en un tema y se marca si el cerebro lo cubre (✓ cubierto · ~ parcial · ✗ sin cobertura). Si un tema sin cobertura se pregunta más de 3 veces, se activa el protocolo: Mu avisa que debe investigarse como conocimiento nuevo con /trinidad. Sin cobertura = Mu no tiene el tema guardado o su respuesta no cita ninguna fuente.</p>
   </details>
-  <details class="dd" id="impacto"><summary>IMPACTO MEDIDO <small id="im-sum">cargando…</small></summary>
+  <details class="dd" id="impacto" hidden><summary>IMPACTO MEDIDO <small id="im-sum">cargando…</small></summary>
     <div class="im" id="im-cells"></div>
     <ul class="dec" id="im-dec"></ul>
     <p class="bl-nota">Mide si Mu sirve fuera del repositorio. Debajo de cada respuesta puedes marcar si te sirvió y, si decidiste o hiciste algo con ella, anotarlo. Las decisiones son autodeclaradas: dicen que alguien usó a Mu, no que la decisión fuera buena. Este registro alimenta el nivel N7 (Impacto) del panel.</p>
@@ -820,9 +826,14 @@ Estado actual del cerebro (panel): ${estado}`;
   }
 
   // ---------- backlog ----------
+  let DUENIO = false;
   async function initDb() {
     try { DB = await window.claude?.use?.("db"); } catch { DB = null; }
     try { USER = await window.claude?.use?.("user"); } catch { USER = null; }
+    // El registro de consultas es para quien mantiene Mu: solo el dueño de la página ve temas, impacto y protocolo.
+    // isOwner() devuelve una promesa: sin await, cualquier visitante contaba como dueño.
+    try { DUENIO = (await USER?.isOwner?.()) === true; } catch { DUENIO = false; }
+    for (const id of ["#reg-t", "#backlog", "#impacto"]) $(id).hidden = !DUENIO;
     if (!DB) { dbState = "sin"; renderBacklog(); return; }
     try { const c = await USER?.can?.("data.write"); if (c === false) canWrite = false; } catch { }
     dbState = "ok";
@@ -830,9 +841,7 @@ Estado actual del cerebro (panel): ${estado}`;
     DB.collection("temas").onSnapshot(s => { TEMAS = new Map(s.docs.map(d => [d.id, d.data()])); renderBacklog(); }, () => { });
     DB.collection("usos").orderBy("at", "desc").limit(1000).onSnapshot(s => { USOS = s.docs.map(d => ({ id: d.id, ...d.data() })); renderImpacto(); }, () => { });
     // Cola de Trinidad: solo el dueño la ve y la autoriza (regla del usuario: nada se investiga sin su permiso).
-    // isOwner() devuelve una promesa: sin await, cualquier visitante contaba como dueño.
-    let duenio = false; try { duenio = (await USER?.isOwner?.()) ?? false; } catch { }
-    if (duenio) DB.collection("investigar").where("estado", "==", "pendiente").onSnapshot(s => renderCola(s.docs.map(d => ({ id: d.id, ...d.data() }))), () => { });
+    if (DUENIO) DB.collection("investigar").where("estado", "==", "pendiente").onSnapshot(s => renderCola(s.docs.map(d => ({ id: d.id, ...d.data() }))), () => { });
     ojoCuenta();
   }
   // ---------- cola de Trinidad (checklist de autorización) ----------
@@ -1088,7 +1097,7 @@ Estado actual del cerebro (panel): ${estado}`;
       const b = document.createElement("b"); b.textContent = "PROTOCOLO ACTIVADO — EXPLORAR COMO CONOCIMIENTO NUEVO";
       const ul = document.createElement("ul");
       for (const a of prot) { const li = document.createElement("li"); li.textContent = `${a.tema}: ${a.no} consultas sin cobertura. Investigarlo con /trinidad y crear su nodo en el cerebro.`; ul.append(li); }
-      al.append(b, ul); al.hidden = false;
+      al.append(b, ul); al.hidden = !DUENIO;
     } else al.hidden = true;
   }
   async function registrar(entry, q, text, r, nivel) {
