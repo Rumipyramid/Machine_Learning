@@ -6602,3 +6602,30 @@ F-1125 (Kling, Mullainathan, Shafir, Vermeulen y Wrobel, *QJE* 127(1), 2012). En
 - **Conexión razonada, no forzada:** sostiene la versión matizada de la tesis 1 (la divulgación personalizada en dinero sí mueve) y la predicción P11. No cambia ninguna confianza.
 - **Heurística madre:** 9 (Informar no convierte: la estructura y la tarea sí)
 - **Lectura:** débil
+
+### 379. Un piso de pronóstico se queda corto cuando todos los analistas se mueven en la misma dirección
+F-1117 (KBW, vía Reinsurance News, 2026). En setiembre, KBW esperaba que las tarifas de catástrofe de propiedad bajaran «al menos 10%» en las renovaciones del 1-1-2027, tras caídas de 12% y 16% en 2026. Notas posteriores del mismo banco ya hablan de 15%-20%, TD Cowen apunta a cerca de 15% y una encuesta de Fitch daba bajas menores a 10%. El «al menos» era un piso, y el consenso lo fue empujando hacia abajo a medida que se acercaba la renovación.
+**Heurística:** cuando un pronóstico de precio dice «al menos» y los siguientes informes lo superan, lo que se mueve es la negociación, no el modelo. Para quien compra capacidad, la pregunta útil no es cuánto bajará el promedio sino en qué capas (las altas bajan más) y con qué condiciones se cobra la rebaja.
+- **Fuente:** F-1117 (🟠D según el ledger; prensa especializada sobre nota de banco de inversión), con notas posteriores de Reinsurance News y Artemis no registradas
+- **Leído a fondo:** 2026-12-12 (`WebSearch`; notas de Reinsurance News, Artemis e Insurance Business; nota original de KBW no abierta; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la jugada reformulada de la tesis 11 (comprar capacidad barata) y empuja la predicción P1 (80%) hacia acierto. No cambia ninguna confianza: la renovación todavía no ocurre.
+- **Heurística madre:** 19 (La utilidad de un trimestre dice dónde está el ciclo, no cuánto dura)
+- **Lectura:** débil
+
+### 380. Experimentar temprano rinde más que experimentar mucho
+F-1132 (Magistretti, Dell'Era, Candi, Swan y otros cuatro autores, *Technovation* 141, 2025). En 246 proyectos de design thinking, experimentar temprano y con frecuencia se asocia a mayor eficacia de la innovación, pero solo experimentar temprano mejora la eficiencia; las herramientas digitales amplifican el beneficio de lo temprano. Es una encuesta observacional: el desempeño lo reportan los propios equipos, y los autores reconocen que la evidencia empírica previa es escasa.
+**Heurística:** el valor del diseño estratégico hoy no está en el taller sino en el momento de la prueba: un prototipo en la semana dos vale más que diez en el mes seis. Pero si el desempeño lo califica el mismo equipo, el estudio mide convicción tanto como resultado; leerlo como dirección, no como tamaño.
+- **Fuente:** F-1132 (🔵B según el ledger; observacional, revisado por pares)
+- **Leído a fondo:** 2026-12-12 (`WebSearch`; resumen en IDEAS y repositorios de TU Delft y Politecnico di Milano; texto completo no leído; lectura débil, declarada)
+- **Conexión razonada, no forzada:** responde en parte el tema del backlog de Mu sobre la relevancia actual del diseño estratégico y apoya la tesis 21 (argumentar el valor del diseño por mecanismo). No cambia ninguna confianza.
+- **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
+- **Lectura:** débil
+
+### 381. Co-diseñar mejora el servicio que se acepta, no todavía la salud
+F-1041 (Sumner, Ng, Teo, Peh y Lim, *BMC Medicine* 22:58, 2024). Revisión sistemática registrada en PROSPERO: de 14.376 reportes quedaron 16 estudios de intervenciones co-diseñadas para personas con varias enfermedades crónicas. Solo 4 de 17 resultados favorecieron al co-diseño frente al control. Sí mejoró la pertinencia, la usabilidad y la aceptación. Los problemas frecuentes: poco interés de los actores, participación pasiva, desbalance de poder y grupos de diseño poco representativos.
+**Heurística:** el co-diseño compra adopción, no efecto clínico. Vale cuando el riesgo es que nadie use el servicio; no sustituye la prueba de que el servicio mejora la salud. Y si el grupo de diseño no se parece al paciente real, también la adopción queda en duda.
+- **Fuente:** F-1041 (🟢A según el ledger; revisión sistemática registrada)
+- **Leído a fondo:** 2026-12-12 (`WebSearch`; resumen en PMC y tablas de BMC Medicine; texto completo no leído; lectura débil, declarada)
+- **Conexión razonada, no forzada:** toca las tesis 9 y 10 (el triaje con IA y la farmacia fallan en la implementación, no en la tecnología): el co-diseño es una herramienta de implementación. No cambia ninguna confianza.
+- **Heurística madre:** 24 (Probar si funciona y si se puede implementar, a la vez y antes de escalar)
+- **Lectura:** débil

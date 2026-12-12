@@ -1,6 +1,6 @@
 # 🕸️ Grafo del segundo cerebro — ESTADO
 
-*Generado: 2026-12-11 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
+*Generado: 2026-12-12 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
 
 > **Transparencia:** cada cifra de este reporte sale de contar archivos del repo. Lo que no se puede medir está listado en §7. Un número alto aquí significa *más material y mejor enlazado*, **no** que el conocimiento sea *verdadero* ni que haya tenido impacto fuera del repo.
 
@@ -10,11 +10,11 @@
 |---|---|---|
 | Nodes (`_nodes/`) | 32 | 10,231 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1247 | 🟢A 404 · 🔵B 216 · 🟡C 289 · 🟠D 273 · 🔴E 50 · otras/sin clasificar 15 |
+| Fuentes en el ledger | 1250 | 🟢A 407 · 🔵B 216 · 🟡C 289 · 🟠D 273 · 🔴E 50 · otras/sin clasificar 15 |
 | Aristas wikilink (node→node) | 250 | recíprocas: 250 de 250 (100%) |
-| Fuentes citadas por ≥1 node | 1197 de 1247 | 96% del ledger; **50 viven solo en el ledger** |
+| Fuentes citadas por ≥1 node | 1197 de 1250 | 96% del ledger; **53 viven solo en el ledger** |
 | Fuentes citadas por ≥2 nodes (transversales) | 241 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1247 fuentes (89%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1250 fuentes (89%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -104,6 +104,7 @@
 | 2026-12-09 | 30 | 1223 | 11 | ████████ |
 | 2026-12-10 | 2 | 1225 | 2 | █ |
 | 2026-12-11 | 22 | 1247 | 8 | ██████ |
+| 2026-12-12 | 3 | 1250 | 3 | █ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -111,31 +112,62 @@
 
 | Fecha | Commit | Fuentes | Nodes | Outputs | Wikilinks | Fuentes citadas | Diseño: líneas | H abiertas | H resueltas | Reglas |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-06-21 | `37d2429` | 0 | 0 | 0 | 0 | 0 | – | – | – | – |
-| 2026-06-22 | `4c15334` | 5 | 0 | 0 | 0 | 0 | – | – | – | – |
-| 2026-06-25 | `493a06e` | 15 | 0 | 0 | 0 | 0 | – | – | – | – |
+| 2026-06-21 | `2997753` | 0 | 0 | 0 | 0 | 0 | – | – | – | – |
+| 2026-06-22 | `3e89dce` | 5 | 0 | 0 | 0 | 0 | – | – | – | – |
+| 2026-06-23 | `715bccb` | 0 | 0 | 0 | 0 | 0 | – | – | – | – |
+| 2026-06-25 | `c456024` | 15 | 0 | 0 | 0 | 0 | – | – | – | – |
+| 2026-06-28 | `40a3ad9` | 0 | 0 | 0 | 0 | 0 | – | – | – | – |
+| 2026-06-29 | `6b05da2` | 15 | 0 | 0 | 0 | 0 | – | – | – | – |
+| 2026-07-06 | `9e36a2c` | 66 | 0 | 0 | 0 | 0 | – | – | – | – |
+| 2026-07-08 | `739861d` | 77 | 0 | 0 | 0 | 0 | – | – | – | – |
+| 2026-07-10 | `9dd75d5` | 95 | 0 | 0 | 0 | 0 | – | – | – | – |
+| 2026-07-11 | `832cc6b` | 116 | 0 | 0 | 0 | 0 | – | – | – | – |
 | 2026-07-12 | `d1b3f1c` | 27 | 0 | 0 | 0 | 0 | – | – | – | – |
-| 2026-07-19 | `b91d071` | 171 | 9 | 0 | 29 | 95 | – | – | – | – |
-| 2026-07-20 | `b545ba3` | 179 | 9 | 0 | 29 | 108 | – | – | – | – |
-| 2026-07-22 | `160b09e` | 202 | 10 | 0 | 35 | 136 | – | – | – | – |
-| 2026-07-23 | `78584ad` | 228 | 11 | 1 | 44 | 154 | – | – | – | – |
-| 2026-07-24 | `2e2bb24` | 235 | 13 | 1 | 52 | 162 | – | – | – | – |
-| 2026-07-26 | `e23f6bd` | 328 | 14 | 1 | 64 | 242 | – | – | – | – |
+| 2026-07-13 | `773e9a2` | 127 | 5 | 0 | 14 | 62 | – | – | – | – |
+| 2026-07-14 | `8c161fe` | 138 | 6 | 0 | 18 | 73 | – | – | – | – |
+| 2026-07-15 | `e812f19` | 159 | 7 | 0 | 20 | 93 | – | – | – | – |
+| 2026-07-16 | `6b5adbd` | 27 | 0 | 0 | 0 | 0 | – | – | – | – |
+| 2026-07-17 | `4226b71` | 171 | 8 | 0 | 25 | 95 | – | – | – | – |
+| 2026-07-18 | `a9e7d9c` | 27 | 0 | 0 | 0 | 0 | – | – | – | – |
+| 2026-07-19 | `00e1c21` | 171 | 8 | 0 | 25 | 95 | – | – | – | – |
+| 2026-07-20 | `2561161` | 171 | 9 | 0 | 29 | 95 | – | – | – | – |
+| 2026-07-21 | `eb992b6` | 179 | 9 | 0 | 29 | 108 | – | – | – | – |
+| 2026-07-22 | `3c3935e` | 207 | 10 | 0 | 36 | 141 | – | – | – | – |
+| 2026-07-23 | `90e4fac` | 217 | 10 | 0 | 36 | 141 | – | – | – | – |
+| 2026-07-24 | `939d26e` | 235 | 13 | 1 | 52 | 162 | – | – | – | – |
+| 2026-07-26 | `9ee4d52` | 328 | 14 | 1 | 64 | 242 | – | – | – | – |
+| 2026-07-27 | `bf1df1e` | 371 | 14 | 2 | 65 | 256 | – | – | – | – |
 | 2026-07-28 | `1a68c70` | 379 | 15 | 2 | 68 | 264 | – | – | – | – |
 | 2026-07-29 | `ef3a2a3` | 398 | 15 | 2 | 68 | 283 | – | – | – | – |
-| 2026-08-02 | `725dbf0` | 468 | 15 | 2 | 69 | 352 | 1800 | 19 | 12 | 22 |
-| 2026-08-05 | `4f03b8d` | 468 | 15 | 4 | 69 | 352 | 1800 | 19 | 12 | 22 |
-| 2026-10-03 | `d14be3a` | 528 | 16 | 4 | 84 | 423 | 1948 | 17 | 17 | 22 |
-| 2026-10-07 | `5537e05` | 800 | 19 | 5 | 116 | 694 | 2001 | 15 | 20 | 22 |
-| 2026-10-15 | `29c5195` | 845 | 20 | 5 | 124 | 738 | 2002 | 15 | 20 | 22 |
-| 2026-11-30 | `d539dee` | 1114 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
+| 2026-08-02 | `e2760b7` | 468 | 15 | 2 | 69 | 352 | 1800 | 19 | 12 | 22 |
+| 2026-08-05 | `552b433` | 468 | 15 | 4 | 69 | 352 | 1800 | 19 | 12 | 22 |
+| 2026-10-02 | `e32e8e5` | 515 | 16 | 4 | 84 | 404 | 1898 | 19 | 14 | 22 |
+| 2026-10-03 | `d80e14b` | 645 | 17 | 4 | 96 | 540 | 2000 | 15 | 20 | 22 |
+| 2026-10-04 | `b635cd4` | 740 | 18 | 4 | 110 | 636 | 2001 | 15 | 20 | 22 |
+| 2026-10-06 | `944e196` | 528 | 16 | 4 | 84 | 423 | 1948 | 17 | 17 | 22 |
+| 2026-10-07 | `7d6f508` | 800 | 19 | 5 | 116 | 694 | 2001 | 15 | 20 | 22 |
+| 2026-10-08 | `686a858` | 740 | 18 | 4 | 110 | 636 | 2001 | 15 | 20 | 22 |
+| 2026-10-09 | `de3c9ed` | 800 | 19 | 5 | 116 | 694 | 2001 | 15 | 20 | 22 |
+| 2026-10-11 | `614bf74` | 879 | 20 | 5 | 142 | 770 | 2033 | 16 | 20 | 22 |
+| 2026-10-12 | `e54ba41` | 800 | 19 | 5 | 116 | 694 | 2001 | 15 | 20 | 22 |
+| 2026-10-13 | `a2dacd5` | 976 | 20 | 5 | 158 | 870 | 2215 | 16 | 20 | 22 |
+| 2026-10-14 | `0798365` | 800 | 19 | 5 | 116 | 694 | 2001 | 15 | 20 | 22 |
+| 2026-10-15 | `d2adac5` | 845 | 20 | 5 | 124 | 738 | 2002 | 15 | 20 | 22 |
+| 2026-10-25 | `f258445` | 1064 | 30 | 5 | 230 | 1027 | 1124 | 16 | 20 | 22 |
+| 2026-10-28 | `91e3195` | 845 | 20 | 5 | 124 | 738 | 2002 | 15 | 20 | 22 |
+| 2026-11-02 | `527a01c` | 1064 | 30 | 5 | 230 | 1027 | 1124 | 16 | 20 | 22 |
+| 2026-11-03 | `b66993f` | 845 | 20 | 5 | 124 | 738 | 2002 | 15 | 20 | 22 |
+| 2026-11-08 | `2b5bc24` | 1064 | 30 | 5 | 230 | 1027 | 1124 | 16 | 20 | 22 |
+| 2026-11-09 | `b36b1e2` | 845 | 20 | 5 | 124 | 738 | 2002 | 15 | 20 | 22 |
+| 2026-11-30 | `39b6f8f` | 1114 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-05 | `16f064d` | 1117 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-06 | `7cfee77` | 1119 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-07 | `5bd2912` | 1123 | 31 | 5 | 238 | 1084 | 1125 | 16 | 20 | 22 |
 | 2026-12-08 | `c41954a` | 1200 | 31 | 5 | 238 | 1158 | 1125 | 16 | 20 | 22 |
-| 2026-12-09 | `2b96550` | 1223 | 32 | 5 | 250 | 1178 | 1128 | 16 | 20 | 22 |
-| 2026-12-10 | `8e18367` | 1244 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
-| 2026-12-11 | `2723703` | 1247 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
+| 2026-12-09 | `f4415e2` | 1223 | 32 | 5 | 250 | 1178 | 1128 | 16 | 20 | 22 |
+| 2026-12-10 | `bb53e3b` | 1225 | 32 | 5 | 250 | 1178 | 1128 | 16 | 20 | 22 |
+| 2026-12-11 | `80eac60` | 1247 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
+| 2026-12-12 | `e6ff531` | 1250 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -149,7 +181,7 @@
 | M4 Falsabilidad ejercida (diseño) | 75% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
 | M6 Integración (diseño↔resto) | 17/23 nodes enlazados; 16 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
-| M7 Lectura profunda (Lobo) | 379 fuentes leídas = 30% del ledger (0 con texto completo); 378 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
+| M7 Lectura profunda (Lobo) | 382 fuentes leídas = 31% del ledger (0 con texto completo); 381 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
 | M8 Uso externo (`impacto.json`) | 44 preguntas · 1 personas · 1 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
 ## 5. Auditoría de integridad (fallas reales, sin maquillar)

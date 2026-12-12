@@ -25,7 +25,7 @@
 | 15 | Una cifra headline de retorno en % no es solo una elección de diseño | 2026-12-10 | **Resiste con matiz:** el ancla existe y resiste réplicas (F-1226), pero su efecto es moderado y es un techo (F-1225); no aparece sanción del INDECOPI por porcentaje frente a monto. Alta → Media-alta en el ancla; Baja en la sanción por porcentaje; Alta en el costo del dato «a confirmar». |
 | 16 | El asesor de seguros no desaparece con la venta digital | — | — |
 | 17 | La rentabilidad real del seguro de salud no viene de suscribir riesgo | — | — |
-| 18 | El playbook de venta de RIMAC mezclaba una técnica real de persuasión conductual con una h | — | — |
+| 18 | El playbook de venta de RIMAC mezclaba una técnica real de persuasión conductual con una h | 2026-12-12 | **Cae en parte:** el corte «8 sólidas, 1 sin base» no se sostiene. Con el propio estado de replicación del cerebro, solo anclaje y encuadre son robustos; dotación está en disputa (F-721, F-722), prueba social es mixta (F-665) y espectador, fluidez, aversión a la pérdida y sesgo del presente replican con matices. Y la «regla del 10x» está mal rotulada pero su práctica (poner el precio en contexto) sí tiene base: centavos al día (F-1309), con límite de monto (F-1310), y pensamiento relativo (F-1311). Alta → Media en el corte; Alta en el rótulo equivocado; Baja en «sin base». |
 | 19 | Perfilar por motivación, no por demografía, ya no es solo elegancia de diseño | — | — |
 | 20 | En vida individual, el freno más caro no es la incomprensión del producto | — | — |
 | 21 | El "valor del diseño" que sostiene cualquier caso de negocio interno debe argumentarse por | — | — |
@@ -108,3 +108,17 @@
   siendo el estándar, pero solo con registro previo, tamaño fijado, resultado amplio y cortes por motivación.
   Confianza: Alta en no copiar efectos de papers; Media-alta en «no hay efecto promedio»; Media en la prueba propia
   sin protocolo. Predicción asociada: P14.
+
+- **2026-12-12 · tesis 18 (el playbook mezclaba ciencia con una heurística de ventas).** Contraevidencia buscada:
+  que las ocho técnicas «sólidas» no lo sean tanto y que la novena sí tenga base. En el ledger: el estado de
+  replicación del nodo de fenómenos psicológicos ya contradecía el «8 de 9 sólidas»: la dotación está en disputa
+  (Plott y Zeiler la apagan con controles, F-721; Fehr y colegas no lo logran, F-722), la prueba social es mixta (la
+  réplica alemana no supera al mensaje estándar, F-665), el efecto espectador se debilita y hasta se invierte a nivel
+  de grupo (F-659, F-660) y la fluidez sostiene juicios pero no su versión derivada (F-741). Solo anclaje y encuadre
+  son robustos (F-713). En la web: «poner el precio en contexto», que el playbook atribuía a la regla del 10x, tiene
+  base arbitrada: expresar el pago como monto diario mejora la evaluación (Gourville, 1998, F-1309), pero solo si el
+  monto diario es trivial; con montos grandes el encuadre anual gana (Gourville, 2003, F-1310); el pensamiento
+  relativo lo formaliza (Bushong, Rabin y Schwartzstein, 2021, F-1311). Veredicto: cae en parte. El error del playbook
+  no era una técnica intrusa entre ocho buenas: era tratar nueve efectos de solidez muy distinta como uno solo, y
+  rotular mal la novena. Y ninguno se probó en venta 1-a-1 de seguros. Confianza: Alta → Media en el corte de la
+  tesis; Alta en que C.7 no es un sesgo; Baja en que C.7 no tenga base. Predicción asociada: P15.
