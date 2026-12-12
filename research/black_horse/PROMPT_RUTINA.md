@@ -1,6 +1,6 @@
 # Prompt de la rutina de Black Horse (cada 2 días)
 
-> Texto para pegar en la tarea programada que dispara a Black Horse. Versión del 2026-12-12 (b): la rutina busca y entrega; una sesión fija con acceso al repositorio verifica y guarda. Si este archivo y
+> Texto para pegar en la tarea programada que dispara a Black Horse. Versión del 2026-12-12 (c): la rutina busca y entrega; una sesión fija con acceso al repositorio verifica y guarda. Si este archivo y
 > `CLAUDE.md` §"Black Horse" difieren, manda `CLAUDE.md`.
 
 ---
@@ -42,15 +42,16 @@ PASOS:
    - `al_codice`: `true` solo si la solidez es oficial o con método y la fuente debería entrar al registro de fuentes. No la registras tú: queda como propuesta para la revisión de los lunes;
    - `registro`: déjalo vacío. Para lo social, agrega `social` con los campos que pide `research/grafo/registro_social.py agregar`; la sesión fija lo registra y pone el `S-n`. Una señal social nunca es respaldo.
 6. Informe final. No intentes guardar en el repositorio: esta rutina no tiene permiso de escritura. Termina con:
-   - Si no encontraste nada que valga la pena: la línea exacta «Black Horse: sin señales que valgan la pena», y debajo el bloque «Para guardar:» solo con los temas buscados.
-   - Si encontraste: una primera línea que diga cuántas señales encontraste y sobre qué temas, y luego una viñeta por señal (máximo 3, las que más cambian algo): qué pasó, quién lo dice y cuándo, qué tan sólida es, y qué cambia para Alejandro. Sin códigos internos sin explicar, sin enlaces que no hayas abierto.
+   - Si no encontraste nada que valga la pena: la línea exacta «Black Horse: sin señales que valgan la pena», la línea «avisar: no», y debajo el bloque «Para guardar:» solo con los temas buscados.
+   - Si encontraste: una primera línea que diga cuántas señales encontraste y sobre qué temas, y luego una viñeta por señal (máximo 3, primero las que contradicen o actualizan a Mu): qué pasó, quién lo dice y cuándo, qué tan sólida es, y qué cambia para Alejandro. Sin códigos internos sin explicar, sin enlaces que no hayas abierto.
+   - Antes del bloque, una línea sola: «avisar: sí» si al menos una señal es `oficial` o `metodo` y su efecto es `contradice` o `actualiza`; si no, «avisar: no». Es decisión de Alejandro (2026-12-12): solo se le avisa cuando una fuente oficial o con método cambia lo que Mu dice. Lo demás se guarda igual, sin avisarle.
    - Al final, siempre, el bloque «Para guardar:» con un solo JSON, así:
      `{"fecha": "AAAA-MM-DD", "buscados": ["tema_id", ...], "senales": [ {…}, {…} ]}`
-     `buscados` lleva los 3 temas del turno, hayas encontrado o no. Ese bloque lo guarda la sesión fija (paso siguiente).
+     `buscados` lleva los 3 temas del turno, hayas encontrado o no. El bloque va siempre, con «avisar: sí» o «avisar: no»: lo guarda la sesión fija (paso siguiente).
 
 GUARDADO (lo hace la sesión fija con acceso al repositorio, no la rutina):
 1. Rama: la del paso 1. `git pull`.
 2. Abre cada enlace y comprueba que la `cita` está en la página y que la fecha es la de publicación. Corrige o descarta lo que no esté; anota qué cambiaste.
 3. Guarda el bloque con `python research/black_horse/black_horse.py entrega --json <archivo> --verificada`. Valida todo antes de guardar: rechaza cifras que no están en la cita, `nodo_dice` que no está tal cual en el nodo, lo de más de 60 días, enlaces repetidos y nodos que no existen; avisa si una señal se parece a otra ya guardada. Marca los temas buscados. Antes, para cada señal social, corre `python research/grafo/registro_social.py agregar --json <su objeto social>` y pon el `S-n` en `registro`.
 4. Si guardó al menos una señal: `black_horse.py guardia`. Luego `check` y `md`. Descarta cualquier cambio fuera de `research/black_horse/` y `research/fuentes/registro_social.md` (por ejemplo `git checkout -- research/grafo/mu.html`).
-5. Commit «Black Horse: señales (AAAA-MM-DD)» solo con esos archivos y push a la rama del paso 1, sin pull request. Responde en 1-3 líneas qué quedó guardado y qué se corrigió.
+5. Commit «Black Horse: señales (AAAA-MM-DD)» solo con esos archivos y push a la rama del paso 1, sin pull request. Responde en 1-3 líneas qué quedó guardado, qué se corrigió y la línea «avisar» que imprimió `entrega` (con las señales ya verificadas, manda sobre la de la rutina).

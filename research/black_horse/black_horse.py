@@ -378,8 +378,15 @@ def cmd_entrega(a):
             print("     aviso:", x)
     for i, enl, err in malas:
         print(f"  rechazada #{i} ({enl}): " + "; ".join(err))
+    print("avisar: " + ("sí" if any(fuerte(g) for g, _ in ok) else "no"))
     if malas:
         sys.exit(1)
+
+
+def fuerte(s):
+    """Señal que merece aviso a Alejandro (decisión suya, 2026-12-12): fuente oficial o con método que contradice o
+    actualiza lo que Mu dice. Lo que solo amplía, o viene de prensa o redes, se guarda sin avisar."""
+    return s.get("solidez") in ("oficial", "metodo") and s.get("efecto") in ("contradice", "actualiza")
 
 
 def cmd_buscado(a):
@@ -393,12 +400,12 @@ def cmd_buscado(a):
 def cmd_resumen(a):
     desde = a.desde or hoy().isoformat()
     nuevas = [s for s in senales() if s["encontrada"] >= desde]
-    fuertes = [s for s in nuevas if s["solidez"] in ("oficial", "metodo", "prensa")]
-    print(f"{len(nuevas)} señales desde {desde} ({len(fuertes)} con fuente oficial, con método o de prensa)")
+    fuertes = [s for s in nuevas if fuerte(s)]
+    print(f"{len(nuevas)} señales desde {desde} ({len(fuertes)} oficiales o con método que contradicen o actualizan a Mu)")
     for s in nuevas:
         print(f"- {s['id']} [{s['solidez']}] {s['tema_id']} · {s['fecha_publicacion']} · {s['quien']}: {s['que']}"
               f" → {s['que_cambia']}" + ("" if s["en_mu"] else " (fuera de Mu por la guardia)"))
-    print("avisar: " + ("sí" if fuertes else "no (nada que cambie una decisión)"))
+    print("avisar: " + ("sí" if fuertes else "no (nada oficial o con método que contradiga o actualice a Mu)"))
 
 
 def para_mu(hasta=None):

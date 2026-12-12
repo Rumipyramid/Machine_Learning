@@ -384,8 +384,11 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
   Criterio nunca la cuenta como respaldo.
 - **Guardia:** `black_horse.py guardia` corre la búsqueda del examen sin dejar rastro; si Mu encuentra peor que en la
   última corrida registrada, saca de Mu las señales del día (quedan guardadas con `en_mu: false`).
-- **Informe:** si no hay nada que valga, la corrida termina con «Black Horse: sin señales que valgan la pena» y no se
-  le avisa al usuario. Si hay, una línea y hasta 3 viñetas: qué pasó, quién y cuándo, solidez y qué cambia para él.
+- **Informe:** si no hay nada que valga, la corrida termina con «Black Horse: sin señales que valgan la pena». Si hay,
+  una línea y hasta 3 viñetas: qué pasó, quién y cuándo, solidez y qué cambia para él. **Aviso (decisión del usuario,
+  2026-12-12):** solo se le avisa si al menos una señal es oficial o con método y contradice o actualiza a Mu; la
+  rutina lo marca con «avisar: sí/no» antes del bloque «Para guardar:», que va siempre. `entrega` y `resumen` aplican
+  la misma regla (`fuerte()` en `black_horse.py`).
 
 ### 📌 Criterio de Mu (`/criterio`, razonar la primera respuesta)
 Regla del usuario (2026-10-11): toda respuesta de Mu termina con el **Criterio**: uno o dos párrafos con la respuesta
