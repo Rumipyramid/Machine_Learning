@@ -386,7 +386,7 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
   `senales` en `mu-corpus.json` (las vigentes con todos sus campos + los 5 temas vigilados con consultas y fecha de
   búsqueda). La página muestra una señal con detalle (qué pasó, quién, fecha, solidez, días que le quedan, qué cambia,
   nodo, enlace) y el banco filtrable por tema, en un panel aparte de las respuestas; los días se recalculan en el
-  navegador con la fecha de hoy. Bajo una respuesta que buscó en un nodo con señales sale un aviso de borde
+  navegador con la fecha de hoy. **Banco (regla del usuario, 2026-12-12: «Las señales no deben desaparecer»):** las reemplazadas, vencidas o descartadas viajan en `senales.banco` con `estado`, `estado_fecha`, `reemplazada_por` y `motivo` (si `senales.json` no trae `estado`, se deduce: `reemplazada_por` → reemplazada; `en_mu: false` sin reemplazo → descartada; más de 60 días → vencida) y el panel las muestra por tema en un bloque aparte, «Fuera de vigencia», que dice que ya no cuentan para Mu. Nunca entran a los fragmentos ni al aviso bajo una respuesta. Bajo una respuesta que buscó en un nodo con señales sale un aviso de borde
   discontinuo («fuera del respaldo») que lleva al panel. Para que una señal nueva aparezca: guardar en `senales.json`,
   `python research/grafo/preguntar/build_corpus.py` y republicar `mu-corpus.json` (solo ese archivo) en el artefacto.
 - **Guardia:** `black_horse.py guardia` corre la búsqueda del examen sin dejar rastro; si Mu encuentra peor que en la

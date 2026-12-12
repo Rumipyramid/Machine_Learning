@@ -240,6 +240,8 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
 .sn-temas{display:flex;flex-wrap:wrap;border-bottom:4px solid var(--fg)}
 .sn-temas button{font:700 12px/1.25 var(--mono);letter-spacing:.02em;text-transform:uppercase;background:transparent;color:var(--fg);border:0;border-right:2px solid var(--fg);border-bottom:2px solid var(--fg);margin-bottom:-2px;padding:9px 12px;min-height:44px;display:flex;gap:8px;align-items:center;text-align:left}
 .sn-temas button i{font-style:normal;font:900 15px var(--display);min-width:1.1em;text-align:center}
+.sn-temas button small{font:12px var(--mono);color:var(--g2);margin-left:-4px}
+.sn-temas button[aria-pressed="true"] small,.sn-temas button:hover small{color:var(--bg)}
 .sn-temas button.vacio i{color:var(--g2)}
 .sn-temas button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
 .sn-temas button[aria-pressed="true"] i{color:var(--bg)}
@@ -292,6 +294,17 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
 .sn-lista button:hover .tx small{color:var(--bg)}
 .sn-lista .dq{font:900 16px var(--display);text-align:right;white-space:nowrap}
 .sn-lista .dq.pronto{background:var(--acc);color:var(--on-acc);padding:0 4px}
+.sn-arch{border-top:4px solid var(--fg)}
+.sn-arch h3{border-bottom-style:dashed}
+.sn-arch-in{margin:0;padding:8px 14px;font:12px/1.45 var(--mono);text-transform:uppercase;color:var(--g2);border-bottom:2px dashed var(--fg)}
+.sn-arch .sn-lista li{border-bottom-style:dashed}
+.sn-arch .sn-lista .tx{color:var(--g2)}
+.sn-arch .sn-lista button:hover .tx{color:var(--bg)}
+.sn-lista .es{font:700 12px var(--mono);text-transform:uppercase;text-align:right;white-space:nowrap;border:2px dashed currentColor;padding:1px 5px;align-self:start}
+.sn-estado{margin:0;padding:10px 14px;border-bottom:2px dashed var(--fg);font:700 13px/1.45 var(--mono);text-transform:uppercase;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.sn-estado span{font-weight:400;text-transform:none}
+.sn-estado button{font-size:12px;min-height:36px;padding:4px 10px}
+.sn-det.archivada .sn-que{color:var(--g2)}
 .sn-vacio{padding:14px 16px;margin:0;max-width:72ch}
 .sn-nota{font-size:12px;color:var(--g2);padding:8px 14px;margin:0;border-top:2px solid var(--fg)}
 /* aviso bajo una respuesta: línea discontinua = fuera del respaldo */
@@ -354,10 +367,11 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
 
   <section class="sn" id="senales" aria-labelledby="sn-t" hidden>
     <div class="sn-h"><h2 id="sn-t" tabindex="-1">SEÑALES</h2><span id="sn-n">—</span></div>
-    <p class="sn-in">Hechos recientes que <b>Black Horse</b> busca cada 2 días sobre lo que más se le pregunta a Mu. <b>No respaldan respuestas</b>: avisan qué podría cambiar. Cada señal sale de Mu a los 60 días de publicada.</p>
+    <p class="sn-in">Hechos recientes que <b>Black Horse</b> busca cada 2 días sobre lo que más se le pregunta a Mu. <b>No respaldan respuestas</b>: avisan qué podría cambiar. A los 60 días de publicada, o si otra la reemplaza, una señal deja de contar para Mu y pasa al banco: no se borra.</p>
     <div class="sn-temas" id="sn-temas" role="group" aria-label="Banco de señales por tema"></div>
     <article class="sn-det" id="sn-det" aria-labelledby="sn-q"></article>
     <div class="sn-ban"><h3 id="sn-bt">BANCO</h3><ul class="sn-lista" id="sn-lista"></ul></div>
+    <div class="sn-ban sn-arch" id="sn-arch" hidden><h3 id="sn-at">FUERA DE VIGENCIA</h3><p class="sn-arch-in">Ya no cuentan para las respuestas de Mu. Se guardan para ver cómo cambió el tema.</p><ul class="sn-lista" id="sn-lista2"></ul></div>
     <p class="sn-nota" id="sn-st" role="status" aria-live="polite"></p>
   </section>
 
@@ -1697,7 +1711,9 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
   }
 
   // ---------- Señales (Black Horse): panel aparte de las respuestas; una señal nunca es respaldo ----------
-  const SN = { d: null, tema: "", sel: "", lista: [] };
+  const SN = { d: null, tema: "", sel: "", lista: [], banco: [] };
+  const EST = { reemplazada: "Reemplazada", vencida: "Vencida", descartada: "Descartada" };
+  const todasSn = () => SN.lista.concat(SN.banco);
   const SOL = { oficial: [4, "Oficial"], metodo: [3, "Con método"], prensa: [2, "Prensa"], social: [1, "Social"] };
   const fUTC = s => { const [y, m, d] = String(s).split("-").map(Number); return Date.UTC(y, m - 1, d); };
   const hoyUTC = () => { const t = new Date(); return Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()); };
@@ -1710,69 +1726,94 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
   function initSenales(d) {
     const S = d.senales; if (!S) return;
     const v = S.ventana || 60, h = hoyUTC();
-    S.lista = (S.lista || []).map(s => { const pub = fUTC(s.fecha_publicacion), edad = Math.round((h - pub) / 864e5); return { ...s, edad, quedan: v - edad, sale: pub + v * 864e5 }; }).filter(s => s.quedan > 0);
-    SN.d = S; SN.lista = S.lista;
+    const conEdad = s => { const pub = fUTC(s.fecha_publicacion), edad = Math.round((h - pub) / 864e5); return { ...s, edad, quedan: v - edad, sale: pub + v * 864e5 }; };
+    const todas = (S.lista || []).map(conEdad);
+    S.lista = todas.filter(s => s.quedan > 0);
+    // Las que vencieron desde que se armó el corpus pasan al banco aquí mismo, con la fecha en que salieron.
+    const vencidas = todas.filter(s => s.quedan <= 0).map(s => ({ ...s, estado: "vencida", estado_fecha: new Date(s.sale).toISOString().slice(0, 10), reemplazada_por: "", motivo: "" }));
+    S.banco = vencidas.concat((S.banco || []).map(conEdad)).sort((a, b) => (b.estado_fecha || b.fecha_publicacion).localeCompare(a.estado_fecha || a.fecha_publicacion));
+    SN.d = S; SN.lista = S.lista; SN.banco = S.banco;
     $("#senales").hidden = false;
-    const nt = new Set(S.lista.map(s => s.tema_id)).size;
-    $("#sn-n").textContent = S.lista.length ? `${S.lista.length} vigente${S.lista.length > 1 ? "s" : ""} · ${nt} tema${nt > 1 ? "s" : ""} · ${S.temas.length} vigilados` : "sin señales vigentes";
+    const nt = new Set(S.lista.map(s => s.tema_id)).size, nb = S.banco.length;
+    $("#sn-n").textContent = (S.lista.length ? `${S.lista.length} vigente${S.lista.length > 1 ? "s" : ""} · ${nt} tema${nt > 1 ? "s" : ""}` : "sin señales vigentes") + (nb ? ` · ${nb} fuera de vigencia` : "") + ` · ${S.temas.length} vigilados`;
     SN.sel = S.lista[0]?.id || "";
     pintarSenales();
   }
 
   function pintarSenales() {
-    const S = SN.d, filtro = SN.tema, enTema = SN.lista.filter(s => !filtro || s.tema_id === filtro);
-    const cuenta = id => SN.lista.filter(s => s.tema_id === id).length;
-    const temas = [{ tema_id: "", etiqueta: "Todas" }, ...[...S.temas].sort((a, b) => cuenta(b.tema_id) - cuenta(a.tema_id))];
-    $("#sn-temas").innerHTML = temas.map(t => { const n = t.tema_id ? cuenta(t.tema_id) : SN.lista.length; return `<button type="button" data-t="${esc(t.tema_id)}" aria-pressed="${t.tema_id === filtro}" class="${n ? "" : "vacio"}">${esc(t.etiqueta)}<i>${n}</i></button>`; }).join("");
-    if (!enTema.some(s => s.id === SN.sel)) SN.sel = enTema[0]?.id || "";
-    const s = SN.lista.find(x => x.id === SN.sel), det = $("#sn-det");
+    const S = SN.d, filtro = SN.tema, deTema = s => !filtro || s.tema_id === filtro;
+    const vig = SN.lista.filter(deTema), arch = SN.banco.filter(deTema), enTema = vig.concat(arch);
+    const cuenta = (l, id) => l.filter(s => s.tema_id === id).length;
+    const temas = [{ tema_id: "", etiqueta: "Todas" }, ...[...S.temas].sort((a, b) => cuenta(SN.lista, b.tema_id) - cuenta(SN.lista, a.tema_id) || cuenta(SN.banco, b.tema_id) - cuenta(SN.banco, a.tema_id))];
+    $("#sn-temas").innerHTML = temas.map(t => {
+      const n = t.tema_id ? cuenta(SN.lista, t.tema_id) : SN.lista.length, m = t.tema_id ? cuenta(SN.banco, t.tema_id) : SN.banco.length;
+      const al = `${n} vigente${n === 1 ? "" : "s"}${m ? `, ${m} fuera de vigencia` : ""}`;
+      return `<button type="button" data-t="${esc(t.tema_id)}" aria-pressed="${t.tema_id === filtro}" class="${n ? "" : "vacio"}" aria-label="${esc(t.etiqueta)}: ${al}">${esc(t.etiqueta)}<i>${n}</i>${m ? `<small aria-hidden="true">+${m}</small>` : ""}</button>`;
+    }).join("");
+    if (!enTema.some(s => s.id === SN.sel)) SN.sel = vig[0]?.id || "";
+    const s = enTema.find(x => x.id === SN.sel), det = $("#sn-det");
+    det.classList.toggle("archivada", !!s?.estado);
     if (!s) {
       const t = temaDe(filtro);
       const b = t?.buscado ? `Black Horse lo buscó por última vez el ${fFecha(fUTC(t.buscado), true)} y no encontró hechos nuevos que cambien lo que Mu sabe.` : "Black Horse todavía no lo ha buscado: le toca en una de sus próximas corridas.";
       det.innerHTML = `<p class="sn-vacio" id="sn-q">${t ? `Vigila este tema porque se ha preguntado ${t.consultas ?? "varias"} veces. ${b}` : "No hay señales vigentes. Black Horse agrega las nuevas cada 2 días."}</p>`;
     } else {
-      const i = enTema.indexOf(s), pronto = s.quedan <= 10, pct = Math.max(4, Math.round(100 * s.quedan / S.ventana));
-      det.innerHTML = `<div class="sn-main"><div class="sn-tag"><b>${esc(s.id)}</b><span>${esc(etiq(s))}</span></div>
+      const i = enTema.indexOf(s), pronto = !s.estado && s.quedan <= 10, pct = Math.max(4, Math.round(100 * s.quedan / S.ventana));
+      const nueva = s.reemplazada_por && todasSn().find(x => x.id === s.reemplazada_por);
+      const porque = s.estado === "reemplazada" ? (s.reemplazada_por ? `La dejó vieja ${esc(s.reemplazada_por)}${nueva ? `, ${nueva.estado ? "que tampoco está vigente" : "vigente"}` : ""}.` : "Otra señal la dejó vieja.")
+        : s.estado === "vencida" ? `Cumplió ${S.ventana} días desde que se publicó.` : esc(s.motivo || "Se descartó tras revisarla.");
+      const cab = s.estado ? `<p class="sn-estado">${EST[s.estado] || esc(s.estado)}${s.estado_fecha ? ` el ${fFecha(fUTC(s.estado_fecha), true)}` : ""} · ya no cuenta para Mu <span>${porque}</span>${nueva ? `<button type="button" class="ghost" data-ver="${esc(nueva.id)}">VER ${esc(nueva.id)}</button>` : ""}</p>` : "";
+      const vida = s.estado ? `<div><dt>Estado</dt><dd><big>${EST[s.estado] || esc(s.estado)}</big>${s.estado_fecha ? `desde el ${fFecha(fUTC(s.estado_fecha), true)}` : ""}</dd></div>`
+        : `<div class="${pronto ? "alerta-v" : ""}"><dt>Le quedan en Mu</dt><dd><big>${s.quedan} día${s.quedan > 1 ? "s" : ""}</big><div class="vida" role="img" aria-label="${s.quedan} de ${S.ventana} días"><span style="width:${pct}%"></span></div>sale el ${fFecha(s.sale, true)}</dd></div>`;
+      det.innerHTML = `${cab}<div class="sn-main"><div class="sn-tag"><b>${esc(s.id)}</b><span>${esc(etiq(s))}</span></div>
         <p class="sn-que" id="sn-q">${esc(s.que)}</p>
         <p class="sn-quien">Lo dice <b>${esc(s.quien)}</b>.</p></div>
         <dl class="sn-meta">
           <div><dt>Solidez</dt><dd><big>${solHtml(s.solidez)}</big>${esc((s.solidez_txt.match(/\((.*)\)/) || [, ""])[1])}</dd></div>
           <div><dt>Publicada</dt><dd><big>${fFecha(fUTC(s.fecha_publicacion), true)}</big>${hace(s.edad)}</dd></div>
-          <div class="${pronto ? "alerta-v" : ""}"><dt>Le quedan en Mu</dt><dd><big>${s.quedan} día${s.quedan > 1 ? "s" : ""}</big><div class="vida" role="img" aria-label="${s.quedan} de ${S.ventana} días"><span style="width:${pct}%"></span></div>sale el ${fFecha(s.sale, true)}</dd></div>
+          ${vida}
           <div><dt>Nodo de Mu</dt><dd>${esc(s.nodo_titulo)}</dd></div>
         </dl>
-        <div class="sn-cambia"><h3>QUÉ CAMBIA PARA MU</h3><p>${esc(s.que_cambia)}</p></div>
-        <div class="sn-acc"><a class="bt" href="${esc(s.enlace)}" target="_blank" rel="noopener">VER LA FUENTE ↗</a><button type="button" class="ghost" data-preg>PREGUNTAR A MU SOBRE ESTO</button>
+        <div class="sn-cambia"><h3>${s.estado ? "QUÉ CAMBIABA PARA MU" : "QUÉ CAMBIA PARA MU"}</h3><p>${esc(s.que_cambia)}</p></div>
+        <div class="sn-acc"><a class="bt" href="${esc(s.enlace)}" target="_blank" rel="noopener">VER LA FUENTE ↗</a>${s.estado ? "" : `<button type="button" class="ghost" data-preg>PREGUNTAR A MU SOBRE ESTO</button>`}
           <span class="sn-pg"><button type="button" class="ghost" data-pg="-1" aria-label="Señal anterior" ${i <= 0 ? "disabled" : ""}>◀</button><span>${i + 1} / ${enTema.length}</span><button type="button" class="ghost" data-pg="1" aria-label="Señal siguiente" ${i >= enTema.length - 1 ? "disabled" : ""}>▶</button></span></div>`;
     }
     const tt = temaDe(filtro);
-    $("#sn-bt").innerHTML = `BANCO · ${esc(tt ? tt.etiqueta.toUpperCase() : "TODOS LOS TEMAS")} <small>${enTema.length} señal${enTema.length === 1 ? "" : "es"} vigente${enTema.length === 1 ? "" : "s"}${tt?.consultas ? ` · ${tt.consultas} consultas a Mu` : ""}</small>`;
-    $("#sn-lista").innerHTML = enTema.map(x => `<li><button type="button" data-s="${esc(x.id)}" aria-current="${x.id === SN.sel}">
+    $("#sn-bt").innerHTML = `BANCO · ${esc(tt ? tt.etiqueta.toUpperCase() : "TODOS LOS TEMAS")} <small>${vig.length} señal${vig.length === 1 ? "" : "es"} vigente${vig.length === 1 ? "" : "s"}${tt?.consultas ? ` · ${tt.consultas} consultas a Mu` : ""}</small>`;
+    $("#sn-lista").innerHTML = vig.map(x => `<li><button type="button" data-s="${esc(x.id)}" aria-current="${x.id === SN.sel}">
       <span class="fe">${fFecha(fUTC(x.fecha_publicacion))}</span>
       <span class="tx">${filtro ? "" : `<small>${esc(etiq(x))} · ${esc((SOL[x.solidez] || [, x.solidez])[1])}</small>`}${esc(x.que)}</span>
       <span class="dq ${x.quedan <= 10 ? "pronto" : ""}" title="Días que le quedan en Mu">${x.quedan} d</span></button></li>`).join("") || `<li><p class="sn-vacio">Sin señales vigentes en este tema.</p></li>`;
+    $("#sn-arch").hidden = !arch.length;
+    $("#sn-at").innerHTML = `FUERA DE VIGENCIA <small>${arch.length} señal${arch.length === 1 ? "" : "es"}</small>`;
+    $("#sn-lista2").innerHTML = arch.map(x => `<li><button type="button" data-s="${esc(x.id)}" aria-current="${x.id === SN.sel}">
+      <span class="fe">${fFecha(fUTC(x.fecha_publicacion))}</span>
+      <span class="tx"><small>${esc(x.id)}${filtro ? "" : ` · ${esc(etiq(x))}`}${x.reemplazada_por ? ` · la reemplazó ${esc(x.reemplazada_por)}` : ""}</small>${esc(x.que)}</span>
+      <span class="es">${EST[x.estado] || esc(x.estado)}</span></button></li>`).join("");
   }
 
   function verSenal(id, foco) {
-    const s = SN.lista.find(x => x.id === id); if (!s) return;
+    const s = todasSn().find(x => x.id === id); if (!s) return;
     if (SN.tema && SN.tema !== s.tema_id) SN.tema = s.tema_id;
     SN.sel = id; pintarSenales();
-    $("#sn-st").textContent = `Mostrando ${s.id}, ${etiq(s)}.`;
+    $("#sn-st").textContent = `Mostrando ${s.id}, ${etiq(s)}${s.estado ? `, ${(EST[s.estado] || s.estado).toLowerCase()}: ya no cuenta para Mu` : ""}.`;
     if (foco) { $("#senales").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); $("#sn-t").focus({ preventScroll: true }); }
   }
 
   $("#sn-temas").addEventListener("click", e => {
     const b = e.target.closest("button[data-t]"); if (!b) return;
     SN.tema = b.dataset.t; pintarSenales();
-    const n = SN.lista.filter(s => !SN.tema || s.tema_id === SN.tema).length;
-    $("#sn-st").textContent = `${SN.tema ? temaDe(SN.tema).etiqueta : "Todos los temas"}: ${n} señal${n === 1 ? "" : "es"}.`;
+    const n = SN.lista.filter(s => !SN.tema || s.tema_id === SN.tema).length, m = SN.banco.filter(s => !SN.tema || s.tema_id === SN.tema).length;
+    $("#sn-st").textContent = `${SN.tema ? temaDe(SN.tema).etiqueta : "Todos los temas"}: ${n} señal${n === 1 ? "" : "es"} vigente${n === 1 ? "" : "s"}${m ? ` y ${m} fuera de vigencia` : ""}.`;
     $(`#sn-temas button[data-t="${CSS.escape(SN.tema)}"]`)?.focus();
   });
-  $("#sn-lista").addEventListener("click", e => { const b = e.target.closest("button[data-s]"); if (!b) return; verSenal(b.dataset.s); $(`#sn-lista button[data-s="${CSS.escape(b.dataset.s)}"]`)?.focus(); });
+  for (const ul of ["#sn-lista", "#sn-lista2"]) $(ul).addEventListener("click", e => { const b = e.target.closest("button[data-s]"); if (!b) return; verSenal(b.dataset.s); $(`${ul} button[data-s="${CSS.escape(b.dataset.s)}"]`)?.focus(); });
   $("#sn-det").addEventListener("click", e => {
+    const ver = e.target.closest("button[data-ver]");
+    if (ver) { verSenal(ver.dataset.ver); $("#sn-q")?.setAttribute("tabindex", "-1"); $("#sn-q")?.focus(); return; }
     const pg = e.target.closest("button[data-pg]");
     if (pg) {
-      const enTema = SN.lista.filter(s => !SN.tema || s.tema_id === SN.tema), i = enTema.findIndex(s => s.id === SN.sel) + Number(pg.dataset.pg);
+      const enTema = todasSn().filter(s => !SN.tema || s.tema_id === SN.tema), i = enTema.findIndex(s => s.id === SN.sel) + Number(pg.dataset.pg);
       if (enTema[i]) { verSenal(enTema[i].id); $(`#sn-det button[data-pg="${pg.dataset.pg}"]`)?.focus(); }
       return;
     }
