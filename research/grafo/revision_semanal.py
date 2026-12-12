@@ -55,6 +55,18 @@ def lobo(hoy):
     return {"semana": dict(semana), "vigencias_por_confirmar": pend}
 
 
+def black_horse(hoy):
+    """Señales de Black Horse de la semana y las propuestas para el registro de fuentes."""
+    ruta = RAIZ / "research" / "black_horse" / "senales.json"
+    todas = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else []
+    desde = (hoy - dt.timedelta(days=7)).isoformat()
+    semana = [{"id": s["id"], "tema": s["tema_id"], "que": s["que"], "solidez": s["solidez"]}
+              for s in todas if s.get("encontrada", "") >= desde]
+    al_registro = [{"id": s["id"], "quien": s["quien"], "enlace": s["enlace"]}
+                   for s in todas if s.get("al_codice") and not s.get("registro", "").startswith("F-")]
+    return {"senales_semana": semana, "propuestas_al_registro": al_registro}
+
+
 def novedades(db):
     cons, temas, usos = leer(db)
     base = (json.loads(IMPACTO.read_text(encoding="utf-8")) if IMPACTO.exists() else {}).get("base", {})
@@ -76,7 +88,9 @@ def novedades(db):
          "decisiones_nuevas": [{"decision": u.get("decision", ""), "donde": u.get("donde", ""), "node": u.get("node", "")} for u in decisiones],
          "no_util": no_util, "protocolos_sin_avisar": sin_avisar,
          "lobo": lobo(hoy),
-         "hay_novedades": bool(nuevas or nuevas_val or decisiones or no_util or sin_avisar or lobo(hoy)["vigencias_por_confirmar"]),
+         "black_horse": black_horse(hoy),
+         "hay_novedades": bool(nuevas or nuevas_val or decisiones or no_util or sin_avisar or lobo(hoy)["vigencias_por_confirmar"]
+                               or black_horse(hoy)["senales_semana"]),
          "toca_resumen_mensual": toca, "ultimos_28_dias": mes}
     print(json.dumps(r, ensure_ascii=False, indent=1))
 

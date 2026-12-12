@@ -1,0 +1,51 @@
+{
+  "fecha": "2026-12-12",
+  "origen": "foto del backlog de temas (2026-12-07)",
+  "temas": [
+    {
+      "tema_id": "relevancia_actual_diseno_estrategico",
+      "tema": "relevancia actual diseno estrategico",
+      "consultas": 16,
+      "recientes": null,
+      "puntaje": 16,
+      "nodo": "diseno-estrategico-organizacional",
+      "nodo_por": "palabras del tema"
+    },
+    {
+      "tema_id": "efectividad_nudges_comportamiento",
+      "tema": "efectividad nudges comportamiento",
+      "consultas": 10,
+      "recientes": null,
+      "puntaje": 10,
+      "nodo": "behavioral-design-estado-disciplina",
+      "nodo_por": "palabras del tema"
+    },
+    {
+      "tema_id": "fenomeno_el_nino_impacto_personas",
+      "tema": "fenomeno el nino impacto personas",
+      "consultas": 3,
+      "recientes": null,
+      "puntaje": 3,
+      "nodo": "fenomeno-el-nino-impacto-personas",
+      "nodo_por": "palabras del tema"
+    },
+    {
+      "tema_id": "ia_sycophancy_adulacion_sesgo",
+      "tema": "ia sycophancy adulacion sesgo",
+      "consultas": 3,
+      "recientes": null,
+      "puntaje": 3,
+      "nodo": "conducta-humano-ia",
+      "nodo_por": "palabras del tema"
+    },
+    {
+      "tema_id": "validez_predictiva_autocontrol_temprano",
+      "tema": "validez predictiva autocontrol temprano",
+      "consultas": 3,
+      "recientes": null,
+      "puntaje": 3,
+      "nodo": "fenomenos-psicologicos",
+      "nodo_por": "palabras del tema"
+    }
+  ]
+}

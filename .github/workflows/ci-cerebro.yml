@@ -93,6 +93,9 @@ jobs:
             echo "  Grafo semántico: $OUT"
             test "$OUT" = "sin problemas"
           fi
+          if [ -f research/black_horse/black_horse.py ]; then
+            python3 research/black_horse/black_horse.py check
+          fi
           if [ -f research/grafo/registro_social.py ]; then
             python3 research/grafo/registro_social.py check
           fi

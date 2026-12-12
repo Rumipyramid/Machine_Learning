@@ -61,6 +61,7 @@ Bóveda persistente que Claude Code carga al iniciar cualquier sesión sobre
 | `research/lobo/opinion_experto.md` | Opinión de negocio acumulada de "El Lobo" | Tesis (con retos) + Oportunidades + Riesgos + 🧠 24 heurísticas madre (generadas por `lobo.py madres`) + Bitácora corta; ver el proceso diario más abajo |
 | `research/lobo/fuentes_leidas_lobo.md` | Registro de qué fuentes ya leyó a fondo El Lobo para intuición | Evita repetir lectura; independiente del `revision_profunda.md` de `cronista` (ver sección abajo) |
 | `research/lobo/lobo.py` · `retos.md` · `predicciones.md` · `intuiciones_casos.md` · `madres.json` · `pendientes_cronista.md` · `aportes_mu.md` · `PROMPT_RUTINA.md` | Mecanismo de corrección de El Lobo (2026-12-05) y de cómo alimenta a Mu (2026-12-11) | `lobo.py estado/reto/sorteo/madres/cerrar` y `pendientes/leida/aporte/destino/cita/vigencia/guardia` (ver "El Lobo alimenta a Mu"); retos diarios a sus tesis, predicciones con vencimiento y calibración, 360 casos de lectura agrupados en 24 heurísticas madre, cola de avisos para `cronista`, prompt de la rutina |
+| `research/black_horse/` (`black_horse.py`, `senales.json` → `SENALES.md`, `PROMPT_RUTINA.md`) | **Black Horse** (2026-12-12): rutina cada 2 días que busca señales recientes (últimos 60 días) sobre los 5 temas más consultados en Mu | `black_horse.py temas|turno|senal|buscado|resumen|guardia|check|md`; ver "Black Horse" abajo. No toca el registro de fuentes, los nodos ni a El Lobo |
 | `.claude/skills/lapuerta/` | Skill `/lapuerta`: generar + simular usuarios sintéticos | Autocontenido (incluye generador, ipf, validate, simulate_rules) |
 | `.claude/skills/cerrajero/` | Skill `/cerrajero`: barrido incremental (grupos de 5) de literatura 🟢A del códice para el modelo `lapuerta` | Nunca aplica solo — memoria en `research/updates/cerrajero_barrido_estado.json`, siempre pregunta antes de tocar el modelo |
 | `.claude/skills/edipo2/` | Skill `/edipo2`: oráculo personal (I Ching + astros sobre Lima + tarot de Marsella en clave junguiana) cruzado con lo que se sabe del usuario | Autocontenido (solo stdlib); efemérides calculadas en local; no persiste lecturas salvo pedido explícito |
@@ -354,6 +355,31 @@ algo en Mu, con `lobo.py` y registro en `research/lobo/aportes_mu.md`:
 
 Mu lee a El Lobo: `build_corpus.py` lleva las tesis y las heurísticas madre con sus casos, y "Pregúntale a Mu" entrega
 cada lección con su caso más cercano a la pregunta (marcado como provisional si se leyó solo por resumen).
+
+### 📌 Black Horse: señales sobre lo más consultado en Mu
+Regla del usuario (2026-12-12): "Crea otra capacidad llamada black horse que cada 2 días busque señales sobre los
+principales temas consultados en mu". El Lobo sigue igual; Black Horse es aparte. Lo dispara una tarea programada de
+la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta sección manda si difieren.
+
+- **Temas:** `black_horse.py temas --db <dir>` ordena los temas de la base del artefacto "Pregúntale a Mu" (colección
+  `consultas`) por número de consultas, y las de los últimos 60 días pesan doble. Sin la base, usa la foto
+  `research/garaje/backlog_temas.md`. Vigila los 5 primeros; `turno` da los 3 buscados hace más tiempo. Al repo solo
+  van conteos y nombres de tema, nunca las preguntas.
+- **Qué es una señal:** un hecho publicado en los últimos 60 días, leído en la página misma, nuevo frente al nodo y que
+  cambia algo que Mu respondería o una decisión de negocio. Lleva tema, nodo, qué pasó, quién lo dice, fecha, enlace,
+  solidez (🏛️ oficial · 📊 con método · 📰 prensa · 💬 social) y qué cambia. Máximo 5 por día. Lo social se registra
+  antes en el registro social (`S-n`).
+- **Dónde queda:** `research/black_horse/senales.json` (IDs `B-n`), con vista en `SENALES.md`. Black Horse no escribe
+  en el registro de fuentes, en los nodos, en `alma.md` ni en `research/lobo/`. Si una señal oficial o con método
+  debería entrar al registro, queda marcada `al_codice` y la revisión de los lunes la propone (`revision_semanal.py`
+  la lista en `black_horse.propuestas_al_registro`); la registra `cronista`, con la autorización de siempre.
+- **Cómo llega a Mu:** `build_corpus.py` agrega cada señal de los últimos 60 días como fragmento del nodo que toca,
+  con la sección "🐎 Señal reciente B-n". Al cumplir 60 días sale de Mu sola. No lleva código `F-n`, así que el
+  Criterio nunca la cuenta como respaldo.
+- **Guardia:** `black_horse.py guardia` corre la búsqueda del examen sin dejar rastro; si Mu encuentra peor que en la
+  última corrida registrada, saca de Mu las señales del día (quedan guardadas con `en_mu: false`).
+- **Informe:** si no hay nada que valga, la corrida termina con «Black Horse: sin señales que valgan la pena» y no se
+  le avisa al usuario. Si hay, una línea y hasta 3 viñetas: qué pasó, quién y cuándo, solidez y qué cambia para él.
 
 ### 📌 Criterio de Mu (`/criterio`, razonar la primera respuesta)
 Regla del usuario (2026-10-11): toda respuesta de Mu termina con el **Criterio**: uno o dos párrafos con la respuesta

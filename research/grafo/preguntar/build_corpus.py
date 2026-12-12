@@ -90,6 +90,31 @@ def tesis_nodo(stem, text):
     return cuerpo[:340] if cuerpo else node_title(text, stem)
 
 
+def senales_black_horse(titulos):
+    """Señales recientes de Black Horse (research/black_horse/senales.json) como fragmentos del nodo que tocan.
+
+    Solo las de los últimos 60 días que la guardia no sacó. Son señales, no fuentes del registro: no llevan
+    código F-n y el Criterio nunca las cuenta como respaldo."""
+    try:
+        sys.path.insert(0, str(ROOT / "research" / "black_horse"))
+        import black_horse as _bh
+        lista = _bh.para_mu()
+        solidez = _bh.SOLIDEZ
+    except Exception:
+        return []
+    out = []
+    for s in lista:
+        if s["nodo"] not in titulos:
+            continue
+        sol = solidez.get(s["solidez"], s["solidez"]).split(" (")[0]
+        texto = (f"{s['que']} Lo dice {s['quien']}, publicado el {s['fecha_publicacion']}. Solidez: {sol}; es una "
+                 f"señal reciente, no una fuente verificada del registro. Qué cambia: {s['que_cambia']} "
+                 f"Enlace: {s['enlace']}")
+        out.append({"k": "node", "node": s["nodo"], "titulo": titulos[s["nodo"]],
+                    "seccion": f"🐎 Señal reciente {s['id']} ({s['fecha_publicacion']})", "texto": texto[:MAX]})
+    return out
+
+
 def split_node(stem, text):
     title = node_title(text, stem)
     parts, head, buf = [], title, []
@@ -450,12 +475,14 @@ def separar_restringido(data):
 
 
 def main():
-    chunks, tesis = [], {}
+    chunks, tesis, titulos = [], {}, {}
     for p in sorted(NODES.glob("*.md")):
         raw = p.read_text(encoding="utf-8")
         raw = re.sub(r"^> \*\*🔒 Privacidad RIMAC.*\n(?:>.*\n)*\n?", "", raw, flags=re.M)  # etiqueta, no conocimiento
         tesis[p.stem] = tesis_nodo(p.stem, raw)
+        titulos[p.stem] = node_title(raw, p.stem)
         chunks += split_node(p.stem, raw)
+    chunks += senales_black_horse(titulos)
     fuentes = ledger_rows()
     tens, disc = grafo(fuentes)
     rub = json.loads(RUBRICA.read_text(encoding="utf-8"))["dimensiones"]
