@@ -121,14 +121,14 @@ def senales_black_horse(titulos):
 
 
 def senales_panel(titulos):
-    """Datos del panel «Señales» de la página: las señales vigentes de Black Horse con todos sus campos y los temas que
-    vigila, para navegar el banco por tema. Viaja aparte de los fragmentos para que la página nunca las mezcle con las
+    """Datos del panel «Señales» de la página: las señales vigentes de Black Horse con todos sus campos, las que ya no
+    cuentan para Mu (con su estado, desde cuándo y por qué) y los temas que vigila, para navegar el banco por tema. Viaja aparte de los fragmentos para que la página nunca las mezcle con las
     fuentes que respaldan una respuesta. La página recalcula los días que le quedan a cada una con la fecha de hoy."""
     try:
         sys.path.insert(0, str(ROOT / "research" / "black_horse"))
         import black_horse as _bh
-        lista, solidez, ventana = _bh.para_mu(), _bh.SOLIDEZ, _bh.VENTANA
-        todas = _bh.senales()
+        todas, solidez, ventana = _bh.banco(), _bh.SOLIDEZ, _bh.VENTANA
+        lista = [s for s in todas if s["cuenta_para_mu"]]
         temas = _bh.leer_json(_bh.TEMAS, {}).get("temas", [])
         buscado = _bh.leer_json(_bh.ESTADO, {}).get("buscado", {})
     except Exception:
@@ -151,29 +151,11 @@ def senales_panel(titulos):
     out_s.sort(key=lambda s: (s["fecha_publicacion"], s["id"]), reverse=True)
     # Banco: ninguna señal desaparece (regla del usuario, 2026-12-12). Las que ya no cuentan como vigentes viajan
     # aparte, con su estado, la fecha del cambio y qué las reemplazó, para consultarlas por tema. Nunca llegan a las
-    # respuestas de Mu: los fragmentos salen solo de para_mu().
-    vig = {s["id"] for s in lista}
-    out_b = []
-    for s in todas:
-        if s["id"] in vig:
-            continue
-        est, fecha, motivo = s.get("estado", ""), s.get("estado_fecha", ""), s.get("motivo", "")
-        if est in ("", "vigente"):
-            if s.get("reemplazada_por"):
-                est = "reemplazada"
-            elif not s.get("en_mu", True):
-                est, motivo = "descartada", motivo or "La guardia la sacó de Mu porque empeoraba la búsqueda."
-            else:
-                est = "vencida"
-        if est == "reemplazada" and not fecha:
-            fecha = next((x.get("encontrada", "") for x in todas if x["id"] == s.get("reemplazada_por")), "")
-        if est == "vencida" and not fecha:
-            fecha = (dt.date.fromisoformat(s["fecha_publicacion"]) + dt.timedelta(days=ventana)).isoformat()
-        if not s.get("tema_id") or est not in ("reemplazada", "vencida", "descartada"):
-            continue
-        out_b.append({**{k: s.get(k) for k in campos}, "nodo_titulo": titulos.get(s["nodo"], s["nodo"]),
-                      "solidez_txt": solidez.get(s["solidez"], s["solidez"]), "estado": est, "estado_fecha": fecha,
-                      "reemplazada_por": s.get("reemplazada_por", ""), "motivo": motivo})
+    # respuestas de Mu: los fragmentos salen solo de las vigentes.
+    out_b = [{**{k: s.get(k) for k in campos}, "nodo_titulo": titulos.get(s["nodo"], s["nodo"]),
+              "solidez_txt": solidez.get(s["solidez"], s["solidez"]), "estado": s["estado"], "estado_fecha": s.get("desde", ""),
+              "reemplazada_por": s.get("reemplazada_por", ""), "motivo": s.get("estado_motivo", "")}
+             for s in todas if not s["cuenta_para_mu"] and s.get("tema_id")]
     out_b.sort(key=lambda s: (s["estado_fecha"] or s["fecha_publicacion"], s["id"]), reverse=True)
     return {"ventana": ventana, "temas": out_t, "lista": out_s, "banco": out_b}
 

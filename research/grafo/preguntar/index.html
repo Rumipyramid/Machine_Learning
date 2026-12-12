@@ -367,7 +367,7 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
 
   <section class="sn" id="senales" aria-labelledby="sn-t" hidden>
     <div class="sn-h"><h2 id="sn-t" tabindex="-1">SEÑALES</h2><span id="sn-n">—</span></div>
-    <p class="sn-in">Hechos recientes que <b>Black Horse</b> busca cada 2 días sobre lo que más se le pregunta a Mu. <b>No respaldan respuestas</b>: avisan qué podría cambiar. A los 60 días de publicada, o si otra la reemplaza, una señal deja de contar para Mu y pasa al banco: no se borra.</p>
+    <p class="sn-in">Hechos recientes que <b>Black Horse</b> busca cada 2 días sobre lo que más se le pregunta a Mu. <b>No respaldan respuestas</b>: avisan qué podría cambiar. A los 60 días de publicada, si otra la reemplaza o si se descarta, una señal deja de contar para Mu y pasa al banco: no se borra.</p>
     <div class="sn-temas" id="sn-temas" role="group" aria-label="Banco de señales por tema"></div>
     <article class="sn-det" id="sn-det" aria-labelledby="sn-q"></article>
     <div class="sn-ban"><h3 id="sn-bt">BANCO</h3><ul class="sn-lista" id="sn-lista"></ul></div>
@@ -1712,7 +1712,7 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
 
   // ---------- Señales (Black Horse): panel aparte de las respuestas; una señal nunca es respaldo ----------
   const SN = { d: null, tema: "", sel: "", lista: [], banco: [] };
-  const EST = { reemplazada: "Reemplazada", vencida: "Vencida", descartada: "Descartada" };
+  const EST = { reemplazada: "Reemplazada", vencida: "Vencida", retirada: "Retirada", descartada: "Descartada" };
   const todasSn = () => SN.lista.concat(SN.banco);
   const SOL = { oficial: [4, "Oficial"], metodo: [3, "Con método"], prensa: [2, "Prensa"], social: [1, "Social"] };
   const fUTC = s => { const [y, m, d] = String(s).split("-").map(Number); return Date.UTC(y, m - 1, d); };
@@ -1761,7 +1761,7 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
       const i = enTema.indexOf(s), pronto = !s.estado && s.quedan <= 10, pct = Math.max(4, Math.round(100 * s.quedan / S.ventana));
       const nueva = s.reemplazada_por && todasSn().find(x => x.id === s.reemplazada_por);
       const porque = s.estado === "reemplazada" ? (s.reemplazada_por ? `La dejó vieja ${esc(s.reemplazada_por)}${nueva ? `, ${nueva.estado ? "que tampoco está vigente" : "vigente"}` : ""}.` : "Otra señal la dejó vieja.")
-        : s.estado === "vencida" ? `Cumplió ${S.ventana} días desde que se publicó.` : esc(s.motivo || "Se descartó tras revisarla.");
+        : s.estado === "vencida" ? `Cumplió ${S.ventana} días desde que se publicó.` : s.estado === "retirada" ? `La guardia la retiró porque empeoraba lo que Mu encuentra.${s.motivo ? ` ${esc(s.motivo)}` : ""}` : esc(s.motivo || "Se descartó tras revisarla.");
       const cab = s.estado ? `<p class="sn-estado">${EST[s.estado] || esc(s.estado)}${s.estado_fecha ? ` el ${fFecha(fUTC(s.estado_fecha), true)}` : ""} · ya no cuenta para Mu <span>${porque}</span>${nueva ? `<button type="button" class="ghost" data-ver="${esc(nueva.id)}">VER ${esc(nueva.id)}</button>` : ""}</p>` : "";
       const vida = s.estado ? `<div><dt>Estado</dt><dd><big>${EST[s.estado] || esc(s.estado)}</big>${s.estado_fecha ? `desde el ${fFecha(fUTC(s.estado_fecha), true)}` : ""}</dd></div>`
         : `<div class="${pronto ? "alerta-v" : ""}"><dt>Le quedan en Mu</dt><dd><big>${s.quedan} día${s.quedan > 1 ? "s" : ""}</big><div class="vida" role="img" aria-label="${s.quedan} de ${S.ventana} días"><span style="width:${pct}%"></span></div>sale el ${fFecha(s.sale, true)}</dd></div>`;

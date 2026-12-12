@@ -3,7 +3,19 @@
 
 Corre cada 2 días como rutina programada (instrucciones en research/black_horse/PROMPT_RUTINA.md).
 Una señal es un hecho publicado en los últimos 60 días, con fuente, fecha, solidez, tema y nodo de Mu.
-Vive en research/black_horse/senales.json (IDs B-n) y se ve en SENALES.md. No escribe en el registro de
+Vive en research/black_horse/senales.json (IDs B-n) y se ve en SENALES.md.
+
+Banco de señales (regla de Alejandro, 2026-12-12: "Las señales no deben desaparecer, deben ir a un banco de
+señales"): ninguna señal se borra. Cada una tiene un estado, y solo las vigentes cuentan para las respuestas de Mu:
+  vigente      publicada hace menos de 60 días y sin otro estado
+  vencida      cumplió 60 días (se calcula con la fecha; no se guarda)
+  reemplazada  otra señal más nueva la dejó vieja (`reemplazada_por`)
+  retirada     la guardia la sacó porque Mu buscaba peor con ella
+  descartada   una persona la descartó a mano, con motivo
+Los tres últimos se guardan en `estado`, `estado_fecha`, `estado_motivo` (y `reemplazada_por`). `banco()` da todas
+con su estado calculado; `para_mu()` da solo las vigentes. `restaurar` deshace reemplazada, retirada o descartada.
+
+No escribe en el registro de
 fuentes (research/fuentes/codice.md), ni en los nodos, ni en los archivos de El Lobo: Mu la lee como
 "señal reciente" en el corpus, y una señal nunca cuenta como respaldo en el Criterio.
 
@@ -18,7 +30,10 @@ Solo stdlib.
   buscado TEMA_ID            marca el tema como buscado hoy, haya encontrado o no
   resumen [--desde FECHA]    señales guardadas desde una fecha (por defecto, hoy) y si vale avisar
   guardia                    corre la búsqueda del examen sin dejar rastro; si Mu encuentra peor que en la
-                             última corrida registrada, saca de Mu las señales de hoy
+                             última corrida registrada, pasa al banco como retiradas las señales de hoy
+  banco [--tema T] [--json]  todas las señales con su estado (vigentes y las que ya no cuentan para Mu)
+  descartar B-n --motivo …   la deja en el banco como descartada; ya no cuenta para Mu
+  restaurar B-n              vuelve a contarla para Mu si aún no vence (deshace reemplazada, retirada o descartada)
   check                      valida senales.json (lo corre la CI)
   md                         regenera SENALES.md
 """
@@ -65,6 +80,12 @@ EFECTOS = {
     "actualiza": "actualiza una cifra o fecha que Mu tiene",
     "amplia": "agrega algo que Mu no tenía",
 }
+ESTADOS = {"vigente": "cuenta para las respuestas de Mu",
+           "vencida": "cumplió 60 días desde su publicación",
+           "reemplazada": "una señal más nueva la dejó vieja",
+           "retirada": "la guardia la sacó porque Mu buscaba peor con ella",
+           "descartada": "se descartó a mano"}
+GUARDADOS = ("reemplazada", "retirada", "descartada")   # estados que se guardan; los otros se calculan
 CORRIDA_PERDIDA = 3   # días sin corrida guardada antes de avisar
 NUMEROS = {w: str(i) for i, ws in enumerate([
     "cero zero", "uno una one", "dos two", "tres three", "cuatro four", "cinco five", "seis six", "siete seven",
@@ -326,11 +347,11 @@ def guardar(s, todas, verificada=False):
          "cita": s["cita"], "preprint": bool(s.get("preprint")), "reemplaza": s.get("reemplaza", ""),
          "registro": s.get("registro", ""),
          "al_codice": bool(s.get("al_codice")) and s["solidez"] in ("oficial", "metodo"),
-         "encontrada": s["encontrada"], "verificada": hoy().isoformat() if verificada else "", "en_mu": True}
+         "encontrada": s["encontrada"], "verificada": hoy().isoformat() if verificada else ""}
     if s["reemplaza"]:
         for x in todas:
             if x["id"] == s["reemplaza"]:
-                x["en_mu"], x["reemplazada_por"] = False, s["id"]
+                poner_estado(x, "reemplazada", f"la dejó vieja {s['id']}", reemplazada_por=s["id"])
     todas.append(s)
     return s, [], avisos
 
@@ -404,14 +425,83 @@ def cmd_resumen(a):
     print(f"{len(nuevas)} señales desde {desde} ({len(fuertes)} oficiales o con método que contradicen o actualizan a Mu)")
     for s in nuevas:
         print(f"- {s['id']} [{s['solidez']}] {s['tema_id']} · {s['fecha_publicacion']} · {s['quien']}: {s['que']}"
-              f" → {s['que_cambia']}" + ("" if s["en_mu"] else " (fuera de Mu por la guardia)"))
+              f" → {s['que_cambia']}" + ("" if estado(s) == "vigente" else f" ({estado(s)}, en el banco)"))
     print("avisar: " + ("sí" if fuertes else "no (nada oficial o con método que contradiga o actualice a Mu)"))
 
 
-def para_mu(hasta=None):
-    """Señales que Mu lee: de los últimos 60 días y no retiradas por la guardia."""
+def poner_estado(s, est, motivo, reemplazada_por=None):
+    """Pasa una señal al banco: nunca se borra, solo deja de contar para Mu."""
+    s.update({"estado": est, "estado_fecha": hoy().isoformat(), "estado_motivo": motivo})
+    if reemplazada_por:
+        s["reemplazada_por"] = reemplazada_por
+
+
+def estado(s, hasta=None):
+    if s.get("estado") in GUARDADOS:
+        return s["estado"]
     lim = ((hasta or hoy()) - dt.timedelta(days=VENTANA)).isoformat()
-    return [s for s in senales() if s.get("en_mu", True) and s["fecha_publicacion"] >= lim]
+    return "vencida" if s["fecha_publicacion"] < lim else "vigente"
+
+
+def vence(s):
+    return (dt.date.fromisoformat(s["fecha_publicacion"]) + dt.timedelta(days=VENTANA)).isoformat()
+
+
+def banco(hasta=None):
+    """Todas las señales, cada una con `estado` calculado, `cuenta_para_mu` y `desde` (fecha del estado).
+    Formato para el panel: los campos de senales.json más estos tres; ordenadas de la más nueva a la más vieja."""
+    out = []
+    for s in senales():
+        e = estado(s, hasta)
+        desde = s.get("estado_fecha") if e in GUARDADOS else (vence(s) if e == "vencida" else s["encontrada"])
+        out.append({**s, "estado": e, "cuenta_para_mu": e == "vigente", "desde": desde,
+                    "estado_motivo": s.get("estado_motivo", "") if e in GUARDADOS else ""})
+    return sorted(out, key=lambda s: (s["fecha_publicacion"], s["id"]), reverse=True)
+
+
+def para_mu(hasta=None):
+    """Señales que cuentan para las respuestas de Mu: las vigentes del banco."""
+    return [s for s in banco(hasta) if s["cuenta_para_mu"]]
+
+
+def cmd_banco(a):
+    b = [s for s in banco() if not a.tema or s["tema_id"] == a.tema]
+    if a.json:
+        print(json.dumps(b, ensure_ascii=False, indent=1))
+        return
+    c = Counter(s["estado"] for s in b)
+    print(f"{len(b)} señales en el banco: " + ", ".join(f"{c[k]} {k}" for k in ESTADOS if c[k]))
+    for s in b:
+        mot = f" · {s['estado_motivo']}" if s["estado_motivo"] else ""
+        print(f"- {s['id']} [{s['estado']} desde {s['desde']}{mot}] {s['tema_id']} · {s['fecha_publicacion']} · {s['que'][:100]}")
+
+
+def una(todas, sid):
+    x = next((s for s in todas if s["id"] == sid), None)
+    if not x:
+        sys.exit(f"no hay ninguna señal {sid}")
+    return x
+
+
+def cmd_descartar(a):
+    todas = senales()
+    x = una(todas, a.id)
+    if len(a.motivo.strip()) < 10:
+        sys.exit("di por qué se descarta (10 caracteres o más)")
+    poner_estado(x, "descartada", a.motivo.strip())
+    guardar_json(SENALES, todas)
+    escribir_md()
+    print(f"ok: {a.id} queda en el banco como descartada; ya no cuenta para Mu")
+
+
+def cmd_restaurar(a):
+    todas = senales()
+    x = una(todas, a.id)
+    for k in ("estado", "estado_fecha", "estado_motivo", "reemplazada_por"):
+        x.pop(k, None)
+    guardar_json(SENALES, todas)
+    escribir_md()
+    print(f"ok: {a.id} vuelve a estar {estado(x)}")
 
 
 def cmd_guardia(a):
@@ -454,12 +544,13 @@ def sacar_de_mu(razon):
     todas = senales()
     n = 0
     for s in todas:
-        if s["encontrada"] == hoy().isoformat() and s.get("en_mu", True):
-            s["en_mu"], n = False, n + 1
+        if s["encontrada"] == hoy().isoformat() and estado(s) == "vigente":
+            poner_estado(s, "retirada", razon)
+            n += 1
     guardar_json(SENALES, todas)
     escribir_md()
     subprocess.run([sys.executable, str(RAIZ / "research/grafo/preguntar/build_corpus.py")], capture_output=True)
-    print(f"FALLA: {razon}. Saqué de Mu las {n} señales de hoy; quedan guardadas en senales.json.")
+    print(f"FALLA: {razon}. Pasé al banco como retiradas las {n} señales de hoy: siguen guardadas, ya no cuentan para Mu.")
     sys.exit(1)
 
 
@@ -471,9 +562,19 @@ def cmd_check(a):
             err.append(f"id repetido o mal formado: {s.get('id')}")
         ids.add(s.get("id"))
         err += [f"{s.get('id')}: {e}" for e in validar(s, todas, nuevo=False)]
+        if "en_mu" in s:
+            err.append(f"{s['id']}: campo viejo en_mu; usa estado")
+        if s.get("estado") and s["estado"] not in GUARDADOS:
+            err.append(f"{s['id']}: estado {s['estado']!r} no se guarda (vigente y vencida se calculan)")
+        if s.get("estado") and not s.get("estado_fecha"):
+            err.append(f"{s['id']}: estado sin estado_fecha")
+        if s.get("estado") == "reemplazada" and s.get("reemplazada_por") not in {x["id"] for x in todas}:
+            err.append(f"{s['id']}: reemplazada por {s.get('reemplazada_por')!r}, que no existe")
     if err:
         sys.exit("señales de Black Horse con problemas:\n- " + "\n- ".join(err))
-    print(f"ok: {len(todas)} señales de Black Horse, {len(para_mu())} visibles en Mu")
+    c = Counter(s["estado"] for s in banco())
+    print(f"ok: {len(todas)} señales en el banco de Black Horse, {c['vigente']} vigentes en Mu"
+          + "".join(f", {c[k]} {k}s" for k in ESTADOS if k != "vigente" and c[k]))
 
 
 # ---------- vista legible ----------
@@ -488,14 +589,10 @@ def nombre_tema(tema_id):
     return tema_id.replace("_", " ")
 
 
-def dias_en_mu(s):
-    if not s.get("en_mu", True):
-        return None
-    return VENTANA - (hoy() - dt.date.fromisoformat(s["fecha_publicacion"])).days
 
 
 def escribir_md():
-    todas = sorted(senales(), key=lambda s: (s["fecha_publicacion"], s["id"]), reverse=True)
+    todas = banco()
     est = leer_json(ESTADO, {})
     temas = [f["tema_id"] for f in leer_json(TEMAS, {}).get("temas", [])]
     temas += [k for k in dict.fromkeys(s["tema_id"] for s in todas) if k not in temas]
@@ -508,12 +605,13 @@ def escribir_md():
         if not mias:
             bloques.append(cab + ("\nBuscado sin novedades que valgan la pena.\n" if busc else ""))
             continue
-        items = []
+        items, viejas = [], []
         for s in mias:
-            d = dias_en_mu(s)
-            vida = (f"en Mu {d} días más" if d and d > 0 else "ya salió de Mu por antigüedad") if d is not None else (
-                f"fuera de Mu: la dejó vieja {s['reemplazada_por']}" if s.get("reemplazada_por") else
-                "fuera de Mu: la sacó la guardia")
+            if s["estado"] == "vigente":
+                d = (dt.date.fromisoformat(vence(s)) - hoy()).days
+                vida = f"vigente: cuenta para Mu {d} {'día' if d == 1 else 'días'} más"
+            else:
+                vida = f"{s['estado']} desde el {s['desde']}: {s['estado_motivo'] or ESTADOS[s['estado']]}; ya no cuenta para Mu"
             sol = SOLIDEZ[s["solidez"]].split(" (")[0] + (" · preprint, sin revisión por pares" if s.get("preprint") else "")
             ef = EFECTOS.get(s.get("efecto", ""), "efecto sin marcar")
             lineas = [f"### {s['id']} · {s.get('efecto') or 'sin efecto marcado'} · {s['quien'].split(',')[0]}, {s['fecha_publicacion']}",
@@ -531,18 +629,25 @@ def escribir_md():
             ver = f"verificada en la página el {s['verificada']}" if s.get("verificada") else "sin verificar en la página"
             reg = f" · registro {s['registro']}" if s.get("registro") else (" · propuesta al registro de fuentes" if s.get("al_codice") else "")
             lineas.append(f"- **Estado:** encontrada el {s['encontrada']} · {ver} · {vida}{reg}")
-            items.append("\n".join(lineas))
-        bloques.append(cab + "\n" + "\n\n".join(items) + "\n")
+            if s["estado"] != "vigente":
+                lineas[0] = "#" + lineas[0]
+            (items if s["estado"] == "vigente" else viejas).append("\n".join(lineas))
+        cuerpo = "\n\n".join(items) if items else "Sin señales vigentes."
+        if viejas:
+            cuerpo += f"\n\n**En el banco, ya no cuentan para Mu ({len(viejas)}):**\n\n" + "\n\n".join(viejas)
+        bloques.append(cab + "\n" + cuerpo + "\n")
     SENALES_MD.write_text(f"""# 🐎 Black Horse: señales recientes sobre lo más consultado en Mu
 
 > Generado por `python research/black_horse/black_horse.py md`; no editarlo a mano (la fuente es `senales.json`).
 > Una señal es un hecho publicado en los últimos {VENTANA} días sobre uno de los temas más consultados en Mu. Mu la lee
-> como "señal reciente" mientras tenga menos de {VENTANA} días y **nunca cuenta como respaldo** en el Criterio. Las de
-> solidez oficial o con método marcadas para el registro de fuentes esperan que `cronista` las registre.
+> como "señal reciente" mientras está vigente y **nunca cuenta como respaldo** en el Criterio. **Ninguna señal se
+> borra:** al vencer, ser reemplazada, retirada por la guardia o descartada, queda en este banco con su estado y deja
+> de contar para Mu. Las de solidez oficial o con método marcadas para el registro de fuentes esperan que `cronista`
+> las registre.
 
 **Solidez:** {" · ".join(v.split(" (")[0] for v in SOLIDEZ.values())}. **Efecto:** contradice, actualiza o amplía lo que Mu dice.
 
-*Última corrida guardada: {est.get('ultima_corrida', 'ninguna')} · {len(todas)} señales guardadas · {len(para_mu())} visibles en Mu.*
+*Última corrida guardada: {est.get('ultima_corrida', 'ninguna')} · {len(todas)} señales en el banco · {sum(s['cuenta_para_mu'] for s in todas)} vigentes en Mu.*
 
 {chr(10).join(bloques)}""", encoding="utf-8")
 
@@ -563,6 +668,11 @@ def main():
     p = sp.add_parser("resumen"); p.add_argument("--desde"); p.set_defaults(f=cmd_resumen)
     sp.add_parser("guardia").set_defaults(f=cmd_guardia)
     sp.add_parser("check").set_defaults(f=cmd_check)
+    p = sp.add_parser("banco"); p.add_argument("--tema"); p.add_argument("--json", action="store_true")
+    p.set_defaults(f=cmd_banco)
+    p = sp.add_parser("descartar"); p.add_argument("id"); p.add_argument("--motivo", required=True)
+    p.set_defaults(f=cmd_descartar)
+    p = sp.add_parser("restaurar"); p.add_argument("id"); p.set_defaults(f=cmd_restaurar)
     sp.add_parser("md").set_defaults(f=lambda a: (escribir_md(), print("ok: SENALES.md")))
     a = ap.parse_args()
     a.f(a)

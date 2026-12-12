@@ -61,7 +61,7 @@ Bóveda persistente que Claude Code carga al iniciar cualquier sesión sobre
 | `research/lobo/opinion_experto.md` | Opinión de negocio acumulada de "El Lobo" | Tesis (con retos) + Oportunidades + Riesgos + 🧠 24 heurísticas madre (generadas por `lobo.py madres`) + Bitácora corta; ver el proceso diario más abajo |
 | `research/lobo/fuentes_leidas_lobo.md` | Registro de qué fuentes ya leyó a fondo El Lobo para intuición | Evita repetir lectura; independiente del `revision_profunda.md` de `cronista` (ver sección abajo) |
 | `research/lobo/lobo.py` · `retos.md` · `predicciones.md` · `intuiciones_casos.md` · `madres.json` · `pendientes_cronista.md` · `aportes_mu.md` · `PROMPT_RUTINA.md` | Mecanismo de corrección de El Lobo (2026-12-05) y de cómo alimenta a Mu (2026-12-11) | `lobo.py estado/reto/sorteo/madres/cerrar` y `pendientes/leida/aporte/destino/cita/vigencia/guardia` (ver "El Lobo alimenta a Mu"); retos diarios a sus tesis, predicciones con vencimiento y calibración, 360 casos de lectura agrupados en 24 heurísticas madre, cola de avisos para `cronista`, prompt de la rutina |
-| `research/black_horse/` (`black_horse.py`, `senales.json` → `SENALES.md`, `PROMPT_RUTINA.md`) | **Black Horse** (2026-12-12): rutina cada 2 días que busca señales recientes (últimos 60 días) sobre los 5 temas más consultados en Mu | `black_horse.py temas|turno|entrega|senal|buscado|resumen|guardia|check|md`; ver "Black Horse" abajo. No toca el registro de fuentes, los nodos ni a El Lobo |
+| `research/black_horse/` (`black_horse.py`, `senales.json` → `SENALES.md`, `PROMPT_RUTINA.md`) | **Black Horse** (2026-12-12): rutina cada 2 días que busca señales recientes (últimos 60 días) sobre los 5 temas más consultados en Mu | `black_horse.py temas|turno|entrega|senal|buscado|resumen|banco|descartar|restaurar|guardia|check|md`; ver "Black Horse" abajo. No toca el registro de fuentes, los nodos ni a El Lobo |
 | `.claude/skills/lapuerta/` | Skill `/lapuerta`: generar + simular usuarios sintéticos | Autocontenido (incluye generador, ipf, validate, simulate_rules) |
 | `.claude/skills/cerrajero/` | Skill `/cerrajero`: barrido incremental (grupos de 5) de literatura 🟢A del códice para el modelo `lapuerta` | Nunca aplica solo — memoria en `research/updates/cerrajero_barrido_estado.json`, siempre pregunta antes de tocar el modelo |
 | `.claude/skills/edipo2/` | Skill `/edipo2`: oráculo personal (I Ching + astros sobre Lima + tarot de Marsella en clave junguiana) cruzado con lo que se sabe del usuario | Autocontenido (solo stdlib); efemérides calculadas en local; no persiste lecturas salvo pedido explícito |
@@ -379,18 +379,27 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
   en el registro de fuentes, en los nodos, en `alma.md` ni en `research/lobo/`. Si una señal oficial o con método
   debería entrar al registro, queda marcada `al_codice` y la revisión de los lunes la propone (`revision_semanal.py`
   la lista en `black_horse.propuestas_al_registro`); la registra `cronista`, con la autorización de siempre.
-- **Cómo llega a Mu:** `build_corpus.py` agrega cada señal de los últimos 60 días como fragmento del nodo que toca,
-  con la sección "🐎 Señal reciente B-n". Al cumplir 60 días sale de Mu sola. No lleva código `F-n`, así que el
-  Criterio nunca la cuenta como respaldo.
+- **Cómo llega a Mu:** `build_corpus.py` agrega cada señal vigente como fragmento del nodo que toca, con la sección
+  "🐎 Señal reciente B-n". No lleva código `F-n`, así que el Criterio nunca la cuenta como respaldo.
+- **Banco de señales (regla del usuario, 2026-12-12: "Las señales no deben desaparecer, deben ir a un banco de
+  señales"):** ninguna señal se borra. Cada una tiene un estado: vigente (cuenta para Mu), vencida (cumplió 60 días),
+  reemplazada (otra más nueva la dejó vieja, `reemplazada_por`), retirada (la sacó la guardia) o descartada (a mano,
+  con motivo). Vigente y vencida se calculan con la fecha; las otras tres se guardan con `estado`, `estado_fecha` y
+  `estado_motivo`. Solo cambia si cuenta para las respuestas de Mu: todas siguen consultables por tema con
+  `black_horse.py banco [--tema] [--json]` y en `SENALES.md`. `banco()` es el formato para el panel Señales;
+  `descartar B-n --motivo` y `restaurar B-n` cambian el estado a mano.
 - **Panel «Señales» en Pregúntale a Mu (2026-12-12, pedido del usuario):** `build_corpus.py` lleva además
-  `senales` en `mu-corpus.json` (las vigentes con todos sus campos + los 5 temas vigilados con consultas y fecha de
-  búsqueda). La página muestra una señal con detalle (qué pasó, quién, fecha, solidez, días que le quedan, qué cambia,
-  nodo, enlace) y el banco filtrable por tema, en un panel aparte de las respuestas; los días se recalculan en el
-  navegador con la fecha de hoy. **Banco (regla del usuario, 2026-12-12: «Las señales no deben desaparecer»):** las reemplazadas, vencidas o descartadas viajan en `senales.banco` con `estado`, `estado_fecha`, `reemplazada_por` y `motivo` (si `senales.json` no trae `estado`, se deduce: `reemplazada_por` → reemplazada; `en_mu: false` sin reemplazo → descartada; más de 60 días → vencida) y el panel las muestra por tema en un bloque aparte, «Fuera de vigencia», que dice que ya no cuentan para Mu. Nunca entran a los fragmentos ni al aviso bajo una respuesta. Bajo una respuesta que buscó en un nodo con señales sale un aviso de borde
-  discontinuo («fuera del respaldo») que lleva al panel. Para que una señal nueva aparezca: guardar en `senales.json`,
-  `python research/grafo/preguntar/build_corpus.py` y republicar `mu-corpus.json` (solo ese archivo) en el artefacto.
+  `senales` en `mu-corpus.json`: las vigentes (`lista`), las que ya no cuentan (`banco`, de `black_horse.banco()` con
+  `estado`, `desde`, `estado_motivo` y `reemplazada_por`) y los 5 temas vigilados con consultas y fecha de búsqueda. La
+  página muestra una señal con detalle (qué pasó, quién, fecha, solidez, días que le quedan, qué cambia, nodo, enlace) y
+  el banco filtrable por tema, en un panel aparte de las respuestas; los días se recalculan en el navegador con la fecha
+  de hoy. Las que ya no cuentan salen en un bloque aparte, «Fuera de vigencia», con su estado (reemplazada, vencida,
+  retirada por la guardia o descartada); nunca entran al aviso bajo una respuesta. Bajo una respuesta que buscó en un
+  nodo con señales vigentes sale un aviso de borde discontinuo («fuera del respaldo») que lleva al panel. Para que una
+  señal nueva aparezca: guardar en `senales.json`, `python research/grafo/preguntar/build_corpus.py` y republicar
+  `mu-corpus.json` (solo ese archivo) en el artefacto.
 - **Guardia:** `black_horse.py guardia` corre la búsqueda del examen sin dejar rastro; si Mu encuentra peor que en la
-  última corrida registrada, saca de Mu las señales del día (quedan guardadas con `en_mu: false`).
+  última corrida registrada, pasa las señales del día al banco como retiradas (siguen guardadas).
 - **Informe:** si no hay nada que valga, la corrida termina con «Black Horse: sin señales que valgan la pena». Si hay,
   una línea y hasta 3 viñetas: qué pasó, quién y cuándo, solidez y qué cambia para él. **Aviso (decisión del usuario,
   2026-12-12):** solo se le avisa si al menos una señal es oficial o con método y contradice o actualiza a Mu; la
