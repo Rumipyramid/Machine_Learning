@@ -1,6 +1,6 @@
 # Prompt de la rutina de Black Horse (cada 2 días)
 
-> Texto para pegar en la tarea programada que dispara a Black Horse. Versión del 2026-12-12 (c): la rutina busca y entrega; una sesión fija con acceso al repositorio verifica y guarda. Si este archivo y
+> Texto para pegar en la tarea programada que dispara a Black Horse. Versión del 2026-12-12 (d): la rutina busca y entrega; una sesión fija con acceso al repositorio verifica y guarda. Si este archivo y
 > `CLAUDE.md` §"Black Horse" difieren, manda `CLAUDE.md`.
 
 ---
@@ -38,7 +38,7 @@ PASOS:
    - `efecto`: `contradice` (dice lo contrario de lo que Mu dice), `actualiza` (cambia una cifra o fecha que Mu tiene) o `amplia` (agrega algo que Mu no tenía);
    - `nodo_dice`: con `contradice` o `actualiza`, la frase del nodo que la señal cambia, copiada letra por letra del nodo (30 caracteres o más). Si no encuentras esa frase, el efecto es `amplia`;
    - `que_cambia`: qué cambia para Mu o para una decisión, en una línea (máximo 260 caracteres). Tiene que seguirse de `que` y de `nodo_dice`: no saltes de un dato de una empresa a una conclusión sobre todo un mercado;
-   - `reemplaza`: si la señal deja vieja a una ya guardada del mismo tema (por ejemplo, el comunicado siguiente del ENFEN), su `B-n` (el turno te las muestra). La vieja sale de Mu;
+   - `reemplaza`: si la señal deja vieja a una ya guardada del mismo tema (por ejemplo, el comunicado siguiente del ENFEN), su `B-n` (el turno te las muestra). La vieja no se borra: pasa al banco de señales como reemplazada y deja de contar para Mu;
    - `al_codice`: `true` solo si la solidez es oficial o con método y la fuente debería entrar al registro de fuentes. No la registras tú: queda como propuesta para la revisión de los lunes;
    - `registro`: déjalo vacío. Para lo social, agrega `social` con los campos que pide `research/grafo/registro_social.py agregar`; la sesión fija lo registra y pone el `S-n`. Una señal social nunca es respaldo.
 6. Informe final. No intentes guardar en el repositorio: esta rutina no tiene permiso de escritura. Termina con:

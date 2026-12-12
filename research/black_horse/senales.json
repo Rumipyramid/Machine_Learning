@@ -17,8 +17,7 @@
     "registro": "",
     "al_codice": true,
     "encontrada": "2026-12-12",
-    "verificada": "2026-12-12",
-    "en_mu": true
+    "verificada": "2026-12-12"
   },
   {
     "id": "B-2",
@@ -38,8 +37,7 @@
     "registro": "",
     "al_codice": true,
     "encontrada": "2026-12-12",
-    "verificada": "2026-12-12",
-    "en_mu": true
+    "verificada": "2026-12-12"
   },
   {
     "id": "B-3",
@@ -59,7 +57,6 @@
     "registro": "",
     "al_codice": false,
     "encontrada": "2026-12-12",
-    "verificada": "2026-12-12",
-    "en_mu": true
+    "verificada": "2026-12-12"
   }
 ]
