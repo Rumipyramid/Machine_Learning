@@ -402,3 +402,6 @@
 | F-1116 | 🟠 D | 2026-12-11 | Intuición 376 — «en deterioro» para el reasegurador es poder de negociación para el comprador (prensa especializada y F-1308; lectura débil) |
 | F-1134 | 🔵 B | 2026-12-11 | Intuición 377 — el sprint de diseño enseña pero no sube la intención de adoptar (resumen IRVAPP y CORDIS; lectura débil) |
 | F-1125 | 🟢 A | 2026-12-11 | Intuición 378 — la fricción de comparar pesa más que la información disponible (ficha y resumen NBER; lectura débil) |
+| F-1117 | 🟠 D | 2026-12-12 | Intuición 379 — el piso de «al menos 10%» lo supera el consenso a medida que llega la renovación (notas de prensa especializada; lectura débil) |
+| F-1132 | 🔵 B | 2026-12-12 | Intuición 380 — experimentar temprano rinde más que experimentar mucho; desempeño autodeclarado (resumen y repositorios; lectura débil) |
+| F-1041 | 🟢 A | 2026-12-12 | Intuición 381 — el co-diseño mejora la aceptación, no todavía la salud: 4 de 17 resultados (resumen en PMC; lectura débil) |

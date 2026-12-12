@@ -9,7 +9,8 @@
       "recientes": null,
       "puntaje": 16,
       "nodo": "diseno-estrategico-organizacional",
-      "nodo_por": "palabras del tema"
+      "nodo_por": "palabras del tema",
+      "etiqueta": "Relevancia actual del diseño estratégico"
     },
     {
       "tema_id": "efectividad_nudges_comportamiento",
@@ -18,7 +19,8 @@
       "recientes": null,
       "puntaje": 10,
       "nodo": "behavioral-design-estado-disciplina",
-      "nodo_por": "palabras del tema"
+      "nodo_por": "palabras del tema",
+      "etiqueta": "Efectividad de los nudges"
     },
     {
       "tema_id": "fenomeno_el_nino_impacto_personas",
@@ -27,7 +29,8 @@
       "recientes": null,
       "puntaje": 3,
       "nodo": "fenomeno-el-nino-impacto-personas",
-      "nodo_por": "palabras del tema"
+      "nodo_por": "palabras del tema",
+      "etiqueta": "El Niño y su impacto en las personas"
     },
     {
       "tema_id": "ia_sycophancy_adulacion_sesgo",
@@ -36,7 +39,8 @@
       "recientes": null,
       "puntaje": 3,
       "nodo": "conducta-humano-ia",
-      "nodo_por": "palabras del tema"
+      "nodo_por": "palabras del tema",
+      "etiqueta": "Adulación y sesgos de la IA"
     },
     {
       "tema_id": "validez_predictiva_autocontrol_temprano",
@@ -45,7 +49,8 @@
       "recientes": null,
       "puntaje": 3,
       "nodo": "fenomenos-psicologicos",
-      "nodo_por": "palabras del tema"
+      "nodo_por": "palabras del tema",
+      "etiqueta": "Autocontrol temprano y lo que predice"
     }
   ]
 }
