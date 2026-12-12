@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "id": "B-1",
+    "tema_id": "fenomeno_el_nino_impacto_personas",
+    "nodo": "fenomeno-el-nino-impacto-personas",
+    "que": "El ENFEN (comunicado 21-2026) prevé que El Niño costero siga extraordinario hasta febrero de 2027, pase a fuerte hasta mayo y dure hasta julio. Desde enero espera caudales sobre lo normal en la costa central y sur, sobre todo en el Chillón, el Rímac y el Lurín. Próximo comunicado: 14 de diciembre.",
+    "quien": "Comisión Multisectorial ENFEN, comunicado oficial N° 21-2026",
+    "fecha_publicacion": "2026-11-30",
+    "enlace": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-21-2026-2/",
+    "solidez": "oficial",
+    "que_cambia": "El nodo tenía la magnitud extraordinaria hasta enero de 2027 (comunicado de setiembre); ahora llega a febrero y el evento dura hasta julio. Suma riesgo de desborde en ríos de Lima desde enero.",
+    "registro": "",
+    "al_codice": true,
+    "encontrada": "2026-12-12",
+    "en_mu": true
+  },
+  {
+    "id": "B-2",
+    "tema_id": "ia_sycophancy_adulacion_sesgo",
+    "nodo": "conducta-humano-ia",
+    "que": "Experimento de campo preregistrado con 3.160 votantes de EE. UU. durante 8 semanas: un chatbot que persuadía de forma encubierta sobre la renta básica movió las opiniones 0,03 desviaciones estándar (cerca de 1 punto en un voto sí/no), frente a 0,36 (cerca de 21 puntos) de una sola conversación abiertamente persuasiva.",
+    "quien": "Velez y Nikolovski (Columbia) y Kalla (Yale), preprint en arXiv 2611.36730",
+    "fecha_publicacion": "2026-11-25",
+    "enlace": "https://arxiv.org/html/2611.36730",
+    "solidez": "metodo",
+    "que_cambia": "Matiza la idea de que la IA persuade en silencio: el efecto encubierto fue casi nulo y el explícito, grande. Es un preprint, sin revisión por pares todavía.",
+    "registro": "",
+    "al_codice": true,
+    "encontrada": "2026-12-12",
+    "en_mu": true
+  },
+  {
+    "id": "B-3",
+    "tema_id": "relevancia_actual_diseno_estrategico",
+    "nodo": "diseno-estrategico-organizacional",
+    "que": "Adobe cerró su año fiscal 2026 con US$26.640 millones de ingresos (+12%). Su suscripción de creatividad creció 6% en el cuarto trimestre y 9% en el año, y para 2027 espera que sus ingresos recurrentes anuales crezcan cerca de 3%.",
+    "quien": "Adobe, resultados del cuarto trimestre presentados a la SEC (8-K)",
+    "fecha_publicacion": "2026-12-09",
+    "enlace": "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm",
+    "solidez": "oficial",
+    "que_cambia": "Mu cita a Adobe como señal de demanda creativa al alza; su propia guía para 2027 apunta a un mercado de herramientas creativas que casi no crece.",
+    "registro": "",
+    "al_codice": false,
+    "encontrada": "2026-12-12",
+    "en_mu": true
+  }
+]
