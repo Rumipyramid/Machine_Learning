@@ -11476,6 +11476,33 @@
    "autor": "Fitch Ratings (vía Reinsurance News, Insurance Journal y Captive.com)",
    "anio": "2026",
    "huerfana": true
+  },
+  {
+   "id": "F-1309",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Pennies-a-Day: The Effect of Temporal Reframing on Transaction Evaluation (*Journal of Consumer Research* 24(4):395-408; DOI 10.1086/209517)",
+   "autor": "Gourville, J. T.",
+   "anio": "1998",
+   "huerfana": true
+  },
+  {
+   "id": "F-1310",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Effects of Monetary Magnitude and Level of Aggregation on the Temporal Framing of Price (*Marketing Letters* 14(2):125-135; DOI 10.1023/",
+   "autor": "Gourville, J. T.",
+   "anio": "2003",
+   "huerfana": true
+  },
+  {
+   "id": "F-1311",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "A Model of Relative Thinking (*Review of Economic Studies* 88(1):162-191)",
+   "autor": "Bushong, B.; Rabin, M.; Schwartzstein, J.",
+   "anio": "2021",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -20636,7 +20663,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-11",
+  "generado": "2026-12-12",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -21041,6 +21068,15 @@
      "C": 7,
      "D": 7,
      "B": 5,
+     "A": 3
+    }
+   },
+   {
+    "fecha": "2026-12-12",
+    "nuevas": 3,
+    "acumuladas": 1250,
+    "AB": 3,
+    "rigor": {
      "A": 3
     }
    }
@@ -26597,7 +26633,46 @@
      "cites": 492
     },
     "fecha": "2026-12-11",
-    "commit": "10f5914",
+    "commit": "80eac60",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1250,
+    "rigor": {
+     "B": 216,
+     "A": 407,
+     "C": 289,
+     "D": 273,
+     "?": 15,
+     "E": 50
+    },
+    "nodes": 32,
+    "outputs": 5,
+    "wikilinks": 250,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1197,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 492
+    },
+    "fecha": "2026-12-12",
+    "commit": "e6ff531",
     "fuente": "git"
    }
   ],
