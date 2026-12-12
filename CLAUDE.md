@@ -345,8 +345,9 @@ algo en Mu, con `lobo.py` y registro en `research/lobo/aportes_mu.md`:
   revista, volumen, DOI verificados contra el resumen oficial, anotados con `lobo.py cita`). Lo demás queda como
   `requiere autorización`.
 - **Vigencia tras un reto:** `lobo.py vigencia` marca una ficha como reemplazada o como cifra que no debe usarse. Solo
-  puede bajar el respaldo y queda *por confirmar*: la revisión semanal de los lunes las lista en su checklist para
-  que el usuario las confirme o las revierta.
+  puede bajar el respaldo. **Cuenta desde el primer día** (decisión del usuario, 2026-12-11: "Que cuente ya"): el
+  Criterio deja de usar la ficha como respaldo en cuanto se marca. Queda *por confirmar*: la revisión semanal de los
+  lunes las lista en su checklist para que el usuario las confirme o las revierta.
 - **Guardia:** `lobo.py guardia` corre la búsqueda del examen sin navegador y sin dejar rastro en su historial; si Mu
   encuentra peor que en la última corrida registrada, se deshacen los aportes a nodos del día. Los aportes nunca tocan
   el calificador ni las preguntas del examen (`congelado.py`).
