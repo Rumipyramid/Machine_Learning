@@ -89,6 +89,21 @@ button.ghost{background:transparent;color:var(--fg);border:2px solid var(--fg);f
 .f{display:inline-block;font:700 11px var(--mono);background:var(--fg);color:var(--bg);border:0;padding:0 5px;margin:0 1px;letter-spacing:0;vertical-align:1px;cursor:pointer}
 .f:hover,.f:focus-visible{background:var(--acc);color:var(--on-acc)}
 .ev{border-top:2px solid var(--fg);padding:8px 16px;font-size:12px;color:var(--g2)}
+/* veredicto: la primera línea de cada respuesta. Naranja solo si no hay base (alerta). */
+.vd{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin:0;padding:8px 16px;border-bottom:2px solid var(--fg);font-size:13px}
+.vd b{font:900 17px/1.1 var(--display);letter-spacing:.04em}
+.vd span{flex:1 1 24ch;min-width:0}
+.vd button{font-size:12px;padding:3px 8px;background:transparent;color:var(--fg);border:2px solid var(--fg)}
+.vd.sin_base,.vd.heuristica{background:var(--acc);color:var(--on-acc)}
+.vd.sin_base button,.vd.heuristica button{color:var(--on-acc);border-color:var(--on-acc)}
+.cs{border-top:2px solid var(--fg)}
+.cs summary{cursor:pointer;list-style:none;padding:8px 14px;font:900 15px var(--display);letter-spacing:.04em}
+.cs summary::-webkit-details-marker{display:none}
+.cs summary:before{content:"▸ "}.cs[open] summary:before{content:"▾ "}
+.cs summary small{font:12px var(--mono);letter-spacing:0;color:var(--g2);margin-left:6px}
+.cs summary:hover,.cs summary:focus-visible{background:var(--fg);color:var(--bg);outline:none}
+.cs summary:hover small,.cs summary:focus-visible small{color:var(--bg)}
+.cs>.sem{border-top:2px solid var(--fg)}
 .ev b{color:var(--fg);text-transform:uppercase}
 #src{border:6px solid var(--fg);background:var(--bg);color:var(--fg);padding:0;width:min(560px,calc(100vw - 24px));max-height:80vh;overflow:auto;font:13px/1.45 var(--mono)}
 #src::backdrop{background:rgba(0,0,0,.5)}
@@ -739,14 +754,15 @@ Estado actual del cerebro (panel): ${estado}`;
   function newEntry(q) {
     const art = document.createElement("article");
     art.setAttribute("aria-busy", "true");
-    art.innerHTML = `<h2 class="q" tabindex="-1"></h2><div class="a"><div class="h"><span>01 · RESPUESTA</span></div><div class="b"><p class="think">Buscando en el cerebro</p></div><div class="cr" hidden></div><div class="tr" hidden></div><div class="sem" hidden></div><div class="ev" hidden></div><div class="mg" hidden></div></div>`;
+    art.innerHTML = `<h2 class="q" tabindex="-1"></h2><div class="a"><div class="h"><span>01 · RESPUESTA</span></div><p class="vd" hidden></p><div class="b"><p class="think">Buscando en el cerebro</p></div><div class="cr" hidden></div><div class="tr" hidden></div><details class="cs"><summary>CÓMO SE SOSTIENE <small>buscando en el cerebro…</small></summary><div class="sem" hidden></div><div class="ev" hidden></div></details><div class="mg" hidden></div></div>`;
     art.querySelector(".q").textContent = q;
     thread.prepend(art);
-    return { art, body: art.querySelector(".b"), ev: art.querySelector(".ev"), sem: art.querySelector(".sem"), cr: art.querySelector(".cr"), tr: art.querySelector(".tr"), mg: art.querySelector(".mg"), box: art.querySelector(".a") };
+    return { art, vd: art.querySelector(".vd"), cs: art.querySelector(".cs"), body: art.querySelector(".b"), ev: art.querySelector(".ev"), sem: art.querySelector(".sem"), cr: art.querySelector(".cr"), tr: art.querySelector(".tr"), mg: art.querySelector(".mg"), box: art.querySelector(".a") };
   }
   function evidence(el, r, extra) {
     const docs = [...new Set(r.nodes.map(c => c.titulo))];
     el.hidden = false;
+    const cs = el.closest(".cs"); if (cs) cs.querySelector("summary small").textContent = `buscó en ${docs.length} nodo${docs.length === 1 ? "" : "s"} y ${r.fuentes.length} fichas`;
     el.innerHTML = `<b>Buscó en:</b> ${docs.length ? docs.map(esc).join(" · ") : "ningún nodo coincidió"} · ${r.fuentes.length} fichas del registro · ${r.tens.length} contradicciones · ${r.hyps.length} hipótesis${extra ? " · " + esc(extra) : ""}`;
   }
 
@@ -1405,6 +1421,20 @@ Reglas duras:
 - Una coincidencia de palabras no es evidencia. Una nota de prensa no es un estudio.
 
 ${REDACCION}`;
+  // Línea de veredicto: lo primero que se lee. Es el techo de la balanza; el Criterio, al final, puede ser más prudente.
+  const VD = { firme: "RESPALDO FIRME", parcial: "RESPALDO PARCIAL", heuristica: "SOLO HEURÍSTICA", sin_base: "SIN BASE" };
+  function veredicto(entry, B) {
+    const n = B.validas.length, d = B.directas.length, x = B.disp.length, el = entry.vd;
+    const partes = [n ? `${n} fuente${n === 1 ? "" : "s"} del registro, ${d} directa${d === 1 ? "" : "s"}` : "ninguna fuente del registro",
+      x ? `${x} desacuerdo${x === 1 ? "" : "s"} abierto${x === 1 ? "" : "s"}` : "sin desacuerdos abiertos"];
+    if (B.inventadas.length) partes.push(`${B.inventadas.length} código${B.inventadas.length === 1 ? "" : "s"} que no existe${B.inventadas.length === 1 ? "" : "n"}`);
+    el.className = "vd " + B.nivel; el.replaceChildren();
+    const b = document.createElement("b"); b.textContent = VD[B.nivel] || B.nivel;
+    const sp = document.createElement("span"); sp.textContent = partes.join(" · ") + ".";
+    const bt = document.createElement("button"); bt.type = "button"; bt.textContent = "CÓMO SE SOSTIENE ↓";
+    bt.addEventListener("click", () => { entry.cs.open = true; entry.cs.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); entry.cs.querySelector("summary").focus({ preventScroll: true }); });
+    el.append(b, sp, bt); el.hidden = false; el.title = (NIVEL[B.nivel] || [])[1] || "";
+  }
   async function criterio(entry, q, respuesta, B, simple = false) {
     const cr = entry.cr; cr.hidden = false;
     const [et, tx] = NIVEL[B.nivel];
@@ -1803,6 +1833,7 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
       if (res.truncated) entry.body.insertAdjacentHTML("beforeend", "<p><i>La respuesta quedó cortada. Pide algo más acotado.</i></p>");
       turns.push({ role: "user", content: `PREGUNTA: ${q}`, q }, { role: "assistant", content: res.text.slice(0, 4000) });
       const B = balanza(q, res.text);
+      veredicto(entry, B);
       if (B.nivel === "firme" && !B.sin_fuente.length && !B.inventadas.length && !B.disp.length) criterioFirme(entry, q, res.text, B);
       else await criterio(entry, q, res.text, B);
       const esc_ = escalar(B);
