@@ -208,6 +208,75 @@ details.dd summary:hover small,details.dd summary:focus-visible small{color:var(
 .reg>p{margin:0;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--g2)}
 .reg details.dd{margin-top:10px}
 footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:11px;color:var(--g2)}
+/* Señales (Black Horse): hechos recientes sobre lo más consultado. Van aparte de las respuestas: nunca son respaldo.
+   Naranja solo como alerta: la señal que está por salir de Mu. */
+.sn{margin-top:36px;border:4px solid var(--fg)}
+.sn-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 14px;background:var(--fg);color:var(--bg);padding:6px 14px 8px}
+.sn-h h2{margin:0;font:900 clamp(30px,6vw,44px)/.95 var(--display);letter-spacing:.01em}
+.sn-h span{font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.sn-in{margin:0;padding:8px 14px;font-size:12px;border-bottom:2px solid var(--fg);max-width:none;color:var(--g2)}
+.sn-in b{color:var(--fg)}
+.sn-temas{display:flex;flex-wrap:wrap;border-bottom:4px solid var(--fg)}
+.sn-temas button{font:700 12px/1.25 var(--mono);letter-spacing:.02em;text-transform:uppercase;background:transparent;color:var(--fg);border:0;border-right:2px solid var(--fg);border-bottom:2px solid var(--fg);margin-bottom:-2px;padding:9px 12px;min-height:44px;display:flex;gap:8px;align-items:center;text-align:left}
+.sn-temas button i{font-style:normal;font:900 15px var(--display);min-width:1.1em;text-align:center}
+.sn-temas button.vacio i{color:var(--g2)}
+.sn-temas button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.sn-temas button[aria-pressed="true"] i{color:var(--bg)}
+.sn-temas button:hover,.sn-temas button:focus-visible{background:var(--acc);color:var(--on-acc);outline:none}
+.sn-det{display:grid;grid-template-columns:minmax(0,1fr) 220px;border-bottom:4px solid var(--fg)}
+.sn-main{padding:14px 16px;min-width:0;border-right:2px solid var(--fg)}
+.sn-tag{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.sn-tag b{background:var(--fg);color:var(--bg);padding:0 6px;font:700 12px var(--mono);letter-spacing:0}
+.sn-que{margin:0 0 12px;font:700 17px/1.5 var(--mono);max-width:62ch;overflow-wrap:anywhere}
+.sn-quien{margin:0;font-size:13px;color:var(--g2);max-width:62ch}
+.sn-quien b{color:var(--fg);font-weight:400}
+.sn-meta{margin:0;display:grid;align-content:start}
+.sn-meta>div{padding:8px 12px;border-bottom:2px solid var(--fg);min-width:0}
+.sn-meta>div:last-child{border-bottom:0}
+.sn-meta dt{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--g2)}
+.sn-meta dd{margin:2px 0 0;font-size:13px;overflow-wrap:anywhere}
+.sn-meta dd big{display:block;font:900 22px/1.05 var(--display);letter-spacing:.01em}
+.sn-meta .alerta-v{background:var(--acc);color:var(--on-acc)}
+.sn-meta .alerta-v dt{color:var(--on-acc)}
+.sol{display:inline-flex;gap:3px;vertical-align:-1px;margin-right:6px}
+.sol s{display:block;width:10px;height:10px;border:2px solid currentColor;text-decoration:none}
+.sol s.on{background:currentColor}
+.vida{height:10px;border:2px solid currentColor;margin:6px 0 4px}
+.vida span{display:block;height:100%;background:currentColor}
+.sn-cambia{grid-column:1/-1;border-top:2px solid var(--fg);padding:12px 16px 12px 14px;border-left:8px solid var(--fg)}
+.sn-cambia h3{margin:0 0 4px;font:900 15px var(--display);letter-spacing:.05em}
+.sn-cambia p{margin:0;max-width:72ch}
+.sn-acc{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-top:2px solid var(--fg);padding:8px}
+.sn-acc a.bt{font:900 16px var(--display);letter-spacing:.05em;background:var(--fg);color:var(--bg);padding:8px 14px;text-decoration:none}
+.sn-acc a.bt:hover,.sn-acc a.bt:focus-visible{background:var(--acc);color:var(--on-acc);outline:none}
+.sn-acc button{font-size:16px}
+.sn-pg{margin-left:auto;display:flex;gap:6px;align-items:center;font-size:12px}
+.sn-pg button{font-size:14px;padding:6px 10px;min-width:40px}
+.sn-ban{padding:0}
+.sn-ban h3{margin:0;padding:8px 14px;font:900 16px var(--display);letter-spacing:.05em;border-bottom:2px solid var(--fg);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sn-ban h3 small{font:11px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--g2);align-self:center}
+.sn-lista{list-style:none;margin:0;padding:0}
+.sn-lista li{border-bottom:2px solid var(--fg)}
+.sn-lista li:last-child{border-bottom:0}
+.sn-lista button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:6.2em minmax(0,1fr) auto;gap:2px 12px;align-items:start;padding:9px 14px 9px 8px;border-left:8px solid transparent;font:13px/1.4 var(--mono)}
+.sn-lista button:hover{background:var(--fg);color:var(--bg)}
+.sn-lista button:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+.sn-lista button[aria-current="true"]{border-left-color:var(--fg);font-weight:700}
+.sn-lista .fe{font-size:11px;text-transform:uppercase;padding-top:2px}
+.sn-lista .tx{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sn-lista .tx small{display:block;font-size:11px;font-weight:400;color:var(--g2);text-transform:uppercase}
+.sn-lista button:hover .tx small{color:var(--bg)}
+.sn-lista .dq{font:900 16px var(--display);text-align:right;white-space:nowrap}
+.sn-lista .dq.pronto{background:var(--acc);color:var(--on-acc);padding:0 4px}
+.sn-vacio{padding:14px 16px;margin:0;max-width:72ch}
+.sn-nota{font-size:11px;color:var(--g2);padding:8px 14px;margin:0;border-top:2px solid var(--fg)}
+/* aviso bajo una respuesta: línea discontinua = fuera del respaldo */
+.sa{margin-top:10px;border:2px dashed var(--fg);padding:8px 12px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;font-size:12px}
+.sa b{font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.sa span{flex:1 1 30ch;min-width:0}
+.sa button{font-size:13px;padding:4px 10px}
+@media (max-width:760px){.sn-det{grid-template-columns:minmax(0,1fr)}.sn-main{border-right:0;border-bottom:2px solid var(--fg)}.sn-meta{grid-template-columns:repeat(2,minmax(0,1fr))}.sn-meta>div{border-right:2px solid var(--fg)}.sn-meta>div:nth-child(2n){border-right:0}.sn-meta>div:nth-last-child(-n+2){border-bottom:0}}
+@media (max-width:520px){.sn-temas{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}.sn-temas button{flex:none}.sn-lista button{grid-template-columns:minmax(0,1fr) auto}.sn-lista .fe{grid-column:1/-1}.sn-pg{margin-left:0;width:100%;justify-content:space-between}.sn-acc a.bt,.sn-acc>button{flex:1 1 100%;text-align:center}}
 @media (max-width:760px){.sug{grid-template-columns:repeat(2,minmax(0,1fr))}.sem .cells{grid-template-columns:minmax(0,1fr)}.sem .cell{border-right:0;border-bottom:2px solid var(--fg);display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:0 10px}.sem .cell:last-child{border-bottom:0}.sem .cell .v{grid-row:1/4}}
 @media (max-width:520px){.st{grid-template-columns:repeat(2,minmax(0,1fr))}.st div:nth-child(2n){border-right:0}.st div:nth-child(n+3){border-top:2px solid var(--fg)}.sug{grid-template-columns:minmax(0,1fr)}.bar button[type=submit]{flex:1 1 100%}}
 </style>
@@ -258,6 +327,15 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
 
   <div class="alerta" id="alerta" hidden role="status"></div>
   <div id="thread" aria-live="polite"></div>
+
+  <section class="sn" id="senales" aria-labelledby="sn-t" hidden>
+    <div class="sn-h"><h2 id="sn-t" tabindex="-1">SEÑALES</h2><span id="sn-n">—</span></div>
+    <p class="sn-in">Hechos recientes que <b>Black Horse</b> busca cada 2 días sobre lo que más se le pregunta a Mu. <b>No respaldan respuestas</b>: avisan qué podría cambiar. Cada señal sale de Mu a los 60 días de publicada.</p>
+    <div class="sn-temas" id="sn-temas" role="group" aria-label="Banco de señales por tema"></div>
+    <article class="sn-det" id="sn-det" aria-labelledby="sn-q"></article>
+    <div class="sn-ban"><h3 id="sn-bt">BANCO</h3><ul class="sn-lista" id="sn-lista"></ul></div>
+    <p class="sn-nota" id="sn-st" role="status" aria-live="polite"></p>
+  </section>
 
   <section class="reg" aria-label="Registro de uso">
     <p>Registro de Mu · para quien lo mantiene</p>
@@ -1575,6 +1653,105 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     const pb = document.createElement("p"); pb.append(bt); body.append(pb);
   }
 
+  // ---------- Señales (Black Horse): panel aparte de las respuestas; una señal nunca es respaldo ----------
+  const SN = { d: null, tema: "", sel: "", lista: [] };
+  const SOL = { oficial: [4, "Oficial"], metodo: [3, "Con método"], prensa: [2, "Prensa"], social: [1, "Social"] };
+  const fUTC = s => { const [y, m, d] = String(s).split("-").map(Number); return Date.UTC(y, m - 1, d); };
+  const hoyUTC = () => { const t = new Date(); return Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()); };
+  const fFecha = (ms, largo) => new Intl.DateTimeFormat("es-PE", { day: "numeric", month: "short", ...(largo ? { year: "numeric" } : {}), timeZone: "UTC" }).format(ms).replace(".", "");
+  const hace = n => n <= 0 ? "hoy" : n === 1 ? "ayer" : `hace ${n} días`;
+  const solHtml = k => { const [n, t] = SOL[k] || [0, k]; return `<span class="sol" aria-hidden="true">${[1, 2, 3, 4].map(i => `<s class="${i <= n ? "on" : ""}"></s>`).join("")}</span>${esc(t)}`; };
+  const temaDe = id => (SN.d.temas || []).find(t => t.tema_id === id);
+  const etiq = s => temaDe(s.tema_id)?.etiqueta || s.nodo_titulo.split(":")[0];
+
+  function initSenales(d) {
+    const S = d.senales; if (!S) return;
+    const v = S.ventana || 60, h = hoyUTC();
+    S.lista = (S.lista || []).map(s => { const pub = fUTC(s.fecha_publicacion), edad = Math.round((h - pub) / 864e5); return { ...s, edad, quedan: v - edad, sale: pub + v * 864e5 }; }).filter(s => s.quedan > 0);
+    SN.d = S; SN.lista = S.lista;
+    $("#senales").hidden = false;
+    const nt = new Set(S.lista.map(s => s.tema_id)).size;
+    $("#sn-n").textContent = S.lista.length ? `${S.lista.length} vigente${S.lista.length > 1 ? "s" : ""} · ${nt} tema${nt > 1 ? "s" : ""} · ${S.temas.length} vigilados` : "sin señales vigentes";
+    SN.sel = S.lista[0]?.id || "";
+    pintarSenales();
+  }
+
+  function pintarSenales() {
+    const S = SN.d, filtro = SN.tema, enTema = SN.lista.filter(s => !filtro || s.tema_id === filtro);
+    const cuenta = id => SN.lista.filter(s => s.tema_id === id).length;
+    const temas = [{ tema_id: "", etiqueta: "Todas" }, ...[...S.temas].sort((a, b) => cuenta(b.tema_id) - cuenta(a.tema_id))];
+    $("#sn-temas").innerHTML = temas.map(t => { const n = t.tema_id ? cuenta(t.tema_id) : SN.lista.length; return `<button type="button" data-t="${esc(t.tema_id)}" aria-pressed="${t.tema_id === filtro}" class="${n ? "" : "vacio"}">${esc(t.etiqueta)}<i>${n}</i></button>`; }).join("");
+    if (!enTema.some(s => s.id === SN.sel)) SN.sel = enTema[0]?.id || "";
+    const s = SN.lista.find(x => x.id === SN.sel), det = $("#sn-det");
+    if (!s) {
+      const t = temaDe(filtro);
+      const b = t?.buscado ? `Black Horse lo buscó por última vez el ${fFecha(fUTC(t.buscado), true)} y no encontró hechos nuevos que cambien lo que Mu sabe.` : "Black Horse todavía no lo ha buscado: le toca en una de sus próximas corridas.";
+      det.innerHTML = `<p class="sn-vacio" id="sn-q">${t ? `Vigila este tema porque se ha preguntado ${t.consultas ?? "varias"} veces. ${b}` : "No hay señales vigentes. Black Horse agrega las nuevas cada 2 días."}</p>`;
+    } else {
+      const i = enTema.indexOf(s), pronto = s.quedan <= 10, pct = Math.max(4, Math.round(100 * s.quedan / S.ventana));
+      det.innerHTML = `<div class="sn-main"><div class="sn-tag"><b>${esc(s.id)}</b><span>${esc(etiq(s))}</span></div>
+        <p class="sn-que" id="sn-q">${esc(s.que)}</p>
+        <p class="sn-quien">Lo dice <b>${esc(s.quien)}</b>.</p></div>
+        <dl class="sn-meta">
+          <div><dt>Solidez</dt><dd><big>${solHtml(s.solidez)}</big>${esc((s.solidez_txt.match(/\((.*)\)/) || [, ""])[1])}</dd></div>
+          <div><dt>Publicada</dt><dd><big>${fFecha(fUTC(s.fecha_publicacion), true)}</big>${hace(s.edad)}</dd></div>
+          <div class="${pronto ? "alerta-v" : ""}"><dt>Le quedan en Mu</dt><dd><big>${s.quedan} día${s.quedan > 1 ? "s" : ""}</big><div class="vida" role="img" aria-label="${s.quedan} de ${S.ventana} días"><span style="width:${pct}%"></span></div>sale el ${fFecha(s.sale, true)}</dd></div>
+          <div><dt>Nodo de Mu</dt><dd>${esc(s.nodo_titulo)}</dd></div>
+        </dl>
+        <div class="sn-cambia"><h3>QUÉ CAMBIA PARA MU</h3><p>${esc(s.que_cambia)}</p></div>
+        <div class="sn-acc"><a class="bt" href="${esc(s.enlace)}" target="_blank" rel="noopener">VER LA FUENTE ↗</a><button type="button" class="ghost" data-preg>PREGUNTAR A MU SOBRE ESTO</button>
+          <span class="sn-pg"><button type="button" class="ghost" data-pg="-1" aria-label="Señal anterior" ${i <= 0 ? "disabled" : ""}>◀</button><span>${i + 1} / ${enTema.length}</span><button type="button" class="ghost" data-pg="1" aria-label="Señal siguiente" ${i >= enTema.length - 1 ? "disabled" : ""}>▶</button></span></div>`;
+    }
+    const tt = temaDe(filtro);
+    $("#sn-bt").innerHTML = `BANCO · ${esc(tt ? tt.etiqueta.toUpperCase() : "TODOS LOS TEMAS")} <small>${enTema.length} señal${enTema.length === 1 ? "" : "es"} vigente${enTema.length === 1 ? "" : "s"}${tt?.consultas ? ` · ${tt.consultas} consultas a Mu` : ""}</small>`;
+    $("#sn-lista").innerHTML = enTema.map(x => `<li><button type="button" data-s="${esc(x.id)}" aria-current="${x.id === SN.sel}">
+      <span class="fe">${fFecha(fUTC(x.fecha_publicacion))}</span>
+      <span class="tx">${filtro ? "" : `<small>${esc(etiq(x))} · ${esc((SOL[x.solidez] || [, x.solidez])[1])}</small>`}${esc(x.que)}</span>
+      <span class="dq ${x.quedan <= 10 ? "pronto" : ""}" title="Días que le quedan en Mu">${x.quedan} d</span></button></li>`).join("") || `<li><p class="sn-vacio">Sin señales vigentes en este tema.</p></li>`;
+  }
+
+  function verSenal(id, foco) {
+    const s = SN.lista.find(x => x.id === id); if (!s) return;
+    if (SN.tema && SN.tema !== s.tema_id) SN.tema = s.tema_id;
+    SN.sel = id; pintarSenales();
+    $("#sn-st").textContent = `Mostrando ${s.id}, ${etiq(s)}.`;
+    if (foco) { $("#senales").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); $("#sn-t").focus({ preventScroll: true }); }
+  }
+
+  $("#sn-temas").addEventListener("click", e => {
+    const b = e.target.closest("button[data-t]"); if (!b) return;
+    SN.tema = b.dataset.t; pintarSenales();
+    const n = SN.lista.filter(s => !SN.tema || s.tema_id === SN.tema).length;
+    $("#sn-st").textContent = `${SN.tema ? temaDe(SN.tema).etiqueta : "Todos los temas"}: ${n} señal${n === 1 ? "" : "es"}.`;
+    $(`#sn-temas button[data-t="${CSS.escape(SN.tema)}"]`)?.focus();
+  });
+  $("#sn-lista").addEventListener("click", e => { const b = e.target.closest("button[data-s]"); if (!b) return; verSenal(b.dataset.s); $(`#sn-lista button[data-s="${CSS.escape(b.dataset.s)}"]`)?.focus(); });
+  $("#sn-det").addEventListener("click", e => {
+    const pg = e.target.closest("button[data-pg]");
+    if (pg) {
+      const enTema = SN.lista.filter(s => !SN.tema || s.tema_id === SN.tema), i = enTema.findIndex(s => s.id === SN.sel) + Number(pg.dataset.pg);
+      if (enTema[i]) { verSenal(enTema[i].id); $(`#sn-det button[data-pg="${pg.dataset.pg}"]`)?.focus(); }
+      return;
+    }
+    if (e.target.closest("button[data-preg]")) {
+      const s = SN.lista.find(x => x.id === SN.sel); if (!s) return;
+      qbox.value = `Black Horse encontró una señal reciente (${s.id}): ${s.que} ¿Qué cambia en lo que sabe Mu sobre «${etiq(s)}»?`.slice(0, 1200);
+      $("#ask").scrollIntoView({ block: "start" }); qbox.focus();
+      $("#sn-st").textContent = "La pregunta quedó escrita en el cuadro de arriba. Revísala y pulsa PREGUNTAR.";
+    }
+  });
+
+  // Bajo una respuesta: si Mu buscó en un nodo con señales vigentes, lo avisa aparte, fuera del respaldo.
+  function avisoSenales(entry, r) {
+    if (!SN.lista.length) return;
+    const nodos = new Set((r.nodes || []).map(c => c.node)), hay = SN.lista.filter(s => nodos.has(s.nodo));
+    if (!hay.length) return;
+    const s = hay[0], el = document.createElement("div"); el.className = "sa";
+    el.innerHTML = `<b>🐎 Señal reciente · fuera del respaldo</b><span>${hay.length > 1 ? `${hay.length} hechos nuevos` : "Un hecho nuevo"} sobre «${esc(etiq(s))}», publicado ${hace(s.edad)}: ${esc(s.que.split(/(?<=\.)\s/)[0])}</span><button type="button" class="ghost">VER EN SEÑALES</button>`;
+    el.querySelector("button").addEventListener("click", () => verSenal(s.id, true));
+    entry.box.after(el);
+  }
+
   async function ask(q) {
     q = q.trim(); if (!q || !CORPUS) return;
     const entry = newEntry(q);
@@ -1583,6 +1760,7 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     const previa = toks(q).length < 4 ? turns.filter(t => t.role === "user").slice(-1).map(t => t.q).join(" ") : "";
     const r = retrieve(ampliarDiseno(ampliarIA(q)) + " " + previa);
     evidence(entry.ev, r, r.salto2?.length ? `${r.salto2.length} puente(s) de 2.º salto` : "");
+    avisoSenales(entry, r);
     if (!sampleChecked) { try { sample = await window.claude?.use?.("sample"); } catch { sample = null; } sampleChecked = true; try { toolsOk = !!(sample && (await sample.limits()).tools); } catch { toolsOk = false; } }
     if (!sample) { offline(entry, r, "Para que Mu redacte una respuesta, abre esta página en claude.ai con tu sesión iniciada."); return; }
     const estado = (CORPUS.estado.lineas || []).join(" / ");
@@ -1749,6 +1927,7 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
   fetch("mu-corpus.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
     indexar(d);
     $("#gen").textContent = d.generado;
+    try { initSenales(d); } catch (err) { console.warn("señales", err); }
     const L = (d.estado.lineas || []).join(" ");
     const m1 = L.match(/N(\d)\/7/); if (m1) $("#st-n").textContent = `N${m1[1]}/7`;
     const m2 = L.match(/(\d+) fuentes/); if (m2) $("#st-f").textContent = m2[1];

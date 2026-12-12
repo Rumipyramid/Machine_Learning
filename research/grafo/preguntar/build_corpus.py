@@ -15,7 +15,7 @@ import json
 import re
 import subprocess
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -113,6 +113,37 @@ def senales_black_horse(titulos):
         out.append({"k": "node", "node": s["nodo"], "titulo": titulos[s["nodo"]],
                     "seccion": f"🐎 Señal reciente {s['id']} ({s['fecha_publicacion']})", "texto": texto[:MAX]})
     return out
+
+
+def senales_panel(titulos):
+    """Datos del panel «Señales» de la página: las señales vigentes de Black Horse con todos sus campos y los temas que
+    vigila, para navegar el banco por tema. Viaja aparte de los fragmentos para que la página nunca las mezcle con las
+    fuentes que respaldan una respuesta. La página recalcula los días que le quedan a cada una con la fecha de hoy."""
+    try:
+        sys.path.insert(0, str(ROOT / "research" / "black_horse"))
+        import black_horse as _bh
+        lista, solidez, ventana = _bh.para_mu(), _bh.SOLIDEZ, _bh.VENTANA
+        temas = _bh.leer_json(_bh.TEMAS, {}).get("temas", [])
+        buscado = _bh.leer_json(_bh.ESTADO, {}).get("buscado", {})
+    except Exception:
+        return None
+    corto = lambda n: (titulos.get(n) or n).split(":")[0].strip()
+    vistos, out_t = set(), []
+    for t in temas + [{"tema_id": s["tema_id"], "nodo": s["nodo"]} for s in lista]:
+        if t["tema_id"] in vistos:
+            continue
+        vistos.add(t["tema_id"])
+        out_t.append({"tema_id": t["tema_id"], "etiqueta": corto(t.get("nodo")), "nodo": t.get("nodo"),
+                      "consultas": t.get("consultas"), "buscado": buscado.get(t["tema_id"])})
+    etq = Counter(t["etiqueta"] for t in out_t)
+    for t in out_t:  # dos temas en el mismo nodo: se distinguen por sus palabras
+        if etq[t["etiqueta"]] > 1:
+            t["etiqueta"] += f" · {t['tema_id'].replace('_', ' ')}"
+    campos = ("id", "tema_id", "nodo", "que", "quien", "fecha_publicacion", "enlace", "solidez", "que_cambia", "encontrada")
+    out_s = [{**{k: s.get(k) for k in campos}, "nodo_titulo": titulos.get(s["nodo"], s["nodo"]),
+              "solidez_txt": solidez.get(s["solidez"], s["solidez"])} for s in lista]
+    out_s.sort(key=lambda s: (s["fecha_publicacion"], s["id"]), reverse=True)
+    return {"ventana": ventana, "temas": out_t, "lista": out_s}
 
 
 def split_node(stem, text):
@@ -499,6 +530,7 @@ def main():
         "mago": mago_mesa(),
         "relaciones": relaciones(),
         "rubrica": {k: {"def": v["def"], "verde": v["verde"], "amarillo": v["amarillo"]} for k, v in rub.items()},
+        "senales": senales_panel(titulos),
     }
     data["restringido"] = separar_restringido(data)
     OUT.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
