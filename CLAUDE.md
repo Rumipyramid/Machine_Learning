@@ -61,7 +61,7 @@ Bóveda persistente que Claude Code carga al iniciar cualquier sesión sobre
 | `research/lobo/opinion_experto.md` | Opinión de negocio acumulada de "El Lobo" | Tesis (con retos) + Oportunidades + Riesgos + 🧠 24 heurísticas madre (generadas por `lobo.py madres`) + Bitácora corta; ver el proceso diario más abajo |
 | `research/lobo/fuentes_leidas_lobo.md` | Registro de qué fuentes ya leyó a fondo El Lobo para intuición | Evita repetir lectura; independiente del `revision_profunda.md` de `cronista` (ver sección abajo) |
 | `research/lobo/lobo.py` · `retos.md` · `predicciones.md` · `intuiciones_casos.md` · `madres.json` · `pendientes_cronista.md` · `aportes_mu.md` · `PROMPT_RUTINA.md` | Mecanismo de corrección de El Lobo (2026-12-05) y de cómo alimenta a Mu (2026-12-11) | `lobo.py estado/reto/sorteo/madres/cerrar` y `pendientes/leida/aporte/destino/cita/vigencia/guardia` (ver "El Lobo alimenta a Mu"); retos diarios a sus tesis, predicciones con vencimiento y calibración, 360 casos de lectura agrupados en 24 heurísticas madre, cola de avisos para `cronista`, prompt de la rutina |
-| `research/black_horse/` (`black_horse.py`, `senales.json` → `SENALES.md`, `PROMPT_RUTINA.md`) | **Black Horse** (2026-12-12): rutina cada 2 días que busca señales recientes (últimos 60 días) sobre los 5 temas más consultados en Mu | `black_horse.py temas|turno|senal|buscado|resumen|guardia|check|md`; ver "Black Horse" abajo. No toca el registro de fuentes, los nodos ni a El Lobo |
+| `research/black_horse/` (`black_horse.py`, `senales.json` → `SENALES.md`, `PROMPT_RUTINA.md`) | **Black Horse** (2026-12-12): rutina cada 2 días que busca señales recientes (últimos 60 días) sobre los 5 temas más consultados en Mu | `black_horse.py temas|turno|entrega|senal|buscado|resumen|guardia|check|md`; ver "Black Horse" abajo. No toca el registro de fuentes, los nodos ni a El Lobo |
 | `.claude/skills/lapuerta/` | Skill `/lapuerta`: generar + simular usuarios sintéticos | Autocontenido (incluye generador, ipf, validate, simulate_rules) |
 | `.claude/skills/cerrajero/` | Skill `/cerrajero`: barrido incremental (grupos de 5) de literatura 🟢A del códice para el modelo `lapuerta` | Nunca aplica solo — memoria en `research/updates/cerrajero_barrido_estado.json`, siempre pregunta antes de tocar el modelo |
 | `.claude/skills/edipo2/` | Skill `/edipo2`: oráculo personal (I Ching + astros sobre Lima + tarot de Marsella en clave junguiana) cruzado con lo que se sabe del usuario | Autocontenido (solo stdlib); efemérides calculadas en local; no persiste lecturas salvo pedido explícito |
@@ -368,8 +368,14 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
 - **Qué es una señal:** un hecho publicado en los últimos 60 días, leído en la página misma, nuevo frente al nodo y que
   cambia algo que Mu respondería o una decisión de negocio. Lleva tema, nodo, qué pasó, quién lo dice, fecha, enlace,
   solidez (🏛️ oficial · 📊 con método · 📰 prensa · 💬 social) y qué cambia. Máximo 5 por día. Lo social se registra
-  antes en el registro social (`S-n`).
-- **Dónde queda:** `research/black_horse/senales.json` (IDs `B-n`), con vista en `SENALES.md`. Black Horse no escribe
+  antes en el registro social (`S-n`). Desde el 2026-12-12 lleva además la **cita** literal de la página (toda cifra de
+  la señal debe estar en ella o en el enlace), el **efecto** (contradice, actualiza o amplía) y, si contradice o
+  actualiza, la frase del nodo que cambia copiada tal cual (`nodo_dice`); `reemplaza` deja vieja una señal anterior.
+- **Cómo se guarda:** la rutina no puede escribir en GitHub. Busca y termina con un bloque «Para guardar:» (un JSON
+  con `buscados` y `senales`); una sesión fija con acceso al repositorio abre cada enlace, confirma la cita y lo guarda
+  con `black_horse.py entrega --json <archivo> --verificada`, que valida todo antes. `turno` avisa si pasaron más de 3
+  días sin una corrida guardada.
+- **Dónde queda:** `research/black_horse/senales.json` (IDs `B-n`), con vista por tema en `SENALES.md`. Black Horse no escribe
   en el registro de fuentes, en los nodos, en `alma.md` ni en `research/lobo/`. Si una señal oficial o con método
   debería entrar al registro, queda marcada `al_codice` y la revisión de los lunes la propone (`revision_semanal.py`
   la lista en `black_horse.propuestas_al_registro`); la registra `cronista`, con la autorización de siempre.

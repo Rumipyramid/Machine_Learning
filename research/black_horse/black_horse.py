@@ -12,6 +12,8 @@ Solo stdlib.
   temas [--db DIR] [--n 5]   ordena los temas de Mu por consultas (las de los últimos 60 días pesan doble)
                              y guarda temas.json. Sin --db usa la foto research/garaje/backlog_temas.md.
   turno [--k 3]              los temas que tocan hoy: de los 5 principales, los buscados hace más tiempo
+  entrega --json <archivo|-> guarda una entrega entera de la rutina: {"buscados": [...], "senales": [...]}.
+                             Valida todo antes, guarda lo que pasa, marca los temas buscados y dice qué rechazó
   senal --json <archivo|->   guarda una señal (objeto) y le da el siguiente B-n
   buscado TEMA_ID            marca el tema como buscado hoy, haya encontrado o no
   resumen [--desde FECHA]    señales guardadas desde una fecha (por defecto, hoy) y si vale avisar
@@ -51,6 +53,27 @@ SOLIDEZ = {
     "social": "💬 social (redes, foros o comentarios; nunca es respaldo)",
 }
 CAMPOS = ("tema_id", "nodo", "que", "quien", "fecha_publicacion", "enlace", "solidez", "que_cambia")
+# Desde el 2026-12-12 toda señal nueva trae además (las tres primeras quedan exentas):
+#   cita: texto literal copiado de la página (fragmentos separados por " … "). Toda cifra de `que` debe estar en la
+#         cita o en el enlace: así no entra una cifra que la fuente no dice (pasó con Adobe en la primera prueba).
+#   efecto: contradice | actualiza | amplia. Con contradice o actualiza, `nodo_dice` es la frase literal del nodo que
+#         la señal cambia, para que se vea qué decía Mu y que el vínculo con el nodo no sea inventado.
+#   reemplaza (opcional): el B-n que esta señal deja viejo (p. ej. el comunicado anterior del ENFEN): sale de Mu.
+#   preprint (opcional): true si el estudio no tiene revisión por pares.
+EFECTOS = {
+    "contradice": "contradice lo que Mu dice",
+    "actualiza": "actualiza una cifra o fecha que Mu tiene",
+    "amplia": "agrega algo que Mu no tenía",
+}
+CORRIDA_PERDIDA = 3   # días sin corrida guardada antes de avisar
+NUMEROS = {w: str(i) for i, ws in enumerate([
+    "cero zero", "uno una one", "dos two", "tres three", "cuatro four", "cinco five", "seis six", "siete seven",
+    "ocho eight", "nueve nine", "diez ten", "once eleven", "doce twelve", "trece thirteen", "catorce fourteen",
+    "quince fifteen", "dieciseis sixteen", "diecisiete seventeen", "dieciocho eighteen", "diecinueve nineteen",
+    "veinte twenty"]) for w in ws.split()}
+NUMEROS.update({w: str(n) for n, ws in ((30, "treinta thirty"), (40, "cuarenta forty"), (50, "cincuenta fifty"),
+                                        (60, "sesenta sixty"), (70, "setenta seventy"), (80, "ochenta eighty"),
+                                        (90, "noventa ninety"), (100, "cien hundred")) for w in ws.split()})
 VACIAS = set("de la el los las un una y o en a por para con sin que se su sus del al es son lo como más mas "
              "sobre entre seguros seguro peru actual general mercado".split())
 
@@ -140,6 +163,10 @@ def cmd_temas(a):
     # Solo conteos y nombres de tema: las preguntas no se copian al repo (puede ser público).
     filas.sort(key=lambda f: (-f["puntaje"], -f["consultas"], f["tema_id"]))
     top = filas[:a.n]
+    previas = {f["tema_id"]: f.get("etiqueta") for f in leer_json(TEMAS, {}).get("temas", [])}
+    for f in top:  # el nombre legible que puso una persona se conserva
+        if previas.get(f["tema_id"]):
+            f["etiqueta"] = previas[f["tema_id"]]
     guardar_json(TEMAS, {"fecha": hoy().isoformat(), "origen": origen, "temas": top})
     print(f"ok: {len(top)} temas principales ({origen})")
     for i, f in enumerate(top, 1):
@@ -152,7 +179,15 @@ def cmd_turno(a):
     t = leer_json(TEMAS, {})
     if not t.get("temas"):
         sys.exit("primero corre: black_horse.py temas")
-    est = leer_json(ESTADO, {}).get("buscado", {})
+    todo_est = leer_json(ESTADO, {})
+    est = todo_est.get("buscado", {})
+    ult = todo_est.get("ultima_corrida")
+    if ult and (hoy() - dt.date.fromisoformat(ult)).days > CORRIDA_PERDIDA:
+        print(f"AVISO: la última corrida guardada es del {ult}. Alguna entrega no llegó al repositorio; "
+              "dilo en el informe para que se revise.\n")
+    foto = re.search(r"\((\d{4}-\d\d-\d\d)\)", t.get("origen", ""))
+    if foto and (hoy() - dt.date.fromisoformat(foto.group(1))).days > 14:
+        print(f"AVISO: los temas salen de una foto del {foto.group(1)}; puede que ya no sean los más consultados.\n")
     orden = sorted(t["temas"], key=lambda f: (est.get(f["tema_id"], ""), -f["puntaje"]))[:a.k]
     vigentes = [s for s in senales() if s["fecha_publicacion"] >= (hoy() - dt.timedelta(days=VENTANA)).isoformat()]
     print(f"Temas de hoy (de los {len(t['temas'])} principales, según {t['origen']}):")
@@ -165,6 +200,77 @@ def cmd_turno(a):
 
 
 # ---------- señales ----------
+def cifra(n):
+    """Una cifra sin separadores ni ceros de relleno: 26.640 y 26.64 dan 2664; 0,36 y 0.36 dan 36."""
+    d = re.sub(r"\D", "", n).strip("0")
+    return d or "0"
+
+
+def cifras(t):
+    t = t.lower()
+    out = {cifra(m) for m in re.findall(r"\d+(?:[.,]\d+)*", t)}
+    out |= {NUMEROS[w] for w in re.findall(r"[a-záéíóúñü]+", t.replace("é", "e")) if w in NUMEROS}
+    out |= {NUMEROS[w] for w in re.findall(r"(?<![a-z])([a-z]+)-(?:week|month|year|day)", t) if w in NUMEROS}
+    return out
+
+
+def plano(t):
+    t = re.sub(r"[*`_>#]", "", t.lower())
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def validar_nueva(s, todas):
+    """Reglas que solo se exigen a las señales nuevas (desde el 2026-12-12)."""
+    err = []
+    cita = str(s.get("cita", "")).strip()
+    if len(cita) < 30:
+        err.append("falta la cita: copia el texto literal de la página que dice el hecho (mínimo 30 caracteres)")
+    elif len(cita) > 900:
+        err.append("la cita es demasiado larga (máximo 900 caracteres): copia solo las frases del hecho")
+    else:
+        faltan = sorted(c for c in {cifra(m) for m in re.findall(r"\d+(?:[.,]\d+)*", s["que"])}
+                        if c not in cifras(cita) | cifras(s["enlace"]))
+        if faltan:
+            err.append("estas cifras de `que` no están en la cita ni en el enlace: " + ", ".join(faltan)
+                       + " (cópialas tal cual las da la fuente o quítalas)")
+    ef = s.get("efecto", "")
+    if ef not in EFECTOS:
+        err.append("efecto debe ser contradice, actualiza o amplia")
+    elif ef in ("contradice", "actualiza"):
+        nd = plano(str(s.get("nodo_dice", "")))
+        texto = plano((NODES / f"{s['nodo']}.md").read_text(encoding="utf-8")) if (NODES / f"{s['nodo']}.md").exists() else ""
+        if len(nd) < 30:
+            err.append("con efecto contradice o actualiza, nodo_dice debe copiar la frase del nodo que cambia (30+ caracteres)")
+        elif nd not in texto:
+            err.append("nodo_dice no está tal cual en el nodo: copia la frase literal (sin cambiar palabras)")
+    r = s.get("reemplaza", "")
+    if r:
+        vieja = next((x for x in todas if x.get("id") == r), None)
+        if not vieja:
+            err.append(f"reemplaza {r}, que no existe")
+        elif vieja["tema_id"] != s["tema_id"]:
+            err.append(f"reemplaza {r}, que es de otro tema")
+    return err
+
+
+def parecidas(s, todas):
+    """Avisos (no rechazos): misma fuente y mismo tema dentro de la ventana, o el mismo hecho con otro enlace."""
+    dom = re.sub(r"^https://(www\.)?", "", s["enlace"]).split("/")[0]
+    lim = (hoy() - dt.timedelta(days=VENTANA)).isoformat()
+    avisos = []
+    anios = {str(y) for y in range(1990, 2100)}
+    mias = cifras(s["que"]) - {"0", "1", "2", "3"} - anios
+    for x in todas:
+        if (x.get("id") in (s.get("id"), s.get("reemplaza")) or x["fecha_publicacion"] < lim
+                or x["tema_id"] != s["tema_id"]):
+            continue
+        if re.sub(r"^https://(www\.)?", "", x["enlace"]).split("/")[0] == dom:
+            avisos.append(f"{x['id']} es de la misma fuente ({dom}) y tema: si la deja vieja, usa reemplaza")
+        elif len(mias & cifras(x["que"])) >= 2:
+            avisos.append(f"{x['id']} comparte cifras ({', '.join(sorted(mias & cifras(x['que'])))}): ¿es el mismo hecho?")
+    return avisos
+
+
 def ids_sociales():
     t = SOCIAL.read_text(encoding="utf-8") if SOCIAL.exists() else ""
     return set(re.findall(r"(?m)^\| (S-\d+) ", t))
@@ -198,30 +304,82 @@ def validar(s, todas, nuevo=True):
     otras = [x for x in todas if x.get("id") != s.get("id")]
     if any(x["enlace"] == s["enlace"] for x in otras):
         err.append("ese enlace ya está guardado como señal")
+    if nuevo or s.get("cita"):  # las señales con cita (formato del 2026-12-12) se revisan siempre
+        err += validar_nueva(s, todas)
     return err
+
+
+def guardar(s, todas, verificada=False):
+    """Valida y agrega una señal a `todas` (no escribe el archivo). Devuelve (señal guardada o None, errores, avisos)."""
+    s = {k: (v.strip() if isinstance(v, str) else v) for k, v in s.items()}
+    s["encontrada"] = hoy().isoformat()
+    if TEMAS.exists() and s.get("tema_id") not in {f["tema_id"] for f in leer_json(TEMAS, {}).get("temas", [])}:
+        return None, ["ese tema no está entre los temas principales de temas.json"], []
+    if sum(1 for x in todas if x["encontrada"] == s["encontrada"]) >= MAX_DIA:
+        return None, [f"ya hay {MAX_DIA} señales hoy: guarda solo las que más cambian algo"], []
+    err = validar(s, todas)
+    if err:
+        return None, err, []
+    avisos = parecidas(s, todas)
+    n = max([int(x["id"][2:]) for x in todas] + [0]) + 1
+    s = {"id": f"B-{n}", **{k: s[k] for k in CAMPOS}, "efecto": s["efecto"], "nodo_dice": s.get("nodo_dice", ""),
+         "cita": s["cita"], "preprint": bool(s.get("preprint")), "reemplaza": s.get("reemplaza", ""),
+         "registro": s.get("registro", ""),
+         "al_codice": bool(s.get("al_codice")) and s["solidez"] in ("oficial", "metodo"),
+         "encontrada": s["encontrada"], "verificada": hoy().isoformat() if verificada else "", "en_mu": True}
+    if s["reemplaza"]:
+        for x in todas:
+            if x["id"] == s["reemplaza"]:
+                x["en_mu"], x["reemplazada_por"] = False, s["id"]
+    todas.append(s)
+    return s, [], avisos
 
 
 def cmd_senal(a):
     raw = sys.stdin.read() if a.json == "-" else Path(a.json).read_text(encoding="utf-8")
-    s = json.loads(raw)
     todas = senales()
-    s = {k: (v.strip() if isinstance(v, str) else v) for k, v in s.items()}
-    s["encontrada"] = hoy().isoformat()
-    if TEMAS.exists() and s.get("tema_id") not in {f["tema_id"] for f in leer_json(TEMAS, {}).get("temas", [])}:
-        sys.exit("ese tema no está entre los temas principales de temas.json")
-    if sum(1 for x in todas if x["encontrada"] == s["encontrada"]) >= MAX_DIA:
-        sys.exit(f"ya hay {MAX_DIA} señales hoy: guarda solo las que más cambian algo")
-    err = validar(s, todas)
+    s, err, avisos = guardar(json.loads(raw), todas, verificada=a.verificada)
     if err:
         sys.exit("no se guardó: " + "; ".join(err))
-    n = max([int(x["id"][2:]) for x in todas] + [0]) + 1
-    s = {"id": f"B-{n}", **{k: s[k] for k in CAMPOS}, "registro": s.get("registro", ""),
-         "al_codice": bool(s.get("al_codice")) and s["solidez"] in ("oficial", "metodo"),
-         "encontrada": s["encontrada"], "en_mu": True}
-    todas.append(s)
     guardar_json(SENALES, todas)
     escribir_md()
     print(f"ok: {s['id']} · {s['tema_id']} · {SOLIDEZ[s['solidez']].split(' (')[0]}")
+    for x in avisos:
+        print("  aviso:", x)
+
+
+def cmd_entrega(a):
+    """Una entrega entera de la rutina, de una vez: valida todo, guarda lo que pasa y marca los temas buscados."""
+    raw = sys.stdin.read() if a.json == "-" else Path(a.json).read_text(encoding="utf-8")
+    e = json.loads(raw)
+    if isinstance(e, list):
+        e = {"senales": e}
+    todas = senales()
+    ok, malas = [], []
+    for i, s in enumerate(e.get("senales", []), 1):
+        g, err, avisos = guardar(s, todas, verificada=a.verificada)
+        if err:
+            malas.append((i, s.get("enlace", "?"), err))
+        else:
+            ok.append((g, avisos))
+    if ok:
+        guardar_json(SENALES, todas)
+    est = leer_json(ESTADO, {})
+    for t in e.get("buscados", []):
+        est.setdefault("buscado", {})[t] = hoy().isoformat()
+    if e.get("buscados") or ok:
+        est["ultima_corrida"] = hoy().isoformat()
+        guardar_json(ESTADO, est)
+    escribir_md()
+    print(f"entrega: {len(ok)} guardadas, {len(malas)} rechazadas, {len(e.get('buscados', []))} temas marcados")
+    for g, avisos in ok:
+        print(f"  ok {g['id']} · {g['tema_id']} · {g['efecto']}" + (f" · deja vieja a {g['reemplaza']}" if g["reemplaza"] else ""))
+        for x in avisos:
+            print("     aviso:", x)
+    for i, enl, err in malas:
+        print(f"  rechazada #{i} ({enl}): " + "; ".join(err))
+    if malas:
+        sys.exit(1)
 
 
 def cmd_buscado(a):
@@ -316,14 +474,58 @@ def celda(x):
     return str(x).replace("|", "/").replace("\n", " ")
 
 
+def nombre_tema(tema_id):
+    for f in leer_json(TEMAS, {}).get("temas", []):
+        if f["tema_id"] == tema_id:
+            return f.get("etiqueta") or f["tema"]
+    return tema_id.replace("_", " ")
+
+
+def dias_en_mu(s):
+    if not s.get("en_mu", True):
+        return None
+    return VENTANA - (hoy() - dt.date.fromisoformat(s["fecha_publicacion"])).days
+
+
 def escribir_md():
-    todas = sorted(senales(), key=lambda s: (s["encontrada"], s["id"]), reverse=True)
+    todas = sorted(senales(), key=lambda s: (s["fecha_publicacion"], s["id"]), reverse=True)
     est = leer_json(ESTADO, {})
-    filas = "\n".join(
-        f"| {s['id']} | {s['fecha_publicacion']} | {s['encontrada']} | {celda(s['tema_id'])} | {s['nodo']} | "
-        f"{celda(s['que'])} | {celda(s['quien'])} | {SOLIDEZ[s['solidez']].split(' (')[0]} | {s.get('registro') or '—'} | "
-        f"{celda(s['que_cambia'])} | [enlace]({s['enlace']}) | {'sí' if s.get('en_mu', True) else 'no'} |"
-        for s in todas)
+    temas = [f["tema_id"] for f in leer_json(TEMAS, {}).get("temas", [])]
+    temas += [k for k in dict.fromkeys(s["tema_id"] for s in todas) if k not in temas]
+    bloques = []
+    for k in temas:
+        mias = [s for s in todas if s["tema_id"] == k]
+        cab = f"## {nombre_tema(k)}\n\n"
+        busc = est.get("buscado", {}).get(k)
+        cab += f"*Última búsqueda: {busc or 'nunca'} · {len(mias)} {'señal guardada' if len(mias) == 1 else 'señales guardadas'}.*\n"
+        if not mias:
+            bloques.append(cab + ("\nBuscado sin novedades que valgan la pena.\n" if busc else ""))
+            continue
+        items = []
+        for s in mias:
+            d = dias_en_mu(s)
+            vida = (f"en Mu {d} días más" if d and d > 0 else "ya salió de Mu por antigüedad") if d is not None else (
+                f"fuera de Mu: la dejó vieja {s['reemplazada_por']}" if s.get("reemplazada_por") else
+                "fuera de Mu: la sacó la guardia")
+            sol = SOLIDEZ[s["solidez"]].split(" (")[0] + (" · preprint, sin revisión por pares" if s.get("preprint") else "")
+            ef = EFECTOS.get(s.get("efecto", ""), "efecto sin marcar")
+            lineas = [f"### {s['id']} · {s.get('efecto') or 'sin efecto marcado'} · {s['quien'].split(',')[0]}, {s['fecha_publicacion']}",
+                      "",
+                      f"- **Qué pasó:** {s['que']}",
+                      f"- **Quién y cuándo:** {s['quien']}, {s['fecha_publicacion']} · [fuente]({s['enlace']})",
+                      f"- **Solidez:** {sol}",
+                      f"- **Efecto en Mu:** {ef}. {s['que_cambia']}"]
+            if s.get("nodo_dice"):
+                lineas.append(f"- **Mu decía** (nodo {s['nodo']}): «{s['nodo_dice']}»")
+            else:
+                lineas.append(f"- **Nodo:** {s['nodo']}")
+            if s.get("cita"):
+                lineas.append(f"- **La fuente dice:** «{s['cita']}»")
+            ver = f"verificada en la página el {s['verificada']}" if s.get("verificada") else "sin verificar en la página"
+            reg = f" · registro {s['registro']}" if s.get("registro") else (" · propuesta al registro de fuentes" if s.get("al_codice") else "")
+            lineas.append(f"- **Estado:** encontrada el {s['encontrada']} · {ver} · {vida}{reg}")
+            items.append("\n".join(lineas))
+        bloques.append(cab + "\n" + "\n\n".join(items) + "\n")
     SENALES_MD.write_text(f"""# 🐎 Black Horse: señales recientes sobre lo más consultado en Mu
 
 > Generado por `python research/black_horse/black_horse.py md`; no editarlo a mano (la fuente es `senales.json`).
@@ -331,14 +533,11 @@ def escribir_md():
 > como "señal reciente" mientras tenga menos de {VENTANA} días y **nunca cuenta como respaldo** en el Criterio. Las de
 > solidez oficial o con método marcadas para el registro de fuentes esperan que `cronista` las registre.
 
-**Solidez:** {" · ".join(v.split(" (")[0] + " " + k for k, v in SOLIDEZ.items())}
+**Solidez:** {" · ".join(v.split(" (")[0] for v in SOLIDEZ.values())}. **Efecto:** contradice, actualiza o amplía lo que Mu dice.
 
-| ID | Publicada | Encontrada | Tema | Nodo | Qué pasó | Quién lo dice | Solidez | Registro | Qué cambia | Fuente | En Mu |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-{filas}
+*Última corrida guardada: {est.get('ultima_corrida', 'ninguna')} · {len(todas)} señales guardadas · {len(para_mu())} visibles en Mu.*
 
-*Última corrida: {est.get('ultima_corrida', 'ninguna')} · {len(todas)} señales guardadas · {len(para_mu())} visibles en Mu.*
-""", encoding="utf-8")
+{chr(10).join(bloques)}""", encoding="utf-8")
 
 
 def main():
@@ -347,7 +546,12 @@ def main():
     p = sp.add_parser("temas"); p.add_argument("--db"); p.add_argument("--n", type=int, default=PRINCIPALES)
     p.set_defaults(f=cmd_temas)
     p = sp.add_parser("turno"); p.add_argument("--k", type=int, default=3); p.set_defaults(f=cmd_turno)
-    p = sp.add_parser("senal"); p.add_argument("--json", required=True); p.set_defaults(f=cmd_senal)
+    p = sp.add_parser("senal"); p.add_argument("--json", required=True)
+    p.add_argument("--verificada", action="store_true", help="la sesión de guardado abrió la página y confirmó la cita")
+    p.set_defaults(f=cmd_senal)
+    p = sp.add_parser("entrega"); p.add_argument("--json", required=True)
+    p.add_argument("--verificada", action="store_true", help="la sesión de guardado abrió cada página y confirmó las citas")
+    p.set_defaults(f=cmd_entrega)
     p = sp.add_parser("buscado"); p.add_argument("tema_id"); p.set_defaults(f=cmd_buscado)
     p = sp.add_parser("resumen"); p.add_argument("--desde"); p.set_defaults(f=cmd_resumen)
     sp.add_parser("guardia").set_defaults(f=cmd_guardia)

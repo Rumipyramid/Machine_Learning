@@ -107,8 +107,13 @@ def senales_black_horse(titulos):
         if s["nodo"] not in titulos:
             continue
         sol = solidez.get(s["solidez"], s["solidez"]).split(" (")[0]
+        if s.get("preprint"):
+            sol += ", preprint sin revisión por pares"
+        efecto = _bh.EFECTOS.get(s.get("efecto", ""), "")
+        antes = f" Mu decía: «{s['nodo_dice']}»." if s.get("nodo_dice") and s.get("efecto") in ("contradice", "actualiza") else ""
         texto = (f"{s['que']} Lo dice {s['quien']}, publicado el {s['fecha_publicacion']}. Solidez: {sol}; es una "
-                 f"señal reciente, no una fuente verificada del registro. Qué cambia: {s['que_cambia']} "
+                 f"señal reciente, no una fuente verificada del registro."
+                 f"{' Efecto: ' + efecto + '.' if efecto else ''}{antes} Qué cambia: {s['que_cambia']} "
                  f"Enlace: {s['enlace']}")
         out.append({"k": "node", "node": s["nodo"], "titulo": titulos[s["nodo"]],
                     "seccion": f"🐎 Señal reciente {s['id']} ({s['fecha_publicacion']})", "texto": texto[:MAX]})
