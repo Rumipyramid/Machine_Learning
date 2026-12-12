@@ -763,10 +763,22 @@ eliminación unilateral — la decisión de retirar o renombrar esa técnica que
   cada sesgo real); F-3 (🟢A, ya en el ledger, ahora también sostiene C.4); F-226 (🟢A, cita real
   con encaje de dominio cuestionable); F-227 (🔴E, confirma que "regla del 10x" no es ciencia
   conductual)
-- **Confianza:** Alta en que 8 de 9 técnicas tienen base académica sólida y en que la técnica #9
-  está mal categorizada; Media en el encaje específico de "dilución de responsabilidad" al
-  contexto de objeciones de venta 1-a-1 (cita real, transferencia de dominio no verificada).
-- **Actualizado:** 2026-07-24
+- **Reto del 2026-12-12 (cae en parte):** el corte «8 sólidas, 1 sin base» no resiste. Las nueve tienen
+  origen real, pero su solidez es muy distinta: anclaje y encuadre son robustos (F-713); dotación está en
+  disputa (F-721, F-722); prueba social es mixta (F-665); espectador, fluidez, aversión a la pérdida y sesgo
+  del presente replican con matices (F-659, F-660, F-741, F-727). Y la técnica #9 está mal rotulada (no es un
+  sesgo), pero su práctica, poner el precio en contexto, sí tiene base: el pago expresado por día mejora la
+  evaluación si el monto diario es trivial (F-1309) y se invierte con montos grandes (F-1310); el pensamiento
+  relativo lo formaliza (F-1311). **Reformulación:** el error del playbook no era una intrusa entre ocho
+  buenas; era presentar nueve efectos de solidez distinta como un solo tipo de ciencia, sin probar ninguno en
+  venta 1-a-1 de seguros. **Jugada:** enseñar cada técnica con su semáforo de replicación y rebautizar C.7
+  como «precio por día», con su límite (en primas altas, el monto anual puede convencer más). Predicción P15.
+- **Evidencia nueva:** F-1309, F-1310, F-1311 (🟢A); estado de replicación en F-659, F-660, F-665, F-713,
+  F-721, F-722, F-727, F-741.
+- **Confianza:** Media en el corte original (8 sólidas, 1 sin base); Alta en que C.7 no es un sesgo
+  cognitivo; Baja en que C.7 no tenga base; Media en el encaje de "dilución de responsabilidad" al contexto
+  de objeciones de venta 1-a-1; Alta en que ninguna está probada en venta asistida de seguros.
+- **Actualizado:** 2026-12-12
 
 ### 19. Perfilar por motivación, no por demografía, ya no es solo elegancia de diseño — y puede ser el punto ciego estructural de `lapuerta`
 Un paper específico de servicios financieros (no marketing genérico) encuentra que la
@@ -1411,11 +1423,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 378 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 381 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 375 débiles,
+> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 378 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1454,10 +1466,10 @@ Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen med
 ### 5. Asociación no es efecto: buscar la selección y el contrafactual
 Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalonados que no controlan la tendencia del tiempo y paneles que comparan estímulos distintos: muchas cifras de impacto son selección o diseño, no efecto. Cuando dos análisis serios del mismo dato discrepan, lo honesto es decir «en disputa».
 **Cómo se usa:** ¿Con quién se compara y quién no recibió la intervención? Sin contrafactual creíble, la cifra es un techo, no un efecto.
-- **Casos (9):** 15, 55, 71, 87, 180, 218, 269, 338, 375
+- **Casos (10):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380
 - **Fuentes más sólidas:** F-59 (A), F-237 (A), F-420 (A), F-434 (A), F-514 (A), F-646 (A)
-- **Solidez:** provisional — 0 de 9 casos con lectura completa
-- **Último caso:** 375 (2026-12-10)
+- **Solidez:** provisional — 0 de 10 casos con lectura completa
+- **Último caso:** 380 (2026-12-12)
 
 ### 6. Laboratorio, campo y negocio son tres pruebas distintas
 Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua fría, milisegundos) puede desaparecer cuando el cliente vive el producto o cuando la decisión tiene consecuencia real. La disposición simulada sobreestima la real, y un estudio en una sola empresa puede ser riguroso por dentro y no viajar.
@@ -1566,10 +1578,10 @@ Dar elección, fijar precio, cobertura o red de proveedores atrae a unos cliente
 ### 19. La utilidad de un trimestre dice dónde está el ciclo, no cuánto dura
 Un combined ratio sano, un salto de utilidad o el crecimiento de un segmento pueden ser ciclo, mezcla de productos o una partida de una sola vez. La disciplina de suscripción compra tiempo, no valuación, y la dilución o el churn no publicado desmienten titulares de crecimiento.
 **Cómo se usa:** Comparar contra el año anterior y el promedio de cinco, abrir la línea que generó el número y pedir la cohorte.
-- **Casos (14):** 14, 33, 39, 43, 77, 162, 166, 172, 351, 352, 364, 370, 373, 376
+- **Casos (15):** 14, 33, 39, 43, 77, 162, 166, 172, 351, 352, 364, 370, 373, 376, 379
 - **Fuentes más sólidas:** F-198 (A), F-303 (A), F-304 (A), F-428 (A), F-449 (A), F-33 (B)
-- **Solidez:** provisional — 0 de 14 casos con lectura completa
-- **Último caso:** 376 (2026-12-11)
+- **Solidez:** provisional — 0 de 15 casos con lectura completa
+- **Último caso:** 379 (2026-12-12)
 
 ### 20. El ahorro depende del incentivo del proveedor, no del canal
 Mover volumen a un canal barato puede ser fricción disfrazada de éxito. El intermediario financia funciones de mercado, la decisión de seguros grandes la toma el hogar, y la infraestructura no sirve sin el personal que la opera.
@@ -1606,10 +1618,10 @@ Las cifras de retorno del diseño que más circulan no tienen fuente primaria. L
 ### 24. Probar si funciona y si se puede implementar, a la vez y antes de escalar
 Un piloto mide efectividad e implementación desde el primer día, y justifica por qué no usó el diseño más riguroso. Una validación pasada no es permanente. Un efecto chico vale la pena si el canal cuesta casi cero, y una réplica que se detiene temprano mide un indicador, no el resultado final.
 **Cómo se usa:** Antes del piloto, escribir qué resultado lo mata, qué resultado lo escala y cuándo se repite la prueba.
-- **Casos (12):** 10, 11, 23, 53, 72, 120, 122, 132, 145, 309, 362, 377
+- **Casos (13):** 10, 11, 23, 53, 72, 120, 122, 132, 145, 309, 362, 377, 381
 - **Fuentes más sólidas:** F-21 (A), F-54 (A), F-55 (A), F-56 (A), F-58 (A), F-110 (A)
-- **Solidez:** provisional — 0 de 12 casos con lectura completa
-- **Último caso:** 377 (2026-12-11)
+- **Solidez:** provisional — 0 de 13 casos con lectura completa
+- **Último caso:** 381 (2026-12-12)
 
 ## 📔 Bitácora
 
@@ -1664,3 +1676,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-11** — Entran 19 fuentes (mercado peruano a setiembre, El Niño en los bancos, reclamo bajo supervisión,
   valor del diseño): suben la tesis 16 (el reclamo, a Alta en Perú) y la 26 (el B2B2C tiene comprador); la 11 confirma
   que la utilidad la pone la inversión. Reto a la tesis 6: **resiste con matiz** (F-1306, F-1307); P14. Casos 376-378 (F-1116, F-1134, F-1125).
+- **2026-12-12** — Sin fuentes nuevas al empezar. Reto a la tesis 18 (playbook de venta): **cae en parte**; solo
+  anclaje y encuadre son robustos y la «regla del 10x» tiene base como precio por día (entran F-1309 a F-1311); el
+  corte baja a Media; P15. Casos 379-381 (F-1117, F-1132, F-1041).
