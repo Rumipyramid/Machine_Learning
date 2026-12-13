@@ -780,7 +780,7 @@ eliminación unilateral — la decisión de retirar o renombrar esa técnica que
   de objeciones de venta 1-a-1; Alta en que ninguna está probada en venta asistida de seguros.
 - **Actualizado:** 2026-12-12
 
-### 19. Perfilar por motivación, no por demografía, ya no es solo elegancia de diseño — y puede ser el punto ciego estructural de `lapuerta`
+### 19. Perfilar por motivación, no por demografía, ya no es solo elegancia de diseño — y puede ser el punto ciego estructural de `lapuerta` (matizada el 2026-12-13: la demografía falla para elegir marca y mensaje, no para predecir quién compra el seguro; y la motivación nunca se probó contra ella)
 Un paper específico de servicios financieros (no marketing genérico) encuentra que la
 segmentación demográfica estándar (edad, ingreso, ocupación) explica poco de la conducta
 real de compra, preferencia de marca o adopción de canal/tecnología en este sector. La
@@ -800,10 +800,22 @@ predice conducta. No es una recomendación de cambio inmediato al esquema — es
 de brecha para poner sobre la mesa en la próxima revisión de variables (`/cerrajero`).
 - **Evidencia:** F-229 (🟢A, Piercy/Campbell/Heinrich 2011, específico de servicios
   financieros), F-230 (🟢A, Deci & Ryan 2000, marco teórico canónico)
-- **Confianza:** Alta en el patrón general (empírico sectorial + teoría robusta convergen);
-  Media en que aplique tal cual fuera de vida individual — es extrapolación razonada, no
-  verificada, y la conexión con el esquema de `lapuerta` es instinto explícito.
-- **Actualizado:** 2026-07-25
+**Reto del 2026-12-13 (cae en parte).** Las dos fuentes no prueban lo que la tesis dice. La de servicios
+financieros (F-229) muestra que los grupos demográficos se parecen en su respuesta a la publicidad; no compara contra
+la motivación. La de autodeterminación (F-230) explica la conducta sostenida, no la segmentación de compra. Y la
+evidencia en contra pesa: al comparar bases de segmentación, la demográfica con varias variables rinde igual que la
+psicográfica (Lin, 2002, F-1312); las marcas que compiten atraen bases casi iguales sea cual sea la variable (Hammond,
+Ehrenberg y Goodhardt, 1996, F-1313); y a nivel de categoría, el ingreso sí predice el consumo de seguro de vida
+(Beck y Webb, 2003, F-1314), como la edad y la educación en varios estudios de hogares. Reformulación: la demografía
+sirve para decidir **a quién** le hablas (quién compra seguro) y falla para decidir **qué marca o mensaje** gana
+dentro de ese grupo. Que la motivación gane en lo segundo es plausible, pero nadie lo midió cabeza a cabeza en seguros.
+Para `lapuerta`: no sacar las variables demográficas; agregar la motivación solo si se puede medir y validar contra
+conducta. El esquema actual (27 variables) sigue sin ninguna de motivación.
+- **Evidencia en contra o matiz:** F-1312 (🔵B), F-1313 (🟢A, consumo masivo, no finanzas), F-1314 (🟢A, nivel país)
+- **Confianza:** Alta → **Media-baja** en «la motivación predice mejor que la demografía» (no hay prueba directa);
+  Alta en que la demografía sola discrimina poco entre marcas y mensajes; Media en que `lapuerta` deba sumar
+  motivación (hipótesis para `/cerrajero`, sin dato). Predicción asociada: P16.
+- **Actualizado:** 2026-12-13
 
 ### 20. En vida individual, el freno más caro no es la incomprensión del producto — es un precio percibido 7-12x inflado, y solo saliencia+calculadora (no lenguaje simple solo) lo revierte
 Una encuesta de gremio (LIMRA/Life Happens) encuentra que 72% sobreestima el costo de una
@@ -1423,11 +1435,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 381 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 384 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 378 débiles,
+> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 381 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1466,10 +1478,10 @@ Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen med
 ### 5. Asociación no es efecto: buscar la selección y el contrafactual
 Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalonados que no controlan la tendencia del tiempo y paneles que comparan estímulos distintos: muchas cifras de impacto son selección o diseño, no efecto. Cuando dos análisis serios del mismo dato discrepan, lo honesto es decir «en disputa».
 **Cómo se usa:** ¿Con quién se compara y quién no recibió la intervención? Sin contrafactual creíble, la cifra es un techo, no un efecto.
-- **Casos (10):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380
+- **Casos (11):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384
 - **Fuentes más sólidas:** F-59 (A), F-237 (A), F-420 (A), F-434 (A), F-514 (A), F-646 (A)
-- **Solidez:** provisional — 0 de 10 casos con lectura completa
-- **Último caso:** 380 (2026-12-12)
+- **Solidez:** provisional — 0 de 11 casos con lectura completa
+- **Último caso:** 384 (2026-12-13)
 
 ### 6. Laboratorio, campo y negocio son tres pruebas distintas
 Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua fría, milisegundos) puede desaparecer cuando el cliente vive el producto o cuando la decisión tiene consecuencia real. La disposición simulada sobreestima la real, y un estudio en una sola empresa puede ser riguroso por dentro y no viajar.
@@ -1482,10 +1494,10 @@ Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua
 ### 7. Quien publica la cifra tiene un interés: rebajarla, no descartarla
 Un resultado auditado por obligación vale más que una cifra que la empresa publica sobre sí misma. El riesgo que una empresa confiesa en su prospecto suele ser honesto. El ahorro calculado por quien dictó la regla es autoevaluación, y el precio de una venta mide la apuesta del comprador, no el desempeño del activo.
 **Cómo se usa:** Separar el dato del incentivo de quien lo publica y buscar la medición de un tercero.
-- **Casos (12):** 74, 75, 108, 114, 135, 136, 170, 293, 353, 361, 367, 374
+- **Casos (13):** 74, 75, 108, 114, 135, 136, 170, 293, 353, 361, 367, 374, 383
 - **Fuentes más sólidas:** F-115 (A), F-305 (A), F-306 (A), F-429 (A), F-591 (A), F-104 (B)
-- **Solidez:** provisional — 0 de 12 casos con lectura completa
-- **Último caso:** 374 (2026-12-10)
+- **Solidez:** provisional — 0 de 13 casos con lectura completa
+- **Último caso:** 383 (2026-12-13)
 
 ### 8. Un marco, un mapa o una revisión no son un efecto
 Los marcos con nombre propio (CFIR, design thinking, cognición encarnada), las revisiones bibliométricas y las teorías canónicas ordenan un campo, pero no prueban que algo funcione. Muchos ya tienen su literatura de malentendidos o una teoría rival que les ganó en una prueba directa.
@@ -1578,10 +1590,10 @@ Dar elección, fijar precio, cobertura o red de proveedores atrae a unos cliente
 ### 19. La utilidad de un trimestre dice dónde está el ciclo, no cuánto dura
 Un combined ratio sano, un salto de utilidad o el crecimiento de un segmento pueden ser ciclo, mezcla de productos o una partida de una sola vez. La disciplina de suscripción compra tiempo, no valuación, y la dilución o el churn no publicado desmienten titulares de crecimiento.
 **Cómo se usa:** Comparar contra el año anterior y el promedio de cinco, abrir la línea que generó el número y pedir la cohorte.
-- **Casos (15):** 14, 33, 39, 43, 77, 162, 166, 172, 351, 352, 364, 370, 373, 376, 379
+- **Casos (16):** 14, 33, 39, 43, 77, 162, 166, 172, 351, 352, 364, 370, 373, 376, 379, 382
 - **Fuentes más sólidas:** F-198 (A), F-303 (A), F-304 (A), F-428 (A), F-449 (A), F-33 (B)
-- **Solidez:** provisional — 0 de 15 casos con lectura completa
-- **Último caso:** 379 (2026-12-12)
+- **Solidez:** provisional — 0 de 16 casos con lectura completa
+- **Último caso:** 382 (2026-12-13)
 
 ### 20. El ahorro depende del incentivo del proveedor, no del canal
 Mover volumen a un canal barato puede ser fricción disfrazada de éxito. El intermediario financia funciones de mercado, la decisión de seguros grandes la toma el hogar, y la infraestructura no sirve sin el personal que la opera.
@@ -1679,3 +1691,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-12** — Sin fuentes nuevas al empezar. Reto a la tesis 18 (playbook de venta): **cae en parte**; solo
   anclaje y encuadre son robustos y la «regla del 10x» tiene base como precio por día (entran F-1309 a F-1311); el
   corte baja a Media; P15. Casos 379-381 (F-1117, F-1132, F-1041).
+- **2026-12-13** — Ledger sin cambios al empezar. Reto a la tesis 19 (motivación vs. demografía): **cae en parte**; la
+  demografía predice quién compra, no qué marca gana, y la motivación no se probó contra ella. Alta → Media-baja; entran
+  F-1312 a F-1314 y la P16. Casos 382-384 (F-1118, F-1153, F-1029).

@@ -26,7 +26,7 @@
 | 16 | El asesor de seguros no desaparece con la venta digital | — | — |
 | 17 | La rentabilidad real del seguro de salud no viene de suscribir riesgo | — | — |
 | 18 | El playbook de venta de RIMAC mezclaba una técnica real de persuasión conductual con una h | 2026-12-12 | **Cae en parte:** el corte «8 sólidas, 1 sin base» no se sostiene. Con el propio estado de replicación del cerebro, solo anclaje y encuadre son robustos; dotación está en disputa (F-721, F-722), prueba social es mixta (F-665) y espectador, fluidez, aversión a la pérdida y sesgo del presente replican con matices. Y la «regla del 10x» está mal rotulada pero su práctica (poner el precio en contexto) sí tiene base: centavos al día (F-1309), con límite de monto (F-1310), y pensamiento relativo (F-1311). Alta → Media en el corte; Alta en el rótulo equivocado; Baja en «sin base». |
-| 19 | Perfilar por motivación, no por demografía, ya no es solo elegancia de diseño | — | — |
+| 19 | Perfilar por motivación, no por demografía, ya no es solo elegancia de diseño | 2026-12-13 | **Cae en parte:** las dos fuentes no comparan motivación contra demografía (F-229, F-230). La demografía multivariable rinde igual que la psicográfica (F-1312), ninguna variable separa marcas competidoras (F-1313) y el ingreso sí predice el consumo de seguro de vida (F-1314). Alta → Media-baja. P16 |
 | 20 | En vida individual, el freno más caro no es la incomprensión del producto | — | — |
 | 21 | El "valor del diseño" que sostiene cualquier caso de negocio interno debe argumentarse por | — | — |
 | 22 | La personalización con IA puede reducir la conversión en vez de aumentarla cuando el dato  | — | — |
@@ -122,3 +122,17 @@
   no era una técnica intrusa entre ocho buenas: era tratar nueve efectos de solidez muy distinta como uno solo, y
   rotular mal la novena. Y ninguno se probó en venta 1-a-1 de seguros. Confianza: Alta → Media en el corte de la
   tesis; Alta en que C.7 no es un sesgo; Baja en que C.7 no tenga base. Predicción asociada: P15.
+
+- **2026-12-13 · tesis 19 (perfilar por motivación, no por demografía).** Contraevidencia buscada: comparaciones
+  directas entre bases de segmentación y estudios donde la demografía sí predice la compra de seguros. En el ledger:
+  la tesis descansa en dos fuentes que no hacen esa comparación. La de servicios financieros (F-229) es un artículo
+  corto que encuentra pocas diferencias entre grupos demográficos frente a la publicidad; no mide motivación (texto
+  completo no visto). La de autodeterminación (F-230) es teoría de la conducta sostenida, no de segmentación. En la
+  web: la demográfica con varias variables rinde igual que la psicográfica al segmentar preferencia de marca (Lin,
+  2002, F-1312); las marcas competidoras atraen bases casi iguales, segmente uno por lo que segmente (Hammond,
+  Ehrenberg y Goodhardt, 1996, F-1313); el ingreso por persona predice el consumo de seguro de vida entre países
+  (Beck y Webb, 2003, F-1314), y la edad, el ingreso y la educación aparecen en varios estudios de hogares. Hay una
+  comparación directa de rasgos de personalidad contra demografía (Sandy, Gosling y Durant, 2013) cuyos resultados no
+  se pudieron ver. Veredicto: cae en parte. La demografía es mala para elegir marca o mensaje y buena para saber quién
+  compra la categoría; la superioridad de la motivación es una hipótesis sin prueba. Confianza: Alta → Media-baja en la
+  superioridad de la motivación; Alta en la debilidad de la demografía para marca y mensaje. Predicción asociada: P16.

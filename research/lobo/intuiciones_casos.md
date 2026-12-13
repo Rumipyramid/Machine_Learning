@@ -6629,3 +6629,31 @@ F-1041 (Sumner, Ng, Teo, Peh y Lim, *BMC Medicine* 22:58, 2024). Revisión siste
 - **Conexión razonada, no forzada:** toca las tesis 9 y 10 (el triaje con IA y la farmacia fallan en la implementación, no en la tecnología): el co-diseño es una herramienta de implementación. No cambia ninguna confianza.
 - **Heurística madre:** 24 (Probar si funciona y si se puede implementar, a la vez y antes de escalar)
 - **Lectura:** débil
+
+### 382. Una encuesta de expectativas acierta la dirección y se queda corta en el tamaño
+F-1118 (Moody's, encuesta anual a compradores y vendedores de reaseguro, setiembre de 2026, vía Artemis y Reinsurance News). El 86% espera que las tarifas de reaseguro de propiedad vuelvan a bajar en 2027 (74% un año antes); la respuesta más común es una baja de 7,5% a 15% (cerca de 40%), y casi 20% espera más de 15%. En la encuesta anterior, la mayoría acertó que bajarían en 2026, pero subestimó cuánto. Una catástrofe grande antes de enero cambiaría la expectativa.
+**Heurística:** cuando los mismos encuestados ya se quedaron cortos un año, el rango modal es un piso, no un centro. Leer una encuesta de expectativas por la dirección y por la tendencia del consenso (74% → 86%), no por el número del medio.
+- **Fuente:** F-1118 (🟠D según el ledger; prensa especializada sobre encuesta de una calificadora)
+- **Leído a fondo:** 2026-12-13 (`WebSearch`; notas de Artemis, Reinsurance News e Insurance Business; encuesta original no abierta; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la jugada reformulada de la tesis 11 (comprar capacidad barata) y empuja la predicción P1 hacia acierto, igual que el caso 379. No cambia ninguna confianza.
+- **Heurística madre:** 19 (La utilidad de un trimestre dice dónde está el ciclo, no cuánto dura)
+- **Lectura:** débil
+
+### 383. La consultora que vende diseño no publica cuánto vende de diseño
+F-1153 (Accenture, resultados del año fiscal 2025, vía Reuters, Fortune e Irish Times). Ingresos de US$69.700 millones (+7%), reestructuración de US$865 millones, más de 11.000 puestos menos en un trimestre y salida de quienes «no se pueden recapacitar» para la IA. Las reservas de IA generativa subieron de US$3.000 a US$5.100 millones. Ninguna nota desglosa el brazo creativo y de diseño (Song).
+**Heurística:** cuando un proveedor cuenta la IA en reservas y no cuenta el diseño en ingresos, el diseño dejó de ser la línea que se vende sola y pasó a ser parte del paquete. Para quien compra servicios de diseño, eso es poder de negociación; para quien defiende un equipo interno, la pregunta es qué hace ese equipo que el paquete con IA no hace.
+- **Fuente:** F-1153 (🔵B según el ledger; cifras oficiales vía prensa)
+- **Leído a fondo:** 2026-12-13 (`WebSearch`; Fortune, Irish Times, Business Standard; informe 10-K no abierto; lectura débil, declarada)
+- **Conexión razonada, no forzada:** responde en parte el tema del backlog de Mu sobre la relevancia actual del diseño estratégico y apoya la tesis 21 (argumentar el valor del diseño por mecanismo, no por multiplicador). No cambia ninguna confianza.
+- **Heurística madre:** 7 (Quien publica la cifra tiene un interés: rebajarla, no descartarla)
+- **Lectura:** débil
+
+### 384. Reusar ahorra menos de lo que parece, porque el ahorro se gasta
+F-1029 (Makov y Font Vivanco, *Frontiers in Energy Research* 6:39, 2018). Combinan análisis de ciclo de vida, ventas, encuestas a consumidores y un modelo insumo-producto para celulares reusados en EE. UU. El rebote promedio es 29% (27%-46% según el modelo): un tercio del ahorro de emisiones se pierde porque el usado no reemplaza del todo al nuevo y porque la plata ahorrada se gasta en otra cosa. Con otros supuestos, el rebote supera 100%.
+**Heurística:** todo ahorro que vuelve al bolsillo del cliente se vuelve a gastar. Al prometer un beneficio (ambiental, de salud o de costo), medir el efecto neto del sistema, no el bruto del producto.
+- **Fuente:** F-1029 (🟢A según el ledger; revisado por pares, solo EE. UU.)
+- **Leído a fondo:** 2026-12-13 (`WebSearch`; resumen y extractos del texto en Frontiers y UCL Discovery; tablas no revisadas; lectura débil, declarada)
+- **Conexión razonada, no forzada:** toca la tesis 5 (ESG como diferenciador): el reclamo verde de un producto «circular» es vulnerable si no descuenta el rebote. No cambia ninguna confianza.
+- **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
+- **Lectura:** débil
+
