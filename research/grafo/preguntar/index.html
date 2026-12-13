@@ -1115,7 +1115,11 @@ Devuelve SOLO un objeto JSON con estas claves:
   const VERBO = { aumenta: "aumenta", reduce: "reduce", asocia_con: "se asocia con", media: "es el mecanismo por el que actúa", modera: "cambia la fuerza de", contradice: "contradice", refuta: "refuta" };
   const ESTADO_H = { abierta: "todavía sin probar", parcial: "con apoyo a medias", otra: "en revisión" };
   const tituloTema = slug => { const t = TITULOS.get(slug) || slug.replace(/-/g, " "); return t.replace(/^[^\p{L}\p{N}]+/u, "").replace(/\s*[—(].*$/, "").trim(); };
-  const fichaClara = (f, n = 360) => `[${f.id}] ${f.autor} (${f.anio}). "${f.titulo}". Tipo de fuente: ${tipoFuente(f)}. ${f.deep ? "Se leyó a fondo." : f.sem ? "Solo se leyó su resumen." : "No se ha analizado más allá de su registro."} Qué dice: ${limpio(f.resumen).slice(0, n)}`;
+  const LECTURA = { completa: "Se leyó completa.", resumen: "Se leyó su resumen oficial.", fragmento: "Solo se leyó un fragmento o una nota sobre ella.", ficha: "Solo se tiene su ficha de registro.", sin_dato: "No consta cómo se leyó." };
+  const lecturaClara = f => (f.lec ? LECTURA[f.lec] || LECTURA.sin_dato : f.deep ? "Se leyó a fondo." : f.sem ? "Solo se leyó su resumen." : "No se ha analizado más allá de su registro.")
+    + (f.est === "reemplazada" ? ` Está reemplazada${f.rpor ? " por " + f.rpor : ""}: no dar su cifra como la de hoy.` : f.est === "no_usar_como_dato" ? " Su ficha advierte que esa cifra no debe usarse como dato." : "")
+    + (f.pre ? " Es un preprint sin revisión por pares." : "");
+  const fichaClara = (f, n = 360) => `[${f.id}] ${f.autor} (${f.anio}). "${f.titulo}". Tipo de fuente: ${tipoFuente(f)}. ${lecturaClara(f)} Qué dice: ${limpio(f.resumen).slice(0, n)}`;
   const citadasEn = t => new Set([...t.matchAll(/\bF-(\d{1,4})\b/g)].map(m => "F-" + m[1]).filter(id => FUENTES.has(id)));
   const fichasDe = (textos, max) => { const ids = new Set(); for (const t of textos) for (const m of t.matchAll(/F-\d+/g)) if (FUENTES.has(m[0]) && ids.size < max) ids.add(m[0]); return [...ids].map(id => fichaClara(FUENTES.get(id))); };
 
@@ -1208,7 +1212,7 @@ Si algo conviene no afirmarlo todavía porque llega evidencia en una fecha conoc
   }
   const GENERICAS = new Set("mejor mejores peor peores bueno buena buenos buenas malo mala mayor menor forma formas manera maneras hacer hago puede pueden podemos debe deben debo deberia quiero saber cosa cosas algo cual cuales funciona funcionan sirve sirven conviene vale".split(" ").map(w => w.slice(0, 6)));
   const NIVEL = {
-    firme: ["🟢 FIRME", "Se apoya en 3 o más fuentes del registro, al menos la mitad estudios revisados o datos oficiales y al menos 2 que estudian directamente lo que se pregunta, sin desacuerdos abiertos ni códigos inventados."],
+    firme: ["🟢 FIRME", "Se apoya en 3 o más fuentes vigentes del registro, al menos la mitad estudios revisados o datos oficiales leídos al menos en su resumen, y al menos 2 que estudian directamente lo que se pregunta, sin fuentes reemplazadas, desacuerdos abiertos ni códigos inventados."],
     parcial: ["🟡 PARCIAL", "Hay respaldo, pero incompleto: pocas fuentes, fuentes débiles, desacuerdos abiertos o la respuesta no usó lo que el cerebro tiene."],
     heuristica: ["🟠 SOLO HEURÍSTICA", "El cerebro no tiene fuentes sobre esto; solo lecciones de criterio del equipo. Sirven como intuición, no como respuesta."],
     sin_base: ["🔴 SIN BASE", "El cerebro no tiene fuentes, lecciones ni ideas en prueba sobre esto. Lo honesto es decir que no hay respuesta."],
@@ -1240,9 +1244,17 @@ Si algo conviene no afirmarlo todavía porque llega evidencia en una fecha conoc
   }
   function balanza(q, respuesta) {
     const citadas = [...new Set([...respuesta.matchAll(/\bF-\d{1,4}\b/g)].map(m => m[0]))];
-    const validas = citadas.filter(id => FUENTES.has(id)), inventadas = citadas.filter(id => !FUENTES.has(id));
-    const F = id => FUENTES.get(id), ab = validas.filter(id => "AB".includes(F(id).rig)), debiles = validas.filter(id => "DE".includes(F(id).rig));
-    const a_medias = validas.filter(id => !F(id).deep), vs = new Set(validas);
+    const inventadas = citadas.filter(id => !FUENTES.has(id)), F = id => FUENTES.get(id);
+    // El mismo estudio registrado dos veces cuenta una sola vez: se queda la primera cita de cada grupo
+    const vistos = new Map(), repetidas = [], validas = [];
+    for (const id of citadas.filter(id => FUENTES.has(id))) { const k = F(id).dup || id; if (vistos.has(k)) repetidas.push([id, vistos.get(k)]); else { vistos.set(k, id); validas.push(id); } }
+    const debiles = validas.filter(id => "DE".includes(F(id).rig));
+    // Calidad por ficha (fichas_meta.json): una fuente reemplazada o cuya cifra no debe usarse no cuenta como respaldo
+    const no_vigentes = validas.filter(id => (F(id).est || "vigente") !== "vigente"), utiles = validas.filter(id => !no_vigentes.includes(id));
+    const ab = utiles.filter(id => "AB".includes(F(id).rig) && !F(id).pre), preprints = utiles.filter(id => F(id).pre);
+    const poco_leidas = ab.filter(id => ["fragmento", "ficha", "sin_dato"].includes(F(id).lec || "sin_dato"));
+    const a_medias = utiles.filter(id => (F(id).lec || "sin_dato") === "resumen"), vs = new Set([...validas, ...repetidas.map(([id]) => id)]);
+    const hoy = new Date().toISOString().slice(0, 10), vencidas = utiles.filter(id => F(id).rev && F(id).rev < hoy);
     const disp = TENS.filter(t => t.abierta && vs.has(t.f));
     const G5 = new Set([...GENERICAS].map(g => g.slice(0, 5))), claves5 = new Set([...raices5(q)].filter(k => !G5.has(k)));
     const anio = Number(String(CORPUS.generado || "").slice(0, 4)) || new Date().getFullYear();
@@ -1261,11 +1273,16 @@ Si algo conviene no afirmarlo todavía porque llega evidencia en una fecha conoc
     let nivel;
     if (!pertinentes.length && !rel.length && !lecc.length) nivel = "sin_base";  // una fuente lejana no cuenta como base
     else if (!pertinentes.length && !rel.length) nivel = "heuristica";
-    else if (validas.length >= 3 && ab.length >= Math.ceil(validas.length / 2) && directas.length >= 2 && !disp.length && !inventadas.length && sin_fuente.length <= 1) nivel = "firme";
+    else if (utiles.length >= 3 && ab.length >= Math.ceil(utiles.length / 2) && directas.filter(id => utiles.includes(id)).length >= 2 && poco_leidas.length <= ab.length / 2 && !no_vigentes.length && !disp.length && !inventadas.length && sin_fuente.length <= 1) nivel = "firme";
     else nivel = "parcial";
     const camino = [];
     if (inventadas.length) camino.push(`Corregir la respuesta: cita ${inventadas.join(", ")}, ${inventadas.length === 1 ? "que no existe" : "que no existen"} en el registro de fuentes.`);
+    for (const [id, otra] of repetidas.slice(0, 2)) camino.push(`Contar ${id} y ${otra} como una sola fuente: el registro tiene el mismo estudio dos veces.`);
     if (lejanas.length) camino.push(`Retirar o reemplazar ${lejanas.slice(0, 3).join(", ")}: no estudia${lejanas.length > 1 ? "n" : ""} lo que se pregunta.`);
+    for (const id of no_vigentes.slice(0, 2)) camino.push(F(id).est === "reemplazada" && F(id).rpor ? `Citar ${F(id).rpor} en vez de ${id}: el registro la marca como reemplazada por un dato más nuevo.` : `Retirar ${id} como dato: su ficha advierte que esa cifra no debe usarse (eco de cita o premisa sin estudio).`);
+    if (vencidas.length) camino.push(`Comprobar si ${vencidas.slice(0, 3).join(", ")} sigue${vencidas.length > 1 ? "n" : ""} vigente${vencidas.length > 1 ? "s" : ""}: es un dato de coyuntura registrado hace más de un año.`);
+    if (poco_leidas.length) camino.push(`Leer al menos el resumen oficial de ${poco_leidas.slice(0, 3).join(", ")}: hoy solo se tiene su ficha o un fragmento, y así no sostiene una respuesta firme.`);
+    if (preprints.length) camino.push(`Tratar ${preprints.slice(0, 3).join(", ")} como preliminar: no ha pasado revisión por pares.`);
     if (validas.length && !directas.length) { const c = CONTEXTOS.find(([n]) => pertinentes.some(id => relev[id][1].includes(n))); if (c) camino.push(`Buscar evidencia sobre ${c[0]} con ${c[3]}: las fuentes citadas estudian otro contexto.`); }
     const viejas = pertinentes.filter(id => relev[id][1].includes("sus datos son de"));
     if (viejas.length) camino.push(`Actualizar ${viejas.slice(0, 3).join(", ")}: sus datos tienen más de 5 años y la pregunta es sobre el presente.`);
@@ -1280,7 +1297,7 @@ Si algo conviene no afirmarlo todavía porque llega evidencia en una fecha conoc
     if (a_medias.length) camino.push(`Leer a fondo ${a_medias.slice(0, 3).join(", ")}: solo se leyó su resumen.`);
     if (disp[0]) camino.push(`Resolver el desacuerdo abierto de ${disp[0].f} antes de afirmar en esa dirección.`);
     const hp = hips.find(h => h.prueba); if (hp) camino.push(`Correr la prueba pendiente de la idea "${hp.texto.slice(0, 90)}": ${limpio(hp.prueba).slice(0, 140)}`);
-    return { nivel, relGlobal, relev, directas, cercanas, lejanas, validas, inventadas, ab, debiles, a_medias, disp, sin_fuente, rel, noCit, hips, lecc, huecos, camino: camino.slice(0, 5) };
+    return { nivel, relGlobal, relev, directas, cercanas, lejanas, validas, repetidas: repetidas.map(([id]) => id), inventadas, ab, debiles, a_medias, no_vigentes, poco_leidas, preprints, vencidas, disp, sin_fuente, rel, noCit, hips, lecc, huecos, camino: camino.slice(0, 5) };
   }
   const CRITERIO_PROMPT = `Eres EL CRITERIO DE MU: la parte del segundo cerebro que, después de la primera respuesta, razona la pregunta contra lo que el cerebro realmente sabe y escribe la respuesta más directa posible. Tu virtud es la prudencia: no inventas ni fuerzas.
 

@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-13",
+  "origen": "base del artefacto Pregúntale a Mu",
+  "temas": [
+    {
+      "tema_id": "relevancia_actual_diseno_estrategico",
+      "tema": "Qué es lo más relevante hoy en diseño",
+      "consultas": 19,
+      "recientes": 7,
+      "puntaje": 26,
+      "nodo": "tendencias-diseno-innovacion",
+      "nodo_por": "consultas",
+      "etiqueta": "Relevancia actual del diseño estratégico"
+    },
+    {
+      "tema_id": "efectividad_nudges_comportamiento",
+      "tema": "Efectividad y limitaciones de los nudges",
+      "consultas": 15,
+      "recientes": 6,
+      "puntaje": 21,
+      "nodo": "behavioral-design-estado-disciplina",
+      "nodo_por": "consultas",
+      "etiqueta": "Efectividad de los nudges"
+    },
+    {
+      "tema_id": "estado_actual_ia_conducta_humana",
+      "tema": "Estado actual de la IA y la conducta humana",
+      "consultas": 4,
+      "recientes": 3,
+      "puntaje": 7,
+      "nodo": "conducta-humano-ia",
+      "nodo_por": "consultas"
+    },
+    {
+      "tema_id": "novedades_recientes_rimac_2026",
+      "tema": "Novedades recientes de RIMAC",
+      "consultas": 3,
+      "recientes": 3,
+      "puntaje": 6,
+      "nodo": "seguros-comportamiento-mundo-peru",
+      "nodo_por": "fijado por Alejandro"
+    },
+    {
+      "tema_id": "fenomeno_el_nino_impacto_personas",
+      "tema": "Seguros paramétricos climáticos para hogares en Perú",
+      "consultas": 4,
+      "recientes": 1,
+      "puntaje": 5,
+      "nodo": "fenomeno-el-nino-impacto-personas",
+      "nodo_por": "consultas",
+      "etiqueta": "El Niño y su impacto en las personas"
+    }
+  ]
+}

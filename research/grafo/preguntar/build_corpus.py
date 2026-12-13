@@ -30,6 +30,7 @@ import privacidad  # noqa: E402  (documentos con riesgo de privacidad de RIMAC)
 ABIERTAS = {"en_disputa", "sin_verificar", "mecanismo_en_disputa"}
 NODES = ROOT / "research" / "_nodes"
 LEDGER = ROOT / "research" / "fuentes" / "codice.md"
+META = ROOT / "research" / "fuentes" / "fichas_meta.json"  # calidad por ficha (fichas_meta.py)
 OUT = Path(__file__).resolve().parent / "mu-corpus.json"
 MAX = 1800
 # Secciones que son índice, traslado administrativo o registro, no conocimiento sustantivo
@@ -87,6 +88,36 @@ def tesis_nodo(stem, text):
     ]
     cuerpo = re.sub(r"\s+", " ", re.sub(r"[*`]", "", " ".join(limpias))).strip()
     return cuerpo[:340] if cuerpo else node_title(text, stem)
+
+
+def senales_black_horse(titulos):
+    """Señales recientes de Black Horse (research/black_horse/senales.json) como fragmentos del nodo que tocan.
+
+    Solo las de los últimos 60 días que la guardia no sacó. Son señales, no fuentes del registro: no llevan
+    código F-n y el Criterio nunca las cuenta como respaldo."""
+    try:
+        sys.path.insert(0, str(ROOT / "research" / "black_horse"))
+        import black_horse as _bh
+        lista = _bh.para_mu()
+        solidez = _bh.SOLIDEZ
+    except Exception:
+        return []
+    out = []
+    for s in lista:
+        if s["nodo"] not in titulos:
+            continue
+        sol = solidez.get(s["solidez"], s["solidez"]).split(" (")[0]
+        if s.get("preprint"):
+            sol += ", preprint sin revisión por pares"
+        efecto = _bh.EFECTOS.get(s.get("efecto", ""), "")
+        antes = f" Mu decía: «{s['nodo_dice']}»." if s.get("nodo_dice") and s.get("efecto") in ("contradice", "actualiza") else ""
+        texto = (f"{s['que']} Lo dice {s['quien']}, publicado el {s['fecha_publicacion']}. Solidez: {sol}; es una "
+                 f"señal reciente, no una fuente verificada del registro."
+                 f"{' Efecto: ' + efecto + '.' if efecto else ''}{antes} Qué cambia: {s['que_cambia']} "
+                 f"Enlace: {s['enlace']}")
+        out.append({"k": "node", "node": s["nodo"], "titulo": titulos[s["nodo"]],
+                    "seccion": f"🐎 Señal reciente {s['id']} ({s['fecha_publicacion']})", "texto": texto[:MAX]})
+    return out
 
 
 def split_node(stem, text):
@@ -162,6 +193,14 @@ def nodos_por_fuente():
     return {k: sorted(v) for k, v in mapa.items()}
 
 
+def meta_fichas():
+    """Calidad por ficha (cómo se leyó, si sigue vigente, si es preprint). Sin el archivo, ninguna ficha trae metadatos."""
+    try:
+        return json.loads(META.read_text(encoding="utf-8"))["fichas"]
+    except (OSError, ValueError, KeyError):
+        return {}
+
+
 def grafo(fuentes):
     """Anota cada ficha con lo que el grafo sabe de ella y devuelve contradicciones y discrepancias."""
     tri = [json.loads(l) for l in (REL / "triples.jsonl").read_text(encoding="utf-8").splitlines() if l]
@@ -191,12 +230,20 @@ def grafo(fuentes):
             "abierta": e == "sin_resolver" or e in ABIERTAS,
         })
     por_fuente = nodos_por_fuente()
+    meta = meta_fichas()
     for f in fuentes:
         f["rig"] = rigor(f["rigor"])
         f["y"] = year(f["anio"])
         f["sem"] = f["id"] in sem
         f["deep"] = bool(lec.get(f["id"], {"ficha"}) - {"ficha"})
         f["nodos"] = por_fuente.get(f["id"], [])
+        m = meta.get(f["id"], {})
+        f["lec"] = m.get("lectura", "sin_dato")  # completa · resumen · fragmento · ficha · sin_dato
+        f["est"] = m.get("estado", "vigente")  # vigente · reemplazada · no_usar_como_dato
+        f["rpor"] = m.get("reemplazada_por") or ""
+        f["pre"] = bool(m.get("preprint"))
+        f["dup"] = m.get("duplicado_de") or ""  # mismo estudio registrado antes con este F-n: cuenta una sola vez
+        f["rev"] = m.get("revisar_antes") or ""  # dato de coyuntura: revisar si sigue vigente después de esta fecha
     disc = [{"f": d["f"], "detalle": d["detalle"]} for d in est["discrepancias"] if d.get("estado") != "cerrada"]
     return tens, disc
 
@@ -433,12 +480,14 @@ def separar_restringido(data):
 
 
 def main():
-    chunks, tesis = [], {}
+    chunks, tesis, titulos = [], {}, {}
     for p in sorted(NODES.glob("*.md")):
         raw = p.read_text(encoding="utf-8")
         raw = re.sub(r"^> \*\*🔒 Privacidad RIMAC.*\n(?:>.*\n)*\n?", "", raw, flags=re.M)  # etiqueta, no conocimiento
         tesis[p.stem] = tesis_nodo(p.stem, raw)
+        titulos[p.stem] = node_title(raw, p.stem)
         chunks += split_node(p.stem, raw)
+    chunks += senales_black_horse(titulos)
     fuentes = ledger_rows()
     tens, disc = grafo(fuentes)
     rub = json.loads(RUBRICA.read_text(encoding="utf-8"))["dimensiones"]

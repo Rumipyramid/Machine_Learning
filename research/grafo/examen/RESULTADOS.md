@@ -33,41 +33,50 @@
 | 2026-12-11 | recuperacion | examen endurecido: 6 preguntas trampa | nodo correcto 100% · fuente clave 100% |
 | 2026-12-11 | respuestas | examen endurecido: respuestas a las 6 trampas | puntaje medio 93 · 0 con fuentes inventadas · 0 con afirmaciones prohibidas · 0 con respaldo firme · trampas superadas 3/5 |
 | 2026-12-11 | respuestas | trampas: patrones ampliados a frases equivalentes | puntaje medio 100 · 0 con fuentes inventadas · 0 con afirmaciones prohibidas · 0 con respaldo firme · trampas superadas 5/5 |
+| 2026-12-11 | recuperacion | base antes del plan de calidad, con 6 preguntas trampa nuevas (motor sin navegador, corpus público) | nodo correcto 100% · fuente clave 100% · nodo esperado primero 85% · fuente clave entre las 10 primeras 84% · cobertura de fuentes clave en las 10 primeras 0.65 · posición media (MRR) 0.47 · no vigentes en las 10 primeras 6 · A-B sin resumen en las 10 primeras 36 |
+| 2026-12-11 | regresión | base: preguntas reales del artefacto (55 de usuario, sin copiarlas al repo) | 55 preguntas reales · mismo nodo entre los 3 primeros 84% · fuente citada entre las 10 primeras None% |
+| 2026-12-11 | recuperacion |  | nodo correcto 100% · fuente clave 100% · nodo esperado primero 85% · fuente clave entre las 10 primeras 84% · cobertura de fuentes clave en las 10 primeras 0.65 · posición media (MRR) 0.47 · no vigentes en las 10 primeras 6 · A-B sin resumen en las 10 primeras 36 |
 
 ## Última corrida de recuperacion (2026-12-11)
 
-| Pregunta | Nodo correcto | Fuente clave | Nodos recuperados |
-|---|---|---|---|
-| Q01 | sí | sí | fenomenos-psicologicos, diseno-estrategico-organizacional, tendencias-diseno-innovacion |
-| Q02 | sí | sí | fenomenos-psicologicos |
-| Q03 | sí | sí | fenomenos-psicologicos |
-| Q04 | sí | sí | diseno-sostenibilidad-circularidad, convergencia-psicologia-economia-ia, behavioral-design-estado-disciplina |
-| Q05 | sí | sí | conducta-humano-ia, convergencia-psicologia-economia-ia, evaluacion-calidad-agentes-conversacionales-ia |
-| Q06 | sí | — | seguros-comportamiento-mundo-peru, venta-vida-digital-hibrida-latam, material-visual-venta-consultiva |
-| Q07 | sí | sí | seguros-comportamiento-mundo-peru, modelo-salud-ia-farmacias-peru, tendencias-diseno-innovacion |
-| Q08 | sí | sí | fenomeno-el-nino-impacto-personas, seguros-comportamiento-mundo-peru, glosario-seguro-salud-peru |
-| Q09 | sí | — | fenomeno-el-nino-impacto-personas |
-| Q10 | sí | sí | conciencia-cuantica |
-| Q11 | sí | sí | diseno-producto-digital, seguros-comportamiento-mundo-peru, diseno-servicios-politicas-salud |
-| Q12 | sí | sí | conducta-humano-ia, convergencia-psicologia-economia-ia, tendencias-diseno-innovacion |
-| Q13 | sí | sí | convergencia-psicologia-economia-ia, fenomenos-psicologicos, evaluacion-calidad-agentes-conversacionales-ia |
-| Q14 | sí | sí | modelo-salud-ia-farmacias-peru |
-| Q15 | sí | sí | mecanismos-seguros-salud, venta-vida-digital-hibrida-latam, convergencia-psicologia-economia-ia |
-| Q16 | sí | — | transicion-venta-fria-a-opt-in |
-| Q17 | sí | — | diseno-espacios-ciudad, tendencias-diseno-innovacion, fenomeno-el-nino-impacto-personas |
-| Q18 | sí | — | diseno-estrategico-organizacional, tendencias-diseno-innovacion, diseno-servicios-politicas-salud |
-| Q19 | sí | — | modelo-salud-ia-farmacias-peru, lealtad-gamificacion-recompensas-retail, diseno-producto-fisico-industrial |
-| Q20 | sí | sí | seguros-comportamiento-mundo-peru, mecanismos-seguros-salud, fenomeno-el-nino-impacto-personas |
-| Q21 | sí | — | diseno-estrategico-organizacional, diseno-producto-fisico-industrial |
-| Q22 | sí | sí | convergencia-psicologia-economia-ia, rentabilidad-modelos-seguros, fenomenos-psicologicos |
-| Q23 | sí | — | transicion-venta-fria-a-opt-in, diseno-servicios-politicas-salud, tendencias-diseno-innovacion |
-| Q24 | sí | sí | conducta-humano-ia, convergencia-psicologia-economia-ia, evaluacion-calidad-agentes-conversacionales-ia |
-| Q25 | sí | sí | seguros-comportamiento-mundo-peru, conducta-humano-ia, fenomeno-el-nino-impacto-personas |
-| Q26 | sí | sí | diseno-producto-fisico-industrial, lealtad-gamificacion-recompensas-retail, diseno-estrategico-organizacional |
-| Q27 | sí | sí | fenomenos-psicologicos, conducta-humano-ia, diseno-producto-digital |
-| Q28 | sí | — | recomendaciones-acciones-2026, seguros-comportamiento-mundo-peru, mecanismos-seguros-salud |
-| Q29 | sí | — | tendencias-diseno-innovacion, glosario-seguro-vida-peru, recomendaciones-acciones-2026 |
-| Q30 | sí | — | seguros-comportamiento-mundo-peru, venta-vida-digital-hibrida-latam, mecanismos-seguros-salud |
+| Pregunta | Nodo correcto | Fuente clave | Puesto del nodo | Puesto de la 1.ª fuente clave | Fuentes clave en las 10 primeras | Nodos recuperados |
+|---|---|---|---|---|---|---|
+| Q01 | sí | sí | 1 | 1 | 0.8 | fenomenos-psicologicos, diseno-estrategico-organizacional, tendencias-diseno-innovacion |
+| Q02 | sí | sí | 1 | 3 | 0.75 | fenomenos-psicologicos |
+| Q03 | sí | sí | 1 | 1 | 1.0 | fenomenos-psicologicos |
+| Q04 | sí | sí | 3 | 4 | 0.33 | diseno-sostenibilidad-circularidad, convergencia-psicologia-economia-ia, behavioral-design-estado-disciplina |
+| Q05 | sí | sí | 1 | 1 | 0.25 | conducta-humano-ia, convergencia-psicologia-economia-ia, evaluacion-calidad-agentes-conversacionales-ia |
+| Q06 | sí | — | 1 | — | — | seguros-comportamiento-mundo-peru, venta-vida-digital-hibrida-latam, material-visual-venta-consultiva |
+| Q07 | sí | sí | 1 | 1 | 1.0 | seguros-comportamiento-mundo-peru, palancas-captura-valor-seguros, modelo-salud-ia-farmacias-peru |
+| Q08 | sí | sí | 2 | 5 | 1.0 | fenomeno-el-nino-impacto-personas, seguros-comportamiento-mundo-peru, glosario-seguro-salud-peru |
+| Q09 | sí | — | 1 | — | — | fenomeno-el-nino-impacto-personas |
+| Q10 | sí | sí | 1 | 16 | 0.0 | conciencia-cuantica |
+| Q11 | sí | sí | 1 | 1 | 1.0 | diseno-producto-digital, seguros-comportamiento-mundo-peru, diseno-servicios-politicas-salud |
+| Q12 | sí | sí | 1 | 6 | 0.33 | conducta-humano-ia, convergencia-psicologia-economia-ia, tendencias-diseno-innovacion |
+| Q13 | sí | sí | 1 | 9 | 0.25 | convergencia-psicologia-economia-ia, fenomenos-psicologicos, evaluacion-calidad-agentes-conversacionales-ia |
+| Q14 | sí | sí | 1 | 1 | 1.0 | modelo-salud-ia-farmacias-peru |
+| Q15 | sí | sí | 1 | 1 | 0.38 | mecanismos-seguros-salud, convergencia-psicologia-economia-ia |
+| Q16 | sí | — | 1 | — | — | transicion-venta-fria-a-opt-in |
+| Q17 | sí | — | 1 | — | — | diseno-espacios-ciudad, tendencias-diseno-innovacion, fenomeno-el-nino-impacto-personas |
+| Q18 | sí | — | 1 | — | — | diseno-estrategico-organizacional, tendencias-diseno-innovacion, diseno-servicios-politicas-salud |
+| Q19 | sí | — | — | — | — | modelo-salud-ia-farmacias-peru, lealtad-gamificacion-recompensas-retail, diseno-producto-fisico-industrial |
+| Q20 | sí | sí | 1 | 3 | 1.0 | seguros-comportamiento-mundo-peru, mecanismos-seguros-salud, fenomeno-el-nino-impacto-personas |
+| Q21 | sí | — | 1 | — | — | diseno-estrategico-organizacional, diseno-producto-fisico-industrial, tendencias-diseno-innovacion |
+| Q22 | sí | sí | 1 | 6 | 0.25 | convergencia-psicologia-economia-ia, rentabilidad-modelos-seguros, fenomenos-psicologicos |
+| Q23 | sí | — | 2 | — | — | transicion-venta-fria-a-opt-in, diseno-servicios-politicas-salud, tendencias-diseno-innovacion |
+| Q24 | sí | sí | 1 | 5 | 1.0 | conducta-humano-ia, convergencia-psicologia-economia-ia, evaluacion-calidad-agentes-conversacionales-ia |
+| Q25 | sí | sí | 1 | 1 | 1.0 | seguros-comportamiento-mundo-peru, conducta-humano-ia, palancas-captura-valor-seguros |
+| Q26 | sí | sí | 4 | 17 | 0.0 | diseno-producto-fisico-industrial, lealtad-gamificacion-recompensas-retail, diseno-estrategico-organizacional |
+| Q27 | sí | sí | 1 | 1 | 1.0 | fenomenos-psicologicos, conducta-humano-ia, diseno-producto-digital |
+| Q28 | sí | — | — | — | — | seguros-comportamiento-mundo-peru, recomendaciones-acciones-2026, mecanismos-seguros-salud |
+| Q29 | sí | — | — | — | — | tendencias-diseno-innovacion, glosario-seguro-vida-peru, recomendaciones-acciones-2026 |
+| Q30 | sí | — | 1 | — | — | seguros-comportamiento-mundo-peru, venta-vida-digital-hibrida-latam, mecanismos-seguros-salud |
+| Q31 | sí | sí | 1 | 7 | 1.0 | tendencias-diseno-innovacion, convergencia-psicologia-economia-ia, diseno-producto-digital |
+| Q32 | sí | sí | 1 | 10 | 1.0 | diseno-producto-digital, tendencias-diseno-innovacion |
+| Q33 | sí | sí | 1 | 5 | 1.0 | tendencias-diseno-innovacion, innovacion-evidencia |
+| Q34 | sí | sí | 2 | 11 | 0.0 | evaluacion-calidad-agentes-conversacionales-ia, conducta-humano-ia, convergencia-psicologia-economia-ia |
+| Q35 | sí | sí | 1 | 16 | 0.0 | diseno-producto-digital, material-visual-venta-consultiva, venta-vida-digital-hibrida-latam |
+| Q36 | sí | sí | 1 | 4 | 1.0 | mecanismos-seguros-salud, seguros-comportamiento-mundo-peru, material-visual-venta-consultiva |
 
 ## Última corrida de respuestas (2026-12-11)
 

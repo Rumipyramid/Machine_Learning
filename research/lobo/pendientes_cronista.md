@@ -1,13 +1,14 @@
 # 📮 Pendientes de El Lobo para `cronista`
 
 > Lo que El Lobo nota al leer una fuente y que la ficha del ledger no recoge: un DOI, un autor, una réplica, una
-> cifra. Antes vivía enterrado en la Bitácora; desde el 2026-12-05 va aquí, una fila por aviso. Lo consume la
-> revisión profunda de `cronista` (`research/fuentes/revision_profunda.md`): verifica cada fila contra la fuente y
-> la cierra como `aplicado` (corregido en el ledger), `descartado` (no se confirmó) o `requiere autorización`
-> (cifras, hallazgos, rigor o URL: solo con permiso del usuario; autor, año, revista, volumen y DOI se corrigen
-> sin preguntar si se verificaron contra el resumen oficial). El Lobo agrega filas nuevas al final con estado
-> `abierto`; nunca corrige el ledger por su cuenta. Filas 1 a 80 migradas de la Bitácora (fechas del 2026-10-05 al
-> 2026-10-15 aproximadas: venían de un bloque resumido).
+> cifra. Antes vivía enterrado en la Bitácora; desde el 2026-12-05 va aquí, una fila por aviso. **Desde el
+> 2026-12-11 El Lobo también los cierra:** cada corrida toma los 2 más viejos (`python research/lobo/lobo.py
+> pendientes`) y los cierra como `aplicado` (autor, año, revista, volumen o DOI corregidos en el ledger tras
+> verificarlos contra el resumen oficial, anotado con `lobo.py cita`; o la réplica que faltaba registrada como ficha
+> nueva), `descartado` (no se confirmó) o `requiere autorización` (cifras, hallazgos, título, rigor o URL: la
+> propuesta queda en la nota de cierre y solo se aplica con permiso del usuario). La revisión profunda de `cronista`
+> (`research/fuentes/revision_profunda.md`) sigue pudiendo cerrarlos. Filas 1 a 80 migradas de la Bitácora (fechas
+> del 2026-10-05 al 2026-10-15 aproximadas: venían de un bloque resumido).
 
 | Fecha | Fuente | Qué revisar | Estado | Nota de cierre |
 |---|---|---|---|---|

@@ -179,7 +179,9 @@ def snapshot_at(commit):
 
 
 def build_history():
-    log = git("log", "--reverse", "--format=%H %ad", "--date=short", "--", "research") or ""
+    # Solo la línea principal (--first-parent): los commits de ramas laterales muestran el cerebro a medio armar y
+    # hacían caer la curva de evolución (p. ej., de 1.064 a 845 fuentes el 2026-10-28 sin que se borrara nada).
+    log = git("log", "--first-parent", "--reverse", "--format=%H %ad", "--date=short", "--", "research") or ""
     byday = {}
     for l in log.splitlines():
         h, d = l.split()
