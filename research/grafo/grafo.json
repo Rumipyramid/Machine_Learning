@@ -11503,6 +11503,33 @@
    "autor": "Bushong, B.; Rabin, M.; Schwartzstein, J.",
    "anio": "2021",
    "huerfana": true
+  },
+  {
+   "id": "F-1312",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Segmenting customer brand preference: demographic or psychographic (*Journal of Product & Brand Management* 11(4):249-268; DOI 10.1108/10610",
+   "autor": "Lin, C.-F.",
+   "anio": "2002",
+   "huerfana": true
+  },
+  {
+   "id": "F-1313",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Market segmentation for competitive brands (*European Journal of Marketing* 30(12):39-49)",
+   "autor": "Hammond, K.; Ehrenberg, A. S. C.; Goodhardt, G. J.",
+   "anio": "1996",
+   "huerfana": true
+  },
+  {
+   "id": "F-1314",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Economic, Demographic, and Institutional Determinants of Life Insurance Consumption across Countries (*World Bank Economic Review* 17(1):51-",
+   "autor": "Beck, T.; Webb, I.",
+   "anio": "2003",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -20663,7 +20690,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-12",
+  "generado": "2026-12-13",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -21078,6 +21105,16 @@
     "AB": 3,
     "rigor": {
      "A": 3
+    }
+   },
+   {
+    "fecha": "2026-12-13",
+    "nuevas": 3,
+    "acumuladas": 1253,
+    "AB": 3,
+    "rigor": {
+     "B": 1,
+     "A": 2
     }
    }
   ],
@@ -26672,7 +26709,46 @@
      "cites": 492
     },
     "fecha": "2026-12-12",
-    "commit": "e6ff531",
+    "commit": "c1450f6",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1253,
+    "rigor": {
+     "B": 217,
+     "A": 409,
+     "C": 289,
+     "D": 273,
+     "?": 15,
+     "E": 50
+    },
+    "nodes": 32,
+    "outputs": 5,
+    "wikilinks": 250,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1197,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 492
+    },
+    "fecha": "2026-12-13",
+    "commit": "2bdc292",
     "fuente": "git"
    }
   ],
