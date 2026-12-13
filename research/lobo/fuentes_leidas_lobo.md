@@ -405,3 +405,6 @@
 | F-1117 | 🟠 D | 2026-12-12 | Intuición 379 — el piso de «al menos 10%» lo supera el consenso a medida que llega la renovación (notas de prensa especializada; lectura débil) |
 | F-1132 | 🔵 B | 2026-12-12 | Intuición 380 — experimentar temprano rinde más que experimentar mucho; desempeño autodeclarado (resumen y repositorios; lectura débil) |
 | F-1041 | 🟢 A | 2026-12-12 | Intuición 381 — el co-diseño mejora la aceptación, no todavía la salud: 4 de 17 resultados (resumen en PMC; lectura débil) |
+| F-1118 | 🟠 D | 2026-12-13 | Intuición 382 — la encuesta de expectativas acierta la dirección y se queda corta en el tamaño: 86% espera bajas (prensa especializada; lectura débil) |
+| F-1153 | 🔵 B | 2026-12-13 | Intuición 383 — Accenture cuenta la IA en reservas y no desglosa el diseño (prensa sobre resultados; lectura débil) |
+| F-1029 | 🟢 A | 2026-12-13 | Intuición 384 — reusar celulares pierde ~29% del ahorro por rebote (resumen y extractos en Frontiers; lectura débil) |
