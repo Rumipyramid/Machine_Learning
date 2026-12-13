@@ -170,6 +170,12 @@ def desde_backlog():
     return filas, f"foto del backlog de temas ({f.group(1) if f else 'sin fecha'})"
 
 
+# Nodo fijado por Alejandro para un tema, por encima de lo que digan las consultas o las palabras del tema.
+# 2026-12-13 («Sí, cámbialo»): las novedades de RIMAC van al nodo público de seguros en Perú, no al nodo interno
+# marcado como privado al que llegaban por palabras.
+NODO_FIJO = {"novedades_recientes_rimac_2026": "seguros-comportamiento-mundo-peru"}
+
+
 def cmd_temas(a):
     filas, origen = desde_db(a.db) if a.db else desde_backlog()
     if not filas:
@@ -180,6 +186,8 @@ def cmd_temas(a):
         nod = [n for n, _ in f["nodos"].most_common() if n in textos]
         f["nodo"] = nod[0] if nod else nodo_probable(f["tema_id"], textos)
         f["nodo_por"] = "consultas" if nod else "palabras del tema"
+        if NODO_FIJO.get(f["tema_id"]) in textos:
+            f["nodo"], f["nodo_por"] = NODO_FIJO[f["tema_id"]], "fijado por Alejandro"
         del f["nodos"]
     # Solo conteos y nombres de tema: las preguntas no se copian al repo (puede ser público).
     filas.sort(key=lambda f: (-f["puntaje"], -f["consultas"], f["tema_id"]))
