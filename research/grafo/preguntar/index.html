@@ -1833,7 +1833,7 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
   }
 
   function irA(id, animar) {
-    const tr = $("#sn-track"), c = tr?.querySelector(`.sn-card[data-s="${CSS.escape(id)}"]`); if (!c) return false;
+    const tr = $("#sn-track"), c = tr && [...tr.children].find(x => x.dataset.s === id); if (!c) return false;
     if (typeof tr.scrollTo === "function") tr.scrollTo({ left: c.offsetLeft, behavior: animar ? suave() : "auto" }); else tr.scrollLeft = c.offsetLeft;
     return true;
   }
