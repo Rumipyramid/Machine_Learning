@@ -6657,3 +6657,30 @@ F-1029 (Makov y Font Vivanco, *Frontiers in Energy Research* 6:39, 2018). Combin
 - **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
 - **Lectura:** débil
 
+
+### 385. Las marcas rivales comparten clientes; lo que las separa es cuántos, no quiénes
+F-1313 (Hammond, Ehrenberg y Goodhardt, *European Journal of Marketing* 30(12):39-49, 1996). Con datos de panel de más de 20 categorías de consumo masivo en cuatro países, los perfiles de compradores de marcas que compiten casi no difieren en las variables de clasificación habituales, como las sociodemográficas. Los autores lo esperaban: la literatura casi no tenía ejemplos claros de segmentación por marca. La pregunta práctica en un mercado masivo es cuántos compran la marca, no quiénes.
+**Heurística:** si los clientes del rival se parecen a los tuyos, ganar es llegar a más gente de la categoría, no afinar el retrato del cliente. Segmentar sirve para decidir la categoría y el canal; para la marca, pesa más la penetración.
+- **Fuente:** F-1313 (🟢A según el ledger; panel de consumo masivo, sin servicios financieros)
+- **Leído a fondo:** 2026-12-14 (`WebSearch`; resumen en Scilit y catálogos, resumen de WARC sobre el trabajo afín; texto completo no abierto; lectura débil, declarada)
+- **Conexión razonada, no forzada:** confirma el matiz de ayer a la tesis 19 (la demografía no separa marcas); no prueba que la motivación lo haga mejor. No cambia ninguna confianza.
+- **Heurística madre:** 2 (El promedio esconde: pedir el desglose antes de creer la cifra)
+- **Lectura:** débil
+
+### 386. Cuando la unidad que más crece se gradúa, la meta de innovación cambia de vara
+F-529 (Credicorp, resultados del 4T25 ante la SEC, febrero de 2026, vía resúmenes de la llamada y del informe). La cartera de innovación llegó a 8,1% de los ingresos ajustados por riesgo, con meta de 10% en 2026, y se gestiona con un tope de impacto de 150 puntos básicos sobre el ROE. Yape sola aporta 7,2% de esos ingresos y tiene 15,9 millones de usuarios activos al mes, pero una lámina del Investor Day 2025 indica que Yape madura y sale de la cartera de innovación hacia 2026.
+**Heurística:** si la unidad que hace casi todo el número sale de la cartera, la meta porcentual deja de medir lo mismo. Antes de celebrar o criticar una meta de innovación, preguntar qué entra y qué sale del denominador, y cuánto ROE se aceptó sacrificar.
+- **Fuente:** F-529 (🔵B según el ledger; documento regulatorio autorreportado)
+- **Leído a fondo:** 2026-12-14 (`WebSearch`; resúmenes de la llamada en Yahoo Finance, Quartr y Motley Fool; el informe en la SEC no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la tesis 21 (el valor de innovar se argumenta por mecanismo y con cuentas propias) y el nodo de innovación, que usa esta cifra como prueba de que la meta se verifica en público. No cambia ninguna confianza.
+- **Heurística madre:** 4 (Toda cifra tiene ventana, base y fecha de caducidad)
+- **Lectura:** débil
+
+### 387. La gente elige seguros dominados porque no entiende el seguro, no porque el menú sea largo
+F-1119 (Bhargava, Loewenstein y Sydnor, *Quarterly Journal of Economics* 132(3):1319-1372, 2017). De 23.894 empleados de una firma de EE. UU. que elegían entre planes que solo diferían en deducible, coaseguro y prima, la mayoría eligió un plan dominado, con un gasto extra de 24% de la prima. Los de menor ingreso lo hicieron más, y casi nadie cambió al año siguiente. Los experimentos descartan como causa principal el tamaño o la complejidad del menú y la aversión informada al deducible: la causa es no entender cómo funciona el seguro. Los autores dudan de que dar más opciones mejore el bienestar.
+**Heurística:** antes de recortar el menú, comprobar si el cliente entiende lo que compra. Si no lo entiende, menos opciones no lo arregla; mostrar el costo total en dinero para su caso sí ataca la causa.
+- **Fuente:** F-1119 (🟢A según el ledger; datos administrativos más experimentos, solo EE. UU.)
+- **Leído a fondo:** 2026-12-14 (`WebSearch`; resumen en IDEAS/RePEc y en CHIBE; PDF de la universidad no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza la tesis 12 (no es el número de opciones) y la tesis 1 matizada (lo que mueve es la información personalizada en dinero). No cambia ninguna confianza.
+- **Heurística madre:** 9 (Informar no convierte: la estructura y la tarea sí)
+- **Lectura:** débil

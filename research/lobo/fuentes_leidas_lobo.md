@@ -408,3 +408,6 @@
 | F-1118 | 🟠 D | 2026-12-13 | Intuición 382 — la encuesta de expectativas acierta la dirección y se queda corta en el tamaño: 86% espera bajas (prensa especializada; lectura débil) |
 | F-1153 | 🔵 B | 2026-12-13 | Intuición 383 — Accenture cuenta la IA en reservas y no desglosa el diseño (prensa sobre resultados; lectura débil) |
 | F-1029 | 🟢 A | 2026-12-13 | Intuición 384 — reusar celulares pierde ~29% del ahorro por rebote (resumen y extractos en Frontiers; lectura débil) |
+| F-1313 | 🟢 A | 2026-12-14 | Intuición 385 — las marcas rivales comparten clientes: más de 20 categorías, perfiles casi iguales (resumen vía búsqueda; lectura débil) |
+| F-529 | 🔵 B | 2026-12-14 | Intuición 386 — Credicorp: innovación en 8,1% con meta de 10%, pero Yape sale de la cartera hacia 2026 (resúmenes de la llamada; lectura débil) |
+| F-1119 | 🟢 A | 2026-12-14 | Intuición 387 — la mayoría elige planes dominados por no entender el seguro, no por el menú (resumen vía RePEc; lectura débil) |

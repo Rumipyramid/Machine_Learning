@@ -318,7 +318,7 @@ legal de 450 UIT, no el máximo citado.
   regulatorio en sí es real y activo.
 - **Actualizado:** 2026-09-28
 
-### 9. El modelo farmacia-frente-primario + triage IA + derivación tiene tracción estatal y de infraestructura real en Perú, no es apuesta especulativa
+### 9. El modelo farmacia-frente-primario + triage IA + derivación tiene tracción estatal y de infraestructura real en Perú, no es apuesta especulativa (matizada el 2026-12-14: hay apetito del Estado e infraestructura, no una reforma aprobada; y el canal lo controla un solo grupo)
 Tres señales independientes convergen: (a) el Congreso tiene en debate el PL
 08488 para incorporar farmacias privadas como puntos de atención primaria; (b)
 MINSA ya aprobó el Plan Nacional de Telesalud 2026 con red de >2,000
@@ -351,11 +351,24 @@ que solo sube por sí sola.
   F-48 (🔵B, Plan Nacional de Telesalud MINSA), F-49 (🟠D, escala de InkaFarma/Mifarma),
   F-36 (🟢A, factor dominante OR=29 en automedicación no responsable), F-40/F-41 (🟢A,
   barreras y ventana de adopción de telesalud en Perú)
-- **Confianza:** Alta en la oportunidad de mercado/distribución; el riesgo de ejecución
-  técnica del triage IA es un problema aparte (ver tesis 10). Nuevo: Alta en que "corregir la
-  dispensación sin receta" debe ser un objetivo de diseño explícito, no un efecto colateral
-  esperado de formalizar el canal.
-- **Actualizado:** 2026-07-29
+**[Reto 2026-12-14 — cae en parte]** La palabra «tracción» exageraba. La pata legal no es ley: el
+PL 08488 sí avanzó (la Comisión de Salud lo dictaminó a favor con texto sustitutorio, F-1315), pero un
+gremio empresarial pidió archivarlo por falta de incentivos para que las farmacias se integren (F-1316),
+no hay evidencia de que el Pleno lo aprobara antes de cerrar el período en julio de 2026, y la ficha del
+proyecto ya decía «estado no verificado» (F-508). La pata de infraestructura es real pero tiene dueño:
+la red que hace escala es de un solo grupo, que en 2018 compró a su principal competidor sin revisión de
+fusiones, y las cadenas ya fueron sancionadas por concertar precios cuando sumaban 72% de la venta
+(F-1317). La evidencia de que un triaje en farmacia funciona es de factibilidad, no de resultados
+(F-1318). Lectura de negocio: el modelo no depende de que el Estado lo habilite, sino de negociar con
+quien controla el canal; y una reforma que integre farmacias privadas al sistema puede terminar
+reforzando esa concentración. La lentitud del Estado que empuja la demanda (F-38) es la misma que frena
+la reforma.
+- **Confianza:** **Alta → Media** en la «tracción estatal» (apetito y dictamen, no ley); Alta en que la
+  infraestructura física existe; Media en la oportunidad de distribución, porque pasa por un socio
+  dominante. El riesgo de ejecución técnica del triage IA es aparte (ver tesis 10). Se mantiene: Alta en
+  que "corregir la dispensación sin receta" debe ser un objetivo de diseño explícito.
+- **Evidencia del reto:** F-508 (🟡C), F-1315 (🔵B), F-1316 (🟠D), F-1317 (🟡C), F-1318 (🔵B).
+- **Actualizado:** 2026-12-14
 
 ### 10. El punto de fracaso más probable de un triage con IA no es la tecnología — es sobreclamar precisión clínica sin validación formal
 Babylon Health colapsó de USD 4.2B de valuación a bancarrota exactamente por
@@ -1347,6 +1360,13 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
   Perú sin dato local es instinto, pero ignorarlo por completo en el diseño del
   modelo sería descartar la señal más fuerte (🟢A) que entró al ledger esta
   semana sobre dónde está la plata en salud.
+- **Apostar el modelo de farmacia-frente-primario (tesis 9) a una ley que no existe, o a un
+  canal con un solo dueño.** (2026-12-14) El PL 08488 tiene dictamen, no aprobación (F-1315), y
+  tiene oposición gremial (F-1316). La red con escala nacional es de un grupo que compró a su
+  rival sin revisión de fusiones y fue sancionado por concertar precios (F-1317). Jugada: diseñar
+  el piloto para que funcione sin la ley y negociar con más de una cadena (o con boticas
+  independientes) para no entregar la relación con el cliente a un socio que fija el precio.
+  La parte de «socio que fija el precio» es instinto de negocio, no dato.
 - **Corrección de proceso, no de evidencia:** el ledger de fuentes se renombró
   de `registro_fuentes.md` a `codice.md` el 2026-07-19; las revisiones diarias
   del 2026-07-13 al 2026-07-19 leyeron una ruta que había quedado congelada en
@@ -1435,11 +1455,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 384 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 387 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 381 débiles,
+> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 384 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1454,10 +1474,10 @@ Muchos clásicos de la psicología se encogen o desaparecen cuando varios labora
 ### 2. El promedio esconde: pedir el desglose antes de creer la cifra
 Un efecto promedio puede mezclar segmentos que se mueven en direcciones opuestas, un resultado malo con varios neutros o dimensiones que no se mueven juntas. Si la heterogeneidad es muy alta, no hay un efecto común que promediar: el contexto pesa más que la cifra.
 **Cómo se usa:** Pedir el desglose por segmento, por resultado y por dimensión antes de usar el número.
-- **Casos (21):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369
+- **Casos (22):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369, 385
 - **Fuentes más sólidas:** F-18 (A), F-23 (A), F-42 (A), F-43 (A), F-178 (A), F-219 (A)
-- **Solidez:** provisional — 0 de 21 casos con lectura completa
-- **Último caso:** 369 (2026-12-08)
+- **Solidez:** provisional — 0 de 22 casos con lectura completa
+- **Último caso:** 385 (2026-12-14)
 
 ### 3. Seguir el número hasta la página donde vive
 Los resúmenes de una línea, incluido el propio ledger, a veces invierten el veredicto, juntan dos estudios bajo una URL, atribuyen mal al autor o repiten cifras que no están en la fuente, como el «70% de los cambios fracasa» o el «duplica la retención». Un mito puede sobrevivir décadas a su refutación si a alguien le conviene.
@@ -1470,10 +1490,10 @@ Los resúmenes de una línea, incluido el propio ledger, a veces invierten el ve
 ### 4. Toda cifra tiene ventana, base y fecha de caducidad
 Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen medir periodos distintos. Las proyecciones oficiales se revisan y los conteos cambian de definición. Una tendencia histórica no se extrapola sin mirar si se está desacelerando.
 **Cómo se usa:** Decir de qué periodo es la cifra, contra qué base y cuál es su revisión más reciente. No mezclar ventanas.
-- **Casos (13):** 38, 86, 126, 138, 144, 146, 149, 175, 350, 356, 357, 359, 360
+- **Casos (14):** 38, 86, 126, 138, 144, 146, 149, 175, 350, 356, 357, 359, 360, 386
 - **Fuentes más sólidas:** F-87 (A), F-352 (A), F-433 (A), F-521 (A), F-48 (B), F-105 (B)
-- **Solidez:** provisional — 0 de 13 casos con lectura completa
-- **Último caso:** 360 (2026-12-05)
+- **Solidez:** provisional — 0 de 14 casos con lectura completa
+- **Último caso:** 386 (2026-12-14)
 
 ### 5. Asociación no es efecto: buscar la selección y el contrafactual
 Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalonados que no controlan la tendencia del tiempo y paneles que comparan estímulos distintos: muchas cifras de impacto son selección o diseño, no efecto. Cuando dos análisis serios del mismo dato discrepan, lo honesto es decir «en disputa».
@@ -1510,10 +1530,10 @@ Los marcos con nombre propio (CFIR, design thinking, cognición encarnada), las 
 ### 9. Informar no convierte: la estructura y la tarea sí
 Explicar mejor sube la comprensión, no la compra, y el fracaso de la divulgación se repite en muchas industrias. Lo que mueve la conducta es estructurar la comparación o hacer que el cliente opere con sus propios números. Cuando conviene que el cliente escrute antes de decidir, la fricción deliberada sirve más que la claridad.
 **Cómo se usa:** Si la palanca propuesta es «explicar mejor», preguntar qué conducta cambia y con qué evidencia.
-- **Casos (11):** 4, 44, 52, 63, 73, 88, 117, 150, 164, 176, 378
+- **Casos (12):** 4, 44, 52, 63, 73, 88, 117, 150, 164, 176, 378, 387
 - **Fuentes más sólidas:** F-3 (A), F-6 (A), F-9 (A), F-10 (A), F-19 (A), F-225 (A)
-- **Solidez:** provisional — 0 de 11 casos con lectura completa
-- **Último caso:** 378 (2026-12-11)
+- **Solidez:** provisional — 0 de 12 casos con lectura completa
+- **Último caso:** 387 (2026-12-14)
 
 ### 10. Los sesgos existen, pero su tamaño depende del menú, del cliente y de la moneda
 El ancla, el efecto certeza, el encuadre, la aversión a la pérdida, el sesgo del presente y la comparación por proporción operan, pero sin magnitud fija. Cambian con el tiempo para decidir, con lo que sabe el cliente, con el rango de opciones mostrado y con si se mide en dinero o en esfuerzo. Un aviso de que la cifra es «referencial» no neutraliza el ancla.
@@ -1694,3 +1714,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-13** — Ledger sin cambios al empezar. Reto a la tesis 19 (motivación vs. demografía): **cae en parte**; la
   demografía predice quién compra, no qué marca gana, y la motivación no se probó contra ella. Alta → Media-baja; entran
   F-1312 a F-1314 y la P16. Casos 382-384 (F-1118, F-1153, F-1029).
+- **2026-12-14** — Ledger sin cambios al empezar. Reto a la tesis 9 (farmacia como frente primario): **cae en parte**;
+  el PL 08488 tiene dictamen, no ley, y el canal lo controla un grupo con historial de concertación. Alta → Media;
+  entran F-1315 a F-1318 y la P17. Casos 385-387 (F-1313, F-529, F-1119). Avisos cerrados: F-490 (cita) y F-1075.
