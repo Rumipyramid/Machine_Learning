@@ -392,7 +392,9 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
   `senales` en `mu-corpus.json`: las vigentes (`lista`), las que ya no cuentan (`banco`, de `black_horse.banco()` con
   `estado`, `desde`, `estado_motivo` y `reemplazada_por`) y los 5 temas vigilados con consultas y fecha de búsqueda. La
   página muestra una señal con detalle (qué pasó, quién, fecha, solidez, días que le quedan, qué cambia, nodo, enlace) y
-  el banco filtrable por tema, en un panel aparte de las respuestas; los días se recalculan en el navegador con la fecha
+  el banco filtrable por tema, en un panel aparte de las respuestas. Las señales del tema elegido van en un carrusel
+  (2026-12-14, vista previa): se pasa de una a otra deslizando con el dedo, con ◀ ▶, con los puntos o con las flechas
+  del teclado; primero las vigentes y al final las que ya no cuentan; los días se recalculan en el navegador con la fecha
   de hoy. Las que ya no cuentan salen en un bloque aparte, «Fuera de vigencia», con su estado (reemplazada, vencida,
   retirada por la guardia o descartada); nunca entran al aviso bajo una respuesta. Bajo una respuesta que buscó en un
   nodo con señales vigentes sale un aviso de borde discontinuo («fuera del respaldo») que lleva al panel. Para que una
