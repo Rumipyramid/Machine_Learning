@@ -1,10 +1,10 @@
 # Diseño estratégico y organizacional: qué impacto está medido
 
 > Nodo de dominio del diseño. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-25 · Última actualización: 2026-12-08 · Versión: **v1.0**
+> Fecha de elaboración: 2026-10-25 · Última actualización: 2026-12-14 · Versión: **v1.0**
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio), pedida al revisar Mu como experto.
 > Pregunta: ¿qué impacto tangible y medido tiene hoy el diseño de diseño estratégico y organizacional para las personas y los negocios, y qué se afirma sin respaldo?
-> Fuentes: F-986 a F-996 · iteración 2 (2026-12-08): F-1132 a F-1155 + ya registradas: F-266, F-267, F-271, F-524. Lectura por resumen oficial vía búsqueda; ningún texto completo leído.
+> Fuentes: F-986 a F-996 · iteración 2 (2026-12-08): F-1132 a F-1155 + ya registradas: F-266, F-267, F-271, F-524 · iteración 3 (2026-12-14): F-1320 a F-1341, señales sociales S-7 a S-11. Lectura por resumen oficial vía búsqueda; ningún texto completo leído.
 > Índice y criterio comunes del diseño: [[tendencias-diseno-innovacion]] (escala de madurez, hipótesis y reglas).
 
 **Veredicto.** La idea de que el diseño "paga" a nivel de empresa descansa casi entera en estudios correlacionales de consultoras y gremios, no en pruebas causales [F-266][F-267][F-271][F-986].
@@ -127,6 +127,79 @@ Las hipótesis son las del tablero del nodo de tendencias en diseño e innovaci�
 - **Madurez de diseño:** el informe finlandés de Ornamo (2024) existe, pero sus cifras no se pudieron leer en esta sesión.
 - **Perú y Latinoamérica:** ninguna medición de madurez de diseño ni de resultados de equipos de diseño estratégico (F-996).
 - **Texto completo:** no se leyó ningún estudio completo; hay que verificar cómo midió el desempeño el estudio de experimentación [F-1132] y la revista y el año del estudio sobre madurez [F-1133].
+
+## Iteración 3 (2026-12-14): qué es lo más relevante hoy en diseño
+
+> Origen: `/trinidad` desde la cola de Mu, autorizada por el usuario. Los usuarios preguntaron "¿qué es lo más relevante hoy en diseño?" y Mu respondió con fuentes que no estudiaban eso.
+> Pregunta: a fines de 2026, ¿qué es lo que más importa en diseño, en todos sus dominios, y qué tan sólida es cada afirmación? Se separa lo que tiene impacto medido de lo que solo circula.
+> Por qué va en este nodo: la pregunta es de relevancia y prioridad, como la iteración 2. Esta sección es la respuesta transversal; el detalle de cada dominio sigue en su nodo.
+> Método: 18 búsquedas web estándar. La red bloquea casi todas las páginas, así que todo se leyó por resumen de búsqueda, resumen oficial o nota de prensa. Ningún texto completo. Las cifras que no se pudieron ver en la fuente original se marcan.
+
+**Veredicto.** Lo más relevante hoy en diseño no es un estilo ni una herramienta. Son cinco cambios, y solo dos tienen evidencia fuerte detrás.
+El primero, y el mejor medido, es que la IA generativa ya cambió cómo se diseña: hay experimentos aleatorios que muestran más producción y más ideas, pero con límites claros [F-1320] [F-1321] [F-1322].
+El segundo es que el diseño pasó a ser materia regulada, con multas: patrones engañosos, accesibilidad y ecodiseño (F-511) [F-1326] [F-1327].
+Los otros tres (diseñar la relación con agentes de IA, el diseño como disciplina de prueba y el diseño de espacios para el calor) tienen evidencia parcial o solo asociativa.
+Lo que más circula, el rechazo a lo hecho con IA y el "vibe coding" que reemplazaría al diseñador, es sobre todo conversación y encuestas de proveedores.
+
+### 🔬 Pista empírica (validez = método y revisión por pares)
+
+- **La IA mejora la idea, no siempre la ejecución.** En experimentos de laboratorio y de campo publicados en una revista arbitrada de sistemas de información, la IA generativa aumentó mucho la creatividad de todos los diseñadores en la etapa de ideas, porque reduce la fijación en la primera solución. En la etapa de ejecución, los diseñadores expertos no ganaron creatividad [F-1321]. Autores y muestras no verificados.
+- **Equipos con IA producen más, pero no todo mejor.** En un experimento con unas 2.300 personas asignadas al azar a trabajar con una persona o con un agente de IA, los equipos con IA hicieron 50% más avisos por persona y textos de mejor calidad; los equipos humanos hicieron mejores imágenes. En la prueba real en X, con unos 5 millones de impresiones, el texto de los equipos con IA subió los clics y las imágenes de los equipos humanos bajaron el costo por clic [F-1320]. Es un documento de trabajo: la cifra pasó de 60% a 73% y luego a 50% entre versiones, así que hay que citar la última.
+- **La trampa de la mediocridad.** En un experimento aleatorio con ilustradores, la IA subió la calidad en cada momento, pero redujo el esfuerzo y el rendimiento de seguir trabajando; la calidad final puede caer [F-1322]. Documento de trabajo.
+- **Esto encaja con lo que el cerebro ya tenía.** En P&G, una persona con IA rindió como un equipo de dos sin IA (F-1173), y la IA ayuda dentro de su frontera y perjudica fuera de ella (F-582). El patrón es consistente: más volumen y mejores ideas iniciales; menos ventaja para el experto en la ejecución y riesgo de conformarse.
+- **Diseñar la relación con agentes: evidencia temprana.** En un experimento de laboratorio, cuando la interfaz pasa de recomendar a actuar, bajan la confianza y la sensación de control; mostrar una vista previa y la razón de la acción atenúa esa caída [F-1325]. Un estudio de Apple, con nueve sistemas comerciales y ocho entrevistas, encontró que la gente quiere ver qué hace el agente sin tener que controlarlo todo, y que la confianza cae rápido ante supuestos silenciosos [F-1324]. Son muestras chicas; marcan dirección, no tamaño de efecto.
+- **Diseño en salud: el co-diseño mejora la aceptación, no está probado que mejore la salud.** Una revisión sistemática de 2025 sobre co-diseño en salud digital se centra en las dificultades de incluir a los usuarios y pide unir co-diseño con métricas sanitarias [F-1339]. Coincide con la revisión sobre multimorbilidad: mejora pertinencia y usabilidad, con beneficio clínico poco claro (F-1041).
+- **Espacios y ciudad: la sombra importa, pero la prueba es asociativa.** En Chicago, durante 11 años, los barrios que más perdieron arbolado tuvieron más aumento de mortalidad, sobre todo en los más calurosos; los autores advierten que no prueba causa y que un árbol joven no reemplaza la sombra de uno maduro [F-1330]. Un modelo global con 830 ciudades estima que más verde reduciría bastante las muertes por calor [F-1331]. Los techos fríos pierden reflectancia con los años si no se mantienen [F-1332].
+- **Lo que no apareció.** Ningún meta-análisis de 2025-2026 sobre el efecto del diseño en resultados de empresas, de servicios públicos o de salud. Ningún estudio de impacto de diseño social o especulativo.
+
+### 📱 Pista social (validez = cuánto circula y cuánto se confirma)
+
+Estas señales dicen qué cree o teme el gremio y el público. No prueban nada.
+
+- **Prototipos que funcionan como entregable de diseño.** Se discute si el "vibe coding" amplía al diseñador o lo vuelve operador de prompts y le quita autoridad; el debate está dividido [S-7]. Un estudio cualitativo encontró que los profesionales lo usan sobre todo para prototipos tempranos, no para producción [F-1340].
+- **Rechazo a lo genérico hecho con IA.** Circulan casos de marcas criticadas o que retiraron avisos hechos con IA. El rechazo apunta a lo genérico, no a la IA [S-8]. Las encuestas que lo acompañan son de proveedores: 78% preferiría avisos hechos por personas según un informe de Canva [F-1334]; 62% de los británicos confía menos en el marketing desde que las marcas usan IA, según Optimizely [F-1333]. Miden opinión declarada, no conducta de compra.
+- **Fatiga de IA.** Se repite que 2026 es el año del cansancio con herramientas y experiencias de IA apuradas; Nielsen Norman Group tituló su informe anual "diseñar más hondo para diferenciarse" (F-281) [S-9].
+- **¿Se mide bien el valor del diseño?** El informe británico de economía del diseño fue celebrado en prensa y criticado por profesionales: mide tamaño, no efecto, y su crecimiento no descuenta inflación [S-10] (F-998).
+- **Reparar sigue siendo caro.** El primer año de reglas europeas de reparación se cuenta como una ley que existe con repuestos que no se pueden pagar [S-11].
+- **Lectura.** El tono dominante es de reacomodo, no de pánico: el gremio discute qué le queda al diseñador cuando producir es barato. Es la misma conversación de "juicio sobre producción" de la iteración 2, ahora con prototipos que funcionan.
+
+### 📈 Pista de negocio (validez = resultados publicados y verificables)
+
+- **Diseñar se volvió algo que hacen quienes no son diseñadores.** Casi 60% de los archivos creados en la herramienta de prototipos con IA de Figma los hicieron personas que no son diseñadores, según la cobertura de sus resultados [F-1335]. En el experimento de la propia Figma con 100 participantes, la herramienta redujo el tiempo de tarea en unos 20%; ganaron más los gerentes de producto (23% más rápido) que los diseñadores, cuyo beneficio dependió de la tarea [F-1323]. El estudio lo hizo quien vende la herramienta.
+- **El mercado paga por herramientas de diseño con IA, pero los márgenes bajan.** Figma creció 43% en el tercer trimestre de 2026, con margen bruto en baja por el costo de la IA (F-1111) (F-1300). Canva rebajó su crecimiento esperado por la misma razón (F-903). Las plataformas que crean apps a partir de texto valen fortunas: Lovable, US$13.300 millones (F-471).
+- **La regulación ya pone precio al mal diseño.** El acuerdo de la FTC con Amazon por la suscripción a Prime costó US$2.500 millones e impuso cambios en las pantallas de alta y baja (F-511). En Europa, la ley de accesibilidad dejó en su primer año las primeras multas conocidas: entre €800 y €1.000 a cuatro empresas checas sin declaración de accesibilidad; Austria abrió 84 procesos sin sanciones; solo ~7% de los principales trámites públicos en línea de Francia cumplía del todo a enero de 2026 [F-1326]. Esto corrige la idea de que no había ninguna multa (F-512). Las cifras vienen de una consultora de accesibilidad y una firma jurídica.
+- **El ecodiseño entra en operación.** La Comisión Europea lanzó el registro del pasaporte digital de producto en 2026; la primera obligación vence el 18 de febrero de 2027 para baterías grandes [F-1327]. Pero el cumplimiento de lo ya vigente es bajo: ~80% de las fichas de smartphones revisadas no traía instrucciones ni precios de repuestos [F-1328], y la gente solo repara si cuesta menos de 20-30% del precio original [F-1329].
+- **Cómo medir el valor del diseño sigue abierto.** El marco de valor del Design Council cubre valor social, financiero, ambiental y democrático, pero es un prototipo con indicadores no validados [F-1336].
+- **Perú.** El Estado aplica diseño a servicios digitales: el índice de gobierno digital de la OCDE da al Perú 0,82 en "impulsado por el usuario" y 0,79 en "digital por diseño", pero 0,40 en proactividad frente a 0,67 del promedio OCDE [F-1337]. Un lineamiento exige WCAG 2.2 en servicios digitales públicos [F-1341]. El BID advierte que el uso de los servicios digitales no es equitativo [F-1338]. No apareció ninguna evaluación de impacto del laboratorio de gobierno digital.
+
+### ⚖️ Síntesis: lo más relevante hoy en diseño, ordenado
+
+El orden combina dos cosas: cuánto cambia la práctica en todos los dominios y qué tan sólida es la evidencia. Nivel de evidencia: 🟢 experimentos o hechos verificables · 🔵 estudios arbitrados observacionales o de modelo · 🟡 estudios chicos o fuentes interesadas · 🟠 solo encuestas de proveedores o conversación.
+
+| # | Qué es relevante | Por qué importa | Evidencia | Dominios que toca |
+|---|---|---|---|---|
+| 1 | **La IA generativa cambió cómo se diseña: más ideas y más volumen, no mejor juicio** | Es el cambio que más toca la práctica diaria y el único con varios experimentos aleatorios | 🟢 en tareas acotadas y a corto plazo [F-1320] [F-1321] [F-1322] (F-1173) (F-582). No hay evidencia de efecto en resultados de negocio a largo plazo | producto digital, comunicación y marca, producto físico (ideación) |
+| 2 | **El diseño es materia regulada, con multas** | Patrones engañosos, accesibilidad y ecodiseño ya tienen sanción o fecha de cumplimiento | 🟢 que la norma y las sanciones existen (F-511) [F-1326] [F-1327]; 🟢 que los patrones engañosos cambian la conducta (F-241). Sin medir si las normas mejoran los resultados | producto digital, servicios, producto físico, sostenibilidad |
+| 3 | **El diseño como disciplina de prueba, con una dirección que lo entiende** | Es lo que separa al diseño que rinde del que no | 🟢 para decidir con hipótesis y pruebas (F-988); 🟡 para el resto [F-1132] [F-1133] | estratégico y organizacional, servicios, políticas públicas |
+| 4 | **Diseñar la relación con agentes de IA: ver, previsualizar, poder corregir** | Las interfaces pasan de mostrar a actuar por el usuario | 🟡 estudios chicos y de laboratorio [F-1324] [F-1325] | producto digital, servicios, salud y finanzas |
+| 5 | **Diseño de espacios para el calor y la salud: sombra madura y mantenimiento** | El clima vuelve al diseño urbano un tema de mortalidad | 🔵 asociativo y de modelo [F-1330] [F-1331] [F-1332] | espacios y ciudad, salud, sostenibilidad |
+
+**En observación, sin evidencia suficiente para entrar al orden:** el rechazo del público a lo hecho con IA (🟠, encuestas de proveedores y conversación [F-1333] [F-1334] [S-8]); el diseño hecho por no diseñadores (🟡, datos de quien vende la herramienta [F-1323] [F-1335]); el co-diseño en salud (🟢 que mejora la aceptación, sin prueba de beneficio clínico [F-1339] (F-1041)).
+
+**Dónde convergen las tres pistas.** En que producir diseño se abarató y lo escaso es el criterio. Los experimentos muestran más volumen y una trampa de mediocridad [F-1322]; el gremio discute qué le queda al diseñador [S-7]; el negocio paga por herramientas que hacen diseñar a cualquiera [F-1335].
+**Dónde divergen.** En el rechazo a la IA: la conversación y las encuestas dicen que el público castiga lo hecho con IA [S-8] [F-1333], pero el único experimento con resultados de campo muestra que el texto hecho con IA subió los clics [F-1320]. La diferencia puede estar en lo genérico frente a lo bien hecho; ninguna fuente lo mide.
+
+**Respuesta directa para Mu.** Si alguien pregunta qué es lo más relevante hoy en diseño, lo defendible es: la IA cambió cómo se diseña, con efectos medidos pero acotados; el diseño ya es una obligación regulada; y el diseño rinde cuando se usa para probar hipótesis con una dirección que lo entiende. Lo demás es tendencia con evidencia parcial.
+
+**Implicancia para una aseguradora en Perú (inferencia).** Las tres primeras tocan a un seguro: usar IA para explorar y probar más, no para decidir; revisar las pantallas de contratación y baja frente a los patrones que hoy se sancionan en otros mercados; y cumplir WCAG 2.2, que el Estado peruano ya exige en sus propios servicios [F-1341]. No hay evidencia peruana de efecto para ninguna de las tres.
+
+### 🕳️ Limitaciones
+
+- **Lectura:** solo resúmenes de búsqueda; la red bloqueó las páginas. Las cifras del experimento con agentes cambiaron entre versiones [F-1320]; autores y muestras del estudio arbitrado sobre IA y creatividad no se verificaron [F-1321].
+- **Interés de las fuentes:** el experimento de tiempo ahorrado lo hizo Figma [F-1323]; las encuestas sobre rechazo a la IA son de Canva y Optimizely [F-1333] [F-1334]; las cifras de accesibilidad vienen de una consultora del sector [F-1326].
+- **Dominios sin evidencia nueva:** diseño social y especulativo; producto físico más allá de la regulación; comunicación y marca con resultados de venta medidos; servicios públicos a escala.
+- **Perú y Latinoamérica:** solo índices y lineamientos [F-1337] [F-1338] [F-1341]; ninguna medición de efecto del diseño.
+- **El orden es un juicio:** pondera alcance y solidez; otra ponderación podría subir el diseño de espacios por su peso en salud.
 
 ## Conexiones
 
