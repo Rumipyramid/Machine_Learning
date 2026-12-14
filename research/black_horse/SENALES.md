@@ -9,7 +9,7 @@
 
 **Solidez:** 🏛️ oficial · 📊 con método · 📰 prensa · 💬 social. **Efecto:** contradice, actualiza o amplía lo que Mu dice.
 
-*Última corrida guardada: 2026-12-12 · 3 señales en el banco · 3 vigentes en Mu.*
+*Última corrida guardada: 2026-12-13 · 5 señales en el banco · 5 vigentes en Mu.*
 
 ## Relevancia actual del diseño estratégico
 
@@ -23,11 +23,43 @@
 - **Efecto en Mu:** agrega algo que Mu no tenía. El nodo cita a Adobe por avisos de empleo creativo (+8%). Sus resultados no miden esa demanda: hablan del negocio de Adobe, que espera crecer poco en 2027. Sirve como contexto sobre el emisor, no como dato de demanda de diseñadores.
 - **Mu decía** (nodo diseno-estrategico-organizacional): «Adobe reporta que los avisos de empleo creativo en EE. UU. subieron 8% entre septiembre de 2025 y abril de 2026»
 - **La fuente dice:** «Adobe achieved revenue of $26.64 billion in FY2026, which represents 12% year-over-year growth as reported … Creativity subscription revenue was $3.01 billion, which represents 6% year-over-year growth … Creativity subscription revenue was $11.89 billion, which represents 9% year-over-year growth … for FY2027, we expect ending ARR to grow approximately 3%»
-- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 57 días más
+- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 56 días más
 
 ## Efectividad de los nudges
 
-*Última búsqueda: nunca · 0 señales guardadas.*
+*Última búsqueda: 2026-12-13 · 0 señales guardadas.*
+
+Buscado sin novedades que valgan la pena.
+
+## Estado actual de la IA y la conducta humana
+
+*Última búsqueda: 2026-12-13 · 2 señales guardadas.*
+
+### B-4 · amplia · Anthropic (estudio observacional sobre sus propios usuarios: encuesta, 2026-12-02
+
+- **Qué pasó:** Anthropic encuestó a usuarios de Claude y los volvió a medir seis meses después: quienes usaban la IA de forma más deliberada puntuaron más alto en las cuatro medidas de bienestar, y la cantidad de uso no mostró relación; 70% dijo que su vida iba bien o muy bien.
+- **Quién y cuándo:** Anthropic (estudio observacional sobre sus propios usuarios: encuesta, entrevistas y datos de uso; sin revisión por pares declarada), 2026-12-02 · [fuente](https://anthropic.com/research/wellbeing-ai-use)
+- **Solidez:** 📊 con método
+- **Efecto en Mu:** agrega algo que Mu no tenía. Mu puede decir que, en este estudio, cómo se usa la IA pesa más que cuánto se usa para el bienestar. Es una correlación, en usuarios de una sola empresa que estudia su propio producto.
+- **Nodo:** conducta-humano-ia
+- **La fuente dice:** «Participants who used AI more intentionally scored higher on all four wellbeing measures, most strongly on self-knowledge. … How much people used Claude.ai had no discernible link with their wellbeing … In March, 70% said life was going well or very well, similar to the US and global results»
+- **Estado:** encontrada el 2026-12-13 · verificada en la página el 2026-12-13 · vigente: cuenta para Mu 49 días más · propuesta al registro de fuentes
+
+### B-5 · amplia · Egan, 2026-11-13
+
+- **Qué pasó:** Un documento de trabajo con transacciones de consumidores de EE. UU. halla que solo 2,9% paga al menos un servicio grande de IA generativa; al año sigue pagando entre 20% y 45%, y subir el precio 10% baja la demanda 46%.
+- **Quién y cuándo:** Egan, Russel, Shi y Yao, documento de trabajo de Harvard Business School 27-037 (octubre de 2026), resumido por HBS Working Knowledge, 2026-11-13 · [fuente](https://library.hbs.edu/working-knowledge/gen-ai-has-many-fans-but-few-consumers-pay-for-it)
+- **Solidez:** 📊 con método · preprint, sin revisión por pares
+- **Efecto en Mu:** agrega algo que Mu no tenía. Mu puede matizar la adopción de la IA: usarla no es pagarla, y quien paga deja el servicio con facilidad. Es un estudio de EE. UU. sin revisión por pares.
+- **Nodo:** conducta-humano-ia
+- **La fuente dice:** «only 2.9% of consumers pay for at least one major gen AI service … retention rates one year after an initial signup for the four major AI companies analyzed ranged from 20% to 45% … a 10% increase in price lowers demand by 46%»
+- **Estado:** encontrada el 2026-12-13 · verificada en la página el 2026-12-13 · vigente: cuenta para Mu 30 días más · propuesta al registro de fuentes
+
+## Novedades recientes de RIMAC
+
+*Última búsqueda: 2026-12-13 · 0 señales guardadas.*
+
+Buscado sin novedades que valgan la pena.
 
 ## El Niño y su impacto en las personas
 
@@ -41,9 +73,9 @@
 - **Efecto en Mu:** actualiza una cifra o fecha que Mu tiene. El nodo tenía la magnitud extraordinaria hasta enero de 2027 (comunicado de setiembre); ahora llega a febrero y el evento dura hasta julio. Suma riesgo de desborde en ríos de Lima desde enero.
 - **Mu decía** (nodo fenomeno-el-nino-impacto-personas): «dice que lo más probable es una magnitud extraordinaria entre setiembre de 2026 y enero de 2027»
 - **La fuente dice:** «LA MAGNITUD EXTRAORDINARIA DE EL NIÑO COSTERO CONTINUARÍA HASTA FEBRERO DE 2027 … para luego cambiar a fuerte hasta mayo … se extendería hasta julio de 2027 … a partir de enero de 2027 esta condición sobre lo normal se extenderían hacia la costa central y sur, principalmente en los ríos Chillón, Rímac, Lurín, Pisco e Ica. … El próximo Comunicado Oficial se emitirá el lunes 14 de diciembre de 2026.»
-- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 48 días más · propuesta al registro de fuentes
+- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 47 días más · propuesta al registro de fuentes
 
-## Adulación y sesgos de la IA
+## ia sycophancy adulacion sesgo
 
 *Última búsqueda: 2026-12-12 · 1 señal guardada.*
 
@@ -55,8 +87,4 @@
 - **Efecto en Mu:** agrega algo que Mu no tenía. Matiza la idea de que la IA persuade en silencio: el efecto encubierto fue casi nulo y el explícito, grande. Es un preprint, sin revisión por pares todavía.
 - **Mu decía** (nodo conducta-humano-ia): «la persuasión conversacional es real pero pequeña por conversación y se concentra en personas susceptibles»
 - **La fuente dice:** «In a preregistered eight-week field experiment, we randomly assigned 3,160 participants … Eight weeks of stealth persuasion shifted attitudes by 0.034 standard deviations … one overt conversation shifted them by 0.36, equivalent to 1 and 21 percentage points on a binary policy item»
-- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 43 días más · propuesta al registro de fuentes
-
-## Autocontrol temprano y lo que predice
-
-*Última búsqueda: nunca · 0 señales guardadas.*
+- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 42 días más · propuesta al registro de fuentes

@@ -1,56 +1,54 @@
 {
-  "fecha": "2026-12-12",
-  "origen": "foto del backlog de temas (2026-12-07)",
+  "fecha": "2026-12-13",
+  "origen": "base del artefacto Pregúntale a Mu",
   "temas": [
     {
       "tema_id": "relevancia_actual_diseno_estrategico",
-      "tema": "relevancia actual diseno estrategico",
-      "consultas": 16,
-      "recientes": null,
-      "puntaje": 16,
-      "nodo": "diseno-estrategico-organizacional",
-      "nodo_por": "palabras del tema",
+      "tema": "Qué es lo más relevante hoy en diseño",
+      "consultas": 19,
+      "recientes": 7,
+      "puntaje": 26,
+      "nodo": "tendencias-diseno-innovacion",
+      "nodo_por": "consultas",
       "etiqueta": "Relevancia actual del diseño estratégico"
     },
     {
       "tema_id": "efectividad_nudges_comportamiento",
-      "tema": "efectividad nudges comportamiento",
-      "consultas": 10,
-      "recientes": null,
-      "puntaje": 10,
+      "tema": "Efectividad y limitaciones de los nudges",
+      "consultas": 15,
+      "recientes": 6,
+      "puntaje": 21,
       "nodo": "behavioral-design-estado-disciplina",
-      "nodo_por": "palabras del tema",
+      "nodo_por": "consultas",
       "etiqueta": "Efectividad de los nudges"
     },
     {
-      "tema_id": "fenomeno_el_nino_impacto_personas",
-      "tema": "fenomeno el nino impacto personas",
-      "consultas": 3,
-      "recientes": null,
-      "puntaje": 3,
-      "nodo": "fenomeno-el-nino-impacto-personas",
-      "nodo_por": "palabras del tema",
-      "etiqueta": "El Niño y su impacto en las personas"
-    },
-    {
-      "tema_id": "ia_sycophancy_adulacion_sesgo",
-      "tema": "ia sycophancy adulacion sesgo",
-      "consultas": 3,
-      "recientes": null,
-      "puntaje": 3,
+      "tema_id": "estado_actual_ia_conducta_humana",
+      "tema": "Estado actual de la IA y la conducta humana",
+      "consultas": 4,
+      "recientes": 3,
+      "puntaje": 7,
       "nodo": "conducta-humano-ia",
-      "nodo_por": "palabras del tema",
-      "etiqueta": "Adulación y sesgos de la IA"
+      "nodo_por": "consultas"
     },
     {
-      "tema_id": "validez_predictiva_autocontrol_temprano",
-      "tema": "validez predictiva autocontrol temprano",
+      "tema_id": "novedades_recientes_rimac_2026",
+      "tema": "Novedades recientes de RIMAC",
       "consultas": 3,
-      "recientes": null,
-      "puntaje": 3,
-      "nodo": "fenomenos-psicologicos",
-      "nodo_por": "palabras del tema",
-      "etiqueta": "Autocontrol temprano y lo que predice"
+      "recientes": 3,
+      "puntaje": 6,
+      "nodo": "seguros-comportamiento-mundo-peru",
+      "nodo_por": "fijado por Alejandro"
+    },
+    {
+      "tema_id": "fenomeno_el_nino_impacto_personas",
+      "tema": "Seguros paramétricos climáticos para hogares en Perú",
+      "consultas": 4,
+      "recientes": 1,
+      "puntaje": 5,
+      "nodo": "fenomeno-el-nino-impacto-personas",
+      "nodo_por": "consultas",
+      "etiqueta": "El Niño y su impacto en las personas"
     }
   ]
 }
