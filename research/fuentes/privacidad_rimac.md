@@ -50,7 +50,7 @@ Documentos del repositorio que contienen información interna de RIMAC: proyecto
 | `research/_fuentes_internas/rimac-salud-colectiva/sintesis-y-documentos/2026-11_doc_plan-investigacion-jtbd-salud-colectiva.md` | completo | Transcripción o documento interno del proyecto de salud colectiva de RIMAC, con nombres de colaboradores, clientes y cifras de la operación. |
 | `research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-07_entrevista_jefa-operacion-marsh.md` | completo | Transcripción interna del proyecto de salud colectiva de RIMAC con nombres de colaboradores y clientes, primas, condiciones de renovación, datos de salud y familiares de personas del equipo y un tema regulatorio sensible. |
 | `research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-03_entrevista_equipo-fiduciario-marsh.md` | completo | Transcripción interna del proyecto de salud colectiva de RIMAC con la visión del equipo fiduciario de Marsh: canales, acuerdos de servicio, cartera antigua, comisiones y clientes nombrados. |
-| `research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12_entrevista_implant-cuenta-cencosud.md` | completo | Transcripción interna del proyecto de salud colectiva de RIMAC con el nombre del cliente Cencosud, su cadena de aprobación de pagos, primas, errores de configuración y datos de salud de asegurados. |
+| `research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-10_entrevista_implant-cuenta-cencosud.md` | completo | Transcripción interna del proyecto de salud colectiva de RIMAC con el nombre del cliente Cencosud, su cadena de aprobación de pagos, primas, errores de configuración y datos de salud de asegurados. |
 
 ## Riesgo medio
 

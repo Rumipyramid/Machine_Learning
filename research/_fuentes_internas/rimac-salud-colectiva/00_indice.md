@@ -37,7 +37,7 @@ El proyecto empezó como la transformación del modelo operativo de **emisión**
 | 2026-11-23 | [Subgerente comercial de Empresas] · subgerente comercial, gerente de cuenta del segmento empresarial | Onboarding de cuentas ganadas, capacidad de emisión | `entrevistas/2026-11-23_entrevista_subgerente-comercial-segmento-empresas.md` |
 | 2026-12-03 | [Entrevistada] · responsable del equipo fiduciario de Marsh Perú | Cobranza vista desde el bróker: buzón frente a portal, trazabilidad, conciliación, financiamientos, extorno de comisiones | `entrevistas/2026-12-03_entrevista_equipo-fiduciario-marsh.md` |
 | 2026-12-07 | [Jefa de la operación con Marsh] · jefa de la operación con Marsh (área comercial de empresas: fidelización, mantenimiento y venta nueva) | Atención al bróker, soporte interno, renovación frente a Pacífico, comunicación interna | `entrevistas/2026-12-07_entrevista_jefa-operacion-marsh.md` |
-| 2026-12 (prob. 10) | [Implant de RIMAC en Cencosud] · representante de RIMAC en la oficina del cliente | Movimientos, facturación por tres razones sociales, aprobación de pagos del cliente, broker, servicio | `entrevistas/2026-12_entrevista_implant-cuenta-cencosud.md` |
+| 2026-12-10 | [Implant de RIMAC en Cencosud] · representante de RIMAC en la oficina del cliente | Movimientos, facturación por tres razones sociales, aprobación de pagos del cliente, broker, servicio | `entrevistas/2026-12-10_entrevista_implant-cuenta-cencosud.md` |
 
 ### Sesiones de validación del AS IS (equipo de Procesos)
 
@@ -103,7 +103,7 @@ El índice de nombres previo (`00_indice_nombres.md`) lista tres archivos que no
 | [Entrevistada] (equipo fiduciario de Marsh) | Responsable del equipo fiduciario de Marsh Perú | — | Entrevista 3-dic |
 | [Responsable de aplicaciones de pago] | Responsable en RIMAC de las aplicaciones de pago | — | Citado en la entrevista 3-dic |
 | [Capacitadora de RIMAC 1] · [Capacitadora de RIMAC 2] | Capacitaron a Marsh en el uso del buzón de requerimientos | — | Citadas en la entrevista 3-dic |
-| [Implant de RIMAC en Cencosud] | Representante de RIMAC en la oficina de Cencosud desde abril de 2026 | — | Entrevista dic (prob. 10-dic) |
+| [Implant de RIMAC en Cencosud] | Representante de RIMAC en la oficina de Cencosud desde abril de 2026 | — | Entrevista 10-dic |
 | [Administradora de la cuenta] · [Nueva administradora de la cuenta] · [Jefa de la administradora de la cuenta] | Administración de la cuenta Cencosud en RIMAC | — | Citadas por [Implant de RIMAC en Cencosud] |
 | [Asistente de RR. HH. de Cencosud] · [Gerente de RR. HH. de Cencosud] · [Responsable de pagos de Cencosud] | Personas del cliente en la cadena de movimientos y pagos | — | Citadas por [Implant de RIMAC en Cencosud] |
 | [Ejecutivo del broker] | Ejecutivo del broker de la cuenta Cencosud | — | Citado por [Implant de RIMAC en Cencosud] |

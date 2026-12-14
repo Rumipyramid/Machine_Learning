@@ -1,7 +1,7 @@
 ---
-titulo: "2026-12_entrevista_implant-cuenta-cencosud"
-fecha: "2026-12"
-fecha_confianza: "la transcripción no trae fecha; la entrevistada dice que el cierre «era el día 9, pero como el 9 fue feriado, hoy tengo que hacerlo», lo que apunta al 2026-12-10 (inferido, sin confirmar)"
+titulo: "2026-12-10_entrevista_implant-cuenta-cencosud"
+fecha: "2026-12-10"
+fecha_confianza: "la dio el usuario (jueves 10 de diciembre); coincide con lo que dice la entrevistada sobre el cierre del 9, que fue feriado"
 tipo: "Entrevista individual (transcripción verbatim)"
 tema: "La cuenta Cencosud vista desde la implant: movimientos, facturación por tres razones sociales, aprobación de pagos del cliente, broker y servicio"
 entrevistado: "[Implant de RIMAC en Cencosud]"
@@ -20,7 +20,7 @@ nota: "Primera voz desde el punto de contacto con el cliente. Las personas de Ce
 > **🔒 Privacidad RIMAC · riesgo alto.** Información interna de RIMAC. En Pregúntale a Mu solo se ve con el código del ojo. Motivo: Transcripción interna del proyecto de salud colectiva de RIMAC con el nombre del cliente Cencosud, su cadena de aprobación de pagos, primas, errores de configuración y datos de salud de asegurados. Registro: `research/fuentes/privacidad_rimac.md`.
 
 
-**Fecha:** 2026-12 (probable 2026-12-10) · **Tipo:** Entrevista individual (transcripción verbatim)
+**Fecha:** 2026-12-10 · **Tipo:** Entrevista individual (transcripción verbatim)
 **Entrevistada:** [Implant de RIMAC en Cencosud] — representante de RIMAC en la oficina del cliente
 
 > Cuerpo copiado sin editar salvo los nombres de personas, reemplazados por su rol. El transcriptor deforma nombres:
