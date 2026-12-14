@@ -12,8 +12,8 @@
 
 | Fecha | Fuente | Qué revisar | Estado | Nota de cierre |
 |---|---|---|---|---|
-| 2026-10-05 | F-490 | autoría de F-490 (el artículo es de Bai y otros), revista de F-519 (*Journal of Advertising Research*), autores de F-514, F-524 y F-525, autoría sin confirmar de F-738, y F-707 sin las réplicas de 2016 | abierto |  |
-| 2026-10-16 | F-1075 | título y revista de F-1075 | abierto |  |
+| 2026-10-05 | F-490 | autoría de F-490 (el artículo es de Bai y otros), revista de F-519 (*Journal of Advertising Research*), autores de F-514, F-524 y F-525, autoría sin confirmar de F-738, y F-707 sin las réplicas de 2016 | aplicado | 2026-12-14: F-490 corregida (Bai, Voelkel, Muldowney, Eichstaedt y Willer; vol. 16; DOI) contra el resumen en PMC y RePEc. F-519 ya tenía la revista corregida desde el 2026-10-03. Lo demás (F-514, F-524, F-525, F-738, F-707) pasa a una fila nueva abierta. |
+| 2026-10-16 | F-1075 | título y revista de F-1075 | aplicado | 2026-12-14: ya corregido en el registro el 2026-11-30 (Taylor y Neslin, *Journal of Retailing* 81(4):293-305, verificado en catálogos). Queda el hallazgo leído solo por revisión secundaria; eso no es dato de cita. |
 | 2026-10-18 | F-1073 | título y DOI de F-1073 | abierto |  |
 | 2026-10-19 | F-679 | F-679 sin el meta-análisis de Gnambs (2020) | abierto |  |
 | 2026-10-21 | F-713 | confirmar el resultado del anclaje de F-713 | abierto |  |
@@ -116,3 +116,5 @@
 | 2026-12-12 | F-1117 | Anotar que notas posteriores de KBW (Reinsurance News, Artemis) elevaron la expectativa a bajas de 15%-20% en el 1-1-2027 y que la encuesta de Fitch daba bajas menores a 10% | abierto |  |
 | 2026-12-13 | F-229 | Revisar año (2011 en Bath y en el DOI; 2012 en Swansea y EconBiz, fecha del número impreso) y si el rigor 🟢A se sostiene: artículo de 10 páginas que, según el resumen, compara respuestas entre grupos demográficos y no mide motivación; el «uso» de la ficha le atribuye más de lo que el estudio prueba | abierto |  |
 | 2026-12-13 | F-1118 | Anotar que la encuesta de Moody's es de setiembre de 2026, que 86% espera bajas en 2027 (74% en la encuesta de 2025), que 7,5%-15% es la respuesta más común (~40%), no la mayoría, y que en la encuesta anterior los participantes subestimaron la caída | abierto |  |
+| 2026-12-14 | F-514 | resto del aviso del 2026-10-05: autores de F-514, F-524 y F-525, autoría sin confirmar de F-738, y F-707 sin las réplicas de 2016 | abierto |  |
+| 2026-12-14 | F-1315 | estado actual del PL 08488 tras el dictamen 015-2024-2025-CR (¿Orden del Día, archivado o trasladado al Congreso bicameral?) y vigencia de F-508, que dice «estado no verificado» | abierto |  |

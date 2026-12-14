@@ -16,7 +16,7 @@
 | 6 | La era del "nudge de catálogo" terminó | 2026-12-11 | **Resiste con matiz:** el efecto promedio es casi nulo, no nulo (d=0,08 con sesgo severo, F-1306), y la opción por defecto es la excepción robusta (F-910). La prueba propia también falla si se detiene antes de tiempo (F-918) o mide el clic y no el resultado amplio (F-1307). Alta en no copiar efectos; Media-alta en «no hay efecto promedio»; Media en la prueba propia sin protocolo. |
 | 7 | El diseño de producto embebido (s-frame) gana sobre el nudge cosmético (i-frame) | — | — |
 | 8 | El riesgo regulatorio por contacto comercial no consentido en seguros peruanos ya no es te | — | — |
-| 9 | El modelo farmacia-frente-primario + triage IA + derivación tiene tracción estatal y de in | — | — |
+| 9 | El modelo farmacia-frente-primario + triage IA + derivación tiene tracción estatal y de in | 2026-12-14 | **Cae en parte:** el PL 08488 tiene dictamen favorable (F-1315), no ley, y un gremio pidió archivarlo (F-1316); la red de farmacias que da escala es de un solo grupo, sancionado antes por concertar precios (F-1317); el triaje en farmacia solo tiene prueba de factibilidad (F-1318). Alta → Media en la tracción estatal; Alta en la infraestructura física. P17 |
 | 10 | El punto de fracaso más probable de un triage con IA no es la tecnología | — | — |
 | 11 | El ciclo de rentabilidad del seguro global ya pasó su pico y el reaseguro se ablanda | 2026-12-05 | **Cae en parte:** el pico de rentabilidad ya pasó y el reaseguro se ablanda (F-1116 a F-1118, 🟠D). La jugada se sostiene al revés: comprar capacidad barata. Confianza baja a Baja/Media. |
 | 12 | "Menos opciones convierte más" es folklore de UX, no un efecto confiable | 2026-12-06 | **Cae en parte:** en seguros sí hay techo de opciones (Medicare Advantage, >30 planes, F-1120) y los planes dominados cuestan 24% de prima (F-1119). La jugada (estructurar la comparación) se sostiene y suma podar lo dominado. Confianza Alta → Media en el diagnóstico. |
@@ -136,3 +136,17 @@
   se pudieron ver. Veredicto: cae en parte. La demografía es mala para elegir marca o mensaje y buena para saber quién
   compra la categoría; la superioridad de la motivación es una hipótesis sin prueba. Confianza: Alta → Media-baja en la
   superioridad de la motivación; Alta en la debilidad de la demografía para marca y mensaje. Predicción asociada: P16.
+
+- **2026-12-14 · tesis 9 (farmacia como frente primario, triaje con IA y derivación).** Contraevidencia buscada: que
+  la reforma legal no avanzara, que el canal tuviera un dueño con poder y que el triaje en farmacia no tuviera prueba
+  de resultados. En el ledger: la ficha del PL 08488 ya advertía que su estado no estaba verificado y que el período
+  legislativo terminó (F-508); la telesalud subió en la pandemia y luego cayó (F-40, F-41). En la web: la Comisión de
+  Salud dictaminó a favor del proyecto con texto sustitutorio (F-1315), pero un gremio empresarial pidió archivarlo
+  porque no da incentivos para que las farmacias se integren (F-1316), y no hay evidencia de que el Pleno lo
+  aprobara. La red de boticas con escala pertenece a un grupo que compró a su principal rival en 2018 sin revisión
+  de fusiones, y las cadenas fueron sancionadas en 2016 por concertar precios cuando sumaban 72% de la venta
+  (F-1317). La revisión sobre triaje en farmacia lo encuentra factible, pero pocos estudios lo probaron como servicio
+  (F-1318). Veredicto: cae en parte. Hay apetito del Estado e infraestructura, no una reforma aprobada; el canal
+  pasa por un socio dominante. No se pudo abrir el seguimiento del proyecto en el portal del Congreso (dominio fuera
+  de la red permitida). Confianza: Alta → Media en la tracción estatal; Alta en la infraestructura física; Media en
+  la oportunidad de distribución. Predicción asociada: P17.

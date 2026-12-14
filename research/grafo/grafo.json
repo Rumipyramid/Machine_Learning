@@ -38,8 +38,8 @@
   {
    "id": "diseno-estrategico-organizacional",
    "type": "node",
-   "lines": 136,
-   "cites": 44,
+   "lines": 209,
+   "cites": 76,
    "design": false
   },
   {
@@ -150,8 +150,8 @@
   {
    "id": "mecanismos-seguros-salud",
    "type": "node",
-   "lines": 360,
-   "cites": 57,
+   "lines": 361,
+   "cites": 59,
    "design": false
   },
   {
@@ -171,7 +171,7 @@
   {
    "id": "palancas-captura-valor-seguros",
    "type": "node",
-   "lines": 87,
+   "lines": 88,
    "cites": 25,
    "design": false
   },
@@ -194,6 +194,13 @@
    "type": "node",
    "lines": 86,
    "cites": 19,
+   "design": false
+  },
+  {
+   "id": "salud-colectiva-que-funciona",
+   "type": "node",
+   "lines": 189,
+   "cites": 35,
    "design": false
   },
   {
@@ -4660,7 +4667,7 @@
    "type": "fuente",
    "rigor": "A",
    "titulo": "LLM-generated messages can persuade humans on policy issues (Nature Communications)",
-   "autor": "Hackenburg, K. et al. (y colegas)",
+   "autor": "Bai, H.; Voelkel, J. G.; Muldowney, S.; Eichstaedt, J. C. & Willer, R. — *Nature Communications* 16 (2025), DOI 10.1038/s41467-025-61345-5 — ⚠️ corregido 2026-12-14 (autoría, volumen y DOI verificados contra el resumen oficial en PMC y el registro de RePEc; regla permanente); antes: 'Hackenburg, K. et al. (y colegas)'",
    "anio": "2025",
    "huerfana": false
   },
@@ -11530,6 +11537,474 @@
    "autor": "Beck, T.; Webb, I.",
    "anio": "2003",
    "huerfana": true
+  },
+  {
+   "id": "F-1315",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Dictamen 015-2024-2025-CR recaído en los Proyectos de Ley 2522/2021-CR y 8488/2024-CR (texto sustitutorio: Ley que incorpora a las farmacias",
+   "autor": "Congreso de la República del Perú, Comisión de Salud y Población",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1316",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Carta a la Comisión de Salud sobre el dictamen que incorpora las farmacias al Sistema Nacional de Salud (febrero de 2025)",
+   "autor": "COMEXPERU (Sociedad de Comercio Exterior del Perú)",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1317",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Sancionan a 5 cadenas de farmacias con S/ 8.9 millones por concertar precios",
+   "autor": "Andina (agencia estatal) sobre resolución del INDECOPI",
+   "anio": "2016",
+   "huerfana": true
+  },
+  {
+   "id": "F-1318",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Is there potential for the future provision of triage services in community pharmacy? (*Journal of Pharmaceutical Policy and Practice* 9:29;",
+   "autor": "Curley, L. E.; Moody, J.; Gobarani, R.; Aspden, T.; Jensen, M.; McDonald, M.; Shaw, J.; Sheridan, J.",
+   "anio": "2016",
+   "huerfana": true
+  },
+  {
+   "id": "F-1320",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance (arXiv 2503.18238, v1-v3)",
+   "autor": "Ju, H. (Johns Hopkins Carey) & Aral, S. (MIT Sloan)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1321",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Double-Edged Roles of Generative AI in the Creative Process: Experiments on Design Work (Information Systems Research; DOI 10.1287/isre.",
+   "autor": "Autores no verificados (Information Systems Research)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1322",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Better Technology, Worse Motivation: Generative Artificial Intelligence's Mediocrity Trap (CAMO Working Paper 2025-01; también publicado por",
+   "autor": "Chen, Gong, Li y Zhao (HKU, Centre for AI, Management and Organization)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1323",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Does AI Save Time on Product Design? A Randomized Controlled Experiment of AI Prompt-to-Design Workflows (arXiv 2609.26725)",
+   "autor": "Stewart, R.; Anise, O.; Hogan, A.; Griffin, A. (Figma, con la firma MeasuringU)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1324",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Estudio de Apple: los usuarios quieren agentes de IA transparentes, no cajas negras (feb. 2026)",
+   "autor": "Investigadores de Apple, vía heise online",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1325",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Experimento sobre interfaces de IA que recomiendan frente a interfaces que actúan",
+   "autor": "Autores no verificados (Multimodal Technologies and Interaction, MDPI, 10(3):22)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1326",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "One year of the EAA: what's changed, what's coming · The EAA and BFSG: recap and update (30 jun. 2026)",
+   "autor": "Deque Systems · Taylor Wessing (blog de consultora de accesibilidad y nota de firma jurídica)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1327",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "New Digital Product Passport Registry goes live",
+   "autor": "Comisión Europea (plataforma de economía circular; nota de CMS)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1328",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "One year into EU ecodesign rules, 80% of smartphones lack repair info",
+   "autor": "iFixit · Right to Repair Europe",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1329",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Repair Market Check Report (BEUC-X-2026-066)",
+   "autor": "BEUC (Organización Europea de Consumidores)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1330",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "As urban tree shade shrinks, mortality rises (Chicago, 11 años)",
+   "autor": "Northwestern University (estudio en GeoHealth)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1331",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Estimating the urban heat-related mortality burden due to greenness: a global modelling study",
+   "autor": "Autores no verificados (The Lancet Planetary Health; PubMed 40318693)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1332",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Degradación de techos fríos en Nueva York",
+   "autor": "Autores no verificados (Frontiers in Sustainable Cities, doi 10.3389/frsc.2025.1655812)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1333",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Six in 10 consumers say AI has made brand marketing less trustworthy (Reino Unido)",
+   "autor": "Optimizely",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1334",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Canva AI marketing consumer trust gap report (14 may. 2026)",
+   "autor": "The Next Web (sobre un informe de Canva)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1335",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Figma crosses $1 billion revenue – it's who's doing the designing that matters",
+   "autor": "Diginomica (cobertura de los resultados de Figma del 4T 2025)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1336",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The Design Value Framework",
+   "autor": "Design Council (Reino Unido) con UAL Social Design Institute y BOP Consulting",
+   "anio": "año no verificado (2024-2025)",
+   "huerfana": false
+  },
+  {
+   "id": "F-1337",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Perspectivas del Gobierno Digital 2026 — ficha de Perú (Índice de Gobierno Digital 2025)",
+   "autor": "OCDE",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1338",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Desconectados: servicios públicos digitales y el reto de la equidad. Hallazgos para Perú",
+   "autor": "Banco Interamericano de Desarrollo (BID)",
+   "anio": "año no verificado",
+   "huerfana": false
+  },
+  {
+   "id": "F-1339",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Revisión sistemática sobre co-diseño con usuarios finales en intervenciones de salud digital",
+   "autor": "Autores no verificados (Journal of Medical Internet Research 27:e50178)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1340",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Estudio sobre \"vibe coding\" en la práctica de experiencia de usuario",
+   "autor": "Autores no verificados (arXiv 2509.10652)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1341",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Lineamiento para el diseño y desarrollo de servicios o plataformas digitales accesibles",
+   "autor": "Presidencia del Consejo de Ministros del Perú (Secretaría de Gobierno y Transformación Digital)",
+   "anio": "año no verificado",
+   "huerfana": false
+  },
+  {
+   "id": "F-1360",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "What Do Workplace Wellness Programs Do? Evidence from the Illinois Workplace Wellness Study (*Quarterly Journal of Economics*; DOI 10.1093/q",
+   "autor": "Jones, D.; Molitor, D.; Reif, J.",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1361",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Effects of a Workplace Wellness Program on Employee Health, Health Beliefs, and Medical Use: A Randomized Clinical Trial (*JAMA Internal Med",
+   "autor": "Reif, J.; Chan, D.; Jones, D.; Payne, L.; Molitor, D.",
+   "anio": "2020",
+   "huerfana": false
+  },
+  {
+   "id": "F-1362",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Effect of a Workplace Wellness Program on Employee Health and Economic Outcomes: A Randomized Clinical Trial (*JAMA* 321(15):1491-1501)",
+   "autor": "Song, Z.; Baicker, K.",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1363",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Health And Economic Outcomes Up To Three Years After A Workplace Wellness Program: A Randomized Controlled Trial (*Health Affairs* 40(6); DO",
+   "autor": "Song, Z.; Baicker, K.",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1364",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Workplace Wellness Programs Can Generate Savings (*Health Affairs* 29(2):304-311)",
+   "autor": "Baicker, K.; Cutler, D.; Song, Z.",
+   "anio": "2010",
+   "huerfana": false
+  },
+  {
+   "id": "F-1365",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Managing Manifest Diseases, but Not Health Risks, Saved PepsiCo Money over Seven Years (*Health Affairs* 33(1); DOI 10.1377/hlthaff.2013.062",
+   "autor": "Caloyeras, J. P.; Liu, H.; Exum, E.; Broderick, M.; Mattke, S.",
+   "anio": "2014",
+   "huerfana": false
+  },
+  {
+   "id": "F-1366",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Workplace Wellness Programs Study: Final Report (RR-254) y resumen RB-9744 (2014)",
+   "autor": "Mattke, S. y otros (RAND, para el Departamento de Trabajo y el de Salud de EE. UU.)",
+   "anio": "2013",
+   "huerfana": false
+  },
+  {
+   "id": "F-1367",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Evidence for the Effect of Disease Management: Is $1 Billion a Year a Good Investment? (*American Journal of Managed Care* 13(12):670-676)",
+   "autor": "Mattke, S.; Seid, M.; Ma, S.",
+   "anio": "2007",
+   "huerfana": false
+  },
+  {
+   "id": "F-1368",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Incentives and physical activity: An assessment of the association between Vitality's Active Rewards with Apple Watch benefit and sustained ",
+   "autor": "RAND Europe (Hafner, M. y otros), encargado por Discovery",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1369",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Full Coverage for Preventive Medications after Myocardial Infarction (*New England Journal of Medicine* 365:2088-2097)",
+   "autor": "Choudhry, N. K. y otros (MI FREEE)",
+   "anio": "2011",
+   "huerfana": false
+  },
+  {
+   "id": "F-1370",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "A Systematic Review of Value-Based Insurance Design in Chronic Diseases (*American Journal of Managed Care* 20(6):e229-e241)",
+   "autor": "Tang, K. L.; Barnieh, L.; Mann, B.; Clement, F.; Campbell, D. J. T. y otros",
+   "anio": "2014",
+   "huerfana": false
+  },
+  {
+   "id": "F-1371",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "What Does a Deductible Do? The Impact of Cost-Sharing on Health Care Prices, Quantities, and Spending Dynamics (*Quarterly Journal of Econom",
+   "autor": "Brot-Goldberg, Z. C.; Chandra, A.; Handel, B. R.; Kolstad, J. T.",
+   "anio": "2017",
+   "huerfana": false
+  },
+  {
+   "id": "F-1372",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Controlling Health Care Costs through Limited Network Insurance Plans: Evidence from Massachusetts State Employees (*American Economic Journ",
+   "autor": "Gruber, J.; McKnight, R.",
+   "anio": "2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1373",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Narrow Networks On The Health Insurance Marketplaces: Prevalence, Pricing, And The Cost Of Network Breadth (*Health Affairs*; DOI 10.1377/hl",
+   "autor": "Dafny, L. S.; Hendel, I.; Marone, V.; Ody, C.",
+   "anio": "2017",
+   "huerfana": false
+  },
+  {
+   "id": "F-1374",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Direct-To-Consumer Telehealth May Increase Access To Care But Does Not Decrease Spending (*Health Affairs* 36(3))",
+   "autor": "Ashwood, J. S.; Mehrotra, A.; Cowling, D.; Uscher-Pines, L.",
+   "anio": "2017",
+   "huerfana": false
+  },
+  {
+   "id": "F-1375",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Digital Diabetes Management: evaluación de ocho soluciones (DarioHealth, Glooko, Omada, Perry Health, Teladoc-Livongo, Verily-Onduo, Vida He",
+   "autor": "Peterson Health Technology Institute (PHTI)",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1376",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Análisis actuariales del costo de la defensa y navegación del afiliado de Accolade (dos y seis empleadores autoasegurados)",
+   "autor": "Aon, por encargo de Accolade",
+   "anio": "2018 y 2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1377",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Worksite Medical Home, Health Services Use, and Claim Costs",
+   "autor": "Autores no verificados (estudio SAS Institute con Duke; *American Journal of Managed Care* 21(7))",
+   "anio": "2015",
+   "huerfana": false
+  },
+  {
+   "id": "F-1378",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Encuesta a empleadores sobre cambio de aseguradora de salud",
+   "autor": "McKinsey & Company (encuesta a empleadores), vía página de UnitedHealthcare",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1379",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Employer Health Benefits Survey 2013",
+   "autor": "KFF (Kaiser Family Foundation)",
+   "anio": "2013",
+   "huerfana": false
+  },
+  {
+   "id": "F-1380",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "2027 Global Medical Trends Survey (y edición 2026)",
+   "autor": "WTW (Willis Towers Watson)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1381",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Policy brief sobre EsSalud",
+   "autor": "ComexPerú (con datos de SUSALUD)",
+   "anio": "s.f. (2024-2025)",
+   "huerfana": false
+  },
+  {
+   "id": "F-1382",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Ley 26790, Ley de Modernización de la Seguridad Social en Salud, y su reglamento (D. S. 009-97-SA)",
+   "autor": "Congreso de la República del Perú; Ministerio de Salud",
+   "anio": "1997",
+   "huerfana": false
+  },
+  {
+   "id": "F-1383",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Reajuste medio de planes de salud colectivos 2025 y análisis de impacto regulatorio del reajuste de planes colectivos",
+   "autor": "ANS (Agência Nacional de Saúde Suplementar, Brasil), vía Jornal de Brasília y documentos de audiencia pública",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1384",
+   "type": "fuente",
+   "rigor": "?",
+   "titulo": "Textos sobre el origen y la definición de la salud colectiva latinoamericana",
+   "autor": "Vieira-da-Silva, L. M.; Paim, J. S.; Schraiber, L. B. (*Saúde e Sociedade*); Breilh, J.",
+   "anio": "2014-2015",
+   "huerfana": false
+  },
+  {
+   "id": "F-1385",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Salud mental en Perú: encuesta a profesionales de empresas con más de 50 empleados (octubre-noviembre de 2025)",
+   "autor": "Marsh (Perú)",
+   "anio": "2025",
+   "huerfana": false
   }
  ],
  "edges": [
@@ -12405,6 +12880,12 @@
   },
   {
    "s": "mecanismos-seguros-salud",
+   "t": "salud-colectiva-que-funciona",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mecanismos-seguros-salud",
    "t": "seguros-comportamiento-mundo-peru",
    "k": "wikilink",
    "recip": true
@@ -12538,6 +13019,12 @@
   {
    "s": "palancas-captura-valor-seguros",
    "t": "modelo-salud-ia-farmacias-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "salud-colectiva-que-funciona",
    "k": "wikilink",
    "recip": true
   },
@@ -12700,6 +13187,18 @@
   {
    "s": "rentabilidad-modelos-seguros",
    "t": "seguros-comportamiento-mundo-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "mecanismos-seguros-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "palancas-captura-valor-seguros",
    "k": "wikilink",
    "recip": true
   },
@@ -13449,6 +13948,11 @@
    "k": "cita"
   },
   {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-25",
+   "k": "cita"
+  },
+  {
    "s": "rentabilidad-modelos-seguros",
    "t": "F-26",
    "k": "cita"
@@ -13759,7 +14263,17 @@
    "k": "cita"
   },
   {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-99",
+   "k": "cita"
+  },
+  {
    "s": "mecanismos-seguros-salud",
+   "t": "F-100",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
    "t": "F-100",
    "k": "cita"
   },
@@ -13780,6 +14294,11 @@
   },
   {
    "s": "mecanismos-seguros-salud",
+   "t": "F-104",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
    "t": "F-104",
    "k": "cita"
   },
@@ -14684,6 +15203,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-241",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-241",
    "k": "cita"
@@ -15359,6 +15883,11 @@
    "k": "cita"
   },
   {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-340",
+   "k": "cita"
+  },
+  {
    "s": "modelo-salud-ia-farmacias-peru",
    "t": "F-341",
    "k": "cita"
@@ -15420,6 +15949,11 @@
   },
   {
    "s": "diseno-servicios-politicas-salud",
+   "t": "F-353",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
    "t": "F-353",
    "k": "cita"
   },
@@ -16414,6 +16948,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-471",
+   "k": "cita"
+  },
+  {
    "s": "diseno-producto-digital",
    "t": "F-471",
    "k": "cita"
@@ -16744,8 +17283,18 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-511",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-511",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-512",
    "k": "cita"
   },
   {
@@ -17230,6 +17779,11 @@
   },
   {
    "s": "convergencia-psicologia-economia-ia",
+   "t": "F-582",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
    "t": "F-582",
    "k": "cita"
   },
@@ -18959,6 +19513,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-903",
+   "k": "cita"
+  },
+  {
    "s": "diseno-producto-digital",
    "t": "F-903",
    "k": "cita"
@@ -19704,6 +20263,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1041",
+   "k": "cita"
+  },
+  {
    "s": "diseno-social-participativo",
    "t": "F-1041",
    "k": "cita"
@@ -20064,6 +20628,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1111",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-1111",
    "k": "cita"
@@ -20349,6 +20918,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1173",
+   "k": "cita"
+  },
+  {
    "s": "conducta-humano-ia",
    "t": "F-1174",
    "k": "cita"
@@ -20504,7 +21078,17 @@
    "k": "cita"
   },
   {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1205",
+   "k": "cita"
+  },
+  {
    "s": "palancas-captura-valor-seguros",
+   "t": "F-1206",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
    "t": "F-1206",
    "k": "cita"
   },
@@ -20530,6 +21114,11 @@
   },
   {
    "s": "palancas-captura-valor-seguros",
+   "t": "F-1211",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
    "t": "F-1211",
    "k": "cita"
   },
@@ -20659,6 +21248,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1300",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-1300",
    "k": "cita"
@@ -20687,10 +21281,260 @@
    "s": "tendencias-diseno-innovacion",
    "t": "F-1305",
    "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1320",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1321",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1322",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1323",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1324",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1325",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1326",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1327",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1328",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1329",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1330",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1331",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1332",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1333",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1334",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1335",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1336",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1337",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1338",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1339",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1340",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1341",
+   "k": "cita"
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "F-1360",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1360",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1361",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1362",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1363",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1364",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1365",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1366",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1367",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1368",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1369",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1370",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1371",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1372",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1373",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1374",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1375",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1376",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1377",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1378",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1379",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1380",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1381",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1382",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1383",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1384",
+   "k": "cita"
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "F-1385",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1385",
+   "k": "cita"
   }
  ],
  "meta": {
-  "generado": "2026-12-13",
+  "generado": "2026-12-14",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -21116,6 +21960,19 @@
      "B": 1,
      "A": 2
     }
+   },
+   {
+    "fecha": "2026-12-14",
+    "nuevas": 52,
+    "acumuladas": 1305,
+    "AB": 31,
+    "rigor": {
+     "B": 22,
+     "D": 7,
+     "C": 13,
+     "A": 9,
+     "?": 1
+    }
    }
   ],
   "hist": [
@@ -21128,7 +21985,7 @@
     "derivaciones": 0,
     "fuentes_citadas_en_nodes": 0,
     "fecha": "2026-06-21",
-    "commit": "2997753",
+    "commit": "37d2429",
     "fuente": "git"
    },
    {
@@ -21145,19 +22002,7 @@
     "derivaciones": 0,
     "fuentes_citadas_en_nodes": 0,
     "fecha": "2026-06-22",
-    "commit": "3e89dce",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 0,
-    "rigor": {},
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-06-23",
-    "commit": "715bccb",
+    "commit": "4c15334",
     "fuente": "git"
    },
    {
@@ -21174,19 +22019,7 @@
     "derivaciones": 0,
     "fuentes_citadas_en_nodes": 0,
     "fecha": "2026-06-25",
-    "commit": "c456024",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 0,
-    "rigor": {},
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-06-28",
-    "commit": "40a3ad9",
+    "commit": "493a06e",
     "fuente": "git"
    },
    {
@@ -21203,79 +22036,7 @@
     "derivaciones": 0,
     "fuentes_citadas_en_nodes": 0,
     "fecha": "2026-06-29",
-    "commit": "6b05da2",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 66,
-    "rigor": {
-     "B": 11,
-     "A": 26,
-     "C": 10,
-     "D": 19
-    },
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-07-06",
-    "commit": "9e36a2c",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 77,
-    "rigor": {
-     "B": 15,
-     "A": 26,
-     "C": 13,
-     "D": 23
-    },
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-07-08",
-    "commit": "739861d",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 95,
-    "rigor": {
-     "B": 16,
-     "A": 34,
-     "C": 15,
-     "D": 26,
-     "?": 3,
-     "E": 1
-    },
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-07-10",
-    "commit": "9dd75d5",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 116,
-    "rigor": {
-     "B": 22,
-     "A": 42,
-     "C": 18,
-     "D": 27,
-     "?": 4,
-     "E": 3
-    },
-    "nodes": 0,
-    "outputs": 0,
-    "wikilinks": 0,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 0,
-    "fecha": "2026-07-11",
-    "commit": "832cc6b",
+    "commit": "3aca6e0",
     "fuente": "git"
    },
    {
@@ -21296,60 +22057,54 @@
     "fuente": "git"
    },
    {
-    "fuentes": 127,
+    "fuentes": 27,
     "rigor": {
-     "B": 25,
-     "A": 48,
-     "C": 18,
-     "D": 29,
-     "?": 4,
-     "E": 3
+     "B": 6,
+     "A": 11,
+     "C": 6,
+     "D": 4
     },
-    "nodes": 5,
+    "nodes": 0,
     "outputs": 0,
-    "wikilinks": 14,
+    "wikilinks": 0,
     "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 62,
+    "fuentes_citadas_en_nodes": 0,
     "fecha": "2026-07-13",
-    "commit": "773e9a2",
+    "commit": "12e7755",
     "fuente": "git"
    },
    {
-    "fuentes": 138,
+    "fuentes": 27,
     "rigor": {
-     "B": 28,
-     "A": 48,
-     "C": 20,
-     "D": 34,
-     "?": 4,
-     "E": 4
+     "B": 6,
+     "A": 11,
+     "C": 6,
+     "D": 4
     },
-    "nodes": 6,
+    "nodes": 0,
     "outputs": 0,
-    "wikilinks": 18,
+    "wikilinks": 0,
     "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 73,
+    "fuentes_citadas_en_nodes": 0,
     "fecha": "2026-07-14",
-    "commit": "8c161fe",
+    "commit": "6992370",
     "fuente": "git"
    },
    {
-    "fuentes": 159,
+    "fuentes": 27,
     "rigor": {
-     "B": 28,
-     "A": 61,
-     "C": 22,
-     "D": 38,
-     "?": 5,
-     "E": 5
+     "B": 6,
+     "A": 11,
+     "C": 6,
+     "D": 4
     },
-    "nodes": 7,
+    "nodes": 0,
     "outputs": 0,
-    "wikilinks": 20,
+    "wikilinks": 0,
     "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 93,
+    "fuentes_citadas_en_nodes": 0,
     "fecha": "2026-07-15",
-    "commit": "e812f19",
+    "commit": "577c52c",
     "fuente": "git"
    },
    {
@@ -21370,22 +22125,20 @@
     "fuente": "git"
    },
    {
-    "fuentes": 171,
+    "fuentes": 27,
     "rigor": {
-     "B": 29,
-     "A": 68,
-     "C": 25,
-     "D": 39,
-     "?": 5,
-     "E": 5
+     "B": 6,
+     "A": 11,
+     "C": 6,
+     "D": 4
     },
-    "nodes": 8,
+    "nodes": 0,
     "outputs": 0,
-    "wikilinks": 25,
+    "wikilinks": 0,
     "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 95,
+    "fuentes_citadas_en_nodes": 0,
     "fecha": "2026-07-17",
-    "commit": "4226b71",
+    "commit": "2aac3d5",
     "fuente": "git"
    },
    {
@@ -21415,22 +22168,22 @@
      "?": 5,
      "E": 5
     },
-    "nodes": 8,
+    "nodes": 9,
     "outputs": 0,
-    "wikilinks": 25,
+    "wikilinks": 29,
     "derivaciones": 0,
     "fuentes_citadas_en_nodes": 95,
     "fecha": "2026-07-19",
-    "commit": "00e1c21",
+    "commit": "b91d071",
     "fuente": "git"
    },
    {
-    "fuentes": 171,
+    "fuentes": 179,
     "rigor": {
-     "B": 29,
-     "A": 68,
+     "B": 31,
+     "A": 71,
      "C": 25,
-     "D": 39,
+     "D": 42,
      "?": 5,
      "E": 5
     },
@@ -21438,9 +22191,9 @@
     "outputs": 0,
     "wikilinks": 29,
     "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 95,
+    "fuentes_citadas_en_nodes": 108,
     "fecha": "2026-07-20",
-    "commit": "2561161",
+    "commit": "b545ba3",
     "fuente": "git"
    },
    {
@@ -21463,41 +22216,41 @@
     "fuente": "git"
    },
    {
-    "fuentes": 207,
+    "fuentes": 202,
     "rigor": {
-     "B": 37,
+     "B": 35,
      "A": 73,
-     "C": 35,
-     "D": 51,
+     "C": 34,
+     "D": 49,
      "?": 6,
      "E": 5
     },
     "nodes": 10,
     "outputs": 0,
-    "wikilinks": 36,
+    "wikilinks": 35,
     "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 141,
+    "fuentes_citadas_en_nodes": 136,
     "fecha": "2026-07-22",
-    "commit": "3c3935e",
+    "commit": "160b09e",
     "fuente": "git"
    },
    {
-    "fuentes": 217,
+    "fuentes": 228,
     "rigor": {
      "B": 38,
-     "A": 73,
+     "A": 83,
      "C": 38,
      "D": 57,
      "?": 6,
-     "E": 5
+     "E": 6
     },
-    "nodes": 10,
-    "outputs": 0,
-    "wikilinks": 36,
-    "derivaciones": 0,
-    "fuentes_citadas_en_nodes": 141,
+    "nodes": 11,
+    "outputs": 1,
+    "wikilinks": 44,
+    "derivaciones": 5,
+    "fuentes_citadas_en_nodes": 154,
     "fecha": "2026-07-23",
-    "commit": "90e4fac",
+    "commit": "78584ad",
     "fuente": "git"
    },
    {
@@ -21516,7 +22269,7 @@
     "derivaciones": 5,
     "fuentes_citadas_en_nodes": 162,
     "fecha": "2026-07-24",
-    "commit": "939d26e",
+    "commit": "2e2bb24",
     "fuente": "git"
    },
    {
@@ -21535,7 +22288,7 @@
     "derivaciones": 5,
     "fuentes_citadas_en_nodes": 162,
     "fecha": "2026-07-25",
-    "commit": "19e6d94",
+    "commit": "b74f2a1",
     "fuente": "git"
    },
    {
@@ -21554,26 +22307,26 @@
     "derivaciones": 5,
     "fuentes_citadas_en_nodes": 242,
     "fecha": "2026-07-26",
-    "commit": "9ee4d52",
+    "commit": "e23f6bd",
     "fuente": "git"
    },
    {
-    "fuentes": 371,
+    "fuentes": 328,
     "rigor": {
-     "B": 52,
-     "A": 122,
-     "C": 75,
-     "D": 96,
+     "B": 47,
+     "A": 107,
+     "C": 63,
+     "D": 85,
      "?": 11,
      "E": 15
     },
     "nodes": 14,
-    "outputs": 2,
-    "wikilinks": 65,
+    "outputs": 1,
+    "wikilinks": 64,
     "derivaciones": 5,
-    "fuentes_citadas_en_nodes": 256,
+    "fuentes_citadas_en_nodes": 242,
     "fecha": "2026-07-27",
-    "commit": "bf1df1e",
+    "commit": "b3fa77b",
     "fuente": "git"
    },
    {
@@ -21707,7 +22460,7 @@
      "cites": 167
     },
     "fecha": "2026-08-02",
-    "commit": "e2760b7",
+    "commit": "725dbf0",
     "fuente": "git"
    },
    {
@@ -21785,7 +22538,7 @@
      "cites": 167
     },
     "fecha": "2026-08-05",
-    "commit": "552b433",
+    "commit": "4f03b8d",
     "fuente": "git"
    },
    {
@@ -23973,12 +24726,51 @@
     "fuente": "git"
    },
    {
-    "fuentes": 515,
+    "fuentes": 468,
     "rigor": {
-     "B": 91,
-     "A": 139,
-     "C": 121,
-     "D": 121,
+     "B": 76,
+     "A": 134,
+     "C": 100,
+     "D": 117,
+     "?": 13,
+     "E": 28
+    },
+    "nodes": 15,
+    "outputs": 4,
+    "wikilinks": 69,
+    "derivaciones": 8,
+    "fuentes_citadas_en_nodes": 352,
+    "diseno": {
+     "hyp": {
+      "abierta": 19,
+      "parcial": 9,
+      "refutada": 1,
+      "respaldada": 1,
+      "otra": 1
+     },
+     "rules": 22,
+     "rules_cited": 5,
+     "scale": {
+      "🟢": 15,
+      "🟡": 8,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 4,
+     "lines": 1800,
+     "cites": 167
+    },
+    "fecha": "2026-10-02",
+    "commit": "54232af",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 528,
+    "rigor": {
+     "B": 96,
+     "A": 144,
+     "C": 123,
+     "D": 122,
      "?": 14,
      "E": 29
     },
@@ -23986,13 +24778,13 @@
     "outputs": 4,
     "wikilinks": 84,
     "derivaciones": 11,
-    "fuentes_citadas_en_nodes": 404,
+    "fuentes_citadas_en_nodes": 423,
     "diseno": {
      "hyp": {
-      "abierta": 19,
-      "parcial": 10,
-      "respaldada": 2,
+      "abierta": 17,
+      "parcial": 13,
       "refutada": 1,
+      "respaldada": 2,
       "otra": 1
      },
      "rules": 22,
@@ -24004,72 +24796,35 @@
       "⚔️": 4
      },
      "iterations": 5,
-     "lines": 1898,
-     "cites": 203
-    },
-    "fecha": "2026-10-02",
-    "commit": "e32e8e5",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 645,
-    "rigor": {
-     "B": 107,
-     "A": 179,
-     "C": 169,
-     "D": 143,
-     "?": 14,
-     "E": 33
-    },
-    "nodes": 17,
-    "outputs": 4,
-    "wikilinks": 96,
-    "derivaciones": 11,
-    "fuentes_citadas_en_nodes": 540,
-    "diseno": {
-     "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 5,
-     "lines": 2000,
-     "cites": 273
+     "lines": 1948,
+     "cites": 259
     },
     "fecha": "2026-10-03",
-    "commit": "d80e14b",
+    "commit": "d14be3a",
     "fuente": "git"
    },
    {
-    "fuentes": 740,
+    "fuentes": 528,
     "rigor": {
-     "B": 110,
-     "A": 268,
-     "C": 171,
-     "D": 144,
+     "B": 96,
+     "A": 144,
+     "C": 123,
+     "D": 122,
      "?": 14,
-     "E": 33
+     "E": 29
     },
-    "nodes": 18,
+    "nodes": 16,
     "outputs": 4,
-    "wikilinks": 110,
+    "wikilinks": 84,
     "derivaciones": 11,
-    "fuentes_citadas_en_nodes": 636,
+    "fuentes_citadas_en_nodes": 423,
     "diseno": {
      "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
+      "abierta": 17,
+      "parcial": 13,
+      "refutada": 1,
+      "respaldada": 2,
+      "otra": 1
      },
      "rules": 22,
      "rules_cited": 22,
@@ -24080,34 +24835,35 @@
       "⚔️": 4
      },
      "iterations": 5,
-     "lines": 2001,
-     "cites": 274
+     "lines": 1948,
+     "cites": 259
     },
     "fecha": "2026-10-04",
-    "commit": "b635cd4",
+    "commit": "ab6bf54",
     "fuente": "git"
    },
    {
-    "fuentes": 740,
+    "fuentes": 528,
     "rigor": {
-     "B": 110,
-     "A": 268,
-     "C": 171,
-     "D": 144,
+     "B": 96,
+     "A": 144,
+     "C": 123,
+     "D": 122,
      "?": 14,
-     "E": 33
+     "E": 29
     },
-    "nodes": 18,
+    "nodes": 16,
     "outputs": 4,
-    "wikilinks": 110,
+    "wikilinks": 84,
     "derivaciones": 11,
-    "fuentes_citadas_en_nodes": 636,
+    "fuentes_citadas_en_nodes": 423,
     "diseno": {
      "hyp": {
-      "abierta": 15,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
+      "abierta": 17,
+      "parcial": 13,
+      "refutada": 1,
+      "respaldada": 2,
+      "otra": 1
      },
      "rules": 22,
      "rules_cited": 22,
@@ -24118,11 +24874,11 @@
       "⚔️": 4
      },
      "iterations": 5,
-     "lines": 2001,
-     "cites": 274
+     "lines": 1948,
+     "cites": 259
     },
     "fecha": "2026-10-05",
-    "commit": "643ba4f",
+    "commit": "5416451",
     "fuente": "git"
    },
    {
@@ -24199,24 +24955,24 @@
      "cites": 274
     },
     "fecha": "2026-10-07",
-    "commit": "7d6f508",
+    "commit": "5537e05",
     "fuente": "git"
    },
    {
-    "fuentes": 740,
+    "fuentes": 800,
     "rigor": {
-     "B": 110,
-     "A": 268,
-     "C": 171,
-     "D": 144,
-     "?": 14,
+     "B": 124,
+     "A": 287,
+     "C": 174,
+     "D": 167,
+     "?": 15,
      "E": 33
     },
-    "nodes": 18,
-    "outputs": 4,
-    "wikilinks": 110,
-    "derivaciones": 11,
-    "fuentes_citadas_en_nodes": 636,
+    "nodes": 19,
+    "outputs": 5,
+    "wikilinks": 116,
+    "derivaciones": 12,
+    "fuentes_citadas_en_nodes": 694,
     "diseno": {
      "hyp": {
       "abierta": 15,
@@ -24237,7 +24993,7 @@
      "cites": 274
     },
     "fecha": "2026-10-08",
-    "commit": "686a858",
+    "commit": "a0bc891",
     "fuente": "git"
    },
    {
@@ -24313,27 +25069,27 @@
      "cites": 274
     },
     "fecha": "2026-10-10",
-    "commit": "da11708",
+    "commit": "7338d6a",
     "fuente": "git"
    },
    {
-    "fuentes": 879,
+    "fuentes": 800,
     "rigor": {
-     "B": 148,
-     "A": 299,
-     "C": 187,
-     "D": 195,
+     "B": 124,
+     "A": 287,
+     "C": 174,
+     "D": 167,
      "?": 15,
-     "E": 35
+     "E": 33
     },
-    "nodes": 20,
+    "nodes": 19,
     "outputs": 5,
-    "wikilinks": 142,
+    "wikilinks": 116,
     "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 770,
+    "fuentes_citadas_en_nodes": 694,
     "diseno": {
      "hyp": {
-      "abierta": 16,
+      "abierta": 15,
       "parcial": 14,
       "refutada": 4,
       "respaldada": 2
@@ -24347,11 +25103,11 @@
       "⚔️": 4
      },
      "iterations": 5,
-     "lines": 2033,
-     "cites": 276
+     "lines": 2001,
+     "cites": 274
     },
     "fecha": "2026-10-11",
-    "commit": "614bf74",
+    "commit": "bf95a7c",
     "fuente": "git"
    },
    {
@@ -24389,27 +25145,27 @@
      "cites": 274
     },
     "fecha": "2026-10-12",
-    "commit": "e54ba41",
+    "commit": "5b1840d",
     "fuente": "git"
    },
    {
-    "fuentes": 976,
+    "fuentes": 800,
     "rigor": {
-     "B": 171,
-     "A": 319,
-     "C": 213,
-     "D": 217,
+     "B": 124,
+     "A": 287,
+     "C": 174,
+     "D": 167,
      "?": 15,
-     "E": 41
+     "E": 33
     },
-    "nodes": 20,
+    "nodes": 19,
     "outputs": 5,
-    "wikilinks": 158,
+    "wikilinks": 116,
     "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 870,
+    "fuentes_citadas_en_nodes": 694,
     "diseno": {
      "hyp": {
-      "abierta": 16,
+      "abierta": 15,
       "parcial": 14,
       "refutada": 4,
       "respaldada": 2
@@ -24422,12 +25178,12 @@
       "🔴": 15,
       "⚔️": 4
      },
-     "iterations": 9,
-     "lines": 2215,
-     "cites": 373
+     "iterations": 5,
+     "lines": 2001,
+     "cites": 274
     },
     "fecha": "2026-10-13",
-    "commit": "a2dacd5",
+    "commit": "0c0cb1b",
     "fuente": "git"
    },
    {
@@ -24503,7 +25259,7 @@
      "cites": 274
     },
     "fecha": "2026-10-15",
-    "commit": "d2adac5",
+    "commit": "29c5195",
     "fuente": "git"
    },
    {
@@ -24849,23 +25605,23 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1064,
+    "fuentes": 845,
     "rigor": {
-     "B": 195,
-     "A": 347,
-     "C": 230,
-     "D": 234,
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
      "?": 15,
-     "E": 43
+     "E": 36
     },
-    "nodes": 30,
+    "nodes": 20,
     "outputs": 5,
-    "wikilinks": 230,
+    "wikilinks": 124,
     "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 1027,
+    "fuentes_citadas_en_nodes": 738,
     "diseno": {
      "hyp": {
-      "abierta": 16,
+      "abierta": 15,
       "parcial": 14,
       "refutada": 4,
       "respaldada": 2
@@ -24878,32 +25634,32 @@
       "🔴": 15,
       "⚔️": 4
      },
-     "iterations": 9,
-     "lines": 1124,
-     "cites": 444
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
     },
     "fecha": "2026-10-25",
-    "commit": "f258445",
+    "commit": "1c02cf6",
     "fuente": "git"
    },
    {
-    "fuentes": 1064,
+    "fuentes": 845,
     "rigor": {
-     "B": 195,
-     "A": 347,
-     "C": 230,
-     "D": 234,
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
      "?": 15,
-     "E": 43
+     "E": 36
     },
-    "nodes": 30,
+    "nodes": 20,
     "outputs": 5,
-    "wikilinks": 230,
+    "wikilinks": 124,
     "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 1027,
+    "fuentes_citadas_en_nodes": 738,
     "diseno": {
      "hyp": {
-      "abierta": 16,
+      "abierta": 15,
       "parcial": 14,
       "refutada": 4,
       "respaldada": 2
@@ -24916,32 +25672,32 @@
       "🔴": 15,
       "⚔️": 4
      },
-     "iterations": 9,
-     "lines": 1124,
-     "cites": 444
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
     },
     "fecha": "2026-10-26",
-    "commit": "bb6b245",
+    "commit": "aaa42ff",
     "fuente": "git"
    },
    {
-    "fuentes": 1064,
+    "fuentes": 845,
     "rigor": {
-     "B": 195,
-     "A": 347,
-     "C": 230,
-     "D": 234,
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
      "?": 15,
-     "E": 43
+     "E": 36
     },
-    "nodes": 30,
+    "nodes": 20,
     "outputs": 5,
-    "wikilinks": 230,
+    "wikilinks": 124,
     "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 1027,
+    "fuentes_citadas_en_nodes": 738,
     "diseno": {
      "hyp": {
-      "abierta": 16,
+      "abierta": 15,
       "parcial": 14,
       "refutada": 4,
       "respaldada": 2
@@ -24954,12 +25710,12 @@
       "🔴": 15,
       "⚔️": 4
      },
-     "iterations": 9,
-     "lines": 1124,
-     "cites": 444
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
     },
     "fecha": "2026-10-27",
-    "commit": "3a8ed35",
+    "commit": "33ba34e",
     "fuente": "git"
    },
    {
@@ -25153,23 +25909,23 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1064,
+    "fuentes": 845,
     "rigor": {
-     "B": 195,
-     "A": 347,
-     "C": 230,
-     "D": 234,
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
      "?": 15,
-     "E": 43
+     "E": 36
     },
-    "nodes": 30,
+    "nodes": 20,
     "outputs": 5,
-    "wikilinks": 230,
+    "wikilinks": 124,
     "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 1027,
+    "fuentes_citadas_en_nodes": 738,
     "diseno": {
      "hyp": {
-      "abierta": 16,
+      "abierta": 15,
       "parcial": 14,
       "refutada": 4,
       "respaldada": 2
@@ -25182,12 +25938,12 @@
       "🔴": 15,
       "⚔️": 4
      },
-     "iterations": 9,
-     "lines": 1124,
-     "cites": 444
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
     },
     "fecha": "2026-11-02",
-    "commit": "527a01c",
+    "commit": "cd940df",
     "fuente": "git"
    },
    {
@@ -25381,23 +26137,23 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1064,
+    "fuentes": 845,
     "rigor": {
-     "B": 195,
-     "A": 347,
-     "C": 230,
-     "D": 234,
+     "B": 125,
+     "A": 303,
+     "C": 184,
+     "D": 182,
      "?": 15,
-     "E": 43
+     "E": 36
     },
-    "nodes": 30,
+    "nodes": 20,
     "outputs": 5,
-    "wikilinks": 230,
+    "wikilinks": 124,
     "derivaciones": 12,
-    "fuentes_citadas_en_nodes": 1027,
+    "fuentes_citadas_en_nodes": 738,
     "diseno": {
      "hyp": {
-      "abierta": 16,
+      "abierta": 15,
       "parcial": 14,
       "refutada": 4,
       "respaldada": 2
@@ -25410,12 +26166,12 @@
       "🔴": 15,
       "⚔️": 4
      },
-     "iterations": 9,
-     "lines": 1124,
-     "cites": 444
+     "iterations": 5,
+     "lines": 2002,
+     "cites": 274
     },
     "fecha": "2026-11-08",
-    "commit": "2b5bc24",
+    "commit": "55c99c3",
     "fuente": "git"
    },
    {
@@ -26251,7 +27007,7 @@
      "cites": 453
     },
     "fecha": "2026-11-30",
-    "commit": "39b6f8f",
+    "commit": "d539dee",
     "fuente": "git"
    },
    {
@@ -26593,16 +27349,16 @@
      "cites": 485
     },
     "fecha": "2026-12-09",
-    "commit": "f4415e2",
+    "commit": "2b96550",
     "fuente": "git"
    },
    {
-    "fuentes": 1225,
+    "fuentes": 1244,
     "rigor": {
-     "B": 211,
-     "A": 401,
-     "C": 282,
-     "D": 266,
+     "B": 215,
+     "A": 403,
+     "C": 289,
+     "D": 272,
      "?": 15,
      "E": 50
     },
@@ -26610,13 +27366,14 @@
     "outputs": 5,
     "wikilinks": 250,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1178,
+    "fuentes_citadas_en_nodes": 1197,
     "diseno": {
      "hyp": {
-      "abierta": 16,
-      "parcial": 14,
-      "refutada": 4,
-      "respaldada": 2
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
      },
      "rules": 22,
      "rules_cited": 22,
@@ -26626,12 +27383,12 @@
       "🔴": 15,
       "⚔️": 4
      },
-     "iterations": 9,
-     "lines": 1128,
-     "cites": 485
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 492
     },
     "fecha": "2026-12-10",
-    "commit": "bb53e3b",
+    "commit": "8e18367",
     "fuente": "git"
    },
    {
@@ -26670,7 +27427,7 @@
      "cites": 492
     },
     "fecha": "2026-12-11",
-    "commit": "80eac60",
+    "commit": "d817b53",
     "fuente": "git"
    },
    {
@@ -26748,7 +27505,46 @@
      "cites": 492
     },
     "fecha": "2026-12-13",
-    "commit": "2bdc292",
+    "commit": "79e0a9c",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1305,
+    "rigor": {
+     "B": 239,
+     "A": 418,
+     "C": 302,
+     "D": 280,
+     "?": 16,
+     "E": 50
+    },
+    "nodes": 33,
+    "outputs": 5,
+    "wikilinks": 254,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1245,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 516
+    },
+    "fecha": "2026-12-14",
+    "commit": "b41eb04",
     "fuente": "git"
    }
   ],

@@ -13,16 +13,20 @@ nuevo (por ejemplo con `/trinidad`) y crear o ampliar su nodo.
 | Tema | Consultas | ✗ sin cobertura | ~ parcial | ✓ cubiertas | Protocolo |
 |---|---|---|---|---|---|
 | fenomenologia_infancia_desarrollo_psicologico | 1 | 1 | 0 | 0 | no |
-| relevancia_actual_diseno_estrategico | 16 | 0 | 6 | 10 | no |
+| relevancia_actual_diseno_estrategico | 19 | 0 | 7 | 12 | no |
+| estado_actual_ia_conducta_humana | 4 | 0 | 4 | 0 | no |
+| novedades_recientes_rimac_2026 | 3 | 0 | 3 | 0 | no |
+| efectividad_nudges_comportamiento | 15 | 0 | 2 | 13 | no |
 | ia_sycophancy_adulacion_sesgo | 3 | 0 | 2 | 1 | no |
-| estado_actual_ia_conducta_humana | 2 | 0 | 2 | 0 | no |
-| efectividad_nudges_comportamiento | 10 | 0 | 1 | 9 | no |
+| mercado_seguros_peru_general | 2 | 0 | 2 | 0 | no |
+| salud_colectiva_intervenciones_efectivas | 2 | 0 | 2 | 0 | no |
 | fenomeno_el_nino_impacto_personas | 3 | 0 | 1 | 2 | no |
 | validez_predictiva_autocontrol_temprano | 3 | 0 | 1 | 2 | no |
 | fenomenos_psicologicos_aplicados_diseno | 2 | 0 | 1 | 1 | no |
-| mercado_seguros_peru_general | 1 | 0 | 1 | 0 | no |
+| copiloto_ia_asesores_captura_valor | 1 | 0 | 1 | 0 | no |
+| prioridades_inversion_diseno_aseguradoras | 1 | 0 | 1 | 0 | no |
 | seguros_empresariales_peru_mercado | 1 | 0 | 1 | 0 | no |
 | seguros_parametricos_clima_hogares_peru | 1 | 0 | 1 | 0 | no |
 | conciencia_cuantica_evidencia_hipotesis | 1 | 0 | 0 | 1 | no |
 
-*Última revisión: 2026-12-07 (44 consultas, 12 temas, 0 protocolos activos).*
+*Última revisión: 2026-12-14 (62 consultas, 16 temas, 0 protocolos activos).*
