@@ -39,6 +39,7 @@ El proyecto empezó como la transformación del modelo operativo de **emisión**
 | 2026-12-07 | [Jefa de la operación con Marsh] · jefa de la operación con Marsh (área comercial de empresas: fidelización, mantenimiento y venta nueva) | Atención al bróker, soporte interno, renovación frente a Pacífico, comunicación interna | `entrevistas/2026-12-07_entrevista_jefa-operacion-marsh.md` |
 | 2026-12-10 | [Implant de RIMAC en Cencosud] · representante de RIMAC en la oficina del cliente | Movimientos, facturación por tres razones sociales, aprobación de pagos del cliente, broker, servicio | `entrevistas/2026-12-10_entrevista_implant-cuenta-cencosud.md` |
 | 2026-12-14 | [Implant de RIMAC en Repsol] · representante de RIMAC en la oficina del cliente (sede San Isidro) | Reembolsos y cartas de garantía, recupero descontado por planilla, facturación con vencimiento a siete días, movimientos, broker | `entrevistas/2026-12-14_entrevista_implant-cuenta-repsol.md` |
+| 2026-12-14 | [Implant de RIMAC en Antapacay] · representante de RIMAC en la oficina del cliente (minera en Espinar, Cusco; turnos de 10 por 10) | Auditoría médica y cartas de garantía en provincia, sindicatos, ópticas, recupero descontado por planilla, invisibilidad de cesados, apoyo en fin de semana | `entrevistas/2026-12-14_entrevista_implant-cuenta-antapacay.md` |
 
 ### Sesiones de validación del AS IS (equipo de Procesos)
 
@@ -111,6 +112,9 @@ El índice de nombres previo (`00_indice_nombres.md`) lista tres archivos que no
 | [Médico auditor de SCTR] · [Segundo médico auditor de SCTR] · [Médica auditora] · [Analista de Reembolsos] · [Analista de Suscripción] · [Afiliadora] | Contactos internos de RIMAC para atenciones, reembolsos y configuración | — | Citados por [Implant de RIMAC en Cencosud] |
 | [Implant de RIMAC en Repsol] | Representante de RIMAC en Repsol, sede San Isidro, desde febrero de 2025; hay una segunda implant en La Pampilla | — | Entrevista 14-dic |
 | [Facturadora de Cobranza] · [Jefatura de Cobranza] · [Integrante de Cobranza] | Facturación de la cuenta Repsol (cambio de vencimiento y emisión) y escalamiento en Cobranza | — | Citadas por [Implant de RIMAC en Repsol] |
+| [Implant de RIMAC en Antapacay] · [Segunda implant de RIMAC en Antapacay] | Representantes de RIMAC en Antapacay, en turnos de 10 por 10 | — | Entrevista 14-dic |
+| [Administradora de la cuenta] · [Supervisora de implants] · [Supervisora de implants 2] · [Gerencia de RIMAC] · [Médico auditor de RIMAC] · [Analista de TI] · [Segunda analista de TI] · [Representante de RIMAC en clínicas de Arequipa] · [Persona del equipo] · [Persona del equipo de RIMAC] | Contactos internos de RIMAC para escalar, auditar y armar el recupero de Antapacay | — | Citadas por [Implant de RIMAC en Antapacay] |
+| [Supervisora de Bienestar Social del cliente] | Bienestar Social de Antapacay | — | Citada por [Implant de RIMAC en Antapacay] |
 
 ## Glosario de variantes (sistemas y términos)
 

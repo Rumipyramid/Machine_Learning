@@ -52,6 +52,7 @@ Documentos del repositorio que contienen información interna de RIMAC: proyecto
 | `research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-03_entrevista_equipo-fiduciario-marsh.md` | completo | Transcripción interna del proyecto de salud colectiva de RIMAC con la visión del equipo fiduciario de Marsh: canales, acuerdos de servicio, cartera antigua, comisiones y clientes nombrados. |
 | `research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-10_entrevista_implant-cuenta-cencosud.md` | completo | Transcripción interna del proyecto de salud colectiva de RIMAC con el nombre del cliente Cencosud, su cadena de aprobación de pagos, primas, errores de configuración y datos de salud de asegurados. |
 | `research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-14_entrevista_implant-cuenta-repsol.md` | completo | Transcripción interna del proyecto de salud colectiva de RIMAC con el nombre del cliente Repsol, montos de recupero, condiciones de facturación, errores operativos y un caso de salud de un asegurado. |
+| `research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-14_entrevista_implant-cuenta-antapacay.md` | completo | Transcripción interna del proyecto de salud colectiva de RIMAC con el nombre del cliente Antapacay, su circuito de recupero, errores de configuración, opiniones sobre clínicas y proveedores y relación con sindicatos. |
 
 ## Riesgo medio
 

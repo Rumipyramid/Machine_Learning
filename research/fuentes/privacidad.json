@@ -208,6 +208,12 @@
       "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC con el nombre del cliente Repsol, montos de recupero, condiciones de facturación, errores operativos y un caso de salud de un asegurado."
     },
     {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-14_entrevista_implant-cuenta-antapacay.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC con el nombre del cliente Antapacay, su circuito de recupero, errores de configuración, opiniones sobre clínicas y proveedores y relación con sindicatos."
+    },
+    {
       "ruta": "research/_nodes/transicion-venta-fria-a-opt-in.md",
       "riesgo": "medio",
       "alcance": "secciones",
