@@ -437,6 +437,9 @@ nada de `.claude/skills/` — el plugin declara ese mismo directorio como su fue
   públicas, salud, comunicación y marca, estratégico y organizacional, producto físico e industrial, espacios y ciudad,
   sostenibilidad y sistemas, y diseño social y especulativo. Investigaciones, nodos y respuestas de Mu no lo reducen a
   lo digital; si la evidencia cubre solo algunos dominios, lo dicen. Mapa de cobertura en el §0 del nodo de diseño.
+- **Nombre del equipo (regla del usuario, 2026-12-14):** el CoE del usuario en RIMAC se llama **CoE de Experiencia**. Úsalo en
+  firmas, correos, láminas y documentos; no "CoE Diseño Estratégico" ni "CoE de Diseño de Experiencias". Las skills de
+  presentaciones aún traen el nombre anterior en su pie de página: corregirlo en cada pieza que se entregue.
 - **Terminología (regla del usuario, 2026-10-11):** los temas del segundo cerebro (`research/_nodes/*.md`) se llaman
   **nodos** en todo texto para personas (páginas, respuestas de Mu, mentes, Criterio), nunca "documentos"; se dice de
   qué trata cada uno ("el nodo sobre seguros en Perú").
