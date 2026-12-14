@@ -4660,7 +4660,7 @@
    "type": "fuente",
    "rigor": "A",
    "titulo": "LLM-generated messages can persuade humans on policy issues (Nature Communications)",
-   "autor": "Hackenburg, K. et al. (y colegas)",
+   "autor": "Bai, H.; Voelkel, J. G.; Muldowney, S.; Eichstaedt, J. C. & Willer, R. — *Nature Communications* 16 (2025), DOI 10.1038/s41467-025-61345-5 — ⚠️ corregido 2026-12-14 (autoría, volumen y DOI verificados contra el resumen oficial en PMC y el registro de RePEc; regla permanente); antes: 'Hackenburg, K. et al. (y colegas)'",
    "anio": "2025",
    "huerfana": false
   },
@@ -11529,6 +11529,42 @@
    "titulo": "Economic, Demographic, and Institutional Determinants of Life Insurance Consumption across Countries (*World Bank Economic Review* 17(1):51-",
    "autor": "Beck, T.; Webb, I.",
    "anio": "2003",
+   "huerfana": true
+  },
+  {
+   "id": "F-1315",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Dictamen 015-2024-2025-CR recaído en los Proyectos de Ley 2522/2021-CR y 8488/2024-CR (texto sustitutorio: Ley que incorpora a las farmacias",
+   "autor": "Congreso de la República del Perú, Comisión de Salud y Población",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1316",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Carta a la Comisión de Salud sobre el dictamen que incorpora las farmacias al Sistema Nacional de Salud (febrero de 2025)",
+   "autor": "COMEXPERU (Sociedad de Comercio Exterior del Perú)",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1317",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Sancionan a 5 cadenas de farmacias con S/ 8.9 millones por concertar precios",
+   "autor": "Andina (agencia estatal) sobre resolución del INDECOPI",
+   "anio": "2016",
+   "huerfana": true
+  },
+  {
+   "id": "F-1318",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Is there potential for the future provision of triage services in community pharmacy? (*Journal of Pharmaceutical Policy and Practice* 9:29;",
+   "autor": "Curley, L. E.; Moody, J.; Gobarani, R.; Aspden, T.; Jensen, M.; McDonald, M.; Shaw, J.; Sheridan, J.",
+   "anio": "2016",
    "huerfana": true
   }
  ],
@@ -20690,7 +20726,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-13",
+  "generado": "2026-12-14",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -21115,6 +21151,17 @@
     "rigor": {
      "B": 1,
      "A": 2
+    }
+   },
+   {
+    "fecha": "2026-12-14",
+    "nuevas": 4,
+    "acumuladas": 1257,
+    "AB": 2,
+    "rigor": {
+     "B": 2,
+     "D": 1,
+     "C": 1
     }
    }
   ],
@@ -26648,7 +26695,46 @@
      "cites": 492
     },
     "fecha": "2026-12-13",
-    "commit": "c0ec02d",
+    "commit": "79e0a9c",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1257,
+    "rigor": {
+     "B": 219,
+     "A": 409,
+     "C": 290,
+     "D": 274,
+     "?": 15,
+     "E": 50
+    },
+    "nodes": 32,
+    "outputs": 5,
+    "wikilinks": 250,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1197,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 492
+    },
+    "fecha": "2026-12-14",
+    "commit": "487b1bd",
     "fuente": "git"
    }
   ],

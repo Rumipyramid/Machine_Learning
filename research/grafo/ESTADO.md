@@ -1,6 +1,6 @@
 # 🕸️ Grafo del segundo cerebro — ESTADO
 
-*Generado: 2026-12-13 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
+*Generado: 2026-12-14 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
 
 > **Transparencia:** cada cifra de este reporte sale de contar archivos del repo. Lo que no se puede medir está listado en §7. Un número alto aquí significa *más material y mejor enlazado*, **no** que el conocimiento sea *verdadero* ni que haya tenido impacto fuera del repo.
 
@@ -10,11 +10,11 @@
 |---|---|---|
 | Nodes (`_nodes/`) | 32 | 10,231 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1253 | 🟢A 409 · 🔵B 217 · 🟡C 289 · 🟠D 273 · 🔴E 50 · otras/sin clasificar 15 |
+| Fuentes en el ledger | 1257 | 🟢A 409 · 🔵B 219 · 🟡C 290 · 🟠D 274 · 🔴E 50 · otras/sin clasificar 15 |
 | Aristas wikilink (node→node) | 250 | recíprocas: 250 de 250 (100%) |
-| Fuentes citadas por ≥1 node | 1197 de 1253 | 96% del ledger; **56 viven solo en el ledger** |
+| Fuentes citadas por ≥1 node | 1197 de 1257 | 95% del ledger; **60 viven solo en el ledger** |
 | Fuentes citadas por ≥2 nodes (transversales) | 241 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1253 fuentes (89%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1257 fuentes (89%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -106,6 +106,7 @@
 | 2026-12-11 | 22 | 1247 | 8 | ██████ |
 | 2026-12-12 | 3 | 1250 | 3 | █ |
 | 2026-12-13 | 3 | 1253 | 3 | █ |
+| 2026-12-14 | 4 | 1257 | 2 | █ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -139,7 +140,8 @@
 | 2026-12-10 | `8e18367` | 1244 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
 | 2026-12-11 | `d817b53` | 1247 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
 | 2026-12-12 | `c1450f6` | 1250 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
-| 2026-12-13 | `c0ec02d` | 1253 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
+| 2026-12-13 | `79e0a9c` | 1253 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
+| 2026-12-14 | `487b1bd` | 1257 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -148,12 +150,12 @@
 | Métrica | Valor | Qué dice | Qué NO dice |
 |---|---|---|---|
 | M1 Base sólida (A+B / ledger) | 50% | proporción de evidencia primaria/oficial | no que el hallazgo sea cierto |
-| M2 Cobertura de citación | 96% | cuánto del ledger sostiene algún node | un node puede citar mal |
+| M2 Cobertura de citación | 95% | cuánto del ledger sostiene algún node | un node puede citar mal |
 | M3 Reciprocidad de enlaces | 100% | cumplimiento de la regla 5 de `alma.md` | calidad del enlace |
 | M4 Falsabilidad ejercida (diseño) | 75% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
 | M6 Integración (diseño↔resto) | 17/23 nodes enlazados; 16 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
-| M7 Lectura profunda (Lobo) | 385 fuentes leídas = 31% del ledger (0 con texto completo); 384 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
+| M7 Lectura profunda (Lobo) | 388 fuentes leídas = 31% del ledger (0 con texto completo); 387 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
 | M8 Uso externo (`impacto.json`) | 44 preguntas · 1 personas · 1 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
 ## 5. Auditoría de integridad (fallas reales, sin maquillar)
