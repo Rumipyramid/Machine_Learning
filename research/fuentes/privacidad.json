@@ -202,6 +202,12 @@
       "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC con el nombre del cliente Cencosud, su cadena de aprobación de pagos, primas, errores de configuración y datos de salud de asegurados."
     },
     {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-14_entrevista_implant-cuenta-repsol.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC con el nombre del cliente Repsol, montos de recupero, condiciones de facturación, errores operativos y un caso de salud de un asegurado."
+    },
+    {
       "ruta": "research/_nodes/transicion-venta-fria-a-opt-in.md",
       "riesgo": "medio",
       "alcance": "secciones",
