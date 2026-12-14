@@ -38,8 +38,8 @@
   {
    "id": "diseno-estrategico-organizacional",
    "type": "node",
-   "lines": 136,
-   "cites": 44,
+   "lines": 209,
+   "cites": 76,
    "design": false
   },
   {
@@ -150,8 +150,8 @@
   {
    "id": "mecanismos-seguros-salud",
    "type": "node",
-   "lines": 360,
-   "cites": 57,
+   "lines": 361,
+   "cites": 59,
    "design": false
   },
   {
@@ -171,7 +171,7 @@
   {
    "id": "palancas-captura-valor-seguros",
    "type": "node",
-   "lines": 87,
+   "lines": 88,
    "cites": 25,
    "design": false
   },
@@ -194,6 +194,13 @@
    "type": "node",
    "lines": 86,
    "cites": 19,
+   "design": false
+  },
+  {
+   "id": "salud-colectiva-que-funciona",
+   "type": "node",
+   "lines": 189,
+   "cites": 35,
    "design": false
   },
   {
@@ -11566,6 +11573,438 @@
    "autor": "Curley, L. E.; Moody, J.; Gobarani, R.; Aspden, T.; Jensen, M.; McDonald, M.; Shaw, J.; Sheridan, J.",
    "anio": "2016",
    "huerfana": true
+  },
+  {
+   "id": "F-1320",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance (arXiv 2503.18238, v1-v3)",
+   "autor": "Ju, H. (Johns Hopkins Carey) & Aral, S. (MIT Sloan)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1321",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Double-Edged Roles of Generative AI in the Creative Process: Experiments on Design Work (Information Systems Research; DOI 10.1287/isre.",
+   "autor": "Autores no verificados (Information Systems Research)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1322",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Better Technology, Worse Motivation: Generative Artificial Intelligence's Mediocrity Trap (CAMO Working Paper 2025-01; también publicado por",
+   "autor": "Chen, Gong, Li y Zhao (HKU, Centre for AI, Management and Organization)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1323",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Does AI Save Time on Product Design? A Randomized Controlled Experiment of AI Prompt-to-Design Workflows (arXiv 2609.26725)",
+   "autor": "Stewart, R.; Anise, O.; Hogan, A.; Griffin, A. (Figma, con la firma MeasuringU)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1324",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Estudio de Apple: los usuarios quieren agentes de IA transparentes, no cajas negras (feb. 2026)",
+   "autor": "Investigadores de Apple, vía heise online",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1325",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Experimento sobre interfaces de IA que recomiendan frente a interfaces que actúan",
+   "autor": "Autores no verificados (Multimodal Technologies and Interaction, MDPI, 10(3):22)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1326",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "One year of the EAA: what's changed, what's coming · The EAA and BFSG: recap and update (30 jun. 2026)",
+   "autor": "Deque Systems · Taylor Wessing (blog de consultora de accesibilidad y nota de firma jurídica)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1327",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "New Digital Product Passport Registry goes live",
+   "autor": "Comisión Europea (plataforma de economía circular; nota de CMS)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1328",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "One year into EU ecodesign rules, 80% of smartphones lack repair info",
+   "autor": "iFixit · Right to Repair Europe",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1329",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Repair Market Check Report (BEUC-X-2026-066)",
+   "autor": "BEUC (Organización Europea de Consumidores)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1330",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "As urban tree shade shrinks, mortality rises (Chicago, 11 años)",
+   "autor": "Northwestern University (estudio en GeoHealth)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1331",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Estimating the urban heat-related mortality burden due to greenness: a global modelling study",
+   "autor": "Autores no verificados (The Lancet Planetary Health; PubMed 40318693)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1332",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Degradación de techos fríos en Nueva York",
+   "autor": "Autores no verificados (Frontiers in Sustainable Cities, doi 10.3389/frsc.2025.1655812)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1333",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Six in 10 consumers say AI has made brand marketing less trustworthy (Reino Unido)",
+   "autor": "Optimizely",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1334",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Canva AI marketing consumer trust gap report (14 may. 2026)",
+   "autor": "The Next Web (sobre un informe de Canva)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1335",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Figma crosses $1 billion revenue – it's who's doing the designing that matters",
+   "autor": "Diginomica (cobertura de los resultados de Figma del 4T 2025)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1336",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The Design Value Framework",
+   "autor": "Design Council (Reino Unido) con UAL Social Design Institute y BOP Consulting",
+   "anio": "año no verificado (2024-2025)",
+   "huerfana": false
+  },
+  {
+   "id": "F-1337",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Perspectivas del Gobierno Digital 2026 — ficha de Perú (Índice de Gobierno Digital 2025)",
+   "autor": "OCDE",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1338",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Desconectados: servicios públicos digitales y el reto de la equidad. Hallazgos para Perú",
+   "autor": "Banco Interamericano de Desarrollo (BID)",
+   "anio": "año no verificado",
+   "huerfana": false
+  },
+  {
+   "id": "F-1339",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Revisión sistemática sobre co-diseño con usuarios finales en intervenciones de salud digital",
+   "autor": "Autores no verificados (Journal of Medical Internet Research 27:e50178)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1340",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Estudio sobre \"vibe coding\" en la práctica de experiencia de usuario",
+   "autor": "Autores no verificados (arXiv 2509.10652)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1341",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Lineamiento para el diseño y desarrollo de servicios o plataformas digitales accesibles",
+   "autor": "Presidencia del Consejo de Ministros del Perú (Secretaría de Gobierno y Transformación Digital)",
+   "anio": "año no verificado",
+   "huerfana": false
+  },
+  {
+   "id": "F-1360",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "What Do Workplace Wellness Programs Do? Evidence from the Illinois Workplace Wellness Study (*Quarterly Journal of Economics*; DOI 10.1093/q",
+   "autor": "Jones, D.; Molitor, D.; Reif, J.",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1361",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Effects of a Workplace Wellness Program on Employee Health, Health Beliefs, and Medical Use: A Randomized Clinical Trial (*JAMA Internal Med",
+   "autor": "Reif, J.; Chan, D.; Jones, D.; Payne, L.; Molitor, D.",
+   "anio": "2020",
+   "huerfana": false
+  },
+  {
+   "id": "F-1362",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Effect of a Workplace Wellness Program on Employee Health and Economic Outcomes: A Randomized Clinical Trial (*JAMA* 321(15):1491-1501)",
+   "autor": "Song, Z.; Baicker, K.",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1363",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Health And Economic Outcomes Up To Three Years After A Workplace Wellness Program: A Randomized Controlled Trial (*Health Affairs* 40(6); DO",
+   "autor": "Song, Z.; Baicker, K.",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1364",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Workplace Wellness Programs Can Generate Savings (*Health Affairs* 29(2):304-311)",
+   "autor": "Baicker, K.; Cutler, D.; Song, Z.",
+   "anio": "2010",
+   "huerfana": false
+  },
+  {
+   "id": "F-1365",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Managing Manifest Diseases, but Not Health Risks, Saved PepsiCo Money over Seven Years (*Health Affairs* 33(1); DOI 10.1377/hlthaff.2013.062",
+   "autor": "Caloyeras, J. P.; Liu, H.; Exum, E.; Broderick, M.; Mattke, S.",
+   "anio": "2014",
+   "huerfana": false
+  },
+  {
+   "id": "F-1366",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Workplace Wellness Programs Study: Final Report (RR-254) y resumen RB-9744 (2014)",
+   "autor": "Mattke, S. y otros (RAND, para el Departamento de Trabajo y el de Salud de EE. UU.)",
+   "anio": "2013",
+   "huerfana": false
+  },
+  {
+   "id": "F-1367",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Evidence for the Effect of Disease Management: Is $1 Billion a Year a Good Investment? (*American Journal of Managed Care* 13(12):670-676)",
+   "autor": "Mattke, S.; Seid, M.; Ma, S.",
+   "anio": "2007",
+   "huerfana": false
+  },
+  {
+   "id": "F-1368",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Incentives and physical activity: An assessment of the association between Vitality's Active Rewards with Apple Watch benefit and sustained ",
+   "autor": "RAND Europe (Hafner, M. y otros), encargado por Discovery",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1369",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Full Coverage for Preventive Medications after Myocardial Infarction (*New England Journal of Medicine* 365:2088-2097)",
+   "autor": "Choudhry, N. K. y otros (MI FREEE)",
+   "anio": "2011",
+   "huerfana": false
+  },
+  {
+   "id": "F-1370",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "A Systematic Review of Value-Based Insurance Design in Chronic Diseases (*American Journal of Managed Care* 20(6):e229-e241)",
+   "autor": "Tang, K. L.; Barnieh, L.; Mann, B.; Clement, F.; Campbell, D. J. T. y otros",
+   "anio": "2014",
+   "huerfana": false
+  },
+  {
+   "id": "F-1371",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "What Does a Deductible Do? The Impact of Cost-Sharing on Health Care Prices, Quantities, and Spending Dynamics (*Quarterly Journal of Econom",
+   "autor": "Brot-Goldberg, Z. C.; Chandra, A.; Handel, B. R.; Kolstad, J. T.",
+   "anio": "2017",
+   "huerfana": false
+  },
+  {
+   "id": "F-1372",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Controlling Health Care Costs through Limited Network Insurance Plans: Evidence from Massachusetts State Employees (*American Economic Journ",
+   "autor": "Gruber, J.; McKnight, R.",
+   "anio": "2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1373",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Narrow Networks On The Health Insurance Marketplaces: Prevalence, Pricing, And The Cost Of Network Breadth (*Health Affairs*; DOI 10.1377/hl",
+   "autor": "Dafny, L. S.; Hendel, I.; Marone, V.; Ody, C.",
+   "anio": "2017",
+   "huerfana": false
+  },
+  {
+   "id": "F-1374",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Direct-To-Consumer Telehealth May Increase Access To Care But Does Not Decrease Spending (*Health Affairs* 36(3))",
+   "autor": "Ashwood, J. S.; Mehrotra, A.; Cowling, D.; Uscher-Pines, L.",
+   "anio": "2017",
+   "huerfana": false
+  },
+  {
+   "id": "F-1375",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Digital Diabetes Management: evaluación de ocho soluciones (DarioHealth, Glooko, Omada, Perry Health, Teladoc-Livongo, Verily-Onduo, Vida He",
+   "autor": "Peterson Health Technology Institute (PHTI)",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1376",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Análisis actuariales del costo de la defensa y navegación del afiliado de Accolade (dos y seis empleadores autoasegurados)",
+   "autor": "Aon, por encargo de Accolade",
+   "anio": "2018 y 2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1377",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Worksite Medical Home, Health Services Use, and Claim Costs",
+   "autor": "Autores no verificados (estudio SAS Institute con Duke; *American Journal of Managed Care* 21(7))",
+   "anio": "2015",
+   "huerfana": false
+  },
+  {
+   "id": "F-1378",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Encuesta a empleadores sobre cambio de aseguradora de salud",
+   "autor": "McKinsey & Company (encuesta a empleadores), vía página de UnitedHealthcare",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1379",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Employer Health Benefits Survey 2013",
+   "autor": "KFF (Kaiser Family Foundation)",
+   "anio": "2013",
+   "huerfana": false
+  },
+  {
+   "id": "F-1380",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "2027 Global Medical Trends Survey (y edición 2026)",
+   "autor": "WTW (Willis Towers Watson)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1381",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Policy brief sobre EsSalud",
+   "autor": "ComexPerú (con datos de SUSALUD)",
+   "anio": "s.f. (2024-2025)",
+   "huerfana": false
+  },
+  {
+   "id": "F-1382",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Ley 26790, Ley de Modernización de la Seguridad Social en Salud, y su reglamento (D. S. 009-97-SA)",
+   "autor": "Congreso de la República del Perú; Ministerio de Salud",
+   "anio": "1997",
+   "huerfana": false
+  },
+  {
+   "id": "F-1383",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Reajuste medio de planes de salud colectivos 2025 y análisis de impacto regulatorio del reajuste de planes colectivos",
+   "autor": "ANS (Agência Nacional de Saúde Suplementar, Brasil), vía Jornal de Brasília y documentos de audiencia pública",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1384",
+   "type": "fuente",
+   "rigor": "?",
+   "titulo": "Textos sobre el origen y la definición de la salud colectiva latinoamericana",
+   "autor": "Vieira-da-Silva, L. M.; Paim, J. S.; Schraiber, L. B. (*Saúde e Sociedade*); Breilh, J.",
+   "anio": "2014-2015",
+   "huerfana": false
+  },
+  {
+   "id": "F-1385",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Salud mental en Perú: encuesta a profesionales de empresas con más de 50 empleados (octubre-noviembre de 2025)",
+   "autor": "Marsh (Perú)",
+   "anio": "2025",
+   "huerfana": false
   }
  ],
  "edges": [
@@ -12441,6 +12880,12 @@
   },
   {
    "s": "mecanismos-seguros-salud",
+   "t": "salud-colectiva-que-funciona",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mecanismos-seguros-salud",
    "t": "seguros-comportamiento-mundo-peru",
    "k": "wikilink",
    "recip": true
@@ -12574,6 +13019,12 @@
   {
    "s": "palancas-captura-valor-seguros",
    "t": "modelo-salud-ia-farmacias-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "salud-colectiva-que-funciona",
    "k": "wikilink",
    "recip": true
   },
@@ -12736,6 +13187,18 @@
   {
    "s": "rentabilidad-modelos-seguros",
    "t": "seguros-comportamiento-mundo-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "mecanismos-seguros-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "palancas-captura-valor-seguros",
    "k": "wikilink",
    "recip": true
   },
@@ -13485,6 +13948,11 @@
    "k": "cita"
   },
   {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-25",
+   "k": "cita"
+  },
+  {
    "s": "rentabilidad-modelos-seguros",
    "t": "F-26",
    "k": "cita"
@@ -13795,7 +14263,17 @@
    "k": "cita"
   },
   {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-99",
+   "k": "cita"
+  },
+  {
    "s": "mecanismos-seguros-salud",
+   "t": "F-100",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
    "t": "F-100",
    "k": "cita"
   },
@@ -13816,6 +14294,11 @@
   },
   {
    "s": "mecanismos-seguros-salud",
+   "t": "F-104",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
    "t": "F-104",
    "k": "cita"
   },
@@ -14720,6 +15203,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-241",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-241",
    "k": "cita"
@@ -15395,6 +15883,11 @@
    "k": "cita"
   },
   {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-340",
+   "k": "cita"
+  },
+  {
    "s": "modelo-salud-ia-farmacias-peru",
    "t": "F-341",
    "k": "cita"
@@ -15456,6 +15949,11 @@
   },
   {
    "s": "diseno-servicios-politicas-salud",
+   "t": "F-353",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
    "t": "F-353",
    "k": "cita"
   },
@@ -16450,6 +16948,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-471",
+   "k": "cita"
+  },
+  {
    "s": "diseno-producto-digital",
    "t": "F-471",
    "k": "cita"
@@ -16780,8 +17283,18 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-511",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-511",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-512",
    "k": "cita"
   },
   {
@@ -17266,6 +17779,11 @@
   },
   {
    "s": "convergencia-psicologia-economia-ia",
+   "t": "F-582",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
    "t": "F-582",
    "k": "cita"
   },
@@ -18995,6 +19513,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-903",
+   "k": "cita"
+  },
+  {
    "s": "diseno-producto-digital",
    "t": "F-903",
    "k": "cita"
@@ -19740,6 +20263,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1041",
+   "k": "cita"
+  },
+  {
    "s": "diseno-social-participativo",
    "t": "F-1041",
    "k": "cita"
@@ -20100,6 +20628,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1111",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-1111",
    "k": "cita"
@@ -20385,6 +20918,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1173",
+   "k": "cita"
+  },
+  {
    "s": "conducta-humano-ia",
    "t": "F-1174",
    "k": "cita"
@@ -20540,7 +21078,17 @@
    "k": "cita"
   },
   {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1205",
+   "k": "cita"
+  },
+  {
    "s": "palancas-captura-valor-seguros",
+   "t": "F-1206",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
    "t": "F-1206",
    "k": "cita"
   },
@@ -20566,6 +21114,11 @@
   },
   {
    "s": "palancas-captura-valor-seguros",
+   "t": "F-1211",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
    "t": "F-1211",
    "k": "cita"
   },
@@ -20695,6 +21248,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1300",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-1300",
    "k": "cita"
@@ -20722,6 +21280,256 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "F-1305",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1320",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1321",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1322",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1323",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1324",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1325",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1326",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1327",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1328",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1329",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1330",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1331",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1332",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1333",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1334",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1335",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1336",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1337",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1338",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1339",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1340",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1341",
+   "k": "cita"
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "F-1360",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1360",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1361",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1362",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1363",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1364",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1365",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1366",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1367",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1368",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1369",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1370",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1371",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1372",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1373",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1374",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1375",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1376",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1377",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1378",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1379",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1380",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1381",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1382",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1383",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1384",
+   "k": "cita"
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "F-1385",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "F-1385",
    "k": "cita"
   }
  ],
@@ -21155,13 +21963,15 @@
    },
    {
     "fecha": "2026-12-14",
-    "nuevas": 4,
-    "acumuladas": 1257,
-    "AB": 2,
+    "nuevas": 52,
+    "acumuladas": 1305,
+    "AB": 31,
     "rigor": {
-     "B": 2,
-     "D": 1,
-     "C": 1
+     "B": 22,
+     "D": 7,
+     "C": 13,
+     "A": 9,
+     "?": 1
     }
    }
   ],
@@ -26699,20 +27509,20 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1257,
+    "fuentes": 1279,
     "rigor": {
-     "B": 219,
-     "A": 409,
-     "C": 290,
-     "D": 274,
+     "B": 229,
+     "A": 411,
+     "C": 297,
+     "D": 277,
      "?": 15,
      "E": 50
     },
-    "nodes": 32,
+    "nodes": 33,
     "outputs": 5,
-    "wikilinks": 250,
+    "wikilinks": 254,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1197,
+    "fuentes_citadas_en_nodes": 1219,
     "diseno": {
      "hyp": {
       "parcial": 18,
@@ -26731,10 +27541,10 @@
      },
      "iterations": 10,
      "lines": 1129,
-     "cites": 492
+     "cites": 516
     },
     "fecha": "2026-12-14",
-    "commit": "487b1bd",
+    "commit": "2f91b5c",
     "fuente": "git"
    }
   ],

@@ -8,13 +8,13 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 32 | 10,231 líneas |
+| Nodes (`_nodes/`) | 33 | 10,495 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1257 | 🟢A 409 · 🔵B 219 · 🟡C 290 · 🟠D 274 · 🔴E 50 · otras/sin clasificar 15 |
-| Aristas wikilink (node→node) | 250 | recíprocas: 250 de 250 (100%) |
-| Fuentes citadas por ≥1 node | 1197 de 1257 | 95% del ledger; **60 viven solo en el ledger** |
-| Fuentes citadas por ≥2 nodes (transversales) | 241 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1257 fuentes (89%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| Fuentes en el ledger | 1305 | 🟢A 418 · 🔵B 239 · 🟡C 302 · 🟠D 280 · 🔴E 50 · otras/sin clasificar 16 |
+| Aristas wikilink (node→node) | 254 | recíprocas: 254 de 254 (100%) |
+| Fuentes citadas por ≥1 node | 1245 de 1305 | 95% del ledger; **60 viven solo en el ledger** |
+| Fuentes citadas por ≥2 nodes (transversales) | 259 | evidencia reutilizada entre temas |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1305 fuentes (85%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -23,8 +23,8 @@
 |---|---|---|
 | Iteraciones de bitácora | 10 (2026-07-26, 2026-07-29, 2026-08-02, 2026-10-02, 2026-10-12, 2026-12-11) | cuántas veces se confrontó el node |
 | Tamaño | 1,129 líneas | crecimiento ≠ calidad; ver trazabilidad |
-| Fuentes citadas explícitamente | 492 | F-n individuales dentro del node |
-| …de rigor A/B | 245 (50%) | solidez de la base |
+| Fuentes citadas explícitamente | 516 | F-n individuales dentro del node |
+| …de rigor A/B | 259 (50%) | solidez de la base |
 | Hipótesis vivas | 36: abierta 7 · parcial 18 · respaldada 3 · refutada 6 · cerrada sin veredicto 2 | tablero §6 |
 | **Falsabilidad ejercida** | 75% (27/36) | hipótesis que ya se movieron de `abierta` |
 | **Tasa de autocorrección** | 22% (6/27) | de las resueltas, cuántas se refutaron: 0% sostenido sería señal de confirmación sesgada |
@@ -38,21 +38,22 @@
 
 | Node | F-n compartidas | Jaccard | Enlazado |
 |---|---|---|---|
-| `conducta-humano-ia` | 28 | 0.051 | ✅ |
-| `proyecto-back-to-basics-ffvv-vida` | 19 | 0.037 | ✅ |
-| `convergencia-psicologia-economia-ia` | 11 | 0.018 | ✅ |
-| `fenomenos-psicologicos` | 10 | 0.017 | ✅ |
-| `behavioral-design-estado-disciplina` | 9 | 0.018 | ✅ |
-| `evaluacion-calidad-agentes-conversacionales-ia` | 8 | 0.016 | ✅ |
-| `material-visual-venta-consultiva` | 8 | 0.016 | ✅ |
-| `mecanismos-seguros-salud` | 7 | 0.013 | ✅ |
+| `conducta-humano-ia` | 29 | 0.05 | ✅ |
+| `proyecto-back-to-basics-ffvv-vida` | 19 | 0.036 | ✅ |
+| `convergencia-psicologia-economia-ia` | 12 | 0.019 | ✅ |
+| `fenomenos-psicologicos` | 10 | 0.016 | ✅ |
+| `behavioral-design-estado-disciplina` | 9 | 0.017 | ✅ |
+| `evaluacion-calidad-agentes-conversacionales-ia` | 8 | 0.015 | ✅ |
+| `material-visual-venta-consultiva` | 8 | 0.015 | ✅ |
+| `mecanismos-seguros-salud` | 7 | 0.012 | ✅ |
 | `seguros-comportamiento-mundo-peru` | 5 | 0.009 | ✅ |
 | `glosario-seguro-vida-peru` | 4 | 0.008 | ✅ |
-| `transicion-venta-fria-a-opt-in` | 4 | 0.008 | ✅ |
+| `transicion-venta-fria-a-opt-in` | 4 | 0.007 | ✅ |
 | `glosario-seguro-salud-peru` | 3 | 0.006 | ✅ |
-| `fenomeno-el-nino-impacto-personas` | 2 | 0.004 | ❌ sin enlace |
+| `palancas-captura-valor-seguros` | 3 | 0.006 | ❌ sin enlace |
+| `salud-colectiva-que-funciona` | 3 | 0.005 | ❌ sin enlace |
+| `fenomeno-el-nino-impacto-personas` | 2 | 0.003 | ❌ sin enlace |
 | `modelo-salud-ia-farmacias-peru` | 2 | 0.004 | ✅ |
-| `palancas-captura-valor-seguros` | 2 | 0.004 | ❌ sin enlace |
 | `modelo-personas-sinteticas` | 1 | 0.002 | ✅ |
 | `conciencia-cuantica` | 0 | 0.0 | ❌ sin enlace |
 | `futuro-asesores-seguros-venta-digital` | 0 | 0.0 | ✅ |
@@ -106,7 +107,7 @@
 | 2026-12-11 | 22 | 1247 | 8 | ██████ |
 | 2026-12-12 | 3 | 1250 | 3 | █ |
 | 2026-12-13 | 3 | 1253 | 3 | █ |
-| 2026-12-14 | 4 | 1257 | 2 | █ |
+| 2026-12-14 | 52 | 1305 | 31 | █████████████ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -141,7 +142,7 @@
 | 2026-12-11 | `d817b53` | 1247 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
 | 2026-12-12 | `c1450f6` | 1250 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
 | 2026-12-13 | `79e0a9c` | 1253 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
-| 2026-12-14 | `487b1bd` | 1257 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
+| 2026-12-14 | `2f91b5c` | 1279 | 33 | 5 | 254 | 1219 | 1129 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -154,9 +155,9 @@
 | M3 Reciprocidad de enlaces | 100% | cumplimiento de la regla 5 de `alma.md` | calidad del enlace |
 | M4 Falsabilidad ejercida (diseño) | 75% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
-| M6 Integración (diseño↔resto) | 17/23 nodes enlazados; 16 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
-| M7 Lectura profunda (Lobo) | 388 fuentes leídas = 31% del ledger (0 con texto completo); 387 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
-| M8 Uso externo (`impacto.json`) | 44 preguntas · 1 personas · 1 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
+| M6 Integración (diseño↔resto) | 17/24 nodes enlazados; 17 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
+| M7 Lectura profunda (Lobo) | 388 fuentes leídas = 30% del ledger (0 con texto completo); 387 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
+| M8 Uso externo (`impacto.json`) | 62 preguntas · 2 personas · 2 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
 ## 5. Auditoría de integridad (fallas reales, sin maquillar)
 
@@ -177,18 +178,19 @@
 | `convergencia-psicologia-economia-ia` | 262 | 123 | 53 | 14/14 | 2026-11-30 | 2026-11-30 v1.0 |
 | `fenomenos-psicologicos` | 562 | 115 | 112 | 11/11 | 2026-11-30 | 2026-11-30 v1.0 |
 | `conducta-humano-ia` | 282 | 90 | 50 | 12/12 | 2026-12-09 | 2026-12-09 v1.1 |
+| `diseno-estrategico-organizacional` | 209 | 76 | 31 | 3/3 | 2026-12-14 | 2026-12-14 v1.0 |
 | `conciencia-cuantica` | 352 | 72 | 36 | 3/3 | 2026-10-10 | 2026-10-10 v1.0 |
 | `fenomeno-el-nino-impacto-personas` | 413 | 59 | 32 | 6/6 | 2026-10-25 | 2026-10-25 v1.1 |
-| `mecanismos-seguros-salud` | 360 | 57 | 35 | 14/14 | 2026-12-09 | 2026-12-09 v1.2 |
+| `mecanismos-seguros-salud` | 361 | 59 | 36 | 15/15 | 2026-12-14 | 2026-12-14 v1.2 |
 | `innovacion-evidencia` | 329 | 55 | 22 | 2/2 | 2026-10-25 | 2026-10-25 v1.0 |
 | `seguros-comportamiento-mundo-peru` | 457 | 48 | 20 | 20/20 | 2026-12-11 | 2026-12-11 v1.1 |
 | `modelo-salud-ia-farmacias-peru` | 675 | 47 | 28 | 8/8 | 2026-12-09 | 2026-12-09 v1.0 |
-| `diseno-estrategico-organizacional` | 136 | 44 | 14 | 3/3 | 2026-12-08 | 2026-12-08 v1.0 |
 | `lealtad-gamificacion-recompensas-retail` | 223 | 44 | 17 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
 | `diseno-servicios-politicas-salud` | 57 | 41 | 22 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
+| `salud-colectiva-que-funciona` | 189 | 35 | 23 | 2/2 | 2026-12-14 | 2026-12-14 v1.0 |
 | `proyecto-back-to-basics-ffvv-vida` | 987 | 34 | 30 | 15/15 | 2026-12-09 | 2026-12-09 v1.4 |
 | `transicion-venta-fria-a-opt-in` | 418 | 31 | 12 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
-| `palancas-captura-valor-seguros` | 87 | 25 | 10 | 6/6 | 2026-12-10 | 2026-12-10 v1.0 |
+| `palancas-captura-valor-seguros` | 88 | 25 | 10 | 7/7 | 2026-12-14 | 2026-12-14 v1.0 |
 | `diseno-sostenibilidad-circularidad` | 67 | 23 | 13 | 4/4 | 2026-12-09 | 2026-12-09 v1.0 |
 | `futuro-asesores-seguros-venta-digital` | 393 | 23 | 2 | 10/10 | 2026-12-09 | 2026-12-09 v1.0 |
 | `rentabilidad-modelos-seguros` | 86 | 19 | 4 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |
