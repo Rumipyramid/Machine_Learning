@@ -84,3 +84,4 @@ Ninguna señal social sostiene una conclusión de las otras pistas.
 - [[futuro-asesores-seguros-venta-digital|Futuro de los asesores de seguros]]
 - [[mecanismos-seguros-salud|Mecanismos de seguros de salud]]
 - [[modelo-salud-ia-farmacias-peru|Modelo de salud con IA y farmacias]]
+- [[salud-colectiva-que-funciona|Salud colectiva: qué funciona en seguros de grupo]] — qué intervenciones de salud podrían sostener la renovación de cuentas corporativas y cuáles no (el costo es la principal razón para cambiar de aseguradora)
