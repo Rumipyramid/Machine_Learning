@@ -14,8 +14,8 @@
 |---|---|---|---|---|
 | 2026-10-05 | F-490 | autoría de F-490 (el artículo es de Bai y otros), revista de F-519 (*Journal of Advertising Research*), autores de F-514, F-524 y F-525, autoría sin confirmar de F-738, y F-707 sin las réplicas de 2016 | aplicado | 2026-12-14: F-490 corregida (Bai, Voelkel, Muldowney, Eichstaedt y Willer; vol. 16; DOI) contra el resumen en PMC y RePEc. F-519 ya tenía la revista corregida desde el 2026-10-03. Lo demás (F-514, F-524, F-525, F-738, F-707) pasa a una fila nueva abierta. |
 | 2026-10-16 | F-1075 | título y revista de F-1075 | aplicado | 2026-12-14: ya corregido en el registro el 2026-11-30 (Taylor y Neslin, *Journal of Retailing* 81(4):293-305, verificado en catálogos). Queda el hallazgo leído solo por revisión secundaria; eso no es dato de cita. |
-| 2026-10-18 | F-1073 | título y DOI de F-1073 | abierto |  |
-| 2026-10-19 | F-679 | F-679 sin el meta-análisis de Gnambs (2020) | abierto |  |
+| 2026-10-18 | F-1073 | título y DOI de F-1073 | aplicado | 2026-12-15: el título ya estaba corregido (2026-11-30); se agrega el DOI 10.1016/j.ijresmar.2014.06.001, verificado contra el registro editorial (RePEc/EconPapers) y el manuscrito aceptado. |
+| 2026-10-19 | F-679 | F-679 sin el meta-análisis de Gnambs (2020) | descartado | 2026-12-15: el meta-análisis ya está registrado como F-680 (Gnambs, 2020, *Psychonomic Bulletin & Review* 27(6):1374-1382) y la ficha de F-679 lo cita en su resumen. Nada que agregar. |
 | 2026-10-21 | F-713 | confirmar el resultado del anclaje de F-713 | abierto |  |
 | 2026-10-22 | F-732 | F-732 sin la réplica conceptual fallida de 2017, F-568 sin cifras verificadas | abierto |  |
 | 2026-10-23 | F-746 | año de F-746 | abierto |  |
@@ -118,3 +118,6 @@
 | 2026-12-13 | F-1118 | Anotar que la encuesta de Moody's es de setiembre de 2026, que 86% espera bajas en 2027 (74% en la encuesta de 2025), que 7,5%-15% es la respuesta más común (~40%), no la mayoría, y que en la encuesta anterior los participantes subestimaron la caída | abierto |  |
 | 2026-12-14 | F-514 | resto del aviso del 2026-10-05: autores de F-514, F-524 y F-525, autoría sin confirmar de F-738, y F-707 sin las réplicas de 2016 | abierto |  |
 | 2026-12-14 | F-1315 | estado actual del PL 08488 tras el dictamen 015-2024-2025-CR (¿Orden del Día, archivado o trasladado al Congreso bicameral?) y vigencia de F-508, que dice «estado no verificado» | abierto |  |
+| 2026-12-15 | F-1314 | La ficha dice que predicen el ingreso, la inflación y el desarrollo bancario; el resumen del artículo arbitrado agrega indicadores religiosos e institucionales como robustos. La versión de documento de trabajo (2002, 63 países) daba la educación como robusta y el ingreso como débil: conviene decirlo en la ficha | abierto |  |
+| 2026-12-15 | F-1120 | Agregar páginas y DOI: *Health Affairs* 30(9):1786-1794, DOI 10.1377/hlthaff.2011.0132 (visto en resúmenes; falta verificar contra la página de la revista, que no abre desde el entorno). Autores confirmados por varias fuentes: McWilliams, Afendulis, McGuire y Landon | abierto |  |
+| 2026-12-15 | F-1205 | La ficha no recoge el desglose urbano 42,7% y rural 35,6%, ni que solo 40% de quienes tienen un problema crónico buscó atención en el trimestre (nota del INEI y prensa; PDF no abierto) | abierto |  |

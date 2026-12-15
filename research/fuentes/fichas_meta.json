@@ -1,7 +1,7 @@
 {
  "_nota": "Metadatos de calidad de cada ficha de research/fuentes/codice.md. Los genera research/grafo/fichas_meta.py: todo campo que no esté en 'revisado' lo calculó una regla por palabras clave y puede estar mal. Para fijar un valor a mano, edítalo y agrega el nombre del campo a 'revisado'; prellenar no lo vuelve a tocar.",
  "version": 1,
- "generado": "2026-12-14",
+ "generado": "2026-12-15",
  "fichas": {
   "F-1": {
    "lectura": "ficha",
@@ -18237,6 +18237,758 @@
    "revisado": []
   },
   "F-1318": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1320": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "ia",
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1321": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "ia",
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1322": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "ia",
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1323": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "ia",
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1324": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "ia",
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1325": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "ia",
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1326": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1327": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1328": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1329": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1330": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1331": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "salud",
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1332": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1333": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "ia",
+    "diseno",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1334": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "ia",
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1335": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": true,
+   "revisar_antes": "2027-12-14",
+   "revisado": []
+  },
+  "F-1336": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "diseno",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1337": {
+   "lectura": "resumen",
+   "contexto": "peru",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1338": {
+   "lectura": "fragmento",
+   "contexto": "peru",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1339": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "salud",
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": true,
+   "revisar_antes": "2027-12-14",
+   "revisado": []
+  },
+  "F-1340": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "ia",
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1341": {
+   "lectura": "sin_dato",
+   "contexto": "peru",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1360": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1361": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1362": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1363": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1364": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "salud",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1365": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "salud",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1366": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "salud",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1367": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "salud",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1368": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1369": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "salud",
+    "diseno",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1370": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "salud",
+    "diseno",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1371": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "salud",
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1372": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "salud",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1373": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": true,
+   "revisar_antes": "2027-12-14",
+   "revisado": []
+  },
+  "F-1374": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1375": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1376": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1377": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1378": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1379": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1380": {
+   "lectura": "sin_dato",
+   "contexto": "peru",
+   "temas": [
+    "seguros",
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": true,
+   "revisar_antes": "2027-12-14",
+   "revisado": []
+  },
+  "F-1381": {
+   "lectura": "fragmento",
+   "contexto": "peru",
+   "temas": [
+    "seguros",
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1382": {
+   "lectura": "fragmento",
+   "contexto": "peru",
+   "temas": [
+    "salud",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1383": {
+   "lectura": "sin_dato",
+   "contexto": "latam",
+   "temas": [
+    "seguros",
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1384": {
+   "lectura": "sin_dato",
+   "contexto": "latam",
+   "temas": [
+    "seguros",
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1385": {
+   "lectura": "sin_dato",
+   "contexto": "peru",
+   "temas": [
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1386": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "salud",
+    "ia"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1387": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "salud",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1388": {
    "lectura": "fragmento",
    "contexto": "global",
    "temas": [
