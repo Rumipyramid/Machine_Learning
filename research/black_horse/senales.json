@@ -17,7 +17,11 @@
     "registro": "",
     "al_codice": true,
     "encontrada": "2026-12-12",
-    "verificada": "2026-12-12"
+    "verificada": "2026-12-12",
+    "estado": "reemplazada",
+    "estado_fecha": "2026-12-15",
+    "estado_motivo": "la dejó vieja B-6",
+    "reemplazada_por": "B-6"
   },
   {
     "id": "B-2",
@@ -98,5 +102,25 @@
     "al_codice": true,
     "encontrada": "2026-12-13",
     "verificada": "2026-12-13"
+  },
+  {
+    "id": "B-6",
+    "tema_id": "fenomeno_el_nino_impacto_personas",
+    "nodo": "fenomeno-el-nino-impacto-personas",
+    "que": "El ENFEN (comunicado 22-2026) prevé que El Niño costero siga en magnitud extraordinaria sin precedentes hasta marzo de 2027, baje a fuerte entre abril y mayo y termine entre julio y agosto de 2027. Desde enero, los caudales altos se extenderían a la costa central y sur.",
+    "quien": "Comisión Multisectorial ENFEN, comunicado oficial N° 22-2026",
+    "fecha_publicacion": "2026-12-14",
+    "enlace": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-22-2026/",
+    "solidez": "oficial",
+    "que_cambia": "La fase extraordinaria ya no termina en enero sino en marzo de 2027, y el evento podría durar hasta agosto: más meses de riesgo para personas y siniestros en la costa, incluida Lima.",
+    "efecto": "actualiza",
+    "nodo_dice": "dice que lo más probable es una magnitud extraordinaria entre setiembre de 2026 y enero de 2027",
+    "cita": "LA MAGNITUD EXTRAORDINARIA SIN PRECEDENTES DE EL NIÑO COSTERO PODRÍA EXTENDERSE HASTA MARZO 2027 … Se espera que el evento disminuya a una magnitud fuerte entre abril y mayo, finalizando entre julio y agosto de 2027. … A partir de enero de 2027 estas condiciones se extenderían hacia la costa central y sur … El próximo Comunicado Oficial se emitirá el miércoles 30 de diciembre de 2026.",
+    "preprint": false,
+    "reemplaza": "B-1",
+    "registro": "",
+    "al_codice": true,
+    "encontrada": "2026-12-15",
+    "verificada": "2026-12-15"
   }
 ]
