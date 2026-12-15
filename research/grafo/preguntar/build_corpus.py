@@ -139,12 +139,14 @@ def senales_panel(titulos):
         if t["tema_id"] in vistos:
             continue
         vistos.add(t["tema_id"])
-        out_t.append({"tema_id": t["tema_id"], "etiqueta": corto(t.get("nodo")), "nodo": t.get("nodo"),
+        # Nombre del tema en palabras: el que puso una persona, si no el nombre del tema, y si no el del nodo.
+        nombre = t.get("etiqueta") or t.get("tema") or corto(t.get("nodo"))
+        out_t.append({"tema_id": t["tema_id"], "etiqueta": nombre, "nodo": t.get("nodo"),
                       "consultas": t.get("consultas"), "buscado": buscado.get(t["tema_id"])})
     etq = Counter(t["etiqueta"] for t in out_t)
-    for t in out_t:  # dos temas en el mismo nodo: se distinguen por sus palabras
-        if etq[t["etiqueta"]] > 1:
-            t["etiqueta"] += f" · {t['tema_id'].replace('_', ' ')}"
+    for t in out_t:  # dos temas con el mismo nombre: se distinguen por el nodo
+        if etq[t["etiqueta"]] > 1 and corto(t.get("nodo")) != t["etiqueta"]:
+            t["etiqueta"] += f" · {corto(t.get('nodo'))}"
     campos = ("id", "tema_id", "nodo", "que", "quien", "fecha_publicacion", "enlace", "solidez", "que_cambia", "encontrada")
     out_s = [{**{k: s.get(k) for k in campos}, "nodo_titulo": titulos.get(s["nodo"], s["nodo"]),
               "solidez_txt": solidez.get(s["solidez"], s["solidez"])} for s in lista]

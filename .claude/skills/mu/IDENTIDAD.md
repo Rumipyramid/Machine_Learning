@@ -28,7 +28,7 @@ Tres tintas y un acento. Nada de degradados, sombras ni transparencias decorativ
 
 | Rol | Fuente | Forma |
 |---|---|---|
-| Titular / marca | `Impact, 'Arial Black', sans-serif`, peso 900 | `MU` gigante (`clamp(56px,14vw,128px)`), interlineado .85, tracking −.04em |
+| Titular / marca | `Impact, 'MuTitulos', 'Arial Black', sans-serif`, peso 900 (iOS no trae Impact: `MuTitulos` es Anton, OFL, incrustado con `research/grafo/fuente_titulos.py`; toda pieza nueva lo incluye) | `MU` gigante (`clamp(56px,14vw,128px)`), interlineado .85, tracking −.04em |
 | Barras de sección (`h2`) | Impact 900, 20px, tracking .04em | texto invertido (fondo tinta, letra fondo) |
 | Cifra héroe | Impact 900, 44px (tarjeta) a 110px (nivel) | el número manda; la unidad va chica y gris (`N5<span>/7</span>`) |
 | Cuerpo | `ui-monospace, Menlo, Consolas, monospace`, 14px/1.35 | todo lo demás es monoespaciado |

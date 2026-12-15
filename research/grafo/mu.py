@@ -12,6 +12,7 @@ from pathlib import Path
 H = Path(__file__).resolve().parent
 sys.path.insert(0, str(H))
 import build_grafo as bg
+from fuente_titulos import FONT_FACE
 
 REL = H / "relaciones"
 SIN_GIT = "--sin-git" in sys.argv
@@ -34,6 +35,15 @@ lobo = bg.lobo_state()
 tl = bg.ledger_timeline(ledger)
 des = M["des"] or {"hyp": {}, "rules": 0, "rules_cited": 0, "scale": {}, "iterations": 0, "lines": 0}
 audit = bg.audit(nodes, outs, ledger, M, alma)
+
+
+def NOM(n):
+    """Nombre legible del nodo: su título hasta los dos puntos, sin emoji (el archivo kebab-case queda para el detalle)."""
+    for l in nodes.get(n, "").splitlines():
+        if l.startswith("# "):
+            t = re.sub(r"^[^\wÁÉÍÓÚÑáéíóúñ¿¡]+", "", l[2:]).split(": ")[0].split(" — ")[0].strip()
+            return t if len(t) <= 60 else t[:59] + "…"
+    return n
 
 tri = [json.loads(l) for l in (REL / "triples.jsonl").read_text().splitlines() if l] if (REL / "triples.jsonl").exists() else []
 ent = json.loads((REL / "entidades.json").read_text()) if (REL / "entidades.json").exists() else {}
@@ -186,9 +196,9 @@ for lv in NIV:
     for j, c in enumerate(lv["criterios"]):
         ok = crit_ok(c)
         lab = f"N{lv['n']} {lv['nombre']}" if j == 0 else ""
-        crit_rows += (f'<tr class="{"" if ok else "ko"}"><td>{lab}</td>'
-                      f'<td>{state if j == 0 else ""}</td><td>{E(c["label"])}</td><td class="r">{E(fmtv(c))}</td><td>{"✓" if ok else "✗"}</td>'
-                      f'<td><svg viewBox="0 0 100 10"><rect width="{100*crit_prog(c):.0f}" height="10" class="fg"/></svg></td></tr>')
+        crit_rows += (f'<tr class="{"" if ok else "ko"}{" n0" if j == 0 else ""}"><td data-l="nivel">{lab}</td>'
+                      f'<td data-l="estado">{state if j == 0 else ""}</td><td data-l="criterio">{E(c["label"])}</td><td class="r" data-l="valor / umbral">{E(fmtv(c))}</td><td data-l="cumple">{"✓" if ok else "✗"}</td>'
+                      f'<td class="pb"><svg viewBox="0 0 100 10"><rect width="{100*crit_prog(c):.0f}" height="10" class="fg"/></svg></td></tr>')
 falta = ""
 if sig:
     falta = "<ul>" + "".join(f'<li class="ko"><b>✗</b> {E(c["label"])}: {E(fmtv(c))}</li>' for c in sig["criterios"] if not crit_ok(c)) + "</ul>"
@@ -196,7 +206,7 @@ if sig:
 # ---------- secciones ----------
 sal = [cell(f"{checks_ok}/{n_checks}", "CHEQUEOS OK", "integridad, ver lista", checks_ok < n_checks),
        cell(len(M["nonrecip"]), "ENLACES NO RECÍPROCOS", f"de {len(M['links'])}", bool(M["nonrecip"])),
-       cell(f"{pct(len(M['recip']),len(M['links']))}%", "RECIPROCIDAD", "regla 5 de alma.md", len(M["recip"]) < len(M["links"])),
+       cell(f"{pct(len(M['recip']),len(M['links']))}%", "RECIPROCIDAD", "enlaces de ida y vuelta", len(M["recip"]) < len(M["links"])),
        cell(open_disc, "DISCREPANCIAS ABIERTAS", "ledger vs fuente", open_disc > 0),
        cell(len(orphans), "HUÉRFANOS DE CITA", f"de {len(M['in_range'])} en rangos de diseño", len(orphans) > 0),
        cell(len(ledger) - len(cit_all), "FUENTES SIN NODE", f"{pct(len(ledger)-len(cit_all),len(ledger))}% del ledger", False)]
@@ -263,7 +273,7 @@ def radiografia(n):
     lines = nodes[n].count(chr(10)) + 1
     ab = pct(M["ab"](fs), len(fs))
     ent_in, sal = sum(1 for a, b in M["links"] if b == n), sum(1 for a, b in M["links"] if a == n)
-    head = (f'<summary>{"■ " if n == bg.DESIGN else ""}{E(n)} <span>{len(fs)} fuentes ({pct(len(fs), _citados_tot)}% de lo citado) · {lines} líneas · '
+    head = (f'<summary>{"■ " if n == bg.DESIGN else ""}{E(NOM(n))} <span>{len(fs)} fuentes ({pct(len(fs), _citados_tot)}% de lo citado) · {lines} líneas · '
             f'A/B {ab}% · enlaces {ent_in}/{sal}</span><svg class="rb" viewBox="0 0 100 6" preserveAspectRatio="none"><rect width="{100*len(fs)/_maxc:.0f}" height="6" class="fg"/></svg></summary>')
     if not fs:
         body = "<p class='n'>No cita fuentes del registro: su contenido viene de documentos internos o del modelo, no de evidencia F-n.</p>"
@@ -350,19 +360,19 @@ temas.sort(key=lambda x: (x[0] not in recent, -len(x[2])))
 for n, fs, ts, es, sb in temas:
     cov = len(fs & sem_f)
     tn = [t for t in ts if t["p"] in ("contradice", "refuta")]
-    tema_rows += (f'<tr><td>{"● " if n in recent else ""}{E(n)}</td><td class="r">{len(fs)}</td><td class="r">{cov} ({pct(cov, len(fs))}%)</td>'
-                  f'<td class="r">{len(ts)}</td><td class="r">{len(es)}</td><td class="r">{sum(1 for s in sb.values() if len(s) >= 2)}</td>'
-                  f'<td class="r">{len(tn)}</td><td><svg viewBox="0 0 100 10"><rect width="{pct(cov, len(fs))}" height="10" class="fg"/></svg></td></tr>')
+    tema_rows += (f'<tr><td data-l="nodo">{"● " if n in recent else ""}{E(NOM(n))}</td><td class="r" data-l="fuentes">{len(fs)}</td><td class="r" data-l="con relaciones">{cov} ({pct(cov, len(fs))}%)</td>'
+                  f'<td class="r" data-l="relaciones">{len(ts)}</td><td class="r" data-l="entidades">{len(es)}</td><td class="r" data-l="convergencias">{sum(1 for s in sb.values() if len(s) >= 2)}</td>'
+                  f'<td class="r" data-l="tensiones">{len(tn)}</td><td class="pb"><svg viewBox="0 0 100 10"><rect width="{pct(cov, len(fs))}" height="10" class="fg"/></svg></td></tr>')
     if len(ts) >= 10:
         convs = sorted(((e, s) for e, s in sb.items() if len(s) >= 2), key=lambda x: -len(x[1]))[:6]
         conv_html = "".join(f"<li><b>{len(s)}</b> {E(ENT_N(e))} <span class='sub'>({E(', '.join(sorted(s, key=lambda f: int(f[2:]))[:6]))}{'…' if len(s) > 6 else ''})</span></li>" for e, s in convs) or "<li>—</li>"
         tens_html = "".join(f"<li class='ko'>{E(ENT_N(t['s']))} ⟷ {E(ENT_N(t['o']))} <span class='sub'>({t['f']})</span></li>" for t in tn[:4]) or "<li class='ok'>sin tensiones declaradas</li>"
         lec_n = Counter(t["lectura"] for t in ts)
-        tema_cards += (f'<div class="tema"><h3>{"● ÚLTIMO INGRESO · " if n in recent else ""}{E(n)} — {len(ts)} relaciones · {len(es)} entidades · '
+        tema_cards += (f'<div class="tema"><h3>{"● ÚLTIMO INGRESO · " if n in recent else ""}{E(NOM(n))} — {len(ts)} relaciones · {len(es)} entidades · '
                        f'lectura: {lec_n["ficha"]} ficha / {lec_n["abstract"] + lec_n["completa"]} abstract+</h3>{mapa(ts)}'
                        f'<div class="body" style="padding:0"><div><h3>CONVERGENCIAS (≥2 FUENTES)</h3><ul>{conv_html}</ul></div>'
                        f'<div><h3>TENSIONES</h3><ul>{tens_html}</ul></div></div></div>')
-temas_html = (f'<div class="body" style="grid-template-columns:1fr"><table><tr><th>node (● = última actualización en alma.md)</th><th>F-n</th><th>con relaciones</th>'
+temas_html = (f'<div class="body" style="grid-template-columns:1fr"><table class="st"><tr><th>nodo (● = actualizado en la última fecha)</th><th>F-n</th><th>con relaciones</th>'
               f'<th>relaciones</th><th>entidades</th><th>converg.</th><th>tensiones</th><th></th></tr>{tema_rows}</table>'
               f'<p class="n">Subgrafo de un node = relaciones del grafo semántico cuya fuente cita el node o un output derivado de él. '
               f'Mapa: centro naranja = entidad más conectada; tamaño = n.º de fuentes; línea gruesa = varias relaciones; naranja punteada = tensión. '
@@ -383,21 +393,61 @@ nxt = len(ledger) - len(sem_f)
 todo.append(f"{nxt} fuentes sin procesar en el grafo semántico → <code>relaciones.py next -n 8</code>")
 todo_html = "".join(f"<li>{t if '<code>' in t else E(t)}</li>" for t in todo)
 
-CSS = """
-:root{--bg:#fff;--fg:#000;--acc:#ff3b00;--g1:#000;--g2:#666;--g3:#bbb}
+# ---------- HOY: la primera pantalla (nivel, qué falta, alertas) ----------
+PREGUNTALE = "https://claude.ai/artifact/3564MJATLFeuP7soFwpPSm"
+_foto = IMP["base"].get("foto")
+if sig:
+    _pend = [c for c in sig["criterios"] if not crit_ok(c)]
+    _fl = "".join(f'<li class="ko"><span>{E(c["label"])}</span><b>{E(str(VAL[c["id"]]))}<i> / {"≥" if "min" in c else "≤"}{E(str(c.get("min", c.get("max"))))}</i></b>'
+                  f'<svg viewBox="0 0 100 6" preserveAspectRatio="none"><rect width="100" height="6" class="g3"/><rect width="{100*crit_prog(c):.0f}" height="6" class="fg"/></svg></li>' for c in _pend)
+    _acc = ""
+    if sig["n"] == len(NIV):  # el último nivel se gana usando a Mu de verdad
+        _acc = (f'<p class="hn">Se gana usando a Mu de verdad: preguntar, marcar «¿Te sirvió?» bajo cada respuesta y anotar si decidiste algo con ella.</p>'
+                f'<a class="btn" href="{PREGUNTALE}">ABRIR PREGÚNTALE A MU ↗</a>')
+    _falta_hoy = (f'<h3>PARA SUBIR A N{sig["n"]} — {E(sig["nombre"])}</h3><ul class="falta">{_fl}</ul>{_acc}'
+                  + (f'<p class="n" style="padding:4px 0">Datos de uso al {E(_foto)}.</p>' if _foto and sig["n"] == len(NIV) else ""))
+else:
+    _falta_hoy = "<h3>NIVEL MÁXIMO</h3><p class='hn'>Mu cumple todos los criterios.</p>"
+_al = [re.sub(r"[*`]", "", l).split(" (solo se juzga")[0] + f": {len(it)}" for l, it in fails]
+if open_disc:
+    _al.append(f"Discrepancias abiertas entre el ledger y la fuente: {open_disc}")
+_al_html = ("".join(f'<li class="ko"><b>✗</b> {E(a)}</li>' for a in _al[:4])
+            + (f'<li>y {len(_al) - 4} más en el detalle técnico</li>' if len(_al) > 4 else "")) or '<li class="ok"><b>✓</b> Sin alertas</li>'
+hoy_html = (f'<section class="hoy"><h2>HOY</h2><div class="body"><div class="nv"><div class="big2">N{nivel}<span>/{len(NIV)}</span></div>'
+            f'<div class="lab2">{nombre_nivel}</div><div class="sub">{E(NIV[nivel-1]["def"] if nivel else "Sin criterios cumplidos")}</div></div>'
+            f'<div>{_falta_hoy}</div><div><h3>ALERTAS ({checks_ok} de {n_checks} chequeos en orden)</h3><ul>{_al_html}</ul></div></div>'
+            f'<div class="g g3c">{cell(len(ledger), "FUENTES")}{cell(len(nodes), "NODES")}{cell(len(tri), "RELACIONES")}</div></section>')
+
+
+def llano(html):
+    """Palabras del sistema a palabras de persona, solo en el texto visible (no toca la fuente incrustada)."""
+    for a, b in [("FUENTES EN EL LEDGER", "FUENTES REGISTRADAS"), ("Fuentes en el ledger", "Fuentes registradas"),
+                 ("LEDGER: FUENTES NUEVAS", "REGISTRO: FUENTES NUEVAS"), ("ledger vs fuente", "registro vs fuente"),
+                 ("ledger↔fuente", "registro↔fuente"), ("ENLACES NODE→NODE", "ENLACES ENTRE NODOS"),
+                 (" (viola regla 5)", ""), (" (viola regla 4)", "")]:
+        html = html.replace(a, b)
+    for a, b in [("Wikilinks", "Enlaces"), ("wikilinks", "enlaces"), ("ledger", "registro de fuentes"), ("NODES", "NODOS"),
+                 ("Nodes", "Nodos"), ("nodes", "nodos"), ("NODE", "NODO"), ("node", "nodo"), ("Outputs", "Entregables"),
+                 ("outputs", "entregables"), ("Output", "Entregable"), ("output", "entregable")]:
+        html = re.sub(rf"\b{a}\b", b, html)
+    return html
+
+
+CSS = FONT_FACE + """
+:root{--bg:#fff;--fg:#000;--acc:#ff3b00;--g1:#000;--g2:#666;--g3:#bbb;--display:Impact,'MuTitulos','Arial Black',sans-serif}
 @media(prefers-color-scheme:dark){:root{--bg:#000;--fg:#fff;--acc:#ff5a26;--g1:#fff;--g2:#999;--g3:#444}}
 *{box-sizing:border-box;border-radius:0}
 body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.35 ui-monospace,Menlo,Consolas,monospace}
 header{border-bottom:8px solid var(--fg);padding:12px 16px;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 24px}
-h1{font:900 clamp(56px,14vw,128px)/.85 Impact,'Arial Black',sans-serif;margin:0;letter-spacing:-.04em}
+h1{font:900 clamp(56px,14vw,128px)/.85 Impact,'MuTitulos','Arial Black',sans-serif;margin:0;letter-spacing:-.04em}
 header p{margin:0;font-size:12px;text-transform:uppercase}
 section{border-bottom:8px solid var(--fg);padding:0}
-h2{margin:0;padding:6px 16px;background:var(--fg);color:var(--bg);font:900 20px Impact,'Arial Black',sans-serif;letter-spacing:.04em}
+h2{margin:0;padding:6px 16px;background:var(--fg);color:var(--bg);font:900 20px Impact,'MuTitulos','Arial Black',sans-serif;letter-spacing:.04em}
 h3{margin:14px 0 4px;font-size:12px;text-transform:uppercase;border-bottom:2px solid var(--fg)}
 .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 .c{border:2px solid var(--fg);margin:-1px 0 0 -1px;padding:10px 12px}
 .c.w{background:var(--acc);color:#000}.c.w .lab,.c.w .sub{color:#000}
-.big{font:900 44px/1 Impact,'Arial Black',sans-serif}
+.big{font:900 44px/1 Impact,'MuTitulos','Arial Black',sans-serif}
 .lab{font-weight:700;font-size:12px;text-transform:uppercase;margin-top:4px}.sub{font-size:11px;color:var(--g2)}
 .body{padding:8px 16px 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 28px}
 svg{width:100%;height:auto;display:block}
@@ -409,8 +459,8 @@ ul{margin:6px 0;padding:0;list-style:none}li{border-left:8px solid var(--g3);pad
 li.ko{border-color:var(--acc)}li.ok{border-color:var(--fg)}li b{display:inline-block;width:1.2em}
 p.n,footer{font-size:11px;color:var(--g2);padding:8px 16px}footer{border-top:2px solid var(--fg)}
 tr.ko td{background:transparent}tr.ko td:nth-child(5){color:var(--acc);font-weight:900}
-.nv{border:4px solid var(--fg);padding:10px 14px}.big2{font:900 110px/0.9 Impact,'Arial Black',sans-serif}.big2 span{font-size:36px;color:var(--g2)}
-.lab2{font:900 26px Impact,'Arial Black',sans-serif;letter-spacing:.04em;background:var(--acc);color:#000;display:inline-block;padding:0 8px;margin-top:6px}
+.nv{border:4px solid var(--fg);padding:10px 14px}.big2{font:900 110px/0.9 Impact,'MuTitulos','Arial Black',sans-serif}.big2 span{font-size:36px;color:var(--g2)}
+.lab2{font:900 26px Impact,'MuTitulos','Arial Black',sans-serif;letter-spacing:.04em;background:var(--acc);color:#000;display:inline-block;padding:0 8px;margin-top:6px}
 .hero{grid-template-columns:300px minmax(0,1fr)!important;align-items:start}@media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr)!important}.big2{font-size:84px}}
 code{background:var(--g3);padding:0 3px}
 .tema{border:4px solid var(--fg);margin:8px 0;padding:0 10px 10px}.tema svg{max-width:900px;margin:0 auto}
@@ -433,18 +483,45 @@ details.rx summary:hover .rb rect,details.rx summary:focus-visible .rb rect{fill
 ul.sub{list-style:none;margin:0 0 6px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 ul.sub li{border:2px solid var(--fg);padding:2px 8px;font-size:12px;max-width:100%;overflow-wrap:anywhere}
 ul.sub li b{font-family:var(--display);font-size:15px;margin-right:4px}
+.hoy .body{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 28px;padding-top:12px}
+.hoy h3{margin-top:0}.hn{font-size:13px;margin:8px 0}
+ul.falta li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:baseline;font-size:13px}
+ul.falta li b{width:auto;font:900 24px/1 var(--display);white-space:nowrap}ul.falta li b i{font:12px ui-monospace,monospace;color:var(--g2)}
+ul.falta li svg{grid-column:1/-1;height:6px}
+.btn{display:inline-flex;align-items:center;min-height:44px;background:var(--fg);color:var(--bg);text-decoration:none;font:900 17px/1 var(--display);letter-spacing:.04em;padding:10px 14px;margin:2px 0}
+.btn:hover,.btn:focus-visible{background:var(--acc);color:#000;outline:none}
+.g3c{grid-template-columns:repeat(3,minmax(0,1fr))}.g3c .big{font-size:clamp(28px,9vw,44px)}
+.tec{padding:10px 16px 6px;font-size:12px;font-weight:700;text-transform:uppercase;color:var(--g2)}
+details.sec{border-bottom:8px solid var(--fg)}
+details.sec>summary{list-style:none;cursor:pointer}details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary h2{display:flex;gap:10px;align-items:baseline;min-height:44px;align-items:center}
+details.sec>summary h2:before{content:"▸"}details.sec[open]>summary h2:before{content:"▾"}
+details.sec>summary:hover h2,details.sec>summary:focus-visible h2{background:var(--acc);color:#000}details.sec>summary:focus-visible{outline:none}
+@media(max-width:600px){
+header{padding:10px 12px}h2{font-size:18px;padding:6px 12px}.body{padding:8px 12px 14px}
+table.st,table.st tbody,table.st tr,table.st td{display:block;width:100%}
+table.st tr:first-child{display:none}
+table.st tr{border:2px solid var(--fg);margin:0 0 -2px;padding:4px 0}table.st tr.n0{border-top-width:6px}
+table.st td{border:0;padding:2px 8px;display:flex;justify-content:space-between;gap:12px;text-align:right;overflow-wrap:anywhere}
+table.st td:before{content:attr(data-l);font-weight:700;text-transform:uppercase;font-size:11px;text-align:left;flex:none}
+table.st td:empty{display:none}table.st td.pb{display:block}table.st td.pb:before{content:none}
+}
 """
-HTML = f"""<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MU — panel del segundo cerebro</title><style>{CSS}</style></head><body>
-<header><h1>MU</h1><p>segundo cerebro · {today}<br>rama {E(branch)} @ {E(commit)}<br>{len(ledger)} fuentes / {len(nodes)} nodes / {len(tri)} relaciones</p></header>
-<section><h2>00 INTELIGENCIA — ¿qué nivel tiene?</h2><div class="body hero"><div class="nv"><div class="big2">N{nivel}<span>/{len(NIV)}</span></div><div class="lab2">{nombre_nivel}</div><div class="sub">{E(NIV[nivel-1]["def"] if nivel else "Sin criterios cumplidos")}</div></div><div>{escalera()}<div style="margin-top:10px"><h3>PARA SUBIR A N{nivel+1 if sig else nivel}{(" — " + sig["nombre"]) if sig else ""}</h3>{falta}<p class="n">Escalera: se sube solo con TODOS los criterios del nivel. Umbrales propuestos (juicio del autor), editables en niveles.json. N7 se mide con impacto.json (preguntas reales, valoraciones ¿te sirvió? y decisiones autodeclaradas en Pregúntale a Mu); foto de la base: {E(IMP['base'].get('foto', 'nunca'))}.</p></div></div></div><div class="body" style="grid-template-columns:1fr;overflow-x:auto"><table><tr><th>nivel</th><th>estado</th><th>criterio</th><th>valor / umbral</th><th></th><th></th></tr>{crit_rows}</table></div></section>
+BODY = f"""<header><h1>MU</h1><p>segundo cerebro · {today}<br>rama {E(branch)} @ {E(commit)}<br>{len(ledger)} fuentes / {len(nodes)} nodes / {len(tri)} relaciones</p></header>
+{hoy_html}
+<p class="tec">Detalle técnico · toca una sección para abrirla</p>
+<section><h2>00 INTELIGENCIA — ¿qué nivel tiene?</h2><div class="body hero"><div class="nv"><div class="big2">N{nivel}<span>/{len(NIV)}</span></div><div class="lab2">{nombre_nivel}</div><div class="sub">{E(NIV[nivel-1]["def"] if nivel else "Sin criterios cumplidos")}</div></div><div>{escalera()}<div style="margin-top:10px"><h3>PARA SUBIR A N{nivel+1 if sig else nivel}{(" — " + sig["nombre"]) if sig else ""}</h3>{falta}<p class="n">Escalera: se sube solo con TODOS los criterios del nivel. Umbrales propuestos (juicio del autor), editables en niveles.json. N7 se mide con impacto.json (preguntas reales, valoraciones ¿te sirvió? y decisiones autodeclaradas en Pregúntale a Mu); foto de la base: {E(IMP['base'].get('foto', 'nunca'))}.</p></div></div></div><div class="body" style="grid-template-columns:1fr;overflow-x:auto"><table class="st"><tr><th>nivel</th><th>estado</th><th>criterio</th><th>valor / umbral</th><th></th><th></th></tr>{crit_rows}</table></div></section>
 <section><h2>01 SALUD — ¿está sano?</h2><div class="g">{''.join(sal)}</div><div class="body"><div><h3>CHEQUEOS</h3><ul>{checklist}</ul></div><div><h3>PENDIENTES ACCIONABLES</h3><ul>{todo_html}</ul></div></div></section>
 <section><h2>02 MADUREZ — ¿qué tan probado está?</h2><div class="g">{''.join(mad)}</div><div class="body"><div>{mad_charts}</div></div></section>
 <section><h2>03 RIQUEZA — ¿cuánto hay?</h2><div class="g">{''.join(ri)}</div><div class="body"><div>{rig_chart}</div><div>{rel_chart}</div></div></section>
 <section><h2>04 EVOLUCIÓN — ¿cómo creció?</h2><div class="body" style="grid-template-columns:1fr">{ev_ledger}{bar_sem}{notes}</div></section>
 <section><h2>05 RADIOGRAFÍA — ¿de qué está hecho cada tema?</h2><div class="body" style="grid-template-columns:1fr"><div><p class="n">Los {len(nodes)} nodes, ordenados por cuántas fuentes citan. Cada uno es un tema amplio; ábrelo para ver sus subtemas reales. El más grande concentra el {_conc}% de lo citado{" — señal para evaluar si conviene partirlo" if _conc >= 30 else ""}.</p>{node_rows}</div></div></section>
 <section><h2>06 TEMAS — ¿qué sabe de cada tema? (grafo semántico)</h2>{temas_html}</section>
-<footer>Todo número sale de contar archivos (METRICAS.md). Citar ≠ validar. Impacto externo: autodeclarado en Pregúntale a Mu (impacto.json). Regenerar: python research/grafo/mu.py</footer>
+<footer>Todo número sale de contar archivos (METRICAS.md). Citar ≠ validar. Impacto externo: autodeclarado en Pregúntale a Mu (impacto.json). Regenerar: python research/grafo/mu.py</footer>"""
+BODY = re.sub(r"<section><h2>(.*?)</h2>(.*?)</section>", r'<details class="sec"><summary><h2>\1</h2></summary>\2</details>', BODY, flags=re.S)
+HTML = f"""<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MU — panel del segundo cerebro</title><style>{CSS}</style></head><body>
+{llano(BODY)}
 </body></html>"""
 (H / "mu.html").write_text(HTML)
 
