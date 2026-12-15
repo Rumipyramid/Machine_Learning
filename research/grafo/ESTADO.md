@@ -1,6 +1,6 @@
 # 🕸️ Grafo del segundo cerebro — ESTADO
 
-*Generado: 2026-12-14 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
+*Generado: 2026-12-15 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
 
 > **Transparencia:** cada cifra de este reporte sale de contar archivos del repo. Lo que no se puede medir está listado en §7. Un número alto aquí significa *más material y mejor enlazado*, **no** que el conocimiento sea *verdadero* ni que haya tenido impacto fuera del repo.
 
@@ -10,11 +10,11 @@
 |---|---|---|
 | Nodes (`_nodes/`) | 33 | 10,495 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1305 | 🟢A 418 · 🔵B 239 · 🟡C 302 · 🟠D 280 · 🔴E 50 · otras/sin clasificar 16 |
+| Fuentes en el ledger | 1308 | 🟢A 420 · 🔵B 240 · 🟡C 302 · 🟠D 280 · 🔴E 50 · otras/sin clasificar 16 |
 | Aristas wikilink (node→node) | 254 | recíprocas: 254 de 254 (100%) |
-| Fuentes citadas por ≥1 node | 1245 de 1305 | 95% del ledger; **60 viven solo en el ledger** |
+| Fuentes citadas por ≥1 node | 1245 de 1308 | 95% del ledger; **63 viven solo en el ledger** |
 | Fuentes citadas por ≥2 nodes (transversales) | 259 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1305 fuentes (85%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1308 fuentes (85%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -108,6 +108,7 @@
 | 2026-12-12 | 3 | 1250 | 3 | █ |
 | 2026-12-13 | 3 | 1253 | 3 | █ |
 | 2026-12-14 | 52 | 1305 | 31 | █████████████ |
+| 2026-12-15 | 3 | 1308 | 3 | █ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -139,10 +140,10 @@
 | 2026-12-08 | `c41954a` | 1200 | 31 | 5 | 238 | 1158 | 1125 | 16 | 20 | 22 |
 | 2026-12-09 | `2b96550` | 1223 | 32 | 5 | 250 | 1178 | 1128 | 16 | 20 | 22 |
 | 2026-12-10 | `8e18367` | 1244 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
-| 2026-12-11 | `d817b53` | 1247 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
-| 2026-12-12 | `c1450f6` | 1250 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
-| 2026-12-13 | `79e0a9c` | 1253 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
-| 2026-12-14 | `b41eb04` | 1305 | 33 | 5 | 254 | 1245 | 1129 | 7 | 29 | 22 |
+| 2026-12-11 | `daa35e6` | 1247 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
+| 2026-12-12 | `d8b14d2` | 1250 | 32 | 5 | 250 | 1197 | 1129 | 7 | 29 | 22 |
+| 2026-12-14 | `2e883c7` | 1305 | 33 | 5 | 254 | 1245 | 1129 | 7 | 29 | 22 |
+| 2026-12-15 | `8b73821` | 1308 | 33 | 5 | 254 | 1245 | 1129 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -156,7 +157,7 @@
 | M4 Falsabilidad ejercida (diseño) | 75% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
 | M6 Integración (diseño↔resto) | 17/24 nodes enlazados; 17 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
-| M7 Lectura profunda (Lobo) | 388 fuentes leídas = 30% del ledger (0 con texto completo); 387 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
+| M7 Lectura profunda (Lobo) | 391 fuentes leídas = 30% del ledger (0 con texto completo); 390 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
 | M8 Uso externo (`impacto.json`) | 62 preguntas · 2 personas · 2 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
 ## 5. Auditoría de integridad (fallas reales, sin maquillar)

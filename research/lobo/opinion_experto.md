@@ -370,7 +370,7 @@ la reforma.
 - **Evidencia del reto:** F-508 (🟡C), F-1315 (🔵B), F-1316 (🟠D), F-1317 (🟡C), F-1318 (🔵B).
 - **Actualizado:** 2026-12-14
 
-### 10. El punto de fracaso más probable de un triage con IA no es la tecnología — es sobreclamar precisión clínica sin validación formal
+### 10. El punto de fracaso más probable de un triage con IA no es la tecnología — es sobreclamar precisión clínica sin validación formal (matizada el 2026-12-15: sobreclamar precisión es un riesgo real, pero el fracaso más probable es económico: el triaje fácil y cauto suma demanda en vez de desviarla)
 Babylon Health colapsó de USD 4.2B de valuación a bancarrota exactamente por
 esto: el Lancet no encontró evidencia convincente de que su triage superara a
 médicos humanos en ningún escenario realista. En el mundo real, los
@@ -475,6 +475,19 @@ testeo** que esta tesis exige, no solo la precisión del modelo:
   2010, F-1302, 🟢A). Para el triage: el riesgo no es solo prometer precisión, es que el químico farmacéutico deje de
   mirar. El piloto tiene que medir cuántas veces el humano corrige a la IA, no solo cuántas acierta la IA. Confianza
   sin cambio.
+- **[Reto 2026-12-15 — cae en parte]** Busqué por qué fracasan de verdad los triajes digitales. Babylon no cayó por
+  rechazo a su precisión: su servicio en el NHS atrajo pacientes jóvenes y sanos que consultan más, y el pago por
+  capitación no cubría ese uso (Ipsos MORI, 2019, F-1387, 🔵B); al final la aseguradora que pagaba no renovó (F-358).
+  Los verificadores de síntomas fallan hacia la cautela y mandan a consultar de más (Chambers y colegas, 2019,
+  F-1386, 🟢A; Semigran y colegas, 2015, F-1388, 🟢A), y casi no hay datos de si la gente sigue su consejo. La
+  telemedicina directa al consumidor confirma el mecanismo: 88% de sus consultas fue uso nuevo y el gasto neto subió
+  (Ashwood y colegas, 2017, F-1374, 🔵B). Jugada: el piloto farmacia + IA debe medir, además del sub-triaje
+  peligroso, cuánta demanda nueva crea y quién la usa; si el que llega es el sano que antes no consultaba, el caso
+  de negocio muere aunque el algoritmo sea seguro.
+- **Confianza:** Alta → **Media-alta** en que sobreclamar precisión sea *el* punto de fracaso más probable (comparte
+  el puesto con la economía de la demanda inducida); Alta en que medir la seguridad por separado es obligatorio.
+  Predicción asociada: P18.
+- **Actualizado:** 2026-12-15
 
 ### 11. El ciclo de rentabilidad del seguro global ya pasó su pico y el reaseguro se ablanda — es momento de comprar capacidad barata, no de jugar defensivo
 Combined ratio P&C de EE.UU. en 91.9% con la mayor ganancia de suscripción en 25
@@ -995,7 +1008,14 @@ como empuje no consentido hereda el riesgo regulatorio ya documentado en tesis 8
   reactancia por conflicto de interés percibido —no la tecnología— es el riesgo
   dominante; Media en la magnitud exacta transferible a una aseguradora comercial
   peruana, porque el único dato de aseguradora comercial real disponible es de rigor D.
-- **Actualizado:** 2026-07-29
+- **[Ledger 2026-12-15]** El ahorro depende de que el canal barato *reemplace* al caro. Cuando el canal se ofrece
+  directo al afiliado, sin puerta de entrada, ocurre lo contrario: en un plan de empleados públicos de California, solo
+  12% de las consultas por telemedicina reemplazó otra consulta, 88% fue uso nuevo y el gasto neto subió US$ 45 por
+  usuario aunque cada consulta costaba menos (Ashwood y colegas, 2017, F-1374, 🔵B). Las herramientas digitales de
+  diabetes tampoco bajan el gasto neto (PHTI, 2024, F-1375, 🔵B). La tesis vale para el steering con triaje humano
+  antes de emergencias; no vale para abrir un canal barato y esperar que se desvíe solo. Confianza: Alta → **Media**
+  en que el canal barato ahorre por sí mismo; Alta en el triaje humano que actúa como puerta.
+- **Actualizado:** 2026-12-15
 
 ### 24. La interfaz generada dinámicamente por IA ("generative UI") ya tiene evidencia real — y es un empate técnico, no la ventaja que promete el marketing: sube la preferencia declarada, baja específicamente la usabilidad de soporte
 Barrido de la iteración 2 del node de tendencias de diseño trae el primer cluster de evidencia
@@ -1027,7 +1047,14 @@ o comete un error?" — que es justo donde la evidencia dice que falla hoy.
   matiz — es preferencia real en el primer contacto, con falla medida específicamente en soporte y
   consistencia. Media-baja en la transferencia directa a un producto de seguros peruano — ninguna
   fuente es de Perú ni de seguros; la lectura de riesgo para Rimac es instinto razonado, no medido.
-- **Actualizado:** 2026-07-30
+- **[Ledger 2026-12-15]** La evidencia nueva sobre IA en el trabajo de diseño va en la misma dirección de "empate
+  con letra chica": la IA sube la creatividad en la etapa de ideas porque destraba la primera solución, pero los
+  diseñadores expertos no ganan en la ejecución (experimentos en *Information Systems Research*, 2025, F-1321, 🟢A);
+  con IA la calidad sube en cada momento, pero el esfuerzo cae y el resultado final puede quedar peor (Chen y colegas,
+  2025, F-1322, 🔵B); en equipos con un agente de IA, el texto mejora y las imágenes humanas siguen rindiendo más en
+  campo (Ju y Aral, 2025, F-1320, 🔵B). Jugada: usar IA para abrir opciones y para que los no diseñadores prototipen,
+  no para cerrar la pieza final. Confianza sin cambio.
+- **Actualizado:** 2026-12-15
 
 ### 25. La rentabilidad del insurtech no depende del canal digital ni de la IA — depende de disciplina de suscripción, y hoy hay evidencia auditada de ambos signos dentro del mismo subsector
 La iteración 4 del node de tendencias (ampliado a "diseño e innovación") abrió un ángulo de negocio
@@ -1299,6 +1326,13 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
   Mismo patrón que el riesgo ya señalado sobre Vitality (F-25): dato de negocio
   autopublicado o comunicación pública sobre IA en seguros necesita revisión de
   riesgo reputacional antes de salir, no solo revisión legal.
+- **Vender o comprar un programa de bienestar corporativo con la promesa de bajar el costo médico.** Dos ensayos
+  aleatorios grandes en EE. UU. no encontraron efecto en gasto, uso ni ausentismo a 18, 30 y 36 meses (Jones, Molitor y
+  Reif, 2019, F-1360; Song y Baicker, 2019 y 2021, F-1362, F-1363; todos 🟢A): suben tamizajes y hábitos declarados, y el
+  programa atrae a quienes ya estaban sanos. El "US$ 3,27 por dólar" que circula viene de estudios observacionales
+  superados por esos ensayos (F-1364, 🔵B). El retorno que sí tiene prueba está en manejar enfermedades ya presentes
+  (F-1365, 🔵B, financiado por la empresa) y en quitar copagos de medicamentos clave (F-1369, 🟢A). En salud colectiva
+  para empresas peruanas, el bienestar se vende como retención y experiencia, nunca como ahorro.
 - **Medir el agente conversacional de IA con la métrica equivocada.** Si el
   agente de RIMAC se evalúa solo por tasa de resolución o satisfacción
   autorreportada, no se está midiendo si **alucina coberturas o pólizas que no
@@ -1455,11 +1489,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 387 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 390 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 384 débiles,
+> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 387 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1474,10 +1508,10 @@ Muchos clásicos de la psicología se encogen o desaparecen cuando varios labora
 ### 2. El promedio esconde: pedir el desglose antes de creer la cifra
 Un efecto promedio puede mezclar segmentos que se mueven en direcciones opuestas, un resultado malo con varios neutros o dimensiones que no se mueven juntas. Si la heterogeneidad es muy alta, no hay un efecto común que promediar: el contexto pesa más que la cifra.
 **Cómo se usa:** Pedir el desglose por segmento, por resultado y por dimensión antes de usar el número.
-- **Casos (22):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369, 385
+- **Casos (23):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369, 385, 389
 - **Fuentes más sólidas:** F-18 (A), F-23 (A), F-42 (A), F-43 (A), F-178 (A), F-219 (A)
-- **Solidez:** provisional — 0 de 22 casos con lectura completa
-- **Último caso:** 385 (2026-12-14)
+- **Solidez:** provisional — 0 de 23 casos con lectura completa
+- **Último caso:** 389 (2026-12-15)
 
 ### 3. Seguir el número hasta la página donde vive
 Los resúmenes de una línea, incluido el propio ledger, a veces invierten el veredicto, juntan dos estudios bajo una URL, atribuyen mal al autor o repiten cifras que no están en la fuente, como el «70% de los cambios fracasa» o el «duplica la retención». Un mito puede sobrevivir décadas a su refutación si a alguien le conviene.
@@ -1490,10 +1524,10 @@ Los resúmenes de una línea, incluido el propio ledger, a veces invierten el ve
 ### 4. Toda cifra tiene ventana, base y fecha de caducidad
 Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen medir periodos distintos. Las proyecciones oficiales se revisan y los conteos cambian de definición. Una tendencia histórica no se extrapola sin mirar si se está desacelerando.
 **Cómo se usa:** Decir de qué periodo es la cifra, contra qué base y cuál es su revisión más reciente. No mezclar ventanas.
-- **Casos (14):** 38, 86, 126, 138, 144, 146, 149, 175, 350, 356, 357, 359, 360, 386
-- **Fuentes más sólidas:** F-87 (A), F-352 (A), F-433 (A), F-521 (A), F-48 (B), F-105 (B)
-- **Solidez:** provisional — 0 de 14 casos con lectura completa
-- **Último caso:** 386 (2026-12-14)
+- **Casos (15):** 38, 86, 126, 138, 144, 146, 149, 175, 350, 356, 357, 359, 360, 386, 388
+- **Fuentes más sólidas:** F-87 (A), F-352 (A), F-433 (A), F-521 (A), F-1314 (A), F-48 (B)
+- **Solidez:** provisional — 0 de 15 casos con lectura completa
+- **Último caso:** 388 (2026-12-15)
 
 ### 5. Asociación no es efecto: buscar la selección y el contrafactual
 Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalonados que no controlan la tendencia del tiempo y paneles que comparan estímulos distintos: muchas cifras de impacto son selección o diseño, no efecto. Cuando dos análisis serios del mismo dato discrepan, lo honesto es decir «en disputa».
@@ -1538,10 +1572,10 @@ Explicar mejor sube la comprensión, no la compra, y el fracaso de la divulgaci�
 ### 10. Los sesgos existen, pero su tamaño depende del menú, del cliente y de la moneda
 El ancla, el efecto certeza, el encuadre, la aversión a la pérdida, el sesgo del presente y la comparación por proporción operan, pero sin magnitud fija. Cambian con el tiempo para decidir, con lo que sabe el cliente, con el rango de opciones mostrado y con si se mide en dinero o en esfuerzo. Un aviso de que la cifra es «referencial» no neutraliza el ancla.
 **Cómo se usa:** Usar el sesgo como dirección y medir su tamaño en la población propia.
-- **Casos (16):** 7, 34, 45, 46, 51, 70, 82, 196, 202, 274, 284, 304, 326, 331, 342, 345
+- **Casos (17):** 7, 34, 45, 46, 51, 70, 82, 196, 202, 274, 284, 304, 326, 331, 342, 345, 390
 - **Fuentes más sólidas:** F-121 (A), F-141 (A), F-175 (A), F-220 (A), F-221 (A), F-222 (A)
-- **Solidez:** provisional — 0 de 16 casos con lectura completa
-- **Último caso:** 345 (2026-11-30)
+- **Solidez:** provisional — 0 de 17 casos con lectura completa
+- **Último caso:** 390 (2026-12-15)
 
 ### 11. La experiencia se recuerda por el pico, el final y la comparación
 El cliente juzga una espera contra las que ya vivió y recuerda el pico y el cierre más que la duración. La forma de preguntar moldea lo que dice haber visto, y la repetición construye agrado, no comprensión.
@@ -1717,3 +1751,8 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-14** — Ledger sin cambios al empezar. Reto a la tesis 9 (farmacia como frente primario): **cae en parte**;
   el PL 08488 tiene dictamen, no ley, y el canal lo controla un grupo con historial de concertación. Alta → Media;
   entran F-1315 a F-1318 y la P17. Casos 385-387 (F-1313, F-529, F-1119). Avisos cerrados: F-490 (cita) y F-1075.
+- **2026-12-15** — Entran 48 fuentes (IA en el trabajo de diseño, bienestar corporativo y salud de grupo): la tesis 23 baja a
+  Media en que el canal barato ahorre solo (la telemedicina directa es 88% uso nuevo, F-1374), la 24 suma el matiz de la IA
+  en diseño y nace el riesgo del bienestar corporativo vendido como ahorro (F-1360 a F-1363). Reto a la tesis 10: **cae en
+  parte**; el fracaso más probable es la demanda inducida, no la precisión (F-1386 a F-1388); Alta → Media-alta; P18. Casos
+  388-390 (F-1314, F-1205, F-1120). Avisos cerrados: F-1073 (DOI) y F-679 (ya estaba F-680).

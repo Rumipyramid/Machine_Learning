@@ -17,7 +17,7 @@
 | 7 | El diseño de producto embebido (s-frame) gana sobre el nudge cosmético (i-frame) | — | — |
 | 8 | El riesgo regulatorio por contacto comercial no consentido en seguros peruanos ya no es te | — | — |
 | 9 | El modelo farmacia-frente-primario + triage IA + derivación tiene tracción estatal y de in | 2026-12-14 | **Cae en parte:** el PL 08488 tiene dictamen favorable (F-1315), no ley, y un gremio pidió archivarlo (F-1316); la red de farmacias que da escala es de un solo grupo, sancionado antes por concertar precios (F-1317); el triaje en farmacia solo tiene prueba de factibilidad (F-1318). Alta → Media en la tracción estatal; Alta en la infraestructura física. P17 |
-| 10 | El punto de fracaso más probable de un triage con IA no es la tecnología | — | — |
+| 10 | El punto de fracaso más probable de un triage con IA no es la tecnología | 2026-12-15 | **Cae en parte:** sobreclamar precisión es un modo de fracaso real, pero Babylon quebró sobre todo por la economía: atrajo a los jóvenes sanos que consultan más y el pago por capitación no cubría ese uso (F-1387); los verificadores fallan hacia la cautela y mandan a consultar de más (F-1386, F-1388), y casi no hay datos de si la gente sigue el consejo. Alta → Media-alta como «punto más probable»; P18 |
 | 11 | El ciclo de rentabilidad del seguro global ya pasó su pico y el reaseguro se ablanda | 2026-12-05 | **Cae en parte:** el pico de rentabilidad ya pasó y el reaseguro se ablanda (F-1116 a F-1118, 🟠D). La jugada se sostiene al revés: comprar capacidad barata. Confianza baja a Baja/Media. |
 | 12 | "Menos opciones convierte más" es folklore de UX, no un efecto confiable | 2026-12-06 | **Cae en parte:** en seguros sí hay techo de opciones (Medicare Advantage, >30 planes, F-1120) y los planes dominados cuestan 24% de prima (F-1119). La jugada (estructurar la comparación) se sostiene y suma podar lo dominado. Confianza Alta → Media en el diagnóstico. |
 | 13 | La divulgación progresiva de datos convierte mejor | 2026-12-07 | **Cae en parte:** el pie en la puerta es un efecto chico e inconsistente (F-1121), la preocupación por la privacidad sí predice algo (F-1122, F-1123) y ante pedidos sensibles la gente falsea datos (F-1124). La jugada se sostiene si mide veracidad, no solo llenado. Confianza Alta → Media. |
@@ -150,3 +150,19 @@
   pasa por un socio dominante. No se pudo abrir el seguimiento del proyecto en el portal del Congreso (dominio fuera
   de la red permitida). Confianza: Alta → Media en la tracción estatal; Alta en la infraestructura física; Media en
   la oportunidad de distribución. Predicción asociada: P17.
+
+- **2026-12-15 · tesis 10 (el fracaso del triaje con IA es sobreclamar precisión).** Contraevidencia buscada: casos
+  donde el triaje digital fracasó por otra razón que la precisión, y estudios sobre si el consejo del algoritmo cambia
+  lo que hace el paciente. En el ledger: la propia tesis ya traía el dato que la debilita: Babylon no murió porque los
+  pacientes rechazaran su triaje, sino porque la aseguradora que pagaba la mitad de sus ingresos no renovó tras
+  pérdidas de US$ 212 a 274 millones (F-358). En la web: la evaluación independiente de su servicio en el NHS (Ipsos
+  MORI, 2019, F-1387) encontró que atrajo pacientes más jóvenes y sanos que consultan más que lo comparable, y pidió
+  cambiar el pago por capitación porque el servicio no cargaba con los pacientes complejos. La revisión sistemática de
+  27 estudios (Chambers y colegas, 2019, F-1386) halla precisión baja, triaje del algoritmo más cauto que el humano y
+  casi ninguna evidencia de si la gente sigue el consejo; la auditoría de 23 verificadores (Semigran y colegas, 2015,
+  F-1388) muestra el mismo sesgo hacia mandar a consultar de más. Veredicto: cae en parte. Sobreclamar precisión es
+  un riesgo de reputación y de regulación, pero el fracaso más probable es económico: el triaje cauto y fácil de usar
+  sube la demanda en vez de desviarla, y el usuario que llega primero es el que menos lo necesita. No se pudieron
+  abrir los textos completos (PubMed Central fuera de la red permitida). Confianza: Alta → Media-alta en que la
+  precisión sea el punto de fracaso más probable; Alta en que medir seguridad por separado (sub-triaje peligroso) es
+  obligatorio. Predicción asociada: P18.

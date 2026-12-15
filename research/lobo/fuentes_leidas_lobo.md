@@ -411,3 +411,6 @@
 | F-1313 | 🟢 A | 2026-12-14 | Intuición 385 — las marcas rivales comparten clientes: más de 20 categorías, perfiles casi iguales (resumen vía búsqueda; lectura débil) |
 | F-529 | 🔵 B | 2026-12-14 | Intuición 386 — Credicorp: innovación en 8,1% con meta de 10%, pero Yape sale de la cartera hacia 2026 (resúmenes de la llamada; lectura débil) |
 | F-1119 | 🟢 A | 2026-12-14 | Intuición 387 — la mayoría elige planes dominados por no entender el seguro, no por el menú (resumen vía RePEc; lectura débil) |
+| F-1314 | 🟢 A | 2026-12-15 | Intuición 388 — el seguro de vida sigue a la inflación, la banca y las instituciones, no a la educación; la versión de 2002 decía otra cosa (resumen vía RePEc; lectura débil) |
+| F-1205 | 🔵 B | 2026-12-15 | Intuición 389 — 41,4% con problema crónico y solo 40% de ellos buscó atención; 90,7% con seguro (nota del INEI y prensa; lectura débil) |
+| F-1120 | 🟢 A | 2026-12-15 | Intuición 390 — la inscripción sube hasta ~15 planes y cae pasados 30; pega más en baja cognición (resumen de Health Affairs Forefront; lectura débil) |

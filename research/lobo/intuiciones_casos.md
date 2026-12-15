@@ -6684,3 +6684,30 @@ F-1119 (Bhargava, Loewenstein y Sydnor, *Quarterly Journal of Economics* 132(3):
 - **Conexión razonada, no forzada:** refuerza la tesis 12 (no es el número de opciones) y la tesis 1 matizada (lo que mueve es la información personalizada en dinero). No cambia ninguna confianza.
 - **Heurística madre:** 9 (Informar no convierte: la estructura y la tarea sí)
 - **Lectura:** débil
+
+### 388. El seguro de vida sigue al banco y a la inflación más que a la edad o la educación del país
+F-1314 (Beck y Webb, *World Bank Economic Review* 17(1):51-88, 2003). Con un panel de 68 economías entre 1961 y 2000, los predictores robustos del consumo de seguro de vida son el ingreso por persona, la inflación, el desarrollo bancario y ciertos indicadores religiosos e institucionales; la educación, la esperanza de vida, la tasa de dependencia juvenil y el tamaño de la seguridad social no muestran relación robusta. La versión de documento de trabajo (2002, 63 países, corte transversal 1980-1996) daba a la educación como robusta y al ingreso como débil: el resultado cambia con el diseño.
+**Heurística:** en seguros de ahorro y vida, antes de segmentar por quién es la persona, mirar si el entorno le permite confiar en el ahorro de largo plazo (inflación, banca, instituciones). Y si un mismo autor publica dos versiones con conclusiones distintas, citar la arbitrada y decir que la otra difiere.
+- **Fuente:** F-1314 (🟢A según el ledger; nivel país, no hogar)
+- **Leído a fondo:** 2026-12-15 (`WebSearch`; resumen en IDEAS/RePEc y el repositorio del Banco Mundial vía resultados de búsqueda; el PDF no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene el matiz de la tesis 19 (lo que predice quién compra es estructural, no la motivación) y agrega lo que la ficha omite: religión e instituciones también salen robustas. Va como aviso a `cronista`. No cambia ninguna confianza.
+- **Heurística madre:** 4 (Toda cifra tiene ventana, base y fecha de caducidad)
+- **Lectura:** débil
+
+### 389. Cuatro de cada diez peruanos tienen un problema crónico, y seis de cada diez de ellos no buscan atención
+F-1205 (INEI, Informe Técnico Condiciones de Vida en el Perú, julio-setiembre de 2024, ENAHO). 41,4% de la población reporta algún problema de salud crónico (un punto más que en 2023): 42,7% en zona urbana y 35,6% en la rural; 45,3% en mujeres y 37,4% en hombres. Solo 40% de quienes tienen un problema crónico buscó atención en el trimestre. El 90,7% dice tener algún seguro de salud.
+**Heurística:** tener seguro no es usar el sistema. En Perú la brecha que importa para un producto de salud no es de cobertura (casi todos tienen algo, sobre todo SIS) sino de atención: el crónico que no consulta. Ahí está el cliente de un modelo de farmacia o de manejo de crónicos, y también su riesgo: si el canal lo activa, el gasto sube antes de bajar.
+- **Fuente:** F-1205 (🔵B según el ledger; encuesta oficial con muestra probabilística)
+- **Leído a fondo:** 2026-12-15 (`WebSearch`; nota del INEI y prensa económica que cita los cuadros; el PDF del INEI no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** conecta el reto de hoy a la tesis 10 con la tesis 9: un triaje en farmacia que active a ese 60% que no consulta crea demanda nueva, igual que la telemedicina directa (F-1374). Es oportunidad de salud y presión de costo a la vez. No cambia ninguna confianza.
+- **Heurística madre:** 2 (El promedio esconde: pedir el desglose antes de creer la cifra)
+- **Lectura:** débil
+
+### 390. Más planes suben la inscripción hasta unos 15; pasados 30, la gente se queda donde estaba
+F-1120 (McWilliams, Afendulis, McGuire y Landon, *Health Affairs* 30(9):1786-1794, 2011, DOI 10.1377/hlthaff.2011.0132). Con 21.815 decisiones de 6.672 adultos mayores del Health and Retirement Study (2004-2007), la inscripción en Medicare Advantage sube con el número de planes cuando hay pocos, se estanca entre 15 y 30 y cae con más de 30 (un cuarto de los condados). Las personas con baja función cognitiva respondieron menos a la generosidad de los beneficios. Los autores creen que, abrumados, se quedan en el Medicare tradicional por defecto.
+**Heurística:** el exceso de opciones no frena la compra en general: empuja al defecto. Si el defecto es no tener seguro, el menú largo cuesta ventas; si el defecto es el plan actual, cuesta cambios. Y pega más fuerte en quien menos puede comparar.
+- **Fuente:** F-1120 (🟢A según el ledger; observacional con datos de panel, EE. UU.)
+- **Leído a fondo:** 2026-12-15 (`WebSearch`; resumen de Health Affairs Forefront, nota de Harvard y registro del HRS; el artículo no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** confirma el techo de opciones de la tesis 12 ya reformulada y agrega el DOI y las páginas que la ficha no tiene (aviso a `cronista`). No cambia ninguna confianza.
+- **Heurística madre:** 10 (Los sesgos existen, pero su tamaño depende del menú, del cliente y de la moneda)
+- **Lectura:** débil

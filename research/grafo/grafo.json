@@ -12005,6 +12005,33 @@
    "autor": "Marsh (Perú)",
    "anio": "2025",
    "huerfana": false
+  },
+  {
+   "id": "F-1386",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Digital and online symptom checkers and health assessment/triage services for urgent health problems: systematic review (*BMJ Open* 9:e02774",
+   "autor": "Chambers, D.; Cantrell, A. J.; Johnson, M.; Preston, L.; Baxter, S. K.; Booth, A.; Turner, J.",
+   "anio": "2019",
+   "huerfana": true
+  },
+  {
+   "id": "F-1387",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Evaluation of Babylon GP at Hand: final evaluation report (mayo de 2019)",
+   "autor": "Ipsos MORI, por encargo del NHS Hammersmith and Fulham CCG",
+   "anio": "2019",
+   "huerfana": true
+  },
+  {
+   "id": "F-1388",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Evaluation of symptom checkers for self diagnosis and triage: audit study (*BMJ* 351:h3480; DOI 10.1136/bmj.h3480)",
+   "autor": "Semigran, H. L.; Linder, J. A.; Gidengil, C.; Mehrotra, A.",
+   "anio": "2015",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -21534,7 +21561,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-14",
+  "generado": "2026-12-15",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -21972,6 +21999,16 @@
      "C": 13,
      "A": 9,
      "?": 1
+    }
+   },
+   {
+    "fecha": "2026-12-15",
+    "nuevas": 3,
+    "acumuladas": 1308,
+    "AB": 3,
+    "rigor": {
+     "A": 2,
+     "B": 1
     }
    }
   ],
@@ -27427,7 +27464,7 @@
      "cites": 492
     },
     "fecha": "2026-12-11",
-    "commit": "d817b53",
+    "commit": "daa35e6",
     "fuente": "git"
    },
    {
@@ -27466,46 +27503,7 @@
      "cites": 492
     },
     "fecha": "2026-12-12",
-    "commit": "c1450f6",
-    "fuente": "git"
-   },
-   {
-    "fuentes": 1253,
-    "rigor": {
-     "B": 217,
-     "A": 409,
-     "C": 289,
-     "D": 273,
-     "?": 15,
-     "E": 50
-    },
-    "nodes": 32,
-    "outputs": 5,
-    "wikilinks": 250,
-    "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1197,
-    "diseno": {
-     "hyp": {
-      "parcial": 18,
-      "cerrada sin veredicto": 2,
-      "abierta": 7,
-      "refutada": 6,
-      "respaldada": 3
-     },
-     "rules": 22,
-     "rules_cited": 22,
-     "scale": {
-      "🟢": 16,
-      "🟡": 10,
-      "🔴": 15,
-      "⚔️": 4
-     },
-     "iterations": 10,
-     "lines": 1129,
-     "cites": 492
-    },
-    "fecha": "2026-12-13",
-    "commit": "79e0a9c",
+    "commit": "d8b14d2",
     "fuente": "git"
    },
    {
@@ -27544,7 +27542,46 @@
      "cites": 516
     },
     "fecha": "2026-12-14",
-    "commit": "b41eb04",
+    "commit": "2e883c7",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1308,
+    "rigor": {
+     "B": 240,
+     "A": 420,
+     "C": 302,
+     "D": 280,
+     "?": 16,
+     "E": 50
+    },
+    "nodes": 33,
+    "outputs": 5,
+    "wikilinks": 254,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1245,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 516
+    },
+    "fecha": "2026-12-15",
+    "commit": "8b73821",
     "fuente": "git"
    }
   ],
