@@ -40,6 +40,7 @@ El proyecto empezó como la transformación del modelo operativo de **emisión**
 | 2026-12-10 | [Implant de RIMAC en Cencosud] · representante de RIMAC en la oficina del cliente | Movimientos, facturación por tres razones sociales, aprobación de pagos del cliente, broker, servicio | `entrevistas/2026-12-10_entrevista_implant-cuenta-cencosud.md` |
 | 2026-12-14 | [Implant de RIMAC en Repsol] · representante de RIMAC en la oficina del cliente (sede San Isidro) | Reembolsos y cartas de garantía, recupero descontado por planilla, facturación con vencimiento a siete días, movimientos, broker | `entrevistas/2026-12-14_entrevista_implant-cuenta-repsol.md` |
 | 2026-12-14 | [Implant de RIMAC en Antapacay] · representante de RIMAC en la oficina del cliente (minera en Espinar, Cusco; turnos de 10 por 10) | Auditoría médica y cartas de garantía en provincia, sindicatos, ópticas, recupero descontado por planilla, invisibilidad de cesados, apoyo en fin de semana | `entrevistas/2026-12-14_entrevista_implant-cuenta-antapacay.md` |
+| 2026-12-15 | [Ejecutiva de servicio E1 de RIMAC] · posventa corporativa, brokers del segmento E1 (antes E2, Operaciones y portal de corredores) | Control de afiliados antes de la liquidación, inclusiones en la empresa equivocada, clientes que no aceptan endosos, portal sin acompañamiento, cupo diario de trámites prioritarios, reclamos sin área central, manual propio | `entrevistas/2026-12-15_entrevista_ejecutiva-servicio-e1-brokers.md` |
 
 ### Sesiones de validación del AS IS (equipo de Procesos)
 
@@ -115,6 +116,9 @@ El índice de nombres previo (`00_indice_nombres.md`) lista tres archivos que no
 | [Implant de RIMAC en Antapacay] · [Segunda implant de RIMAC en Antapacay] | Representantes de RIMAC en Antapacay, en turnos de 10 por 10 | — | Entrevista 14-dic |
 | [Administradora de la cuenta] · [Supervisora de implants] · [Supervisora de implants 2] · [Gerencia de RIMAC] · [Médico auditor de RIMAC] · [Analista de TI] · [Segunda analista de TI] · [Representante de RIMAC en clínicas de Arequipa] · [Persona del equipo] · [Persona del equipo de RIMAC] | Contactos internos de RIMAC para escalar, auditar y armar el recupero de Antapacay | — | Citadas por [Implant de RIMAC en Antapacay] |
 | [Supervisora de Bienestar Social del cliente] | Bienestar Social de Antapacay | — | Citada por [Implant de RIMAC en Antapacay] |
+| [Ejecutiva de servicio E1 de RIMAC] | Ejecutiva de servicio de posventa corporativa para brokers del segmento E1; nombre por confirmar | — | Entrevista 15-dic |
+| [Jefa de Operaciones EPS] · [Ejecutiva de Operaciones de Emisión] · [Responsable de Facturación EPS y AMC] · [Integrante de Cobranza] · [Gerencia de RIMAC] · [Gerencia comercial de RIMAC] · [Vicepresidencia de RIMAC] | Contactos internos de RIMAC en operaciones, facturación, cobranza y escalamiento | — | Citados por [Ejecutiva de servicio E1 de RIMAC] |
+| [Antigua responsable de soporte del portal de corredores] · [Persona del equipo del portal] · [Segunda persona del equipo del portal] · [Persona del área central de consultas] · [Gerente del área central de consultas] | Soporte del portal y atención de reclamos | — | Citados por [Ejecutiva de servicio E1 de RIMAC] |
 
 ## Glosario de variantes (sistemas y términos)
 
