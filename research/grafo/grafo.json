@@ -12032,6 +12032,33 @@
    "autor": "Semigran, H. L.; Linder, J. A.; Gidengil, C.; Mehrotra, A.",
    "anio": "2015",
    "huerfana": true
+  },
+  {
+   "id": "F-1389",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Financial education affects financial knowledge and downstream behaviors (*Journal of Financial Economics*, 145(2):255-272; DOI 10.1016/j.jf",
+   "autor": "Kaiser, T.; Lusardi, A.; Menkhoff, L.; Urban, C.",
+   "anio": "2022",
+   "huerfana": true
+  },
+  {
+   "id": "F-1390",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Financial Literacy, Financial Education, and Downstream Financial Behaviors (*Management Science*, 60(8):1861-1883)",
+   "autor": "Fernandes, D.; Lynch, J. G.; Netemeyer, R. G.",
+   "anio": "2014",
+   "huerfana": true
+  },
+  {
+   "id": "F-1391",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Show Me My Health Plans: Using a Decision Aid to Improve Decisions in the Federal Health Insurance Marketplace (*MDM Policy & Practice*, vol",
+   "autor": "Politi, M. C. y colegas",
+   "anio": "2016",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -21561,7 +21588,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-15",
+  "generado": "2026-12-16",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -22009,6 +22036,15 @@
     "rigor": {
      "A": 2,
      "B": 1
+    }
+   },
+   {
+    "fecha": "2026-12-16",
+    "nuevas": 3,
+    "acumuladas": 1311,
+    "AB": 3,
+    "rigor": {
+     "A": 3
     }
    }
   ],
@@ -27581,7 +27617,46 @@
      "cites": 516
     },
     "fecha": "2026-12-15",
-    "commit": "e182b3d",
+    "commit": "0fdffa1",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1311,
+    "rigor": {
+     "B": 240,
+     "A": 423,
+     "C": 302,
+     "D": 280,
+     "?": 16,
+     "E": 50
+    },
+    "nodes": 33,
+    "outputs": 5,
+    "wikilinks": 254,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1245,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 516
+    },
+    "fecha": "2026-12-16",
+    "commit": "cc9aad4",
     "fuente": "git"
    }
   ],
