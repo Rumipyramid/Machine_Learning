@@ -93,7 +93,7 @@ error de elección es de sistema. Toda la evidencia es de EE. UU.; en Perú no h
   El paso a "simplificar vende más" sigue sin probar y hereda el tope de la tesis 1.
 - **Actualizado:** 2026-12-09
 
-### 3. El problema de comprensión es estructural, no generacional — no lo resuelve "educar a los jóvenes"
+### 3. El problema de comprensión es estructural, no generacional — no lo resuelve "educar a los jóvenes" (matizada el 2026-12-16: sí lo mueve enseñar en el momento de decidir)
 Solo ~1 de cada 4 adultos Gen Z en EE.UU. puede definir deducible o copago (F-8).
 **[Actualización 2026-09-23]** La lectura a fondo de F-7 (KFF, N=1,292, 🔵B) confirma que sí existe un
 gradiente real por edad — puntaje promedio en un test de comprensión de 10 preguntas: 4.7/10 (18-29)
@@ -104,10 +104,20 @@ palanca correcta sigue siendo simplificar el producto/comunicación para toda la
 educación financiera dirigido solo a Gen Z.
 - **Evidencia:** F-8 (🟡C, NAIC 2024 — nota de asociación, método no detallado), F-7 (🔵B, KFF 2014,
   encuesta representativa N=1,292 — confirma el gradiente por edad Y el piso roto universal)
-- **Confianza:** Alta (subida desde Media el 2026-09-23 — cumple la condición que la propia tesis fijó
-  el 2026-07-17: F-n con rigurosidad B o mejor que confirme el patrón generacional; el dato es de
-  EE.UU., no peruano/latinoamericano, así que sigue abierta a reforzarse o corregirse con dato local).
-- **Actualizado:** 2026-09-23
+**Reto del 2026-12-16 (resiste con matiz):** lo estructural sale reforzado. En la misma encuesta de KFF la
+brecha por educación (4,5 de 10 con secundaria o menos contra 7,2 con universidad) y por tener o no seguro
+(4,4 contra 6,2) es mayor que la brecha por edad (4,7 contra 6,4): se entiende el seguro usándolo y estudiando,
+no por nacer antes. Lo que no resiste es «educar no lo resuelve». En 76 experimentos aleatorizados la
+educación financiera sube el conocimiento (0,20 desviaciones estándar) y algo la conducta (0,10) (F-1389); el
+metaanálisis anterior que la daba por inútil y por evaporada a los 20 meses está en disputa con ese (F-1390).
+Y una ayuda para elegir usada en el momento de la compra mejoró la comprensión del seguro y llevó a planes
+mejores en un ensayo (F-1391). La jugada correcta no es un curso, ni tampoco solo simplificar: es enseñar
+dentro del producto, en el momento de decidir, a toda la base.
+- **Evidencia del reto:** F-1389 (🟢A), F-1390 (🟢A, en disputa con F-1389), F-1391 (🟢A, ensayo en EE. UU.).
+- **Confianza:** Alta en que la brecha es estructural y no generacional (reforzada el 2026-12-16; sigue sin
+  dato peruano). **Media** en que la educación no sirva: un curso genérico rinde poco y se desvanece, pero la
+  ayuda en el momento de elegir sí mueve comprensión y elección. Predicción asociada: P19.
+- **Actualizado:** 2026-12-16 (reto)
 
 ### 4. La brecha de aseguramiento sísmico en Perú es una categoría de producto casi vacía — y hoy tiene ruta de producto concreta
 Solo ~3.3% de los hogares peruanos tiene seguro contra sismos/desastres (dato aún
@@ -1489,11 +1499,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 390 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 393 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 387 débiles,
+> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 390 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1532,10 +1542,10 @@ Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen med
 ### 5. Asociación no es efecto: buscar la selección y el contrafactual
 Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalonados que no controlan la tendencia del tiempo y paneles que comparan estímulos distintos: muchas cifras de impacto son selección o diseño, no efecto. Cuando dos análisis serios del mismo dato discrepan, lo honesto es decir «en disputa».
 **Cómo se usa:** ¿Con quién se compara y quién no recibió la intervención? Sin contrafactual creíble, la cifra es un techo, no un efecto.
-- **Casos (11):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384
+- **Casos (13):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393
 - **Fuentes más sólidas:** F-59 (A), F-237 (A), F-420 (A), F-434 (A), F-514 (A), F-646 (A)
-- **Solidez:** provisional — 0 de 11 casos con lectura completa
-- **Último caso:** 384 (2026-12-13)
+- **Solidez:** provisional — 0 de 13 casos con lectura completa
+- **Último caso:** 393 (2026-12-16)
 
 ### 6. Laboratorio, campo y negocio son tres pruebas distintas
 Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua fría, milisegundos) puede desaparecer cuando el cliente vive el producto o cuando la decisión tiene consecuencia real. La disposición simulada sobreestima la real, y un estudio en una sola empresa puede ser riguroso por dentro y no viajar.
@@ -1668,10 +1678,10 @@ El Niño y otros choques golpean la liquidez, la salud y la educación de los hi
 ### 22. El riesgo regulatorio se mide por quién hace cumplir y por la multa real
 Un expediente tiene una multa amenazada y otra resuelta, y la brecha suele ser enorme. Un fallo que anula una regla no la deroga. La primera sanción de una ley nueva suele ser una orden de corregir pedida por un demandante organizado.
 **Cómo se usa:** Preguntar quién demandaría, por qué canal y qué resolvió el último precedente.
-- **Casos (7):** 142, 151, 154, 160, 167, 346, 355
+- **Casos (8):** 142, 151, 154, 160, 167, 346, 355, 392
 - **Fuentes más sólidas:** F-70 (B), F-117 (B), F-132 (B), F-138 (B), F-197 (B), F-265 (B)
-- **Solidez:** provisional — 0 de 7 casos con lectura completa
-- **Último caso:** 355 (2026-12-04)
+- **Solidez:** provisional — 0 de 8 casos con lectura completa
+- **Último caso:** 392 (2026-12-16)
 
 ### 23. El valor del diseño y la innovación se argumenta por mecanismo y por poder, no por multiplicador
 Las cifras de retorno del diseño que más circulan no tienen fuente primaria. La correlación entre diseño y desempeño es observacional, la tasa de fracaso de productos nuevos no es 90%, e innovar rinde según la apropiación y la escala. En el Perú, el primer problema del diseño estratégico es estar en la mesa donde se decide.
@@ -1756,3 +1766,7 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
   en diseño y nace el riesgo del bienestar corporativo vendido como ahorro (F-1360 a F-1363). Reto a la tesis 10: **cae en
   parte**; el fracaso más probable es la demanda inducida, no la precisión (F-1386 a F-1388); Alta → Media-alta; P18. Casos
   388-390 (F-1314, F-1205, F-1120). Avisos cerrados: F-1073 (DOI) y F-679 (ya estaba F-680).
+- **2026-12-16** — Ledger sin cambios al empezar. Reto a la tesis 3 (comprensión estructural, no generacional): **resiste
+  con matiz**; la brecha por educación y por uso del seguro supera a la de edad, pero la educación en el momento de elegir
+  sí funciona (F-1389 a F-1391). Media en «educar no sirve»; P19. Casos 391-393 (F-1312, F-1341, F-1214), lecturas débiles
+  sin aportes a nodos. Avisos cerrados: F-713 y F-732 (requieren autorización).

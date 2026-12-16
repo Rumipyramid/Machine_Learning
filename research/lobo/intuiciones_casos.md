@@ -6711,3 +6711,30 @@ F-1120 (McWilliams, Afendulis, McGuire y Landon, *Health Affairs* 30(9):1786-179
 - **Conexión razonada, no forzada:** confirma el techo de opciones de la tesis 12 ya reformulada y agrega el DOI y las páginas que la ficha no tiene (aviso a `cronista`). No cambia ninguna confianza.
 - **Heurística madre:** 10 (Los sesgos existen, pero su tamaño depende del menú, del cliente y de la moneda)
 - **Lectura:** débil
+
+### 391. Segmentar por demografía combinada rinde lo mismo que por psicografía
+F-1312 (Lin, *Journal of Product & Brand Management* 11(4):249-268, 2002). Propone un método para comparar cuánto separa un mercado cada variable de segmentación, con psicografía de VALS2 y de la Lista de Valores. Las combinaciones de variables demográficas segmentaron la preferencia de marca tan bien como las psicográficas. Revisiones posteriores lo citan como minoría: la mayoría de la evidencia a nivel de marca no encuentra que la demografía ayude.
+**Heurística:** cuando dos bases de segmentación empatan, el desempate es el costo. La demografía se compra barata y ya está en la base de clientes; la motivación hay que levantarla con encuesta. Un empate favorece a la barata salvo que la cara pruebe que gana.
+- **Fuente:** F-1312 (🔵B según el ledger; un solo estudio de encuesta, Taiwán)
+- **Leído a fondo:** 2026-12-16 (`WebSearch`; resumen de Emerald y registros bibliográficos vía resultados de búsqueda; la página no se abrió desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene el matiz que la tesis 19 recibió el 2026-12-13 (la motivación no se ha probado superior a la demografía). No cambia ninguna confianza.
+- **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
+- **Lectura:** débil
+
+### 392. El Estado peruano ya exige WCAG 2.2 en sus servicios digitales, de forma progresiva
+F-1341 (PCM, Secretaría de Gobierno y Transformación Digital, Lineamiento para el diseño y desarrollo de servicios o plataformas digitales accesibles). Se publicó como proyecto con la R. M. 269-2024-PCM y se aprobó en 2025, según una nota de prensa de la PCM de junio de ese año. Obliga a las entidades públicas a aplicar WCAG 2.2 desde el diseño, de forma obligatoria y progresiva, empezando por los servicios de más visitas y ligados a derechos como salud, educación y justicia. El Sello de Accesibilidad Digital 2026 lo pone como primer criterio.
+**Heurística:** la norma pública fija el piso que luego se le pide al privado. Para una aseguradora que vende salud por canales digitales, WCAG 2.2 hoy es buena práctica; mañana puede ser requisito de un convenio con el Estado o de un regulador sectorial. Cumplirlo antes es barato; cumplirlo por obligación, caro.
+- **Fuente:** F-1341 (🔵B según el ledger; norma oficial)
+- **Leído a fondo:** 2026-12-16 (`WebSearch`; ficha de gob.pe, nota de prensa de la PCM y borrador del documento vía resultados de búsqueda; gob.pe no se abrió desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** no toca ninguna tesis; aporta al nodo de diseño estratégico el año de aprobación (2025) y el número de la resolución del proyecto, que la ficha no tiene (aviso a `cronista`).
+- **Heurística madre:** 22 (El riesgo regulatorio se mide por quién hace cumplir y por la multa real)
+- **Lectura:** débil
+
+### 393. La comunicación interna hace al vendedor de seguros más orientado al cliente, y la formalidad la enfría
+F-1214 (Ferdous, Polonsky y Bednall, *European Journal of Marketing* 55(8):2344-2366, 2021). Encuesta transversal a 293 vendedores a tiempo completo de una gran aseguradora de seguros generales. La comunicación interna sube la identificación con la empresa y la satisfacción laboral, y las dos a la vez explican una conducta más orientada al cliente. Cuando el vendedor percibe la comunicación como muy formal, se debilita el camino que pasa por la satisfacción.
+**Heurística:** al vendedor se le vende primero. La primera línea transmite al cliente lo que entiende y siente de la empresa; un memo formal informa, pero no compromete. Es correlacional: dice que van juntos, no que mejorar la comunicación cause la venta.
+- **Fuente:** F-1214 (🟢A según el ledger; encuesta con modelo de mediación, correlacional)
+- **Leído a fondo:** 2026-12-16 (`WebSearch`; resumen de Emerald y registros de EconBiz y Deakin vía resultados de búsqueda; la página no se abrió desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** el dato es de seguros, como pide el sorteo, pero no toca ninguna tesis. Aporta los autores, el volumen y el número, que la ficha no tiene (aviso a `cronista`).
+- **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
+- **Lectura:** débil

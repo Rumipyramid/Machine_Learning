@@ -414,3 +414,6 @@
 | F-1314 | 🟢 A | 2026-12-15 | Intuición 388 — el seguro de vida sigue a la inflación, la banca y las instituciones, no a la educación; la versión de 2002 decía otra cosa (resumen vía RePEc; lectura débil) |
 | F-1205 | 🔵 B | 2026-12-15 | Intuición 389 — 41,4% con problema crónico y solo 40% de ellos buscó atención; 90,7% con seguro (nota del INEI y prensa; lectura débil) |
 | F-1120 | 🟢 A | 2026-12-15 | Intuición 390 — la inscripción sube hasta ~15 planes y cae pasados 30; pega más en baja cognición (resumen de Health Affairs Forefront; lectura débil) |
+| F-1312 | 🔵 B | 2026-12-16 | Intuición 391 — la demografía combinada segmenta tan bien como la psicografía (resumen de Emerald vía búsqueda; lectura débil) |
+| F-1341 | 🔵 B | 2026-12-16 | Intuición 392 — el Estado exige WCAG 2.2 de forma progresiva, aprobado en 2025 (ficha de gob.pe y nota de la PCM vía búsqueda; lectura débil) |
+| F-1214 | 🟢 A | 2026-12-16 | Intuición 393 — comunicación interna → identificación y satisfacción → orientación al cliente en 293 vendedores de seguros (resumen vía búsqueda; lectura débil) |

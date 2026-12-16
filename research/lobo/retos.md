@@ -10,7 +10,7 @@
 |---|---|---|---|
 | 1 | La divulgación ("explicar mejor") es una palanca de conversión débil | 2026-12-08 | **Cae en parte:** la divulgación genérica no convierte (F-1127), pero la información personalizada en dinero sí cambia conducta: cambio de plan de 17% a 28% en Medicare (F-1125) y −12% a −23% de endeudamiento (F-1126). Confianza del titular Alta → Media; Alta en la versión genérica. |
 | 2 | El coaseguro variable es el cuello de botella de comprensión #1 en seguros de salud | 2026-12-09 | **Resiste con matiz:** el coaseguro sigue siendo el término peor entendido (22% vs. 42%-52% de los otros, F-1202), pero el error de elección es de sistema, no de un término (F-1119, F-1203), y no hay dato peruano. Alta en el ranking (EE. UU.); Media en que sea el cuello de botella de la elección; Baja para Perú. |
-| 3 | El problema de comprensión es estructural, no generacional | — | — |
+| 3 | El problema de comprensión es estructural, no generacional | 2026-12-16 | **Resiste con matiz:** la brecha por educación (4,5 vs. 7,2 de 10) y por tener seguro (4,4 vs. 6,2) supera a la de edad (4,7 vs. 6,4) en la misma encuesta (F-7); pero la educación financiera sí mueve conocimiento y algo de conducta (76 ensayos, F-1389; en disputa con F-1390) y una ayuda en el momento de elegir mejora comprensión y elección (F-1391). Alta en lo estructural; Alta → Media en «educar no sirve»; P19 |
 | 4 | La brecha de aseguramiento sísmico en Perú es una categoría de producto casi vacía | — | — |
 | 5 | ESG como diferenciador de marca | — | — |
 | 6 | La era del "nudge de catálogo" terminó | 2026-12-11 | **Resiste con matiz:** el efecto promedio es casi nulo, no nulo (d=0,08 con sesgo severo, F-1306), y la opción por defecto es la excepción robusta (F-910). La prueba propia también falla si se detiene antes de tiempo (F-918) o mide el clic y no el resultado amplio (F-1307). Alta en no copiar efectos; Media-alta en «no hay efecto promedio»; Media en la prueba propia sin protocolo. |
@@ -166,3 +166,18 @@
   abrir los textos completos (PubMed Central fuera de la red permitida). Confianza: Alta → Media-alta en que la
   precisión sea el punto de fracaso más probable; Alta en que medir seguridad por separado (sub-triaje peligroso) es
   obligatorio. Predicción asociada: P18.
+
+- **2026-12-16 · tesis 3 (la comprensión es estructural, no generacional; educar no lo resuelve).** Contraevidencia
+  buscada: que la brecha sí sea de edad y que la educación sí funcione. En el ledger: la tesis solo cita dos fuentes de
+  EE. UU. (F-7, F-8); la elección de planes dominados se explica por no entender el seguro (F-1119), y la información
+  personalizada en dinero sí cambia la conducta (F-1125). En la web: el anexo de la misma encuesta de KFF muestra que la
+  brecha por educación (4,5 contra 7,2 de 10) y por tener seguro (4,4 contra 6,2) es mayor que la de edad (4,7 contra
+  6,4), lo que refuerza lo estructural. En contra de «educar no sirve»: el metaanálisis de 76 experimentos aleatorizados
+  con más de 160.000 personas (Kaiser, Lusardi, Menkhoff y Urban, 2022, F-1389) halla efectos positivos en conocimiento y
+  conducta, robustos al sesgo de publicación; el anterior (Fernandes, Lynch y Netemeyer, 2014, F-1390) los daba por casi
+  nulos y desvanecidos a los 20 meses, y la disputa sigue abierta. Una ayuda para elegir plan en el momento de la compra
+  mejoró la comprensión (OR 2,52) y la calidad de la elección en un ensayo (Politi y colegas, 2016, F-1391). Veredicto:
+  resiste con matiz. No es cosa de jóvenes, y un curso genérico rinde poco; pero enseñar dentro del producto, al
+  decidir, sí mueve. Ninguna fuente es peruana. No se pudieron abrir las páginas (KFF, RePEc y PubMed Central fuera de
+  la red permitida): todo se leyó por resúmenes en resultados de búsqueda. Confianza: Alta en lo estructural; Alta →
+  Media en que la educación no sirva. Predicción asociada: P19.
