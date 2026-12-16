@@ -166,6 +166,12 @@
       "motivo": "Informe interno del proyecto de salud colectiva de RIMAC: proceso de punta a punta, dolores, cifras de la operación y nombres de clientes y brokers; las personas aparecen solo por su rol."
     },
     {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/sintesis-y-documentos/2026-12-16_doc_informe-as-is-v10.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Informe interno del proyecto de salud colectiva de RIMAC: proceso de punta a punta, dolores, cifras de la operación y nombres de clientes y brokers; las personas aparecen solo por su rol."
+    },
+    {
       "ruta": "research/_fuentes_internas/rimac-salud-colectiva/sintesis-y-documentos/2026-11-24_doc_cruce-as-is-vs-plan-investigacion.md",
       "riesgo": "alto",
       "alcance": "completo",

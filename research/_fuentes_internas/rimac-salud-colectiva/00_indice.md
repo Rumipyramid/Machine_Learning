@@ -64,6 +64,7 @@ Las cuatro sesiones parecen del mismo periodo: los facilitadores citan lo que oy
 | 2026-11 | Deck del journey AS IS (28 láminas) | `sintesis-y-documentos/2026-11_doc_journey-as-is-deck.md` |
 | 2026-11-24 | Cruce del AS IS interno con el plan de investigación | `sintesis-y-documentos/2026-11-24_doc_cruce-as-is-vs-plan-investigacion.md` |
 | 2026-12-16 | Informe AS IS, versión 9: cómo funciona hoy el proceso de punta a punta y diecisiete dolores (solo roles) | `sintesis-y-documentos/2026-12-16_doc_informe-as-is-v9.md` |
+| 2026-12-16 | Informe AS IS, versión 10: el proceso de punta a punta con su flujo de bifurcaciones y diecisiete dolores (solo roles) | `sintesis-y-documentos/2026-12-16_doc_informe-as-is-v10.md` |
 
 ### Faltantes
 
