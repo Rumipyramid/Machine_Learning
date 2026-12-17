@@ -9,11 +9,11 @@
 
 **Solidez:** 🏛️ oficial · 📊 con método · 📰 prensa · 💬 social. **Efecto:** contradice, actualiza o amplía lo que Mu dice.
 
-*Última corrida guardada: 2026-12-15 · 6 señales en el banco · 5 vigentes en Mu.*
+*Última corrida guardada: 2026-12-17 · 8 señales en el banco · 7 vigentes en Mu.*
 
 ## Relevancia actual del diseño estratégico
 
-*Última búsqueda: 2026-12-15 · 1 señal guardada.*
+*Última búsqueda: 2026-12-17 · 2 señales guardadas.*
 
 ### B-3 · amplia · Adobe, 2026-12-09
 
@@ -23,17 +23,27 @@
 - **Efecto en Mu:** agrega algo que Mu no tenía. El nodo cita a Adobe por avisos de empleo creativo (+8%). Sus resultados no miden esa demanda: hablan del negocio de Adobe, que espera crecer poco en 2027. Sirve como contexto sobre el emisor, no como dato de demanda de diseñadores.
 - **Mu decía** (nodo diseno-estrategico-organizacional): «Adobe reporta que los avisos de empleo creativo en EE. UU. subieron 8% entre septiembre de 2025 y abril de 2026»
 - **La fuente dice:** «Adobe achieved revenue of $26.64 billion in FY2026, which represents 12% year-over-year growth as reported … Creativity subscription revenue was $3.01 billion, which represents 6% year-over-year growth … Creativity subscription revenue was $11.89 billion, which represents 9% year-over-year growth … for FY2027, we expect ending ARR to grow approximately 3%»
-- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 54 días más
+- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 52 días más
+
+### B-8 · amplia · Benedict Sheppard en Harvard Business Review, 2026-12-02
+
+- **Qué pasó:** HBR informa que en 2020 unas 40 de las 100 empresas más grandes del mundo tenían un líder de diseño en el equipo directivo, y que a mediados de 2026 serían unas 24; el autor no describe cómo contó.
+- **Quién y cuándo:** Benedict Sheppard en Harvard Business Review, 2026-12-02 · [fuente](https://hbr.org/2026/12/companies-are-cutting-design-budgets-to-pay-for-ai-and-its-costing-them)
+- **Solidez:** 📰 prensa
+- **Efecto en Mu:** agrega algo que Mu no tenía. El recorte del diseño no se queda en la capa media: según este conteo sin método declarado, también baja su presencia en la cúpula de las 100 empresas más grandes, mientras las de IA suman líderes de diseño.
+- **Nodo:** diseno-estrategico-organizacional
+- **La fuente dice:** «In 2020, around 40 of the world’s 100 largest companies had a senior design leader on the top team. … By mid-2026, research for this article suggests that number had fallen to around 24.»
+- **Estado:** encontrada el 2026-12-17 · verificada en la página el 2026-12-17 · vigente: cuenta para Mu 45 días más
 
 ## Efectividad de los nudges
 
-*Última búsqueda: 2026-12-13 · 0 señales guardadas.*
+*Última búsqueda: 2026-12-17 · 0 señales guardadas.*
 
 Buscado sin novedades que valgan la pena.
 
 ## Estado actual de la IA y la conducta humana
 
-*Última búsqueda: 2026-12-13 · 2 señales guardadas.*
+*Última búsqueda: 2026-12-17 · 3 señales guardadas.*
 
 ### B-4 · amplia · Anthropic (estudio observacional sobre sus propios usuarios: encuesta, 2026-12-02
 
@@ -43,7 +53,17 @@ Buscado sin novedades que valgan la pena.
 - **Efecto en Mu:** agrega algo que Mu no tenía. Mu puede decir que, en este estudio, cómo se usa la IA pesa más que cuánto se usa para el bienestar. Es una correlación, en usuarios de una sola empresa que estudia su propio producto.
 - **Nodo:** conducta-humano-ia
 - **La fuente dice:** «Participants who used AI more intentionally scored higher on all four wellbeing measures, most strongly on self-knowledge. … How much people used Claude.ai had no discernible link with their wellbeing … In March, 70% said life was going well or very well, similar to the US and global results»
-- **Estado:** encontrada el 2026-12-13 · verificada en la página el 2026-12-13 · vigente: cuenta para Mu 47 días más · propuesta al registro de fuentes
+- **Estado:** encontrada el 2026-12-13 · verificada en la página el 2026-12-13 · vigente: cuenta para Mu 45 días más · propuesta al registro de fuentes
+
+### B-7 · amplia · Maier, 2026-11-13
+
+- **Qué pasó:** Un experimento prerregistrado (Warwick, Bath, UCLA, UCL) halló que la gente prefiere el consejo de un chatbot y que este le da la razón más que una persona (87% vs 47%), pero las donaciones con dinero real no cambiaron: £25.8 con IA, £28.3 con persona, £30.4 sin consejo.
+- **Quién y cuándo:** Maier, Wong, Yang, Lieder y Cheung (Warwick Business School, Universidad de Bath, UCLA, UCL), preprint en arXiv, 2026-11-13 · [fuente](https://arxiv.org/pdf/2611.16667)
+- **Solidez:** 📊 con método · preprint, sin revisión por pares
+- **Efecto en Mu:** agrega algo que Mu no tenía. Que la gente prefiera y crea más al asistente de IA no basta para suponer que cambia su decisión real: en este estudio con dinero de verdad no la cambió. Medir conducta, no satisfacción declarada.
+- **Nodo:** conducta-humano-ia
+- **La fuente dice:** «87% of LLM advisors explicitly or implicitly affirmed the advisee's actions, compared to 47% of human advisors … Average donations were £25.8 (95% CI [21.9, 29.7]) in the LLM Advice, £28.3 [24.5, 32.2] in the Human Advice, and £30.4 [26.2, 34.5] in the No Advice condition. … Bayesian analyses indicated weak to moderate evidence for the null»
+- **Estado:** encontrada el 2026-12-17 · verificada en la página el 2026-12-17 · vigente: cuenta para Mu 26 días más
 
 ### B-5 · amplia · Egan, 2026-11-13
 
@@ -53,7 +73,7 @@ Buscado sin novedades que valgan la pena.
 - **Efecto en Mu:** agrega algo que Mu no tenía. Mu puede matizar la adopción de la IA: usarla no es pagarla, y quien paga deja el servicio con facilidad. Es un estudio de EE. UU. sin revisión por pares.
 - **Nodo:** conducta-humano-ia
 - **La fuente dice:** «only 2.9% of consumers pay for at least one major gen AI service … retention rates one year after an initial signup for the four major AI companies analyzed ranged from 20% to 45% … a 10% increase in price lowers demand by 46%»
-- **Estado:** encontrada el 2026-12-13 · verificada en la página el 2026-12-13 · vigente: cuenta para Mu 28 días más · propuesta al registro de fuentes
+- **Estado:** encontrada el 2026-12-13 · verificada en la página el 2026-12-13 · vigente: cuenta para Mu 26 días más · propuesta al registro de fuentes
 
 ## Novedades recientes de RIMAC
 
@@ -73,7 +93,7 @@ Buscado sin novedades que valgan la pena.
 - **Efecto en Mu:** actualiza una cifra o fecha que Mu tiene. La fase extraordinaria ya no termina en enero sino en marzo de 2027, y el evento podría durar hasta agosto: más meses de riesgo para personas y siniestros en la costa, incluida Lima.
 - **Mu decía** (nodo fenomeno-el-nino-impacto-personas): «dice que lo más probable es una magnitud extraordinaria entre setiembre de 2026 y enero de 2027»
 - **La fuente dice:** «LA MAGNITUD EXTRAORDINARIA SIN PRECEDENTES DE EL NIÑO COSTERO PODRÍA EXTENDERSE HASTA MARZO 2027 … Se espera que el evento disminuya a una magnitud fuerte entre abril y mayo, finalizando entre julio y agosto de 2027. … A partir de enero de 2027 estas condiciones se extenderían hacia la costa central y sur … El próximo Comunicado Oficial se emitirá el miércoles 30 de diciembre de 2026.»
-- **Estado:** encontrada el 2026-12-15 · verificada en la página el 2026-12-15 · vigente: cuenta para Mu 59 días más · propuesta al registro de fuentes
+- **Estado:** encontrada el 2026-12-15 · verificada en la página el 2026-12-15 · vigente: cuenta para Mu 57 días más · propuesta al registro de fuentes
 
 **En el banco, ya no cuentan para Mu (1):**
 
@@ -99,4 +119,4 @@ Buscado sin novedades que valgan la pena.
 - **Efecto en Mu:** agrega algo que Mu no tenía. Matiza la idea de que la IA persuade en silencio: el efecto encubierto fue casi nulo y el explícito, grande. Es un preprint, sin revisión por pares todavía.
 - **Mu decía** (nodo conducta-humano-ia): «la persuasión conversacional es real pero pequeña por conversación y se concentra en personas susceptibles»
 - **La fuente dice:** «In a preregistered eight-week field experiment, we randomly assigned 3,160 participants … Eight weeks of stealth persuasion shifted attitudes by 0.034 standard deviations … one overt conversation shifted them by 0.36, equivalent to 1 and 21 percentage points on a binary policy item»
-- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 40 días más · propuesta al registro de fuentes
+- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 38 días más · propuesta al registro de fuentes

@@ -36,12 +36,13 @@
 | 2026-12-11 | recuperacion | base antes del plan de calidad, con 6 preguntas trampa nuevas (motor sin navegador, corpus público) | nodo correcto 100% · fuente clave 100% · nodo esperado primero 85% · fuente clave entre las 10 primeras 84% · cobertura de fuentes clave en las 10 primeras 0.65 · posición media (MRR) 0.47 · no vigentes en las 10 primeras 6 · A-B sin resumen en las 10 primeras 36 |
 | 2026-12-11 | regresión | base: preguntas reales del artefacto (55 de usuario, sin copiarlas al repo) | 55 preguntas reales · mismo nodo entre los 3 primeros 84% · fuente citada entre las 10 primeras None% |
 | 2026-12-11 | recuperacion |  | nodo correcto 100% · fuente clave 100% · nodo esperado primero 85% · fuente clave entre las 10 primeras 84% · cobertura de fuentes clave en las 10 primeras 0.65 · posición media (MRR) 0.47 · no vigentes en las 10 primeras 6 · A-B sin resumen en las 10 primeras 36 |
+| 2026-12-17 | recuperacion | linea-base-2026-12-17 (aprobada por Alejandro) | nodo correcto 100% · fuente clave 100% · nodo esperado primero 82% · fuente clave entre las 10 primeras 80% · cobertura de fuentes clave en las 10 primeras 0.62 · posición media (MRR) 0.43 · no vigentes en las 10 primeras 6 · A-B sin resumen en las 10 primeras 37 |
 
-## Última corrida de recuperacion (2026-12-11)
+## Última corrida de recuperacion (2026-12-17)
 
 | Pregunta | Nodo correcto | Fuente clave | Puesto del nodo | Puesto de la 1.ª fuente clave | Fuentes clave en las 10 primeras | Nodos recuperados |
 |---|---|---|---|---|---|---|
-| Q01 | sí | sí | 1 | 1 | 0.8 | fenomenos-psicologicos, diseno-estrategico-organizacional, tendencias-diseno-innovacion |
+| Q01 | sí | sí | 2 | 11 | 0.0 | diseno-estrategico-organizacional, fenomenos-psicologicos, diseno-servicios-politicas-salud |
 | Q02 | sí | sí | 1 | 3 | 0.75 | fenomenos-psicologicos |
 | Q03 | sí | sí | 1 | 1 | 1.0 | fenomenos-psicologicos |
 | Q04 | sí | sí | 3 | 4 | 0.33 | diseno-sostenibilidad-circularidad, convergencia-psicologia-economia-ia, behavioral-design-estado-disciplina |
@@ -55,13 +56,13 @@
 | Q12 | sí | sí | 1 | 6 | 0.33 | conducta-humano-ia, convergencia-psicologia-economia-ia, tendencias-diseno-innovacion |
 | Q13 | sí | sí | 1 | 9 | 0.25 | convergencia-psicologia-economia-ia, fenomenos-psicologicos, evaluacion-calidad-agentes-conversacionales-ia |
 | Q14 | sí | sí | 1 | 1 | 1.0 | modelo-salud-ia-farmacias-peru |
-| Q15 | sí | sí | 1 | 1 | 0.38 | mecanismos-seguros-salud, convergencia-psicologia-economia-ia |
+| Q15 | sí | sí | 1 | 1 | 0.38 | mecanismos-seguros-salud, salud-colectiva-que-funciona, convergencia-psicologia-economia-ia |
 | Q16 | sí | — | 1 | — | — | transicion-venta-fria-a-opt-in |
 | Q17 | sí | — | 1 | — | — | diseno-espacios-ciudad, tendencias-diseno-innovacion, fenomeno-el-nino-impacto-personas |
-| Q18 | sí | — | 1 | — | — | diseno-estrategico-organizacional, tendencias-diseno-innovacion, diseno-servicios-politicas-salud |
+| Q18 | sí | — | 1 | — | — | diseno-estrategico-organizacional, diseno-producto-digital, tendencias-diseno-innovacion |
 | Q19 | sí | — | — | — | — | modelo-salud-ia-farmacias-peru, lealtad-gamificacion-recompensas-retail, diseno-producto-fisico-industrial |
 | Q20 | sí | sí | 1 | 3 | 1.0 | seguros-comportamiento-mundo-peru, mecanismos-seguros-salud, fenomeno-el-nino-impacto-personas |
-| Q21 | sí | — | 1 | — | — | diseno-estrategico-organizacional, diseno-producto-fisico-industrial, tendencias-diseno-innovacion |
+| Q21 | sí | — | 1 | — | — | diseno-estrategico-organizacional, diseno-producto-fisico-industrial |
 | Q22 | sí | sí | 1 | 6 | 0.25 | convergencia-psicologia-economia-ia, rentabilidad-modelos-seguros, fenomenos-psicologicos |
 | Q23 | sí | — | 2 | — | — | transicion-venta-fria-a-opt-in, diseno-servicios-politicas-salud, tendencias-diseno-innovacion |
 | Q24 | sí | sí | 1 | 5 | 1.0 | conducta-humano-ia, convergencia-psicologia-economia-ia, evaluacion-calidad-agentes-conversacionales-ia |
