@@ -11,3 +11,5 @@
 |---|---|---|---|---|
 | 2026-12-14 | cita | F-490 | autoría (Bai, Voelkel, Muldowney, Eichstaedt y Willer), volumen 16 y DOI 10.1038/s41467-025-61345-5 verificados contra el resumen oficial en PMC y el registro de RePEc | aplicado |
 | 2026-12-15 | cita | F-1073 | DOI 10.1016/j.ijresmar.2014.06.001 agregado; verificado contra el registro editorial de la revista en RePEc/EconPapers y el manuscrito aceptado | aplicado |
+| 2026-12-17 | lectura | F-1130 | sin_dato → completa | aplicado |
+| 2026-12-17 | cita | F-746 | año confirmado (2022) y agregados número de artículo 105690 y DOI 10.1016/j.worlddev.2021.105690, verificados contra Crossref | aplicado |

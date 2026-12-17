@@ -15,7 +15,7 @@
 | 5 | ESG como diferenciador de marca | — | — |
 | 6 | La era del "nudge de catálogo" terminó | 2026-12-11 | **Resiste con matiz:** el efecto promedio es casi nulo, no nulo (d=0,08 con sesgo severo, F-1306), y la opción por defecto es la excepción robusta (F-910). La prueba propia también falla si se detiene antes de tiempo (F-918) o mide el clic y no el resultado amplio (F-1307). Alta en no copiar efectos; Media-alta en «no hay efecto promedio»; Media en la prueba propia sin protocolo. |
 | 7 | El diseño de producto embebido (s-frame) gana sobre el nudge cosmético (i-frame) | — | — |
-| 8 | El riesgo regulatorio por contacto comercial no consentido en seguros peruanos ya no es te | — | — |
+| 8 | El riesgo regulatorio por contacto comercial no consentido en seguros peruanos ya no es te | 2026-12-17 | **Resiste con matiz:** el criterio se endureció, no se ablandó: la Sala confirmó la multa a Pacífico y fijó que tercerizar las llamadas no exime a la aseguradora (F-1392). Pero la sanción firme tardó unos 17 meses, no 7, y las multas reales van de 21 a 280 UIT, lejos del techo de 450 (F-1392, F-1393, F-118); el caso de Rímac no tiene resolución pública. Alta en el patrón; Alta → Media en la rapidez; Media en el monto esperado; P20 |
 | 9 | El modelo farmacia-frente-primario + triage IA + derivación tiene tracción estatal y de in | 2026-12-14 | **Cae en parte:** el PL 08488 tiene dictamen favorable (F-1315), no ley, y un gremio pidió archivarlo (F-1316); la red de farmacias que da escala es de un solo grupo, sancionado antes por concertar precios (F-1317); el triaje en farmacia solo tiene prueba de factibilidad (F-1318). Alta → Media en la tracción estatal; Alta en la infraestructura física. P17 |
 | 10 | El punto de fracaso más probable de un triage con IA no es la tecnología | 2026-12-15 | **Cae en parte:** sobreclamar precisión es un modo de fracaso real, pero Babylon quebró sobre todo por la economía: atrajo a los jóvenes sanos que consultan más y el pago por capitación no cubría ese uso (F-1387); los verificadores fallan hacia la cautela y mandan a consultar de más (F-1386, F-1388), y casi no hay datos de si la gente sigue el consejo. Alta → Media-alta como «punto más probable»; P18 |
 | 11 | El ciclo de rentabilidad del seguro global ya pasó su pico y el reaseguro se ablanda | 2026-12-05 | **Cae en parte:** el pico de rentabilidad ya pasó y el reaseguro se ablanda (F-1116 a F-1118, 🟠D). La jugada se sostiene al revés: comprar capacidad barata. Confianza baja a Baja/Media. |
@@ -181,3 +181,18 @@
   decidir, sí mueve. Ninguna fuente es peruana. No se pudieron abrir las páginas (KFF, RePEc y PubMed Central fuera de
   la red permitida): todo se leyó por resúmenes en resultados de búsqueda. Confianza: Alta en lo estructural; Alta →
   Media en que la educación no sirva. Predicción asociada: P19.
+
+- **2026-12-17 · tesis 8 (el riesgo por llamadas comerciales sin consentimiento ya es expediente activo).** Contraevidencia
+  buscada: multas revocadas o rebajadas en apelación, procesos que se archivan, o una norma que relaje el consentimiento.
+  En el ledger: la única voz en contra es la advertencia de un experto de que el nuevo reglamento de datos podría
+  legalizar las llamadas (F-71, prensa). En la web: no apareció ninguna revocación; al revés, la Sala de Protección al
+  Consumidor confirmó en agosto de 2026 la multa de 21,49 UIT (S/ 118.195) a Pacífico Seguros por 1.395 llamadas sin
+  consentimiento, rechazó sus constancias y dijo que «la tercerización del servicio no exime de responsabilidad al
+  proveedor» (F-1392). La Comisión multó además a Interbank con 74,88 UIT en primera instancia (F-1393). Lo que sí cae
+  es el reloj y el tamaño: de la apertura (marzo de 2025) a la sanción firme pasaron unos 17 meses, no los 7 que decía
+  la tesis, y las multas reales a aseguradoras y bancos van de 21 a 280 UIT, no el techo de 450. El caso de Rímac,
+  abierto en julio de 2025, no tiene resolución pública; una nota dice que hubo sanción en 2025, pero no da monto ni
+  número y no se pudo confirmar. No se pudieron abrir Andina ni Forbes Perú (fuera de la red permitida). Veredicto:
+  resiste con matiz. El riesgo es real y el criterio se endurece; el costo esperado es una multa chica y lenta, más la
+  medida correctiva de borrar bases, no un golpe de millones. Confianza: Alta en el patrón; Alta → Media en la rapidez;
+  Media en el monto esperado. Predicción asociada: P20.

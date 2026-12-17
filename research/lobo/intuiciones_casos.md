@@ -6738,3 +6738,30 @@ F-1214 (Ferdous, Polonsky y Bednall, *European Journal of Marketing* 55(8):2344-
 - **Conexión razonada, no forzada:** el dato es de seguros, como pide el sorteo, pero no toca ninguna tesis. Aporta los autores, el volumen y el número, que la ficha no tiene (aviso a `cronista`).
 - **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
 - **Lectura:** débil
+
+### 394. Una insignia no compra; y el resumen dice algo distinto de la ficha
+F-1084 (Farace, Montaguti, Valentini y Zammit, *Italian Journal of Marketing* 2025(4):331-354). Con datos de un e-tailer europeo, compara clientes que hicieron acciones gamificadas con clientes parecidos que no las hicieron. Según el resumen visto en resultados de búsqueda, suscribirse al boletín y escribir reseñas acortan el tiempo entre compras, pero no suben el ingreso. La ficha del registro dice que no hubo diferencia en el tiempo entre compras: las dos lecturas no calzan.
+**Heurística:** en lealtad, la métrica que se mueve primero (frecuencia, visitas) no es la que paga (ingreso por cliente). Un programa que acorta el ciclo de compra sin subir el gasto solo adelanta la misma plata. Antes de celebrar el enganche, mirar el ingreso del mismo cliente.
+- **Fuente:** F-1084 (🟡C según el ledger; emparejamiento por puntaje de propensión, un solo minorista)
+- **Leído a fondo:** 2026-12-17 (`WebSearch`; resumen del artículo vía resultados de búsqueda; Springer y el repositorio de Bolonia no abren desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la tesis 28 (lo que mueve la compra es el programa, no el juego) sin subir su confianza, porque sigue siendo un solo minorista sin asignación aleatoria. La discrepancia con la ficha va como aviso a `cronista`.
+- **Heurística madre:** 12 (Un incentivo compra conducta, no cariño, y su costo hay que medirlo)
+- **Lectura:** débil
+
+### 395. MAPFRE Perú gana más con un ratio combinado peor: la utilidad no viene de suscribir
+F-1130 (MAPFRE, presentación a analistas del primer trimestre de 2026). En la tabla por país, Perú tiene primas de 239,3 millones de euros (−1,7%), resultado atribuible que sube de 11,8 a 14,7 millones (+24%) y ratio combinado de 102,4% (+7,6 puntos): pierde en la suscripción de No Vida y aun así gana más. La misma lámina cita a Perú, con México y Colombia, como «destacada aportación» en Vida. La tabla de tipos de cambio muestra el sol a 3,988 por euro, 2,6% menos que un año antes: el sol se apreció, así que en soles la caída de primas es mayor que en euros (cálculo propio: unos −4%).
+**Heurística:** cuando una aseguradora reporta en otra moneda, primero se quita el efecto del tipo de cambio y después se lee el crecimiento. Y cuando la utilidad sube con un ratio combinado sobre 100%, la ganancia está en Vida o en las inversiones, no en el riesgo que suscribe: eso dura lo que duren las tasas.
+- **Fuente:** F-1130 (🔵B según el ledger; documento oficial, cifras trimestrales no auditadas, contabilidad local)
+- **Leído a fondo:** 2026-12-17 (texto completo del PDF oficial descargado de mapfre.com; se leyeron la tabla de Resto Latam y la de tipos de cambio)
+- **Conexión razonada, no forzada:** apoya la predicción de que en 2026 el resultado de inversiones del sistema peruano supera al técnico (P3) y el diagnóstico de ciclo de la tesis 11, con una sola aseguradora y un solo trimestre. No cambia ninguna confianza.
+- **Heurística madre:** 19 (La utilidad de un trimestre dice dónde está el ciclo, no cuánto dura)
+- **Lectura:** completa
+
+### 396. Un deducible alto baja el gasto porque se deja de consumir, no porque se compare precios
+F-1371 (Brot-Goldberg, Chandra, Handel y Kolstad, *Quarterly Journal of Economics* 132(3):1261-1318, 2017). Un empleador grande pasó a todos sus empleados de atención gratuita a un plan con deducible alto. El gasto total bajó entre 11,8% y 13,8%. Casi todo vino de usar menos atención, incluida la preventiva y la que probablemente valía; nadie aprendió a comparar precios en dos años.
+**Heurística:** el copago funciona como freno, no como educador. Si un plan de salud quiere bajar costo sin dañar la salud, el diseño tiene que distinguir lo valioso (preventiva gratis) de lo discrecional; un deducible parejo corta las dos cosas por igual.
+- **Fuente:** F-1371 (🟢A según el ledger; experimento natural, revista de primer nivel)
+- **Leído a fondo:** 2026-12-17 (ficha del registro; NBER y la revista no abren desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** toca la tesis 2 (el coaseguro y el deducible se entienden mal) por otro lado: aun sin entender el término, la gente responde al precio que ve y recorta a ciegas. Es de EE. UU. No cambia ninguna confianza.
+- **Heurística madre:** 18 (En seguros, todo diseño de producto es también un filtro de riesgo)
+- **Lectura:** débil

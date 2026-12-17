@@ -417,3 +417,6 @@
 | F-1312 | 🔵 B | 2026-12-16 | Intuición 391 — la demografía combinada segmenta tan bien como la psicografía (resumen de Emerald vía búsqueda; lectura débil) |
 | F-1341 | 🔵 B | 2026-12-16 | Intuición 392 — el Estado exige WCAG 2.2 de forma progresiva, aprobado en 2025 (ficha de gob.pe y nota de la PCM vía búsqueda; lectura débil) |
 | F-1214 | 🟢 A | 2026-12-16 | Intuición 393 — comunicación interna → identificación y satisfacción → orientación al cliente en 293 vendedores de seguros (resumen vía búsqueda; lectura débil) |
+| F-1084 | 🟡 C | 2026-12-17 | Intuición 394 — insignias y acciones gamificadas: el resumen dice que acortan el ciclo de compra sin subir el ingreso; la ficha dice que no cambian el ciclo (resumen vía búsqueda; lectura débil) |
+| F-1130 | 🔵 B | 2026-12-17 | Intuición 395 — MAPFRE Perú 1T 2026: primas −1,7% en euros (más en soles), resultado +24% con ratio combinado 102,4% (PDF oficial; lectura completa) |
+| F-1371 | 🟢 A | 2026-12-17 | Intuición 396 — el deducible alto baja el gasto 11,8%-13,8% por menos consumo, no por comparar precios (ficha; lectura débil) |

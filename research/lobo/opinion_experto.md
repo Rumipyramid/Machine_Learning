@@ -287,7 +287,7 @@ continuidad y el pago automático como opción por defecto, con salida fácil, e
   conflicto de interés del financiador del RCT antes de usarlo como prueba neutral en un deck.
 - **Actualizado:** 2026-12-10
 
-### 8. El riesgo regulatorio por contacto comercial no consentido en seguros peruanos ya no es teórico — es expediente activo, y ya tocó a Rimac directamente
+### 8. El riesgo regulatorio por contacto comercial no consentido en seguros peruanos ya no es teórico — es expediente activo, y ya tocó a Rimac directamente (matizada el 2026-12-17: el criterio se endurece, pero la sanción firme tarda más de un año y la multa real queda lejos del techo)
 INDECOPI fiscaliza con IA más de 7 millones de audios de llamadas comerciales al
 año y ya sancionó 26 empresas en 2025 por S/2.6M. Lo que cambia el cálculo de
 riesgo: **Pacífico Seguros** está bajo investigación directa (50,000 audios de su
@@ -318,15 +318,23 @@ legal de 450 UIT, no el máximo citado.
 - **Evidencia:** F-70 (🔵B, INDECOPI, escala de fiscalización), F-117 (🔵B,
   Pacífico Seguros — apertura mar-2025; resolución sep-2025 con cifras reales reconstruida vía
   `WebSearch`, todavía sin F-n propio), F-118 (🔵B, caso BBVA + texto legal),
-  F-138 (🔵B, segunda sanción BBVA); expediente propio de Rímac Seguros — verificado por convergencia de
+  F-138 (🔵B, segunda sanción BBVA), F-1392 (🔵B, Sala confirma Pacífico), F-1393 (🟡C, Interbank); expediente propio de Rímac Seguros — verificado por convergencia de
   múltiples medios (jul-2025) pero **no registrado aún en `codice.md`** como F-n propio.
-- **Confianza:** Alta en el patrón de riesgo y su escala (INDECOPI mueve de apertura a sanción en firme
-  en ~7 meses); Alta también en que el expediente de Rímac es real (convergencia de 5+ medios
+**[Reto 2026-12-17 — resiste con matiz]** No hubo multas revocadas: la Sala confirmó en agosto de 2026
+la de Pacífico (21,49 UIT, S/ 118.195, 1.395 llamadas) y fijó que tercerizar las llamadas no exime a la
+aseguradora (F-1392); Interbank recibió 74,88 UIT en primera instancia (F-1393). Pero de la apertura a la
+sanción firme pasaron unos 17 meses, no 7, y las multas reales van de 21 a 280 UIT. El caso de Rímac sigue
+sin resolución pública. Jugada: el costo esperado es una multa chica y lenta más la orden de borrar bases
+(F-138); lo caro es perder la base de contactos y la reputación, no la multa. Auditar el consentimiento de los
+call centers contratados, porque la responsabilidad no se terceriza.
+- **Confianza:** Alta en el patrón de riesgo y en que el criterio se endurece (F-1392); Media en la rapidez
+  (unos 6-7 meses a la primera instancia, unos 17 a la sanción firme); Media en el monto esperado
+  (21 a 280 UIT en los casos conocidos, no 450); Alta también en que el expediente de Rímac es real (convergencia de 5+ medios
   independientes incluida la plataforma oficial de INDECOPI), con el único tope de que aún no tiene su
   propio F-n auditable en el ledger del proyecto. La magnitud esperada de una eventual sanción se
   calibra a la baja (patrón Pacífico: ~8% del techo amenazado), sin bajar la confianza de que el riesgo
   regulatorio en sí es real y activo.
-- **Actualizado:** 2026-09-28
+- **Actualizado:** 2026-12-17
 
 ### 9. El modelo farmacia-frente-primario + triage IA + derivación tiene tracción estatal y de infraestructura real en Perú, no es apuesta especulativa (matizada el 2026-12-14: hay apetito del Estado e infraestructura, no una reforma aprobada; y el canal lo controla un solo grupo)
 Tres señales independientes convergen: (a) el Congreso tiene en debate el PL
@@ -1499,11 +1507,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 393 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 396 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 0 casos de lectura completa, 390 débiles,
+> sus casos vienen de lectura completa. Hoy: 1 casos de lectura completa, 392 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1598,10 +1606,10 @@ El cliente juzga una espera contra las que ya vivió y recuerda el pico y el cie
 ### 12. Un incentivo compra conducta, no cariño, y su costo hay que medirlo
 Los puntos, niveles, premios y juegos mueven la compra mientras duran, sobre todo en el cliente ligero o flexible. Parte del efecto es selección, el canje cuesta, bajar de nivel destruye más lealtad de la que crea subir, y un pago puede desplazar la motivación propia de quien ya actuaba por convicción.
 **Cómo se usa:** Medir el efecto neto contra un contrafactual, el costo del premio y lo que pasa al retirarlo, no solo el pico.
-- **Casos (24):** 6, 35, 94, 105, 112, 210, 215, 220, 234, 240, 243, 245, 255, 265, 273, 308, 313, 316, 317, 328, 332, 336, 337, 339
+- **Casos (25):** 6, 35, 94, 105, 112, 210, 215, 220, 234, 240, 243, 245, 255, 265, 273, 308, 313, 316, 317, 328, 332, 336, 337, 339, 394
 - **Fuentes más sólidas:** F-23 (A), F-100 (A), F-230 (A), F-337 (A), F-357 (A), F-442 (A)
-- **Solidez:** provisional — 0 de 24 casos con lectura completa
-- **Último caso:** 339 (2026-11-28)
+- **Solidez:** provisional — 0 de 25 casos con lectura completa
+- **Último caso:** 394 (2026-12-17)
 
 ### 13. La confianza se juega en el momento del dato, no en la encuesta de actitud
 La desconfianza a veces es un vacío de información y no un juicio formado. La actitud declarada hacia la privacidad no predice la conducta de compartir datos; pedirlos en pasos sube la divulgación sin cambiar la confianza. El consentimiento comercial se puede retirar a mitad de la llamada.
@@ -1646,18 +1654,18 @@ Los modelos de lenguaje imitan el promedio, fallan con ciertos grupos, aplanan l
 ### 18. En seguros, todo diseño de producto es también un filtro de riesgo
 Dar elección, fijar precio, cobertura o red de proveedores atrae a unos clientes y repele a otros. La selección adversa puede hundir al plan generoso en pocos años, y una fórmula de asignación puede dejar afuera necesidades reales. Lo bueno para quien participa no siempre es bueno para el sistema.
 **Cómo se usa:** Correr el test de selección antes que el de demanda y preguntar qué necesidad real queda fuera de la fórmula.
-- **Casos (11):** 1, 2, 16, 17, 22, 25, 28, 57, 65, 69, 163
+- **Casos (12):** 1, 2, 16, 17, 22, 25, 28, 57, 65, 69, 163, 396
 - **Fuentes más sólidas:** F-36 (A), F-82 (A), F-89 (A), F-91 (A), F-92 (A), F-97 (A)
-- **Solidez:** provisional — 0 de 11 casos con lectura completa
-- **Último caso:** 163 (2026-10-01)
+- **Solidez:** provisional — 0 de 12 casos con lectura completa
+- **Último caso:** 396 (2026-12-17)
 
 ### 19. La utilidad de un trimestre dice dónde está el ciclo, no cuánto dura
 Un combined ratio sano, un salto de utilidad o el crecimiento de un segmento pueden ser ciclo, mezcla de productos o una partida de una sola vez. La disciplina de suscripción compra tiempo, no valuación, y la dilución o el churn no publicado desmienten titulares de crecimiento.
 **Cómo se usa:** Comparar contra el año anterior y el promedio de cinco, abrir la línea que generó el número y pedir la cohorte.
-- **Casos (16):** 14, 33, 39, 43, 77, 162, 166, 172, 351, 352, 364, 370, 373, 376, 379, 382
+- **Casos (17):** 14, 33, 39, 43, 77, 162, 166, 172, 351, 352, 364, 370, 373, 376, 379, 382, 395
 - **Fuentes más sólidas:** F-198 (A), F-303 (A), F-304 (A), F-428 (A), F-449 (A), F-33 (B)
-- **Solidez:** provisional — 0 de 16 casos con lectura completa
-- **Último caso:** 382 (2026-12-13)
+- **Solidez:** provisional — 1 de 17 casos con lectura completa
+- **Último caso:** 395 (2026-12-17)
 
 ### 20. El ahorro depende del incentivo del proveedor, no del canal
 Mover volumen a un canal barato puede ser fricción disfrazada de éxito. El intermediario financia funciones de mercado, la decisión de seguros grandes la toma el hogar, y la infraestructura no sirve sin el personal que la opera.
@@ -1770,3 +1778,7 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
   con matiz**; la brecha por educación y por uso del seguro supera a la de edad, pero la educación en el momento de elegir
   sí funciona (F-1389 a F-1391). Media en «educar no sirve»; P19. Casos 391-393 (F-1312, F-1341, F-1214), lecturas débiles
   sin aportes a nodos. Avisos cerrados: F-713 y F-732 (requieren autorización).
+- **2026-12-17** — Ledger sin cambios al empezar. Reto a la tesis 8 (llamadas sin consentimiento): **resiste con matiz**; la Sala
+  confirmó la multa a Pacífico y dijo que tercerizar no exime (F-1392), pero la sanción firme tarda ~17 meses y las multas reales
+  van de 21 a 280 UIT (F-1393); P20. Casos 394-396 (F-1084, F-1130 completa, F-1371). La guardia falló ya en `main` antes de
+  tocar nada; igual se deshizo el aporte de MAPFRE Perú al nodo de seguros. Aviso de cita F-746 aplicado; F-659 requiere autorización.
