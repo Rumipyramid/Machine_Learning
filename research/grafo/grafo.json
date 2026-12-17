@@ -6961,7 +6961,7 @@
    "id": "F-746",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "El Niño and children: Medium-term effects of early-life weather shocks on cognitive and health outcomes (World Development, 150)",
+   "titulo": "El Niño and children: Medium-term effects of early-life weather shocks on cognitive and health outcomes (World Development, 150, art. 105690",
    "autor": "Aguilar, A. & Vicarelli, M.",
    "anio": "2022",
    "huerfana": false
@@ -12058,6 +12058,24 @@
    "titulo": "Show Me My Health Plans: Using a Decision Aid to Improve Decisions in the Federal Health Insurance Marketplace (*MDM Policy & Practice*, vol",
    "autor": "Politi, M. C. y colegas",
    "anio": "2016",
+   "huerfana": true
+  },
+  {
+   "id": "F-1392",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Call centers y empresas responden por llamadas comerciales: Indecopi ratifica criterio sancionador (5 de agosto de 2026; caso Pacífico Segur",
+   "autor": "Indecopi, Sala Especializada en Protección al Consumidor / El Peruano",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1393",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Indecopi sanciona a Interbank con más de S/ 400.000 por llamadas comerciales sin consentimiento (agosto de 2026)",
+   "autor": "Indecopi, Comisión de Protección al Consumidor N.° 3 / Andina, Gestión, Forbes Perú",
+   "anio": "2026",
    "huerfana": true
   }
  ],
@@ -21588,7 +21606,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-16",
+  "generado": "2026-12-17",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -22045,6 +22063,16 @@
     "AB": 3,
     "rigor": {
      "A": 3
+    }
+   },
+   {
+    "fecha": "2026-12-17",
+    "nuevas": 2,
+    "acumuladas": 1313,
+    "AB": 1,
+    "rigor": {
+     "B": 1,
+     "C": 1
     }
    }
   ],
@@ -27656,7 +27684,46 @@
      "cites": 516
     },
     "fecha": "2026-12-16",
-    "commit": "cc9aad4",
+    "commit": "4fab2cf",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1313,
+    "rigor": {
+     "B": 241,
+     "A": 423,
+     "C": 303,
+     "D": 280,
+     "?": 16,
+     "E": 50
+    },
+    "nodes": 33,
+    "outputs": 5,
+    "wikilinks": 254,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1245,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 516
+    },
+    "fecha": "2026-12-17",
+    "commit": "f42df49",
     "fuente": "git"
    }
   ],
