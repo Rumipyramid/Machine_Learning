@@ -206,7 +206,7 @@
   {
    "id": "seguros-comportamiento-mundo-peru",
    "type": "node",
-   "lines": 457,
+   "lines": 463,
    "cites": 48,
    "design": false
   },
@@ -12077,6 +12077,24 @@
    "autor": "Indecopi, Comisión de Protección al Consumidor N.° 3 / Andina, Gestión, Forbes Perú",
    "anio": "2026",
    "huerfana": true
+  },
+  {
+   "id": "F-1394",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "How Persuasive Is Personalized Advertising? A Meta-Analytic Review of Experimental Evidence (*Journal of Advertising Research*, 65(4):616-63",
+   "autor": "Yeo, S. L.; Chu, X.; Li, M. (Hong Kong Baptist University y colegas)",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1395",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Metaanálisis de los efectos de la personalización en la comunicación de marketing y modelos rivales de la paradoja de la personalización (tí",
+   "autor": "Autores no confirmados (DOI 10.1177/00222429261460888, prefijo de *Journal of Marketing*)",
+   "anio": "2026",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -21606,7 +21624,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-17",
+  "generado": "2026-12-18",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -22073,6 +22091,16 @@
     "rigor": {
      "B": 1,
      "C": 1
+    }
+   },
+   {
+    "fecha": "2026-12-18",
+    "nuevas": 2,
+    "acumuladas": 1315,
+    "AB": 2,
+    "rigor": {
+     "A": 1,
+     "B": 1
     }
    }
   ],
@@ -27723,7 +27751,46 @@
      "cites": 516
     },
     "fecha": "2026-12-17",
-    "commit": "f42df49",
+    "commit": "3822a3c",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1315,
+    "rigor": {
+     "B": 242,
+     "A": 424,
+     "C": 303,
+     "D": 280,
+     "?": 16,
+     "E": 50
+    },
+    "nodes": 33,
+    "outputs": 5,
+    "wikilinks": 254,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1245,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 516
+    },
+    "fecha": "2026-12-18",
+    "commit": "e81b4f0",
     "fuente": "git"
    }
   ],
