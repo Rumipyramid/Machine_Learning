@@ -6765,3 +6765,30 @@ F-1371 (Brot-Goldberg, Chandra, Handel y Kolstad, *Quarterly Journal of Economic
 - **Conexión razonada, no forzada:** toca la tesis 2 (el coaseguro y el deducible se entienden mal) por otro lado: aun sin entender el término, la gente responde al precio que ve y recorta a ciegas. Es de EE. UU. No cambia ninguna confianza.
 - **Heurística madre:** 18 (En seguros, todo diseño de producto es también un filtro de riesgo)
 - **Lectura:** débil
+
+### 397. Un programa de puntos es un contrato implícito: rebajarlo cuesta aunque sea legal
+F-1087 (The Takeout, 2026). Starbucks relanzó su programa el 10 de marzo de 2026 con tres niveles (Green, Gold y Reserve) según las estrellas del año anterior. Muchos socios antiguos quedaron en el nivel base y lo leyeron como un descenso; para varios, la tasa de acumulación bajó frente a la anterior de 2 estrellas por dólar, y las estrellas del nivel base siguen venciendo. La reacción en la nota y en la prensa que la recogió fue mayormente negativa; ninguna fuente da cifras de bajas o de gasto.
+**Heurística:** el cliente no lee un programa de lealtad como promoción sino como promesa. Cambiar la regla de cómo se gana pesa más que lo que se agrega arriba, y el que más se queja es el cliente ocasional que pierde valor. Antes de rediseñar un programa, calcular quién pierde y avisarle con tiempo; si no hay dato de bajas, el enojo en redes no prueba daño en ventas.
+- **Fuente:** F-1087 (🟠D según el ledger; prensa gastronómica, reacción social)
+- **Leído a fondo:** 2026-12-18 (`WebSearch`; titular y resúmenes de la nota y de la cobertura de Axios, PYMNTS y otros vía resultados de búsqueda; la página no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la tesis 28 (lo que mueve la compra es el programa bien diseñado, no el juego) desde el lado negativo: un mal rediseño también mueve, en contra. No sube su confianza: es prensa y no hay cifra de conducta.
+- **Heurística madre:** 12 (Un incentivo compra conducta, no cariño, y su costo hay que medirlo)
+- **Lectura:** débil
+
+### 398. El trimestre malo de Mapfre Perú viene después de uno muy bueno
+F-1131 (MAPFRE, presentación de resultados del primer trimestre de 2025). La página oficial da para Perú primas de 243,5 millones de euros (+20,1% en euros; +14,1% en moneda local), resultado atribuible de 11,8 millones (−3,4%) y ratio combinado de 94,8% (7,8 puntos mejor). Un año después las primas caen 1,7% en euros y el ratio sube a 102,4% (F-1130).
+**Heurística:** una variación interanual dice tanto de la base como del presente. Antes de leer una caída como deterioro, mirar si el año anterior fue de alza extraordinaria; y antes de leer un ratio combinado de 94,8% como normal, ver si fue el mejor en años.
+- **Fuente:** F-1131 (🔵B según el ledger; documento oficial, cifras trimestrales no auditadas)
+- **Leído a fondo:** 2026-12-18 (`WebFetch`; página oficial de resultados en mapfre.com; no se abrió el PDF; resumen oficial)
+- **Conexión razonada, no forzada:** matiza el diagnóstico de ciclo de la tesis 11 para Perú: parte del deterioro de 2026 es vuelta a la media tras un 2025 alto. Una aseguradora, dos trimestres; no cambia ninguna confianza. Aporte al nodo sobre seguros en Perú.
+- **Heurística madre:** 4 (Toda cifra tiene ventana, base y fecha de caducidad)
+- **Lectura:** débil
+
+### 399. La red limitada ahorra, pero el que se cambia no es un cliente cualquiera
+F-1372 (Gruber y McKnight, *American Economic Journal: Economic Policy* 8(2):219-250, 2016; DOI 10.1257/pol.20140335). El Estado de Massachusetts ofreció tres meses sin prima a sus empleados que pasaran a un plan de red limitada. Según la ficha, cerca de 10% se cambió, su gasto médico bajó en torno a 36-40% y el pagador ahorró 4,2%, sin menos acceso a atención primaria; el ahorro se concentró en quienes conservaron a su médico de cabecera.
+**Heurística:** un incentivo de entrada filtra quién se cambia. Los que aceptan son los que menos pierden: más sanos, o ya con su médico dentro de la red. El ahorro es real para el pagador, pero el 36-40% por persona no se repite si se obliga a todos a cambiar.
+- **Fuente:** F-1372 (🟢A según el ledger; cuasi experimento, revista arbitrada)
+- **Leído a fondo:** 2026-12-18 (`WebSearch`; datos de la cita y fragmento del resumen vía resultados de búsqueda; NBER respondió 403 y el repositorio del MIT no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya la tesis 17 (la rentabilidad en salud viene de gestionar el costo, no de suscribir riesgo) con un caso de red, no de canal. Es de EE. UU. y de empleo público; no cambia ninguna confianza. La ficha no tiene el DOI (aviso a `cronista`).
+- **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
+- **Lectura:** débil

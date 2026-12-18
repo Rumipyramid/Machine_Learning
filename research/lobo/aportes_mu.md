@@ -13,3 +13,5 @@
 | 2026-12-15 | cita | F-1073 | DOI 10.1016/j.ijresmar.2014.06.001 agregado; verificado contra el registro editorial de la revista en RePEc/EconPapers y el manuscrito aceptado | aplicado |
 | 2026-12-17 | lectura | F-1130 | sin_dato → completa | aplicado |
 | 2026-12-17 | cita | F-746 | año confirmado (2022) y agregados número de artículo 105690 y DOI 10.1016/j.worlddev.2021.105690, verificados contra Crossref | aplicado |
+| 2026-12-18 | lectura | F-1131 | fragmento → resumen | aplicado |
+| 2026-12-18 | nodo | F-1131 | seguros-comportamiento-mundo-peru: La base de comparación no era plana: en el 1T 2025 Mapfre Perú tuvo primas de 243,5 M€, +20,1% en euros y +14,1% en mone | aplicado |

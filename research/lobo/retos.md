@@ -29,7 +29,7 @@
 | 19 | Perfilar por motivación, no por demografía, ya no es solo elegancia de diseño | 2026-12-13 | **Cae en parte:** las dos fuentes no comparan motivación contra demografía (F-229, F-230). La demografía multivariable rinde igual que la psicográfica (F-1312), ninguna variable separa marcas competidoras (F-1313) y el ingreso sí predice el consumo de seguro de vida (F-1314). Alta → Media-baja. P16 |
 | 20 | En vida individual, el freno más caro no es la incomprensión del producto | — | — |
 | 21 | El "valor del diseño" que sostiene cualquier caso de negocio interno debe argumentarse por | — | — |
-| 22 | La personalización con IA puede reducir la conversión en vez de aumentarla cuando el dato  | — | — |
+| 22 | La personalización con IA puede reducir la conversión en vez de aumentarla cuando el dato  | 2026-12-18 | **Cae en parte:** dos metaanálisis dan efecto promedio a favor de personalizar, por relevancia y no por intrusividad (F-1394, 53 experimentos), y sin U invertida sino curva en J (F-1395, 290 estudios, solo resumen). El rebote existe, pero condicionado a privacidad visible (F-253) o consejo intrusivo (F-254); nadie lo midió con datos de salud o manejo. Alta → Media en la reducción de conversión; Alta en la sobre-confianza por explicaciones; P21 |
 | 23 | El steering hacia un canal de atención más barato (triaje remoto/telesalud) sí ahorra cost | — | — |
 | 24 | La interfaz generada dinámicamente por IA ("generative UI") ya tiene evidencia real | — | — |
 | 25 | La rentabilidad del insurtech no depende del canal digital ni de la IA | — | — |
@@ -196,3 +196,16 @@
   resiste con matiz. El riesgo es real y el criterio se endurece; el costo esperado es una multa chica y lenta, más la
   medida correctiva de borrar bases, no un golpe de millones. Confianza: Alta en el patrón; Alta → Media en la rapidez;
   Media en el monto esperado. Predicción asociada: P20.
+
+- **2026-12-18 · tesis 22 (la personalización con IA puede reducir la conversión cuando el dato es sensible).**
+  Contraevidencia buscada: que personalizar convierta en promedio y que la intrusividad no sea el mecanismo. En el
+  ledger: la tesis se apoya en un experimento de 360 personas en una revista de revisión rápida (F-253) y en un
+  experimento de campo cuyos autores no están registrados (F-254); las otras tres fuentes tratan de explicabilidad, no
+  de conversión. En la web: el metaanálisis de 53 experimentos de Yeo, Chu y Li (2025, F-1394) halla que la publicidad
+  personalizada persuade más que la genérica, con efecto modesto, y que lo explica la relevancia percibida, no la
+  intrusividad; uno de 1.536 tamaños de efecto en 290 estudios (2026, F-1395) rechaza la U invertida y describe una
+  curva en J. Veredicto: cae en parte. El rebote es real pero es la excepción y depende del contexto (privacidad a la
+  vista, inferencias que el cliente no dio); ningún estudio aísla datos de salud o de manejo. No se pudieron abrir las
+  páginas (repositorio de la universidad y espejo de la editorial fuera de la red permitida): todo se leyó por
+  resúmenes en resultados de búsqueda. Confianza: Alta → Media en la reducción de conversión; Alta en la sobre-confianza
+  por explicaciones sin verificabilidad. Predicción asociada: P21.

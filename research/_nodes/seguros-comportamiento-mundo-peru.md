@@ -4,7 +4,7 @@
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
 > Fecha de elaboración: 2026-06-21
-> Última actualización: 2026-12-11 · Versión: v1.1 (amplía alcance: mercado global por ramo)
+> Última actualización: 2026-12-18 · Versión: v1.1 (amplía alcance: mercado global por ramo)
 
 ---
 
@@ -409,6 +409,12 @@ tabla oficial de la SBS.*
   setiembre, ratio combinado de Pacífico, encuesta de confianza posterior a 2023, primas por canal y cifras de
   microseguros.
 - La pista social es la más débil: el buscador no indexa Reddit, X ni TikTok para estos términos.
+
+## 🐺 Aportes de El Lobo
+
+> Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.
+
+- **2026-12-18 · F-1131 (B) · leído en resumen oficial:** La base de comparación no era plana: en el 1T 2025 Mapfre Perú tuvo primas de 243,5 M€, +20,1% en euros y +14,1% en moneda local, con ratio combinado de 94,8%; el estancamiento de primas del 1T 2026 llega después de un año de alza fuerte, no de uno normal.
 
 ## Conexiones
 

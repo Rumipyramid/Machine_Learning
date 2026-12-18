@@ -981,9 +981,18 @@ diga lo que el cliente quiere oír o lo que el vendedor quiere vender.
   privacidad), F-242 (🟢A, meta-análisis PRISMA 90 estudios, explicabilidad → confianza moderada, no
   dominante), F-244 (🟢A, explicaciones sin verificabilidad producen sobre-confianza), F-246 (🟢A,
   explicaciones sí ayudan, pero solo en tareas difíciles)
-- **Confianza:** Alta en el mecanismo (personalización + dato sensible + baja verificabilidad =
-  riesgo de conversión, no ventaja); la extrapolación exacta a un producto de telemática/UBI peruano
-  específico es instinto razonado, no medido en Perú.
+**[Reto 2026-12-18]** La tesis exageraba el lado oscuro. En promedio, personalizar sí convierte: un metaanálisis de
+53 experimentos halla efecto modesto a favor de la publicidad personalizada, explicado por la relevancia y no por la
+intrusividad (F-1394, 🟢A), y uno de 290 estudios no encuentra la U invertida, sino una curva en J: más
+personalización, más persuasión (F-1395, 🔵B, solo resumen). El efecto contrario aparece en condiciones concretas:
+cuando la privacidad está a la vista (F-253, experimento de 360 personas en revista de revisión rápida) o el consejo
+se siente intrusivo (F-254). Ninguna fuente aísla datos de salud o de manejo, que es donde opera Rimac. La jugada
+cambia de «no personalizar con dato sensible» a «personalizar con lo que el cliente reconoce como suyo y relevante,
+y no mostrar inferencias que no dio».
+- **Confianza:** Alta → **Media** en que la personalización reduce la conversión (es la excepción, no la regla);
+  Alta en que la explicabilidad sin verificabilidad genera sobre-confianza (F-244, F-246, sin cambio); la
+  extrapolación a telemática/UBI peruana sigue siendo instinto razonado, no medido en Perú. Predicción: P21.
+  Actualizada: 2026-12-18.
 - **Actualizado:** 2026-12-09
 
 ### 23. El steering hacia un canal de atención más barato (triaje remoto/telesalud) sí ahorra costo real — pero es el mecanismo con la reactancia documentada más fuerte del sector cuando se percibe como interés del pagador, no del paciente
@@ -1507,11 +1516,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 396 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 399 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 1 casos de lectura completa, 392 débiles,
+> sus casos vienen de lectura completa. Hoy: 1 casos de lectura completa, 395 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1542,18 +1551,18 @@ Los resúmenes de una línea, incluido el propio ledger, a veces invierten el ve
 ### 4. Toda cifra tiene ventana, base y fecha de caducidad
 Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen medir periodos distintos. Las proyecciones oficiales se revisan y los conteos cambian de definición. Una tendencia histórica no se extrapola sin mirar si se está desacelerando.
 **Cómo se usa:** Decir de qué periodo es la cifra, contra qué base y cuál es su revisión más reciente. No mezclar ventanas.
-- **Casos (15):** 38, 86, 126, 138, 144, 146, 149, 175, 350, 356, 357, 359, 360, 386, 388
+- **Casos (16):** 38, 86, 126, 138, 144, 146, 149, 175, 350, 356, 357, 359, 360, 386, 388, 398
 - **Fuentes más sólidas:** F-87 (A), F-352 (A), F-433 (A), F-521 (A), F-1314 (A), F-48 (B)
-- **Solidez:** provisional — 0 de 15 casos con lectura completa
-- **Último caso:** 388 (2026-12-15)
+- **Solidez:** provisional — 0 de 16 casos con lectura completa
+- **Último caso:** 398 (2026-12-18)
 
 ### 5. Asociación no es efecto: buscar la selección y el contrafactual
 Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalonados que no controlan la tendencia del tiempo y paneles que comparan estímulos distintos: muchas cifras de impacto son selección o diseño, no efecto. Cuando dos análisis serios del mismo dato discrepan, lo honesto es decir «en disputa».
 **Cómo se usa:** ¿Con quién se compara y quién no recibió la intervención? Sin contrafactual creíble, la cifra es un techo, no un efecto.
-- **Casos (13):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393
+- **Casos (14):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393, 399
 - **Fuentes más sólidas:** F-59 (A), F-237 (A), F-420 (A), F-434 (A), F-514 (A), F-646 (A)
-- **Solidez:** provisional — 0 de 13 casos con lectura completa
-- **Último caso:** 393 (2026-12-16)
+- **Solidez:** provisional — 0 de 14 casos con lectura completa
+- **Último caso:** 399 (2026-12-18)
 
 ### 6. Laboratorio, campo y negocio son tres pruebas distintas
 Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua fría, milisegundos) puede desaparecer cuando el cliente vive el producto o cuando la decisión tiene consecuencia real. La disposición simulada sobreestima la real, y un estudio en una sola empresa puede ser riguroso por dentro y no viajar.
@@ -1606,10 +1615,10 @@ El cliente juzga una espera contra las que ya vivió y recuerda el pico y el cie
 ### 12. Un incentivo compra conducta, no cariño, y su costo hay que medirlo
 Los puntos, niveles, premios y juegos mueven la compra mientras duran, sobre todo en el cliente ligero o flexible. Parte del efecto es selección, el canje cuesta, bajar de nivel destruye más lealtad de la que crea subir, y un pago puede desplazar la motivación propia de quien ya actuaba por convicción.
 **Cómo se usa:** Medir el efecto neto contra un contrafactual, el costo del premio y lo que pasa al retirarlo, no solo el pico.
-- **Casos (25):** 6, 35, 94, 105, 112, 210, 215, 220, 234, 240, 243, 245, 255, 265, 273, 308, 313, 316, 317, 328, 332, 336, 337, 339, 394
+- **Casos (26):** 6, 35, 94, 105, 112, 210, 215, 220, 234, 240, 243, 245, 255, 265, 273, 308, 313, 316, 317, 328, 332, 336, 337, 339, 394, 397
 - **Fuentes más sólidas:** F-23 (A), F-100 (A), F-230 (A), F-337 (A), F-357 (A), F-442 (A)
-- **Solidez:** provisional — 0 de 25 casos con lectura completa
-- **Último caso:** 394 (2026-12-17)
+- **Solidez:** provisional — 0 de 26 casos con lectura completa
+- **Último caso:** 397 (2026-12-18)
 
 ### 13. La confianza se juega en el momento del dato, no en la encuesta de actitud
 La desconfianza a veces es un vacío de información y no un juicio formado. La actitud declarada hacia la privacidad no predice la conducta de compartir datos; pedirlos en pasos sube la divulgación sin cambiar la confianza. El consentimiento comercial se puede retirar a mitad de la llamada.
@@ -1782,3 +1791,7 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
   confirmó la multa a Pacífico y dijo que tercerizar no exime (F-1392), pero la sanción firme tarda ~17 meses y las multas reales
   van de 21 a 280 UIT (F-1393); P20. Casos 394-396 (F-1084, F-1130 completa, F-1371). La guardia falló ya en `main` antes de
   tocar nada; igual se deshizo el aporte de MAPFRE Perú al nodo de seguros. Aviso de cita F-746 aplicado; F-659 requiere autorización.
+- **2026-12-18** — Sin fuentes nuevas al empezar. Reto a la tesis 22 (personalizar con dato sensible baja la conversión):
+  **cae en parte**; dos metaanálisis dan efecto promedio a favor de personalizar, por relevancia y no por intrusividad
+  (entran F-1394 y F-1395); baja a Media; P21. Casos 397-399 (F-1087, F-1131, F-1372); a Mu: F-1131 leída por resumen
+  oficial y un aporte al nodo de seguros en Perú; avisos de F-687 y F-1066 cerrados sin cambios.

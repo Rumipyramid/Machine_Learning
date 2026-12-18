@@ -420,3 +420,6 @@
 | F-1084 | 🟡 C | 2026-12-17 | Intuición 394 — insignias y acciones gamificadas: el resumen dice que acortan el ciclo de compra sin subir el ingreso; la ficha dice que no cambian el ciclo (resumen vía búsqueda; lectura débil) |
 | F-1130 | 🔵 B | 2026-12-17 | Intuición 395 — MAPFRE Perú 1T 2026: primas −1,7% en euros (más en soles), resultado +24% con ratio combinado 102,4% (PDF oficial; lectura completa) |
 | F-1371 | 🟢 A | 2026-12-17 | Intuición 396 — el deducible alto baja el gasto 11,8%-13,8% por menos consumo, no por comparar precios (ficha; lectura débil) |
+| F-1087 | 🟠 D | 2026-12-18 | Intuición 397 — Starbucks relanza su programa con niveles y menor acumulación para muchos; reacción negativa sin cifras de bajas (resúmenes de prensa vía búsqueda; lectura débil) |
+| F-1131 | 🔵 B | 2026-12-18 | Intuición 398 — Mapfre Perú 1T 2025: primas 243,5 M€ (+20,1% en euros, +14,1% local), ratio combinado 94,8% (página oficial de resultados; resumen) |
+| F-1372 | 🟢 A | 2026-12-18 | Intuición 399 — red limitada en Massachusetts: ~10% se cambia con tres meses sin prima; ahorro del pagador 4,2% (ficha y cita vía búsqueda; lectura débil) |
