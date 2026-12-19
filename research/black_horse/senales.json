@@ -162,5 +162,25 @@
     "al_codice": false,
     "encontrada": "2026-12-17",
     "verificada": "2026-12-17"
+  },
+  {
+    "id": "B-9",
+    "tema_id": "estado_actual_ia_conducta_humana",
+    "nodo": "conducta-humano-ia",
+    "que": "En Corea del Sur, un grupo de diputados presentó un proyecto de ley que prohíbe diseñar chatbots para jóvenes que, sin importar lo que quieran o escriban, les den la razón o les muestren empatía una y otra vez hasta volverlos dependientes en lo emocional.",
+    "quien": "Luis Rijo en PPC Land, sobre un proyecto de ley del diputado Cho Kyoung-tae y otros nueve miembros de la Asamblea Nacional de Corea del Sur (enmienda a la ley básica de IA, enviada a comisión; aún no aprobada)",
+    "fecha_publicacion": "2026-12-19",
+    "enlace": "https://ppc.land/korean-bill-would-ban-chatbots-designed-to-make-teens-emotionally-dependent/",
+    "solidez": "prensa",
+    "que_cambia": "La adulación de la IA ya no aparece solo en juicios y estudios: en Corea se propone regular el diseño del producto por su efecto en las emociones de los jóvenes. Es un proyecto, todavía no una ley.",
+    "efecto": "amplia",
+    "nodo_dice": "",
+    "cita": "regardless of the young person's intentions or what they have entered … the very way a product or service using AI is designed in light of its effect on users' emotions",
+    "preprint": false,
+    "reemplaza": "",
+    "registro": "",
+    "al_codice": false,
+    "encontrada": "2026-12-19",
+    "verificada": "2026-12-19"
   }
 ]
