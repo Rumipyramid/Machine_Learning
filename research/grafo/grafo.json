@@ -12095,6 +12095,51 @@
    "autor": "Autores no confirmados (DOI 10.1177/00222429261460888, prefijo de *Journal of Marketing*)",
    "anio": "2026",
    "huerfana": true
+  },
+  {
+   "id": "F-1396",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Root, Inc. Q3 2026 Shareholder Letter (4 de noviembre de 2026)",
+   "autor": "Root, Inc. (SEC 8-K, carta a accionistas del 3T 2026; cifras vía resúmenes de Insurance Journal y la transcripción)",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1397",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Lemonade Q3 2026 Shareholder Letter (noviembre de 2026)",
+   "autor": "Lemonade, Inc. (SEC 8-K, carta a accionistas del 3T 2026; cifras vía resúmenes de Insurance Journal, Insurance Business y la transcripción)",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1398",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "2026 Advanced Analytics & AI Survey (P&C, EE. UU. y Canadá; nota de prensa del 19 de marzo de 2026)",
+   "autor": "WTW (Willis Towers Watson)",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1399",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Power Posing: P-Curving the Evidence (*Psychological Science*, 28(5):687-693; DOI 10.1177/0956797616658563)",
+   "autor": "Simmons, J. P.; Simonsohn, U.",
+   "anio": "2017",
+   "huerfana": true
+  },
+  {
+   "id": "F-1400",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Dominance and prestige: Meta-analytic review of experimentally induced body position effects on behavioral, self-report, and physiological d",
+   "autor": "Körner, R.; Röseler, L.; Schütz, A.; Bushman, B. J.",
+   "anio": "2022",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -21624,7 +21669,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-18",
+  "generado": "2026-12-19",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -22101,6 +22146,17 @@
     "rigor": {
      "A": 1,
      "B": 1
+    }
+   },
+   {
+    "fecha": "2026-12-19",
+    "nuevas": 5,
+    "acumuladas": 1320,
+    "AB": 4,
+    "rigor": {
+     "B": 2,
+     "C": 1,
+     "A": 2
     }
    }
   ],
@@ -27790,7 +27846,46 @@
      "cites": 516
     },
     "fecha": "2026-12-18",
-    "commit": "e81b4f0",
+    "commit": "a7fad30",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1320,
+    "rigor": {
+     "B": 244,
+     "A": 426,
+     "C": 304,
+     "D": 280,
+     "?": 16,
+     "E": 50
+    },
+    "nodes": 33,
+    "outputs": 5,
+    "wikilinks": 254,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1245,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 516
+    },
+    "fecha": "2026-12-19",
+    "commit": "33c8049",
     "fuente": "git"
    }
   ],
