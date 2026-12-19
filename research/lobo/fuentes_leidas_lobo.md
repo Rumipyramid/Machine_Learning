@@ -423,3 +423,6 @@
 | F-1087 | 🟠 D | 2026-12-18 | Intuición 397 — Starbucks relanza su programa con niveles y menor acumulación para muchos; reacción negativa sin cifras de bajas (resúmenes de prensa vía búsqueda; lectura débil) |
 | F-1131 | 🔵 B | 2026-12-18 | Intuición 398 — Mapfre Perú 1T 2025: primas 243,5 M€ (+20,1% en euros, +14,1% local), ratio combinado 94,8% (página oficial de resultados; resumen) |
 | F-1372 | 🟢 A | 2026-12-18 | Intuición 399 — red limitada en Massachusetts: ~10% se cambia con tres meses sin prima; ahorro del pagador 4,2% (ficha y cita vía búsqueda; lectura débil) |
+| F-1101 | 🟠 D | 2026-12-19 | Intuición 400 — Falabella cambia CMR Puntos por Fpuntos en Chile: mismo valor del punto, sin cifras de resultados (resúmenes de prensa vía búsqueda; lectura débil) |
+| F-1204 | 🔵 B | 2026-12-19 | Intuición 401 — APEIM NSE 2025: la búsqueda no confirma los porcentajes ni los 10,36 M de hogares de la ficha (búsqueda; lectura débil) |
+| F-1006 | 🟢 A | 2026-12-19 | Intuición 402 — octógonos en Perú: bebidas con sello de 59% a 31% y comidas de 82% a 62% en dos años (resumen vía búsqueda; lectura débil) |

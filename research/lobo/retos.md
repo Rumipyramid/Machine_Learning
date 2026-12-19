@@ -32,7 +32,7 @@
 | 22 | La personalización con IA puede reducir la conversión en vez de aumentarla cuando el dato  | 2026-12-18 | **Cae en parte:** dos metaanálisis dan efecto promedio a favor de personalizar, por relevancia y no por intrusividad (F-1394, 53 experimentos), y sin U invertida sino curva en J (F-1395, 290 estudios, solo resumen). El rebote existe, pero condicionado a privacidad visible (F-253) o consejo intrusivo (F-254); nadie lo midió con datos de salud o manejo. Alta → Media en la reducción de conversión; Alta en la sobre-confianza por explicaciones; P21 |
 | 23 | El steering hacia un canal de atención más barato (triaje remoto/telesalud) sí ahorra cost | — | — |
 | 24 | La interfaz generada dinámicamente por IA ("generative UI") ya tiene evidencia real | — | — |
-| 25 | La rentabilidad del insurtech no depende del canal digital ni de la IA | — | — |
+| 25 | La rentabilidad del insurtech no depende del canal digital ni de la IA | 2026-12-19 | **Cae en parte:** la divergencia existe pero se achica y la tesis usaba un número que la ficha ya corrigió (Root no tuvo 91,4% sino 98,2% en 2025; 97,2% en el 3T 2026, F-1396). Lemonade sigue con pérdida neta pero guía su primer EBITDA ajustado positivo (F-1397). Y «no depende de la IA» es falso como dicotomía: las aseguradoras con analítica avanzada tienen ratios 6 puntos mejores (F-1398, encuesta, asociación). Root muestra disciplina usando tecnología (deja pasar crecimiento que no rinde). Alta → Media en la divergencia; Media-baja en la causa. |
 | 26 | Ante El Niño 2026-27 el hueco de RIMAC no está en los activos corporativos sino en la liqu | — | — |
 | 27 | Las muestras sintéticas generadas por LLM sirven para ordenar hipótesis, no para estimar e | — | — |
 | 28 | En lealtad y gamificación retail, lo que mueve la compra es el programa bien diseñado, no  | — | — |
@@ -209,3 +209,20 @@
   páginas (repositorio de la universidad y espejo de la editorial fuera de la red permitida): todo se leyó por
   resúmenes en resultados de búsqueda. Confianza: Alta → Media en la reducción de conversión; Alta en la sobre-confianza
   por explicaciones sin verificabilidad. Predicción asociada: P21.
+
+- **2026-12-19 · tesis 25 (la rentabilidad del insurtech depende de la disciplina de suscripción, no del canal digital ni de
+  la IA).** Contraevidencia buscada: que la brecha entre Root y Lemonade se cierre, que la tecnología sí explique el
+  resultado, o que las cifras de la tesis no se sostengan. En el ledger: la ficha de Root (F-449) ya había sido corregida
+  el 2026-10-12: el 91,4% que cita la tesis no aparece en lo publicado; el ratio combinado neto de 2025 fue 98,2%. La
+  tesis siguió repitiendo el número viejo dos meses. En la web: Root cerró el 3T 2026 con ratio combinado neto de 97,2%
+  (102,1% un año antes) y utilidad de US$14,4 M, pero con prima −8% y una decisión explícita de dejar pasar crecimiento
+  directo que no llegaba a su umbral de retorno (F-1396). Lemonade sigue perdiendo (US$43,7 M en el trimestre), pero su
+  siniestralidad bruta de 12 meses bajó a 60% y guía su primer trimestre de EBITDA ajustado positivo (F-1397). Una
+  encuesta de WTW a 59 aseguradoras halla ratios combinados 6 puntos más bajos en las de analítica avanzada (F-1398;
+  asociación, no causa). Veredicto: cae en parte. Hay divergencia, pero de unos 100 puntos de ratio contra «casi 50»
+  que decía la tesis no queda nada: es Root apenas rentable frente a Lemonade cerca del punto de equilibrio operativo. Y
+  oponer «disciplina» a «tecnología» es falso: la disciplina se ejerce con modelos de tarifa y con la decisión de no
+  crecer donde no rinde. No se pudo abrir sec.gov (fuera de la red permitida): todo se leyó por resúmenes en resultados
+  de búsqueda que coinciden entre sí. Confianza: Alta → Media en la divergencia; Media-baja en la causa; nueva: Media en
+  que la tecnología es condición necesaria, no suficiente. Predicción asociada: P22.
+

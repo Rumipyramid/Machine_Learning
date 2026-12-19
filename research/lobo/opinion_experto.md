@@ -1083,7 +1083,7 @@ o comete un error?" — que es justo donde la evidencia dice que falla hoy.
   no para cerrar la pieza final. Confianza sin cambio.
 - **Actualizado:** 2026-12-15
 
-### 25. La rentabilidad del insurtech no depende del canal digital ni de la IA — depende de disciplina de suscripción, y hoy hay evidencia auditada de ambos signos dentro del mismo subsector
+### 25. La rentabilidad del insurtech no depende del canal digital ni de la IA — depende de disciplina de suscripción, y hoy hay evidencia auditada de ambos signos dentro del mismo subsector (matizada el 2026-12-19: la brecha se achicó a Root apenas rentable frente a Lemonade cerca del equilibrio, y la disciplina se ejerce con tecnología, no contra ella)
 La iteración 4 del node de tendencias (ampliado a "diseño e innovación") abrió un ángulo de negocio
 directo de seguros que no tenía precedente en este ledger: dos insurtechs de auto 100% digital,
 mismo modelo declarado, misma clase de evidencia (filing SEC/carta a accionistas), y resultados
@@ -1102,13 +1102,24 @@ ni antigüedad de cohorte — no se puede todavía separar "mejor suscripción" 
 F-1130, 🔵B). Una utilidad que crece con pérdida técnica es renta de inversiones, no disciplina de suscripción;
 quien la lea como éxito del negocio asegurador lee mal.
 - **Evidencia:** F-449 (🟢A/filing SEC, Root Inc. 10-Q/10-K), F-450 (🟡C/agregador sobre datos SEC +
-  carta a accionistas, Lemonade)
-- **Confianza:** Alta en que la divergencia es real y auditada (ambas fuentes se apoyan en datos de
+  carta a accionistas, Lemonade), F-1396 y F-1397 (🔵B, cartas del 3T 2026), F-1398 (🟡C, encuesta WTW)
+- **Confianza (hasta el 2026-12-19; la vigente está en el reto de abajo):** Alta en que la divergencia es real y auditada (ambas fuentes se apoyan en datos de
   filing, no en autorreporte de marketing); Media-baja en la causa — el propio node deja la pregunta
   abierta (H29) y advierte que ninguna cifra controla por mix de producto o antigüedad de cartera. Leer
   "digital = rentable" o "digital = insostenible" en cualquiera de las dos direcciones sería forzar una
   lectura que la evidencia todavía no sostiene.
-- **Actualizado:** 2026-12-09
+- **Actualizado:** 2026-12-19
+- **[Reto 2026-12-19 — cae en parte]** El 91,4% de Root que abre esta tesis no aparece en lo publicado: la ficha
+  (F-449) se corrigió el 2026-10-12 a 98,2% para 2025, y la tesis siguió repitiendo el número viejo. En el 3T 2026 Root
+  tuvo 97,2% y US$14,4 M de utilidad, con prima −8% y una decisión explícita de no crecer en el canal directo donde el
+  retorno no alcanzaba (F-1396). Lemonade sigue perdiendo (US$43,7 M en el trimestre) pero su siniestralidad de 12 meses
+  bajó a 60% y guía su primer EBITDA ajustado positivo (F-1397). La brecha de «casi 50 puntos» ya no existe: queda una
+  apenas rentable y otra cerca del equilibrio operativo. Y la dicotomía falla: las aseguradoras con analítica avanzada
+  tienen ratios 6 puntos mejores (F-1398, 59 aseguradoras, asociación). **La jugada reformulada:** la tecnología es
+  condición necesaria y no suficiente; lo que separa es usarla para decir que no (tarifar fino y renunciar a crecer
+  donde no rinde). Para RIMAC: medir a un socio insurtech por ratio combinado y por la prima que rechaza, no por su
+  capa de IA. **Confianza:** Alta → Media en la divergencia; Media-baja en la causa; Media en «necesaria, no
+  suficiente». Predicción: P22.
 - **[Matiz 2026-10-04]** F-481/F-509/F-510 (Q2 2026): Root 92,1% pero prima −1%, acción −10%; Lemonade loss ratio
   bruto 60% (7 pp de desarrollo favorable) con pérdida neta de US$43 M y acción −24%. El mercado exige crecimiento
   rentable, no solo ratio sano. Confianza sin cambio (Alta en divergencia, Media-baja en causa).
@@ -1516,11 +1527,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 399 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 402 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 1 casos de lectura completa, 395 débiles,
+> sus casos vienen de lectura completa. Hoy: 1 casos de lectura completa, 398 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1543,10 +1554,10 @@ Un efecto promedio puede mezclar segmentos que se mueven en direcciones opuestas
 ### 3. Seguir el número hasta la página donde vive
 Los resúmenes de una línea, incluido el propio ledger, a veces invierten el veredicto, juntan dos estudios bajo una URL, atribuyen mal al autor o repiten cifras que no están en la fuente, como el «70% de los cambios fracasa» o el «duplica la retención». Un mito puede sobrevivir décadas a su refutación si a alguien le conviene.
 **Cómo se usa:** Antes de citar, abrir la fuente primaria y ubicar el número. Si no aparece, es eco de cita.
-- **Casos (19):** 9, 19, 79, 97, 104, 115, 128, 130, 134, 137, 143, 153, 156, 158, 168, 179, 270, 281, 347
+- **Casos (20):** 9, 19, 79, 97, 104, 115, 128, 130, 134, 137, 143, 153, 156, 158, 168, 179, 270, 281, 347, 401
 - **Fuentes más sólidas:** F-16 (A), F-17 (A), F-57 (A), F-65 (A), F-66 (A), F-83 (A)
-- **Solidez:** provisional — 0 de 19 casos con lectura completa
-- **Último caso:** 347 (2026-12-01)
+- **Solidez:** provisional — 0 de 20 casos con lectura completa
+- **Último caso:** 401 (2026-12-19)
 
 ### 4. Toda cifra tiene ventana, base y fecha de caducidad
 Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen medir periodos distintos. Las proyecciones oficiales se revisan y los conteos cambian de definición. Una tendencia histórica no se extrapola sin mirar si se está desacelerando.
@@ -1591,10 +1602,10 @@ Los marcos con nombre propio (CFIR, design thinking, cognición encarnada), las 
 ### 9. Informar no convierte: la estructura y la tarea sí
 Explicar mejor sube la comprensión, no la compra, y el fracaso de la divulgación se repite en muchas industrias. Lo que mueve la conducta es estructurar la comparación o hacer que el cliente opere con sus propios números. Cuando conviene que el cliente escrute antes de decidir, la fricción deliberada sirve más que la claridad.
 **Cómo se usa:** Si la palanca propuesta es «explicar mejor», preguntar qué conducta cambia y con qué evidencia.
-- **Casos (12):** 4, 44, 52, 63, 73, 88, 117, 150, 164, 176, 378, 387
+- **Casos (13):** 4, 44, 52, 63, 73, 88, 117, 150, 164, 176, 378, 387, 402
 - **Fuentes más sólidas:** F-3 (A), F-6 (A), F-9 (A), F-10 (A), F-19 (A), F-225 (A)
-- **Solidez:** provisional — 0 de 12 casos con lectura completa
-- **Último caso:** 387 (2026-12-14)
+- **Solidez:** provisional — 0 de 13 casos con lectura completa
+- **Último caso:** 402 (2026-12-19)
 
 ### 10. Los sesgos existen, pero su tamaño depende del menú, del cliente y de la moneda
 El ancla, el efecto certeza, el encuadre, la aversión a la pérdida, el sesgo del presente y la comparación por proporción operan, pero sin magnitud fija. Cambian con el tiempo para decidir, con lo que sabe el cliente, con el rango de opciones mostrado y con si se mide en dinero o en esfuerzo. Un aviso de que la cifra es «referencial» no neutraliza el ancla.
@@ -1615,10 +1626,10 @@ El cliente juzga una espera contra las que ya vivió y recuerda el pico y el cie
 ### 12. Un incentivo compra conducta, no cariño, y su costo hay que medirlo
 Los puntos, niveles, premios y juegos mueven la compra mientras duran, sobre todo en el cliente ligero o flexible. Parte del efecto es selección, el canje cuesta, bajar de nivel destruye más lealtad de la que crea subir, y un pago puede desplazar la motivación propia de quien ya actuaba por convicción.
 **Cómo se usa:** Medir el efecto neto contra un contrafactual, el costo del premio y lo que pasa al retirarlo, no solo el pico.
-- **Casos (26):** 6, 35, 94, 105, 112, 210, 215, 220, 234, 240, 243, 245, 255, 265, 273, 308, 313, 316, 317, 328, 332, 336, 337, 339, 394, 397
+- **Casos (27):** 6, 35, 94, 105, 112, 210, 215, 220, 234, 240, 243, 245, 255, 265, 273, 308, 313, 316, 317, 328, 332, 336, 337, 339, 394, 397, 400
 - **Fuentes más sólidas:** F-23 (A), F-100 (A), F-230 (A), F-337 (A), F-357 (A), F-442 (A)
-- **Solidez:** provisional — 0 de 26 casos con lectura completa
-- **Último caso:** 397 (2026-12-18)
+- **Solidez:** provisional — 0 de 27 casos con lectura completa
+- **Último caso:** 400 (2026-12-19)
 
 ### 13. La confianza se juega en el momento del dato, no en la encuesta de actitud
 La desconfianza a veces es un vacío de información y no un juicio formado. La actitud declarada hacia la privacidad no predice la conducta de compartir datos; pedirlos en pasos sube la divulgación sin cambiar la confianza. El consentimiento comercial se puede retirar a mitad de la llamada.
@@ -1795,3 +1806,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
   **cae en parte**; dos metaanálisis dan efecto promedio a favor de personalizar, por relevancia y no por intrusividad
   (entran F-1394 y F-1395); baja a Media; P21. Casos 397-399 (F-1087, F-1131, F-1372); a Mu: F-1131 leída por resumen
   oficial y un aporte al nodo de seguros en Perú; avisos de F-687 y F-1066 cerrados sin cambios.
+- **2026-12-19** — Ledger sin cambios al empezar. Reto a la tesis 25 (insurtech: disciplina, no tecnología): **cae en parte**; el
+  91,4% de Root ya estaba corregido a 98,2%, la brecha con Lemonade se achicó y la analítica sí se asocia a mejores ratios (entran
+  F-1396 a F-1398); Alta → Media; P22. Casos 400-402 (F-1101, F-1204, F-1006), lecturas débiles sin aportes a nodos. Avisos de F-1079 y F-698 aplicados (entran F-1399 y F-1400).

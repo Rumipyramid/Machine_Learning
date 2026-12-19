@@ -6792,3 +6792,30 @@ F-1372 (Gruber y McKnight, *American Economic Journal: Economic Policy* 8(2):219
 - **Conexión razonada, no forzada:** apoya la tesis 17 (la rentabilidad en salud viene de gestionar el costo, no de suscribir riesgo) con un caso de red, no de canal. Es de EE. UU. y de empleo público; no cambia ninguna confianza. La ficha no tiene el DOI (aviso a `cronista`).
 - **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
 - **Lectura:** débil
+
+### 400. Cambiar el nombre del programa no es cambiar el programa
+F-1101 (Peru Retail, 2026). Grupo Falabella cambió CMR Puntos por Fpuntos en Chile en setiembre de 2026, con show de drones incluido. Según la prensa, el punto vale lo mismo (1 peso al canjear), se acumula con las mismas tarjetas, el saldo pasó solo y las tarjetas premium duplican o triplican puntos; la red une tienda, banco, Sodimac y Tottus con más de 100 socios. Un mes antes, cambios en la acumulación de CMR Puntos generaron dudas en redes y un oficio del Sernac. Ninguna fuente da cifras de socios activos, canje o gasto tras el cambio.
+**Heurística:** un relanzamiento de marca encima de un recorte de reglas es la jugada clásica para que el cliente mire el logo y no la tasa de acumulación. Antes de leer un programa «renovado» como mejora, comparar cuánto se gana por cada sol antes y después, y por tipo de cliente.
+- **Fuente:** F-1101 (🟠D según el ledger; prensa, intención declarada sin resultados)
+- **Leído a fondo:** 2026-12-19 (`WebSearch`; resúmenes de Peru Retail, The Clinic, Chócale, T13 y BioBío vía resultados de búsqueda; las páginas no se abrieron; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la tesis 28 (lo que mueve la compra es el diseño del programa, no el juego) solo como ejemplo de dónde está la palanca: en las reglas, no en la marca. Sigue sin haber prueba causal en LatAm (P7). No cambia ninguna confianza.
+- **Heurística madre:** 12 (Un incentivo compra conducta, no cariño, y su costo hay que medirlo)
+- **Lectura:** débil
+
+### 401. Antes de calibrar con una cifra oficial, encontrar la tabla donde vive
+F-1204 (APEIM, Niveles Socioeconómicos 2025). La ficha dice que se leyó el informe completo y da NSE A 1,0%, B 9,4%, C 28,1%, D 31,3% y E 30,2% para el Perú, y 10,36 millones de hogares. La búsqueda de hoy no encontró esas cifras: una columna sobre la edición 2025 habla de unos 9,6 millones de hogares y 3,2 millones en Lima, y el 9,4% de B coincide con una tabla nacional de 2012. Puede ser que la columna redondee o use otra base; no se pudo abrir el PDF de APEIM.
+**Heurística:** cuando una cifra calibra un modelo (aquí, el reparto de NSE por región del generador de personas sintéticas), una discrepancia de 8% en el total de hogares no se resuelve con otra búsqueda, sino abriendo el documento. Hasta entonces, la cifra se usa con la fecha y la base escritas al lado.
+- **Fuente:** F-1204 (🔵B según el ledger; gremio metodológico sobre la ENAHO)
+- **Leído a fondo:** 2026-12-19 (`WebSearch`; columna de Peru21 y documentos de Ipsos vía resultados de búsqueda; apeim.com.pe no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** toca la tesis 19 (motivación frente a demografía) por la base: si la demografía del generador está mal anclada, compararla con la motivación sale sesgado. No cambia ninguna confianza; queda aviso a `cronista` para confirmar el total de hogares contra el PDF.
+- **Heurística madre:** 3 (Seguir el número hasta la página donde vive)
+- **Lectura:** débil
+
+### 402. Una regla de etiquetado cambia al fabricante antes que al comprador
+F-1006 (Saavedra-Garcia, Meza-Hernández, Diez-Canseco y Smith Taillie, *International Journal of Environmental Research and Public Health* 20(1):424, DOI 10.3390/ijerph20010424). Siguieron 94 alimentos y bebidas procesados más vendidos del Perú antes de los octógonos, a los cuatro meses y a los dos años. Las bebidas que llevarían sello bajaron de 59% a 31% y las comidas de 82% a 62%; bajó el azúcar en bebidas y la grasa saturada en comidas, y subió el uso de edulcorantes no calóricos.
+**Heurística:** una regla que obliga a mostrar algo en el empaque trabaja primero sobre quien diseña el producto, que reformula para no cargar el sello. Para un regulador o una aseguradora, el efecto más rápido de la transparencia obligatoria puede estar en la oferta, no en la decisión del cliente; y la oferta busca el borde del umbral (edulcorantes).
+- **Fuente:** F-1006 (🟢A según el ledger; estudio longitudinal, revista arbitrada)
+- **Leído a fondo:** 2026-12-19 (`WebSearch`; resumen y datos de la cita vía resultados de búsqueda; PMC y MDPI no se abrieron desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** matiza la tesis 1 (la divulgación genérica convierte poco): aunque mueva poco al comprador, una divulgación obligatoria puede cambiar el producto. Es de alimentos, no de seguros; no cambia ninguna confianza. La ficha no tiene volumen ni DOI (aviso a `cronista`).
+- **Heurística madre:** 9 (Informar no convierte: la estructura y la tarea sí)
+- **Lectura:** débil
