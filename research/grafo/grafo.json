@@ -12140,6 +12140,60 @@
    "autor": "Körner, R.; Röseler, L.; Schütz, A.; Bushman, B. J.",
    "anio": "2022",
    "huerfana": true
+  },
+  {
+   "id": "F-1401",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Buying Data from Consumers: The Impact of Monitoring in U.S. Auto Insurance (NBER Working Paper 29096)",
+   "autor": "Jin, Y.; Vasserman, S.",
+   "anio": "2021",
+   "huerfana": true
+  },
+  {
+   "id": "F-1402",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Adverse Selection and Inertia in Health Insurance Markets: When Nudging Hurts (*American Economic Review* 103(7):2643-2682; DOI 10.1257/aer.",
+   "autor": "Handel, B. R.",
+   "anio": "2013",
+   "huerfana": true
+  },
+  {
+   "id": "F-1403",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Sensor Data and Behavioral Tracking: Does Usage-Based Auto Insurance Benefit Drivers? (*Marketing Science* 38(1):21-43; DOI 10.1287/mksc.201",
+   "autor": "Soleymanian, M.; Weinberg, C. B.; Zhu, T.",
+   "anio": "2019",
+   "huerfana": true
+  },
+  {
+   "id": "F-1404",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Let's Be Honest About the Attraction Effect (*Journal of Marketing Research* 51(4):520-525; DOI 10.1509/jmr.14.0208)",
+   "autor": "Huber, J.; Payne, J. W.; Puto, C.",
+   "anio": "2014",
+   "huerfana": true
+  },
+  {
+   "id": "F-1405",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The SPE Remains Debunked: A Reply to Zimbardo and Haney (2020) (preprint en PsyArXiv; revista no confirmada)",
+   "autor": "Le Texier, T.",
+   "anio": "2020",
+   "huerfana": true
+  },
+  {
+   "id": "F-1406",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Time slows down during accidents (*Frontiers in Psychology* 3:196; DOI 10.3389/fpsyg.2012.00196)",
+   "autor": "Arstila, V.",
+   "anio": "2012",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -21669,7 +21723,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-19",
+  "generado": "2026-12-20",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -22157,6 +22211,17 @@
      "B": 2,
      "C": 1,
      "A": 2
+    }
+   },
+   {
+    "fecha": "2026-12-20",
+    "nuevas": 6,
+    "acumuladas": 1326,
+    "AB": 4,
+    "rigor": {
+     "B": 1,
+     "A": 3,
+     "C": 2
     }
    }
   ],
@@ -27885,7 +27950,46 @@
      "cites": 516
     },
     "fecha": "2026-12-19",
-    "commit": "33c8049",
+    "commit": "1173ef3",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1326,
+    "rigor": {
+     "B": 245,
+     "A": 429,
+     "C": 306,
+     "D": 280,
+     "?": 16,
+     "E": 50
+    },
+    "nodes": 33,
+    "outputs": 5,
+    "wikilinks": 254,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1245,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 516
+    },
+    "fecha": "2026-12-20",
+    "commit": "3328976",
     "fuente": "git"
    }
   ],
