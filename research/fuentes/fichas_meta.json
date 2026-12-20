@@ -1,7 +1,7 @@
 {
  "_nota": "Metadatos de calidad de cada ficha de research/fuentes/codice.md. Los genera research/grafo/fichas_meta.py: todo campo que no esté en 'revisado' lo calculó una regla por palabras clave y puede estar mal. Para fijar un valor a mano, edítalo y agrega el nombre del campo a 'revisado'; prellenar no lo vuelve a tocar.",
  "version": 1,
- "generado": "2026-12-19",
+ "generado": "2026-12-20",
  "fichas": {
   "F-1": {
    "lectura": "ficha",
@@ -19168,6 +19168,94 @@
    "revisado": []
   },
   "F-1400": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1401": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1402": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1403": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1404": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "diseno",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1405": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1406": {
    "lectura": "fragmento",
    "contexto": "global",
    "temas": [

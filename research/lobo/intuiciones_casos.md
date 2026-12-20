@@ -6819,3 +6819,30 @@ F-1006 (Saavedra-Garcia, Meza-Hernández, Diez-Canseco y Smith Taillie, *Interna
 - **Conexión razonada, no forzada:** matiza la tesis 1 (la divulgación genérica convierte poco): aunque mueva poco al comprador, una divulgación obligatoria puede cambiar el producto. Es de alimentos, no de seguros; no cambia ninguna confianza. La ficha no tiene volumen ni DOI (aviso a `cronista`).
 - **Heurística madre:** 9 (Informar no convierte: la estructura y la tarea sí)
 - **Lectura:** débil
+
+### 403. Una cifra de tamaño pegada a una nota de resultados no es del mismo trimestre
+F-1099 (Peru Retail, 2020). La nota de resultados del 3T 2020 dice que los ingresos de Inkafarma y Mifarma subieron 9,6% (S/ 123 millones), con ventas en tiendas comparables +8,6%, margen bruto de 34,5% por más venta de productos de menor margen en plena COVID-19, y 991 locales de Mifarma y 1.134 de Inkafarma. La cifra de «más de 12 millones de suscriptores» del Monedero del Ahorro no está en esa nota: viene de una de junio de 2020. Ninguna fuente separa cuánto de la venta aporta la tarjeta.
+**Heurística:** cuando una ficha junta una cifra de tamaño del programa con el crecimiento de un trimestre, el lector une las dos como causa y efecto. Antes de usar un programa de lealtad como prueba de que funciona, separar de qué fecha es cada número y preguntar qué habría vendido la cadena sin la tarjeta; en 2020, la pandemia sola explica un salto de farmacias.
+- **Fuente:** F-1099 (🟠D según el ledger; prensa especializada)
+- **Leído a fondo:** 2026-12-20 (`WebSearch`; resúmenes de Peru Retail vía resultados de búsqueda; la página no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la tesis 28 (lo que mueve la compra es el programa, no el juego) solo en lo que no prueba: tamaño sin efecto. Sigue sin prueba causal en el Perú (P7). No cambia ninguna confianza; aviso a `cronista` por la fecha de la cifra.
+- **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
+- **Lectura:** débil
+
+### 404. Un diagnóstico por entrevistas ordena el mercado; no lo mide
+F-1239 (PNUD Perú e IRFF, 2026). El diagnóstico de microseguros se publicó el 24 de marzo de 2026. Se hizo con fuentes primarias y secundarias, 22 entrevistas a actores del mercado y una sesión de diálogo sobre los hallazgos. Cubre el perfil de riesgo de desastres del Perú, la regulación y protección al consumidor, segmentos y barreras de demanda, y la oferta, canales y productos; deja fuera los productos de salud. La búsqueda no devolvió ninguna cifra de asegurados ni de crecimiento.
+**Heurística:** un informe de organismo multilateral hecho con 22 entrevistas da el mapa de quién juega y qué frena, no el tamaño del mercado ni el efecto de nada. Sirve para elegir dónde mirar; para una cifra de penetración o de precio hay que ir al boletín de la SBS.
+- **Fuente:** F-1239 (🔵B según el ledger; informe institucional)
+- **Leído a fondo:** 2026-12-20 (`WebSearch`; descripción de la página del PNUD vía resultados de búsqueda; undp.org no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** toca la tesis 4 (el seguro sísmico es una categoría casi vacía) y la 26 (El Niño se cubre por B2B2C): el foco del PNUD en desastres confirma dónde está el hueco, pero sin cifras no sube ninguna confianza. Aviso a `cronista` por fecha y método.
+- **Heurística madre:** 8 (Un marco, un mapa o una revisión no son un efecto)
+- **Lectura:** débil
+
+### 405. «Diez veces más» suele ser una razón de probabilidades
+F-1391 (Politi y colegas, *MDM Policy & Practice*, 2016). En un ensayo con 328 personas de Missouri, la herramienta Show Me My Health Plans frente a HealthCare.gov dio OR 2,52 (IC 95% 1,58-4,01) en comprensión de términos de seguro, pero no fue significativa en estimar el costo de la atención (OR 1,48; 0,92-2,36). Sus usuarios eligieron un plan plata u oro con OR 10,32 (5,94-17,95); el conocimiento objetivo fue 78 contra 62 y la confianza en la elección 3,5 contra 2,9.
+**Heurística:** cuando un resumen dice «10 veces más probable», casi siempre es una razón de probabilidades, que exagera mucho el riesgo relativo si el resultado es común. Antes de llevarlo a un caso de negocio, pedir los porcentajes de cada grupo. Y mirar qué medida falló: aquí la ayuda enseñó vocabulario, no a calcular cuánto se va a pagar, que es lo que decide la elección.
+- **Fuente:** F-1391 (🟢A según el ledger; ensayo aleatorizado)
+- **Leído a fondo:** 2026-12-20 (`WebSearch`; tabla 3 y resumen vía resultados de búsqueda; PMC y la editorial no abren desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** matiza la tesis 3 (una ayuda en el momento de elegir mejora la comprensión) y la 2 (el error de elección está en el costo): la ayuda movió términos y elección de nivel, no la estimación de costo. No cambia confianzas; aviso a `cronista` porque la ficha lee el OR como «veces más a menudo».
+- **Heurística madre:** 3 (Seguir el número hasta la página donde vive)
+- **Lectura:** débil

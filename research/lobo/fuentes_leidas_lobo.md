@@ -426,3 +426,6 @@
 | F-1101 | 🟠 D | 2026-12-19 | Intuición 400 — Falabella cambia CMR Puntos por Fpuntos en Chile: mismo valor del punto, sin cifras de resultados (resúmenes de prensa vía búsqueda; lectura débil) |
 | F-1204 | 🔵 B | 2026-12-19 | Intuición 401 — APEIM NSE 2025: la búsqueda no confirma los porcentajes ni los 10,36 M de hogares de la ficha (búsqueda; lectura débil) |
 | F-1006 | 🟢 A | 2026-12-19 | Intuición 402 — octógonos en Perú: bebidas con sello de 59% a 31% y comidas de 82% a 62% en dos años (resumen vía búsqueda; lectura débil) |
+| F-1099 | 🟠 D | 2026-12-20 | Intuición 403 — Inkafarma y Mifarma 3T 2020: ingresos +9,6%; la cifra de 12 M de suscriptores es de junio de 2020 (búsqueda; lectura débil) |
+| F-1239 | 🔵 B | 2026-12-20 | Intuición 404 — diagnóstico de microseguros del PNUD: 24-mar-2026, 22 entrevistas, foco en desastres, sin cifras (búsqueda; lectura débil) |
+| F-1391 | 🟢 A | 2026-12-20 | Intuición 405 — Show Me My Health Plans: OR 2,52 en términos, sin efecto en costos, OR 10,32 plata u oro (tabla vía búsqueda; lectura débil) |

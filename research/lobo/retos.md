@@ -14,7 +14,7 @@
 | 4 | La brecha de aseguramiento sísmico en Perú es una categoría de producto casi vacía | — | — |
 | 5 | ESG como diferenciador de marca | — | — |
 | 6 | La era del "nudge de catálogo" terminó | 2026-12-11 | **Resiste con matiz:** el efecto promedio es casi nulo, no nulo (d=0,08 con sesgo severo, F-1306), y la opción por defecto es la excepción robusta (F-910). La prueba propia también falla si se detiene antes de tiempo (F-918) o mide el clic y no el resultado amplio (F-1307). Alta en no copiar efectos; Media-alta en «no hay efecto promedio»; Media en la prueba propia sin protocolo. |
-| 7 | El diseño de producto embebido (s-frame) gana sobre el nudge cosmético (i-frame) | — | — |
+| 7 | El diseño de producto embebido (s-frame) gana sobre el nudge cosmético (i-frame) | 2026-12-20 | **Resiste con matiz:** rediseñar el producto sí cambia la conducta (frenadas bruscas, puntaje y 30% más seguro mientras se monitorea, F-1403, F-1401), pero buena parte del valor de la telemática es selección: entran los que ya manejan mejor (F-1401), y solo un ensayo (F-23) mide que el efecto dure sin monitoreo. Y en seguros la opción por defecto retiene por inercia: la misma inercia que retiene deja a la gente en planes malos, y quitarla puede empeorar la selección adversa (F-1402). Alta en el cambio de conducta; Alta → Media en que persista; nueva: Media en que el valor sea más selección que conducta; P23 |
 | 8 | El riesgo regulatorio por contacto comercial no consentido en seguros peruanos ya no es te | 2026-12-17 | **Resiste con matiz:** el criterio se endureció, no se ablandó: la Sala confirmó la multa a Pacífico y fijó que tercerizar las llamadas no exime a la aseguradora (F-1392). Pero la sanción firme tardó unos 17 meses, no 7, y las multas reales van de 21 a 280 UIT, lejos del techo de 450 (F-1392, F-1393, F-118); el caso de Rímac no tiene resolución pública. Alta en el patrón; Alta → Media en la rapidez; Media en el monto esperado; P20 |
 | 9 | El modelo farmacia-frente-primario + triage IA + derivación tiene tracción estatal y de in | 2026-12-14 | **Cae en parte:** el PL 08488 tiene dictamen favorable (F-1315), no ley, y un gremio pidió archivarlo (F-1316); la red de farmacias que da escala es de un solo grupo, sancionado antes por concertar precios (F-1317); el triaje en farmacia solo tiene prueba de factibilidad (F-1318). Alta → Media en la tracción estatal; Alta en la infraestructura física. P17 |
 | 10 | El punto de fracaso más probable de un triage con IA no es la tecnología | 2026-12-15 | **Cae en parte:** sobreclamar precisión es un modo de fracaso real, pero Babylon quebró sobre todo por la economía: atrajo a los jóvenes sanos que consultan más y el pago por capitación no cubría ese uso (F-1387); los verificadores fallan hacia la cautela y mandan a consultar de más (F-1386, F-1388), y casi no hay datos de si la gente sigue el consejo. Alta → Media-alta como «punto más probable»; P18 |
@@ -226,3 +226,20 @@
   de búsqueda que coinciden entre sí. Confianza: Alta → Media en la divergencia; Media-baja en la causa; nueva: Media en
   que la tecnología es condición necesaria, no suficiente. Predicción asociada: P22.
 
+- **2026-12-20 · tesis 7 (el diseño de producto embebido gana sobre el nudge cosmético; la telemática tiene techo de
+  confianza).** Contraevidencia buscada: que el efecto de la telemática sea selección y no cambio de conducta, que no
+  dure al quitar el monitoreo, o que la opción por defecto en seguros dañe. En el ledger: la persistencia descansa en
+  un solo ensayo (F-23, re-registrado como F-442), con financiador sin verificar, y que prueba retroalimentación más
+  premio, no una prima real; el techo de confianza, en dos notas de prensa (F-166, F-167). En la web: con datos de una
+  aseguradora de EE. UU., Jin y Vasserman (2021, F-1401) hallan que los conductores más seguros se autoseleccionan en el
+  monitoreo y que quienes entran manejan 30% más seguro mientras los vigilan; la adopción es baja por rechazo a la
+  vigilancia. Soleymanian, Weinberg y Zhu (2019, F-1403) confirman menos frenadas bruscas tras adoptar, medidas durante
+  el monitoreo. Handel (2013, F-1402) muestra la otra cara de la opción por defecto: la inercia en seguros de salud es
+  grande, y reducirla mejora cada elección pero agrava la selección adversa y duplica la pérdida de bienestar cuando los
+  precios se ajustan. Veredicto: resiste con matiz. El s-frame cambia la conducta, pero para la aseguradora la ganancia
+  de la telemática viene sobre todo de quién entra, y la persistencia sin monitoreo sigue colgando de un estudio. La
+  inercia que hace funcionar el defecto en la renovación es la misma que encierra a la gente en planes malos: es palanca
+  de retención y también de riesgo regulatorio. No se pudieron abrir NBER, PubMed ni las editoriales (fuera de la red
+  permitida): todo se leyó por resúmenes en resultados de búsqueda. Confianza: Alta en el cambio de conducta donde se
+  adopta; Alta → Media en que persista sin monitoreo; nueva: Media en que el valor sea más selección que conducta.
+  Predicción asociada: P23.

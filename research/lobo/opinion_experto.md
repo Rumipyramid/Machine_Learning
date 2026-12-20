@@ -235,7 +235,7 @@ que cae es la versión ingenua de la prueba propia, no la tesis.
   sea suficiente sin protocolo: sin registro previo y sin resultado amplio, repite los errores del paper.
 - **Actualizado:** 2026-12-11 (reto)
 
-### 7. El diseño de producto embebido (s-frame) gana sobre el nudge cosmético (i-frame) — pero la telemática tiene techo de confianza incluso donde funciona
+### 7. El diseño de producto embebido (s-frame) gana sobre el nudge cosmético (i-frame) — pero la telemática tiene techo de confianza incluso donde funciona (matizada el 2026-12-20: la conducta cambia, pero el valor de la telemática es sobre todo selección y la persistencia cuelga de un solo ensayo)
 El caso UBI (seguro por uso) con outcome telemático real —no autoreportado—
 prueba que rediseñar el producto (pricing dinámico + feedback) cambia conducta de
 manejo medible: velocidad -11-13%, frenadas bruscas -16-21%. Matiz nuevo: incluso
@@ -279,13 +279,22 @@ continuidad y el pago automático como opción por defecto, con salida fácil, e
 - **Evidencia:** F-19 (🟢A, marco i-frame/s-frame), F-23 (🟢A, RCT de campo
   telemático, N=1,449, preregistrado — re-registrado también como F-442, mismo estudio),
   F-166/F-167 (🟠D, techo de adopción/confianza en UK), F-1195 a F-1197 (🟢A, opción por defecto),
-  F-1211 (🟢A, retención por defecto en seguro de salud), F-1210 (🔵B, débito automático y caducidad, correlacional)
-- **Confianza:** Alta en que el producto funciona donde se adopta y en que el efecto persiste
-  más allá de la ventana activa de monitoreo; Media en la velocidad de adopción masiva sin
+  F-1211 (🟢A, retención por defecto en seguro de salud), F-1210 (🔵B, débito automático y caducidad, correlacional),
+  F-1401 (🔵B, autoselección en telemática), F-1402 (🟢A, inercia y selección adversa), F-1403 (🟢A, conducta con UBI)
+**[Reto 2026-12-20]** Con datos de una aseguradora de EE. UU., los conductores más seguros se autoseleccionan en la
+telemática y los que entran manejan 30% más seguro mientras los vigilan (F-1401, 🔵B, documento de trabajo); otro
+estudio confirma menos frenadas bruscas, medidas durante el monitoreo (F-1403, 🟢A). Para la aseguradora, el valor es
+sobre todo saber quién entra, no cambiarlo. Y la inercia que hace funcionar la renovación por defecto es la misma que
+deja a la gente en planes malos; quitarla mejora cada elección y empeora la selección adversa (F-1402, 🟢A). Jugada:
+vender la telemática como filtro de riesgo con descuento, no como programa de cambio de conducta; y acompañar la
+renovación por defecto con un aviso claro de qué cambió (tesis 8).
+- **Confianza:** Alta en que el producto cambia la conducta donde se adopta; **Alta → Media** en que el efecto persista
+  más allá de la ventana activa de monitoreo (un solo ensayo, F-23); **nueva: Media** en que el valor de la telemática
+  para la aseguradora sea más selección que cambio de conducta; Media en la velocidad de adopción masiva sin
   trabajar antes la confianza de entrada. El mecanismo validado es feedback+incentivo, no
   pricing dinámico real — no generalizar automáticamente de uno a otro. Pendiente: verificar
   conflicto de interés del financiador del RCT antes de usarlo como prueba neutral en un deck.
-- **Actualizado:** 2026-12-10
+- **Actualizado:** 2026-12-20
 
 ### 8. El riesgo regulatorio por contacto comercial no consentido en seguros peruanos ya no es teórico — es expediente activo, y ya tocó a Rimac directamente (matizada el 2026-12-17: el criterio se endurece, pero la sanción firme tarda más de un año y la multa real queda lejos del techo)
 INDECOPI fiscaliza con IA más de 7 millones de audios de llamadas comerciales al
@@ -1527,11 +1536,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 402 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 405 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 1 casos de lectura completa, 398 débiles,
+> sus casos vienen de lectura completa. Hoy: 1 casos de lectura completa, 401 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1554,10 +1563,10 @@ Un efecto promedio puede mezclar segmentos que se mueven en direcciones opuestas
 ### 3. Seguir el número hasta la página donde vive
 Los resúmenes de una línea, incluido el propio ledger, a veces invierten el veredicto, juntan dos estudios bajo una URL, atribuyen mal al autor o repiten cifras que no están en la fuente, como el «70% de los cambios fracasa» o el «duplica la retención». Un mito puede sobrevivir décadas a su refutación si a alguien le conviene.
 **Cómo se usa:** Antes de citar, abrir la fuente primaria y ubicar el número. Si no aparece, es eco de cita.
-- **Casos (20):** 9, 19, 79, 97, 104, 115, 128, 130, 134, 137, 143, 153, 156, 158, 168, 179, 270, 281, 347, 401
+- **Casos (21):** 9, 19, 79, 97, 104, 115, 128, 130, 134, 137, 143, 153, 156, 158, 168, 179, 270, 281, 347, 401, 405
 - **Fuentes más sólidas:** F-16 (A), F-17 (A), F-57 (A), F-65 (A), F-66 (A), F-83 (A)
-- **Solidez:** provisional — 0 de 20 casos con lectura completa
-- **Último caso:** 401 (2026-12-19)
+- **Solidez:** provisional — 0 de 21 casos con lectura completa
+- **Último caso:** 405 (2026-12-20)
 
 ### 4. Toda cifra tiene ventana, base y fecha de caducidad
 Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen medir periodos distintos. Las proyecciones oficiales se revisan y los conteos cambian de definición. Una tendencia histórica no se extrapola sin mirar si se está desacelerando.
@@ -1570,10 +1579,10 @@ Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen med
 ### 5. Asociación no es efecto: buscar la selección y el contrafactual
 Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalonados que no controlan la tendencia del tiempo y paneles que comparan estímulos distintos: muchas cifras de impacto son selección o diseño, no efecto. Cuando dos análisis serios del mismo dato discrepan, lo honesto es decir «en disputa».
 **Cómo se usa:** ¿Con quién se compara y quién no recibió la intervención? Sin contrafactual creíble, la cifra es un techo, no un efecto.
-- **Casos (14):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393, 399
+- **Casos (15):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393, 399, 403
 - **Fuentes más sólidas:** F-59 (A), F-237 (A), F-420 (A), F-434 (A), F-514 (A), F-646 (A)
-- **Solidez:** provisional — 0 de 14 casos con lectura completa
-- **Último caso:** 399 (2026-12-18)
+- **Solidez:** provisional — 0 de 15 casos con lectura completa
+- **Último caso:** 403 (2026-12-20)
 
 ### 6. Laboratorio, campo y negocio son tres pruebas distintas
 Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua fría, milisegundos) puede desaparecer cuando el cliente vive el producto o cuando la decisión tiene consecuencia real. La disposición simulada sobreestima la real, y un estudio en una sola empresa puede ser riguroso por dentro y no viajar.
@@ -1594,10 +1603,10 @@ Un resultado auditado por obligación vale más que una cifra que la empresa pub
 ### 8. Un marco, un mapa o una revisión no son un efecto
 Los marcos con nombre propio (CFIR, design thinking, cognición encarnada), las revisiones bibliométricas y las teorías canónicas ordenan un campo, pero no prueban que algo funcione. Muchos ya tienen su literatura de malentendidos o una teoría rival que les ganó en una prueba directa.
 **Cómo se usa:** Preguntar qué prueba empírica respalda el mecanismo concreto que se quiere usar, no el marco completo.
-- **Casos (15):** 5, 12, 47, 50, 102, 113, 119, 152, 182, 186, 221, 272, 306, 368, 371
+- **Casos (16):** 5, 12, 47, 50, 102, 113, 119, 152, 182, 186, 221, 272, 306, 368, 371, 404
 - **Fuentes más sólidas:** F-53 (A), F-64 (A), F-122 (A), F-125 (A), F-162 (A), F-239 (A)
-- **Solidez:** provisional — 0 de 15 casos con lectura completa
-- **Último caso:** 371 (2026-12-09)
+- **Solidez:** provisional — 0 de 16 casos con lectura completa
+- **Último caso:** 404 (2026-12-20)
 
 ### 9. Informar no convierte: la estructura y la tarea sí
 Explicar mejor sube la comprensión, no la compra, y el fracaso de la divulgación se repite en muchas industrias. Lo que mueve la conducta es estructurar la comparación o hacer que el cliente opere con sus propios números. Cuando conviene que el cliente escrute antes de decidir, la fricción deliberada sirve más que la claridad.
@@ -1809,3 +1818,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-19** — Ledger sin cambios al empezar. Reto a la tesis 25 (insurtech: disciplina, no tecnología): **cae en parte**; el
   91,4% de Root ya estaba corregido a 98,2%, la brecha con Lemonade se achicó y la analítica sí se asocia a mejores ratios (entran
   F-1396 a F-1398); Alta → Media; P22. Casos 400-402 (F-1101, F-1204, F-1006), lecturas débiles sin aportes a nodos. Avisos de F-1079 y F-698 aplicados (entran F-1399 y F-1400).
+- **2026-12-20** — Ledger sin cambios al empezar. Reto a la tesis 7 (producto embebido frente a nudge cosmético): **resiste con
+  matiz**; la telemática cambia la conducta, pero su valor es sobre todo selección y la persistencia cuelga de un ensayo; la inercia
+  del defecto también daña (entran F-1401 a F-1403); Alta → Media en la persistencia; P23. Casos 403-405 (F-1099, F-1239, F-1391), lecturas débiles sin aportes a nodos. Avisos de F-729 y F-1076 aplicados (entran F-1404 a F-1406); 3 avisos nuevos.
