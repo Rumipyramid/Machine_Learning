@@ -6851,7 +6851,7 @@ F-1391 (Politi y colegas, *MDM Policy & Practice*, 2016). En un ensayo con 328 p
 F-1091 (Castanet Kamloops, con Canadian Press, fecha no confirmada). Shoppers Drug Mart subió de 34.000 a 40.000 los puntos Optimum necesarios para el mismo premio de US$75: una devaluación de ~15%. Había clientes con cientos de miles de puntos acumulados, que perdieron valor de golpe, y lanzaron una petición en línea. La empresa dijo que respondía a pedidos de simplificar el programa. En 2010 un cambio parecido (de 700 a 800 puntos por dólar) terminó en una demanda colectiva en Quebec.
 **Heurística:** los puntos acumulados son una deuda con el cliente; cambiarles el valor es subir el precio a quien más compró, y lo nota primero el más leal. Si hay que devaluar, avisar con tiempo y dejar canjear al valor viejo. El costo del enojo es visible; el efecto en compras, nadie lo publicó.
 - **Fuente:** F-1091 (🟠D según el ledger; prensa)
-- **Leído a fondo: 2026-12-21 (`WebSearch`; resumen del artículo vía resultados de búsqueda; la página no abre desde el entorno; lectura débil, declarada)
+- **Leído a fondo:** 2026-12-21 (`WebSearch`; resumen del artículo vía resultados de búsqueda; la página no abre desde el entorno; lectura débil, declarada)
 - **Conexión razonada, no forzada:** sostiene la tesis 28 (mueve el programa, no el juego) por el lado del daño: un programa mal gestionado castiga al cliente leal. No hay cifra de efecto en compras: no cambia confianzas.
 - **Heurística madre:** 12 (Un incentivo compra conducta, no cariño, y su costo hay que medirlo)
 - **Lectura:** débil

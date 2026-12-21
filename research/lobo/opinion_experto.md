@@ -1654,7 +1654,7 @@ Los puntos, niveles, premios y juegos mueven la compra mientras duran, sobre tod
 - **Casos (28):** 6, 35, 94, 105, 112, 210, 215, 220, 234, 240, 243, 245, 255, 265, 273, 308, 313, 316, 317, 328, 332, 336, 337, 339, 394, 397, 400, 406
 - **Fuentes más sólidas:** F-23 (A), F-100 (A), F-230 (A), F-337 (A), F-357 (A), F-442 (A)
 - **Solidez:** provisional — 0 de 28 casos con lectura completa
-- **Último caso:** 400 (2026-12-19)
+- **Último caso:** 406 (2026-12-21)
 
 ### 13. La confianza se juega en el momento del dato, no en la encuesta de actitud
 La desconfianza a veces es un vacío de información y no un juicio formado. La actitud declarada hacia la privacidad no predice la conducta de compartir datos; pedirlos en pasos sube la divulgación sin cambiar la confianza. El consentimiento comercial se puede retirar a mitad de la llamada.
