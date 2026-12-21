@@ -12194,6 +12194,60 @@
    "autor": "Arstila, V.",
    "anio": "2012",
    "huerfana": true
+  },
+  {
+   "id": "F-1407",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Can UNH's Optum Rx Sustain Profit Growth as Prescription Volumes Fall? (análisis de los resultados del 3T 2026 de UnitedHealth)",
+   "autor": "Zacks Equity Research",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1408",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "CVS Health Corporation Reports Fourth Quarter and Full-Year 2025 Results (comunicado de resultados, 10 de febrero de 2026)",
+   "autor": "CVS Health Corporation",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1409",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Optum Rx replaces traditional PBM model with fee-based structure (mayo de 2026)",
+   "autor": "Healthcare Dive",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1410",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "PBM Policy and Legislative Update, Fall 2026",
+   "autor": "Mintz",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1411",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "2026 GLP-1 Insights Report",
+   "autor": "CVS Caremark",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1412",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Novo Nordisk's GLP-1 price cut: why employers' net costs may not actually drop (marzo de 2026)",
+   "autor": "WTW (Willis Towers Watson)",
+   "anio": "2026",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -21723,7 +21777,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-20",
+  "generado": "2026-12-21",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -22222,6 +22276,17 @@
      "B": 1,
      "A": 3,
      "C": 2
+    }
+   },
+   {
+    "fecha": "2026-12-21",
+    "nuevas": 6,
+    "acumuladas": 1332,
+    "AB": 1,
+    "rigor": {
+     "C": 4,
+     "A": 1,
+     "D": 1
     }
    }
   ],
@@ -27989,7 +28054,46 @@
      "cites": 516
     },
     "fecha": "2026-12-20",
-    "commit": "3328976",
+    "commit": "cfd8f0c",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1332,
+    "rigor": {
+     "B": 245,
+     "A": 430,
+     "C": 310,
+     "D": 281,
+     "?": 16,
+     "E": 50
+    },
+    "nodes": 33,
+    "outputs": 5,
+    "wikilinks": 254,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1245,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 516
+    },
+    "fecha": "2026-12-21",
+    "commit": "c31fdd8",
     "fuente": "git"
    }
   ],

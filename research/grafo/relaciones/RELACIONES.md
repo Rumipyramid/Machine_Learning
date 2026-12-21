@@ -1,6 +1,6 @@
 # 🧬 Grafo semántico del códice — RELACIONES
 
-*Generado 2026-12-20 por `relaciones.py render`. No editar a mano. Cada relación vive en `triples.jsonl` con fuente F-n, apoyo, nivel de lectura y fuerza.*
+*Generado 2026-12-21 por `relaciones.py render`. No editar a mano. Cada relación vive en `triples.jsonl` con fuente F-n, apoyo, nivel de lectura y fuerza.*
 
 > **Transparencia:** una relación aquí es lo que *una fuente dice*, no un hecho. `lectura=ficha` significa que solo se leyó el resumen del ledger; `abstract` que se leyó el resumen real de la fuente; `completa`, el texto íntegro. Un cruce entre fuentes es una *coincidencia de entidades*, no una prueba de que las fuentes sean compatibles.
 
@@ -8,9 +8,9 @@
 
 | | |
 |---|---|
-| Fuentes procesadas | **1114 de 1326** (84.0%) |
+| Fuentes procesadas | **1114 de 1332** (83.6%) |
 | …del cerebro de diseño (citadas en el node) | 455 de 516 |
-| …por rigor | A 366/429 · B 198/245 · C 240/306 · D 249/280 · E 46/50 |
+| …por rigor | A 366/430 · B 198/245 · C 240/310 · D 249/281 · E 46/50 |
 | Barridos | 132 |
 | Entidades | 2279 |
 | Relaciones | 2386 |
