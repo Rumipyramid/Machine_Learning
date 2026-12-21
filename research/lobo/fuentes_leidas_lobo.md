@@ -429,3 +429,6 @@
 | F-1099 | 🟠 D | 2026-12-20 | Intuición 403 — Inkafarma y Mifarma 3T 2020: ingresos +9,6%; la cifra de 12 M de suscriptores es de junio de 2020 (búsqueda; lectura débil) |
 | F-1239 | 🔵 B | 2026-12-20 | Intuición 404 — diagnóstico de microseguros del PNUD: 24-mar-2026, 22 entrevistas, foco en desastres, sin cifras (búsqueda; lectura débil) |
 | F-1391 | 🟢 A | 2026-12-20 | Intuición 405 — Show Me My Health Plans: OR 2,52 en términos, sin efecto en costos, OR 10,32 plata u oro (tabla vía búsqueda; lectura débil) |
+| F-1091 | 🟠 D | 2026-12-21 | Intuición 406 — Shoppers Optimum: de 34.000 a 40.000 puntos por el premio de US$75; petición en línea (búsqueda; lectura débil) |
+| F-1379 | 🔵 B | 2026-12-21 | Intuición 407 — KFF 2013: 54% cotiza, 18% de esos cambia de aseguradora (~10% del total) (búsqueda; lectura débil) |
+| F-1211 | 🟢 A | 2026-12-21 | Intuición 408 — retención automática en Massachusetts: ~14% de adultos retenidos al año en plan de prima cero (búsqueda; lectura débil) |

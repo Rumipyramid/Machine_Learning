@@ -1,7 +1,7 @@
 {
  "_nota": "Metadatos de calidad de cada ficha de research/fuentes/codice.md. Los genera research/grafo/fichas_meta.py: todo campo que no esté en 'revisado' lo calculó una regla por palabras clave y puede estar mal. Para fijar un valor a mano, edítalo y agrega el nombre del campo a 'revisado'; prellenar no lo vuelve a tocar.",
  "version": 1,
- "generado": "2026-12-20",
+ "generado": "2026-12-21",
  "fichas": {
   "F-1": {
    "lectura": "ficha",
@@ -19260,6 +19260,94 @@
    "contexto": "global",
    "temas": [
     "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1407": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "salud",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": true,
+   "revisar_antes": "2027-12-21",
+   "revisado": []
+  },
+  "F-1408": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": true,
+   "revisar_antes": "2027-12-21",
+   "revisado": []
+  },
+  "F-1409": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1410": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1411": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": true,
+   "revisar_antes": "2027-12-21",
+   "revisado": []
+  },
+  "F-1412": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "salud",
+    "finanzas"
    ],
    "estado": "vigente",
    "reemplazada_por": null,

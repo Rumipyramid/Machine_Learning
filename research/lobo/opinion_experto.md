@@ -754,7 +754,7 @@ no la conversión digital pura; un 20% de cierre digital no es fracaso del canal
   a Alta en Perú.
 - **Actualizado:** 2026-12-11 (reclamo bajo supervisión, F-1237 y F-1238). Antes: 2026-12-01 (sube la transferencia a Perú con F-1115; la confianza no cambia: sigue Alta en la dirección y Media en las cifras, porque el dato nuevo es gremial y de alcance mixto)
 
-### 17. La rentabilidad real del seguro de salud no viene de suscribir riesgo — viene de integrarse verticalmente con farmacia/PBM, y el costo especializado (GLP-1) es hoy el driver más agudo
+### 17. La rentabilidad real del seguro de salud no viene de suscribir riesgo — viene de integrarse verticalmente con farmacia/PBM, y el costo especializado (GLP-1) es hoy el driver más agudo (matizada el 2026-12-21: la farmacia integrada amortigua la utilidad, no reemplaza a la suscripción, y su renta se está regulando hacia tarifa fija)
 Datos oficiales de EE.UU. (mercado que concentra ~80% de las primas de salud privadas
 del mundo) muestran un margen de suscripción de apenas 1.8% (H1 2025) y un medical loss
 ratio >87% con mínimo de 7 años en 2022 — parte de esto es diseño regulatorio a
@@ -782,11 +782,27 @@ planes de salud lo rankean como prioridad #1 de manejo de costo.
   prensa/consultora); la extrapolación a que el mismo mecanismo aplicaría en Perú es
   **instinto** — no hay dato peruano de márgenes de aseguradora de salud vs. margen de
   farmacia en este ledger todavía.
+**[Reto 2026-12-21: cae en parte]** Se buscó evidencia de que la suscripción mueve más la utilidad que la farmacia, y de que la
+renta de la PBM se está acabando. Las dos cosas aparecen. En CVS, la utilidad de la aseguradora (Aetna) pasó de US$307 M a
+US$2.939 M en 2025 mientras la de su PBM quedó plana en ~US$7.200 M (F-1408, 🟢A leído por resumen): lo que movió el resultado
+del grupo fue arreglar la suscripción. La farmacia pone un piso estable, pero con margen de 2%-4% sobre ingresos enormes
+(F-1407), y su volumen depende de los afiliados de la aseguradora hermana: Optum Rx perdió 5,1% de recetas cuando
+UnitedHealthcare perdió afiliados. Y la renta se está regulando: traslado obligatorio de descuentos en Medicare Parte D
+(F-1410), tarifas fijas por servicio en Optum Rx para 2027, separación como PBM independiente y Cigna sin descuentos ocultos
+(F-1409). El GLP-1 sigue presionando, pero ahora por uso y no por precio: el costo neto por receta baja (−15% proyectado por
+una PBM interesada, F-1411; lista de Wegovy −50% desde 2027, F-1412). **Lectura de negocio reformulada:** la integración con
+farmacia es un amortiguador y un canal de control de costo, no el motor que reemplaza a suscribir bien; quien copie el
+modelo esperando la renta de los descuentos llega tarde. Para la tesis 9 (farmacia en Perú), el valor está en el control
+del costo y del acceso, no en un margen de intermediación. Lecturas por resúmenes de búsqueda: sec.gov y las páginas de las
+empresas no abren desde el entorno.
+- **Confianza tras el reto:** Alta → Media en que la utilidad «viva» en la farmacia; Alta en que la farmacia integrada es
+  más estable que la suscripción (dos grupos, EE. UU.); Baja en que el margen actual de la PBM dure; Media en el GLP-1 como
+  driver, ahora por volumen. Predicción asociada: P24.
 **[Ledger 2026-12-10]** Primera señal latinoamericana del mismo patrón: en Porto Seguro (Brasil), salud, banco y
 servicios ya son cerca de la mitad del resultado de 2025, mientras el seguro tradicional creció 3% en el cuarto
 trimestre (F-1222, 🟡C, resultados leídos por prensa). No es integración con farmacia, pero sí la misma lógica: la
 utilidad se mueve al negocio adyacente. No cambia la confianza: es un caso y viene por prensa.
-- **Actualizado:** 2026-12-10
+- **Actualizado:** 2026-12-21
 
 ### 18. El playbook de venta de RIMAC mezclaba una técnica real de persuasión conductual con una heurística de ventas sin base científica, vendidas como si fueran del mismo tipo
 Auditoría dedicada (2026-07-24, a pedido del usuario) del Bloque 4 del Playbook del Asesor —
@@ -1536,11 +1552,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 405 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 408 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 1 casos de lectura completa, 401 débiles,
+> sus casos vienen de lectura completa. Hoy: 1 casos de lectura completa, 404 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1555,10 +1571,10 @@ Muchos clásicos de la psicología se encogen o desaparecen cuando varios labora
 ### 2. El promedio esconde: pedir el desglose antes de creer la cifra
 Un efecto promedio puede mezclar segmentos que se mueven en direcciones opuestas, un resultado malo con varios neutros o dimensiones que no se mueven juntas. Si la heterogeneidad es muy alta, no hay un efecto común que promediar: el contexto pesa más que la cifra.
 **Cómo se usa:** Pedir el desglose por segmento, por resultado y por dimensión antes de usar el número.
-- **Casos (23):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369, 385, 389
+- **Casos (24):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369, 385, 389, 407
 - **Fuentes más sólidas:** F-18 (A), F-23 (A), F-42 (A), F-43 (A), F-178 (A), F-219 (A)
-- **Solidez:** provisional — 0 de 23 casos con lectura completa
-- **Último caso:** 389 (2026-12-15)
+- **Solidez:** provisional — 0 de 24 casos con lectura completa
+- **Último caso:** 407 (2026-12-21)
 
 ### 3. Seguir el número hasta la página donde vive
 Los resúmenes de una línea, incluido el propio ledger, a veces invierten el veredicto, juntan dos estudios bajo una URL, atribuyen mal al autor o repiten cifras que no están en la fuente, como el «70% de los cambios fracasa» o el «duplica la retención». Un mito puede sobrevivir décadas a su refutación si a alguien le conviene.
@@ -1587,10 +1603,10 @@ Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalo
 ### 6. Laboratorio, campo y negocio son tres pruebas distintas
 Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua fría, milisegundos) puede desaparecer cuando el cliente vive el producto o cuando la decisión tiene consecuencia real. La disposición simulada sobreestima la real, y un estudio en una sola empresa puede ser riguroso por dentro y no viajar.
 **Cómo se usa:** El laboratorio genera hipótesis. Antes de comprometer presupuesto, exigir una prueba de campo en la población propia.
-- **Casos (18):** 96, 106, 116, 165, 185, 200, 206, 213, 224, 235, 236, 250, 279, 290, 299, 307, 330, 372
+- **Casos (19):** 96, 106, 116, 165, 185, 200, 206, 213, 224, 235, 236, 250, 279, 290, 299, 307, 330, 372, 408
 - **Fuentes más sólidas:** F-20 (A), F-226 (A), F-331 (A), F-665 (A), F-671 (A), F-676 (A)
-- **Solidez:** provisional — 0 de 18 casos con lectura completa
-- **Último caso:** 372 (2026-12-09)
+- **Solidez:** provisional — 0 de 19 casos con lectura completa
+- **Último caso:** 408 (2026-12-21)
 
 ### 7. Quien publica la cifra tiene un interés: rebajarla, no descartarla
 Un resultado auditado por obligación vale más que una cifra que la empresa publica sobre sí misma. El riesgo que una empresa confiesa en su prospecto suele ser honesto. El ahorro calculado por quien dictó la regla es autoevaluación, y el precio de una venta mide la apuesta del comprador, no el desempeño del activo.
@@ -1635,9 +1651,9 @@ El cliente juzga una espera contra las que ya vivió y recuerda el pico y el cie
 ### 12. Un incentivo compra conducta, no cariño, y su costo hay que medirlo
 Los puntos, niveles, premios y juegos mueven la compra mientras duran, sobre todo en el cliente ligero o flexible. Parte del efecto es selección, el canje cuesta, bajar de nivel destruye más lealtad de la que crea subir, y un pago puede desplazar la motivación propia de quien ya actuaba por convicción.
 **Cómo se usa:** Medir el efecto neto contra un contrafactual, el costo del premio y lo que pasa al retirarlo, no solo el pico.
-- **Casos (27):** 6, 35, 94, 105, 112, 210, 215, 220, 234, 240, 243, 245, 255, 265, 273, 308, 313, 316, 317, 328, 332, 336, 337, 339, 394, 397, 400
+- **Casos (28):** 6, 35, 94, 105, 112, 210, 215, 220, 234, 240, 243, 245, 255, 265, 273, 308, 313, 316, 317, 328, 332, 336, 337, 339, 394, 397, 400, 406
 - **Fuentes más sólidas:** F-23 (A), F-100 (A), F-230 (A), F-337 (A), F-357 (A), F-442 (A)
-- **Solidez:** provisional — 0 de 27 casos con lectura completa
+- **Solidez:** provisional — 0 de 28 casos con lectura completa
 - **Último caso:** 400 (2026-12-19)
 
 ### 13. La confianza se juega en el momento del dato, no en la encuesta de actitud
@@ -1821,3 +1837,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-20** — Ledger sin cambios al empezar. Reto a la tesis 7 (producto embebido frente a nudge cosmético): **resiste con
   matiz**; la telemática cambia la conducta, pero su valor es sobre todo selección y la persistencia cuelga de un ensayo; la inercia
   del defecto también daña (entran F-1401 a F-1403); Alta → Media en la persistencia; P23. Casos 403-405 (F-1099, F-1239, F-1391), lecturas débiles sin aportes a nodos. Avisos de F-729 y F-1076 aplicados (entran F-1404 a F-1406); 3 avisos nuevos.
+- **2026-12-21** — Ledger sin cambios al empezar. Reto a la tesis 17 (la utilidad del seguro de salud está en la farmacia): **cae en
+  parte**; en CVS la aseguradora movió el resultado y la PBM quedó plana, el margen de la PBM es de 2%-4% y su renta se regula hacia
+  tarifa fija (entran F-1407 a F-1412); Alta → Media; P24. Casos 406-408 (F-1091, F-1379, F-1211), lecturas débiles sin aportes a nodos. Aviso de F-560 aplicado; F-741 requiere autorización.

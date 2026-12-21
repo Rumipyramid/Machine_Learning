@@ -24,7 +24,7 @@
 | 14 | La subaseguración tiene dos mecanismos conductuales específicos y accionables | — | — |
 | 15 | Una cifra headline de retorno en % no es solo una elección de diseño | 2026-12-10 | **Resiste con matiz:** el ancla existe y resiste réplicas (F-1226), pero su efecto es moderado y es un techo (F-1225); no aparece sanción del INDECOPI por porcentaje frente a monto. Alta → Media-alta en el ancla; Baja en la sanción por porcentaje; Alta en el costo del dato «a confirmar». |
 | 16 | El asesor de seguros no desaparece con la venta digital | — | — |
-| 17 | La rentabilidad real del seguro de salud no viene de suscribir riesgo | — | — |
+| 17 | La rentabilidad real del seguro de salud no viene de suscribir riesgo | 2026-12-21 | **Cae en parte:** en CVS la utilidad de Aetna pasó de US$307 M a US$2.939 M en 2025 y la de la PBM quedó plana en ~US$7.200 M (F-1408): lo que movió al grupo fue la suscripción. La PBM gana 2%-4% sobre ingresos y su volumen depende de la aseguradora hermana (F-1407); su renta se regula hacia tarifa fija (F-1409, F-1410). El GLP-1 presiona por uso, no por precio (F-1411, F-1412). Alta → Media en que la utilidad «viva» en la farmacia; Alta en que es el tramo más estable. |
 | 18 | El playbook de venta de RIMAC mezclaba una técnica real de persuasión conductual con una h | 2026-12-12 | **Cae en parte:** el corte «8 sólidas, 1 sin base» no se sostiene. Con el propio estado de replicación del cerebro, solo anclaje y encuadre son robustos; dotación está en disputa (F-721, F-722), prueba social es mixta (F-665) y espectador, fluidez, aversión a la pérdida y sesgo del presente replican con matices. Y la «regla del 10x» está mal rotulada pero su práctica (poner el precio en contexto) sí tiene base: centavos al día (F-1309), con límite de monto (F-1310), y pensamiento relativo (F-1311). Alta → Media en el corte; Alta en el rótulo equivocado; Baja en «sin base». |
 | 19 | Perfilar por motivación, no por demografía, ya no es solo elegancia de diseño | 2026-12-13 | **Cae en parte:** las dos fuentes no comparan motivación contra demografía (F-229, F-230). La demografía multivariable rinde igual que la psicográfica (F-1312), ninguna variable separa marcas competidoras (F-1313) y el ingreso sí predice el consumo de seguro de vida (F-1314). Alta → Media-baja. P16 |
 | 20 | En vida individual, el freno más caro no es la incomprensión del producto | — | — |
@@ -243,3 +243,18 @@
   permitida): todo se leyó por resúmenes en resultados de búsqueda. Confianza: Alta en el cambio de conducta donde se
   adopta; Alta → Media en que persista sin monitoreo; nueva: Media en que el valor sea más selección que conducta.
   Predicción asociada: P23.
+
+- **2026-12-21 · tesis 17 (la rentabilidad del seguro de salud viene de integrarse con farmacia, y el GLP-1 es el driver de
+  costo).** Contraevidencia buscada: que la suscripción mueva la utilidad más que la farmacia, que el margen de la PBM sea
+  delgado o se esté regulando, y que el costo del GLP-1 esté bajando. En el ledger: la tesis descansa en un trimestre de
+  Optum Rx (F-198) y en prensa y consultoras para la concentración y el GLP-1 (F-199 a F-202). En la web: CVS cerró 2025
+  con Aetna pasando de US$307 M a US$2.939 M de utilidad operativa ajustada y Caremark casi plana en ~US$7.200 M (F-1408);
+  Optum Rx ganó US$1.720 M en el 3T 2026 con margen de 4,3% (su director financiero habla de 2%) y perdió 5,1% de recetas
+  al perder afiliados la aseguradora hermana (F-1407); Optum Rx pasa a tarifa fija por servicio y se separa como PBM
+  independiente, Cigna elimina los descuentos ocultos desde 2027 (F-1409) y la ley de presupuesto de 2026 obliga a trasladar
+  los descuentos en Medicare Parte D (F-1410); el costo neto por receta de GLP-1 baja mientras sube su uso (F-1411, F-1412).
+  Veredicto: cae en parte. La farmacia integrada es el tramo estable de la utilidad, pero no la reemplaza: cuando la
+  suscripción se arregla, es ella la que mueve el resultado. Y la renta de intermediación que hacía atractiva la integración
+  se está regulando. No se pudieron abrir sec.gov ni las páginas de las empresas (fuera de la red permitida): todo se leyó
+  por resúmenes en resultados de búsqueda. Confianza: Alta → Media en que la utilidad «viva» en la farmacia; Alta en su
+  estabilidad relativa; Baja en que el margen actual de la PBM dure. Predicción asociada: P24.

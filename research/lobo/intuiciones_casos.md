@@ -6846,3 +6846,30 @@ F-1391 (Politi y colegas, *MDM Policy & Practice*, 2016). En un ensayo con 328 p
 - **Conexión razonada, no forzada:** matiza la tesis 3 (una ayuda en el momento de elegir mejora la comprensión) y la 2 (el error de elección está en el costo): la ayuda movió términos y elección de nivel, no la estimación de costo. No cambia confianzas; aviso a `cronista` porque la ficha lee el OR como «veces más a menudo».
 - **Heurística madre:** 3 (Seguir el número hasta la página donde vive)
 - **Lectura:** débil
+
+### 406. Una devaluación de puntos es un cambio de precio que el cliente ve
+F-1091 (Castanet Kamloops, con Canadian Press, fecha no confirmada). Shoppers Drug Mart subió de 34.000 a 40.000 los puntos Optimum necesarios para el mismo premio de US$75: una devaluación de ~15%. Había clientes con cientos de miles de puntos acumulados, que perdieron valor de golpe, y lanzaron una petición en línea. La empresa dijo que respondía a pedidos de simplificar el programa. En 2010 un cambio parecido (de 700 a 800 puntos por dólar) terminó en una demanda colectiva en Quebec.
+**Heurística:** los puntos acumulados son una deuda con el cliente; cambiarles el valor es subir el precio a quien más compró, y lo nota primero el más leal. Si hay que devaluar, avisar con tiempo y dejar canjear al valor viejo. El costo del enojo es visible; el efecto en compras, nadie lo publicó.
+- **Fuente:** F-1091 (🟠D según el ledger; prensa)
+- **Leído a fondo: 2026-12-21 (`WebSearch`; resumen del artículo vía resultados de búsqueda; la página no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la tesis 28 (mueve el programa, no el juego) por el lado del daño: un programa mal gestionado castiga al cliente leal. No hay cifra de efecto en compras: no cambia confianzas.
+- **Heurística madre:** 12 (Un incentivo compra conducta, no cariño, y su costo hay que medirlo)
+- **Lectura:** débil
+
+### 407. El 18% que cambia de aseguradora es de los que cotizaron, no de todos
+F-1379 (KFF y HRET, Employer Health Benefits Survey 2013). El 54% de las empresas de EE. UU. que ofrecen salud cotizó un plan o aseguradora nuevos en el año; de esas, 18% cambió de aseguradora y 15% cambió de tipo de plan. Sobre el total de empresas que ofrecen salud, el cambio de aseguradora fue de alrededor de 10% al año.
+**Heurística:** antes de llevar una tasa de fuga a un caso de negocio, preguntar sobre qué base está. Aquí la mitad de los clientes corporativos sale a cotizar cada año y solo uno de cada cinco de esos se va: la renovación se gana en la cotización, no al final.
+- **Fuente:** F-1379 (🔵B según el ledger; encuesta anual representativa)
+- **Leído a fondo:** 2026-12-21 (`WebSearch`; resumen de la sección 14 vía resultados de búsqueda; kff.org no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** toca la oportunidad de renovación corporativa (palancas de valor en seguros): el momento de riesgo es la cotización. Dato de 2013 y de EE. UU.: no sirve como cifra para Perú. Aviso a `cronista` por la base de la cifra.
+- **Heurística madre:** 2 (El promedio esconde: pedir el desglose antes de creer la cifra)
+- **Lectura:** débil
+
+### 408. Retener por defecto funciona porque el plan de destino es gratis
+F-1211 (McIntyre, Shepard y Wagner, *AEA Papers and Proceedings*, 2021). En el programa de Massachusetts anterior a la reforma federal (Commonwealth Care), a quien dejaba de pagar no se le daba de baja: se lo pasaba a un plan de prima cero si existía. La política retuvo a cerca de 14% de los adultos inscritos cada año, que si no habrían perdido la cobertura. Usaron la base de reclamos de todos los pagadores del estado para revisar si eso duplicaba coberturas.
+**Heurística:** el defecto retiene cuando el destino no le cuesta nada a la persona; trasladar el resultado a un pago automático o a una renovación con prima es otro experimento. Y alguien paga la retención: en este caso, el Estado.
+- **Fuente:** F-1211 (🟢A según el ledger; cuasiexperimento)
+- **Leído a fondo:** 2026-12-21 (`WebSearch`; resúmenes de NBER, Harvard y la AEA vía resultados de búsqueda; los PDF no abren desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** apoya la tesis 7 en su matiz de ayer (la inercia del defecto es palanca de retención) y la ficha ya dice que no mide el pago automático. No cambia confianzas.
+- **Heurística madre:** 6 (Laboratorio, campo y negocio son tres pruebas distintas)
+- **Lectura:** débil
