@@ -155,7 +155,7 @@
 | 2026-12-18 | `a7fad30` | 1315 | 33 | 5 | 254 | 1245 | 1129 | 7 | 29 | 22 |
 | 2026-12-19 | `1173ef3` | 1320 | 33 | 5 | 254 | 1245 | 1129 | 7 | 29 | 22 |
 | 2026-12-20 | `cfd8f0c` | 1326 | 33 | 5 | 254 | 1245 | 1129 | 7 | 29 | 22 |
-| 2026-12-21 | `c31fdd8` | 1332 | 33 | 5 | 254 | 1245 | 1129 | 7 | 29 | 22 |
+| 2026-12-21 | `9636341` | 1332 | 33 | 5 | 254 | 1245 | 1129 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -170,7 +170,7 @@
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
 | M6 Integración (diseño↔resto) | 17/24 nodes enlazados; 17 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
 | M7 Lectura profunda (Lobo) | 409 fuentes leídas = 31% del ledger (1 con texto completo); 408 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
-| M8 Uso externo (`impacto.json`) | 62 preguntas · 2 personas · 2 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
+| M8 Uso externo (`impacto.json`) | 63 preguntas · 2 personas · 3 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
 ## 5. Auditoría de integridad (fallas reales, sin maquillar)
 

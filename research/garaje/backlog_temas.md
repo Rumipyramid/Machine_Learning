@@ -15,10 +15,10 @@ nuevo (por ejemplo con `/trinidad`) y crear o ampliar su nodo.
 | fenomenologia_infancia_desarrollo_psicologico | 1 | 1 | 0 | 0 | no |
 | relevancia_actual_diseno_estrategico | 19 | 0 | 7 | 12 | no |
 | estado_actual_ia_conducta_humana | 4 | 0 | 4 | 0 | no |
+| mercado_seguros_peru_general | 3 | 0 | 3 | 0 | no |
 | novedades_recientes_rimac_2026 | 3 | 0 | 3 | 0 | no |
 | efectividad_nudges_comportamiento | 15 | 0 | 2 | 13 | no |
 | ia_sycophancy_adulacion_sesgo | 3 | 0 | 2 | 1 | no |
-| mercado_seguros_peru_general | 2 | 0 | 2 | 0 | no |
 | salud_colectiva_intervenciones_efectivas | 2 | 0 | 2 | 0 | no |
 | fenomeno_el_nino_impacto_personas | 3 | 0 | 1 | 2 | no |
 | validez_predictiva_autocontrol_temprano | 3 | 0 | 1 | 2 | no |
@@ -29,4 +29,4 @@ nuevo (por ejemplo con `/trinidad`) y crear o ampliar su nodo.
 | seguros_parametricos_clima_hogares_peru | 1 | 0 | 1 | 0 | no |
 | conciencia_cuantica_evidencia_hipotesis | 1 | 0 | 0 | 1 | no |
 
-*Última revisión: 2026-12-14 (62 consultas, 16 temas, 0 protocolos activos).*
+*Última revisión: 2026-12-21 (63 consultas, 16 temas, 0 protocolos activos).*

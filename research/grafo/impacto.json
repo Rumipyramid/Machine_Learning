@@ -1,14 +1,14 @@
 {
  "_nota": "Generado por impacto.py. Decisiones autodeclaradas: prueban uso, no que la decisión fuera buena.",
- "generado": "2026-12-14",
+ "generado": "2026-12-21",
  "base": {
-  "foto": "2026-12-14",
-  "consultas": 62,
+  "foto": "2026-12-21",
+  "consultas": 63,
   "personas": 2,
-  "dias_activos": 14,
-  "valoradas": 2,
+  "dias_activos": 15,
+  "valoradas": 3,
   "decision": 0,
-  "util": 2,
+  "util": 3,
   "no_util": 0,
   "nodes_consultados": {
    "tendencias-diseno-innovacion": 16,
@@ -17,8 +17,8 @@
    "fenomenos-psicologicos": 5,
    "(ninguno)": 4,
    "fenomeno-el-nino-impacto-personas": 4,
+   "seguros-comportamiento-mundo-peru": 3,
    "diseno-producto-fisico-industrial": 2,
-   "seguros-comportamiento-mundo-peru": 2,
    "boveda-rimac": 1,
    "diseno-servicios-politicas-salud": 1,
    "innovacion-evidencia": 1,
@@ -31,9 +31,9 @@
  },
  "manuales": 0,
  "metricas": {
-  "consultas_reales": 62,
+  "consultas_reales": 63,
   "personas": 2,
-  "valoradas": 2,
+  "valoradas": 3,
   "util_pct": 100,
   "decisiones": 0
  },
