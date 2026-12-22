@@ -41,6 +41,7 @@ El proyecto empezó como la transformación del modelo operativo de **emisión**
 | 2026-12-14 | [Implant de RIMAC en Repsol] · representante de RIMAC en la oficina del cliente (sede San Isidro) | Reembolsos y cartas de garantía, recupero descontado por planilla, facturación con vencimiento a siete días, movimientos, broker | `entrevistas/2026-12-14_entrevista_implant-cuenta-repsol.md` |
 | 2026-12-14 | [Implant de RIMAC en Antapacay] · representante de RIMAC en la oficina del cliente (minera en Espinar, Cusco; turnos de 10 por 10) | Auditoría médica y cartas de garantía en provincia, sindicatos, ópticas, recupero descontado por planilla, invisibilidad de cesados, apoyo en fin de semana | `entrevistas/2026-12-14_entrevista_implant-cuenta-antapacay.md` |
 | 2026-12-15 | [Ejecutiva de servicio E1 de RIMAC] · posventa corporativa, brokers del segmento E1 (antes E2, Operaciones y portal de corredores) | Control de afiliados antes de la liquidación, inclusiones en la empresa equivocada, clientes que no aceptan endosos, portal sin acompañamiento, cupo diario de trámites prioritarios, reclamos sin área central, manual propio | `entrevistas/2026-12-15_entrevista_ejecutiva-servicio-e1-brokers.md` |
+| 2026-12-21 | [Ejecutiva de servicio de EPS y ramos de RIMAC] · servicio a brokers en EPS, AMC, SCTR, Vida Ley y riesgos humanos (mañana) | Facturación bloqueada por deuda en otros ramos, cuadre de facturas de clientes del Estado, formulario de urgentes con cortes, casilla de recepción y manuales, pases por Soluciones EPS, Cuidafarma, constancias manuales de SCTR y Vida Ley | `entrevistas/2026-12-21_entrevista_ejecutiva-servicio-eps-y-ramos.md` |
 | 2026-12-21 | [Ejecutiva de servicio de brokers de RIMAC] · servicio a brokers y afiliados (casos médicos, coberturas, cobranza, movimientos) | Casos médicos en Salesforce con Soluciones y auditoría, Excel propio de seguimiento, escalamiento del broker a la jefatura, cobranza partida en subáreas, rehabilitación por ramo, portal de corredores y Cuidafarma, carga desigual y puesto volante | `entrevistas/2026-12-21_entrevista_ejecutiva-servicio-brokers.md` |
 
 ### Sesiones de validación del AS IS (equipo de Procesos)
@@ -67,6 +68,7 @@ Las cuatro sesiones parecen del mismo periodo: los facilitadores citan lo que oy
 | 2026-12-16 | Informe AS IS, versión 9: cómo funciona hoy el proceso de punta a punta y diecisiete dolores (solo roles) | `sintesis-y-documentos/2026-12-16_doc_informe-as-is-v9.md` |
 | 2026-12-16 | Informe AS IS, versión 10: el proceso de punta a punta con su flujo de bifurcaciones y diecisiete dolores (solo roles) | `sintesis-y-documentos/2026-12-16_doc_informe-as-is-v10.md` |
 | 2026-12-22 | Informe AS IS, versión 15: el proceso de punta a punta, diecisiete dolores y las entrevistas hasta el 21 de diciembre (solo roles) | `sintesis-y-documentos/2026-12-22_doc_informe-as-is-v15.md` |
+| 2026-12-22 | Informe AS IS, versión 16: el proceso de punta a punta, diecisiete dolores y las entrevistas hasta el 21 de diciembre, con las dos sesiones de ese día desde su transcripción (solo roles) | `sintesis-y-documentos/2026-12-22_doc_informe-as-is-v16.md` |
 
 ### Faltantes
 
