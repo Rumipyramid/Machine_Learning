@@ -101,8 +101,8 @@
   {
    "id": "futuro-asesores-seguros-venta-digital",
    "type": "node",
-   "lines": 393,
-   "cites": 23,
+   "lines": 400,
+   "cites": 25,
    "design": false
   },
   {
@@ -206,8 +206,8 @@
   {
    "id": "seguros-comportamiento-mundo-peru",
    "type": "node",
-   "lines": 463,
-   "cites": 48,
+   "lines": 464,
+   "cites": 49,
    "design": false
   },
   {
@@ -5467,8 +5467,8 @@
    "id": "F-579",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "Delegation to artificial intelligence can increase dishonest behaviour (Nature)",
-   "autor": "Köbis, N.; Rahwan, Z.; … Bonnefon, J.-F. & Rahwan, I.",
+   "titulo": "Delegation to artificial intelligence can increase dishonest behaviour (*Nature* 646(8083); DOI 10.1038/s41586-025-09505-x) — ⚠️ cita comple",
+   "autor": "Köbis, N.; Rahwan, Z.; Rilla, R.; Supriyatno, B. I.; Bersch, C.; Ajaj, T.; Bonnefon, J.-F.; Rahwan, I.",
    "anio": "2025",
    "huerfana": false
   },
@@ -12248,6 +12248,60 @@
    "autor": "WTW (Willis Towers Watson)",
    "anio": "2026",
    "huerfana": true
+  },
+  {
+   "id": "F-1413",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Does the Internet Make Markets More Competitive? Evidence from the Life Insurance Industry (*Journal of Political Economy* 110(3):481-507; D",
+   "autor": "Brown, J. R.; Goolsbee, A.",
+   "anio": "2002",
+   "huerfana": false
+  },
+  {
+   "id": "F-1414",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "2026 U.S. Claims Digital Experience Study (nota de prensa, 1 de diciembre de 2026)",
+   "autor": "J.D. Power",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1415",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Progressive Reports October 2026 Results (comunicado, 18 de noviembre de 2026)",
+   "autor": "The Progressive Corporation",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1416",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Independent agents gain ground as commercial market softens: Report",
+   "autor": "Insurance Business Magazine (cita el informe 2026 de Big «I»)",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1417",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Kyobo Life absorbe a su filial digital Kyobo Lifeplanet (setiembre de 2026; título original no confirmado)",
+   "autor": "Money Today (Corea del Sur)",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1418",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Dos millones en Lima quedarían sin casa si hay terremoto: qué pasaría en condominios (4 de diciembre de 2025)",
+   "autor": "Westreicher, G. (Gestión, cita a APESEG, SBS y Gallagher)",
+   "anio": "2025",
+   "huerfana": false
   }
  ],
  "edges": [
@@ -20896,6 +20950,11 @@
    "k": "cita"
   },
   {
+   "s": "futuro-asesores-seguros-venta-digital",
+   "t": "F-1115",
+   "k": "cita"
+  },
+  {
    "s": "seguros-comportamiento-mundo-peru",
    "t": "F-1115",
    "k": "cita"
@@ -21774,10 +21833,20 @@
    "s": "salud-colectiva-que-funciona",
    "t": "F-1385",
    "k": "cita"
+  },
+  {
+   "s": "futuro-asesores-seguros-venta-digital",
+   "t": "F-1413",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1418",
+   "k": "cita"
   }
  ],
  "meta": {
-  "generado": "2026-12-21",
+  "generado": "2026-12-22",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -22287,6 +22356,17 @@
      "C": 4,
      "A": 1,
      "D": 1
+    }
+   },
+   {
+    "fecha": "2026-12-22",
+    "nuevas": 6,
+    "acumuladas": 1338,
+    "AB": 2,
+    "rigor": {
+     "A": 2,
+     "C": 2,
+     "D": 2
     }
    }
   ],
@@ -28093,7 +28173,46 @@
      "cites": 516
     },
     "fecha": "2026-12-21",
-    "commit": "9636341",
+    "commit": "2b92ba7",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1338,
+    "rigor": {
+     "B": 245,
+     "A": 432,
+     "C": 312,
+     "D": 283,
+     "?": 16,
+     "E": 50
+    },
+    "nodes": 33,
+    "outputs": 5,
+    "wikilinks": 254,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1247,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 516
+    },
+    "fecha": "2026-12-22",
+    "commit": "37c35ab",
     "fuente": "git"
    }
   ],
