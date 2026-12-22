@@ -4,7 +4,7 @@
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
 > Fecha de elaboración: 2026-06-21
-> Última actualización: 2026-12-18 · Versión: v1.1 (amplía alcance: mercado global por ramo)
+> Última actualización: 2026-12-22 · Versión: v1.1 (amplía alcance: mercado global por ramo)
 
 ---
 
@@ -415,6 +415,7 @@ tabla oficial de la SBS.*
 > Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.
 
 - **2026-12-18 · F-1131 (B) · leído en resumen oficial:** La base de comparación no era plana: en el 1T 2025 Mapfre Perú tuvo primas de 243,5 M€, +20,1% en euros y +14,1% en moneda local, con ratio combinado de 94,8%; el estancamiento de primas del 1T 2026 llega después de un año de alza fuerte, no de uno normal.
+- **2026-12-22 · F-1418 (D) · leído en texto completo:** Según APESEG, 90% de las viviendas peruanas con seguro contra sismos lo tiene por un crédito hipotecario y solo 12% mantiene la póliza al terminar de pagarlo; las primas contra terremoto cayeron 11% a octubre de 2025 frente al mismo periodo de 2024.
 
 ## Conexiones
 

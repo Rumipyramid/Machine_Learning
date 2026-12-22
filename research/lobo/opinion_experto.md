@@ -148,7 +148,11 @@ producto derivada, no verificada.
   independientemente del número exacto — la ventana de mercado/capital ya no es
   instinto, tiene evidencia A+C detrás. La lectura de mensaje anclado a
   narrow framing es **instinto**, no probada.
-- **Actualizado:** 2026-07-21
+- **[Lectura 2026-12-22]** El 3,3% esconde de dónde sale: 90% de las viviendas aseguradas lo está porque el banco lo exige con la
+  hipoteca, y solo 12% mantiene la póliza al terminar de pagarla (F-1418, 🟠D, cifras de APESEG). Inferencia propia: el
+  mercado voluntario ronda 0,3%-0,4% de las viviendas. La puerta más barata no es crear una categoría, es no perder al que
+  termina su crédito. No cambia la confianza en el número; suma una jugada, retener al final de la hipoteca, sin probar.
+- **Actualizado:** 2026-12-22 (lectura). Antes: 2026-07-21
 
 ### 5. ESG como diferenciador de marca: aplica al consumidor global premium, no está probado en Perú
 Bain reporta que ~80% de consumidores globales quiere criterios ESG integrados en
@@ -660,7 +664,7 @@ cierra ese hueco sin perder el ancla.
   del marco peruano en ese punto específico.
 - **Actualizado:** 2026-12-10
 
-### 16. El asesor de seguros no desaparece con la venta digital — se redistribuye por complejidad de producto, y el reclamo (no la venta) es donde lo 100%-digital falla más
+### 16. El asesor de seguros no desaparece con la venta digital — se redistribuye por complejidad de producto, y el reclamo (no la venta) es donde lo 100%-digital falla más (matizada el 2026-12-22: falla el reclamo complejo, no todo reclamo; y en lo estándar lo directo sí gana)
 Investigación 360° (`/trinidad`) sobre si la tecnología elimina al intermediario da un
 veredicto convergente en las tres pistas: no. El marco causal canónico (Cummins &
 Doherty 2006) explica que el agente/broker es un "market maker" que mitiga asimetría de
@@ -752,7 +756,23 @@ no la conversión digital pura; un 20% de cierre digital no es fracaso del canal
   deja de ser un costo de servicio y pasa a ser control de riesgo regulatorio. La segunda mitad de la tesis (el reclamo es
   el punto débil) se apoyaba en evidencia de otros mercados (F-183, 🟡C); ahora tiene caso y norma peruanos y sube
   a Alta en Perú.
-- **Actualizado:** 2026-12-11 (reclamo bajo supervisión, F-1237 y F-1238). Antes: 2026-12-01 (sube la transferencia a Perú con F-1115; la confianza no cambia: sigue Alta en la dirección y Media en las cifras, porque el dato nuevo es gremial y de alcance mixto)
+**[Reto 2026-12-22: resiste con matiz]** Se buscó evidencia de que lo directo desplaza al agente y de que el reclamo digital
+funciona. Las dos existen, por tramos. En productos estándar lo directo gana: Progressive tiene 16,85 M de pólizas de auto
+directas frente a 11,37 M por agencia, y crecen 7% frente a 6% (F-1415, 🟢A leído por resumen), aunque con peor ratio
+combinado en el mes; y los comparadores en línea bajaron 8%-15% el precio del seguro de vida temporal (F-1413, 🟢A). En lo
+complejo el agente sostiene su cuota: 87,7% de las líneas comerciales de EE. UU. (F-1416, 🟡C gremial). El reclamo digital
+mejora en promedio y empeora en la pérdida total (F-1414, 🟡C): la línea divisoria es la complejidad, igual que en la venta.
+**El dato peruano, ahora leído completo (F-1115, 🔵B; encuesta en línea de BCG, 480 personas en Perú, abril de 2023):** para
+comprar, 48% prefiere lo presencial, 41% lo digital y 11% el teléfono; en la posventa lo digital pasa adelante (44% frente
+a 42%). El cliente de ingreso alto quiere persona al comprar (57%) y pantalla después (52%). Corrección propia: el 11 de
+diciembre subí a Alta en Perú que «el reclamo es el punto débil de lo digital» con una sanción por pago tardío y una norma
+(F-1237, F-1238) que no miden el canal. Prueban que el reclamo está bajo supervisión, no que lo digital falle.
+**Jugada reformulada:** asignar al asesor por complejidad, no por etapa: persona en la venta de alto valor y en el siniestro
+grave; pantalla en la posventa simple, con pase inmediato a una persona cuando el caso se complica.
+- **Confianza tras el reto:** Alta en que el intermediario se redistribuye por complejidad; Media en que el reclamo complejo
+  sea donde lo digital falla más (encuestas de consultoras, EE. UU.); Alta → Media en esa afirmación para Perú, donde solo hay
+  preferencia declarada. Predicción asociada: P25.
+- **Actualizado:** 2026-12-22 (reto). Antes: 2026-12-11 (reclamo bajo supervisión, F-1237 y F-1238). Antes: 2026-12-01 (sube la transferencia a Perú con F-1115; la confianza no cambia: sigue Alta en la dirección y Media en las cifras, porque el dato nuevo es gremial y de alcance mixto)
 
 ### 17. La rentabilidad real del seguro de salud no viene de suscribir riesgo — viene de integrarse verticalmente con farmacia/PBM, y el costo especializado (GLP-1) es hoy el driver más agudo (matizada el 2026-12-21: la farmacia integrada amortigua la utilidad, no reemplaza a la suscripción, y su renta se está regulando hacia tarifa fija)
 Datos oficiales de EE.UU. (mercado que concentra ~80% de las primas de salud privadas
@@ -1552,11 +1572,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 408 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 412 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 1 casos de lectura completa, 404 débiles,
+> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 407 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1571,10 +1591,10 @@ Muchos clásicos de la psicología se encogen o desaparecen cuando varios labora
 ### 2. El promedio esconde: pedir el desglose antes de creer la cifra
 Un efecto promedio puede mezclar segmentos que se mueven en direcciones opuestas, un resultado malo con varios neutros o dimensiones que no se mueven juntas. Si la heterogeneidad es muy alta, no hay un efecto común que promediar: el contexto pesa más que la cifra.
 **Cómo se usa:** Pedir el desglose por segmento, por resultado y por dimensión antes de usar el número.
-- **Casos (24):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369, 385, 389, 407
+- **Casos (25):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369, 385, 389, 407, 412
 - **Fuentes más sólidas:** F-18 (A), F-23 (A), F-42 (A), F-43 (A), F-178 (A), F-219 (A)
-- **Solidez:** provisional — 0 de 24 casos con lectura completa
-- **Último caso:** 407 (2026-12-21)
+- **Solidez:** provisional — 1 de 25 casos con lectura completa
+- **Último caso:** 412 (2026-12-22)
 
 ### 3. Seguir el número hasta la página donde vive
 Los resúmenes de una línea, incluido el propio ledger, a veces invierten el veredicto, juntan dos estudios bajo una URL, atribuyen mal al autor o repiten cifras que no están en la fuente, como el «70% de los cambios fracasa» o el «duplica la retención». Un mito puede sobrevivir décadas a su refutación si a alguien le conviene.
@@ -1587,18 +1607,18 @@ Los resúmenes de una línea, incluido el propio ledger, a veces invierten el ve
 ### 4. Toda cifra tiene ventana, base y fecha de caducidad
 Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen medir periodos distintos. Las proyecciones oficiales se revisan y los conteos cambian de definición. Una tendencia histórica no se extrapola sin mirar si se está desacelerando.
 **Cómo se usa:** Decir de qué periodo es la cifra, contra qué base y cuál es su revisión más reciente. No mezclar ventanas.
-- **Casos (16):** 38, 86, 126, 138, 144, 146, 149, 175, 350, 356, 357, 359, 360, 386, 388, 398
+- **Casos (17):** 38, 86, 126, 138, 144, 146, 149, 175, 350, 356, 357, 359, 360, 386, 388, 398, 409
 - **Fuentes más sólidas:** F-87 (A), F-352 (A), F-433 (A), F-521 (A), F-1314 (A), F-48 (B)
-- **Solidez:** provisional — 0 de 16 casos con lectura completa
-- **Último caso:** 398 (2026-12-18)
+- **Solidez:** provisional — 0 de 17 casos con lectura completa
+- **Último caso:** 409 (2026-12-22)
 
 ### 5. Asociación no es efecto: buscar la selección y el contrafactual
 Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalonados que no controlan la tendencia del tiempo y paneles que comparan estímulos distintos: muchas cifras de impacto son selección o diseño, no efecto. Cuando dos análisis serios del mismo dato discrepan, lo honesto es decir «en disputa».
 **Cómo se usa:** ¿Con quién se compara y quién no recibió la intervención? Sin contrafactual creíble, la cifra es un techo, no un efecto.
-- **Casos (15):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393, 399, 403
+- **Casos (16):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393, 399, 403, 411
 - **Fuentes más sólidas:** F-59 (A), F-237 (A), F-420 (A), F-434 (A), F-514 (A), F-646 (A)
-- **Solidez:** provisional — 0 de 15 casos con lectura completa
-- **Último caso:** 403 (2026-12-20)
+- **Solidez:** provisional — 0 de 16 casos con lectura completa
+- **Último caso:** 411 (2026-12-22)
 
 ### 6. Laboratorio, campo y negocio son tres pruebas distintas
 Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua fría, milisegundos) puede desaparecer cuando el cliente vive el producto o cuando la decisión tiene consecuencia real. La disposición simulada sobreestima la real, y un estudio en una sola empresa puede ser riguroso por dentro y no viajar.
@@ -1731,10 +1751,10 @@ El Niño y otros choques golpean la liquidez, la salud y la educación de los hi
 ### 22. El riesgo regulatorio se mide por quién hace cumplir y por la multa real
 Un expediente tiene una multa amenazada y otra resuelta, y la brecha suele ser enorme. Un fallo que anula una regla no la deroga. La primera sanción de una ley nueva suele ser una orden de corregir pedida por un demandante organizado.
 **Cómo se usa:** Preguntar quién demandaría, por qué canal y qué resolvió el último precedente.
-- **Casos (8):** 142, 151, 154, 160, 167, 346, 355, 392
-- **Fuentes más sólidas:** F-70 (B), F-117 (B), F-132 (B), F-138 (B), F-197 (B), F-265 (B)
-- **Solidez:** provisional — 0 de 8 casos con lectura completa
-- **Último caso:** 392 (2026-12-16)
+- **Casos (9):** 142, 151, 154, 160, 167, 346, 355, 392, 410
+- **Fuentes más sólidas:** F-70 (B), F-117 (B), F-132 (B), F-138 (B), F-173 (B), F-197 (B)
+- **Solidez:** provisional — 0 de 9 casos con lectura completa
+- **Último caso:** 410 (2026-12-22)
 
 ### 23. El valor del diseño y la innovación se argumenta por mecanismo y por poder, no por multiplicador
 Las cifras de retorno del diseño que más circulan no tienen fuente primaria. La correlación entre diseño y desempeño es observacional, la tasa de fracaso de productos nuevos no es 90%, e innovar rinde según la apropiación y la escala. En el Perú, el primer problema del diseño estratégico es estar en la mesa donde se decide.
@@ -1840,3 +1860,7 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-21** — Ledger sin cambios al empezar. Reto a la tesis 17 (la utilidad del seguro de salud está en la farmacia): **cae en
   parte**; en CVS la aseguradora movió el resultado y la PBM quedó plana, el margen de la PBM es de 2%-4% y su renta se regula hacia
   tarifa fija (entran F-1407 a F-1412); Alta → Media; P24. Casos 406-408 (F-1091, F-1379, F-1211), lecturas débiles sin aportes a nodos. Aviso de F-560 aplicado; F-741 requiere autorización.
+- **2026-12-22** — Ledger sin cambios al empezar. Reto a la tesis 16 (el asesor no desaparece): **resiste con matiz**; en lo estándar lo directo
+  gana y falla el reclamo complejo, no todo reclamo; corrijo mi salto del 12-11 (Alta → Media en Perú); entran F-1413 a F-1418; P25. Casos
+  409-412 (F-5, F-173, F-1403 débiles; F-1115 completa). A Mu: F-1413 y F-1418 leídas, tres aportes (dos al nodo de asesores, uno al de seguros en Perú); guardia en orden.
+  Avisos: F-579 aplicado; F-701 requiere autorización; 4 avisos nuevos.

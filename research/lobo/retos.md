@@ -23,7 +23,7 @@
 | 13 | La divulgación progresiva de datos convierte mejor | 2026-12-07 | **Cae en parte:** el pie en la puerta es un efecto chico e inconsistente (F-1121), la preocupación por la privacidad sí predice algo (F-1122, F-1123) y ante pedidos sensibles la gente falsea datos (F-1124). La jugada se sostiene si mide veracidad, no solo llenado. Confianza Alta → Media. |
 | 14 | La subaseguración tiene dos mecanismos conductuales específicos y accionables | — | — |
 | 15 | Una cifra headline de retorno en % no es solo una elección de diseño | 2026-12-10 | **Resiste con matiz:** el ancla existe y resiste réplicas (F-1226), pero su efecto es moderado y es un techo (F-1225); no aparece sanción del INDECOPI por porcentaje frente a monto. Alta → Media-alta en el ancla; Baja en la sanción por porcentaje; Alta en el costo del dato «a confirmar». |
-| 16 | El asesor de seguros no desaparece con la venta digital | — | — |
+| 16 | El asesor de seguros no desaparece con la venta digital | 2026-12-22 | **Resiste con matiz:** el intermediario sigue creciendo donde hay complejidad (62,1% de las primas de daños en EE. UU., F-1416) y la pionera digital coreana fue absorbida (F-1417). Pero en lo estándar lo directo gana (Progressive +7% frente a +6%, F-1415) y baja precios 8%-15% (F-1413). Y «el reclamo es donde lo digital falla» era demasiado amplio: falla el reclamo complejo (F-1414), y en Perú 44% prefiere lo digital en la posventa (F-1115). Alta en la dirección; Alta → Media en el reclamo en Perú; P25 |
 | 17 | La rentabilidad real del seguro de salud no viene de suscribir riesgo | 2026-12-21 | **Cae en parte:** en CVS la utilidad de Aetna pasó de US$307 M a US$2.939 M en 2025 y la de la PBM quedó plana en ~US$7.200 M (F-1408): lo que movió al grupo fue la suscripción. La PBM gana 2%-4% sobre ingresos y su volumen depende de la aseguradora hermana (F-1407); su renta se regula hacia tarifa fija (F-1409, F-1410). El GLP-1 presiona por uso, no por precio (F-1411, F-1412). Alta → Media en que la utilidad «viva» en la farmacia; Alta en que es el tramo más estable. |
 | 18 | El playbook de venta de RIMAC mezclaba una técnica real de persuasión conductual con una h | 2026-12-12 | **Cae en parte:** el corte «8 sólidas, 1 sin base» no se sostiene. Con el propio estado de replicación del cerebro, solo anclaje y encuadre son robustos; dotación está en disputa (F-721, F-722), prueba social es mixta (F-665) y espectador, fluidez, aversión a la pérdida y sesgo del presente replican con matices. Y la «regla del 10x» está mal rotulada pero su práctica (poner el precio en contexto) sí tiene base: centavos al día (F-1309), con límite de monto (F-1310), y pensamiento relativo (F-1311). Alta → Media en el corte; Alta en el rótulo equivocado; Baja en «sin base». |
 | 19 | Perfilar por motivación, no por demografía, ya no es solo elegancia de diseño | 2026-12-13 | **Cae en parte:** las dos fuentes no comparan motivación contra demografía (F-229, F-230). La demografía multivariable rinde igual que la psicográfica (F-1312), ninguna variable separa marcas competidoras (F-1313) y el ingreso sí predice el consumo de seguro de vida (F-1314). Alta → Media-baja. P16 |
@@ -258,3 +258,21 @@
   se está regulando. No se pudieron abrir sec.gov ni las páginas de las empresas (fuera de la red permitida): todo se leyó
   por resúmenes en resultados de búsqueda. Confianza: Alta → Media en que la utilidad «viva» en la farmacia; Alta en su
   estabilidad relativa; Baja en que el margen actual de la PBM dure. Predicción asociada: P24.
+
+- **2026-12-22 · tesis 16 (el asesor no desaparece con la venta digital; el reclamo es donde lo digital falla más).**
+  Contraevidencia buscada: canales directos que le ganen terreno al agente, clientes que prefieran lo digital y reclamos
+  digitales que funcionen. En el ledger: la mitad de la tesis sobre el reclamo descansa en un gráfico de Bain de 2023
+  (F-183), y el 2026-12-11 se subió a Alta en Perú con una sanción por pago tardío del SOAT y una norma de siniestros
+  (F-1237, F-1238). Ninguna de las dos mide el canal: ese salto fue un error de razonamiento mío. En la web: los
+  comparadores en línea bajaron 8%-15% el precio del seguro de vida temporal, y solo en los productos que cubrían (F-1413);
+  Progressive ya tiene más pólizas de auto directas que por agencia, y crecen algo más (F-1415); la satisfacción con el
+  reclamo digital sube a 710 de 1.000, aunque baja 8 puntos en pérdida total (F-1414). El estudio de BCG que APESEG
+  publica, leído completo por primera vez (F-1115), muestra que 41% de los asegurados peruanos encuestados prefiere lo
+  digital para comprar (34% en la región) y 44% en la posventa, por encima de lo presencial (42%). A favor de la tesis: los
+  agentes independientes de EE. UU. suben a 62,1% de las primas (F-1416, fuente gremial) y Kyobo absorbe su aseguradora
+  de vida solo digital, que nunca cerró un año con utilidad (F-1417). Veredicto: resiste con matiz. El intermediario no
+  desaparece, pero en productos estándar sí pierde terreno y margen. Lo que falla en digital no es «el reclamo», es el
+  reclamo complejo. Límites: la preferencia declarada no es conducta, y posventa no es lo mismo que reclamo. Los
+  comunicados de J.D. Power, Progressive y la prensa se leyeron por resúmenes de búsqueda (fuera de la red permitida).
+  Confianza: Alta en la dirección; Media en que el reclamo complejo sea el punto débil de lo digital; Alta → Media en
+  esa afirmación para Perú. Predicción asociada: P25.

@@ -1,7 +1,7 @@
 {
  "_nota": "Metadatos de calidad de cada ficha de research/fuentes/codice.md. Los genera research/grafo/fichas_meta.py: todo campo que no esté en 'revisado' lo calculó una regla por palabras clave y puede estar mal. Para fijar un valor a mano, edítalo y agrega el nombre del campo a 'revisado'; prellenar no lo vuelve a tocar.",
  "version": 1,
- "generado": "2026-12-21",
+ "generado": "2026-12-22",
  "fichas": {
   "F-1": {
    "lectura": "ficha",
@@ -19355,6 +19355,88 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1413": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "seguros"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1414": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1415": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "seguros"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1416": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": true,
+   "revisar_antes": "2027-12-22",
+   "revisado": []
+  },
+  "F-1417": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "seguros"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": true,
+   "revisar_antes": "2027-12-22",
+   "revisado": []
+  },
+  "F-1418": {
+   "lectura": "completa",
+   "contexto": "peru",
+   "temas": [
+    "seguros",
+    "finanzas",
+    "clima"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": true,
+   "revisar_antes": "2027-12-22",
    "revisado": []
   }
  }

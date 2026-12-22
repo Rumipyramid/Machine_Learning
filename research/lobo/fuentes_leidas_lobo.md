@@ -432,3 +432,7 @@
 | F-1091 | 🟠 D | 2026-12-21 | Intuición 406 — Shoppers Optimum: de 34.000 a 40.000 puntos por el premio de US$75; petición en línea (búsqueda; lectura débil) |
 | F-1379 | 🔵 B | 2026-12-21 | Intuición 407 — KFF 2013: 54% cotiza, 18% de esos cambia de aseguradora (~10% del total) (búsqueda; lectura débil) |
 | F-1211 | 🟢 A | 2026-12-21 | Intuición 408 — retención automática en Massachusetts: ~14% de adultos retenidos al año en plan de prima cero (búsqueda; lectura débil) |
+| F-5 | 🟠 D | 2026-12-22 | Intuición 409 — sismos: 3,3% de viviendas (4,7%-4,9% urbanas), 88%-90% por hipoteca, 12% la conserva (Gestión completa; Infobae no abre; lectura débil) |
+| F-173 | 🔵 B | 2026-12-22 | Intuición 410 — lineamientos de INDECOPI sin año confirmado; hay otros de 2001 y 2019 (búsqueda; lectura débil) |
+| F-1403 | 🟢 A | 2026-12-22 | Intuición 411 — telemática: −21% de frenadas bruscas entre quienes adoptan, 26 semanas (búsqueda; lectura débil) |
+| F-1115 | 🔵 B | 2026-12-22 | Intuición 412 — canal preferido en Perú por momento e ingreso, 480 encuestados (PDF completo de BCG; lectura completa) |

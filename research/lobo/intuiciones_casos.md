@@ -6873,3 +6873,39 @@ F-1211 (McIntyre, Shepard y Wagner, *AEA Papers and Proceedings*, 2021). En el p
 - **Conexión razonada, no forzada:** apoya la tesis 7 en su matiz de ayer (la inercia del defecto es palanca de retención) y la ficha ya dice que no mide el pago automático. No cambia confianzas.
 - **Heurística madre:** 6 (Laboratorio, campo y negocio son tres pruebas distintas)
 - **Lectura:** débil
+
+### 409. El 3% asegurado contra sismos es casi todo del banco
+F-5 (Infobae, con APESEG, 2025). La ficha dice que cerca de 3,3% de los hogares tiene seguro contra sismos. En dos notas de Gestión que citan al mismo gremio, la base no es hogares sino viviendas: 3,3% de todas las del país, 4,7% o 4,9% de las urbanas. El número lleva años quieto. Y 88%-90% de esas pólizas viene atado a un crédito hipotecario; solo 12% la conserva cuando termina de pagar.
+**Heurística:** ante una penetración baja, preguntar cuánta es voluntaria. Aquí casi nadie eligió el seguro: lo exigió el banco. El momento de venta más claro es el mes en que se paga la última cuota, no el día después del temblor.
+- **Fuente:** F-5 (🟠D según el ledger; prensa que cita al gremio)
+- **Leído a fondo:** 2026-12-22 (la nota de Infobae no abre desde el entorno; se contrastó con notas de Gestión de agosto de 2024 y diciembre de 2025, leídas completas, F-1418; lectura débil de F-5, declarada)
+- **Conexión razonada, no forzada:** sostiene la tesis 4 (brecha sísmica) y le agrega una jugada de retención. No cambia confianzas. Aviso a `cronista` por la base (viviendas, no hogares).
+- **Heurística madre:** 4 (Toda cifra tiene ventana, base y fecha de caducidad)
+- **Lectura:** débil
+
+### 410. Citar un lineamiento sin fecha es citar a medias
+F-173 (INDECOPI, sin fecha en la ficha). El repositorio del INDECOPI tiene un documento titulado «Lineamientos sobre publicidad engañosa», pero el registro que se pudo ver no da el año. Existen además otros: los lineamientos de competencia desleal y publicidad comercial de 2001 y su versión de diciembre de 2019, que trae casos recientes de publicidad engañosa. No se pudo confirmar cuál rige hoy ni si trata los seguros.
+**Heurística:** antes de aprobar un folleto con «según INDECOPI», pedir a legal el nombre, el año y la versión vigente del documento. Un criterio reemplazado protege tan poco como no tener ninguno.
+- **Fuente:** F-173 (🔵B según el ledger; regulador)
+- **Leído a fondo:** 2026-12-22 (`WebSearch`; registro del repositorio vía resultados de búsqueda; repositorio.indecopi.gob.pe no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** toca la tesis 15 (la cifra titular de retorno y la publicidad). No cambia confianzas. Aviso a `cronista` por el año y la vigencia.
+- **Heurística madre:** 22 (El riesgo regulatorio se mide por quién hace cumplir y por la multa real)
+- **Lectura:** débil
+
+### 411. El conductor que mejora es el que aceptó que lo miren
+F-1403 (Soleymanian, Weinberg y Zhu, *Marketing Science*, 2019). En una aseguradora grande de EE. UU., quienes adoptaron el seguro por uso bajaron cerca de 21% sus frenadas bruscas diarias tras seis meses. Se siguió a clientes nuevos de 15 estados, hasta 26 semanas, solo entre los que adoptaron.
+**Heurística:** el 21% describe a quien dijo que sí a ser monitoreado. No aplicarlo a toda la cartera en un caso de negocio: multiplicarlo primero por la tasa de adopción, y no contar nada después de que se apaga el sensor.
+- **Fuente:** F-1403 (🟢A según el ledger; revista arbitrada)
+- **Leído a fondo:** 2026-12-22 (el resumen depositado en Crossref es una sola frase sin resultados; la cifra viene de INFORMS y la prensa universitaria vía resultados de búsqueda; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene el matiz de la tesis 7 (buena parte del valor de la telemática es selección). No cambia confianzas. Aviso a `cronista` por la cifra.
+- **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
+- **Lectura:** débil
+
+### 412. El cliente de ingreso alto quiere persona para comprar y pantalla para lo demás
+F-1115 (BCG, presentado por Morales y Ortiz para APESEG, mayo de 2023). Encuesta en línea a 1.440 clientes de seguros en Chile, Colombia y Perú, 480 por país. En Perú, para comprar, 48% prefiere lo presencial y 41% lo digital; en la posventa, 42% y 44%. Por ingreso el cruce se marca: el de ingreso alto prefiere lo presencial para comprar (57%) y lo digital después (52%); el de ingreso medio-alto, al revés: digital para comprar (47%) y presencial después (49%).
+**Heurística:** no hay «cliente digital», hay momentos digitales. Asignar el canal por segmento y por momento, no por etapa del embudo. Y descontar el sesgo: la encuesta se hizo en línea, a gente ya asegurada, y pregunta qué prefiere, no qué hizo.
+- **Fuente:** F-1115 (🔵B según el ledger; encuesta de consultora publicada por el gremio)
+- **Leído a fondo:** 2026-12-22 (PDF completo de BCG en apeseg.org.pe, con ficha metodológica; el otro estudio que junta la ficha, el de 2022, no abre)
+- **Conexión razonada, no forzada:** matiza la tesis 16 en su dato peruano y es la contraevidencia del reto de hoy. Aviso a `cronista`: la ficha junta dos estudios, y el 43%/40%/32% es solo del ramo de salud.
+- **Heurística madre:** 2 (El promedio esconde: pedir el desglose antes de creer la cifra)
+- **Lectura:** completa

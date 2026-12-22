@@ -15,3 +15,7 @@
 | 2026-12-17 | cita | F-746 | año confirmado (2022) y agregados número de artículo 105690 y DOI 10.1016/j.worlddev.2021.105690, verificados contra Crossref | aplicado |
 | 2026-12-18 | lectura | F-1131 | fragmento → resumen | aplicado |
 | 2026-12-18 | nodo | F-1131 | seguros-comportamiento-mundo-peru: La base de comparación no era plana: en el 1T 2025 Mapfre Perú tuvo primas de 243,5 M€, +20,1% en euros y +14,1% en mone | aplicado |
+| 2026-12-22 | cita | F-579 | ocho autores, volumen 646(8083) y DOI 10.1038/s41586-025-09505-x, verificados contra Crossref | aplicado |
+| 2026-12-22 | nodo | F-1115 | futuro-asesores-seguros-venta-digital: En la encuesta en línea de BCG a 480 clientes de seguros peruanos (abril de 2023), 48% prefiere lo presencial para compr | aplicado |
+| 2026-12-22 | nodo | F-1413 | futuro-asesores-seguros-venta-digital: En EE. UU., los comparadores en línea de los años 90 bajaron 8%-15% el precio del seguro de vida temporal, y no movieron | aplicado |
+| 2026-12-22 | nodo | F-1418 | seguros-comportamiento-mundo-peru: Según APESEG, 90% de las viviendas peruanas con seguro contra sismos lo tiene por un crédito hipotecario y solo 12% mant | aplicado |

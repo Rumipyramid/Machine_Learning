@@ -1,7 +1,7 @@
 # ¿Desaparecerán los asesores de seguros? Automatización, venta 100% digital y el rol del intermediario
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-07-22 · Última actualización: 2026-10-12 · Versión: v1.0
+> Fecha de elaboración: 2026-07-22 · Última actualización: 2026-12-22 · Versión: v1.0
 > (Actualización 2026-07-27, sin bump de versión, incremental: §3.7 ampliación sobre casos de
 > éxito comercial verificable en venta 100% digital de vida — Ethos, Bowtie, contraevidencia
 > Bestow/Singlife — afina la tesis existente, no la cambia.)
@@ -361,6 +361,13 @@ apostar a que la conversación compleja deje de necesitar a una persona.
   humano por ley para ciertos productos?) — quedó fuera del alcance de esta ronda.
 
 ---
+
+## 🐺 Aportes de El Lobo
+
+> Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.
+
+- **2026-12-22 · F-1115 (B) · leído en resumen oficial:** En la encuesta en línea de BCG a 480 clientes de seguros peruanos (abril de 2023), 48% prefiere lo presencial para comprar, 41% lo digital y 11% el teléfono; en la posventa lo digital pasa adelante (44% frente a 42%), y el cliente de ingreso alto quiere persona al comprar (57%) y pantalla después (52%). Es preferencia declarada, no conducta.
+- **2026-12-22 · F-1413 (A) · leído en resumen oficial:** En EE. UU., los comparadores en línea de los años 90 bajaron 8%-15% el precio del seguro de vida temporal, y no movieron el de los seguros que no cubrían: en productos estándar, el canal digital sí presiona el precio.
 
 ## Conexiones
 
