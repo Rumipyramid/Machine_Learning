@@ -306,6 +306,14 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
 .sn-plega>summary h3{min-height:44px;align-items:center}
 .sn-plega>summary h3:before{content:"▸";margin-right:-2px}.sn-plega[open]>summary h3:before{content:"▾"}
 .sn-plega>summary:hover h3,.sn-plega>summary:focus-visible h3{background:var(--fg);color:var(--bg)}.sn-plega>summary:hover h3 small,.sn-plega>summary:focus-visible h3 small{color:var(--bg)}
+/* Amarillo de señales (2026-12-23, pedido del usuario): decorativo y solo en esta sección. Va como relleno con texto
+   negro o como regla gruesa, nunca como color de texto sobre blanco (no se lee). El naranja sigue siendo solo alerta. */
+#senales{--sn-am:#ffe500;--sn-on-am:#000}
+#senales .sn-h{border-bottom:8px solid var(--sn-am)}
+#senales .sn-temas button[aria-pressed="true"],#senales .sn-temas button[aria-pressed="true"]:hover{background:var(--sn-am);color:var(--sn-on-am)}
+#senales .sn-temas button[aria-pressed="true"] i,#senales .sn-temas button[aria-pressed="true"] small{color:var(--sn-on-am)}
+#senales .sn-pts button[aria-current="true"] span{background:var(--sn-am);border-color:var(--fg)}
+#senales .sn-cambia h3{display:inline-block;background:var(--sn-am);color:var(--sn-on-am);padding:2px 8px;margin-left:-2px}
 .sn-plega>summary:focus-visible{outline:none}.sn-plega:not([open])>summary h3{border-bottom:0}
 .sn-ban h3{margin:0;padding:8px 14px;font:900 16px var(--display);letter-spacing:.05em;border-bottom:2px solid var(--fg);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .sn-ban h3 small{font:12px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--g2);align-self:center}
