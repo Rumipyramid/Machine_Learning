@@ -98,12 +98,14 @@ controlan los límites y el tope de gasto.
   la caja y te deja corregir antes de enviar. En el iPhone necesita Siri y Dictado activos (Ajustes › General › Teclado
   › Activar dictado). Dentro de la app de Claude, o en Pregúntale a Mu abierto en claude.ai, el botón no aparece: esa
   página corre en un marco sin micrófono, y ahí queda el micrófono del teclado (lo recuerda una línea bajo la caja).
-- **Pregunta en la dirección:** `https://<tu-app>.fly.dev/?q=<pregunta>` abre Mu y envía la pregunta sola en cuanto
+- **Pregunta en la dirección:** `…/preguntar/index.html?q=<pregunta>` en GitHub Pages, o `https://<tu-app>.fly.dev/?q=<pregunta>`, abre Mu y envía la pregunta sola en cuanto
   carga el índice. Si no habías entrado, la pantalla de clave la guarda y la envía después de entrar.
 - **Atajo de Siri «Pregúntale a Mu»** (app Atajos del iPhone, nuevo atajo):
   1. **Dictar texto** (idioma español; dejar de escuchar tras una pausa).
   2. **Codificar URL** con el texto dictado.
-  3. **Texto:** `https://<tu-app>.fly.dev/?q=` seguido de la variable «URL codificada».
+  3. **Texto:** `https://rumipyramid.github.io/Machine_Learning/preguntar/index.html?q=` (o `https://<tu-app>.fly.dev/?q=`
+     si la versión de Fly.io está desplegada) seguido de la variable «URL codificada».
   4. **Abrir URL** con ese texto.
   5. Nombre del atajo: «Pregúntale a Mu». Se usa con «Oye Siri, pregúntale a Mu», desde la pantalla de inicio o el botón
-     de acción. Se abre en Safari: entra una vez con la clave en Safari para que la cookie de 30 días quede ahí.
+     de acción. Se abre en Safari. En GitHub Pages, la primera vez Mu pide iniciar sesión gratis en Puter para redactar; en
+     Fly.io, entra una vez con la clave en Safari para que la cookie de 30 días quede ahí.
