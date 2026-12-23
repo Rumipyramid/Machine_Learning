@@ -76,6 +76,12 @@ button.ghost{background:transparent;color:var(--fg);border:2px solid var(--fg);f
 .q:focus{outline:none}
 #thread article{scroll-margin-top:12px}
 #hint button{margin-left:6px;font-size:12px;padding:2px 8px}
+.dicta{display:none;margin:0;padding:6px 8px 0;color:var(--g2);font:12px/1.35 var(--mono)}
+@media (pointer:coarse){.dicta{display:block}}
+#mic{display:inline-flex;align-items:center;gap:6px}#mic svg{width:14px;height:16px}
+#mic.oye{background:var(--fg);color:var(--bg)}
+@media (prefers-reduced-motion:no-preference){#mic.oye{animation:oye 1s steps(2) infinite}}
+@keyframes oye{50%{opacity:.55}}
 .a{border:4px solid var(--fg)}
 .a .h,.cr .h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;background:var(--fg);color:var(--bg);padding:6px 14px}
 .a .h>span:first-child,.cr .h>span:first-child{font:900 17px/1.1 var(--display);letter-spacing:.05em}
@@ -367,9 +373,10 @@ footer{margin-top:28px;border-top:2px solid var(--fg);padding-top:8px;font-size:
   <form id="ask" autocomplete="off">
     <label class="lab" for="qbox">TU PREGUNTA</label>
     <textarea id="qbox" placeholder="Ej.: ¿Qué hace que un cliente abandone la cotización de un seguro?" maxlength="1200"></textarea>
+    <p class="dicta" id="dicta">Para dictar, toca el micrófono del teclado.</p>
     <div class="bar">
       <small id="hint" role="status" aria-live="polite">Mu busca en sus nodos y en su registro de fuentes antes de responder.</small>
-      <span style="display:flex;gap:8px"><button type="button" class="ghost" id="stop" hidden>DETENER</button><button type="submit" id="go">PREGUNTAR ↗</button></span>
+      <span style="display:flex;gap:8px"><button type="button" class="ghost" id="mic" hidden aria-pressed="false" aria-label="Hablar: dicta tu pregunta"><svg viewBox="0 0 14 16" aria-hidden="true"><rect x="4" y="0" width="6" height="10" fill="currentColor"/><path d="M1 7v1a6 6 0 0 0 12 0V7M7 14v2" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>HABLAR</span></button><button type="button" class="ghost" id="stop" hidden>DETENER</button><button type="submit" id="go">PREGUNTAR ↗</button></span>
     </div>
   </form>
 
@@ -1988,6 +1995,66 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
   qbox.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); $("#ask").requestSubmit(); } });
   $("#sug").addEventListener("click", e => { const b = e.target.closest("button"); if (b && !go.disabled) ask(b.textContent); });
 
+  // ---------- voz ----------
+  // Botón HABLAR: reconocimiento de voz del navegador. Solo en la versión web abierta como página propia (Safari, Chrome):
+  // dentro de claude.ai la página corre en un marco que no tiene el micrófono, y ahí queda el dictado del teclado.
+  // Pregunta por dirección (?q=…): la usa el atajo de Siri «Pregúntale a Mu»; se envía sola al cargar el índice.
+  const enMarco = (() => { try { return window.self !== window.top; } catch { return true; } })();
+  let preguntaUrl = "";
+  if (!enMarco) {
+    try {
+      const u = new URL(location.href), qp = (u.searchParams.get("q") || "").trim();
+      if (qp) { preguntaUrl = qp.slice(0, 1200); u.searchParams.delete("q"); history.replaceState(null, "", u.pathname + u.search + u.hash); }
+    } catch { }
+  }
+  (() => {
+    const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
+    const mic = $("#mic"), dicta = $("#dicta");
+    if (!Rec || enMarco) return;
+    mic.hidden = false;
+    dicta.textContent = "Para dictar, toca HABLAR o el micrófono del teclado.";
+    const etiqueta = mic.querySelector("span");
+    let rec = null, base = "", tope = null;
+    let idioma = /^es\b/i.test(navigator.language || "") ? navigator.language : "es-MX";
+    const fin = () => { rec = null; clearTimeout(tope); mic.classList.remove("oye"); mic.setAttribute("aria-pressed", "false"); etiqueta.textContent = "HABLAR"; };
+    const avisa = t => { hint.textContent = t; };
+    const AVISOS = {
+      "no-speech": "No te escuché. Toca HABLAR y habla cuando el botón diga PARAR.",
+      "audio-capture": "No encontré un micrófono. Revisa que el navegador pueda usarlo.",
+      "network": "El reconocimiento de voz falló por la conexión. Prueba de nuevo o usa el micrófono del teclado.",
+      "aborted": ""
+    };
+    function empezar() {
+      try { rec = new Rec(); } catch { mic.hidden = true; return; }
+      const yo = rec; // un reconocedor viejo que termina tarde no toca al nuevo
+      rec.lang = idioma; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
+      base = qbox.value.trim() ? qbox.value.trim() + " " : "";
+      rec.onresult = e => {
+        if (rec !== yo) return;
+        let txt = "";
+        for (let i = 0; i < e.results.length; i++) txt += e.results[i][0].transcript;
+        qbox.value = (base + txt).slice(0, 1200);
+      };
+      rec.onerror = e => {
+        if (rec !== yo) return;
+        const c = e.error || "";
+        if (c === "not-allowed" || c === "service-not-allowed") {
+          mic.hidden = true; dicta.textContent = "Para dictar, toca el micrófono del teclado.";
+          avisa("Este navegador no dejó usar el micrófono. Para dictar, usa el micrófono del teclado.");
+        } else if (c === "language-not-supported" && idioma !== "es-MX") {
+          idioma = "es-MX"; fin(); empezar(); return;
+        } else if (c in AVISOS) { if (AVISOS[c]) avisa(AVISOS[c]); }
+        else avisa("La voz no funcionó esta vez. Prueba de nuevo o usa el micrófono del teclado.");
+      };
+      rec.onend = () => { if (rec !== yo) return; fin(); if (qbox.value.trim()) { qbox.focus(); avisa("Revisa la pregunta y toca PREGUNTAR."); } };
+      try { rec.start(); } catch { fin(); return; }
+      mic.classList.add("oye"); mic.setAttribute("aria-pressed", "true"); etiqueta.textContent = "PARAR";
+      avisa("Te escucho…");
+      tope = setTimeout(() => { try { rec && rec.stop(); } catch { } }, 20000); // en iOS a veces no termina solo
+    }
+    mic.addEventListener("click", () => { if (rec) { try { rec.stop(); } catch { fin(); } } else empezar(); });
+  })();
+
   // ---------- carga ----------
   go.disabled = true; hint.textContent = "Cargando el índice del cerebro…";
   function indexar(d) {
@@ -2109,6 +2176,7 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     const m4 = L.match(/SALUD (\d+\/\d+)/); if (m4) $("#st-s").textContent = m4[1];
     go.disabled = false; hint.textContent = "Mu busca en sus nodos y en su registro de fuentes antes de responder.";
     initDb();
+    if (preguntaUrl) { const q = preguntaUrl; preguntaUrl = ""; ask(q); }
   }).catch(() => {
     hint.textContent = "No se pudo cargar el índice del cerebro, así que Mu todavía no puede responder. ";
     const b = document.createElement("button"); b.type = "button"; b.className = "ghost"; b.textContent = "REINTENTAR";

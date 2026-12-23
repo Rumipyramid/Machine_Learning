@@ -155,8 +155,19 @@ def cupo_modelo(nav):
         return True
 
 
-def pagina_ingreso(error=""):
+def pregunta_de(consulta):
+    """La pregunta que trae la dirección (?q=…), la del atajo de Siri, recortada como en la página."""
+    return ((parse_qs(consulta or "").get("q") or [""])[0]).strip()[:1200]
+
+
+def con_pregunta(q):
+    """A dónde volver tras entrar: la página, con la pregunta si venía una."""
+    return "/?q=" + quote(q, safe="") if q else "/"
+
+
+def pagina_ingreso(error="", q=""):
     msg = f'<p class="err">{html.escape(error)}</p>' if error else ""
+    oculta = f'<input type="hidden" name="q" value="{html.escape(q)}">' if q else ""
     return f"""<!doctype html><html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Entrar a Mu</title>
 <meta name="robots" content="noindex">
@@ -174,7 +185,7 @@ button:focus-visible,input:focus-visible{{outline:3px solid var(--acc);outline-o
 .err{{border-left:8px solid var(--acc);padding:6px 10px;margin:12px 0 0}}
 </style></head><body><main>
 <h1>MU</h1><p>El segundo cerebro del equipo. Escribe la clave que te compartieron.</p>{msg}
-<form method="post" action="/entrar"><label for="clave">Clave</label>
+<form method="post" action="/entrar">{oculta}<label for="clave">Clave</label>
 <input id="clave" name="clave" type="password" autocomplete="current-password" required autofocus>
 <button type="submit">Entrar</button></form></main></body></html>"""
 
@@ -316,14 +327,17 @@ class H(BaseHTTPRequestHandler):
     def _sin_acceso(self, ruta):
         if ruta.startswith("/api/") or ruta == "/mu-corpus.json":
             return self._enviar(401, {"code": "not_granted", "message": "Falta entrar con la clave"})
-        return self._redirigir("/entrar")
+        q = pregunta_de(urlparse(self.path).query) if ruta in ("/", "/index.html") else ""
+        return self._redirigir("/entrar" + ("?q=" + quote(q, safe="") if q else ""))
 
     def _entrar(self):
         ip = self._ip()
         if bloqueado_ingreso(ip):
             return self._enviar(429, pagina_ingreso("Demasiados intentos. Espera 15 minutos."), "text/html; charset=utf-8")
         n = min(int(self.headers.get("content-length", 0) or 0), 4096)
-        clave = (parse_qs(self.rfile.read(n).decode("utf-8", "replace")).get("clave") or [""])[0]
+        form = self.rfile.read(n).decode("utf-8", "replace")
+        clave = (parse_qs(form).get("clave") or [""])[0]
+        q = pregunta_de(form)
         segura = "; Secure" if self.headers.get("x-forwarded-proto") == "https" else ""
         if CLAVE_SENUELO and hmac.compare_digest(clave.encode(), CLAVE_SENUELO.encode()):
             anotar_senuelo(self, "ingreso")
@@ -331,8 +345,8 @@ class H(BaseHTTPRequestHandler):
         if not hmac.compare_digest(clave.encode(), CLAVE_ACCESO.encode()):
             fallo_ingreso(ip)
             time.sleep(1)
-            return self._enviar(401, pagina_ingreso("Esa clave no es."), "text/html; charset=utf-8")
-        return self._redirigir("/", f"mu_acceso={nueva_cookie()}; Path=/; Max-Age={30 * 86400}; HttpOnly; SameSite=Lax{segura}")
+            return self._enviar(401, pagina_ingreso("Esa clave no es.", q), "text/html; charset=utf-8")
+        return self._redirigir(con_pregunta(q), f"mu_acceso={nueva_cookie()}; Path=/; Max-Age={30 * 86400}; HttpOnly; SameSite=Lax{segura}")
 
     def _servir_get(self, solo_cabecera=False):
         ruta = urlparse(self.path).path
@@ -340,7 +354,7 @@ class H(BaseHTTPRequestHandler):
             return self._enviar(200, {"ok": True}, solo_cabecera=solo_cabecera)
         if CLAVE_ACCESO:
             if ruta == "/entrar":
-                return self._enviar(200, pagina_ingreso(), "text/html; charset=utf-8", solo_cabecera)
+                return self._enviar(200, pagina_ingreso(q=pregunta_de(urlparse(self.path).query)), "text/html; charset=utf-8", solo_cabecera)
             if ruta == "/salir":
                 return self._redirigir("/entrar", "mu_acceso=; Path=/; Max-Age=0; HttpOnly; SameSite=Lax")
             nav = self._nav()

@@ -91,3 +91,19 @@ controlan los límites y el tope de gasto.
 - Probado con servidores simulados y en navegador real: entrada, límites y redacción. El despliegue en Fly no se probó
   desde aquí, porque esta sesión no tiene acceso a Fly. Si la región `scl` no está disponible, usa `gru`
   (São Paulo) en `fly.toml` y en el comando del disco.
+
+## Preguntar por voz (2026-12-23)
+
+- **Botón HABLAR:** en esta versión web, abierta en Safari o Chrome, aparece junto a PREGUNTAR. Transcribe lo que dices a
+  la caja y te deja corregir antes de enviar. En el iPhone necesita Siri y Dictado activos (Ajustes › General › Teclado
+  › Activar dictado). Dentro de la app de Claude, o en Pregúntale a Mu abierto en claude.ai, el botón no aparece: esa
+  página corre en un marco sin micrófono, y ahí queda el micrófono del teclado (lo recuerda una línea bajo la caja).
+- **Pregunta en la dirección:** `https://<tu-app>.fly.dev/?q=<pregunta>` abre Mu y envía la pregunta sola en cuanto
+  carga el índice. Si no habías entrado, la pantalla de clave la guarda y la envía después de entrar.
+- **Atajo de Siri «Pregúntale a Mu»** (app Atajos del iPhone, nuevo atajo):
+  1. **Dictar texto** (idioma español; dejar de escuchar tras una pausa).
+  2. **Codificar URL** con el texto dictado.
+  3. **Texto:** `https://<tu-app>.fly.dev/?q=` seguido de la variable «URL codificada».
+  4. **Abrir URL** con ese texto.
+  5. Nombre del atajo: «Pregúntale a Mu». Se usa con «Oye Siri, pregúntale a Mu», desde la pantalla de inicio o el botón
+     de acción. Se abre en Safari: entra una vez con la clave en Safari para que la cookie de 30 días quede ahí.
