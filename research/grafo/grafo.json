@@ -38,8 +38,8 @@
   {
    "id": "diseno-estrategico-organizacional",
    "type": "node",
-   "lines": 209,
-   "cites": 76,
+   "lines": 216,
+   "cites": 78,
    "design": false
   },
   {
@@ -52,8 +52,8 @@
   {
    "id": "diseno-producto-fisico-industrial",
    "type": "node",
-   "lines": 52,
-   "cites": 15,
+   "lines": 58,
+   "cites": 16,
    "design": false
   },
   {
@@ -6277,7 +6277,7 @@
    "id": "F-669",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "How emotions colour our perception of time (Trends in Cognitive Sciences, 11(12):504-513)",
+   "titulo": "How emotions colour our perception of time (Trends in Cognitive Sciences, 11(12):504-513; DOI 10.1016/j.tics.2007.09.008) — ⚠️ DOI agregado ",
    "autor": "Droit-Volet, S.; Meck, W. H.",
    "anio": "2007",
    "huerfana": false
@@ -9877,7 +9877,7 @@
    "id": "F-1070",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "The Long-Term Impact of Loyalty Programs on Consumer Purchase Behavior and Loyalty (J. Mark. 71(4):19-35)",
+   "titulo": "The Long-Term Impact of Loyalty Programs on Consumer Purchase Behavior and Loyalty (J. Mark. 71(4):19-35; DOI 10.1509/jmkg.71.4.019) — ⚠️ DO",
    "autor": "Liu, Y.",
    "anio": "2007",
    "huerfana": false
@@ -10462,8 +10462,8 @@
    "id": "F-1135",
    "type": "fuente",
    "rigor": "B",
-   "titulo": "Industrial design rights and the market value of firms (DOI 10.1016/j.techfore.2023.122827)",
-   "autor": "No verificado (Technological Forecasting and Social Change, 196)",
+   "titulo": "Industrial design rights and the market value of firms (*Technological Forecasting and Social Change* 196:122827; DOI 10.1016/j.techfore.202",
+   "autor": "Andersson; Ekman; Huila; Tell",
    "anio": "2023",
    "huerfana": false
   },
@@ -12302,6 +12302,60 @@
    "autor": "Westreicher, G. (Gestión, cita a APESEG, SBS y Gallagher)",
    "anio": "2025",
    "huerfana": false
+  },
+  {
+   "id": "F-1419",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Designed for growth: Product design capability, sales growth, and the contingent role of marketing, R&D, and operations capabilities (*Journ",
+   "autor": "Janani, S.; Wiles, M. A.; Rubera, G.",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1420",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Unravelling the impact of design-engineering capability on firm performance (*Innovation: Organization & Management* 28(4):577-595; DOI 10.1",
+   "autor": "Hur, J.; Kim, G.; Hwang, J.; Kim, K.",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1421",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Design Innovativeness and Product Sales' Evolution (*Marketing Science* 34(1):98-115; DOI 10.1287/mksc.2014.0875)",
+   "autor": "Rubera, G.",
+   "anio": "2015",
+   "huerfana": false
+  },
+  {
+   "id": "F-1422",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Technology versus Design Innovation's Effects on Sales and Tobin's Q: The Moderating Role of Branding Strategy (*Journal of Product Innovati",
+   "autor": "Rubera, G.; Droge, C.",
+   "anio": "2013",
+   "huerfana": false
+  },
+  {
+   "id": "F-1423",
+   "type": "fuente",
+   "rigor": "E",
+   "titulo": "Unfolding design and technology for superior sales growth under moderating effect of technological environment (*Journal of Enterprise Infor",
+   "autor": "Parkhi, S.; Karande, K.; Barge, P.; Belal, H. M.; Foropon, C. R. H.",
+   "anio": "2022",
+   "huerfana": true
+  },
+  {
+   "id": "F-1424",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Artículo sobre caducidad y mortalidad tras el período de prima nivelada en seguros temporales (Society of Actuaries, *Reinsurance News*, ago",
+   "autor": "Covington, C.; Bradfield, A.",
+   "anio": "2021",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -21843,10 +21897,25 @@
    "s": "seguros-comportamiento-mundo-peru",
    "t": "F-1418",
    "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1420",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-fisico-industrial",
+   "t": "F-1421",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1422",
+   "k": "cita"
   }
  ],
  "meta": {
-  "generado": "2026-12-22",
+  "generado": "2026-12-23",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -22367,6 +22436,17 @@
      "A": 2,
      "C": 2,
      "D": 2
+    }
+   },
+   {
+    "fecha": "2026-12-23",
+    "nuevas": 6,
+    "acumuladas": 1344,
+    "AB": 5,
+    "rigor": {
+     "A": 4,
+     "E": 1,
+     "B": 1
     }
    }
   ],
@@ -28212,7 +28292,46 @@
      "cites": 516
     },
     "fecha": "2026-12-22",
-    "commit": "37c35ab",
+    "commit": "54539f4",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1344,
+    "rigor": {
+     "B": 246,
+     "A": 436,
+     "C": 312,
+     "D": 283,
+     "?": 16,
+     "E": 51
+    },
+    "nodes": 33,
+    "outputs": 5,
+    "wikilinks": 254,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1250,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 519
+    },
+    "fecha": "2026-12-23",
+    "commit": "efa29c9",
     "fuente": "git"
    }
   ],

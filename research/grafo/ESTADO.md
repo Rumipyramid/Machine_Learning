@@ -1,6 +1,6 @@
 # 🕸️ Grafo del segundo cerebro — ESTADO
 
-*Generado: 2026-12-22 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
+*Generado: 2026-12-23 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
 
 > **Transparencia:** cada cifra de este reporte sale de contar archivos del repo. Lo que no se puede medir está listado en §7. Un número alto aquí significa *más material y mejor enlazado*, **no** que el conocimiento sea *verdadero* ni que haya tenido impacto fuera del repo.
 
@@ -8,13 +8,13 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 33 | 10,509 líneas |
+| Nodes (`_nodes/`) | 33 | 10,522 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1338 | 🟢A 432 · 🔵B 245 · 🟡C 312 · 🟠D 283 · 🔴E 50 · otras/sin clasificar 16 |
+| Fuentes en el ledger | 1344 | 🟢A 436 · 🔵B 246 · 🟡C 312 · 🟠D 283 · 🔴E 51 · otras/sin clasificar 16 |
 | Aristas wikilink (node→node) | 254 | recíprocas: 254 de 254 (100%) |
-| Fuentes citadas por ≥1 node | 1247 de 1338 | 93% del ledger; **91 viven solo en el ledger** |
+| Fuentes citadas por ≥1 node | 1250 de 1344 | 93% del ledger; **94 viven solo en el ledger** |
 | Fuentes citadas por ≥2 nodes (transversales) | 260 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1338 fuentes (83%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1344 fuentes (83%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -23,8 +23,8 @@
 |---|---|---|
 | Iteraciones de bitácora | 10 (2026-07-26, 2026-07-29, 2026-08-02, 2026-10-02, 2026-10-12, 2026-12-11) | cuántas veces se confrontó el node |
 | Tamaño | 1,129 líneas | crecimiento ≠ calidad; ver trazabilidad |
-| Fuentes citadas explícitamente | 516 | F-n individuales dentro del node |
-| …de rigor A/B | 259 (50%) | solidez de la base |
+| Fuentes citadas explícitamente | 519 | F-n individuales dentro del node |
+| …de rigor A/B | 262 (50%) | solidez de la base |
 | Hipótesis vivas | 36: abierta 7 · parcial 18 · respaldada 3 · refutada 6 · cerrada sin veredicto 2 | tablero §6 |
 | **Falsabilidad ejercida** | 75% (27/36) | hipótesis que ya se movieron de `abierta` |
 | **Tasa de autocorrección** | 22% (6/27) | de las resueltas, cuántas se refutaron: 0% sostenido sería señal de confirmación sesgada |
@@ -116,6 +116,7 @@
 | 2026-12-20 | 6 | 1326 | 4 | ██ |
 | 2026-12-21 | 6 | 1332 | 1 | ██ |
 | 2026-12-22 | 6 | 1338 | 2 | ██ |
+| 2026-12-23 | 6 | 1344 | 5 | ██ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -157,7 +158,8 @@
 | 2026-12-19 | `1173ef3` | 1320 | 33 | 5 | 254 | 1245 | 1129 | 7 | 29 | 22 |
 | 2026-12-20 | `cfd8f0c` | 1326 | 33 | 5 | 254 | 1245 | 1129 | 7 | 29 | 22 |
 | 2026-12-21 | `2b92ba7` | 1332 | 33 | 5 | 254 | 1245 | 1129 | 7 | 29 | 22 |
-| 2026-12-22 | `37c35ab` | 1338 | 33 | 5 | 254 | 1247 | 1129 | 7 | 29 | 22 |
+| 2026-12-22 | `54539f4` | 1338 | 33 | 5 | 254 | 1247 | 1129 | 7 | 29 | 22 |
+| 2026-12-23 | `efa29c9` | 1344 | 33 | 5 | 254 | 1250 | 1129 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -171,7 +173,7 @@
 | M4 Falsabilidad ejercida (diseño) | 75% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
 | M6 Integración (diseño↔resto) | 17/24 nodes enlazados; 17 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
-| M7 Lectura profunda (Lobo) | 413 fuentes leídas = 31% del ledger (2 con texto completo); 412 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
+| M7 Lectura profunda (Lobo) | 416 fuentes leídas = 31% del ledger (2 con texto completo); 415 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
 | M8 Uso externo (`impacto.json`) | 63 preguntas · 2 personas · 3 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
 ## 5. Auditoría de integridad (fallas reales, sin maquillar)
@@ -193,7 +195,7 @@
 | `convergencia-psicologia-economia-ia` | 262 | 123 | 53 | 14/14 | 2026-11-30 | 2026-11-30 v1.0 |
 | `fenomenos-psicologicos` | 562 | 115 | 112 | 11/11 | 2026-11-30 | 2026-11-30 v1.0 |
 | `conducta-humano-ia` | 282 | 90 | 50 | 12/12 | 2026-12-09 | 2026-12-09 v1.1 |
-| `diseno-estrategico-organizacional` | 209 | 76 | 31 | 3/3 | 2026-12-14 | 2026-12-14 v1.0 |
+| `diseno-estrategico-organizacional` | 216 | 78 | 33 | 3/3 | 2026-12-23 | 2026-12-23 v1.0 |
 | `conciencia-cuantica` | 352 | 72 | 36 | 3/3 | 2026-10-10 | 2026-10-10 v1.0 |
 | `fenomeno-el-nino-impacto-personas` | 413 | 59 | 32 | 6/6 | 2026-10-25 | 2026-10-25 v1.1 |
 | `mecanismos-seguros-salud` | 361 | 59 | 36 | 15/15 | 2026-12-14 | 2026-12-14 v1.2 |
@@ -211,8 +213,8 @@
 | `rentabilidad-modelos-seguros` | 86 | 19 | 4 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |
 | `evaluacion-calidad-agentes-conversacionales-ia` | 259 | 17 | 11 | 4/4 | 2026-12-09 | 2026-12-09 v1.0 |
 | `material-visual-venta-consultiva` | 382 | 17 | 12 | 10/10 | 2026-12-09 | 2026-12-09 v1.1 |
+| `diseno-producto-fisico-industrial` | 58 | 16 | 11 | 4/4 | 2026-12-23 | 2026-12-23 v1.0 |
 | `diseno-espacios-ciudad` | 87 | 15 | 10 | 4/4 | 2026-10-25 | 2026-10-25 v1.0 |
-| `diseno-producto-fisico-industrial` | 52 | 15 | 10 | 4/4 | 2026-10-25 | 2026-10-25 v1.0 |
 | `diseno-social-participativo` | 59 | 14 | 9 | 3/3 | 2026-10-25 | 2026-10-25 v1.0 |
 | `behavioral-design-estado-disciplina` | 331 | 13 | 12 | 14/14 | 2026-12-09 | 2026-12-09 v1.1 |
 | `recomendaciones-acciones-2026` | 72 | 11 | 2 | 3/3 | 2026-11-30 | 2026-11-30 v1.0 |
