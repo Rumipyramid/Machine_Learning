@@ -19,3 +19,11 @@
 | 2026-12-22 | nodo | F-1115 | futuro-asesores-seguros-venta-digital: En la encuesta en línea de BCG a 480 clientes de seguros peruanos (abril de 2023), 48% prefiere lo presencial para compr | aplicado |
 | 2026-12-22 | nodo | F-1413 | futuro-asesores-seguros-venta-digital: En EE. UU., los comparadores en línea de los años 90 bajaron 8%-15% el precio del seguro de vida temporal, y no movieron | aplicado |
 | 2026-12-22 | nodo | F-1418 | seguros-comportamiento-mundo-peru: Según APESEG, 90% de las viviendas peruanas con seguro contra sismos lo tiene por un crédito hipotecario y solo 12% mant | aplicado |
+| 2026-12-23 | cita | F-1135 | autores (Andersson, Ekman, Huila y Tell) y número de artículo 122827 verificados contra Crossref | aplicado |
+| 2026-12-23 | lectura | F-1135 | sin_dato → resumen | aplicado |
+| 2026-12-23 | vigencia | F-1423 | cifra que no debe usarse: artículo retractado por copiar sin atribución la tesis doctoral de S. Janani (aviso 10.1108/JEIM-09-2024-0540) | por confirmar |
+| 2026-12-23 | nodo | F-1420 | diseno-estrategico-organizacional: En 1.659 empresas cotizadas de EE. UU. (1980-2015), tener inventores que firman a la vez patentes de diseño y patentes t | aplicado |
+| 2026-12-23 | nodo | F-1422 | diseno-estrategico-organizacional: La innovación en diseño se asocia con más ventas y más valor de mercado en empresas que venden todo bajo su marca corpor | aplicado |
+| 2026-12-23 | nodo | F-1421 | diseno-producto-fisico-industrial: En autos y motos vendidos en EE. UU. entre 1978 y 2008, un diseño más novedoso vende menos al inicio, pero sus ventas cr | aplicado |
+| 2026-12-23 | cita | F-669 | DOI 10.1016/j.tics.2007.09.008 agregado, verificado contra Crossref | aplicado |
+| 2026-12-23 | cita | F-1070 | DOI 10.1509/jmkg.71.4.019 agregado, verificado contra Crossref | aplicado |

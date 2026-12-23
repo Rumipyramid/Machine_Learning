@@ -6909,3 +6909,30 @@ F-1115 (BCG, presentado por Morales y Ortiz para APESEG, mayo de 2023). Encuesta
 - **Conexión razonada, no forzada:** matiza la tesis 16 en su dato peruano y es la contraevidencia del reto de hoy. Aviso a `cronista`: la ficha junta dos estudios, y el 43%/40%/32% es solo del ramo de salud.
 - **Heurística madre:** 2 (El promedio esconde: pedir el desglose antes de creer la cifra)
 - **Lectura:** completa
+
+### 413. Un dictamen a favor puede morir sin que nadie lo rechace
+F-1315 (Comisión de Salud del Congreso del Perú, dictamen 015-2024-2025). La comisión aprobó juntar dos proyectos para que farmacias y boticas entren al Sistema Nacional de Salud. En febrero de 2025 el gremio COMEXPERÚ pidió archivarlo: decía que no traía mecanismos ni incentivos y objetaba el control biométrico. No apareció ningún voto del Pleno. En el Congreso nuevo se ve un proyecto de red pública de farmacias (PL 00908/2026-2031), que va en otra dirección: farmacias del Estado, no privadas integradas.
+**Heurística:** un dictamen es una señal de agenda, no una ley en camino. Antes de construir un producto sobre él, mirar quién se opone, qué incentivo ofrece y si sobrevivió al cambio de Congreso.
+- **Fuente:** F-1315 (🔵B según el ledger; documento oficial)
+- **Leído a fondo:** 2026-12-23 (`WebSearch`; api.congreso.gob.pe no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la baja a Media de la tesis 9 en la tracción estatal y va en línea con la predicción P17. No cambia confianzas. Aviso a `cronista` por la fecha del dictamen.
+- **Heurística madre:** 22 (El riesgo regulatorio se mide por quién hace cumplir y por la multa real)
+- **Lectura:** débil
+
+### 414. El momento peligroso es cuando llega una factura
+F-1210 (Society of Actuaries y LIMRA, 2013). La ficha dice, por el índice del informe, que las pólizas de vida pagadas por débito electrónico caducan menos. No se pudo abrir el estudio. Otro trabajo actuarial de 2021 apunta igual: al terminar la prima nivelada de un seguro temporal, el pago automático caduca menos que la factura, y la caducidad más alta aparece cuando se pasa de uno a otra (F-1424).
+**Heurística:** la factura obliga a decidir de nuevo. Todo cambio que saque al cliente del débito automático (tarjeta vencida, cambio de banco, migración de sistema) es un evento de fuga y merece su propia alerta. El ahorro prometido hay que rebajarlo: quien elige débito quizá ya pensaba quedarse.
+- **Fuente:** F-1210 (🔵B según el ledger; estudio actuarial de industria)
+- **Leído a fondo:** 2026-12-23 (`WebSearch`; soa.org no abre desde el entorno; solo índice y resúmenes; lectura débil, declarada)
+- **Conexión razonada, no forzada:** toca la tesis 7 (la inercia del defecto retiene). No cambia confianzas: ninguna de las dos fuentes separa el efecto de la selección. Aviso a `cronista` por los títulos opuestos del índice.
+- **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
+- **Lectura:** débil
+
+### 415. El comparador baja el precio de lo que compara, y nada más
+F-1413 (Brown y Goolsbee, *Journal of Political Economy*, 2002). En los años 90, los sitios de comparación bajaron 8%-15% el precio del seguro de vida temporal en EE. UU. La prueba fina es doble: los precios no bajaron antes de que existieran los sitios, ni en los seguros que los sitios no cubrían. Al inicio los precios se dispersaron más; con el uso extendido, menos.
+**Heurística:** la presión de precio entra por lo que se puede poner en una tabla. Antes de temer a un comparador, listar qué productos propios caben en una fila; ahí se defiende costo, y en el resto se defiende consejo.
+- **Fuente:** F-1413 (🟢A según el ledger; revista arbitrada)
+- **Leído a fondo:** 2026-12-23 (resumen completo en OpenAlex; el artículo no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** ya sirvió ayer de contraevidencia a la tesis 16; aquí deja la lección de método: el grupo que no debía moverse y no se movió. No cambia confianzas.
+- **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
+- **Lectura:** débil

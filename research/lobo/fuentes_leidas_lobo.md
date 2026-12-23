@@ -436,3 +436,6 @@
 | F-173 | 🔵 B | 2026-12-22 | Intuición 410 — lineamientos de INDECOPI sin año confirmado; hay otros de 2001 y 2019 (búsqueda; lectura débil) |
 | F-1403 | 🟢 A | 2026-12-22 | Intuición 411 — telemática: −21% de frenadas bruscas entre quienes adoptan, 26 semanas (búsqueda; lectura débil) |
 | F-1115 | 🔵 B | 2026-12-22 | Intuición 412 — canal preferido en Perú por momento e ingreso, 480 encuestados (PDF completo de BCG; lectura completa) |
+| F-1315 | 🔵 B | 2026-12-23 | Intuición 413 — dictamen de farmacias al sistema de salud: oposición de COMEXPERÚ, sin voto del Pleno hallado (búsqueda; lectura débil) |
+| F-1210 | 🔵 B | 2026-12-23 | Intuición 414 — pago automático y caducidad en vida; el cambio a factura es el momento de fuga (búsqueda; lectura débil) |
+| F-1413 | 🟢 A | 2026-12-23 | Intuición 415 — comparadores en línea: −8% a −15% en vida temporal, solo en lo que cubrían (resumen en OpenAlex; lectura débil) |

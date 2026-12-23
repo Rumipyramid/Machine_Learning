@@ -1,7 +1,7 @@
 # Diseño de producto físico e industrial: qué impacto está medido
 
 > Nodo de dominio del diseño. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-25 · Última actualización: 2026-10-25 · Versión: **v1.0**
+> Fecha de elaboración: 2026-10-25 · Última actualización: 2026-12-23 · Versión: **v1.0**
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio), pedida al revisar Mu como experto.
 > Pregunta: ¿qué impacto tangible y medido tiene hoy el diseño de producto físico e industrial para las personas y los negocios, y qué se afirma sin respaldo?
 > Fuentes: F-997 a F-1010 + ya registradas: F-266. Lectura por resumen oficial vía búsqueda; ningún texto completo leído.
@@ -42,6 +42,12 @@
 - Varias cifras clásicas de empaque infantil vienen de resúmenes de agencias, no del estudio original.
 - No se encontraron estadísticas de registro de diseños industriales de Indecopi ni evidencia peruana sobre ergonomía o diseño de dispositivos.
 - La pista social es delgada: el dominio genera poca conversación medible fuera de fracasos de alto perfil.
+
+## 🐺 Aportes de El Lobo
+
+> Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.
+
+- **2026-12-23 · F-1421 (A) · leído en resumen oficial:** En autos y motos vendidos en EE. UU. entre 1978 y 2008, un diseño más novedoso vende menos al inicio, pero sus ventas crecen más rápido después; una marca fuerte y más publicidad agravan la caída inicial y refuerzan el crecimiento. Juzgar un diseño audaz por sus primeras ventas lleva a descartarlo antes de tiempo.
 
 ## Conexiones
 

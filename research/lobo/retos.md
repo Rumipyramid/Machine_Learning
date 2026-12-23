@@ -28,7 +28,7 @@
 | 18 | El playbook de venta de RIMAC mezclaba una técnica real de persuasión conductual con una h | 2026-12-12 | **Cae en parte:** el corte «8 sólidas, 1 sin base» no se sostiene. Con el propio estado de replicación del cerebro, solo anclaje y encuadre son robustos; dotación está en disputa (F-721, F-722), prueba social es mixta (F-665) y espectador, fluidez, aversión a la pérdida y sesgo del presente replican con matices. Y la «regla del 10x» está mal rotulada pero su práctica (poner el precio en contexto) sí tiene base: centavos al día (F-1309), con límite de monto (F-1310), y pensamiento relativo (F-1311). Alta → Media en el corte; Alta en el rótulo equivocado; Baja en «sin base». |
 | 19 | Perfilar por motivación, no por demografía, ya no es solo elegancia de diseño | 2026-12-13 | **Cae en parte:** las dos fuentes no comparan motivación contra demografía (F-229, F-230). La demografía multivariable rinde igual que la psicográfica (F-1312), ninguna variable separa marcas competidoras (F-1313) y el ingreso sí predice el consumo de seguro de vida (F-1314). Alta → Media-baja. P16 |
 | 20 | En vida individual, el freno más caro no es la incomprensión del producto | — | — |
-| 21 | El "valor del diseño" que sostiene cualquier caso de negocio interno debe argumentarse por | — | — |
+| 21 | El "valor del diseño" que sostiene cualquier caso de negocio interno debe argumentarse por | 2026-12-23 | **Resiste con matiz:** las cifras virales siguen caídas, pero ya hay prueba arbitrada de que el diseño acompaña al crecimiento: 651 empresas en 20 años (F-1419) y 1.659 cotizadas (F-1420). El efecto es condicional: nulo si la empresa no vende bajo su marca (F-1422) y negativo al inicio si el diseño es muy nuevo (F-1421). Y «el valor se acumula en mejoras de 0,1-0,2%» era demasiado amplio: en Bing pocas ideas dan casi toda la ganancia (F-917). Alta en descartar multiplicadores; Alta → Media en el goteo; P26 |
 | 22 | La personalización con IA puede reducir la conversión en vez de aumentarla cuando el dato  | 2026-12-18 | **Cae en parte:** dos metaanálisis dan efecto promedio a favor de personalizar, por relevancia y no por intrusividad (F-1394, 53 experimentos), y sin U invertida sino curva en J (F-1395, 290 estudios, solo resumen). El rebote existe, pero condicionado a privacidad visible (F-253) o consejo intrusivo (F-254); nadie lo midió con datos de salud o manejo. Alta → Media en la reducción de conversión; Alta en la sobre-confianza por explicaciones; P21 |
 | 23 | El steering hacia un canal de atención más barato (triaje remoto/telesalud) sí ahorra cost | — | — |
 | 24 | La interfaz generada dinámicamente por IA ("generative UI") ya tiene evidencia real | — | — |
@@ -276,3 +276,20 @@
   comunicados de J.D. Power, Progressive y la prensa se leyeron por resúmenes de búsqueda (fuera de la red permitida).
   Confianza: Alta en la dirección; Media en que el reclamo complejo sea el punto débil de lo digital; Alta → Media en
   esa afirmación para Perú. Predicción asociada: P25.
+
+- **2026-12-23 · tesis 21 (el valor del diseño se argumenta por mecanismo, no por multiplicador).** Contraevidencia buscada:
+  estudios serios que sí midan un retorno del diseño, una réplica del índice de McKinsey y pruebas de que un rediseño grande
+  paga. En el ledger: el premio de diseño mueve la acción cerca de 1% (F-1301), y un estudio con datos de Bing dice que unas
+  pocas ideas generan casi toda la ganancia (F-917), lo que choca con mi frase de que el valor «se acumula en mejoras de
+  0,1-0,2%». Además yo citaba el artículo de Kohavi y Thomke como evidencia de nivel A y la ficha dice C (F-262), y lo leía
+  como si midiera rediseños cuando habla de cambios probados en productos digitales. En la web: la capacidad de diseño se
+  asocia con más crecimiento de ventas en 651 empresas durante 20 años (F-1419) y con mejor desempeño financiero en 1.659
+  cotizadas de EE. UU. (F-1420); un diseño muy novedoso vende menos al inicio y crece más después (F-1421); el efecto es nulo
+  cuando la empresa no vende bajo su marca corporativa (F-1422). No apareció ninguna réplica del índice de McKinsey (una sola
+  búsqueda). Hallazgo lateral: un quinto artículo que parecía confirmar el efecto está retractado por copiar la tesis doctoral
+  de la autora del primero (F-1423); contarlo habría sido sumar dos veces la misma prueba. Veredicto: resiste con matiz. No hay
+  multiplicador, pero tampoco vale decir que el diseño solo gotea: hay una asociación seria, condicionada por la marca, las
+  operaciones y el tiempo. Límites: todo es observacional, mide patentes de diseño de producto físico y no servicios ni
+  seguros, y los resúmenes no dan el tamaño del efecto. F-1419 se leyó por fragmentos de búsqueda; F-1420 a F-1422, por su
+  resumen completo. Confianza: Alta en descartar las cifras virales y argumentar por mecanismo; Alta → Media en que el valor
+  llegue por goteo. Predicción asociada: P26.

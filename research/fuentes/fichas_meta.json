@@ -1,7 +1,7 @@
 {
  "_nota": "Metadatos de calidad de cada ficha de research/fuentes/codice.md. Los genera research/grafo/fichas_meta.py: todo campo que no esté en 'revisado' lo calculó una regla por palabras clave y puede estar mal. Para fijar un valor a mano, edítalo y agrega el nombre del campo a 'revisado'; prellenar no lo vuelve a tocar.",
  "version": 1,
- "generado": "2026-12-22",
+ "generado": "2026-12-23",
  "fichas": {
   "F-1": {
    "lectura": "ficha",
@@ -16419,7 +16419,7 @@
    "revisado": []
   },
   "F-1135": {
-   "lectura": "sin_dato",
+   "lectura": "resumen",
    "contexto": "global",
    "temas": [
     "diseno"
@@ -16430,7 +16430,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'resumen' registrada por El Lobo el 2026-12-23."
   },
   "F-1136": {
    "lectura": "sin_dato",
@@ -19437,6 +19441,97 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-12-22",
+   "revisado": []
+  },
+  "F-1419": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1420": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "diseno",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1421": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1422": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1423": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "no_usar_como_dato",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": [
+    "estado",
+    "nota",
+    "reemplazada_por"
+   ],
+   "nota": "El Lobo, 2026-12-23: artículo retractado por copiar sin atribución la tesis doctoral de S. Janani (aviso 10.1108/JEIM-09-2024-0540) (por confirmar)"
+  },
+  "F-1424": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
    "revisado": []
   }
  }

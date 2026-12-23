@@ -1,7 +1,7 @@
 # Diseño estratégico y organizacional: qué impacto está medido
 
 > Nodo de dominio del diseño. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-25 · Última actualización: 2026-12-14 · Versión: **v1.0**
+> Fecha de elaboración: 2026-10-25 · Última actualización: 2026-12-23 · Versión: **v1.0**
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio), pedida al revisar Mu como experto.
 > Pregunta: ¿qué impacto tangible y medido tiene hoy el diseño de diseño estratégico y organizacional para las personas y los negocios, y qué se afirma sin respaldo?
 > Fuentes: F-986 a F-996 · iteración 2 (2026-12-08): F-1132 a F-1155 + ya registradas: F-266, F-267, F-271, F-524 · iteración 3 (2026-12-14): F-1320 a F-1341, señales sociales S-7 a S-11. Lectura por resumen oficial vía búsqueda; ningún texto completo leído.
@@ -200,6 +200,13 @@ El orden combina dos cosas: cuánto cambia la práctica en todos los dominios y 
 - **Dominios sin evidencia nueva:** diseño social y especulativo; producto físico más allá de la regulación; comunicación y marca con resultados de venta medidos; servicios públicos a escala.
 - **Perú y Latinoamérica:** solo índices y lineamientos [F-1337] [F-1338] [F-1341]; ninguna medición de efecto del diseño.
 - **El orden es un juicio:** pondera alcance y solidez; otra ponderación podría subir el diseño de espacios por su peso en salud.
+
+## 🐺 Aportes de El Lobo
+
+> Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.
+
+- **2026-12-23 · F-1420 (A) · leído en resumen oficial:** En 1.659 empresas cotizadas de EE. UU. (1980-2015), tener inventores que firman a la vez patentes de diseño y patentes técnicas se asocia con mejor desempeño financiero y con más rendimiento de la innovación: pesa la integración entre diseño e ingeniería. Es asociación, no efecto probado, y mide producto físico.
+- **2026-12-23 · F-1422 (A) · leído en resumen oficial:** La innovación en diseño se asocia con más ventas y más valor de mercado en empresas que venden todo bajo su marca corporativa; en las que usan marcas separadas o mixtas, el efecto por sí solo es nulo y crece con la innovación técnica. El valor del diseño depende de la estrategia de marca.
 
 ## Conexiones
 

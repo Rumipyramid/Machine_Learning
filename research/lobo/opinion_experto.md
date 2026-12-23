@@ -954,8 +954,9 @@ Sonos; F-1139, F-1140, 🟠D) muestran el costo de no tener ese argumento: el di
 mecanismo es el primero en caer cuando se recorta.
 - **Evidencia:** F-266 (🔴E de facto pese a origen McKinsey — sin significancia ni réplica), F-268
   (🔴E de facto, eco de cita), F-269 (🟡C, N=8), F-327 (🔴E, sin fuente primaria), F-328 (🟠D, TEI
-  pagado por vendor), F-262 (🟢A, causal, A/B a escala — la mayoría de rediseños no mueve la métrica)
-- **Confianza:** Alta — no es que el diseño no valga, es que las cifras espectaculares que circulan
+  pagado por vendor), F-262 (🟡C, pruebas A/B a escala contadas en una revista de práctica — la mayoría de los cambios
+  probados no mueve la métrica); en contra o de matiz: F-917, F-1419, F-1420, F-1421, F-1422 (🟢A)
+- **Confianza:** Alta en descartar multiplicadores; **Alta → Media** en que el valor llegue por goteo (2026-12-23) — no es que el diseño no valga, es que las cifras espectaculares que circulan
   para justificarlo son, las cuatro, no auditables o directamente sin fuente.
 **[Ampliación 2026-07-30]** Apareció una **quinta** cadena de eco del mismo patrón, específica de
 design systems: el "135% de ROI" que circula en 2026 no es un estudio, es una calculadora de 2022
@@ -1001,7 +1002,16 @@ IBM, no al de 2016 que se suele citar (F-1305, 🟠D): otra cifra viajera. Terce
 estrecha: la proyección oficial de empleo de diseñadores gráficos en EE. UU. pasa de +2% a −2% (F-1304, 🔵B), y
 Figma cae en bolsa porque la IA le baja el margen de 86% a 82% (F-1300, 🟠D). El valor del diseño se defiende hoy con
 efecto medido y con quién captura el margen, no con multiplicadores. Confianza sin cambio (Alta).
-- **Actualizado:** 2026-12-11
+**[Reto 2026-12-23]** Resiste con matiz, y me corrijo en dos puntos. Primero, dije que el valor «se acumula en mejoras de
+0,1-0,2%»: los datos de Bing muestran lo contrario de un goteo, unas pocas ideas dan casi toda la ganancia (F-917, 🟢A).
+Segundo, cité el artículo de Kohavi y Thomke como nivel A y como prueba sobre rediseños; es nivel C y habla de cambios
+probados en productos digitales (F-262). Lo nuevo es que ya hay con qué defender el diseño sin cifras virales: en 651
+empresas seguidas 20 años, la capacidad de diseño acompaña al crecimiento de ventas, más donde marketing y operaciones son
+fuertes (F-1419, 🟢A). El efecto tiene condiciones: es nulo por sí solo cuando la empresa no vende bajo su marca corporativa
+(F-1422, 🟢A), y un diseño muy nuevo vende menos al inicio y crece más después (F-1421, 🟢A). Son asociaciones, miden producto
+físico y no seguros. **Jugada (instinto, no dato):** en un comité, pedir plazo y no multiplicador; probar muchas ideas chicas
+buscando la que rinde mucho, y no juzgar un rediseño grande por su primer trimestre.
+- **Actualizado:** 2026-12-23
 
 ### 22. La personalización con IA puede reducir la conversión en vez de aumentarla cuando el dato es sensible — riesgo directo para telemática/UBI y para cualquier asesor conversacional de Rimac
 La misma investigación 360° encuentra evidencia de campo (no solo laboratorio) de que el consejo
@@ -1572,11 +1582,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 412 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 415 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 407 débiles,
+> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 410 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1615,10 +1625,10 @@ Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen med
 ### 5. Asociación no es efecto: buscar la selección y el contrafactual
 Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalonados que no controlan la tendencia del tiempo y paneles que comparan estímulos distintos: muchas cifras de impacto son selección o diseño, no efecto. Cuando dos análisis serios del mismo dato discrepan, lo honesto es decir «en disputa».
 **Cómo se usa:** ¿Con quién se compara y quién no recibió la intervención? Sin contrafactual creíble, la cifra es un techo, no un efecto.
-- **Casos (16):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393, 399, 403, 411
+- **Casos (18):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393, 399, 403, 411, 414, 415
 - **Fuentes más sólidas:** F-59 (A), F-237 (A), F-420 (A), F-434 (A), F-514 (A), F-646 (A)
-- **Solidez:** provisional — 0 de 16 casos con lectura completa
-- **Último caso:** 411 (2026-12-22)
+- **Solidez:** provisional — 0 de 18 casos con lectura completa
+- **Último caso:** 415 (2026-12-23)
 
 ### 6. Laboratorio, campo y negocio son tres pruebas distintas
 Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua fría, milisegundos) puede desaparecer cuando el cliente vive el producto o cuando la decisión tiene consecuencia real. La disposición simulada sobreestima la real, y un estudio en una sola empresa puede ser riguroso por dentro y no viajar.
@@ -1751,10 +1761,10 @@ El Niño y otros choques golpean la liquidez, la salud y la educación de los hi
 ### 22. El riesgo regulatorio se mide por quién hace cumplir y por la multa real
 Un expediente tiene una multa amenazada y otra resuelta, y la brecha suele ser enorme. Un fallo que anula una regla no la deroga. La primera sanción de una ley nueva suele ser una orden de corregir pedida por un demandante organizado.
 **Cómo se usa:** Preguntar quién demandaría, por qué canal y qué resolvió el último precedente.
-- **Casos (9):** 142, 151, 154, 160, 167, 346, 355, 392, 410
+- **Casos (10):** 142, 151, 154, 160, 167, 346, 355, 392, 410, 413
 - **Fuentes más sólidas:** F-70 (B), F-117 (B), F-132 (B), F-138 (B), F-173 (B), F-197 (B)
-- **Solidez:** provisional — 0 de 9 casos con lectura completa
-- **Último caso:** 410 (2026-12-22)
+- **Solidez:** provisional — 0 de 10 casos con lectura completa
+- **Último caso:** 413 (2026-12-23)
 
 ### 23. El valor del diseño y la innovación se argumenta por mecanismo y por poder, no por multiplicador
 Las cifras de retorno del diseño que más circulan no tienen fuente primaria. La correlación entre diseño y desempeño es observacional, la tasa de fracaso de productos nuevos no es 90%, e innovar rinde según la apropiación y la escala. En el Perú, el primer problema del diseño estratégico es estar en la mesa donde se decide.
@@ -1864,3 +1874,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
   gana y falla el reclamo complejo, no todo reclamo; corrijo mi salto del 12-11 (Alta → Media en Perú); entran F-1413 a F-1418; P25. Casos
   409-412 (F-5, F-173, F-1403 débiles; F-1115 completa). A Mu: F-1413 y F-1418 leídas, tres aportes (dos al nodo de asesores, uno al de seguros en Perú); guardia en orden.
   Avisos: F-579 aplicado; F-701 requiere autorización; 4 avisos nuevos.
+- **2026-12-23** — Ledger sin cambios al empezar. Reto a la tesis 21 (valor del diseño): **resiste con matiz**; hay asociación seria con ventas, pero
+  condicional, y el valor no llega por goteo (entran F-1419 a F-1424; F-1423 está retractado); Alta → Media en esa parte; P26. Casos 413-415 (F-1315, F-1210, F-1413),
+  débiles. A Mu: F-1135 leída por resumen, 3 aportes a nodos de diseño (guardia en orden), F-1423 marcada para no usar. Avisos: F-669 aplicado; F-1070 requiere autorización; 3 nuevos.
