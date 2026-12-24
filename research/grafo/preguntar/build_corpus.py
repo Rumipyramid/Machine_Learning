@@ -159,7 +159,46 @@ def senales_panel(titulos):
               "reemplazada_por": s.get("reemplazada_por", ""), "motivo": s.get("estado_motivo", "")}
              for s in todas if not s["cuenta_para_mu"] and s.get("tema_id")]
     out_b.sort(key=lambda s: (s["estado_fecha"] or s["fecha_publicacion"], s["id"]), reverse=True)
-    return {"ventana": ventana, "temas": out_t, "lista": out_s, "banco": out_b}
+    return {"ventana": ventana, "temas": out_t, "lista": out_s, "banco": out_b, "patrones": patrones_panel(titulos)}
+
+
+def patrones_panel(titulos):
+    """Datos de la sección «Patrones» (bajo Señales): lo que calculó research/black_horse/patrones.py y quedó en
+    patrones.json. Un patrón no es respaldo y viaja aparte de los fragmentos. Las semillas (una sola señal) solo se
+    cuentan."""
+    try:
+        doc = json.loads((ROOT / "research" / "black_horse" / "patrones.json").read_text(encoding="utf-8"))
+    except Exception:
+        return None
+    campos = ("eje", "id", "nodo", "nombre", "afirma", "frase_nodo", "tipo", "estado", "desde", "faltan", "n",
+              "n_fuentes", "solidas", "dias", "preprints", "primera", "ultima", "fuentes", "senales", "por_reglas", "revisado")
+    lista = [{**{k: p.get(k) for k in campos}, "nodo_titulo": titulos.get(p["nodo"], p["nodo"])}
+             for p in doc.get("patrones", []) if p["estado"] != "semilla"]
+    for p in lista:
+        p["senales"] = [{k: v for k, v in s.items() if k != "que"} for s in p["senales"]]
+    return {"fecha": doc.get("fecha"), "reglas": doc.get("reglas"), "lista": lista,
+            "semillas": sum(1 for p in doc.get("patrones", []) if p["estado"] == "semilla"),
+            "alertas": [{**a, "nodo_titulo": titulos.get(a["nodo"], a["nodo"])} for a in doc.get("alertas", [])]}
+
+
+def patrones_black_horse(titulos):
+    """Patrones formados y revisados por Alejandro como fragmentos del nodo que tocan, para que Mu pueda decir «varias
+    señales recientes sugieren…». Nunca llevan código F-n: el Criterio no los cuenta como respaldo."""
+    try:
+        doc = json.loads((ROOT / "research" / "black_horse" / "patrones.json").read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    out = []
+    for p in doc.get("patrones", []):
+        if p["estado"] != "formado" or not p.get("revisado") or p["nodo"] not in titulos:
+            continue
+        fuentes = "; ".join(f"{f['origen']} ({', '.join(f['ids'])})" for f in p["fuentes"])
+        texto = (f"Patrón entre señales recientes, inferido y no verificado como fuente: {p['nombre']}. Lo forman "
+                 f"{p['n']} señales de {p['n_fuentes']} fuentes, entre {p['primera']} y {p['ultima']}: {fuentes}. "
+                 f"{p['afirma']} No es una fuente del registro ni respaldo.")
+        out.append({"k": "node", "node": p["nodo"], "titulo": titulos[p["nodo"]],
+                    "seccion": f"🧩 Patrón {p['id']} ({p['ultima']})", "texto": texto[:MAX]})
+    return out
 
 
 def split_node(stem, text):
@@ -530,6 +569,7 @@ def main():
         titulos[p.stem] = node_title(raw, p.stem)
         chunks += split_node(p.stem, raw)
     chunks += senales_black_horse(titulos)
+    chunks += patrones_black_horse(titulos)
     fuentes = ledger_rows()
     tens, disc = grafo(fuentes)
     rub = json.loads(RUBRICA.read_text(encoding="utf-8"))["dimensiones"]

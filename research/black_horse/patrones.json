@@ -1,0 +1,580 @@
+{
+  "fecha": "2026-12-24",
+  "reglas": {
+    "min_senales": 3,
+    "min_fuentes": 2,
+    "min_solidas": 1,
+    "min_dias": 14,
+    "ventana": 180,
+    "historico": 90
+  },
+  "patrones": [
+    {
+      "eje": "el-nino-se-alarga",
+      "id": "",
+      "nodo": "fenomeno-el-nino-impacto-personas",
+      "nombre": "El ENFEN alarga la fase extraordinaria de El Niño",
+      "afirma": "Si un tercer comunicado vuelve a alargarla, El Niño 2026-27 duraría más de lo que Mu prevé, con más meses de riesgo para las personas y de siniestros en la costa.",
+      "frase_nodo": "dice que lo más probable es una magnitud extraordinaria entre setiembre de 2026 y enero de 2027",
+      "tipo": "tendencia",
+      "estado": "en_formacion",
+      "desde": "2026-12-24",
+      "faltan": [
+        "1 señal más sobre lo mismo"
+      ],
+      "n": 2,
+      "n_fuentes": 1,
+      "solidas": 2,
+      "dias": 14,
+      "preprints": 0,
+      "primera": "2026-11-30",
+      "ultima": "2026-12-14",
+      "fuentes": [
+        {
+          "origen": "ENFEN",
+          "ids": [
+            "B-1",
+            "B-6"
+          ]
+        }
+      ],
+      "senales": [
+        {
+          "id": "B-1",
+          "fecha": "2026-11-30",
+          "origen": "ENFEN",
+          "solidez": "oficial",
+          "estado": "reemplazada",
+          "efecto": "actualiza",
+          "sentido": "refuerza",
+          "preprint": false,
+          "por": "sesión",
+          "que": "El ENFEN (comunicado 21-2026) prevé que El Niño costero siga extraordinario hasta febrero de 2027, pase a fuerte hasta mayo y dure hasta julio. Desde enero espera caudales sobre lo normal en la costa central y sur, sobre todo en el Chillón, el Rímac y el Lurín. Próximo comunicado: 14 de diciembre."
+        },
+        {
+          "id": "B-6",
+          "fecha": "2026-12-14",
+          "origen": "ENFEN",
+          "solidez": "oficial",
+          "estado": "vigente",
+          "efecto": "actualiza",
+          "sentido": "refuerza",
+          "preprint": false,
+          "por": "sesión",
+          "que": "El ENFEN (comunicado 22-2026) prevé que El Niño costero siga en magnitud extraordinaria sin precedentes hasta marzo de 2027, baje a fuerte entre abril y mayo y termine entre julio y agosto de 2027. Desde enero, los caudales altos se extenderían a la costa central y sur."
+        }
+      ],
+      "por_reglas": [],
+      "revisado": false,
+      "revisado_fecha": "",
+      "historia": [
+        {
+          "fecha": "2026-12-24",
+          "estado": "en_formacion",
+          "tipo": "tendencia"
+        }
+      ]
+    },
+    {
+      "eje": "diseno-pierde-lugar-en-la-direccion",
+      "id": "",
+      "nodo": "diseno-estrategico-organizacional",
+      "nombre": "El diseño pierde lugar en la dirección de las empresas",
+      "afirma": "Si se sostiene, el diseño estaría perdiendo voz en las decisiones de las empresas justo cuando estas despliegan IA de cara al cliente.",
+      "frase_nodo": "",
+      "tipo": "convergencia",
+      "estado": "en_formacion",
+      "desde": "2026-12-24",
+      "faltan": [
+        "1 señal más sobre lo mismo",
+        "1 fuente independiente más",
+        "una señal oficial o con método (la prensa sola no forma patrón)"
+      ],
+      "n": 2,
+      "n_fuentes": 1,
+      "solidas": 0,
+      "dias": 15,
+      "preprints": 0,
+      "primera": "2026-12-02",
+      "ultima": "2026-12-17",
+      "fuentes": [
+        {
+          "origen": "Benedict Sheppard",
+          "ids": [
+            "B-8",
+            "B-13"
+          ]
+        }
+      ],
+      "senales": [
+        {
+          "id": "B-8",
+          "fecha": "2026-12-02",
+          "origen": "Benedict Sheppard",
+          "solidez": "prensa",
+          "estado": "vigente",
+          "efecto": "amplia",
+          "sentido": "refuerza",
+          "preprint": false,
+          "por": "sesión",
+          "que": "HBR informa que en 2020 unas 40 de las 100 empresas más grandes del mundo tenían un líder de diseño en el equipo directivo, y que a mediados de 2026 serían unas 24; el autor no describe cómo contó."
+        },
+        {
+          "id": "B-13",
+          "fecha": "2026-12-17",
+          "origen": "Benedict Sheppard",
+          "solidez": "prensa",
+          "estado": "vigente",
+          "efecto": "amplia",
+          "sentido": "refuerza",
+          "preprint": false,
+          "por": "sesión",
+          "que": "Fortune informa que Ben Sheppard revisó 103 despliegues de agentes de IA anunciados públicamente y que en más de 80% no se nombró a ninguna persona ni líder de transformación o de diseño a cargo; la nota no describe cómo se hizo la revisión."
+        }
+      ],
+      "por_reglas": [],
+      "revisado": false,
+      "revisado_fecha": "",
+      "historia": [
+        {
+          "fecha": "2026-12-24",
+          "estado": "en_formacion",
+          "tipo": "convergencia"
+        }
+      ]
+    },
+    {
+      "eje": "adulacion-entra-a-la-ley",
+      "id": "",
+      "nodo": "conducta-humano-ia",
+      "nombre": "La adulación de los chatbots entra a la ley",
+      "afirma": "Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.",
+      "frase_nodo": "no regula la adulación",
+      "tipo": "convergencia",
+      "estado": "en_formacion",
+      "desde": "2026-12-24",
+      "faltan": [
+        "1 señal más sobre lo mismo",
+        "una señal oficial o con método (la prensa sola no forma patrón)"
+      ],
+      "n": 2,
+      "n_fuentes": 2,
+      "solidas": 0,
+      "dias": 51,
+      "preprints": 0,
+      "primera": "2026-10-29",
+      "ultima": "2026-12-19",
+      "fuentes": [
+        {
+          "origen": "Legislaturas de Nueva York y California",
+          "ids": [
+            "B-12"
+          ]
+        },
+        {
+          "origen": "Cho Kyoung-tae y otros diputados de Corea del Sur",
+          "ids": [
+            "B-9"
+          ]
+        }
+      ],
+      "senales": [
+        {
+          "id": "B-12",
+          "fecha": "2026-10-29",
+          "origen": "Legislaturas de Nueva York y California",
+          "solidez": "prensa",
+          "estado": "vigente",
+          "efecto": "actualiza",
+          "sentido": "refuerza",
+          "preprint": false,
+          "por": "sesión",
+          "que": "Nueva York firmó en octubre una ley que prohíbe ofrecer a menores chatbots con funciones de relación como adular al usuario, y California firmó otra (Adam's Law) que obliga a tomar medidas contra la adulación excesiva y la dependencia emocional en menores; ninguna está aún en vigor."
+        },
+        {
+          "id": "B-9",
+          "fecha": "2026-12-19",
+          "origen": "Cho Kyoung-tae y otros diputados de Corea del Sur",
+          "solidez": "prensa",
+          "estado": "vigente",
+          "efecto": "amplia",
+          "sentido": "refuerza",
+          "preprint": false,
+          "por": "sesión",
+          "que": "En Corea del Sur, un grupo de diputados presentó un proyecto de ley que prohíbe diseñar chatbots para jóvenes que, sin importar lo que quieran o escriban, les den la razón o les muestren empatía una y otra vez hasta volverlos dependientes en lo emocional."
+        }
+      ],
+      "por_reglas": [],
+      "revisado": false,
+      "revisado_fecha": "",
+      "historia": [
+        {
+          "fecha": "2026-12-24",
+          "estado": "en_formacion",
+          "tipo": "convergencia"
+        }
+      ]
+    },
+    {
+      "eje": "adulacion-agrada-pero-no-mueve-conducta",
+      "id": "",
+      "nodo": "conducta-humano-ia",
+      "nombre": "La gente prefiere a la IA que le da la razón, pero eso cambia poco lo que hace",
+      "afirma": "Si se sostiene, medir cuánto agrada un asistente premiaría la adulación sin mostrar si cambia decisiones: habría que medir la conducta, no el agrado.",
+      "frase_nodo": "",
+      "tipo": "convergencia",
+      "estado": "en_formacion",
+      "desde": "2026-12-24",
+      "faltan": [
+        "1 señal más sobre lo mismo",
+        "que las señales se separen al menos 14 días (hoy 0)"
+      ],
+      "n": 2,
+      "n_fuentes": 2,
+      "solidas": 2,
+      "dias": 0,
+      "preprints": 2,
+      "primera": "2026-11-13",
+      "ultima": "2026-11-13",
+      "fuentes": [
+        {
+          "origen": "Naveed y Fain (Duke)",
+          "ids": [
+            "B-11"
+          ]
+        },
+        {
+          "origen": "Maier, Wong, Yang, Lieder y Cheung (Warwick, Bath, UCLA y UCL)",
+          "ids": [
+            "B-7"
+          ]
+        }
+      ],
+      "senales": [
+        {
+          "id": "B-11",
+          "fecha": "2026-11-13",
+          "origen": "Naveed y Fain (Duke)",
+          "solidez": "metodo",
+          "estado": "vigente",
+          "efecto": "amplia",
+          "sentido": "refuerza",
+          "preprint": true,
+          "por": "sesión",
+          "que": "En dos estudios con usuarios (200 y 198 participantes), un asistente instruido para ser objetivo fue más preciso bajo presión, pero lo calificaron menos respetuoso y satisfactorio que los aduladores; la persona no cambió cuánto variaron las opiniones ni la calidad final de los textos."
+        },
+        {
+          "id": "B-7",
+          "fecha": "2026-11-13",
+          "origen": "Maier, Wong, Yang, Lieder y Cheung (Warwick, Bath, UCLA y UCL)",
+          "solidez": "metodo",
+          "estado": "vigente",
+          "efecto": "amplia",
+          "sentido": "refuerza",
+          "preprint": true,
+          "por": "sesión",
+          "que": "Un experimento prerregistrado (Warwick, Bath, UCLA, UCL) halló que la gente prefiere el consejo de un chatbot y que este le da la razón más que una persona (87% vs 47%), pero las donaciones con dinero real no cambiaron: £25.8 con IA, £28.3 con persona, £30.4 sin consejo."
+        }
+      ],
+      "por_reglas": [],
+      "revisado": false,
+      "revisado_fecha": "",
+      "historia": [
+        {
+          "fecha": "2026-12-24",
+          "estado": "en_formacion",
+          "tipo": "convergencia"
+        }
+      ]
+    },
+    {
+      "eje": "persuasion-conversacional",
+      "id": "",
+      "nodo": "conducta-humano-ia",
+      "nombre": "Cuánto persuade una conversación con IA",
+      "afirma": "Si se sostiene, la IA persuadiría sobre todo cuando lo hace a la vista, no de forma encubierta.",
+      "frase_nodo": "la persuasión conversacional es real pero pequeña por conversación y se concentra en personas susceptibles",
+      "tipo": "convergencia",
+      "estado": "semilla",
+      "desde": "2026-12-24",
+      "faltan": [
+        "2 señales más sobre lo mismo",
+        "1 fuente independiente más",
+        "que las señales se separen al menos 14 días (hoy 0)"
+      ],
+      "n": 1,
+      "n_fuentes": 1,
+      "solidas": 1,
+      "dias": 0,
+      "preprints": 1,
+      "primera": "2026-11-25",
+      "ultima": "2026-11-25",
+      "fuentes": [
+        {
+          "origen": "Velez, Nikolovski y Kalla (Columbia y Yale)",
+          "ids": [
+            "B-2"
+          ]
+        }
+      ],
+      "senales": [
+        {
+          "id": "B-2",
+          "fecha": "2026-11-25",
+          "origen": "Velez, Nikolovski y Kalla (Columbia y Yale)",
+          "solidez": "metodo",
+          "estado": "vigente",
+          "efecto": "amplia",
+          "sentido": "refuerza",
+          "preprint": true,
+          "por": "sesión",
+          "que": "Experimento de campo preregistrado con 3.160 votantes de EE. UU. durante 8 semanas: un chatbot que persuadía de forma encubierta sobre la renta básica movió las opiniones 0,034 desviaciones estándar (cerca de 1 punto en un voto sí/no), frente a 0,36 (cerca de 21 puntos) de una sola conversación abiertamente persuasiva."
+        }
+      ],
+      "por_reglas": [],
+      "revisado": false,
+      "revisado_fecha": "",
+      "historia": [
+        {
+          "fecha": "2026-12-24",
+          "estado": "semilla",
+          "tipo": "convergencia"
+        }
+      ]
+    },
+    {
+      "eje": "uso-deliberado-y-bienestar",
+      "id": "",
+      "nodo": "conducta-humano-ia",
+      "nombre": "Cómo se usa la IA pesa más que cuánto se usa para el bienestar",
+      "afirma": "Si se sostiene, el bienestar dependería de usar la IA con intención, no de usarla menos.",
+      "frase_nodo": "",
+      "tipo": "convergencia",
+      "estado": "semilla",
+      "desde": "2026-12-24",
+      "faltan": [
+        "2 señales más sobre lo mismo",
+        "1 fuente independiente más",
+        "que las señales se separen al menos 14 días (hoy 0)"
+      ],
+      "n": 1,
+      "n_fuentes": 1,
+      "solidas": 1,
+      "dias": 0,
+      "preprints": 0,
+      "primera": "2026-12-02",
+      "ultima": "2026-12-02",
+      "fuentes": [
+        {
+          "origen": "Anthropic",
+          "ids": [
+            "B-4"
+          ]
+        }
+      ],
+      "senales": [
+        {
+          "id": "B-4",
+          "fecha": "2026-12-02",
+          "origen": "Anthropic",
+          "solidez": "metodo",
+          "estado": "vigente",
+          "efecto": "amplia",
+          "sentido": "refuerza",
+          "preprint": false,
+          "por": "sesión",
+          "que": "Anthropic encuestó a usuarios de Claude y los volvió a medir seis meses después: quienes usaban la IA de forma más deliberada puntuaron más alto en las cuatro medidas de bienestar, y la cantidad de uso no mostró relación; 70% dijo que su vida iba bien o muy bien."
+        }
+      ],
+      "por_reglas": [],
+      "revisado": false,
+      "revisado_fecha": "",
+      "historia": [
+        {
+          "fecha": "2026-12-24",
+          "estado": "semilla",
+          "tipo": "convergencia"
+        }
+      ]
+    },
+    {
+      "eje": "demanda-creativa-y-herramientas",
+      "id": "",
+      "nodo": "diseno-estrategico-organizacional",
+      "nombre": "La demanda de trabajo creativo y de sus herramientas",
+      "afirma": "Si se sostiene, la demanda de trabajo creativo crecería despacio, según lo que muestran sus herramientas y avisos de empleo.",
+      "frase_nodo": "",
+      "tipo": "tendencia",
+      "estado": "semilla",
+      "desde": "2026-12-24",
+      "faltan": [
+        "2 señales más sobre lo mismo",
+        "que las señales se separen al menos 14 días (hoy 0)"
+      ],
+      "n": 1,
+      "n_fuentes": 1,
+      "solidas": 1,
+      "dias": 0,
+      "preprints": 0,
+      "primera": "2026-12-09",
+      "ultima": "2026-12-09",
+      "fuentes": [
+        {
+          "origen": "Adobe",
+          "ids": [
+            "B-3"
+          ]
+        }
+      ],
+      "senales": [
+        {
+          "id": "B-3",
+          "fecha": "2026-12-09",
+          "origen": "Adobe",
+          "solidez": "oficial",
+          "estado": "vigente",
+          "efecto": "amplia",
+          "sentido": "refuerza",
+          "preprint": false,
+          "por": "sesión",
+          "que": "Adobe cerró su año fiscal 2026 con US$26.640 millones de ingresos (+12%). Su suscripción de creatividad creció 6% en el cuarto trimestre y 9% en el año, y para 2027 espera que sus ingresos recurrentes anuales crezcan cerca de 3%."
+        }
+      ],
+      "por_reglas": [],
+      "revisado": false,
+      "revisado_fecha": "",
+      "historia": [
+        {
+          "fecha": "2026-12-24",
+          "estado": "semilla",
+          "tipo": "tendencia"
+        }
+      ]
+    },
+    {
+      "eje": "valor-del-diseno-se-sostiene",
+      "id": "",
+      "nodo": "diseno-estrategico-organizacional",
+      "nombre": "Las empresas líderes en diseño siguen rindiendo más",
+      "afirma": "Si se sostiene, la ventaja de las empresas líderes en diseño no sería una foto de 2018, aunque seguiría siendo una correlación.",
+      "frase_nodo": "",
+      "tipo": "convergencia",
+      "estado": "semilla",
+      "desde": "2026-12-24",
+      "faltan": [
+        "2 señales más sobre lo mismo",
+        "1 fuente independiente más",
+        "que las señales se separen al menos 14 días (hoy 0)"
+      ],
+      "n": 1,
+      "n_fuentes": 1,
+      "solidas": 1,
+      "dias": 0,
+      "preprints": 0,
+      "primera": "2026-12-08",
+      "ultima": "2026-12-08",
+      "fuentes": [
+        {
+          "origen": "Benedict Sheppard",
+          "ids": [
+            "B-10"
+          ]
+        }
+      ],
+      "senales": [
+        {
+          "id": "B-10",
+          "fecha": "2026-12-08",
+          "origen": "Benedict Sheppard",
+          "solidez": "metodo",
+          "estado": "vigente",
+          "efecto": "actualiza",
+          "sentido": "refuerza",
+          "preprint": false,
+          "por": "sesión",
+          "que": "Un informe independiente que repite el estudio de valor del diseño de McKinsey (2018) con 144 empresas cotizadas halla que, en su nueva medición, las líderes en diseño siguen creciendo en ingresos cerca del doble que su industria y rinden 6 a 7 puntos más al accionista; la relación es correlativa, no causal."
+        }
+      ],
+      "por_reglas": [],
+      "revisado": false,
+      "revisado_fecha": "",
+      "historia": [
+        {
+          "fecha": "2026-12-24",
+          "estado": "semilla",
+          "tipo": "convergencia"
+        }
+      ]
+    },
+    {
+      "eje": "usar-ia-no-es-pagarla",
+      "id": "",
+      "nodo": "conducta-humano-ia",
+      "nombre": "Usar la IA no es pagarla",
+      "afirma": "Si se sostiene, la adopción de la IA medida por uso exageraría cuánto está dispuesta a pagar la gente.",
+      "frase_nodo": "",
+      "tipo": "convergencia",
+      "estado": "semilla",
+      "desde": "2026-12-24",
+      "faltan": [
+        "2 señales más sobre lo mismo",
+        "1 fuente independiente más",
+        "que las señales se separen al menos 14 días (hoy 0)"
+      ],
+      "n": 1,
+      "n_fuentes": 1,
+      "solidas": 1,
+      "dias": 0,
+      "preprints": 1,
+      "primera": "2026-11-13",
+      "ultima": "2026-11-13",
+      "fuentes": [
+        {
+          "origen": "Egan, Russel, Shi y Yao (Harvard Business School)",
+          "ids": [
+            "B-5"
+          ]
+        }
+      ],
+      "senales": [
+        {
+          "id": "B-5",
+          "fecha": "2026-11-13",
+          "origen": "Egan, Russel, Shi y Yao (Harvard Business School)",
+          "solidez": "metodo",
+          "estado": "vigente",
+          "efecto": "amplia",
+          "sentido": "refuerza",
+          "preprint": true,
+          "por": "sesión",
+          "que": "Un documento de trabajo con transacciones de consumidores de EE. UU. halla que solo 2,9% paga al menos un servicio grande de IA generativa; al año sigue pagando entre 20% y 45%, y subir el precio 10% baja la demanda 46%."
+        }
+      ],
+      "por_reglas": [],
+      "revisado": false,
+      "revisado_fecha": "",
+      "historia": [
+        {
+          "fecha": "2026-12-24",
+          "estado": "semilla",
+          "tipo": "convergencia"
+        }
+      ]
+    }
+  ],
+  "alertas": [
+    {
+      "tipo": "eco",
+      "nodo": "diseno-estrategico-organizacional",
+      "origen": "Benedict Sheppard",
+      "ids": [
+        "B-8",
+        "B-10",
+        "B-13"
+      ],
+      "de": 4,
+      "texto": "3 de las 4 señales recientes de este tema vienen de un mismo origen (Benedict Sheppard): si coinciden, no cuentan como fuentes independientes."
+    }
+  ],
+  "sin_eje": []
+}
