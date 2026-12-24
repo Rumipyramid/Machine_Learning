@@ -1,5 +1,3 @@
-> **🔒 Privacidad RIMAC · riesgo alto.** Información interna de RIMAC. En Pregúntale a Mu solo se ve con el código del ojo. Motivo: Transcripción interna del proyecto de salud colectiva de RIMAC con nombres de brokers y clínicas, circuitos internos de cartas de garantía, autorizaciones y auditoría médica, accesos a sistemas y casos de asegurados. Registro: `research/fuentes/privacidad_rimac.md`.
-
 ---
 titulo: "2026-12-23_entrevista_ejecutiva-servicio-estrategicos-1"
 fecha: "2026-12-23"
@@ -19,6 +17,9 @@ nombre_previo: "(sin archivo; llegó pegado en el chat)"
 nota: "La transcripción empieza con la entrevista ya iniciada. Se omiten el tramo en que la entrevistada se ausenta y la conversación interna del equipo después de la despedida, que no son parte de la entrevista, y un dato de salud de un asegurado. La copia completa de la entrevista está en el Drive privado del usuario."
 ---
 # Servicio en Estratégicos 1: cartas de garantía a ciegas fuera de horario, pases por correo y contactos de clínica que rebotan
+
+> **🔒 Privacidad RIMAC · riesgo alto.** Información interna de RIMAC. En Pregúntale a Mu solo se ve con el código del ojo. Motivo: Transcripción interna del proyecto de salud colectiva de RIMAC con nombres de brokers y clínicas, circuitos internos de cartas de garantía, autorizaciones y auditoría médica, accesos a sistemas y casos de asegurados. Registro: `research/fuentes/privacidad_rimac.md`.
+
 
 **Fecha:** 2026-12-23 · **Tipo:** Entrevista individual (transcripción verbatim)
 **Entrevistada:** [Ejecutiva de servicio de Estratégicos 1 de RIMAC] — servicio a un broker grande en salud y riesgos laborales
