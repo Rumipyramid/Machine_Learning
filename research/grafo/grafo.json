@@ -164,8 +164,8 @@
   {
    "id": "modelo-salud-ia-farmacias-peru",
    "type": "node",
-   "lines": 675,
-   "cites": 47,
+   "lines": 683,
+   "cites": 50,
    "design": false
   },
   {
@@ -3217,9 +3217,9 @@
    "id": "F-329",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "Tele-triage, care substitution, and health: Evidence from quasi-randomly assigned nurses (Journal of Health Economics)",
-   "autor": "Autor no confirmado (bloqueo de acceso al PDF)",
-   "anio": "s.f.",
+   "titulo": "Tele-triage, care substitution, and health: Evidence from quasi-randomly assigned nurses (*Journal of Health Economics* 108:103149; DOI 10.1",
+   "autor": "Rose, L.; Suzuki, K.; Tran, L. D.; Vashi, A.",
+   "anio": "2026",
    "huerfana": false
   },
   {
@@ -11572,7 +11572,7 @@
    "titulo": "Is there potential for the future provision of triage services in community pharmacy? (*Journal of Pharmaceutical Policy and Practice* 9:29;",
    "autor": "Curley, L. E.; Moody, J.; Gobarani, R.; Aspden, T.; Jensen, M.; McDonald, M.; Shaw, J.; Sheridan, J.",
    "anio": "2016",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1320",
@@ -12355,6 +12355,69 @@
    "titulo": "Artículo sobre caducidad y mortalidad tras el período de prima nivelada en seguros temporales (Society of Actuaries, *Reinsurance News*, ago",
    "autor": "Covington, C.; Bradfield, A.",
    "anio": "2021",
+   "huerfana": true
+  },
+  {
+   "id": "F-1425",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Telephone triage for management of same-day consultation requests in general practice (the ESTEEM trial): a cluster-randomised controlled tr",
+   "autor": "Campbell, J. L.; Fletcher, E.; Britten, N.; Green, C.; Holt, T. A.; y otros",
+   "anio": "2014",
+   "huerfana": false
+  },
+  {
+   "id": "F-1426",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Impact of the urgent care telephone service NHS 111 pilot sites: a controlled before and after study (*BMJ Open* 3(11):e003451; DOI 10.1136/",
+   "autor": "Turner, J.; O'Cathain, A.; Knowles, E.; Nicholl, J.",
+   "anio": "2013",
+   "huerfana": false
+  },
+  {
+   "id": "F-1427",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "An episode-based cost analysis of virtual-first versus in-person-first care to treat common acute conditions among members of a large nation",
+   "autor": "Zaleski, A. L.; Guan, X.; Thomas Craig, K. J.; Junk, C.; McGill, A. T.; Gordon, H.; Verbrugge, D. J.; Caya, K.",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1428",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Online versus In-Person Services: Effects on Patients and Providers (documento de trabajo IZA 17177)",
+   "autor": "Dahlstrand, A.; Le Nestour, N.; Michaels, G.",
+   "anio": "2024",
+   "huerfana": true
+  },
+  {
+   "id": "F-1429",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Bringing (Contingent) Loss Aversion Down to Earth — A Comment on Gal & Rucker's Rejection of \"Losses Loom Larger Than Gains\" (*Journal of Co",
+   "autor": "Simonson, I.; Kivetz, R.",
+   "anio": "2018",
+   "huerfana": true
+  },
+  {
+   "id": "F-1430",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Loss of Loss Aversion: Paying Attention to Reference Points (*Journal of Consumer Psychology* 28(3):523-532; DOI 10.1002/jcpy.1045)",
+   "autor": "Higgins, E. T.; Liberman, N.",
+   "anio": "2018",
+   "huerfana": true
+  },
+  {
+   "id": "F-1431",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Informe trimestral del sistema asegurador — Tercer trimestre 2025",
+   "autor": "APESEG (con datos de la SBS, el BCRP y el INEI)",
+   "anio": "2025",
    "huerfana": true
   }
  ],
@@ -21639,6 +21702,11 @@
    "k": "cita"
   },
   {
+   "s": "modelo-salud-ia-farmacias-peru",
+   "t": "F-1318",
+   "k": "cita"
+  },
+  {
    "s": "diseno-estrategico-organizacional",
    "t": "F-1320",
    "k": "cita"
@@ -21912,10 +21980,20 @@
    "s": "diseno-estrategico-organizacional",
    "t": "F-1422",
    "k": "cita"
+  },
+  {
+   "s": "modelo-salud-ia-farmacias-peru",
+   "t": "F-1425",
+   "k": "cita"
+  },
+  {
+   "s": "modelo-salud-ia-farmacias-peru",
+   "t": "F-1426",
+   "k": "cita"
   }
  ],
  "meta": {
-  "generado": "2026-12-23",
+  "generado": "2026-12-24",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -22447,6 +22525,16 @@
      "A": 4,
      "E": 1,
      "B": 1
+    }
+   },
+   {
+    "fecha": "2026-12-24",
+    "nuevas": 7,
+    "acumuladas": 1351,
+    "AB": 7,
+    "rigor": {
+     "A": 4,
+     "B": 3
     }
    }
   ],
@@ -28331,7 +28419,46 @@
      "cites": 519
     },
     "fecha": "2026-12-23",
-    "commit": "efa29c9",
+    "commit": "2238d62",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1351,
+    "rigor": {
+     "B": 249,
+     "A": 440,
+     "C": 312,
+     "D": 283,
+     "?": 16,
+     "E": 51
+    },
+    "nodes": 33,
+    "outputs": 5,
+    "wikilinks": 254,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1253,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 519
+    },
+    "fecha": "2026-12-24",
+    "commit": "cf6f9e9",
     "fuente": "git"
    }
   ],

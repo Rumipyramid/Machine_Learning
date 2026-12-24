@@ -1,6 +1,6 @@
 # 🕸️ Grafo del segundo cerebro — ESTADO
 
-*Generado: 2026-12-23 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
+*Generado: 2026-12-24 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
 
 > **Transparencia:** cada cifra de este reporte sale de contar archivos del repo. Lo que no se puede medir está listado en §7. Un número alto aquí significa *más material y mejor enlazado*, **no** que el conocimiento sea *verdadero* ni que haya tenido impacto fuera del repo.
 
@@ -8,13 +8,13 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 33 | 10,522 líneas |
+| Nodes (`_nodes/`) | 33 | 10,530 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1344 | 🟢A 436 · 🔵B 246 · 🟡C 312 · 🟠D 283 · 🔴E 51 · otras/sin clasificar 16 |
+| Fuentes en el ledger | 1351 | 🟢A 440 · 🔵B 249 · 🟡C 312 · 🟠D 283 · 🔴E 51 · otras/sin clasificar 16 |
 | Aristas wikilink (node→node) | 254 | recíprocas: 254 de 254 (100%) |
-| Fuentes citadas por ≥1 node | 1250 de 1344 | 93% del ledger; **94 viven solo en el ledger** |
+| Fuentes citadas por ≥1 node | 1253 de 1351 | 93% del ledger; **98 viven solo en el ledger** |
 | Fuentes citadas por ≥2 nodes (transversales) | 260 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1344 fuentes (83%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1351 fuentes (82%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -117,6 +117,7 @@
 | 2026-12-21 | 6 | 1332 | 1 | ██ |
 | 2026-12-22 | 6 | 1338 | 2 | ██ |
 | 2026-12-23 | 6 | 1344 | 5 | ██ |
+| 2026-12-24 | 7 | 1351 | 7 | ██ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -159,7 +160,8 @@
 | 2026-12-20 | `cfd8f0c` | 1326 | 33 | 5 | 254 | 1245 | 1129 | 7 | 29 | 22 |
 | 2026-12-21 | `2b92ba7` | 1332 | 33 | 5 | 254 | 1245 | 1129 | 7 | 29 | 22 |
 | 2026-12-22 | `54539f4` | 1338 | 33 | 5 | 254 | 1247 | 1129 | 7 | 29 | 22 |
-| 2026-12-23 | `efa29c9` | 1344 | 33 | 5 | 254 | 1250 | 1129 | 7 | 29 | 22 |
+| 2026-12-23 | `2238d62` | 1344 | 33 | 5 | 254 | 1250 | 1129 | 7 | 29 | 22 |
+| 2026-12-24 | `cf6f9e9` | 1351 | 33 | 5 | 254 | 1253 | 1129 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -173,7 +175,7 @@
 | M4 Falsabilidad ejercida (diseño) | 75% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
 | M6 Integración (diseño↔resto) | 17/24 nodes enlazados; 17 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
-| M7 Lectura profunda (Lobo) | 416 fuentes leídas = 31% del ledger (2 con texto completo); 415 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
+| M7 Lectura profunda (Lobo) | 419 fuentes leídas = 31% del ledger (2 con texto completo); 418 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
 | M8 Uso externo (`impacto.json`) | 63 preguntas · 2 personas · 3 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
 ## 5. Auditoría de integridad (fallas reales, sin maquillar)
@@ -200,8 +202,8 @@
 | `fenomeno-el-nino-impacto-personas` | 413 | 59 | 32 | 6/6 | 2026-10-25 | 2026-10-25 v1.1 |
 | `mecanismos-seguros-salud` | 361 | 59 | 36 | 15/15 | 2026-12-14 | 2026-12-14 v1.2 |
 | `innovacion-evidencia` | 329 | 55 | 22 | 2/2 | 2026-10-25 | 2026-10-25 v1.0 |
+| `modelo-salud-ia-farmacias-peru` | 683 | 50 | 31 | 8/8 | 2026-12-24 | 2026-12-24 v1.0 |
 | `seguros-comportamiento-mundo-peru` | 464 | 49 | 20 | 20/20 | 2026-12-22 | 2026-12-22 v1.1 |
-| `modelo-salud-ia-farmacias-peru` | 675 | 47 | 28 | 8/8 | 2026-12-09 | 2026-12-09 v1.0 |
 | `lealtad-gamificacion-recompensas-retail` | 223 | 44 | 17 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
 | `diseno-servicios-politicas-salud` | 57 | 41 | 22 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
 | `salud-colectiva-que-funciona` | 189 | 35 | 23 | 2/2 | 2026-12-14 | 2026-12-14 v1.0 |
