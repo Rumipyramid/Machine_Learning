@@ -515,9 +515,11 @@ nada de `.claude/skills/` — el plugin declara ese mismo directorio como su fue
   públicas, salud, comunicación y marca, estratégico y organizacional, producto físico e industrial, espacios y ciudad,
   sostenibilidad y sistemas, y diseño social y especulativo. Investigaciones, nodos y respuestas de Mu no lo reducen a
   lo digital; si la evidencia cubre solo algunos dominios, lo dicen. Mapa de cobertura en el §0 del nodo de diseño.
-- **Terminología (regla del usuario, 2026-10-11):** los temas del segundo cerebro (`research/_nodes/*.md`) se llaman
-  **nodos** en todo texto para personas (páginas, respuestas de Mu, mentes, Criterio), nunca "documentos"; se dice de
-  qué trata cada uno ("el nodo sobre seguros en Perú").
+- **Terminología (regla del usuario, 2026-10-11; cambiada el 2026-12-24):** los temas del segundo cerebro
+  (`research/_nodes/*.md`) se llaman **nodos**, nunca "documentos", en las páginas que muestran la estructura (panel
+  de salud, grafo, panel de fuentes de Pregúntale a Mu). **Las respuestas de Mu, el Criterio y las mentes no hablan de
+  nodos:** nombran el estudio, quién lo hizo y cuándo, y si hace falta dicen "lo que Mu tiene sobre…" (decisión del
+  usuario: le resultaba raro que la respuesta mencionara el nodo).
 - Documentación de investigación → `research/` (con índice en `research/README.md`).
 - Modelo de personas sintéticas → `research/personas/generador/` (fuente de verdad de desarrollo);
   el skill `lapuerta` lleva su propia copia autocontenida para compartir.
