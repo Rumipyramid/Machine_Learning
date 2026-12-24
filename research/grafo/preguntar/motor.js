@@ -412,15 +412,15 @@
   function montarInterfaz() {
     const css = document.createElement("style");
     css.textContent = `
-#mu-motor{display:flex;justify-content:space-between;align-items:center;gap:10px;border:2px solid var(--fg,#000);padding:6px 10px;margin:8px auto 0;max-width:860px;font-family:var(--mono,monospace);font-size:12px}
+#mu-motor{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--fg,#000);padding:6px 10px;margin:8px auto 0;max-width:860px;font-family:var(--mono,monospace);font-size:12px}
 #mu-motor b{font-family:var(--display,Impact,sans-serif);letter-spacing:.05em;font-weight:400;font-size:14px}
-#mu-local{border:2px solid var(--fg,#000);border-top:0;padding:0 10px;margin:0 auto 8px;max-width:860px;font-family:var(--mono,monospace);font-size:12px}
+#mu-local{border:1px solid var(--fg,#000);border-top:0;padding:0 10px;margin:0 auto 8px;max-width:860px;font-family:var(--mono,monospace);font-size:12px}
 #mu-local:not([open]){display:none}
 #mu-local summary{cursor:pointer;font-family:var(--display,Impact,sans-serif);letter-spacing:.05em;font-size:14px;padding:6px 0}
 #mu-local a,#mu-pide a{color:inherit;font-weight:700}
 #mu-local label{display:block;margin:8px 0}
-#mu-local input,#mu-local select,#mu-pide input{display:block;width:100%;max-width:520px;margin:3px 0 6px;font:inherit;padding:5px 6px;border:2px solid var(--fg,#000);background:var(--bg,#fff);color:var(--fg,#000);border-radius:0}
-#mu-motor button,#mu-local button,#mu-pide button{font:inherit;font-weight:700;padding:4px 10px;border:2px solid var(--fg,#000);background:var(--fg,#000);color:var(--bg,#fff);border-radius:0;cursor:pointer;margin:4px 6px 4px 0}
+#mu-local input,#mu-local select,#mu-pide input{display:block;width:100%;max-width:520px;margin:3px 0 6px;font:inherit;padding:5px 6px;border:1px solid var(--fg,#000);background:var(--bg,#fff);color:var(--fg,#000);border-radius:0}
+#mu-motor button,#mu-local button,#mu-pide button{font:inherit;font-weight:700;padding:4px 10px;border:1px solid var(--fg,#000);background:var(--fg,#000);color:var(--bg,#fff);border-radius:0;cursor:pointer;margin:4px 6px 4px 0}
 #mu-motor button.sec,#mu-local button.sec,#mu-pide button.sec{background:transparent;color:var(--fg,#000)}
 #mu-pide{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;width:min(560px,calc(100% - 24px));background:var(--bg,#fff);color:var(--fg,#000);border:3px solid var(--acc,#ff3b00);padding:10px 12px;font-family:var(--mono,monospace);font-size:13px}
 #mu-pide b{font-family:var(--display,Impact,sans-serif);letter-spacing:.05em;font-weight:400;font-size:16px;color:var(--acc,#ff3b00)}
