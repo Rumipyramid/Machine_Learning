@@ -256,6 +256,12 @@
       "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC con nombres de clientes, circuitos internos de facturación, cobranza y urgencias, y casos de asegurados."
     },
     {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-23_entrevista_ejecutiva-servicio-estrategicos-1.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC con nombres de brokers y clínicas, circuitos internos de cartas de garantía, autorizaciones y auditoría médica, accesos a sistemas y casos de asegurados."
+    },
+    {
       "ruta": "research/_nodes/transicion-venta-fria-a-opt-in.md",
       "riesgo": "medio",
       "alcance": "secciones",
