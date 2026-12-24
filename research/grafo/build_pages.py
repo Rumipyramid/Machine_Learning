@@ -162,18 +162,18 @@ def render_index(summary, tools, html_outputs, commit, branch, today):
 a{color:inherit}
 .tool-card{display:flex;flex-direction:column;justify-content:space-between;gap:10px;padding:14px}
 .tool-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-.tool-num{font:900 24px/1 Impact,'MuTitulos','Arial Black',sans-serif;background:var(--fg);color:var(--bg);padding:2px 7px}
+.tool-num{font:700 22px/1 -apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:-.02em;background:var(--fg);color:var(--bg);padding:2px 7px}
 .tool-card.hot .tool-num{background:var(--acc);color:#000}
 .tool-tag{font-size:11px;color:var(--g2);text-transform:uppercase;font-weight:700}
-.tool-title{font:900 24px/1.05 Impact,'MuTitulos','Arial Black',sans-serif;letter-spacing:.02em;margin:6px 0 4px;text-transform:uppercase}
+.tool-title{font:700 22px/1.15 -apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:-.015em;margin:6px 0 4px}
 .tool-desc{font-size:13px;line-height:1.4;margin:0}
-.btn{display:inline-block;background:var(--fg);color:var(--bg);text-decoration:none;font:900 16px/1 Impact,'MuTitulos','Arial Black',sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:8px 12px;border:2px solid var(--fg);align-self:flex-start}
-.btn:hover,.btn:focus-visible{background:var(--acc);color:#000;border-color:var(--fg);outline:none}
-.tool-card.door{box-shadow:inset 8px 0 0 var(--acc);padding-left:22px}
+.btn{display:inline-block;background:var(--fg);color:var(--bg);text-decoration:none;font:600 15px/1.2 -apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:.02em;padding:10px 14px;border:1px solid var(--fg);align-self:flex-start}
+.btn:hover,.btn:focus-visible{background:var(--bg);color:var(--fg);border-color:var(--fg);outline:none}
+.tool-card.door{box-shadow:inset 4px 0 0 var(--acc);padding-left:22px}
 .door-ico{width:26px;height:36px;flex:none;color:var(--fg);overflow:visible}
 .door-ico .hoja{fill:var(--acc);transform-box:fill-box;transform-origin:left center;transition:transform .3s}
 .tool-card.door:hover .door-ico .hoja,.tool-card.door:focus-within .door-ico .hoja{transform:scaleX(.45)}
-.door-sign{display:inline-block;background:var(--acc);color:#000;font:900 12px/1 Impact,'MuTitulos','Arial Black',sans-serif;letter-spacing:.08em;padding:3px 6px;margin-left:6px;vertical-align:middle}
+.door-sign{display:inline-block;background:var(--acc);color:#000;font:700 11px/1 ui-monospace,'SF Mono',Menlo,Consolas,monospace;letter-spacing:.08em;padding:3px 6px;margin-left:6px;vertical-align:middle}
 @media (prefers-reduced-motion:reduce){.door-ico .hoja{transition:none}}
 .tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
 .out-wrap{padding:12px 16px 18px;overflow-x:auto}
