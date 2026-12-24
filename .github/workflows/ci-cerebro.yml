@@ -96,6 +96,10 @@ jobs:
           if [ -f research/black_horse/black_horse.py ]; then
             python3 research/black_horse/black_horse.py check
           fi
+          if [ -f research/black_horse/patrones.py ]; then
+            python3 research/black_horse/patrones.py check
+            python3 research/black_horse/prueba_patrones.py
+          fi
           if [ -f research/grafo/registro_social.py ]; then
             python3 research/grafo/registro_social.py check
           fi
