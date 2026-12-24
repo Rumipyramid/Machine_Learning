@@ -78,6 +78,7 @@ Ninguna señal social sostiene una conclusión de las otras pistas.
 
 ## Conexiones
 
+- [[salud-colectiva-latam-mercado|Seguros de salud colectiva y empresariales en Latinoamérica]] — la presión de costo (alrededor de 10% al año) que amenaza la renovación de cuentas corporativas de salud (2026-12-24).
 - [[lealtad-gamificacion-recompensas-retail|Lealtad y gamificación en retail]]
 - [[conducta-humano-ia|Conducta humano-IA]]
 - [[diseno-producto-digital|Diseño de producto digital]]

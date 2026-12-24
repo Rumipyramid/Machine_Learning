@@ -335,6 +335,7 @@ Resultados del 2T de Lemonade, actualidad del PL 08488 y de los modelos de farma
 
 ## Conexiones
 
+- [[salud-colectiva-latam-mercado|Seguros de salud colectiva y empresariales en Latinoamérica]] — cómo funcionan y se operan los seguros de salud de empresa en Brasil, México, Colombia, Chile, Perú y Argentina, con la integración vertical latinoamericana (Hapvida, SulAmérica, Pacífico) y sus resultados (2026-12-24).
 - [[rentabilidad-modelos-seguros|Modelos de seguros rentables: qué está medido]] — qué modelos de seguros son rentables y con qué evidencia (telemática, paramétricos, reaseguro), rescatado del registro de fuentes el 2026-10-25.
 - [[modelo-salud-ia-farmacias-peru|Modelo de triage IA + farmacias (Perú)]] — este node aporta el
   marco de mecanismos globales; ese node aplica el diseño concreto al caso peruano (PL 08488,

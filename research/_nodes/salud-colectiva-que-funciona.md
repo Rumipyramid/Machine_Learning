@@ -176,6 +176,7 @@ cambiar de aseguradora". Lo que une a las tres es el costo: lo que no baja el co
 
 ## Conexiones
 
+- [[salud-colectiva-latam-mercado|Seguros de salud colectiva y empresariales en Latinoamérica]] — este nodo dice qué intervenciones funcionan dentro de la póliza; aquel describe el mercado, la operación y los retos del negocio por país (2026-12-24).
 - [[mecanismos-seguros-salud|Mecanismos de seguros de salud]] — ese nodo trata la presión de costo y los modelos que la
   navegan; este baja esa pregunta al seguro de grupo y al empleador, con los ensayos de bienestar y el diseño del plan.
 - [[palancas-captura-valor-seguros|Palancas de captura de valor en una aseguradora]] — la renovación de cuentas
