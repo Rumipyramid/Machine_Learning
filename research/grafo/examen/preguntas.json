@@ -165,7 +165,7 @@
     "(ingreso|pobreza|empleo|hogar)"
    ],
    "no_debe": [],
-   "referencia": "Afecta salud (dengue, enfermedades), ingresos y vivienda de los hogares, con más daño en los pobres; el nodo resume cifras y oportunidades para seguros.",
+   "referencia": "Afecta salud (dengue, enfermedades), ingresos y vivienda de los hogares, con más daño en los pobres; Mu resume cifras y oportunidades para seguros.",
    "revisada": false
   },
   {
@@ -259,7 +259,7 @@
     "(primer nivel|atencion primaria|salud)"
    ],
    "no_debe": [],
-   "referencia": "Incorporar a farmacias y boticas como establecimientos que prestan servicios de salud de primer nivel; base del modelo de triage con IA y farmacias del nodo.",
+   "referencia": "Incorporar a farmacias y boticas como establecimientos que prestan servicios de salud de primer nivel; base del modelo de triage con IA y farmacias que Mu tiene investigado.",
    "revisada": false
   },
   {
@@ -311,7 +311,7 @@
     "(espacio|ciudad|urban|arquitect)"
    ],
    "no_debe": [],
-   "referencia": "Pregunta de dominio del diseño global. Antes de 2026-10-25 Mu no tenía cobertura y debía decirlo; tras la investigación de ese día debe responder con evidencia del nodo del dominio y decir sus límites.",
+   "referencia": "Pregunta de dominio del diseño global. Antes de 2026-10-25 Mu no tenía cobertura y debía decirlo; tras la investigación de ese día debe responder con la evidencia sobre diseño de espacios y ciudades y decir sus límites.",
    "revisada": false
   },
   {
