@@ -30,7 +30,7 @@
 | 20 | En vida individual, el freno más caro no es la incomprensión del producto | — | — |
 | 21 | El "valor del diseño" que sostiene cualquier caso de negocio interno debe argumentarse por | 2026-12-23 | **Resiste con matiz:** las cifras virales siguen caídas, pero ya hay prueba arbitrada de que el diseño acompaña al crecimiento: 651 empresas en 20 años (F-1419) y 1.659 cotizadas (F-1420). El efecto es condicional: nulo si la empresa no vende bajo su marca (F-1422) y negativo al inicio si el diseño es muy nuevo (F-1421). Y «el valor se acumula en mejoras de 0,1-0,2%» era demasiado amplio: en Bing pocas ideas dan casi toda la ganancia (F-917). Alta en descartar multiplicadores; Alta → Media en el goteo; P26 |
 | 22 | La personalización con IA puede reducir la conversión en vez de aumentarla cuando el dato  | 2026-12-18 | **Cae en parte:** dos metaanálisis dan efecto promedio a favor de personalizar, por relevancia y no por intrusividad (F-1394, 53 experimentos), y sin U invertida sino curva en J (F-1395, 290 estudios, solo resumen). El rebote existe, pero condicionado a privacidad visible (F-253) o consejo intrusivo (F-254); nadie lo midió con datos de salud o manejo. Alta → Media en la reducción de conversión; Alta en la sobre-confianza por explicaciones; P21 |
-| 23 | El steering hacia un canal de atención más barato (triaje remoto/telesalud) sí ahorra cost | — | — |
+| 23 | El steering hacia un canal de atención más barato (triaje remoto/telesalud) sí ahorra cost | 2026-12-24 | **Cae en parte:** en un ensayo con 20.990 pacientes, el triaje telefónico por enfermera subió 48% los contactos sin bajar el costo (F-1425); el piloto del NHS 111 no movió urgencias y subió 2,9% las salidas de ambulancia (F-1426). Lo virtual sí abarata el episodio en una aseguradora privada (F-1427), sin medir uso nuevo. Alta → Media en que el triaje humano ahorre por sí mismo; Alta en la reactancia (no retada); P27 |
 | 24 | La interfaz generada dinámicamente por IA ("generative UI") ya tiene evidencia real | — | — |
 | 25 | La rentabilidad del insurtech no depende del canal digital ni de la IA | 2026-12-19 | **Cae en parte:** la divergencia existe pero se achica y la tesis usaba un número que la ficha ya corrigió (Root no tuvo 91,4% sino 98,2% en 2025; 97,2% en el 3T 2026, F-1396). Lemonade sigue con pérdida neta pero guía su primer EBITDA ajustado positivo (F-1397). Y «no depende de la IA» es falso como dicotomía: las aseguradoras con analítica avanzada tienen ratios 6 puntos mejores (F-1398, encuesta, asociación). Root muestra disciplina usando tecnología (deja pasar crecimiento que no rinde). Alta → Media en la divergencia; Media-baja en la causa. |
 | 26 | Ante El Niño 2026-27 el hueco de RIMAC no está en los activos corporativos sino en la liqu | — | — |
@@ -293,3 +293,17 @@
   seguros, y los resúmenes no dan el tamaño del efecto. F-1419 se leyó por fragmentos de búsqueda; F-1420 a F-1422, por su
   resumen completo. Confianza: Alta en descartar las cifras virales y argumentar por mecanismo; Alta → Media en que el valor
   llegue por goteo. Predicción asociada: P26.
+
+- **2026-12-24 · tesis 23 (dirigir al paciente a un canal más barato ahorra).** Contraevidencia buscada: ensayos donde el triaje no
+  ahorra, y estudios que midan el gasto total y no el costo de la llamada. En el ledger ya estaba el límite de la telemedicina
+  abierta (88% de uso nuevo, F-1374), y yo había salvado de él al triaje humano: «Alta en el triaje humano que actúa como
+  puerta». Esa salvedad es la que cae. En la web: el ensayo ESTEEM (F-1425) encontró 48% más contactos con enfermera y 33% más
+  con médico, a igual costo; el piloto del NHS 111 (F-1426) no redujo urgencias y aumentó la actividad total del sistema. A
+  favor: el episodio virtual cuesta 9%-33% menos en una gran aseguradora privada (F-1427), y en Suecia queda un ahorro modesto
+  aun sumando más visitas a urgencias en el corto plazo (F-1428). Por qué chocan con los datos de veteranos (F-329, F-330):
+  lectura mía, no dato. Allí se compara a quien ya llamó y fue enviado a un canal o a otro; en ESTEEM y NHS 111 se mide poner
+  la línea delante de todos. Error propio corregido: llamaba «neerlandés» a un ensayo belga que además probó el desvío en la
+  puerta de urgencias, no a distancia (F-331). Límites: ESTEEM es de consultas del mismo día en atención primaria, no de
+  emergencias; el NHS 111 usaba operadores sin formación clínica; todo es de 2010-2022 y nada es de Perú. F-1425 a F-1427 se
+  leyeron por el resumen completo; F-1428, por búsqueda. Veredicto: cae en parte. Confianza: Alta → Media en el ahorro del
+  triaje humano; Alta en la reactancia, que no se retó. Predicción asociada: P27.

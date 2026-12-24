@@ -6936,3 +6936,30 @@ F-1413 (Brown y Goolsbee, *Journal of Political Economy*, 2002). En los años 90
 - **Conexión razonada, no forzada:** ya sirvió ayer de contraevidencia a la tesis 16; aquí deja la lección de método: el grupo que no debía moverse y no se movió. No cambia confianzas.
 - **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
 - **Lectura:** débil
+
+### 416. El protocolo hace al triaje, no la bata
+F-1318 (Curley y otros, *Journal of Pharmaceutical Policy and Practice*, 2016). Revisión de 37 estudios sobre triaje en farmacia. Con una guía o protocolo, el farmacéutico y el médico coincidieron en el problema entre 70% y 97,6% de las veces. Sin guía, las preguntas al paciente muchas veces no alcanzaron. Pocos estudios probaron el servicio como tal, y quedó abierto quién lo paga.
+**Heurística:** antes de discutir quién atiende, mirar si hay guion y si alguien revisa que se use. El rango de 70% a 97,6% es de estudios distintos: presupuestar con el piso, no con el techo.
+- **Fuente:** F-1318 (🔵B según el ledger; revisión sistemática arbitrada)
+- **Leído a fondo:** 2026-12-24 (resumen completo en OpenAlex; el artículo no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la tesis 9 en su versión prudente (factible, sin resultados de costo) y va con el reto de hoy. No cambia confianzas.
+- **Heurística madre:** 16 (Validar el algoritmo no es validar el servicio)
+- **Lectura:** débil
+
+### 417. El mercado crece y la mitad de los ramos se encoge
+F-507 (SBS, sistema de seguros a setiembre de 2025). El cuadro de la SBS no abre desde el entorno. El informe de APESEG del mismo trimestre, leído completo, usa los mismos datos y da 2,04% del PBI, no 2,06% (F-1431). Lo que importa está debajo: las primas suben 7,9%, pero vida crece 24,7% mientras riesgos generales cae 1,1% y los seguros del sistema de pensiones caen 10,5%. Y la utilidad neta baja 8,3%.
+**Heurística:** dos centésimas de penetración no son noticia; la composición sí. Cuando alguien diga «el sector crece», preguntar qué ramo crece y si la utilidad lo acompaña.
+- **Fuente:** F-507 (🔵B según el ledger; estadística oficial)
+- **Leído a fondo:** 2026-12-24 (el documento de la SBS no abre; se contrastó con el PDF completo de APESEG, registrado aparte; lectura débil de F-507, declarada)
+- **Conexión razonada, no forzada:** confirma con otra fuente que la penetración ronda el 2%. No cambia confianzas. Aviso a `cronista` por la diferencia de 2,06% y 2,04%.
+- **Heurística madre:** 2 (El promedio esconde: pedir el desglose antes de creer la cifra)
+- **Lectura:** débil
+
+### 418. Ayudar a cada cliente puede empeorar al grupo
+F-1402 (Handel, *American Economic Review*, 2013). Una empresa grande cambió su menú de seguros de salud y eso dejó ver cuánta gente se queda donde está por inercia. Con esos datos, el autor simuló empujarla a elegir mejor. Cada persona gana, pero los sanos y los enfermos se separan más entre planes, y la pérdida de bienestar por selección adversa se duplica.
+**Heurística:** la inercia también sostiene la mezcla de riesgos. Antes de lanzar un comparador o un recomendador de planes, simular quién se mueve y cómo queda el precio del plan que pierde a los sanos.
+- **Fuente:** F-1402 (🟢A según el ledger; revista arbitrada)
+- **Leído a fondo:** 2026-12-24 (resumen completo en OpenAlex; el artículo no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** pone un costo a la tesis 7 y a cualquier ayuda para elegir plan. El efecto es de un modelo sobre una sola empresa de EE. UU. No cambia confianzas.
+- **Heurística madre:** 18 (En seguros, todo diseño de producto es también un filtro de riesgo)
+- **Lectura:** débil

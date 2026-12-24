@@ -2,7 +2,7 @@
 
 > Documento de investigación consolidado. Fuente persistente y versionada en el repositorio.
 > Desarrollado con `/trinidad` (investigación de 360°) y `/seeker` (estrategias de testeo).
-> Fecha de elaboración: 2026-07-06. · Última actualización: 2026-10-25 (rescate de evidencia sobre telesalud, triage y desvío de pacientes, F-329 a F-358).
+> Fecha de elaboración: 2026-07-06. · Última actualización: 2026-12-24 (rescate de evidencia sobre telesalud, triage y desvío de pacientes, F-329 a F-358).
 > Fuentes citadas indexadas en [`research/fuentes/codice.md`](fuentes/codice.md) (F-35 a F-66).
 
 ## 0. Propuesta evaluada
@@ -654,6 +654,14 @@ La cifra oficial más usada es de la encuesta nacional de usuarios de salud del 
 medicamentos sin receta, según prensa que la cita [F-1056] (rigor D; un artículo académico reporta 84,8% para la misma
 encuesta y la diferencia no está explicada). Eso hace inverosímil el "uno de cada cinco" que circula. Para el modelo de
 farmacias, usar el dato del INEI con su año y verificarlo en el informe original antes de presentarlo.
+
+## 🐺 Aportes de El Lobo
+
+> Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.
+
+- **2026-12-24 · F-1425 (A) · leído en resumen oficial:** En un ensayo con 20.990 pacientes de 42 consultorios británicos, el triaje telefónico por enfermera subió 48% los contactos por paciente en 28 días y el costo quedó igual al de la atención habitual (unas £75): poner un triaje delante de una consulta común reparte el trabajo, no lo reduce.
+- **2026-12-24 · F-1426 (A) · leído en resumen oficial:** En su primer año, el piloto de la línea de triaje NHS 111, con operadores sin formación clínica y apoyo de enfermeras, no redujo las visitas a urgencias en Inglaterra y las salidas de ambulancia subieron 2,9% frente a las zonas de control.
+- **2026-12-24 · F-1318 (B) · leído en resumen oficial:** En una revisión de 37 estudios de triaje en farmacia, el farmacéutico y el médico coincidieron en el problema del paciente entre 70% y 97,6% de las veces cuando había guía o protocolo; sin guía, las preguntas al paciente a menudo no alcanzaban.
 
 ## Conexiones
 

@@ -1,7 +1,7 @@
 {
  "_nota": "Metadatos de calidad de cada ficha de research/fuentes/codice.md. Los genera research/grafo/fichas_meta.py: todo campo que no esté en 'revisado' lo calculó una regla por palabras clave y puede estar mal. Para fijar un valor a mano, edítalo y agrega el nombre del campo a 'revisado'; prellenar no lo vuelve a tocar.",
  "version": 1,
- "generado": "2026-12-23",
+ "generado": "2026-12-24",
  "fichas": {
   "F-1": {
    "lectura": "ficha",
@@ -16430,11 +16430,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'resumen' registrada por El Lobo el 2026-12-23.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'resumen' registrada por El Lobo el 2026-12-23."
+   ]
   },
   "F-1136": {
    "lectura": "sin_dato",
@@ -18249,7 +18249,7 @@
    "revisado": []
   },
   "F-1318": {
-   "lectura": "fragmento",
+   "lectura": "resumen",
    "contexto": "global",
    "temas": [
     "salud"
@@ -18260,7 +18260,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'resumen' registrada por El Lobo el 2026-12-24."
   },
   "F-1320": {
    "lectura": "resumen",
@@ -19201,7 +19205,7 @@
    "revisado": []
   },
   "F-1402": {
-   "lectura": "fragmento",
+   "lectura": "resumen",
    "contexto": "global",
    "temas": [
     "seguros",
@@ -19213,7 +19217,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'resumen' registrada por El Lobo el 2026-12-24."
   },
   "F-1403": {
    "lectura": "fragmento",
@@ -19512,12 +19520,12 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "El Lobo, 2026-12-23: artículo retractado por copiar sin atribución la tesis doctoral de S. Janani (aviso 10.1108/JEIM-09-2024-0540) (por confirmar)",
    "revisado": [
     "estado",
     "nota",
     "reemplazada_por"
-   ],
-   "nota": "El Lobo, 2026-12-23: artículo retractado por copiar sin atribución la tesis doctoral de S. Janani (aviso 10.1108/JEIM-09-2024-0540) (por confirmar)"
+   ]
   },
   "F-1424": {
    "lectura": "fragmento",
@@ -19532,6 +19540,106 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1425": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1426": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1427": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1428": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "salud",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1429": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1430": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1431": {
+   "lectura": "completa",
+   "contexto": "peru",
+   "temas": [
+    "seguros"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": true,
+   "revisar_antes": "2027-12-24",
    "revisado": []
   }
  }

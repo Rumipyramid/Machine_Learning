@@ -27,3 +27,10 @@
 | 2026-12-23 | nodo | F-1421 | diseno-producto-fisico-industrial: En autos y motos vendidos en EE. UU. entre 1978 y 2008, un diseño más novedoso vende menos al inicio, pero sus ventas cr | aplicado |
 | 2026-12-23 | cita | F-669 | DOI 10.1016/j.tics.2007.09.008 agregado, verificado contra Crossref | aplicado |
 | 2026-12-23 | cita | F-1070 | DOI 10.1509/jmkg.71.4.019 agregado, verificado contra Crossref | aplicado |
+| 2026-12-24 | lectura | F-1318 | fragmento → resumen | aplicado |
+| 2026-12-24 | lectura | F-1402 | fragmento → resumen | aplicado |
+| 2026-12-24 | cita | F-329 | autores (Rose, Suzuki, Tran y Vashi), año 2026, volumen 108, artículo 103149 y DOI verificados contra Crossref | aplicado |
+| 2026-12-24 | nodo | F-1425 | modelo-salud-ia-farmacias-peru: En un ensayo con 20.990 pacientes de 42 consultorios británicos, el triaje telefónico por enfermera subió 48% los contac | aplicado |
+| 2026-12-24 | nodo | F-1426 | modelo-salud-ia-farmacias-peru: En su primer año, el piloto de la línea de triaje NHS 111, con operadores sin formación clínica y apoyo de enfermeras, n | aplicado |
+| 2026-12-24 | nodo | F-1318 | modelo-salud-ia-farmacias-peru: En una revisión de 37 estudios de triaje en farmacia, el farmacéutico y el médico coincidieron en el problema del pacien | aplicado |
+| 2026-12-24 | cita | F-740 | volumen 29(7) y páginas 1159-1177 verificados contra Crossref | aplicado |

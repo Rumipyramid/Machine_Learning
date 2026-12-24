@@ -1050,13 +1050,13 @@ y no mostrar inferencias que no dio».
   Actualizada: 2026-12-18.
 - **Actualizado:** 2026-12-09
 
-### 23. El steering hacia un canal de atención más barato (triaje remoto/telesalud) sí ahorra costo real — pero es el mecanismo con la reactancia documentada más fuerte del sector cuando se percibe como interés del pagador, no del paciente
+### 23. Dirigir al paciente hacia un canal de atención más barato (triaje remoto/telesalud) abarata el episodio, no siempre la cuenta total (matizada el 2026-12-24) — y es el mecanismo con la reactancia documentada más fuerte del sector cuando se percibe como interés del pagador, no del paciente
 Evidencia convergente —mayormente RCT y cuasi-experimentos de sistemas públicos (VA,
 NHS, Países Bajos), transferida a aseguradora comercial— confirma que dirigir al
 paciente hacia el canal correcto de menor costo (enfermera de triaje antes que
 emergencias) sí reduce gasto real: -USD 404/28 días vs. ED en la VA, caída de 38%→36%
 en derivación a ED tras acceso on-demand (>1M llamadas), 9.5% de desvío seguro en un
-cluster RCT neerlandés (solo 2.4% de lo desviado terminó hospitalizado). El único caso
+ensayo por conglomerados belga hecho en la puerta de urgencias, no a distancia (solo 2.4% de lo desviado terminó hospitalizado). El único caso
 encontrado en una aseguradora comercial real (Medical Mutual) llega a ~90% de tasa de
 evitación de ED con el tiempo — pero es la fuente de menor rigor de todo el cluster (D).
 Lo que este ledger nunca había cuantificado así es el riesgo espejo: cuando el steering
@@ -1097,7 +1097,18 @@ como empuje no consentido hereda el riesgo regulatorio ya documentado en tesis 8
   diabetes tampoco bajan el gasto neto (PHTI, 2024, F-1375, 🔵B). La tesis vale para el steering con triaje humano
   antes de emergencias; no vale para abrir un canal barato y esperar que se desvíe solo. Confianza: Alta → **Media**
   en que el canal barato ahorre por sí mismo; Alta en el triaje humano que actúa como puerta.
-- **Actualizado:** 2026-12-15
+- **[Reto 2026-12-24] Cae en parte.** El triaje humano tampoco garantiza ahorro. En el ensayo más grande encontrado (42
+  consultorios británicos, 20.990 pacientes), el triaje telefónico por enfermera subió 48% los contactos en 28 días y el
+  costo quedó igual, unas £75 por paciente (F-1425, 🟢A). El piloto de la línea NHS 111 no movió las visitas a urgencias
+  y subió 2,9% las salidas de ambulancia (F-1426, 🟢A). A favor: en una aseguradora privada de EE. UU., empezar por
+  atención virtual abarató 9%-33% el episodio en 12 de 16 enfermedades (F-1427, 🔵B), aunque no mide si la gente consulta
+  más. En Suecia el ahorro total es modesto y viene de los pacientes de bajo riesgo (F-1428, 🔵B). Regla: el canal barato
+  ahorra cuando reemplaza una visita a emergencias que iba a ocurrir; si se pone delante de una consulta común, agrega un
+  paso. Jugada: medir el gasto total por afiliado, no el costo por llamada, y ofrecerlo a quien ya iba a emergencias.
+- **Confianza vigente (2026-12-24):** Alta → **Media** en que el triaje humano ahorre por sí mismo; Media en que abarate
+  el episodio en una aseguradora privada (antes solo había un caso de rigor D); se mantiene Alta en la reactancia, que
+  este reto no puso a prueba.
+- **Actualizado:** 2026-12-24
 
 ### 24. La interfaz generada dinámicamente por IA ("generative UI") ya tiene evidencia real — y es un empate técnico, no la ventaja que promete el marketing: sube la preferencia declarada, baja específicamente la usabilidad de soporte
 Barrido de la iteración 2 del node de tendencias de diseño trae el primer cluster de evidencia
@@ -1582,11 +1593,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 415 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 418 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 410 débiles,
+> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 413 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1601,10 +1612,10 @@ Muchos clásicos de la psicología se encogen o desaparecen cuando varios labora
 ### 2. El promedio esconde: pedir el desglose antes de creer la cifra
 Un efecto promedio puede mezclar segmentos que se mueven en direcciones opuestas, un resultado malo con varios neutros o dimensiones que no se mueven juntas. Si la heterogeneidad es muy alta, no hay un efecto común que promediar: el contexto pesa más que la cifra.
 **Cómo se usa:** Pedir el desglose por segmento, por resultado y por dimensión antes de usar el número.
-- **Casos (25):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369, 385, 389, 407, 412
+- **Casos (26):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369, 385, 389, 407, 412, 417
 - **Fuentes más sólidas:** F-18 (A), F-23 (A), F-42 (A), F-43 (A), F-178 (A), F-219 (A)
-- **Solidez:** provisional — 1 de 25 casos con lectura completa
-- **Último caso:** 412 (2026-12-22)
+- **Solidez:** provisional — 1 de 26 casos con lectura completa
+- **Último caso:** 417 (2026-12-24)
 
 ### 3. Seguir el número hasta la página donde vive
 Los resúmenes de una línea, incluido el propio ledger, a veces invierten el veredicto, juntan dos estudios bajo una URL, atribuyen mal al autor o repiten cifras que no están en la fuente, como el «70% de los cambios fracasa» o el «duplica la retención». Un mito puede sobrevivir décadas a su refutación si a alguien le conviene.
@@ -1713,10 +1724,10 @@ La IA generativa sube mucho al novato y poco al experto, acelera tareas cerradas
 ### 16. Validar el algoritmo no es validar el servicio
 La exactitud técnica, el juicio de otra IA, un benchmark con pocos humanos o la satisfacción del usuario no prueban el resultado clínico ni el comercial. Un triaje puede fallar por exceso de cautela o por exceso de confianza, y la métrica principal del canal automático no iguala el valor completo del humano que reemplaza.
 **Cómo se usa:** Exigir varias métricas que no se mueven juntas, casos raros inyectados a propósito y evidencia de uso real.
-- **Casos (14):** 8, 20, 36, 40, 48, 58, 76, 83, 85, 90, 91, 125, 140, 169
+- **Casos (15):** 8, 20, 36, 40, 48, 58, 76, 83, 85, 90, 91, 125, 140, 169, 416
 - **Fuentes más sólidas:** F-50 (A), F-63 (A), F-147 (A), F-148 (A), F-150 (A), F-151 (A)
-- **Solidez:** provisional — 0 de 14 casos con lectura completa
-- **Último caso:** 169 (2026-10-03)
+- **Solidez:** provisional — 0 de 15 casos con lectura completa
+- **Último caso:** 416 (2026-12-24)
 
 ### 17. Una muestra sintética ordena hipótesis; no reemplaza a la persona
 Los modelos de lenguaje imitan el promedio, fallan con ciertos grupos, aplanan la dispersión, son más racionales que la gente, cambian con la versión y pueden estar recordando el examen. Además ya contaminan los paneles online: un agente aprueba casi todos los controles de atención.
@@ -1729,10 +1740,10 @@ Los modelos de lenguaje imitan el promedio, fallan con ciertos grupos, aplanan l
 ### 18. En seguros, todo diseño de producto es también un filtro de riesgo
 Dar elección, fijar precio, cobertura o red de proveedores atrae a unos clientes y repele a otros. La selección adversa puede hundir al plan generoso en pocos años, y una fórmula de asignación puede dejar afuera necesidades reales. Lo bueno para quien participa no siempre es bueno para el sistema.
 **Cómo se usa:** Correr el test de selección antes que el de demanda y preguntar qué necesidad real queda fuera de la fórmula.
-- **Casos (12):** 1, 2, 16, 17, 22, 25, 28, 57, 65, 69, 163, 396
+- **Casos (13):** 1, 2, 16, 17, 22, 25, 28, 57, 65, 69, 163, 396, 418
 - **Fuentes más sólidas:** F-36 (A), F-82 (A), F-89 (A), F-91 (A), F-92 (A), F-97 (A)
-- **Solidez:** provisional — 0 de 12 casos con lectura completa
-- **Último caso:** 396 (2026-12-17)
+- **Solidez:** provisional — 0 de 13 casos con lectura completa
+- **Último caso:** 418 (2026-12-24)
 
 ### 19. La utilidad de un trimestre dice dónde está el ciclo, no cuánto dura
 Un combined ratio sano, un salto de utilidad o el crecimiento de un segmento pueden ser ciclo, mezcla de productos o una partida de una sola vez. La disciplina de suscripción compra tiempo, no valuación, y la dilución o el churn no publicado desmienten titulares de crecimiento.
@@ -1877,3 +1888,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-23** — Ledger sin cambios al empezar. Reto a la tesis 21 (valor del diseño): **resiste con matiz**; hay asociación seria con ventas, pero
   condicional, y el valor no llega por goteo (entran F-1419 a F-1424; F-1423 está retractado); Alta → Media en esa parte; P26. Casos 413-415 (F-1315, F-1210, F-1413),
   débiles. A Mu: F-1135 leída por resumen, 3 aportes a nodos de diseño (guardia en orden), F-1423 marcada para no usar. Avisos: F-669 aplicado; F-1070 requiere autorización; 3 nuevos.
+- **2026-12-24** — Ledger sin cambios al empezar. Reto a la tesis 23 (canal de atención más barato): **cae en parte**; el triaje por teléfono suma
+  contactos y no baja el costo total (entran F-1425 a F-1431); Alta → Media; P27. Casos 416-418 (F-1318, F-507, F-1402), débiles. A Mu: F-1318 y F-1402 leídas por resumen,
+  3 aportes al nodo de salud, IA y farmacias (guardia en orden). Avisos de F-739 y F-723 aplicados; F-329 ya tiene autores; 2 nuevos.

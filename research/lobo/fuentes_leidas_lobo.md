@@ -439,3 +439,6 @@
 | F-1315 | 🔵 B | 2026-12-23 | Intuición 413 — dictamen de farmacias al sistema de salud: oposición de COMEXPERÚ, sin voto del Pleno hallado (búsqueda; lectura débil) |
 | F-1210 | 🔵 B | 2026-12-23 | Intuición 414 — pago automático y caducidad en vida; el cambio a factura es el momento de fuga (búsqueda; lectura débil) |
 | F-1413 | 🟢 A | 2026-12-23 | Intuición 415 — comparadores en línea: −8% a −15% en vida temporal, solo en lo que cubrían (resumen en OpenAlex; lectura débil) |
+| F-1318 | 🔵 B | 2026-12-24 | Intuición 416 — triaje en farmacia: 70%-97,6% de coincidencia con el médico si hay protocolo (resumen en OpenAlex; lectura débil) |
+| F-507 | 🔵 B | 2026-12-24 | Intuición 417 — penetración ~2%: la SBS no abre; APESEG da 2,04% y muestra que solo vida empuja (contraste; lectura débil) |
+| F-1402 | 🟢 A | 2026-12-24 | Intuición 418 — reducir la inercia al elegir plan duplica la pérdida por selección adversa (resumen en OpenAlex; lectura débil) |
