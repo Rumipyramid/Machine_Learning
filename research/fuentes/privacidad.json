@@ -268,6 +268,12 @@
       "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC con nombres de brokers y clínicas, circuitos internos de cartas de garantía, autorizaciones y auditoría médica, accesos a sistemas y casos de asegurados."
     },
     {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-23_sesion_equipo-procesos-subway-map-venta-nueva.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC con el equipo de Procesos: mapa de la venta nueva, cuellos de botella de Suscripción y Operaciones, cifras declaradas, clientes nombrados y planes internos con proveedores."
+    },
+    {
       "ruta": "research/_nodes/transicion-venta-fria-a-opt-in.md",
       "riesgo": "medio",
       "alcance": "secciones",

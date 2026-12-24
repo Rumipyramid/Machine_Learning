@@ -62,6 +62,7 @@ Documentos del repositorio que contienen información interna de RIMAC: proyecto
 | `research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-21_entrevista_ejecutiva-servicio-brokers.md` | completo | Transcripción interna del proyecto de salud colectiva de RIMAC con nombres de brokers, circuitos internos de auditoría, cobranza y rehabilitación, carga del equipo y casos de afiliados. |
 | `research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-21_entrevista_ejecutiva-servicio-eps-y-ramos.md` | completo | Transcripción interna del proyecto de salud colectiva de RIMAC con nombres de clientes, circuitos internos de facturación, cobranza y urgencias, y casos de asegurados. |
 | `research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-23_entrevista_ejecutiva-servicio-estrategicos-1.md` | completo | Transcripción interna del proyecto de salud colectiva de RIMAC con nombres de brokers y clínicas, circuitos internos de cartas de garantía, autorizaciones y auditoría médica, accesos a sistemas y casos de asegurados. |
+| `research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-23_sesion_equipo-procesos-subway-map-venta-nueva.md` | completo | Transcripción interna del proyecto de salud colectiva de RIMAC con el equipo de Procesos: mapa de la venta nueva, cuellos de botella de Suscripción y Operaciones, cifras declaradas, clientes nombrados y planes internos con proveedores. |
 
 ## Riesgo medio
 
