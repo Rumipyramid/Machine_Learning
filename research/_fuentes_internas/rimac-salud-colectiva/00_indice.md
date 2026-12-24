@@ -70,6 +70,7 @@ Las cuatro sesiones parecen del mismo periodo: los facilitadores citan lo que oy
 | 2026-12-16 | Informe AS IS, versión 10: el proceso de punta a punta con su flujo de bifurcaciones y diecisiete dolores (solo roles) | `sintesis-y-documentos/2026-12-16_doc_informe-as-is-v10.md` |
 | 2026-12-22 | Informe AS IS, versión 15: el proceso de punta a punta, diecisiete dolores y las entrevistas hasta el 21 de diciembre (solo roles) | `sintesis-y-documentos/2026-12-22_doc_informe-as-is-v15.md` |
 | 2026-12-22 | Informe AS IS, versión 16: el proceso de punta a punta, diecisiete dolores y las entrevistas hasta el 21 de diciembre, con las dos sesiones de ese día desde su transcripción (solo roles) | `sintesis-y-documentos/2026-12-22_doc_informe-as-is-v16.md` |
+| 2026-12-24 | Informe AS IS, versión 19: el proceso de punta a punta, diecisiete dolores y las entrevistas hasta el 23 de diciembre, con la ejecutiva de servicio de Estratégicos 1 (solo roles) | `sintesis-y-documentos/2026-12-24_doc_informe-as-is-v19.md` |
 
 ### Faltantes
 
