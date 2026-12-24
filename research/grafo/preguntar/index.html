@@ -434,7 +434,8 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
    amarillo solo como relleno (patrón formado) o regla; naranja solo para la contradicción que pide revisar a Mu. */
 .pt{margin-top:28px}
 #patrones .sn-h{border-bottom:2px solid var(--fg)}
-.pt-alerta{margin:0;padding:10px 16px;border-bottom:1px solid var(--hair);font-size:13px;max-width:none}
+.pt-alerta{margin:0;padding:10px 16px 10px 14px;border-bottom:1px solid var(--hair);border-left:2px solid var(--fg);font-size:13px;max-width:none}
+.pt-alerta b{display:block}
 .pt-alerta b{font:700 12px var(--display);letter-spacing:.04em;margin-right:6px;text-transform:uppercase}
 .pt-grupo h3{margin:0;padding:10px 16px;font:700 15px var(--display);letter-spacing:.01em;border-bottom:1px solid var(--hair);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .pt-grupo h3 small{font:12px var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--g2);align-self:center}
@@ -453,7 +454,8 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
 .pt-req big{display:block;font:700 18px/1.2 var(--display);letter-spacing:-.01em;margin-top:2px}
 .pt-req .barra{height:4px;border:1px solid currentColor;margin-top:6px}
 .pt-req .barra s{display:block;height:100%;background:currentColor;text-decoration:none}
-.pt-req li.ok big:after{content:" ✓";font-size:14px}
+.pt-req big i{font:400 12px var(--sans);color:var(--g2);margin-left:6px;letter-spacing:0}
+.pt-req li.ok big:after{content:"✓";font-size:14px;margin-left:6px}
 .pt-req li.no .barra{border-style:dashed}
 .pt-falta{margin:0 0 10px;font-size:14px;max-width:70ch}
 .pt-cad{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
@@ -2053,7 +2055,7 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     const cuenta = e => P.lista.filter(p => p.estado === e).length;
     const nf = cuenta("formado"), ne = cuenta("en_formacion");
     $("#patrones").hidden = false;
-    $("#pt-n").textContent = `${nf} formado${nf === 1 ? "" : "s"} · ${ne} en formación` + (P.semillas ? ` · ${P.semillas} sin par` : "");
+    $("#pt-n").textContent = `${nf} formado${nf === 1 ? "" : "s"} · ${ne} en formación` + (P.semillas ? ` · ${P.semillas} señal${P.semillas === 1 ? "" : "es"} suelta${P.semillas === 1 ? "" : "s"}` : "");
     $("#pt-in").innerHTML = `Lo que se repite entre las señales. Un patrón se forma con <b>${R.min_senales} señales sobre lo mismo</b>, de <b>${R.min_fuentes} fuentes independientes</b> (o una sola fuente oficial que se repite), con <b>al menos ${R.min_solidas} oficial o con método</b> y <b>${R.min_dias} días</b> entre la primera y la última. <b>No respalda respuestas</b>: dice qué podría estar cambiando.`;
     $("#pt-al").innerHTML = (P.alertas || []).map(a => `<p class="pt-alerta"><b>Mismo origen</b>${esc(String(a.nodo_titulo).split(":")[0])}: ${esc(a.texto)} (${a.ids.map(i => esc(i)).join(", ")})</p>`).join("");
     const grupos = [["formado", "FORMADOS"], ["en_formacion", "EN FORMACIÓN"], ["caido", "CAÍDOS"], ["historico", "HISTÓRICOS"]];
@@ -2067,9 +2069,9 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
   function tarjetaPatron(p, R) {
     const una = p.tipo === "tendencia", needF = una ? 1 : R.min_fuentes;
     const celda = (lab, v, need) => { const ok = v >= need, pct = Math.min(100, Math.round(100 * v / Math.max(need, 1)));
-      return `<li class="${ok ? "ok" : "no"}" aria-label="${esc(lab)}: ${v}, mínimo ${need}${ok ? ", cumple" : ", falta"}"><span>${esc(lab)} · mínimo ${need}</span><big>${v}</big><div class="barra" aria-hidden="true"><s style="width:${pct}%"></s></div></li>`; };
+      return `<li class="${ok ? "ok" : "no"}" aria-label="${esc(lab)}: ${v}, mínimo ${need}${ok ? ", cumple" : ", falta"}"><span>${esc(lab)}</span><big>${v}<i>mín. ${need}</i></big><div class="barra" aria-hidden="true"><s style="width:${pct}%"></s></div></li>`; };
     const cad = p.senales.map(s => { const fv = s.estado && s.estado !== "vigente";
-      return `<li><button type="button" class="${fv ? "fv" : ""}" data-pts="${esc(s.id)}" aria-label="Ver la señal ${esc(s.id)} en Señales"><b>${esc(s.id)}</b> · ${fFecha(fUTC(s.fecha), true)}<small>${esc(s.origen)} · ${esc((SOL[s.solidez] || [, s.solidez])[1])}${s.preprint ? " · preprint" : ""}${fv ? ` · ${esc((EST[s.estado] || s.estado).toLowerCase())}` : ""}${s.sentido === "contradice" ? " · va en contra" : ""}</small></button></li>`; }).join("");
+      return `<li><button type="button" class="${fv ? "fv" : ""}" data-pts="${esc(s.id)}" aria-label="Ver la señal ${esc(s.id)} en Señales"><span><b>${esc(s.id)}</b> · ${fFecha(fUTC(s.fecha), true)}</span><small>${esc(s.origen)} · ${esc((SOL[s.solidez] || [, s.solidez])[1])}${s.preprint ? " · preprint" : ""}${fv ? ` · ${esc((EST[s.estado] || s.estado).toLowerCase())}` : ""}${s.sentido === "contradice" ? " · va en contra" : ""}</small></button></li>`; }).join("");
     const formado = p.estado === "formado";
     const inf = formado ? (p.revisado ? "INFERIMOS" : "INFERIMOS · SIN REVISAR") : p.estado === "en_formacion" ? "SI SE FORMA, SUGERIRÍA" : "SUGERÍA";
     const notas = [];
