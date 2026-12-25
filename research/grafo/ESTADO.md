@@ -8,13 +8,13 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 34 | 10,750 líneas |
+| Nodes (`_nodes/`) | 34 | 10,758 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1444 | 🟢A 462 · 🔵B 265 · 🟡C 340 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
+| Fuentes en el ledger | 1448 | 🟢A 463 · 🔵B 266 · 🟡C 342 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
 | Aristas wikilink (node→node) | 262 | recíprocas: 262 de 262 (100%) |
-| Fuentes citadas por ≥1 node | 1293 de 1444 | 90% del ledger; **151 viven solo en el ledger** |
+| Fuentes citadas por ≥1 node | 1296 de 1448 | 90% del ledger; **152 viven solo en el ledger** |
 | Fuentes citadas por ≥2 nodes (transversales) | 260 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1444 fuentes (77%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1448 fuentes (77%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -23,8 +23,8 @@
 |---|---|---|
 | Iteraciones de bitácora | 10 (2026-07-26, 2026-07-29, 2026-08-02, 2026-10-02, 2026-10-12, 2026-12-11) | cuántas veces se confrontó el node |
 | Tamaño | 1,129 líneas | crecimiento ≠ calidad; ver trazabilidad |
-| Fuentes citadas explícitamente | 519 | F-n individuales dentro del node |
-| …de rigor A/B | 262 (50%) | solidez de la base |
+| Fuentes citadas explícitamente | 521 | F-n individuales dentro del node |
+| …de rigor A/B | 264 (51%) | solidez de la base |
 | Hipótesis vivas | 36: abierta 7 · parcial 18 · respaldada 3 · refutada 6 · cerrada sin veredicto 2 | tablero §6 |
 | **Falsabilidad ejercida** | 75% (27/36) | hipótesis que ya se movieron de `abierta` |
 | **Tasa de autocorrección** | 22% (6/27) | de las resueltas, cuántas se refutaron: 0% sostenido sería señal de confirmación sesgada |
@@ -39,7 +39,7 @@
 | Node | F-n compartidas | Jaccard | Enlazado |
 |---|---|---|---|
 | `conducta-humano-ia` | 29 | 0.05 | ✅ |
-| `proyecto-back-to-basics-ffvv-vida` | 19 | 0.036 | ✅ |
+| `proyecto-back-to-basics-ffvv-vida` | 19 | 0.035 | ✅ |
 | `convergencia-psicologia-economia-ia` | 12 | 0.019 | ✅ |
 | `fenomenos-psicologicos` | 10 | 0.016 | ✅ |
 | `behavioral-design-estado-disciplina` | 9 | 0.017 | ✅ |
@@ -119,7 +119,7 @@
 | 2026-12-22 | 6 | 1338 | 2 | ██ |
 | 2026-12-23 | 6 | 1344 | 5 | ██ |
 | 2026-12-24 | 45 | 1389 | 14 | ███████████ |
-| 2026-12-25 | 55 | 1444 | 31 | ██████████████ |
+| 2026-12-25 | 59 | 1448 | 33 | ███████████████ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -164,7 +164,7 @@
 | 2026-12-22 | `54539f4` | 1338 | 33 | 5 | 254 | 1247 | 1129 | 7 | 29 | 22 |
 | 2026-12-23 | `2238d62` | 1344 | 33 | 5 | 254 | 1250 | 1129 | 7 | 29 | 22 |
 | 2026-12-24 | `523a563` | 1391 | 34 | 5 | 262 | 1293 | 1129 | 7 | 29 | 22 |
-| 2026-12-25 | `4153fc7` | 1444 | 34 | 5 | 262 | 1293 | 1129 | 7 | 29 | 22 |
+| 2026-12-25 | `ccbcf73` | 1448 | 34 | 5 | 262 | 1296 | 1129 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -178,7 +178,7 @@
 | M4 Falsabilidad ejercida (diseño) | 75% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
 | M6 Integración (diseño↔resto) | 17/25 nodes enlazados; 17 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
-| M7 Lectura profunda (Lobo) | 419 fuentes leídas = 29% del ledger (2 con texto completo); 418 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
+| M7 Lectura profunda (Lobo) | 422 fuentes leídas = 29% del ledger (2 con texto completo); 421 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
 | M8 Uso externo (`impacto.json`) | 63 preguntas · 2 personas · 3 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
 ## 5. Auditoría de integridad (fallas reales, sin maquillar)
@@ -196,7 +196,7 @@
 | Node | Líneas | F-n citadas | A/B | Enlaces ent./sal. | Última modif. visible (git) | alma |
 |---|---|---|---|---|---|---|
 | `tendencias-diseno-innovacion` | 1129 | 290 | 146 | 25/25 | 2026-12-11 | 2026-12-11 v4.1 |
-| `diseno-producto-digital` | 782 | 149 | 60 | 6/6 | 2026-12-09 | 2026-12-09 v1.0 |
+| `diseno-producto-digital` | 789 | 151 | 62 | 6/6 | 2026-12-25 | 2026-12-25 v1.0 |
 | `convergencia-psicologia-economia-ia` | 262 | 123 | 53 | 14/14 | 2026-11-30 | 2026-11-30 v1.0 |
 | `fenomenos-psicologicos` | 562 | 115 | 112 | 11/11 | 2026-11-30 | 2026-11-30 v1.0 |
 | `conducta-humano-ia` | 282 | 90 | 50 | 12/12 | 2026-12-09 | 2026-12-09 v1.1 |
@@ -213,7 +213,7 @@
 | `salud-colectiva-que-funciona` | 190 | 35 | 23 | 3/3 | 2026-12-24 | 2026-12-24 v1.0 |
 | `proyecto-back-to-basics-ffvv-vida` | 987 | 34 | 30 | 15/15 | 2026-12-09 | 2026-12-09 v1.4 |
 | `transicion-venta-fria-a-opt-in` | 418 | 31 | 12 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
-| `futuro-asesores-seguros-venta-digital` | 400 | 25 | 4 | 10/10 | 2026-12-22 | 2026-12-22 v1.0 |
+| `futuro-asesores-seguros-venta-digital` | 401 | 26 | 5 | 10/10 | 2026-12-25 | 2026-12-25 v1.0 |
 | `palancas-captura-valor-seguros` | 89 | 25 | 10 | 8/8 | 2026-12-24 | 2026-12-24 v1.0 |
 | `diseno-sostenibilidad-circularidad` | 67 | 23 | 13 | 4/4 | 2026-12-09 | 2026-12-09 v1.0 |
 | `rentabilidad-modelos-seguros` | 86 | 19 | 4 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |

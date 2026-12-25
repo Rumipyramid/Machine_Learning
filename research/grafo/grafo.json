@@ -45,8 +45,8 @@
   {
    "id": "diseno-producto-digital",
    "type": "node",
-   "lines": 782,
-   "cites": 149,
+   "lines": 789,
+   "cites": 151,
    "design": false
   },
   {
@@ -101,8 +101,8 @@
   {
    "id": "futuro-asesores-seguros-venta-digital",
    "type": "node",
-   "lines": 400,
-   "cites": 25,
+   "lines": 401,
+   "cites": 26,
    "design": false
   },
   {
@@ -3702,7 +3702,7 @@
    "type": "fuente",
    "rigor": "B",
    "titulo": "Looks Good, But Is It Usable? Evaluating Usability in AI-Generated Mobile User Interfaces",
-   "autor": "Autoría no verificada en esta sesión (CHI 2026 Extended Abstracts, ACM)",
+   "autor": "Aljedaani, W.; Aldeghaither, M.; Koumu, L. I.; Almalki, A. F. (CHI 2026 Extended Abstracts, ACM) — ⚠️ autoría verificada 2026-12-25 contra Crossref; antes: «Autoría no verificada en esta sesión (CHI 2026 Extended Abstracts, ACM)»",
    "anio": "2026",
    "huerfana": false
   },
@@ -3711,7 +3711,7 @@
    "type": "fuente",
    "rigor": "B",
    "titulo": "Against Generative UI",
-   "autor": "Autoría no verificada en esta sesión (Halfway to the Future Symposium, ACM)",
+   "autor": "Okopnyi, P.; Nordberg, O. E.; Guribye, F. (Halfway to the Future Symposium, ACM, octubre de 2024) — ⚠️ autoría verificada 2026-12-25 contra Crossref; antes: «Autoría no verificada en esta sesión (Halfway to the Future Symposium, ACM)»",
    "anio": "2024-2026",
    "huerfana": false
   },
@@ -3720,7 +3720,7 @@
    "type": "fuente",
    "rigor": "B",
    "titulo": "Design Behaviour and Interface Consistency in Generative No-Code Tools: A Systematic Literature Review",
-   "autor": "Autoría no verificada en esta sesión (Computers, MDPI, vol. 15 n.º 4, art. 238)",
+   "autor": "Irmak, G.; Mahmoud, Q. H. (Computers, MDPI, vol. 15 n.º 4, art. 238) — ⚠️ autoría verificada 2026-12-25 contra Crossref; antes: «Autoría no verificada en esta sesión (Computers, MDPI, vol. 15 n.º 4, art. 238)»",
    "anio": "2026",
    "huerfana": false
   },
@@ -3729,7 +3729,7 @@
    "type": "fuente",
    "rigor": "C",
    "titulo": "Hidden Technical Debt in Generative (GenUI) and Malleable User Interfaces (arXiv 2604.16354)",
-   "autor": "Autoría no verificada en esta sesión (workshop CHI 2026, Barcelona)",
+   "autor": "Cifliku, B. (workshop CHI 2026, Barcelona) — ⚠️ autoría verificada 2026-12-25 contra el registro de OpenAlex del preprint; antes: «Autoría no verificada en esta sesión (workshop CHI 2026, Barcelona)»",
    "anio": "2026",
    "huerfana": false
   },
@@ -13163,7 +13163,7 @@
    "titulo": "Electronic Integration and Strategic Advantage: A Quasi-Experimental Study in the Insurance Industry (Information Systems Research 1(4):377-",
    "autor": "Venkatraman, N.; Zaheer, A.",
    "anio": "1990",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1516",
@@ -13262,6 +13262,42 @@
    "titulo": "Decreto Supremo 016-2024-JUS, Reglamento de la Ley 29733 de Protección de Datos Personales",
    "autor": "Poder Ejecutivo del Perú (MINJUSDH)",
    "anio": "2024",
+   "huerfana": true
+  },
+  {
+   "id": "F-1527",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "DuetUI: A Bidirectional Context Loop for Human-Agent Co-Generation of Task-Oriented Interfaces (CHI 2026, pp. 1-22; DOI 10.1145/3772318.3790",
+   "autor": "Xu, Y.; Xiang, S.; Song, Y.; Sun, R.; Tong, X.",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1528",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "GenerativeGUI: Dynamic GUI Generation Leveraging LLMs for Enhanced User Interaction on Chat Interfaces (CHI 2025 Extended Abstracts, pp. 1-9",
+   "autor": "Hojo, N.; Shinoda, K.; Yamazaki, Y.; Suzuki, K.; Sugiyama, H.; Nishida, K.; Saito, K.",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1529",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Beyond Chat and Clicks: GUI Agents for In-Situ Assistance via Live Interface Transformation (arXiv 2604.14668)",
+   "autor": "Hao, P.; Selvakumaran, R.; Sun, J.; Wang, Q.",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1530",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Concertación de precios de medicamentos: PJ ratifica sanción de Indecopi a farmacia",
+   "autor": "Andina (agencia estatal) sobre un fallo del Poder Judicial",
+   "anio": "s.f.",
    "huerfana": true
   }
  ],
@@ -23082,6 +23118,21 @@
    "s": "salud-colectiva-latam-mercado",
    "t": "F-1513",
    "k": "cita"
+  },
+  {
+   "s": "futuro-asesores-seguros-venta-digital",
+   "t": "F-1515",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-1527",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-1528",
+   "k": "cita"
   }
  ],
  "meta": {
@@ -23633,14 +23684,14 @@
    },
    {
     "fecha": "2026-12-25",
-    "nuevas": 55,
-    "acumuladas": 1444,
-    "AB": 31,
+    "nuevas": 59,
+    "acumuladas": 1448,
+    "AB": 33,
     "rigor": {
      "?": 2,
-     "A": 20,
-     "B": 11,
-     "C": 19,
+     "A": 21,
+     "B": 12,
+     "C": 21,
      "D": 3
     }
    }
@@ -29569,11 +29620,11 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1444,
+    "fuentes": 1448,
     "rigor": {
-     "B": 265,
-     "A": 462,
-     "C": 340,
+     "B": 266,
+     "A": 463,
+     "C": 342,
      "D": 308,
      "?": 18,
      "E": 51
@@ -29582,7 +29633,7 @@
     "outputs": 5,
     "wikilinks": 262,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1293,
+    "fuentes_citadas_en_nodes": 1296,
     "diseno": {
      "hyp": {
       "parcial": 18,
@@ -29601,10 +29652,10 @@
      },
      "iterations": 10,
      "lines": 1129,
-     "cites": 519
+     "cites": 521
     },
     "fecha": "2026-12-25",
-    "commit": "4153fc7",
+    "commit": "ccbcf73",
     "fuente": "git"
    }
   ],
