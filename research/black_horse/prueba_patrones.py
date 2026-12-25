@@ -130,5 +130,15 @@ e12b = copy.deepcopy(E12); e12b["ejes"][0]["excluidas"] = ["F-99"]
 p12b = P.calcular(D("2026-12-24"), {}, e12b, copy.deepcopy(b12), ext)["patrones"][0]
 caso("sin la ficha del códice, prensa y redes solas no forman patrón", p12b["estado"] != "formado" and p12b["solidas"] == 0)
 
+# 13. Nombres que siguen a sus señales: si el patrón suma o pierde señales, su nombre queda por revisar.
+e13 = copy.deepcopy(E12); e13["ejes"][0]["nombre_revisado_con"] = ["B-1"]
+p13 = P.calcular(D("2026-12-24"), {}, e13, copy.deepcopy(b12), [])["patrones"][0]
+caso("con las mismas señales con que se revisó, el nombre no queda por revisar", p13["nombre_por_revisar"] is False)
+p13b = P.calcular(D("2026-12-24"), {}, e13, copy.deepcopy(b12), ext)["patrones"][0]
+caso("si entran señales nuevas, el nombre queda por revisar", p13b["nombre_por_revisar"] is True)
+e13c = copy.deepcopy(E12); e13c["ejes"][0]["nombres_anteriores"] = [{"nombre": "Viejo", "hasta": "2026-12-01"}]
+p13c = P.calcular(D("2026-12-24"), {}, e13c, copy.deepcopy(b12), [])["patrones"][0]
+caso("el patrón conserva sus nombres anteriores", p13c["nombres_anteriores"][0]["nombre"] == "Viejo")
+
 print(f"\n{total[0] - len(fallas)} de {total[0]} bien")
 sys.exit(1 if fallas else 0)

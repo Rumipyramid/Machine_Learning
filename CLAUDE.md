@@ -463,6 +463,7 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
   un punto por señal, la señal más nueva entra a su mancha, quietas con reducir movimiento; al tocar una se abre su
   detalle, y debajo van una leyenda y la lista en texto. La revisión de los lunes lista los formados sin revisar.
   Pruebas: `prueba_patrones.py`.
+- **Nombres que siguen a sus señales (pedido del usuario, 2026-12-25: "conforme se van formando los patrones revisa sus nombres y ajústalos de acuerdo a su nueva estructura con nuevas señales"):** cada eje guarda con qué señales se revisó su nombre (`nombre_revisado_con`). Si un patrón suma o pierde señales, `calcular`, `listar` y el aviso de `entrega` lo marcan «nombre por revisar»; la sesión que guarda lee lo que dicen sus señales de hoy y corre `patrones.py nombre <eje> --nombre "…" --motivo "…"` (o `--mantener`). El nombre anterior queda en `nombres_anteriores` con fecha y motivo, se ve en `PATRONES.md` y nunca se borra; renombrar no le quita a un patrón su revisión. Cada renombre se le avisa al usuario. Primera revisión (2026-12-25): 3 renombrados, 7 se mantienen.
 - **Patrones con lo reciente del códice y del archivo social (pedido del usuario, 2026-12-25: "Cada dos días el
   mecanismo que crea los patrones en mu deberá revisar tanto el archivo social como el códice. En ambos casos solo
   revisa lo más reciente y úsalo para la creación de patrones"):** cada cálculo (en cada guardado de Black Horse, cada

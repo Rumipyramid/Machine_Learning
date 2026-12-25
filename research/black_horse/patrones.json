@@ -13,7 +13,7 @@
       "eje": "adulacion-entra-a-la-ley",
       "id": "P-1",
       "nodo": "conducta-humano-ia",
-      "nombre": "La adulación de los chatbots entra a la ley",
+      "nombre": "Las leyes de chatbots para menores empiezan a cubrir la adulación",
       "afirma": "Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.",
       "frase_nodo": "",
       "tipo": "convergencia",
@@ -104,6 +104,16 @@
           "estado": "formado",
           "tipo": "convergencia"
         }
+      ],
+      "nombre_por_revisar": false,
+      "nombres_anteriores": [
+        {
+          "nombre": "La adulación de los chatbots entra a la ley",
+          "afirma": "Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.",
+          "hasta": "2026-12-25",
+          "con": [],
+          "motivo": "Solo dos de sus tres señales regulan la adulación (Nueva York y la Adam's Law de California); la ley SB 243 de California (F-1194) regula los chatbots de compañía pero no la adulación, y el de Corea es un proyecto. Todas tratan de menores."
+        }
       ]
     },
     {
@@ -172,13 +182,15 @@
           "estado": "en_formacion",
           "tipo": "tendencia"
         }
-      ]
+      ],
+      "nombre_por_revisar": false,
+      "nombres_anteriores": []
     },
     {
       "eje": "diseno-pierde-lugar-en-la-direccion",
       "id": "",
       "nodo": "diseno-estrategico-organizacional",
-      "nombre": "El diseño pierde lugar en la dirección de las empresas",
+      "nombre": "El diseño pierde lugar en la cúpula de las empresas y en sus proyectos de IA",
       "afirma": "Si se sostiene, el diseño estaría perdiendo voz en las decisiones de las empresas justo cuando estas despliegan IA de cara al cliente.",
       "frase_nodo": "",
       "tipo": "convergencia",
@@ -242,13 +254,23 @@
           "estado": "en_formacion",
           "tipo": "convergencia"
         }
+      ],
+      "nombre_por_revisar": false,
+      "nombres_anteriores": [
+        {
+          "nombre": "El diseño pierde lugar en la dirección de las empresas",
+          "afirma": "Si se sostiene, el diseño estaría perdiendo voz en las decisiones de las empresas justo cuando estas despliegan IA de cara al cliente.",
+          "hasta": "2026-12-25",
+          "con": [],
+          "motivo": "Una señal mide líderes de diseño en el equipo directivo (HBR) y la otra, despliegues de agentes de IA sin líder de diseño a cargo (Fortune): el nombre solo decía lo primero."
+        }
       ]
     },
     {
       "eje": "demanda-creativa-y-herramientas",
       "id": "",
       "nodo": "diseno-estrategico-organizacional",
-      "nombre": "La demanda de trabajo creativo y de sus herramientas",
+      "nombre": "El trabajo creativo y sus herramientas siguen creciendo, pero despacio",
       "afirma": "Si se sostiene, la demanda de trabajo creativo crecería despacio, según lo que muestran sus herramientas y avisos de empleo.",
       "frase_nodo": "",
       "tipo": "convergencia",
@@ -318,6 +340,16 @@
           "fecha": "2026-12-25",
           "estado": "en_formacion",
           "tipo": "convergencia"
+        }
+      ],
+      "nombre_por_revisar": false,
+      "nombres_anteriores": [
+        {
+          "nombre": "La demanda de trabajo creativo y de sus herramientas",
+          "afirma": "Si se sostiene, la demanda de trabajo creativo crecería despacio, según lo que muestran sus herramientas y avisos de empleo.",
+          "hasta": "2026-12-25",
+          "con": [],
+          "motivo": "El nombre era solo un tema. Sus dos señales dicen lo mismo: avisos de empleo creativo +8% en siete meses y suscripción creativa de Adobe +9% en el año, con 3% esperado para 2027."
         }
       ]
     },
@@ -393,7 +425,9 @@
           "estado": "en_formacion",
           "tipo": "convergencia"
         }
-      ]
+      ],
+      "nombre_por_revisar": false,
+      "nombres_anteriores": []
     },
     {
       "eje": "persuasion-conversacional",
@@ -449,7 +483,9 @@
           "estado": "semilla",
           "tipo": "convergencia"
         }
-      ]
+      ],
+      "nombre_por_revisar": false,
+      "nombres_anteriores": []
     },
     {
       "eje": "uso-deliberado-y-bienestar",
@@ -505,7 +541,9 @@
           "estado": "semilla",
           "tipo": "convergencia"
         }
-      ]
+      ],
+      "nombre_por_revisar": false,
+      "nombres_anteriores": []
     },
     {
       "eje": "adulacion-cede-ante-dano-claro",
@@ -561,7 +599,9 @@
           "estado": "semilla",
           "tipo": "contradiccion"
         }
-      ]
+      ],
+      "nombre_por_revisar": false,
+      "nombres_anteriores": []
     },
     {
       "eje": "valor-del-diseno-se-sostiene",
@@ -617,7 +657,9 @@
           "estado": "semilla",
           "tipo": "convergencia"
         }
-      ]
+      ],
+      "nombre_por_revisar": false,
+      "nombres_anteriores": []
     },
     {
       "eje": "usar-ia-no-es-pagarla",
@@ -673,7 +715,9 @@
           "estado": "semilla",
           "tipo": "convergencia"
         }
-      ]
+      ],
+      "nombre_por_revisar": false,
+      "nombres_anteriores": []
     }
   ],
   "alertas": [

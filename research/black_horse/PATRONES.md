@@ -6,11 +6,12 @@ Un patrón se forma cuando **3 señales o más** sobre la misma afirmación (eje
 
 ## Formados (1)
 
-### P-1 · La adulación de los chatbots entra a la ley
+### P-1 · Las leyes de chatbots para menores empiezan a cubrir la adulación
 
 - **Tipo:** Fuentes independientes llegan a lo mismo por caminos distintos
 - **Muestran:** 3 señales de 3 fuentes independientes, entre el 29 de octubre de 2026 y el 19 de diciembre de 2026 (1 oficial o con método): B-12, F-1194, B-9.
 - **Inferimos:** Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.
+- **Antes se llamaba:** «La adulación de los chatbots entra a la ley» (hasta el 2026-12-25). Solo dos de sus tres señales regulan la adulación (Nueva York y la Adam's Law de California); la ley SB 243 de California (F-1194) regula los chatbots de compañía pero no la adulación, y el de Corea es un proyecto. Todas tratan de menores.
 - **Fuentes:** Legislaturas de Nueva York y California (B-12); Cho Kyoung-tae y otros diputados de Corea del Sur (B-9); techcrunch.com (F-1194)
 - **Agrupadas por reglas de palabras, sin revisar:** F-1194
 - **Revisado por Alejandro:** sí, 2026-12-25
@@ -26,20 +27,22 @@ Un patrón se forma cuando **3 señales o más** sobre la misma afirmación (eje
 - **Mu dice hoy:** «dice que lo más probable es una magnitud extraordinaria entre setiembre de 2026 y enero de 2027»
 - **Fuentes:** ENFEN (B-1, B-6)
 
-### El diseño pierde lugar en la dirección de las empresas
+### El diseño pierde lugar en la cúpula de las empresas y en sus proyectos de IA
 
 - **Tipo:** Fuentes independientes llegan a lo mismo por caminos distintos
 - **Muestran:** 2 señales de 1 fuente independiente, entre el 2 de diciembre de 2026 y el 17 de diciembre de 2026 (ninguna oficial ni con método): B-8, B-13.
 - **Si se forma o se sostiene:** Si se sostiene, el diseño estaría perdiendo voz en las decisiones de las empresas justo cuando estas despliegan IA de cara al cliente.
 - **Le falta:** 1 señal más sobre lo mismo; 1 fuente independiente más; una señal oficial o con método (la prensa sola no forma patrón).
+- **Antes se llamaba:** «El diseño pierde lugar en la dirección de las empresas» (hasta el 2026-12-25). Una señal mide líderes de diseño en el equipo directivo (HBR) y la otra, despliegues de agentes de IA sin líder de diseño a cargo (Fortune): el nombre solo decía lo primero.
 - **Fuentes:** Benedict Sheppard (B-8, B-13)
 
-### La demanda de trabajo creativo y de sus herramientas
+### El trabajo creativo y sus herramientas siguen creciendo, pero despacio
 
 - **Tipo:** Fuentes independientes llegan a lo mismo por caminos distintos
 - **Muestran:** 2 señales de 1 fuente independiente, entre el 8 de diciembre de 2026 y el 9 de diciembre de 2026 (2 oficiales o con método): F-1149, B-3.
 - **Si se forma o se sostiene:** Si se sostiene, la demanda de trabajo creativo crecería despacio, según lo que muestran sus herramientas y avisos de empleo.
 - **Le falta:** 1 señal más sobre lo mismo; 1 fuente independiente más; que las señales se separen al menos 14 días (hoy 1).
+- **Antes se llamaba:** «La demanda de trabajo creativo y de sus herramientas» (hasta el 2026-12-25). El nombre era solo un tema. Sus dos señales dicen lo mismo: avisos de empleo creativo +8% en siete meses y suscripción creativa de Adobe +9% en el año, con 3% esperado para 2027.
 - **Fuentes:** adobe.com (F-1149, B-3)
 - **Agrupadas por reglas de palabras, sin revisar:** F-1149
 

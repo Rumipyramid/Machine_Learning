@@ -45,6 +45,14 @@ Uso:
   patrones.py origen B-n "<origen>"
   patrones.py eje --id … --nodo … --nombre … --afirma "Si …" --palabras "a,b,c" [--frase-nodo …]
   patrones.py revisar P-n                      solo cuando Alejandro lo pide: el patrón pasa a las respuestas de Mu
+  patrones.py nombre <eje> --nombre "…" [--afirma "Si …"] --motivo "…"   renombra según sus señales de hoy
+  patrones.py nombre <eje> --mantener --motivo "…"                       el nombre sigue sirviendo con sus señales de hoy
+
+Nombres que siguen a sus señales (regla de Alejandro, 2026-12-25: "conforme se van formando los patrones revisa sus
+nombres y ajústalos de acuerdo a su nueva estructura con nuevas señales"): cada eje guarda con qué señales se revisó su
+nombre (`nombre_revisado_con`). Si un patrón suma o pierde señales, sale «nombre por revisar» en `calcular`, en `listar`
+y en el aviso de `entrega`; la sesión que guarda lee lo que dicen sus señales actuales y corre `nombre` (renombrar o
+mantener). El nombre anterior queda en `nombres_anteriores` con la fecha y el motivo; nunca se borra.
 """
 import argparse
 import datetime as dt
@@ -319,6 +327,8 @@ def calcular(hasta=None, previo=None, ejes=None, todas=None, ext=None):
             "por_reglas": [s["id"] for s in g if miembros[s["id"]].get("por") == "reglas"],
             "revisado": bool(p0.get("revisado")) and bool(pid), "revisado_fecha": p0.get("revisado_fecha", ""),
             "historia": historia,
+            "nombre_por_revisar": nombre_por_revisar(e, g),
+            "nombres_anteriores": list(e.get("nombres_anteriores", [])),
         })
     orden = {"formado": 0, "en_formacion": 1, "caido": 2, "historico": 3, "semilla": 4}
     out.sort(key=lambda p: (orden[p["estado"]], -p["n"], p["nombre"]))
@@ -423,6 +433,10 @@ def escribir_md(doc):
                   f"- **Si se forma o se sostiene:** {p['afirma']}" if est != "formado" else f"- **Inferimos:** {p['afirma']}"]
             if p["faltan"]:
                 L.append("- **Le falta:** " + "; ".join(p["faltan"]) + ".")
+            if p.get("nombre_por_revisar"):
+                L.append("- **Nombre por revisar:** sus señales cambiaron desde que se le puso el nombre.")
+            for n in p.get("nombres_anteriores", []):
+                L.append(f"- **Antes se llamaba:** «{n['nombre']}» (hasta el {n['hasta']}). {n.get('motivo', '')}".rstrip())
             if p["frase_nodo"]:
                 L.append(f"- **Mu dice hoy:** «{p['frase_nodo']}»")
             L.append("- **Fuentes:** " + "; ".join(f"{f['origen']} ({', '.join(f['ids'])})" for f in p["fuentes"]))
@@ -480,6 +494,10 @@ def recalcular_y_contar(previo=None):
                  "cambia": f"cambió a {p['tipo']}"}[c]
         lineas.append(f"  patrón {p['id']} {verbo}: {p['nombre']}")
         aviso = aviso or avisa(c, p)
+    for p in doc["patrones"]:
+        if p["nombre_por_revisar"] and p["estado"] != "semilla":
+            lineas.append(f"  nombre por revisar ({p['eje']}): «{p['nombre']}» · señales de hoy: "
+                          f"{', '.join(s['id'] for s in p['senales'])} · corre patrones.py nombre")
     f = sum(1 for p in doc["patrones"] if p["estado"] == "formado")
     e = sum(1 for p in doc["patrones"] if p["estado"] == "en_formacion")
     lineas.insert(0, f"patrones: {f} formados, {e} en formación" + (f", señales sin eje: {', '.join(doc['sin_eje'])}" if doc["sin_eje"] else ""))
@@ -505,6 +523,7 @@ def cmd_listar(a, doc=None):
             print(f"{est} ({len(ps)}):")
         for p in ps:
             extra = (" · falta: " + "; ".join(p["faltan"])) if p["faltan"] else ""
+            extra += " · NOMBRE POR REVISAR" if p.get("nombre_por_revisar") else ""
             print(f"  {p['id'] or '—'} {p['nombre']} [{p['tipo']}] {', '.join(s['id'] for s in p['senales'])}"
                   f" · {p['n_fuentes']} fuente(s) · {p['solidas']} sólida(s) · {p['dias']} días{extra}")
     for x in doc.get("alertas", []):
@@ -624,6 +643,41 @@ def cmd_eje(a):
     print(f"ok: eje {a.id}. Asígnale señales con patrones.py asignar y valida con patrones.py check.")
 
 
+def nombre_por_revisar(e, g):
+    """True si el patrón tiene hoy otras señales que las que había cuando se revisó su nombre."""
+    return sorted(s["id"] for s in g) != sorted(e.get("nombre_revisado_con") or [])
+
+
+def cmd_nombre(a):
+    d = leer_ejes()
+    e = un_eje(d, a.eje)
+    doc = calcular()
+    p = next((x for x in doc["patrones"] if x["eje"] == a.eje), None)
+    actuales = sorted(s["id"] for s in p["senales"]) if p else []
+    if not a.motivo.strip():
+        sys.exit("falta --motivo: di qué dicen sus señales de hoy")
+    if a.mantener:
+        if a.nombre or a.afirma:
+            sys.exit("usa --mantener o --nombre, no ambos")
+    else:
+        if not (a.nombre or "").strip():
+            sys.exit("falta --nombre (o usa --mantener)")
+        if a.afirma and not a.afirma.startswith("Si "):
+            sys.exit("--afirma va en condicional: empieza con «Si »")
+        e.setdefault("nombres_anteriores", []).append(
+            {"nombre": e["nombre"], "afirma": e["afirma"], "hasta": hoy().isoformat(), "con": e.get("nombre_revisado_con", []),
+             "motivo": a.motivo.strip()})
+        e["nombre"] = a.nombre.strip()
+        if a.afirma:
+            e["afirma"] = a.afirma.strip()
+    e["nombre_revisado_con"], e["nombre_revisado_fecha"] = actuales, hoy().isoformat()
+    if a.mantener:
+        e["nombre_mantenido_motivo"] = a.motivo.strip()
+    guardar_ejes(d)
+    escribir(calcular())
+    print(f"ok: {a.eje} {'mantiene' if a.mantener else 'se llama ahora'} «{e['nombre']}» (señales: {', '.join(actuales) or 'ninguna'})")
+
+
 def cmd_revisar(a):
     doc = bh.leer_json(PATRONES, {"patrones": []})
     p = next((p for p in doc["patrones"] if p["id"] == a.id), None)
@@ -650,6 +704,8 @@ def main():
         p.add_argument(k, required=True)
     p.add_argument("--frase-nodo", dest="frase_nodo"); p.set_defaults(f=cmd_eje)
     p = sp.add_parser("revisar"); p.add_argument("id"); p.set_defaults(f=cmd_revisar)
+    p = sp.add_parser("nombre"); p.add_argument("eje"); p.add_argument("--nombre"); p.add_argument("--afirma")
+    p.add_argument("--mantener", action="store_true"); p.add_argument("--motivo", required=True); p.set_defaults(f=cmd_nombre)
     a = ap.parse_args()
     a.f(a)
 

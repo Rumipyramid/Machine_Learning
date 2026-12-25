@@ -40,7 +40,13 @@
           "sentido": "refuerza",
           "por": "sesión"
         }
-      }
+      },
+      "nombre_revisado_con": [
+        "B-1",
+        "B-6"
+      ],
+      "nombre_revisado_fecha": "2026-12-25",
+      "nombre_mantenido_motivo": "Sus señales de hoy dicen exactamente lo que dice el nombre."
     },
     {
       "id": "adulacion-agrada-pero-no-mueve-conducta",
@@ -68,12 +74,18 @@
           "sentido": "refuerza",
           "por": "sesión"
         }
-      }
+      },
+      "nombre_revisado_con": [
+        "B-11",
+        "B-7"
+      ],
+      "nombre_revisado_fecha": "2026-12-25",
+      "nombre_mantenido_motivo": "Sus señales de hoy dicen exactamente lo que dice el nombre."
     },
     {
       "id": "adulacion-entra-a-la-ley",
       "nodo": "conducta-humano-ia",
-      "nombre": "La adulación de los chatbots entra a la ley",
+      "nombre": "Las leyes de chatbots para menores empiezan a cubrir la adulación",
       "afirma": "Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.",
       "frase_nodo": "",
       "palabras": [
@@ -96,7 +108,22 @@
           "sentido": "refuerza",
           "por": "sesión"
         }
-      }
+      },
+      "nombres_anteriores": [
+        {
+          "nombre": "La adulación de los chatbots entra a la ley",
+          "afirma": "Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.",
+          "hasta": "2026-12-25",
+          "con": [],
+          "motivo": "Solo dos de sus tres señales regulan la adulación (Nueva York y la Adam's Law de California); la ley SB 243 de California (F-1194) regula los chatbots de compañía pero no la adulación, y el de Corea es un proyecto. Todas tratan de menores."
+        }
+      ],
+      "nombre_revisado_con": [
+        "B-12",
+        "B-9",
+        "F-1194"
+      ],
+      "nombre_revisado_fecha": "2026-12-25"
     },
     {
       "id": "persuasion-conversacional",
@@ -117,7 +144,12 @@
           "sentido": "refuerza",
           "por": "sesión"
         }
-      }
+      },
+      "nombre_revisado_con": [
+        "B-2"
+      ],
+      "nombre_revisado_fecha": "2026-12-25",
+      "nombre_mantenido_motivo": "Tiene una sola señal y el nombre sale de ella."
     },
     {
       "id": "uso-deliberado-y-bienestar",
@@ -137,7 +169,12 @@
           "sentido": "refuerza",
           "por": "sesión"
         }
-      }
+      },
+      "nombre_revisado_con": [
+        "B-4"
+      ],
+      "nombre_revisado_fecha": "2026-12-25",
+      "nombre_mantenido_motivo": "Tiene una sola señal y el nombre sale de ella."
     },
     {
       "id": "usar-ia-no-es-pagarla",
@@ -158,12 +195,17 @@
           "sentido": "refuerza",
           "por": "sesión"
         }
-      }
+      },
+      "nombre_revisado_con": [
+        "B-5"
+      ],
+      "nombre_revisado_fecha": "2026-12-25",
+      "nombre_mantenido_motivo": "Tiene una sola señal y el nombre sale de ella."
     },
     {
       "id": "diseno-pierde-lugar-en-la-direccion",
       "nodo": "diseno-estrategico-organizacional",
-      "nombre": "El diseño pierde lugar en la dirección de las empresas",
+      "nombre": "El diseño pierde lugar en la cúpula de las empresas y en sus proyectos de IA",
       "afirma": "Si se sostiene, el diseño estaría perdiendo voz en las decisiones de las empresas justo cuando estas despliegan IA de cara al cliente.",
       "frase_nodo": "",
       "palabras": [
@@ -184,7 +226,21 @@
           "sentido": "refuerza",
           "por": "sesión"
         }
-      }
+      },
+      "nombres_anteriores": [
+        {
+          "nombre": "El diseño pierde lugar en la dirección de las empresas",
+          "afirma": "Si se sostiene, el diseño estaría perdiendo voz en las decisiones de las empresas justo cuando estas despliegan IA de cara al cliente.",
+          "hasta": "2026-12-25",
+          "con": [],
+          "motivo": "Una señal mide líderes de diseño en el equipo directivo (HBR) y la otra, despliegues de agentes de IA sin líder de diseño a cargo (Fortune): el nombre solo decía lo primero."
+        }
+      ],
+      "nombre_revisado_con": [
+        "B-13",
+        "B-8"
+      ],
+      "nombre_revisado_fecha": "2026-12-25"
     },
     {
       "id": "valor-del-diseno-se-sostiene",
@@ -205,12 +261,17 @@
           "sentido": "refuerza",
           "por": "sesión"
         }
-      }
+      },
+      "nombre_revisado_con": [
+        "B-10"
+      ],
+      "nombre_revisado_fecha": "2026-12-25",
+      "nombre_mantenido_motivo": "Tiene una sola señal y el nombre sale de ella."
     },
     {
       "id": "demanda-creativa-y-herramientas",
       "nodo": "diseno-estrategico-organizacional",
-      "nombre": "La demanda de trabajo creativo y de sus herramientas",
+      "nombre": "El trabajo creativo y sus herramientas siguen creciendo, pero despacio",
       "afirma": "Si se sostiene, la demanda de trabajo creativo crecería despacio, según lo que muestran sus herramientas y avisos de empleo.",
       "frase_nodo": "",
       "palabras": [
@@ -226,7 +287,21 @@
           "sentido": "refuerza",
           "por": "sesión"
         }
-      }
+      },
+      "nombres_anteriores": [
+        {
+          "nombre": "La demanda de trabajo creativo y de sus herramientas",
+          "afirma": "Si se sostiene, la demanda de trabajo creativo crecería despacio, según lo que muestran sus herramientas y avisos de empleo.",
+          "hasta": "2026-12-25",
+          "con": [],
+          "motivo": "El nombre era solo un tema. Sus dos señales dicen lo mismo: avisos de empleo creativo +8% en siete meses y suscripción creativa de Adobe +9% en el año, con 3% esperado para 2027."
+        }
+      ],
+      "nombre_revisado_con": [
+        "B-3",
+        "F-1149"
+      ],
+      "nombre_revisado_fecha": "2026-12-25"
     },
     {
       "id": "adulacion-cede-ante-dano-claro",
@@ -248,7 +323,12 @@
           "sentido": "contradice",
           "por": "sesión"
         }
-      }
+      },
+      "nombre_revisado_con": [
+        "B-14"
+      ],
+      "nombre_revisado_fecha": "2026-12-25",
+      "nombre_mantenido_motivo": "Tiene una sola señal y el nombre sale de ella."
     }
   ]
 }
