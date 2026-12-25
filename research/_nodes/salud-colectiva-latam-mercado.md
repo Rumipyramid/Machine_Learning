@@ -205,6 +205,7 @@ sale de quejas oficiales, comparadores y prensa.
 
 ## Conexiones
 
+- [[carga-administrativa-seguros-salud|Carga administrativa en seguros de salud]] — detalle de la acreditación en línea y las autorizaciones (ACREDITA SALUD, TISS, Fonasa) y de los reclamos como mapa de fricción (2026-12-25).
 - [[salud-colectiva-que-funciona|Salud colectiva: qué funciona]] — ese nodo dice qué intervenciones dentro de una póliza
   de grupo tienen efecto medido; este describe el mercado, la operación y los retos del negocio en la región.
 - [[mecanismos-seguros-salud|Mecanismos de seguros de salud]] — los modelos que navegan la presión de costo (capitación,

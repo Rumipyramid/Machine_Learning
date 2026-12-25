@@ -49,6 +49,7 @@
 
 ## Conexiones
 
+- [[carga-administrativa-seguros-salud|Carga administrativa en seguros de salud]] — lleva la evidencia de simplificar cartas y trámites (§17.1) al seguro de salud: inscripción y renovación automáticas, plazos, autorizaciones y auditorías de sludge (2026-12-25).
 - [[tendencias-diseno-innovacion|Tendencias en diseño e innovación: qué tiene impacto real y qué es propuesta]] — índice y criterio común.
 - [[diseno-producto-digital|Diseño de producto digital: confrontaciones de hipótesis y evidencia de conversión]] — de donde viene el recorrido del cliente (§13.10).
 - [[behavioral-design-estado-disciplina|Behavioral design: estado de la disciplina y del mercado]] — simplificación de trámites y ciencias conductuales en el sector público.

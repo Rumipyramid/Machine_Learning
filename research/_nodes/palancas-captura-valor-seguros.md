@@ -1,6 +1,7 @@
 # Palancas de captura de valor en una aseguradora: qué evidencia hay para cada una
 
-*Node · v1.0 · creado 2026-12-09 · actualizado 2026-12-10 (F-357 corregido) (`/trinidad`: empírica + social + negocio) · fuentes F-1206 a F-1224 y señales S-1 a S-3, más fuentes ya registradas en otros nodos.*
+*Node · v1.1 · creado 2026-12-09 · actualizado 2026-12-10 (F-357 corregido) (`/trinidad`: empírica + social + negocio) · fuentes F-1206 a F-1224 y señales S-1 a S-3, más fuentes ya registradas en otros nodos.*
+*v1.1 (2026-12-25): nueva §6 sobre servicio y portales para el corredor, con F-1485, F-1486 y F-1515 a F-1526 (exploración de salud colectiva B2B de diciembre de 2026).*
 
 > **Para qué sirve.** Reúne la evidencia pública sobre cuánto valor mueven las palancas típicas de un equipo de diseño
 > y experiencia en seguros: renovación de cuentas corporativas, conocimiento compartido, comunicación de cambios a la
@@ -26,6 +27,10 @@
 5. **Los copilotos de IA tienen la prueba más fuerte, pero fuera de seguros.** El mejor estudio midió +14% de
    productividad en soporte, con más efecto en novatos (F-580). En ventas de comercio electrónico el efecto fue de cero
    a +16% (F-1221). Para asesores de seguros solo hay estimaciones de consultora (F-1220).
+6. **La facilidad para el corredor mueve dónde coloca el negocio, pero un portal no ahorra trabajo por sí solo.** La
+   única prueba causal es de 1990: los agentes conectados al sistema de una aseguradora le colocaron más pólizas nuevas,
+   sin ganar eficiencia (F-1515). Las encuestas recientes coinciden en que la fricción les hace colocar menos (F-1519,
+   F-1521). Detalle en la §6.
 
 ## 1. 🔬 Pista empírica
 
@@ -53,7 +58,7 @@ Ninguna señal social sostiene una conclusión de las otras pistas.
 | Palanca | Qué reportan | Solidez |
 |---|---|---|
 | Renovación y NPS | Promotores renuevan ~3,5 veces más (F-1216); en vida y salud se valoran recompensas por vida sana y ayuda para encontrar prestadores (F-1217) | 🟡 C |
-| Servicio al corredor | Servicio lento es la primera causa de salida (F-1206); el costo de salud por empleado sube 8,2% en 2027 en EE. UU. (F-1207) | 🟠 D |
+| Servicio al corredor | Servicio lento es la primera causa de salida (F-1206); el costo de salud por empleado sube 8,2% en 2027 en EE. UU. (F-1207). Portales y facilidad digital: ver §6 | 🟠 D |
 | Base de conocimiento | 50-60% menos tiempo de resolución, 30-50% más resolución en el primer contacto, 70% menos tiempo hasta ser competente (F-1209) | 🟡 C, autorreportado |
 | Autoatención | Las directas tienen menor costo por prima (F-1212); mensajes de estado proactivos redujeron 50% las llamadas de consulta en un caso (F-1213) | 🟡 C |
 | Propuesta de valor por segmento | Propuesta clara: 1,6 veces más crecimiento (F-1218); especialización por industria sube el tamaño del trato (F-1219) | 🟡 C |
@@ -76,8 +81,70 @@ Ninguna señal social sostiene una conclusión de las otras pistas.
 - No hay evidencia específica de salud colectiva en Perú ni de corredores latinoamericanos.
 - La autoría de F-1214 queda por completar.
 
+## 6. 🧭 Servicio y portales para el corredor
+
+*Agregada el 2026-12-25 · fuentes F-1485, F-1486 y F-1515 a F-1526.*
+
+**En pocas palabras.** Facilitarle el trabajo al corredor cambia con qué aseguradora coloca el negocio. Eso tiene una
+prueba causal, antigua y de otro ramo. Que un portal baje el costo de servicio no está probado: el autoservicio suele
+sumar contactos y resolver poco. Lo que más piden los corredores no es un portal nuevo, sino no volver a tipear datos y
+ver el estado de sus trámites.
+
+### 6.1 Qué está probado
+
+- **La integración mueve la colocación, no la eficiencia.** A seis meses de conectarse al sistema de una aseguradora,
+  agentes independientes de daños en EE. UU. le vendieron significativamente más pólizas nuevas que agentes parecidos
+  sin conexión. Primas, comisiones y eficiencia no cambiaron de forma significativa (F-1515, cuasiexperimento de 1990).
+  Para salud colectiva en Perú es evidencia **cercana**: otro ramo, otro país y otra tecnología.
+- **El autoservicio no descarga por sí solo.** En un banco de EE. UU., quienes adoptaron la banca en línea usaron más la
+  sucursal y el call center; el costo por cliente subió y la rentabilidad de corto plazo cayó, aunque la retención
+  mejoró (F-1516, panel de 30 meses con control de autoselección).
+- **Usar el canal depende de que el usuario sepa usarlo.** La claridad de rol, la habilidad y la motivación predicen el
+  primer uso de un autoservicio mejor que la tecnología (F-1518). Construir el portal no basta: hay que acompañar la
+  adopción.
+- **Atender directo al cliente del intermediario tiene costo.** Cuando un fabricante de juguetes abrió venta directa,
+  sus minoristas compraron 18,75% menos productos distintos y 11,7% menos en valor (F-1517, experimento natural, otra
+  industria). Es el mecanismo a vigilar si el portal del asegurado o de la empresa atiende lo que antes hacía el
+  corredor.
+
+### 6.2 Qué reportan las encuestas (débiles, casi todas de proveedores)
+
+- **La fricción cuesta colocación.** 90% de 702 agentes independientes redujo negocio con alguna aseguradora por
+  fricción, y 76% dice que la facilidad digital pesa más que la comisión (F-1519). Quienes califican a la aseguradora
+  como "muy fácil" están mucho más satisfechos, y los que se sienten poco valorados tienen de 4 a 7 veces más
+  probabilidad de colocarle menos negocio (F-1521). La facilidad influye en la colocación (77%) casi tanto como el
+  precio (79%) (F-1520). 87% colocaría más con una aseguradora que cotice en tiempo real en su sistema (F-1486).
+- **En beneficios colectivos, igual.** 93% de 100 brokers de beneficios considera muy importante la experiencia digital,
+  y con precio igual la tecnología decide para 59% (F-1522). Del lado del empleador, 74% prefiere una aseguradora que
+  funcione bien con su tecnología de beneficios aunque cueste más (F-1485).
+- **Qué piden.** No volver a tipear datos es el dolor principal (74%), seguido de portales lentos (38%) y varias claves
+  (37%); descargar la póliza es prioridad para 94% (F-1519). La frustración principal es no poder completar todo en el
+  portal, y 67% usa cinco o más portales por semana (F-1520). Los brokers canadienses piden seguimiento de siniestros en
+  línea (72%) y portales con pólizas (64%), y algunos prefieren integración con su sistema antes que otro portal
+  (F-1523). En colectivos, los dolores son errores de facturación (48%), datos lentos (42%) y errores de censo (36%), y
+  lo más pedido y no recibido es el portal para el colaborador (F-1522).
+- **El autoservicio resuelve poco.** Solo 14% de los problemas se resolvió del todo en autoservicio (F-1525). Los
+  compradores B2B prefieren el autoservicio para informarse y la persona para decidir si algo les sirve (F-1524).
+
+### 6.3 Perú: qué puede ver un corredor
+
+Los datos de salud son sensibles. El reglamento de 2024 de la ley de protección de datos personales exige documentar
+el control de acceso y el registro de actividad, y revisar los privilegios al menos cada seis meses (F-1526, art. 46;
+reglamenta la ley de F-67). Un portal de salud colectiva para corredores tiene que decidir qué ve el corredor de cada
+asegurado.
+
+### 6.4 Implicación y vacíos
+
+- **Inferencia:** antes que un portal nuevo, conviene capturar el dato una sola vez, mostrar el estado de cada trámite
+  y dejar que el corredor termine en un solo lugar lo que empieza. Medir con la colocación por corredor antes y
+  después, frente a corredores parecidos que aún no lo usan, como en F-1515.
+- **Vacíos:** ninguna fuente es de corredores de Perú ni de Latinoamérica, ni de salud colectiva fuera de EE. UU.
+  Todas las cifras de 6.2 son encuestas de proveedores de conectividad o de medios del sector, con muestreo no
+  auditable. Casi todo se leyó por prensa o nota de resumen.
+
 ## Conexiones
 
+- [[carga-administrativa-seguros-salud|Carga administrativa en seguros de salud]] — el costo del trámite para el asegurado, la clínica y el empleador; aquí, la facilidad para el corredor (2026-12-25).
 - [[salud-colectiva-latam-mercado|Seguros de salud colectiva y empresariales en Latinoamérica]] — la presión de costo (alrededor de 10% al año) que amenaza la renovación de cuentas corporativas de salud (2026-12-24).
 - [[lealtad-gamificacion-recompensas-retail|Lealtad y gamificación en retail]]
 - [[conducta-humano-ia|Conducta humano-IA]]
