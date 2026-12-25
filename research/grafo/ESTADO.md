@@ -8,12 +8,12 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 36 | 11,175 líneas |
+| Nodes (`_nodes/`) | 36 | 11,247 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
 | Fuentes en el ledger | 1449 | 🟢A 464 · 🔵B 266 · 🟡C 342 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
 | Aristas wikilink (node→node) | 278 | recíprocas: 278 de 278 (100%) |
-| Fuentes citadas por ≥1 node | 1349 de 1449 | 93% del ledger; **100 viven solo en el ledger** |
-| Fuentes citadas por ≥2 nodes (transversales) | 267 | evidencia reutilizada entre temas |
+| Fuentes citadas por ≥1 node | 1362 de 1449 | 94% del ledger; **87 viven solo en el ledger** |
+| Fuentes citadas por ≥2 nodes (transversales) | 268 | evidencia reutilizada entre temas |
 | **Grafo semántico** (relaciones extraídas) | 1114 de 1449 fuentes (77%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
@@ -23,8 +23,8 @@
 |---|---|---|
 | Iteraciones de bitácora | 10 (2026-07-26, 2026-07-29, 2026-08-02, 2026-10-02, 2026-10-12, 2026-12-11) | cuántas veces se confrontó el node |
 | Tamaño | 1,129 líneas | crecimiento ≠ calidad; ver trazabilidad |
-| Fuentes citadas explícitamente | 521 | F-n individuales dentro del node |
-| …de rigor A/B | 264 (51%) | solidez de la base |
+| Fuentes citadas explícitamente | 523 | F-n individuales dentro del node |
+| …de rigor A/B | 265 (51%) | solidez de la base |
 | Hipótesis vivas | 36: abierta 7 · parcial 18 · respaldada 3 · refutada 6 · cerrada sin veredicto 2 | tablero §6 |
 | **Falsabilidad ejercida** | 75% (27/36) | hipótesis que ya se movieron de `abierta` |
 | **Tasa de autocorrección** | 22% (6/27) | de las resueltas, cuántas se refutaron: 0% sostenido sería señal de confirmación sesgada |
@@ -53,7 +53,7 @@
 | `palancas-captura-valor-seguros` | 3 | 0.005 | ❌ sin enlace |
 | `salud-colectiva-que-funciona` | 3 | 0.005 | ❌ sin enlace |
 | `fenomeno-el-nino-impacto-personas` | 2 | 0.003 | ❌ sin enlace |
-| `modelo-salud-ia-farmacias-peru` | 2 | 0.004 | ✅ |
+| `modelo-salud-ia-farmacias-peru` | 2 | 0.003 | ✅ |
 | `carga-administrativa-seguros-salud` | 1 | 0.002 | ❌ sin enlace |
 | `modelo-personas-sinteticas` | 1 | 0.002 | ✅ |
 | `conciencia-cuantica` | 0 | 0.0 | ❌ sin enlace |
@@ -166,7 +166,7 @@
 | 2026-12-22 | `54539f4` | 1338 | 33 | 5 | 254 | 1247 | 1129 | 7 | 29 | 22 |
 | 2026-12-23 | `2238d62` | 1344 | 33 | 5 | 254 | 1250 | 1129 | 7 | 29 | 22 |
 | 2026-12-24 | `523a563` | 1391 | 34 | 5 | 262 | 1293 | 1129 | 7 | 29 | 22 |
-| 2026-12-25 | `0c388f5` | 1449 | 36 | 5 | 278 | 1349 | 1129 | 7 | 29 | 22 |
+| 2026-12-25 | `b9e00d9` | 1449 | 36 | 5 | 278 | 1362 | 1129 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -175,7 +175,7 @@
 | Métrica | Valor | Qué dice | Qué NO dice |
 |---|---|---|---|
 | M1 Base sólida (A+B / ledger) | 50% | proporción de evidencia primaria/oficial | no que el hallazgo sea cierto |
-| M2 Cobertura de citación | 93% | cuánto del ledger sostiene algún node | un node puede citar mal |
+| M2 Cobertura de citación | 94% | cuánto del ledger sostiene algún node | un node puede citar mal |
 | M3 Reciprocidad de enlaces | 100% | cumplimiento de la regla 5 de `alma.md` | calidad del enlace |
 | M4 Falsabilidad ejercida (diseño) | 75% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
@@ -202,12 +202,12 @@
 | `convergencia-psicologia-economia-ia` | 262 | 123 | 53 | 14/14 | 2026-11-30 | 2026-11-30 v1.0 |
 | `fenomenos-psicologicos` | 562 | 115 | 112 | 11/11 | 2026-11-30 | 2026-11-30 v1.0 |
 | `conducta-humano-ia` | 282 | 91 | 51 | 12/12 | 2026-12-25 | 2026-12-25 v1.1 |
-| `diseno-estrategico-organizacional` | 216 | 78 | 33 | 3/3 | 2026-12-23 | 2026-12-23 v1.0 |
+| `diseno-estrategico-organizacional` | 238 | 81 | 35 | 3/3 | 2026-12-25 | 2026-12-25 v1.0 |
 | `conciencia-cuantica` | 352 | 72 | 36 | 3/3 | 2026-10-10 | 2026-10-10 v1.0 |
+| `mecanismos-seguros-salud` | 387 | 65 | 37 | 16/16 | 2026-12-25 | 2026-12-25 v1.2 |
 | `fenomeno-el-nino-impacto-personas` | 413 | 59 | 32 | 6/6 | 2026-10-25 | 2026-10-25 v1.1 |
-| `mecanismos-seguros-salud` | 362 | 59 | 36 | 16/16 | 2026-12-24 | 2026-12-24 v1.2 |
 | `innovacion-evidencia` | 329 | 55 | 22 | 2/2 | 2026-10-25 | 2026-10-25 v1.0 |
-| `modelo-salud-ia-farmacias-peru` | 683 | 50 | 31 | 8/8 | 2026-12-24 | 2026-12-24 v1.0 |
+| `modelo-salud-ia-farmacias-peru` | 708 | 55 | 36 | 8/8 | 2026-12-25 | 2026-12-25 v1.0 |
 | `seguros-comportamiento-mundo-peru` | 465 | 49 | 20 | 21/21 | 2026-12-24 | 2026-12-24 v1.1 |
 | `lealtad-gamificacion-recompensas-retail` | 223 | 44 | 17 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
 | `diseno-servicios-politicas-salud` | 58 | 41 | 22 | 6/6 | 2026-12-25 | 2026-12-25 v1.0 |

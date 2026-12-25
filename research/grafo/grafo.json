@@ -45,8 +45,8 @@
   {
    "id": "diseno-estrategico-organizacional",
    "type": "node",
-   "lines": 216,
-   "cites": 78,
+   "lines": 238,
+   "cites": 81,
    "design": false
   },
   {
@@ -157,8 +157,8 @@
   {
    "id": "mecanismos-seguros-salud",
    "type": "node",
-   "lines": 362,
-   "cites": 59,
+   "lines": 387,
+   "cites": 65,
    "design": false
   },
   {
@@ -171,8 +171,8 @@
   {
    "id": "modelo-salud-ia-farmacias-peru",
    "type": "node",
-   "lines": 683,
-   "cites": 50,
+   "lines": 708,
+   "cites": 55,
    "design": false
   },
   {
@@ -12034,7 +12034,7 @@
    "titulo": "Digital and online symptom checkers and health assessment/triage services for urgent health problems: systematic review (*BMJ Open* 9:e02774",
    "autor": "Chambers, D.; Cantrell, A. J.; Johnson, M.; Preston, L.; Baxter, S. K.; Booth, A.; Turner, J.",
    "anio": "2019",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1387",
@@ -12043,7 +12043,7 @@
    "titulo": "Evaluation of Babylon GP at Hand: final evaluation report (mayo de 2019)",
    "autor": "Ipsos MORI, por encargo del NHS Hammersmith and Fulham CCG",
    "anio": "2019",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1388",
@@ -12052,7 +12052,7 @@
    "titulo": "Evaluation of symptom checkers for self diagnosis and triage: audit study (*BMJ* 351:h3480; DOI 10.1136/bmj.h3480)",
    "autor": "Semigran, H. L.; Linder, J. A.; Gidengil, C.; Mehrotra, A.",
    "anio": "2015",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1389",
@@ -12223,7 +12223,7 @@
    "titulo": "Can UNH's Optum Rx Sustain Profit Growth as Prescription Volumes Fall? (análisis de los resultados del 3T 2026 de UnitedHealth)",
    "autor": "Zacks Equity Research",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1408",
@@ -12232,7 +12232,7 @@
    "titulo": "CVS Health Corporation Reports Fourth Quarter and Full-Year 2025 Results (comunicado de resultados, 10 de febrero de 2026)",
    "autor": "CVS Health Corporation",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1409",
@@ -12241,7 +12241,7 @@
    "titulo": "Optum Rx replaces traditional PBM model with fee-based structure (mayo de 2026)",
    "autor": "Healthcare Dive",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1410",
@@ -12250,7 +12250,7 @@
    "titulo": "PBM Policy and Legislative Update, Fall 2026",
    "autor": "Mintz",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1411",
@@ -12259,7 +12259,7 @@
    "titulo": "2026 GLP-1 Insights Report",
    "autor": "CVS Caremark",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1412",
@@ -12268,7 +12268,7 @@
    "titulo": "Novo Nordisk's GLP-1 price cut: why employers' net costs may not actually drop (marzo de 2026)",
    "autor": "WTW (Willis Towers Watson)",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1413",
@@ -12331,7 +12331,7 @@
    "titulo": "Designed for growth: Product design capability, sales growth, and the contingent role of marketing, R&D, and operations capabilities (*Journ",
    "autor": "Janani, S.; Wiles, M. A.; Rubera, G.",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1420",
@@ -12367,7 +12367,7 @@
    "titulo": "Unfolding design and technology for superior sales growth under moderating effect of technological environment (*Journal of Enterprise Infor",
    "autor": "Parkhi, S.; Karande, K.; Barge, P.; Belal, H. M.; Foropon, C. R. H.",
    "anio": "2022",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1424",
@@ -12403,7 +12403,7 @@
    "titulo": "An episode-based cost analysis of virtual-first versus in-person-first care to treat common acute conditions among members of a large nation",
    "autor": "Zaleski, A. L.; Guan, X.; Thomas Craig, K. J.; Junk, C.; McGill, A. T.; Gordon, H.; Verbrugge, D. J.; Caya, K.",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1428",
@@ -12412,7 +12412,7 @@
    "titulo": "Online versus In-Person Services: Effects on Patients and Providers (documento de trabajo IZA 17177)",
    "autor": "Dahlstrand, A.; Le Nestour, N.; Michaels, G.",
    "anio": "2024",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1429",
@@ -23039,6 +23039,51 @@
    "k": "cita"
   },
   {
+   "s": "modelo-salud-ia-farmacias-peru",
+   "t": "F-1386",
+   "k": "cita"
+  },
+  {
+   "s": "modelo-salud-ia-farmacias-peru",
+   "t": "F-1387",
+   "k": "cita"
+  },
+  {
+   "s": "modelo-salud-ia-farmacias-peru",
+   "t": "F-1388",
+   "k": "cita"
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "F-1407",
+   "k": "cita"
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "F-1408",
+   "k": "cita"
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "F-1409",
+   "k": "cita"
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "F-1410",
+   "k": "cita"
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "F-1411",
+   "k": "cita"
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "F-1412",
+   "k": "cita"
+  },
+  {
    "s": "futuro-asesores-seguros-venta-digital",
    "t": "F-1413",
    "k": "cita"
@@ -23050,7 +23095,17 @@
   },
   {
    "s": "diseno-estrategico-organizacional",
+   "t": "F-1419",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
    "t": "F-1420",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1421",
    "k": "cita"
   },
   {
@@ -23064,6 +23119,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-estrategico-organizacional",
+   "t": "F-1423",
+   "k": "cita"
+  },
+  {
    "s": "modelo-salud-ia-farmacias-peru",
    "t": "F-1425",
    "k": "cita"
@@ -23071,6 +23131,16 @@
   {
    "s": "modelo-salud-ia-farmacias-peru",
    "t": "F-1426",
+   "k": "cita"
+  },
+  {
+   "s": "modelo-salud-ia-farmacias-peru",
+   "t": "F-1427",
+   "k": "cita"
+  },
+  {
+   "s": "modelo-salud-ia-farmacias-peru",
+   "t": "F-1428",
    "k": "cita"
   },
   {
@@ -30067,7 +30137,7 @@
     "outputs": 5,
     "wikilinks": 278,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1349,
+    "fuentes_citadas_en_nodes": 1362,
     "diseno": {
      "hyp": {
       "parcial": 18,
@@ -30086,10 +30156,10 @@
      },
      "iterations": 10,
      "lines": 1129,
-     "cites": 521
+     "cites": 523
     },
     "fecha": "2026-12-25",
-    "commit": "0c388f5",
+    "commit": "b9e00d9",
     "fuente": "git"
    }
   ],
