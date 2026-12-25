@@ -183,6 +183,7 @@ costo por transacción; casi nadie mide las dos cosas a la vez en un seguro priv
 
 ## Conexiones
 
+- [[retencion-cuentas-corporativas-salud|Retención de cuentas corporativas de salud]] — qué pesa en la renovación de una cuenta corporativa, donde el servicio y el trámite son parte de lo que el empleador evalúa (2026-12-25).
 - [[palancas-captura-valor-seguros|Palancas de captura de valor en una aseguradora]] — la facilidad de trámite para el
   corredor y el empleador está en su §6; la retención por defecto (F-1211) es una de sus palancas.
 - [[salud-colectiva-que-funciona|Salud colectiva: qué funciona en seguros de grupo]] — aquel nodo trata qué

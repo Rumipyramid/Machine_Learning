@@ -116,11 +116,10 @@ empírica respalda más el manejo de crónicos y el diseño del plan. Divergen.
   promedio de 2025 fue 11,15% (14,81% en contratos de hasta 29 vidas, 9,95% en los grandes); la ANS discute agrupar el
   riesgo de las pymes para suavizarlo (F-1383). Lección: las cuentas chicas reciben los alzas más altas y son las más
   expuestas a irse.
-- **Retención de la póliza de grupo.** Los datos públicos son escasos. Una encuesta de McKinsey a empleadores (2025)
-  ubica al costo en dos de las tres razones principales para cambiar de aseguradora, y 58% cambia cada 3 a 5 años
-  (F-1378, leída vía una página de aseguradora). En EE. UU., 18% de las empresas que cotizaron en 2013 cambió de
-  aseguradora (F-1379). La primera razón declarada de salida en beneficios corporativos es el servicio lento (F-1206, ya
-  registrado, débil). No se encontró una tasa de renovación pública de pólizas de salud de grupo en Perú ni en la región.
+- **Retención de la póliza de grupo.** El costo es la razón principal para cambiar de aseguradora (F-1378, débil), y el
+  servicio lento la primera razón declarada para dejar al corredor (F-1206, débil). La evidencia completa sobre por qué
+  se van las cuentas, el papel del corredor y la renovación de las EPS está en el nodo de retención de cuentas
+  corporativas de salud (2026-12-25).
 - **Perú: tamaño y reglas del canal.** La EPS cubre cerca de 2,9% de los asegurados, contra 72,3% del SIS y 23,8% de
   EsSalud (F-1381, ComexPerú con datos de SUSALUD; fecha exacta no visible). La ley da al empleador un crédito del 25% del
   aporte a EsSalud (en la práctica, 2,25% de la planilla va a la EPS y 6,75% a EsSalud); la EPS cubre la "capa simple"
@@ -176,6 +175,7 @@ cambiar de aseguradora". Lo que une a las tres es el costo: lo que no baja el co
 
 ## Conexiones
 
+- [[retencion-cuentas-corporativas-salud|Retención de cuentas corporativas de salud]] — por qué la cuenta renueva o se va, el papel del corredor y la renovación de las EPS; aquí, qué intervenciones de salud podrían sostener esa renovación (2026-12-25).
 - [[carga-administrativa-seguros-salud|Carga administrativa en seguros de salud]] — este nodo trata qué intervenciones de salud funcionan dentro de la póliza; aquel, cuánto cuesta el trámite para usarla: inscripción, acreditación, autorizaciones y cobros (2026-12-25).
 - [[salud-colectiva-latam-mercado|Seguros de salud colectiva y empresariales en Latinoamérica]] — este nodo dice qué intervenciones funcionan dentro de la póliza; aquel describe el mercado, la operación y los retos del negocio por país (2026-12-24).
 - [[mecanismos-seguros-salud|Mecanismos de seguros de salud]] — ese nodo trata la presión de costo y los modelos que la

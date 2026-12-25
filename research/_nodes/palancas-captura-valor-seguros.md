@@ -48,7 +48,8 @@
 - **Telemedicina (S-1, 🌡️, mixta):** las quejas se concentran en esperas mayores a las anunciadas, derivaciones a
   atención presencial, cobros mal aplicados y consultas apuradas. El problema es operativo, no de rechazo al canal.
 - **Renovación corporativa (S-2, 💬, sin datos):** corredores repiten que las cuentas se pierden por servicio, no solo
-  por precio. Lo dicen quienes venden servicios a corredores.
+  por precio. Lo dicen quienes venden servicios a corredores. La evidencia con datos está en el nodo de retención de cuentas
+  corporativas de salud.
 - **Horas buscando información (S-3, 🌡️, mixta):** la cifra circula en blogs de proveedores con atribución dudosa.
 
 Ninguna señal social sostiene una conclusión de las otras pistas.
@@ -144,6 +145,7 @@ asegurado.
 
 ## Conexiones
 
+- [[retencion-cuentas-corporativas-salud|Retención de cuentas corporativas de salud]] — la evidencia sobre la palanca de renovación corporativa: costo de cambio, incentivos del corredor y relación entre empresas (2026-12-25).
 - [[carga-administrativa-seguros-salud|Carga administrativa en seguros de salud]] — el costo del trámite para el asegurado, la clínica y el empleador; aquí, la facilidad para el corredor (2026-12-25).
 - [[salud-colectiva-latam-mercado|Seguros de salud colectiva y empresariales en Latinoamérica]] — la presión de costo (alrededor de 10% al año) que amenaza la renovación de cuentas corporativas de salud (2026-12-24).
 - [[lealtad-gamificacion-recompensas-retail|Lealtad y gamificación en retail]]
