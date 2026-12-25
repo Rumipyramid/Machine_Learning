@@ -8,6 +8,13 @@
    "design": false
   },
   {
+   "id": "carga-administrativa-seguros-salud",
+   "type": "node",
+   "lines": 195,
+   "cites": 31,
+   "design": false
+  },
+  {
    "id": "conciencia-cuantica",
    "type": "node",
    "lines": 352,
@@ -59,7 +66,7 @@
   {
    "id": "diseno-servicios-politicas-salud",
    "type": "node",
-   "lines": 57,
+   "lines": 58,
    "cites": 41,
    "design": false
   },
@@ -171,8 +178,8 @@
   {
    "id": "palancas-captura-valor-seguros",
    "type": "node",
-   "lines": 89,
-   "cites": 25,
+   "lines": 156,
+   "cites": 40,
    "design": false
   },
   {
@@ -199,14 +206,14 @@
   {
    "id": "salud-colectiva-latam-mercado",
    "type": "node",
-   "lines": 216,
+   "lines": 217,
    "cites": 40,
    "design": false
   },
   {
    "id": "salud-colectiva-que-funciona",
    "type": "node",
-   "lines": 190,
+   "lines": 191,
    "cites": 35,
    "design": false
   },
@@ -12776,7 +12783,7 @@
    "titulo": "Administrative Burden: Learning, Psychological, and Compliance Costs in Citizen-State Interactions (*Journal of Public Administration Resear",
    "autor": "Moynihan, D.; Herd, P.; Harvey, H.",
    "anio": "2015",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1473",
@@ -12785,7 +12792,7 @@
    "titulo": "Administrative Burdens in the Social Safety Net (*Journal of Economic Perspectives* 39(1):129-150; DOI 10.1257/jep.20231394)",
    "autor": "Herd, P.; Moynihan, D.",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1474",
@@ -12794,7 +12801,7 @@
    "titulo": "Sludge Audits (*Behavioural Public Policy* 6(4):654-673)",
    "autor": "Sunstein, C. R.",
    "anio": "2022",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1475",
@@ -12803,7 +12810,7 @@
    "titulo": "Fixing frictions: 'sludge audits' around the world (OECD Public Governance Policy Papers)",
    "autor": "OCDE",
    "anio": "2024",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1476",
@@ -12812,7 +12819,7 @@
    "titulo": "Do Ordeals Work for Selection Markets? Evidence from Health Insurance Auto-Enrollment (*American Economic Review* 115(3):772-822; DOI 10.125",
    "autor": "Shepard, M.; Wagner, M.",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1477",
@@ -12821,7 +12828,7 @@
    "titulo": "Program Recertification Costs: Evidence from SNAP (*American Economic Journal: Economic Policy* 13(4):271-298)",
    "autor": "Homonoff, T.; Somerville, J.",
    "anio": "2021",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1478",
@@ -12830,7 +12837,7 @@
    "titulo": "An Examination of Medicaid Renewal Outcomes and Enrollment Changes at the End of the Unwinding (18 de septiembre de 2024)",
    "autor": "KFF",
    "anio": "2024",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1479",
@@ -12839,7 +12846,7 @@
    "titulo": "Medicaid Work Requirements In Arkansas: Two-Year Impacts On Coverage, Employment, And Affordability Of Care (*Health Affairs* 39(9):1522-153",
    "autor": "Sommers, B. D. y colegas",
    "anio": "2020",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1480",
@@ -12848,7 +12855,7 @@
    "titulo": "Psychological Frictions and the Incomplete Take-Up of Social Benefits: Evidence from an IRS Field Experiment (*American Economic Review* 105",
    "autor": "Bhargava, S.; Manoli, D.",
    "anio": "2015",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1481",
@@ -12857,7 +12864,7 @@
    "titulo": "Preventing human error: The impact of data entry methods on data accuracy and statistical results (*Computers in Human Behavior* 27(5):1834-",
    "autor": "Barchard, K. A.; Pace, L. A.",
    "anio": "2011",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1482",
@@ -12866,7 +12873,7 @@
    "titulo": "A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population (*New England Journal of Medicine* 360:491-499)",
    "autor": "Haynes, A. B.; Weiser, T. G. y colegas",
    "anio": "2009",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1483",
@@ -12875,7 +12882,7 @@
    "titulo": "Introduction of Surgical Safety Checklists in Ontario, Canada (*New England Journal of Medicine* 370:1029-1038)",
    "autor": "Urbach, D. R. y colegas",
    "anio": "2014",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1484",
@@ -12884,7 +12891,7 @@
    "titulo": "Stop Trying to Delight Your Customers (*Harvard Business Review*, julio-agosto 2010)",
    "autor": "Dixon, M.; Freeman, K.; Toman, N.",
    "anio": "2010",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1485",
@@ -12893,7 +12900,7 @@
    "titulo": "Harnessing Growth in Workforce Benefits: The Next Horizon (2025 Workforce Benefits Study)",
    "autor": "LIMRA; EY",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1486",
@@ -12902,7 +12909,7 @@
    "titulo": "Agency-Carrier Connectivity Trends Report 2024",
    "autor": "Ivans (vía Insurance Journal)",
    "anio": "2024",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1487",
@@ -12911,7 +12918,7 @@
    "titulo": "Disposiciones del Modelo de Transacción Electrónica del Proceso de Acreditación de Asegurados – Modelo ACREDITA SALUD",
    "autor": "SUSALUD (Superintendencia Nacional de Salud, Perú). Resolución de Superintendencia N.° 034-2025-SUSALUD/S",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1488",
@@ -12920,7 +12927,7 @@
    "titulo": "Modifica la RS 034-2025-SUSALUD/S (plazos de implementación de ACREDITA SALUD)",
    "autor": "SUSALUD. Resolución de Superintendencia N.° 000143-2026-SUSALUD/SUP",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1489",
@@ -12938,7 +12945,7 @@
    "titulo": "2024 CAQH Index (datos de 2023)",
    "autor": "CAQH (con NORC at the University of Chicago)",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1491",
@@ -12947,7 +12954,7 @@
    "titulo": "Some Medicare Advantage Organization Denials of Prior Authorization Requests Raise Concerns About Beneficiary Access to Medically Necessary ",
    "autor": "HHS Office of Inspector General (EE.UU.). OEI-09-18-00260",
    "anio": "2022",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1492",
@@ -12956,7 +12963,7 @@
    "titulo": "Medicare Advantage Insurers Made Nearly 53 Million Prior Authorization Determinations in 2024",
    "autor": "KFF (con datos de CMS)",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1493",
@@ -12965,7 +12972,7 @@
    "titulo": "A Denial a Day Keeps the Doctor Away",
    "autor": "Dunn A, Gottlieb JD, Shapiro A, Sonnenstuhl DJ, Tebaldi P. Quarterly Journal of Economics 139(1):187-233",
    "anio": "2024",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1494",
@@ -12974,7 +12981,7 @@
    "titulo": "Rationing Medicine Through Bureaucracy: Authorization Restrictions in Medicare",
    "autor": "Brot-Goldberg ZC, Burn S, Layton T, Vabson B. NBER Working Paper 30878",
    "anio": "2023",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1495",
@@ -12983,7 +12990,7 @@
    "titulo": "CMS Interoperability and Prior Authorization Final Rule",
    "autor": "CMS (Centers for Medicare & Medicaid Services). CMS-0057-F",
    "anio": "2024",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1496",
@@ -12992,7 +12999,7 @@
    "titulo": "Evaluation of the Fast Prior Authorization Technology Highway (Fast PATH) Demonstration",
    "autor": "RTI International (evaluador) para AHIP",
    "anio": "2021",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1497",
@@ -13001,7 +13008,7 @@
    "titulo": "Electronic Prior Authorization for Prescription Drugs — Challenges and Opportunities for Reform",
    "autor": "Luo J, Gellad WF. N Engl J Med 388(10):867-870",
    "anio": "2023",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1498",
@@ -13010,7 +13017,7 @@
    "titulo": "Padrão TISS y reglas de atención al beneficiario en pedidos de cobertura",
    "autor": "ANS (Agência Nacional de Saúde Suplementar, Brasil). RN 305/2012 (hoy RN 501/2022) y RN 623/2024",
    "anio": "2012-2024",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1499",
@@ -13019,7 +13026,7 @@
    "titulo": "Patient administrative burden in the US health care system",
    "autor": "Kyle MA, Frakt AB. Health Services Research 56(5):755-765",
    "anio": "2021",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1500",
@@ -13028,7 +13035,7 @@
    "titulo": "State-mandated gold card programs ease prior authorization burdens, offer little relief",
    "autor": "Federal Practitioner (MDedge), con testimonio del Departamento de Seguros de Texas",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1501",
@@ -13037,7 +13044,7 @@
    "titulo": "State of Claims 2025",
    "autor": "Experian Health",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1502",
@@ -13046,7 +13053,7 @@
    "titulo": "Preguntas frecuentes: compra de bonos de Fonasa",
    "autor": "Superintendencia de Salud de Chile",
    "anio": "s.f.",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1503",
@@ -13172,7 +13179,7 @@
    "titulo": "Cost Structure, Customer Profitability, and Retention Implications of Self-Service Distribution Channels: Evidence from Customer Behavior in",
    "autor": "Campbell, D.; Frei, F.",
    "anio": "2010",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1517",
@@ -13181,7 +13188,7 @@
    "titulo": "How Retailers Change Ordering Strategies When Suppliers Go Direct (Journal of Marketing 89(2):141-162)",
    "autor": "Van Crombrugge, M.; Breugelmans, E.; Gryseels, F.; Cleeren, K.",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1518",
@@ -13190,7 +13197,7 @@
    "titulo": "Choosing Among Alternative Service Delivery Modes: An Investigation of Customer Trial of Self-Service Technologies (Journal of Marketing 69(",
    "autor": "Meuter, M.; Bitner, M. J.; Ostrom, A.; Brown, S.",
    "anio": "2005",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1519",
@@ -13199,7 +13206,7 @@
    "titulo": "2026 Agency-Carrier Connection Report",
    "autor": "Ivans (vía Risk & Insurance y Coverager)",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1520",
@@ -13208,7 +13215,7 @@
    "titulo": "The Independent Agents Report Card 2024: Carrier Experience Survey",
    "autor": "Insurance Journal Research",
    "anio": "2024",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1521",
@@ -13217,7 +13224,7 @@
    "titulo": "U.S. Independent Agent Satisfaction Study 2025",
    "autor": "J.D. Power e IIABA",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1522",
@@ -13226,7 +13233,7 @@
    "titulo": "2021 Workplace Benefits Broker Survey",
    "autor": "Wellfleet Insurance y EIS",
    "anio": "2021",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1523",
@@ -13235,7 +13242,7 @@
    "titulo": "National Broker Survey 2024: what tops brokers' tech wish list",
    "autor": "Canadian Underwriter (patrocinio Sovereign Insurance)",
    "anio": "2024",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1524",
@@ -13244,7 +13251,7 @@
    "titulo": "Gartner Sales Survey Finds 61% of B2B Buyers Prefer a Rep-Free Buying Experience",
    "autor": "Gartner",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1525",
@@ -13253,7 +13260,7 @@
    "titulo": "Gartner Survey Finds Only 14% of Customer Service Issues Are Fully Resolved in Self-Service",
    "autor": "Gartner",
    "anio": "2024",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1526",
@@ -13262,7 +13269,7 @@
    "titulo": "Decreto Supremo 016-2024-JUS, Reglamento de la Ley 29733 de Protección de Datos Personales",
    "autor": "Poder Ejecutivo del Perú (MINJUSDH)",
    "anio": "2024",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1527",
@@ -13392,6 +13399,30 @@
   {
    "s": "behavioral-design-estado-disciplina",
    "t": "tendencias-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "diseno-servicios-politicas-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "palancas-captura-valor-seguros",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "salud-colectiva-latam-mercado",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "salud-colectiva-que-funciona",
    "k": "wikilink",
    "recip": true
   },
@@ -13679,6 +13710,12 @@
   },
   {
    "s": "diseno-servicios-politicas-salud",
+   "t": "carga-administrativa-seguros-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "diseno-servicios-politicas-salud",
    "t": "diseno-producto-digital",
    "k": "wikilink",
    "recip": true
@@ -14297,6 +14334,12 @@
   },
   {
    "s": "palancas-captura-valor-seguros",
+   "t": "carga-administrativa-seguros-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
    "t": "conducta-humano-ia",
    "k": "wikilink",
    "recip": true
@@ -14507,6 +14550,12 @@
   },
   {
    "s": "salud-colectiva-latam-mercado",
+   "t": "carga-administrativa-seguros-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
    "t": "mecanismos-seguros-salud",
    "k": "wikilink",
    "recip": true
@@ -14526,6 +14575,12 @@
   {
    "s": "salud-colectiva-latam-mercado",
    "t": "seguros-comportamiento-mundo-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "carga-administrativa-seguros-salud",
    "k": "wikilink",
    "recip": true
   },
@@ -15481,6 +15536,11 @@
   {
    "s": "modelo-salud-ia-farmacias-peru",
    "t": "F-66",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-67",
    "k": "cita"
   },
   {
@@ -21119,6 +21179,11 @@
    "k": "cita"
   },
   {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-947",
+   "k": "cita"
+  },
+  {
    "s": "diseno-servicios-politicas-salud",
    "t": "F-947",
    "k": "cita"
@@ -22469,6 +22534,11 @@
    "k": "cita"
   },
   {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1211",
+   "k": "cita"
+  },
+  {
    "s": "palancas-captura-valor-seguros",
    "t": "F-1211",
    "k": "cita"
@@ -23119,8 +23189,163 @@
    "k": "cita"
   },
   {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1472",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1473",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1474",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1475",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1476",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1477",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1478",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1479",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1480",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1481",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1482",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1483",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1484",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-1485",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-1486",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1487",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1488",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1489",
+   "k": "cita"
+  },
+  {
    "s": "salud-colectiva-latam-mercado",
    "t": "F-1489",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1490",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1491",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1492",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1493",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1494",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1495",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1496",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1497",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1498",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1499",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1500",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1501",
+   "k": "cita"
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "F-1502",
    "k": "cita"
   },
   {
@@ -23131,6 +23356,66 @@
   {
    "s": "futuro-asesores-seguros-venta-digital",
    "t": "F-1515",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-1515",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-1516",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-1517",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-1518",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-1519",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-1520",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-1521",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-1522",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-1523",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-1524",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-1525",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "F-1526",
    "k": "cita"
   },
   {
@@ -29643,11 +29928,11 @@
      "?": 18,
      "E": 51
     },
-    "nodes": 34,
+    "nodes": 35,
     "outputs": 5,
-    "wikilinks": 262,
+    "wikilinks": 270,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1297,
+    "fuentes_citadas_en_nodes": 1338,
     "diseno": {
      "hyp": {
       "parcial": 18,
@@ -29669,7 +29954,7 @@
      "cites": 521
     },
     "fecha": "2026-12-25",
-    "commit": "6e9fddd",
+    "commit": "751c53d",
     "fuente": "git"
    }
   ],
