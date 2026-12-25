@@ -585,6 +585,13 @@ nada de `.claude/skills/` — el plugin declara ese mismo directorio como su fue
   causa u opción que se nombra se desarrolla: quiénes son, qué los distingue y qué hacer con cada uno. Vive en las
   reglas 4 y 5 de `research/grafo/preguntar/index.html` (también Mu web y `/pregunta`); antes y después en
   `research/garaje/redaccion_antes_despues_2026-12-25.md`.
+  Mismo día, propuestas aprobadas por el usuario («1, 2, 4 y 5»): (1) la búsqueda solo suma una ficha citada en un
+  fragmento, una síntesis, un puente o una tesis si la ficha misma comparte palabras con la pregunta (`FICHA_AFIN` en
+  `index.html`), y las secciones de método (limitaciones, tableros de hipótesis) pesan la mitad; fuentes ajenas de 37% a
+  12% en el examen. (2) `build_corpus.py` corta los fragmentos por párrafo, ítem o fin de frase (`punto_de_corte`),
+  no a los 1.800 caracteres exactos. (4) `research/grafo/examen/redaccion.py` revisa la forma (largo, puntos, frases
+  de proceso) y `examen.py calificar` la reporta aparte del puntaje. (5) La revisión semanal del feedback tiene prompt
+  nuevo en `research/grafo/PROMPT_FEEDBACK_SEMANAL.md` (la rutina solo propone; aplica el hilo Black Horse con su sí).
 - **"Diseño" es global, no digital (regla del usuario, 2026-10-12).** Cuando el usuario dice "diseño" sin precisar, se
   entiende la disciplina completa: producto digital e interfaces, servicios y experiencia, políticas e intervenciones
   públicas, salud, comunicación y marca, estratégico y organizacional, producto físico e industrial, espacios y ciudad,
