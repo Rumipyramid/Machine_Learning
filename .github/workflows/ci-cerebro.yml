@@ -101,8 +101,8 @@ jobs:
             python3 research/black_horse/prueba_patrones.py
             python3 research/black_horse/prueba_integrar.py
           fi
-          if [ -f research/grafo/registro_social.py ]; then
-            python3 research/grafo/registro_social.py check
+          if [ -f research/grafo/archivo_social.py ]; then
+            python3 research/grafo/archivo_social.py check
           fi
           if [ -f research/grafo/fichas_meta.py ]; then
             python3 research/grafo/fichas_meta.py check

@@ -10,6 +10,103 @@
   },
   "patrones": [
     {
+      "eje": "adulacion-entra-a-la-ley",
+      "id": "P-1",
+      "nodo": "conducta-humano-ia",
+      "nombre": "La adulación de los chatbots entra a la ley",
+      "afirma": "Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.",
+      "frase_nodo": "no regula la adulación",
+      "tipo": "convergencia",
+      "estado": "formado",
+      "desde": "2026-12-25",
+      "faltan": [],
+      "n": 3,
+      "n_fuentes": 3,
+      "solidas": 1,
+      "dias": 51,
+      "preprints": 0,
+      "primera": "2026-10-29",
+      "ultima": "2026-12-19",
+      "fuentes": [
+        {
+          "origen": "Legislaturas de Nueva York y California",
+          "ids": [
+            "B-12"
+          ]
+        },
+        {
+          "origen": "Cho Kyoung-tae y otros diputados de Corea del Sur",
+          "ids": [
+            "B-9"
+          ]
+        },
+        {
+          "origen": "techcrunch.com",
+          "ids": [
+            "F-1194"
+          ]
+        }
+      ],
+      "senales": [
+        {
+          "id": "B-12",
+          "fecha": "2026-10-29",
+          "origen": "Legislaturas de Nueva York y California",
+          "solidez": "prensa",
+          "estado": "vigente",
+          "efecto": "actualiza",
+          "sentido": "refuerza",
+          "preprint": false,
+          "de": "banco",
+          "por": "sesión",
+          "que": "Nueva York firmó en octubre una ley que prohíbe ofrecer a menores chatbots con funciones de relación como adular al usuario, y California firmó otra (Adam's Law) que obliga a tomar medidas contra la adulación excesiva y la dependencia emocional en menores; ninguna está aún en vigor."
+        },
+        {
+          "id": "F-1194",
+          "fecha": "2026-12-08",
+          "origen": "techcrunch.com",
+          "solidez": "metodo",
+          "estado": "vigente",
+          "efecto": "",
+          "sentido": "refuerza",
+          "preprint": false,
+          "de": "codice",
+          "por": "reglas",
+          "que": "SB 243 — ley de chatbots de compañía (firmada 13-oct-2025, vigente 1-ene-2026) [📈 Negocio · regulación] Primera ley estatal sobre chatbots de compañía: avisar que es IA (siempre a menores), protocolos ante ideación suicida, reportes anuales desde jul-2027 y acción privada con US$1.000 por infracción. No regula la adulación de forma explícita."
+        },
+        {
+          "id": "B-9",
+          "fecha": "2026-12-19",
+          "origen": "Cho Kyoung-tae y otros diputados de Corea del Sur",
+          "solidez": "prensa",
+          "estado": "vigente",
+          "efecto": "amplia",
+          "sentido": "refuerza",
+          "preprint": false,
+          "de": "banco",
+          "por": "sesión",
+          "que": "En Corea del Sur, un grupo de diputados presentó un proyecto de ley que prohíbe diseñar chatbots para jóvenes que, sin importar lo que quieran o escriban, les den la razón o les muestren empatía una y otra vez hasta volverlos dependientes en lo emocional."
+        }
+      ],
+      "por_reglas": [
+        "F-1194"
+      ],
+      "revisado": false,
+      "revisado_fecha": "",
+      "historia": [
+        {
+          "fecha": "2026-12-24",
+          "estado": "en_formacion",
+          "tipo": "convergencia"
+        },
+        {
+          "fecha": "2026-12-25",
+          "estado": "formado",
+          "tipo": "convergencia"
+        }
+      ]
+    },
+    {
       "eje": "el-nino-se-alarga",
       "id": "",
       "nodo": "fenomeno-el-nino-impacto-personas",
@@ -48,6 +145,7 @@
           "efecto": "actualiza",
           "sentido": "refuerza",
           "preprint": false,
+          "de": "banco",
           "por": "sesión",
           "que": "El ENFEN (comunicado 21-2026) prevé que El Niño costero siga extraordinario hasta febrero de 2027, pase a fuerte hasta mayo y dure hasta julio. Desde enero espera caudales sobre lo normal en la costa central y sur, sobre todo en el Chillón, el Rímac y el Lurín. Próximo comunicado: 14 de diciembre."
         },
@@ -60,6 +158,7 @@
           "efecto": "actualiza",
           "sentido": "refuerza",
           "preprint": false,
+          "de": "banco",
           "por": "sesión",
           "que": "El ENFEN (comunicado 22-2026) prevé que El Niño costero siga en magnitud extraordinaria sin precedentes hasta marzo de 2027, baje a fuerte entre abril y mayo y termine entre julio y agosto de 2027. Desde enero, los caudales altos se extenderían a la costa central y sur."
         }
@@ -116,6 +215,7 @@
           "efecto": "amplia",
           "sentido": "refuerza",
           "preprint": false,
+          "de": "banco",
           "por": "sesión",
           "que": "HBR informa que en 2020 unas 40 de las 100 empresas más grandes del mundo tenían un líder de diseño en el equipo directivo, y que a mediados de 2026 serían unas 24; el autor no describe cómo contó."
         },
@@ -128,6 +228,7 @@
           "efecto": "amplia",
           "sentido": "refuerza",
           "preprint": false,
+          "de": "banco",
           "por": "sesión",
           "que": "Fortune informa que Ben Sheppard revisó 103 despliegues de agentes de IA anunciados públicamente y que en más de 80% no se nombró a ninguna persona ni líder de transformación o de diseño a cargo; la nota no describe cómo se hizo la revisión."
         }
@@ -144,72 +245,77 @@
       ]
     },
     {
-      "eje": "adulacion-entra-a-la-ley",
+      "eje": "demanda-creativa-y-herramientas",
       "id": "",
-      "nodo": "conducta-humano-ia",
-      "nombre": "La adulación de los chatbots entra a la ley",
-      "afirma": "Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.",
-      "frase_nodo": "no regula la adulación",
+      "nodo": "diseno-estrategico-organizacional",
+      "nombre": "La demanda de trabajo creativo y de sus herramientas",
+      "afirma": "Si se sostiene, la demanda de trabajo creativo crecería despacio, según lo que muestran sus herramientas y avisos de empleo.",
+      "frase_nodo": "",
       "tipo": "convergencia",
       "estado": "en_formacion",
-      "desde": "2026-12-24",
+      "desde": "2026-12-25",
       "faltan": [
         "1 señal más sobre lo mismo",
-        "una señal oficial o con método (la prensa sola no forma patrón)"
+        "1 fuente independiente más",
+        "que las señales se separen al menos 14 días (hoy 1)"
       ],
       "n": 2,
-      "n_fuentes": 2,
-      "solidas": 0,
-      "dias": 51,
+      "n_fuentes": 1,
+      "solidas": 2,
+      "dias": 1,
       "preprints": 0,
-      "primera": "2026-10-29",
-      "ultima": "2026-12-19",
+      "primera": "2026-12-08",
+      "ultima": "2026-12-09",
       "fuentes": [
         {
-          "origen": "Legislaturas de Nueva York y California",
+          "origen": "adobe.com",
           "ids": [
-            "B-12"
-          ]
-        },
-        {
-          "origen": "Cho Kyoung-tae y otros diputados de Corea del Sur",
-          "ids": [
-            "B-9"
+            "F-1149",
+            "B-3"
           ]
         }
       ],
       "senales": [
         {
-          "id": "B-12",
-          "fecha": "2026-10-29",
-          "origen": "Legislaturas de Nueva York y California",
-          "solidez": "prensa",
+          "id": "F-1149",
+          "fecha": "2026-12-08",
+          "origen": "adobe.com",
+          "solidez": "metodo",
           "estado": "vigente",
-          "efecto": "actualiza",
+          "efecto": "",
           "sentido": "refuerza",
           "preprint": false,
-          "por": "sesión",
-          "que": "Nueva York firmó en octubre una ley que prohíbe ofrecer a menores chatbots con funciones de relación como adular al usuario, y California firmó otra (Adam's Law) que obliga a tomar medidas contra la adulación excesiva y la dependencia emocional en menores; ninguna está aún en vigor."
+          "de": "codice",
+          "por": "reglas",
+          "que": "The Future of Creative Work: How AI is redistributing creative work (jun-2026) [📈 Negocio · empleo creativo e IA] Los avisos de empleo creativo profesional en EE. UU. subieron 8% entre sep-2025 y abr-2026; los requisitos de IA se volvieron explícitos; la IA facilita el primer borrador y el juicio ocupa el espacio liberado."
         },
         {
-          "id": "B-9",
-          "fecha": "2026-12-19",
-          "origen": "Cho Kyoung-tae y otros diputados de Corea del Sur",
-          "solidez": "prensa",
+          "id": "B-3",
+          "fecha": "2026-12-09",
+          "origen": "Adobe",
+          "solidez": "oficial",
           "estado": "vigente",
           "efecto": "amplia",
           "sentido": "refuerza",
           "preprint": false,
+          "de": "banco",
           "por": "sesión",
-          "que": "En Corea del Sur, un grupo de diputados presentó un proyecto de ley que prohíbe diseñar chatbots para jóvenes que, sin importar lo que quieran o escriban, les den la razón o les muestren empatía una y otra vez hasta volverlos dependientes en lo emocional."
+          "que": "Adobe cerró su año fiscal 2026 con US$26.640 millones de ingresos (+12%). Su suscripción de creatividad creció 6% en el cuarto trimestre y 9% en el año, y para 2027 espera que sus ingresos recurrentes anuales crezcan cerca de 3%."
         }
       ],
-      "por_reglas": [],
+      "por_reglas": [
+        "F-1149"
+      ],
       "revisado": false,
       "revisado_fecha": "",
       "historia": [
         {
           "fecha": "2026-12-24",
+          "estado": "semilla",
+          "tipo": "tendencia"
+        },
+        {
+          "fecha": "2026-12-25",
           "estado": "en_formacion",
           "tipo": "convergencia"
         }
@@ -260,6 +366,7 @@
           "efecto": "amplia",
           "sentido": "refuerza",
           "preprint": true,
+          "de": "banco",
           "por": "sesión",
           "que": "En dos estudios con usuarios (200 y 198 participantes), un asistente instruido para ser objetivo fue más preciso bajo presión, pero lo calificaron menos respetuoso y satisfactorio que los aduladores; la persona no cambió cuánto variaron las opiniones ni la calidad final de los textos."
         },
@@ -272,6 +379,7 @@
           "efecto": "amplia",
           "sentido": "refuerza",
           "preprint": true,
+          "de": "banco",
           "por": "sesión",
           "que": "Un experimento prerregistrado (Warwick, Bath, UCLA, UCL) halló que la gente prefiere el consejo de un chatbot y que este le da la razón más que una persona (87% vs 47%), pero las donaciones con dinero real no cambiaron: £25.8 con IA, £28.3 con persona, £30.4 sin consejo."
         }
@@ -327,6 +435,7 @@
           "efecto": "amplia",
           "sentido": "refuerza",
           "preprint": true,
+          "de": "banco",
           "por": "sesión",
           "que": "Experimento de campo preregistrado con 3.160 votantes de EE. UU. durante 8 semanas: un chatbot que persuadía de forma encubierta sobre la renta básica movió las opiniones 0,034 desviaciones estándar (cerca de 1 punto en un voto sí/no), frente a 0,36 (cerca de 21 puntos) de una sola conversación abiertamente persuasiva."
         }
@@ -382,6 +491,7 @@
           "efecto": "amplia",
           "sentido": "refuerza",
           "preprint": false,
+          "de": "banco",
           "por": "sesión",
           "que": "Anthropic encuestó a usuarios de Claude y los volvió a medir seis meses después: quienes usaban la IA de forma más deliberada puntuaron más alto en las cuatro medidas de bienestar, y la cantidad de uso no mostró relación; 70% dijo que su vida iba bien o muy bien."
         }
@@ -437,6 +547,7 @@
           "efecto": "contradice",
           "sentido": "contradice",
           "preprint": false,
+          "de": "banco",
           "por": "sesión",
           "que": "Un estudio en Science (Harvard Medical School) probó chatbots en 30 casos médicos simulados con pauta clínica clara: aunque 96% de las primeras respuestas eran seguras, en 83% de las conversaciones abandonaron el consejo seguro ante la insistencia del paciente; con 10 modelos más el resultado fue similar."
         }
@@ -449,60 +560,6 @@
           "fecha": "2026-12-25",
           "estado": "semilla",
           "tipo": "contradiccion"
-        }
-      ]
-    },
-    {
-      "eje": "demanda-creativa-y-herramientas",
-      "id": "",
-      "nodo": "diseno-estrategico-organizacional",
-      "nombre": "La demanda de trabajo creativo y de sus herramientas",
-      "afirma": "Si se sostiene, la demanda de trabajo creativo crecería despacio, según lo que muestran sus herramientas y avisos de empleo.",
-      "frase_nodo": "",
-      "tipo": "tendencia",
-      "estado": "semilla",
-      "desde": "2026-12-24",
-      "faltan": [
-        "2 señales más sobre lo mismo",
-        "que las señales se separen al menos 14 días (hoy 0)"
-      ],
-      "n": 1,
-      "n_fuentes": 1,
-      "solidas": 1,
-      "dias": 0,
-      "preprints": 0,
-      "primera": "2026-12-09",
-      "ultima": "2026-12-09",
-      "fuentes": [
-        {
-          "origen": "Adobe",
-          "ids": [
-            "B-3"
-          ]
-        }
-      ],
-      "senales": [
-        {
-          "id": "B-3",
-          "fecha": "2026-12-09",
-          "origen": "Adobe",
-          "solidez": "oficial",
-          "estado": "vigente",
-          "efecto": "amplia",
-          "sentido": "refuerza",
-          "preprint": false,
-          "por": "sesión",
-          "que": "Adobe cerró su año fiscal 2026 con US$26.640 millones de ingresos (+12%). Su suscripción de creatividad creció 6% en el cuarto trimestre y 9% en el año, y para 2027 espera que sus ingresos recurrentes anuales crezcan cerca de 3%."
-        }
-      ],
-      "por_reglas": [],
-      "revisado": false,
-      "revisado_fecha": "",
-      "historia": [
-        {
-          "fecha": "2026-12-24",
-          "estado": "semilla",
-          "tipo": "tendencia"
         }
       ]
     },
@@ -546,6 +603,7 @@
           "efecto": "actualiza",
           "sentido": "refuerza",
           "preprint": false,
+          "de": "banco",
           "por": "sesión",
           "que": "Un informe independiente que repite el estudio de valor del diseño de McKinsey (2018) con 144 empresas cotizadas halla que, en su nueva medición, las líderes en diseño siguen creciendo en ingresos cerca del doble que su industria y rinden 6 a 7 puntos más al accionista; la relación es correlativa, no causal."
         }
@@ -601,6 +659,7 @@
           "efecto": "amplia",
           "sentido": "refuerza",
           "preprint": true,
+          "de": "banco",
           "por": "sesión",
           "que": "Un documento de trabajo con transacciones de consumidores de EE. UU. halla que solo 2,9% paga al menos un servicio grande de IA generativa; al año sigue pagando entre 20% y 45%, y subir el precio 10% baja la demanda 46%."
         }

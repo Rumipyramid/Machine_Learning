@@ -51,8 +51,8 @@ desde Claude Code; el mismo existe en la página, en "Registro de Mu", como "Col
 
 6. **Investigar** (solo lo autorizado):
    - "Ahora": corre Trinidad en modo Mu sobre cada tema autorizado (ver `.claude/skills/trinidad/SKILL.md`,
-     "Trinidad como función de Mu"): fuentes académicas y de negocio al registro de fuentes, señales sociales al
-     registro social (`research/grafo/registro_social.py agregar`), nodo ampliado, corpus regenerado y página
+     "Trinidad como función de Mu"): fuentes rigurosas (A, B o C) al registro de fuentes, prensa y señales
+     sociales al archivo social (`research/grafo/archivo_social.py agregar`), nodo ampliado, corpus regenerado y página
      republicada. Al terminar, marca cada pedido `{estado: "hecho", hecho_at, nodo, fuentes, senales}`.
    - "En la revisión del lunes": no hagas nada más; la rutina "Protocolo de temas e impacto de Mu" los investiga.
 

@@ -233,6 +233,9 @@ Al terminar una investigación de `marketer`, registra las fuentes usadas en el 
 - Filings regulatorios e informes de mercado con metodología pública suelen caer en
   **A/B** de la rúbrica de rigurosidad de `cronista`; prensa especializada con cifras
   atribuidas en **C**; comunicados de prensa propios y cifras sin fuente en **D/E**.
+- **Desde el 2026-12-25 (regla del usuario) al códice solo entra A, B o C.** Lo que sería D o E (notas de prensa,
+  comunicados sin método, blogs) va al archivo social de Mu como `N-n`:
+  `python research/grafo/archivo_social.py agregar --json …` (ver `/social`).
 - En el campo **Resumen breve**, incluye la métrica concreta y su vigencia (p. ej.
   *"market share 18% Q1 2026 según Statista; comparable con mediana de industria de
   12%"*), para que quien lea el ledger después pueda calibrar si el dato sigue vigente.

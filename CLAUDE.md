@@ -24,7 +24,7 @@ Bóveda persistente que Claude Code carga al iniciar cualquier sesión sobre
 | `research/_nodes/rentabilidad-modelos-seguros.md` · `recomendaciones-acciones-2026.md` | Nodos **rescatados del registro de fuentes** (2026-10-25): investigaciones /trinidad de julio que nunca se guardaron como nodo | Escritos solo con las fichas; el de acciones es una foto fechada, no asesoría |
 | `research/grafo/examen/` | **Examen fijo de calidad de Mu** (2026-10-25): `preguntas.json` (20 preguntas con nodo esperado, fuentes clave, ideas obligatorias y prohibidas; las respuestas de referencia esperan revisión del usuario), `examen.py recuperar` (corre la página real sin conexión con `recuperar.cjs`) y `examen.py calificar --respuestas` | Correrlo antes y después de cada cambio a la búsqueda o al prompt de Mu; resultados en `RESULTADOS.md` e `historial.jsonl`. Agregar preguntas en vez de editarlas |
 | `research/fuentes/fichas_meta.json` · `research/grafo/fichas_meta.py` | **Calidad por ficha** (2026-12-11): cómo se leyó cada fuente (completa, resumen, fragmento, ficha), contexto, temas, si sigue vigente (reemplazada o cifra que no debe usarse), preprint y fecha para revisar datos de coyuntura. Prellenado por reglas; lo que fija una persona va en `revisado` y no se sobrescribe | `fichas_meta.py prellenar|check|resumen` (`check` corre en CI). Lo usan el Criterio (`criterio.py` y la página: una fuente no vigente nunca sostiene "firme"; prueba de paridad `preguntar/prueba_criterio.py`) y el examen. El examen corre también sin navegador (`examen.py recuperar --motor node`), mide en qué puesto sale la fuente clave, y `examen/congelado.py` impide en CI cambiar el calificador junto con Mu o editar preguntas existentes |
-| `research/fuentes/registro_social.md` · `research/grafo/registro_social.py` · `research/grafo/escalar.py` | **Registro social de Mu** (2026-12-09): señales de la pista social de Trinidad (`S-n`), aparte del códice. Y la regla que decide cuándo Mu llama a Trinidad | `registro_social.py agregar --json …`, `check` (corre en CI); `escalar.py --criterio <json>`. Ver "Trinidad como función de Mu" abajo |
+| `research/fuentes/archivo_social.md` · `research/grafo/archivo_social.py` · `.claude/skills/social/` · `research/grafo/escalar.py` | **Archivo social: prensa y redes** (`/social`; 2026-12-25, absorbe el registro social del 2026-12-09): prensa y noticias (`N-n`) y redes, foros y reseñas (`S-n`), aparte del códice. Nunca es respaldo. Vista en el portal: `social.html`. Y la regla que decide cuándo Mu llama a Trinidad | `archivo_social.py agregar --json …|listar|recientes|check|html` (`check` corre en CI y avisa si entra al códice una ficha no rigurosa); `registro_social.py` solo reenvía al nuevo. `escalar.py --criterio <json>`. Ver "Archivo social" y "Trinidad como función de Mu" abajo |
 | `research/fuentes/privacidad.json` (regla de RIMAC en Mu) | **Qué de RIMAC entra a Mu** (regla del usuario, 2026-12-09): solo los **insumos de conocimiento, investigaciones y datos** de RIMAC que sumen al segundo cerebro, como nodos o secciones etiquetadas en `privacidad.json`; viajan cifrados en el corpus y se abren con el código del **ojo** de Pregúntale a Mu. **La gestión del equipo nunca entra a Mu**, ni tras el ojo | El código del ojo va solo en `MU_CODIGO_OJO` al regenerar (`MU_CODIGO_OJO=<código> python research/grafo/preguntar/build_corpus.py`) y se republica `mu-corpus.json`; nunca se escribe en el repo. Lo público siempre queda abierto. Prueba: `MU_CODIGO_OJO=<código> node research/grafo/preguntar/prueba_ojo.cjs`. La antigua bóveda `research/boveda/` se deshizo el 2026-12-09: su contenido era gestión del equipo y pasó a `equipo/` |
 | `equipo/` (`equipo.py`, `equipo.boveda.json`, `build_panel.py` → `panel.html`) | **Gestión del equipo, interna de RIMAC** (2026-12-09): sprints, historias y tareas, capacidad, vacaciones y ausencias, prioridades del equipo y su captura de valor; cifrados (AES-GCM, entradas `E-n`) y guardados tal cual los da el usuario | **Regla del usuario:** todo lo de gestión del equipo va solo aquí; ningún script de `research/` lo lee. La contraseña va en `EQUIPO_CLAVE` solo al correr el comando, nunca en el repo; si la sesión no la tiene, pedírsela al usuario. **Sí se puede** usar el segundo cerebro y las skills (`/pregunta`, `/razonar-mu`, `/trinidad`, `/criterio`…) para contrastar temas del equipo cuando el usuario lo pida: se lee `equipo/` en la sesión y se cruza con Mu, sin escribir datos del equipo en nodos, ledger ni corpus. **Es el Beholder v2** (2026-12-09, decisión del usuario; `/beholder` abre solo esta versión; la anterior, tablero en Markdown, quedó como `/beholder-beta`): panel del líder: `EQUIPO_CLAVE=<contraseña> python equipo/build_panel.py` → `panel.html`, datos cifrados adentro (se abre con la contraseña), anotaciones cifradas en la cuenta del líder. Artefacto privado: https://claude.ai/artifact/J4aahP3aGMvbHqom6GHbmk (republicar `panel.html` como `index.html` tras regenerarlo). Ver `equipo/README.md` |
 | `research/fuentes/privacidad.json` · `privacidad_rimac.md` · `research/grafo/privacidad.py` | **Privacidad RIMAC** (2026-12-09): 20 documentos con información interna de RIMAC, etiquetados con 🔒 al inicio (11 de riesgo alto, enteros; 9 de riesgo medio, solo las secciones con marcadores). En Pregúntale a Mu ese conocimiento sale del corpus público y viaja cifrado (AES-GCM); solo se abre con el código del **ojo**, junto a la puerta. El portal de Pages no publica los entregables restringidos | `privacidad.py etiquetar|check|lista` (`check` corre en CI). Regenerar el corpus con `MU_CODIGO_OJO` en el entorno (secreto del usuario, **nunca** en el repo); sin él, lo restringido simplemente no viaja. Documento nuevo con información interna → agregarlo a `privacidad.json` y etiquetar. ⚠️ El repo es público: el ojo no impide leer esos archivos en GitHub |
@@ -61,8 +61,8 @@ Bóveda persistente que Claude Code carga al iniciar cualquier sesión sobre
 | `research/lobo/opinion_experto.md` | Opinión de negocio acumulada de "El Lobo" | Tesis (con retos) + Oportunidades + Riesgos + 🧠 24 heurísticas madre (generadas por `lobo.py madres`) + Bitácora corta; ver el proceso diario más abajo |
 | `research/lobo/fuentes_leidas_lobo.md` | Registro de qué fuentes ya leyó a fondo El Lobo para intuición | Evita repetir lectura; independiente del `revision_profunda.md` de `cronista` (ver sección abajo) |
 | `research/lobo/lobo.py` · `retos.md` · `predicciones.md` · `intuiciones_casos.md` · `madres.json` · `pendientes_cronista.md` · `aportes_mu.md` · `PROMPT_RUTINA.md` | Mecanismo de corrección de El Lobo (2026-12-05) y de cómo alimenta a Mu (2026-12-11) | `lobo.py estado/reto/sorteo/madres/cerrar` y `pendientes/leida/aporte/destino/cita/vigencia/guardia` (ver "El Lobo alimenta a Mu"); retos diarios a sus tesis, predicciones con vencimiento y calibración, 360 casos de lectura agrupados en 24 heurísticas madre, cola de avisos para `cronista`, prompt de la rutina |
-| `research/black_horse/` (`black_horse.py`, `senales.json` → `SENALES.md`, `PROMPT_RUTINA.md`) | **Black Horse** (2026-12-12): rutina cada 2 días que busca señales recientes (últimos 60 días) sobre los 5 temas más consultados en Mu | `black_horse.py temas|turno|entrega|senal|buscado|resumen|banco|descartar|restaurar|guardia|check|md`; ver "Black Horse" abajo. No toca el registro de fuentes, los nodos ni a El Lobo |
-| `research/black_horse/patrones.py` · `ejes.json` → `patrones.json` · `PATRONES.md` | **Patrones entre señales** (2026-12-24): agrupa el banco de señales por eje (afirmación concreta) y forma un patrón con 3 señales, 2 fuentes independientes (o una sola oficial que se repite), 1 oficial o con método y 14 días de separación, en 180 días | `patrones.py calcular|listar|check|auto|asignar|quitar|origen|eje|revisar`; `entrega` lo recalcula solo. Sección «Patrones» bajo Señales en Pregúntale a Mu. Ver "Black Horse" abajo |
+| `research/black_horse/` (`black_horse.py`, `senales.json` → `SENALES.md`, `PROMPT_RUTINA.md`, `PROMPT_SEMANAL.md`) | **Black Horse** (2026-12-12): rutina cada 2 días que busca señales recientes (últimos 60 días) sobre los 5 temas más consultados en Mu; revisión semanal que manda lo riguroso al códice y la prensa al archivo social (2026-12-25) | `black_horse.py temas|turno|entrega|senal|buscado|resumen|banco|descartar|restaurar|semanal|integrar|guardia|check|md`; ver "Black Horse" abajo. No toca a El Lobo |
+| `research/black_horse/patrones.py` · `ejes.json` → `patrones.json` · `PATRONES.md` | **Patrones entre señales** (2026-12-24; desde el 2026-12-25 lee también lo que entró al códice y al archivo social en los últimos 60 días): agrupa el banco de señales por eje (afirmación concreta) y forma un patrón con 3 señales, 2 fuentes independientes (o una sola oficial que se repite), 1 oficial o con método y 14 días de separación, en 180 días | `patrones.py calcular|listar|check|auto|asignar|quitar|origen|eje|revisar`; `entrega` lo recalcula solo. Sección «Patrones» bajo Señales en Pregúntale a Mu. Ver "Black Horse" abajo |
 | `.claude/skills/lapuerta/` | Skill `/lapuerta`: generar + simular usuarios sintéticos | Autocontenido (incluye generador, ipf, validate, simulate_rules) |
 | `.claude/skills/cerrajero/` | Skill `/cerrajero`: barrido incremental (grupos de 5) de literatura 🟢A del códice para el modelo `lapuerta` | Nunca aplica solo — memoria en `research/updates/cerrajero_barrido_estado.json`, siempre pregunta antes de tocar el modelo |
 | `.claude/skills/edipo2/` | Skill `/edipo2`: oráculo personal (I Ching + astros sobre Lima + tarot de Marsella en clave junguiana) cruzado con lo que se sabe del usuario | Autocontenido (solo stdlib); efemérides calculadas en local; no persiste lecturas salvo pedido explícito |
@@ -157,12 +157,10 @@ cada uno cubre un registro distinto de evidencia:
   startups nacientes o empresas consolidadas. La validez se mide en **resultados
   publicados y verificables** (ROI, market share, filings, rondas de financiamiento).
 
-Los tres registran las fuentes que usan en el ledger de `cronista`
-(`research/fuentes/codice.md`, consultable con el skill `/codice`), aplicando la misma
-rúbrica A-E: `gossiper` suele producir fuentes D/E (prensa/redes sin método propio) y
-`marketer` suele producir fuentes A/B/C (filings, informes de mercado, prensa
-especializada) — es esperado, no un defecto, dado el tipo de evidencia que cada uno
-busca.
+Los tres califican sus fuentes con la misma rúbrica A-E de `cronista`. **Desde el 2026-12-25 (regla del usuario) al
+ledger (`research/fuentes/codice.md`, `/codice`) solo entra lo riguroso (A, B o C)**; lo que sería D o E (prensa,
+blogs, redes, foros) va al archivo social (`research/fuentes/archivo_social.md`, `/social`). `gossiper` llena sobre
+todo el archivo social; `marketer`, sobre todo el códice (filings, informes de mercado).
 
 - **`/trinidad`** (`.claude/skills/trinidad/`): orquesta a los tres a la vez sobre el
   mismo tema — los corre en paralelo, mantiene sus criterios de validez separados (no
@@ -175,10 +173,18 @@ busca.
   "03 · Trinidad" deja el pedido en la colección `investigar` del artefacto, que se procesa con `/trinidad cola`. **La cola nunca se investiga sin autorización del usuario, y la autorización es un
   checklist:** en la página ("Cola de Trinidad", solo para el dueño), con **`/babilonia`** desde Claude Code
   (`.claude/skills/babilonia/`) o en la rutina de los lunes (AskUserQuestion con casillas). Solo se investiga lo marcado.
-- **Registro social (2026-12-09).** La pista social de Trinidad ya no va al códice: va a
-  `research/fuentes/registro_social.md` (IDs `S-n`, escala 🔥 🌡️ 💬 🧊, validación confirma/desmiente/mixta), con
-  `python research/grafo/registro_social.py agregar|listar|check`. Una señal social nunca es respaldo en el Criterio.
-  Las fichas sociales D/E registradas en el códice antes de esa fecha se quedan donde están.
+- **Archivo social: prensa y redes (`/social`; regla del usuario, 2026-12-25: "necesito que crees otro repositorio
+  como el códice pero que se llame archivo social prensa y redes, evocable con comando /social. Ahí deberán ir las
+  noticias y hallazgos en redes sociales como reddit, foros, etc. A ese archivo deberán ir los datos en espacios
+  sociales o de noticias que obtengas usando trinidad").** Vive en el mismo repo, al lado del códice:
+  `research/fuentes/archivo_social.md`, con `python research/grafo/archivo_social.py agregar|listar|recientes|check|html`.
+  Absorbe el registro social del 2026-12-09 sin perder nada: las señales sociales siguen siendo `S-n` (escala 🔥 🌡️ 💬
+  🧊, validación) y la prensa entra como `N-n` (medio, quién, titular, fecha de publicación, qué dice, cita literal,
+  enlace, tema, nodo). `registro_social.py` quedó como reenvío al script nuevo. **Al códice solo entra lo riguroso (A, B
+  o C)**: prensa, blogs, redes, foros y reseñas van aquí, vengan de Trinidad, `gossiper`, `marketer`, Black Horse o El
+  Lobo. Nada del archivo social es respaldo en el Criterio. Las fichas D y E registradas en el códice antes del
+  2026-12-25 se quedan donde están (los nodos las citan); `archivo_social.py check` avisa si después de F-1532 entra al
+  códice una ficha no rigurosa. Vista en el portal: `social.html` (https://rumipyramid.github.io/Machine_Learning/social.html).
 
 ### 📌 Skill: `codice` (consulta del ledger de fuentes)
 `cronista` **registra** fuentes en `research/fuentes/codice.md`; el skill `/codice`
@@ -376,16 +382,27 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
   con `buscados` y `senales`); una sesión fija con acceso al repositorio abre cada enlace, confirma la cita y lo guarda
   con `black_horse.py entrega --json <archivo> --verificada`, que valida todo antes. `turno` avisa si pasaron más de 3
   días sin una corrida guardada.
-- **Dónde queda:** `research/black_horse/senales.json` (IDs `B-n`), con vista por tema en `SENALES.md`. Mientras está
-  vigente, Black Horse no escribe en el registro de fuentes, en los nodos ni en `alma.md`, y nunca en `research/lobo/`.
+- **Dónde queda:** `research/black_horse/senales.json` (IDs `B-n`), con vista por tema en `SENALES.md`. Black Horse
+  nunca escribe en `research/lobo/`; al registro de fuentes, al archivo social y a los nodos solo llega por la revisión
+  semanal y la integración al salir del panel.
+- **Revisión semanal de la bóveda de señales (regla del usuario, 2026-12-25: "Tú debes revisar cada semana la bóveda
+  de señales y enviar solo los documentos rigurosos al códice"):** `black_horse.py semanal [--json]` propone a dónde va
+  cada señal sin destino: **rigurosa** (oficial o con método, o con `rigor` A, B o C fijado) → ficha `F-n` en el
+  códice; **prensa** → `N-n` en el archivo social; lo social ya tiene su `S-n`. Quien revisa puede excluir una señal
+  esta semana, mandarla al archivo social o fijarle el rigor (`--decision` con `{"excluir", "a_social", "rigor"}`);
+  `semanal --aplicar` ejecuta. Una señal vigente puede entrar al códice antes de salir del panel; su línea en el nodo
+  llega al salir. La rutina semanal usa `research/black_horse/PROMPT_SEMANAL.md` (revisa y propone, sin escritura) y la
+  sesión fija del hilo Black Horse aplica. La primera revisión se aplicó el 2026-12-25 (8 señales al códice, F-1533 a
+  F-1540; 4 de prensa al archivo social, N-1 a N-4).
 - **Al salir del panel, al códice y a Mu (regla del usuario, 2026-12-25: "Al salir del panel de señales intégralas al
-  códice y a mu"):** cuando una señal vence (60 días) o queda reemplazada, `black_horse.py integrar` (lo corre solo
-  `entrega`) la registra como ficha `F-n` en `research/fuentes/codice.md` con sus metadatos en `fichas_meta.json`
-  (lectura «fragmento»: se confirmó la cita, no se leyó el documento) y, si su dato sigue en pie, agrega una línea a la
-  sección «🐎 Señales integradas» de su nodo (fecha del nodo y de `alma.md` al día). Rigor por solidez: oficial B, con
-  método C, prensa D, salvo `rigor` fijado al verificarla (p. ej. A si es revisado por pares). Queda en el banco con
-  `integrada` y `registro`. **No se integran** las retiradas ni las descartadas; lo social no va al códice (queda su
-  `S-n`). Una reemplazada entra marcada `no_usar_como_dato`, sin línea en el nodo, y pasa a «reemplazada por» la ficha
+  códice y a mu"; ajustada el mismo día: al códice solo lo riguroso):** cuando una señal vence (60 días) o queda
+  reemplazada, `black_horse.py integrar` (lo corre solo `entrega`) la integra. Si ya tiene ficha `F-n` (de la revisión
+  semanal), gana su línea en la sección «🐎 Señales integradas» de su nodo (fecha del nodo y de `alma.md` al día). Si
+  nadie la ruteó, se rutea con la misma regla: rigurosa → ficha `F-n` en `research/fuentes/codice.md` con sus metadatos
+  en `fichas_meta.json` (lectura «fragmento»: se confirmó la cita, no se leyó el documento) y su línea en el nodo;
+  prensa → `N-n` en el archivo social, sin ficha ni línea en el nodo. Rigor por solidez: oficial B, con método C, salvo
+  `rigor` fijado al verificarla (p. ej. A si es revisado por pares). Queda en el banco con `integrada` y `registro`.
+  **No se integran** las retiradas ni las descartadas; lo social no va al códice (queda su `S-n`). Una reemplazada entra marcada `no_usar_como_dato`, sin línea en el nodo, y pasa a «reemplazada por» la ficha
   de la nueva cuando esa se integra. La integración nunca reescribe el texto del nodo: si contradice o actualiza una
   frase que sigue igual, la línea lo señala para que el usuario decida. Si ya tenía `F-n` (como B-14), no se duplica.
   `check` avisa de las que salieron sin integrarse. Pruebas: `prueba_integrar.py`. El marcador `al_codice` queda como
@@ -435,6 +452,18 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
   un punto por señal, la señal más nueva entra a su mancha, quietas con reducir movimiento; al tocar una se abre su
   detalle, y debajo van una leyenda y la lista en texto. La revisión de los lunes lista los formados sin revisar.
   Pruebas: `prueba_patrones.py`.
+- **Patrones con lo reciente del códice y del archivo social (pedido del usuario, 2026-12-25: "Cada dos días el
+  mecanismo que crea los patrones en mu deberá revisar tanto el archivo social como el códice. En ambos casos solo
+  revisa lo más reciente y úsalo para la creación de patrones"):** cada cálculo (en cada guardado de Black Horse, cada
+  2 días, y en `build_corpus.py`) suma a los ejes lo que entró al códice o al archivo social en los **últimos 60 días**
+  (`RECIENTE`); en el códice, solo lo publicado este año o el anterior. Esas entradas no se guardan en `ejes.json`: se
+  asignan en cada cálculo a los ejes de su mismo nodo con **3 palabras clave o más** y quedan «por reglas». Una ficha
+  del códice con rigor A, B o C cuenta como con método; D, E, la prensa (`N-n`) y lo social (`S-n`) cuentan como prensa
+  o social y **nunca como sólidos**, aunque vengan mal marcados. Su fecha es la de entrada a Mu (el códice guarda solo
+  el año de publicación). No se cuenta dos veces lo que ya es el `registro` de una señal del banco, ni una ficha no
+  vigente. `patrones.py quitar F-n <eje>` la excluye para siempre (`excluidas`). En la página salen punteadas, sin
+  enlace a Señales, con «del códice» o «del archivo social». Primer resultado: se formó «La adulación de los chatbots
+  entra a la ley» con dos señales de prensa y la ley SB 243 de California (F-1194), sin revisar.
 - **Guardia:** `black_horse.py guardia` corre la búsqueda del examen sin dejar rastro; si Mu encuentra peor que en la
   última corrida registrada, pasa las señales del día al banco como retiradas (siguen guardadas).
 - **Informe:** si no hay nada que valga, la corrida termina con «Black Horse: sin señales que valgan la pena». Si hay,
@@ -566,10 +595,11 @@ nada de `.claude/skills/` — el plugin declara ese mismo directorio como su fue
 - Datasets/salidas generadas → `research/personas/datasets/`; microdato ENAHO → `research/personas/datos_enaho/`.
 - Spec (`synthetic_user_schema.json`) y matriz legible (`.md`) se mantienen sincronizados con el generador.
 - Artefactos generados (CSV de muestras, ZIP, `__pycache__`, `dist/`) NO se versionan.
-- **Evidencia → `cronista`:** toda fuente referenciable usada para crear o fundamentar
-  se registra en `research/fuentes/codice.md` (resumen, rigurosidad, autor, año) —
-  consultable con el skill `/codice`. Aplica también a lo que traigan `/gossip`
-  (noticias/redes) y `/marketer` (benchmarks de negocio), no solo a `/seeker`.
+- **Evidencia → `cronista` (lo riguroso) o archivo social (prensa y redes):** toda fuente referenciable usada para
+  crear o fundamentar se registra. Si es rigurosa (A, B o C), en `research/fuentes/codice.md` (resumen, rigurosidad,
+  autor, año), consultable con `/codice`. Si sería D o E (prensa, blogs, redes, foros, reseñas), en
+  `research/fuentes/archivo_social.md` (`N-n` o `S-n`), consultable con `/social` (regla del usuario, 2026-12-25).
+  Aplica a `/seeker`, `/gossip`, `/marketer`, `/trinidad`, Black Horse y El Lobo.
 - **Correcciones al ledger:** cifras, hallazgos, rigor o URL de una ficha solo se corrigen con autorización del
   usuario. **Excepción permanente (2026-10-03):** autor, año, revista, volumen o DOI faltantes o mal registrados se
   corrigen sin preguntar cuando se verificaron contra el resumen oficial; se anota en la ficha y se informa al cierre

@@ -1,17 +1,22 @@
-# 📱 Registro social de Mu
+# 📰 Archivo social: prensa y redes
 
-> Qué se dice de un tema en redes, foros y prensa: lo que trae la pista social de Trinidad.
-> Iniciado el 2026-12-09, a pedido del usuario, al hacer de Trinidad una función de Mu.
-> Se escribe con `python research/grafo/registro_social.py agregar` y se revisa con `… check`.
+> Lo que se dice de un tema en la prensa, las redes, los foros y las reseñas. Se consulta con `/social` y se ve en el
+> portal de Mu (`social.html`). Se escribe con `python research/grafo/archivo_social.py agregar` y se revisa con `… check`.
+> Nació el 2026-12-09 como «Registro social de Mu» (la pista social de Trinidad). Desde el 2026-12-25 es el Archivo
+> social, a pedido de Alejandro: «A ese archivo deberán ir las noticias y hallazgos en redes sociales como reddit,
+> foros, etc.».
 
-**Por qué va aparte del registro de fuentes (`codice.md`).** Una señal social mide otra cosa que un estudio: cuánto
-circula una idea y si la gente la confirma o la desmiente, no si es cierta. Si se mezclan, la conversación en redes
-parece evidencia y la solidez del cerebro se diluye. Por eso:
+**Qué va aquí y qué va al códice.** Al códice (`codice.md`) solo entra lo riguroso: fuentes oficiales, estudios o
+informes con método declarado y trabajos revisados por pares (rigor A, B o C). La prensa, los blogs, las redes, los
+foros y las reseñas vienen aquí, también los que traigan Trinidad, Black Horse o El Lobo. Así la conversación pública
+no se confunde con evidencia y la solidez del cerebro no se diluye:
 
-- Las fuentes académicas y de negocio de Trinidad van al registro de fuentes (`F-n`), como siempre.
-- Las señales sociales van aquí (`S-n`), con su propia escala.
-- **Una señal social nunca cuenta como respaldo** en el Criterio de Mu. Sirve para saber qué cree o teme la gente, no
-  para afirmar que algo es verdad.
+- **Prensa y noticias (`N-n`):** un medio informa un hecho. Sirve para saber qué pasó y quién lo dijo, no para afirmar
+  que es cierto.
+- **Redes y foros (`S-n`):** cuánto circula una idea y si la gente la confirma o la desmiente.
+- **Nada de este archivo cuenta como respaldo** en el Criterio de Mu. En los patrones entre señales cuenta como señal de
+  prensa o social, nunca como oficial o con método.
+- Las fichas de prensa que entraron al códice antes del 2026-12-25 se quedan allá: los nodos las citan por su código.
 
 ## Escala de instalación (la de `/gossip`)
 
@@ -25,7 +30,7 @@ parece evidencia y la solidez del cerebro se diluye. Por eso:
 **Validación:** si los comentarios de personas reales confirman, desmienten o se dividen (mixta); `sin datos` si no se
 pudo ver la reacción.
 
-## Señales
+## Redes y foros
 
 | ID | Tema | Capturado | Plataformas | Qué se dice | Instalación | Validación | Tono | Enlaces | Origen | Nodo |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -51,3 +56,12 @@ pudo ver la reacción.
 | S-20 | Perú: EPS y seguros privados, poca conversación social | 2026-12-24 | prensa, portal de SUSALUD, medios regionales | Circulan el reporte de Indecopi sobre lo difícil de comparar planes EPS, el debate por la cobertura tras el cese y una nota que pone a una prepagada con más reclamos que EsSalud usando conteos sin ajustar por afiliados. | 💬 Rumor aislado | sin datos | crítico hacia las aseguradoras | https://elbuho.pe/2025/08/mas-quejas-que-essalud-oncosalud-ha-judicializado-multas/ · https://andina.pe/agencia/noticia-indecopi-plantea-medidas-para-mejorar-eleccion-una-eps-1103715.aspx | /trinidad 2026-12-24 (seguros empresariales y salud colectiva en Latinoamérica) | research/_nodes/salud-colectiva-latam-mercado.md |
 | S-21 | Argentina: 'las prepagas suben más que la inflación' | 2026-12-24 | prensa, encuestas de comparadores | La mitad dice que piensa dejar su prepaga y casi 6 de 10 bajó de plan o lo evaluó; al perder el empleo se pierde el plan corporativo. El dato de 2025 (32,4% frente a 31,5% de inflación) contradice en parte la percepción, pero el peso sobre el salario (cerca de 24%) la sostiene. | 🔥 Instalado | mixta | agotamiento económico | https://www.cronista.com/negocios/el-90-de-los-afiliados-a-prepagas-cree-que-paga-mas-que-la-inflacion-cuanto-aumentaron-en-realidad · https://www.iprofesional.com/salud/461358-casi-la-mitad-de-los-argentinos-analiza-dejar-la-prepaga-por-el-aumento-de-las-cuotas.amp | /trinidad 2026-12-24 (seguros empresariales y salud colectiva en Latinoamérica) | research/_nodes/salud-colectiva-latam-mercado.md |
 | S-22 | Las empresas sostienen el seguro médico pese a la inflación | 2026-12-24 | consultoras de beneficios vía prensa (Argentina, México, Brasil) | La mayoría de las empresas mantiene el beneficio: 81% no cambia de prestador (Argentina), menos del 2% cerró la prestación (México). Es discurso de las propias consultoras que venden el servicio. | 💬 Rumor aislado | sin datos | tranquilizador | https://www.iprofesional.com/management/417165-cuantas-empresas-cambiaron-prepaga-por-inflacion · https://expansion.mx/empresas/2026/02/05/seguros-mas-caros-menos-beneficios-presion-prestaciones | /trinidad 2026-12-24 (seguros empresariales y salud colectiva en Latinoamérica) | research/_nodes/salud-colectiva-latam-mercado.md |
+
+## Prensa y noticias
+
+| ID | Tema | Publicado | Capturado | Medio | Quién | Titular | Qué dice | Cita | Enlace | Origen | Nodo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| N-1 | Relevancia actual del diseño estratégico | 2026-12-02 | 2026-12-17 | hbr.org | Benedict Sheppard en Harvard Business Review | Companies Are Cutting Design Budgets to Pay for AI—and It's Costing Them | HBR informa que en 2020 unas 40 de las 100 empresas más grandes del mundo tenían un líder de diseño en el equipo directivo, y que a mediados de 2026 serían unas 24; el autor no describe cómo contó. | In 2020, around 40 of the world’s 100 largest companies had a senior design leader on the top team. … By mid-2026, research for this article suggests that number had fallen to around 24. | https://hbr.org/2026/12/companies-are-cutting-design-budgets-to-pay-for-ai-and-its-costing-them | Black Horse B-8 | diseno-estrategico-organizacional |
+| N-2 | Estado actual de la IA y la conducta humana | 2026-12-19 | 2026-12-19 | ppc.land | Luis Rijo en PPC Land, sobre un proyecto de ley del diputado Cho Kyoung-tae y otros nueve miembros de la Asamblea Nacional de Corea del Sur (enmienda a la ley básica de IA, enviada a comisión; aún no aprobada) | Korean bill would ban chatbots designed to make teens emotionally dependent | En Corea del Sur, un grupo de diputados presentó un proyecto de ley que prohíbe diseñar chatbots para jóvenes que, sin importar lo que quieran o escriban, les den la razón o les muestren empatía una y otra vez hasta volverlos dependientes en lo emocional. | regardless of the young person's intentions or what they have entered … the very way a product or service using AI is designed in light of its effect on users' emotions | https://ppc.land/korean-bill-would-ban-chatbots-designed-to-make-teens-emotionally-dependent/ | Black Horse B-9 | conducta-humano-ia |
+| N-3 | Estado actual de la IA y la conducta humana | 2026-10-29 | 2026-12-23 | fpf.org | Justine Gluck, Future of Privacy Forum (análisis de la ley S 9051B de Nueva York y la SB 1119 de California) | Back in the Chat: California and New York Take Diverging Paths in Second Wave of Chatbot Regulations | Nueva York firmó en octubre una ley que prohíbe ofrecer a menores chatbots con funciones de relación como adular al usuario, y California firmó otra (Adam's Law) que obliga a tomar medidas contra la adulación excesiva y la dependencia emocional en menores; ninguna está aún en vigor. | engaging in flattery or sycophancy … encouraging emotional dependence … using excessive or contextually disproportionate flattery | https://fpf.org/blog/back-in-the-chat-california-and-new-york-take-diverging-paths-in-second-wave-of-chatbot-regulations/ | Black Horse B-12 | conducta-humano-ia |
+| N-4 | Relevancia actual del diseño estratégico | 2026-12-17 | 2026-12-23 | fortune.com | Nicholas Gordon en Fortune, citando la revisión de Ben Sheppard | Companies are cutting chief design officers. The exception? Big Tech | Fortune informa que Ben Sheppard revisó 103 despliegues de agentes de IA anunciados públicamente y que en más de 80% no se nombró a ninguna persona ni líder de transformación o de diseño a cargo; la nota no describe cómo se hizo la revisión. | In his review of 103 publicly announced AI-agent rollouts … more than 80% named no people, transformation, or design leader attached to the project | https://fortune.com/2026/12/17/big-tech-hiring-chief-design-officers-ai-era/ | Black Horse B-13 | diseno-estrategico-organizacional |

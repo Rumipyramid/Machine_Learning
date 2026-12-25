@@ -3,7 +3,8 @@
 
 Mu responde primero con lo que tiene guardado. Si el respaldo no alcanza, Trinidad investiga el tema en tres pistas
 (académica, social y de negocio) y lo que encuentre entra al cerebro: las fuentes académicas y de negocio al registro
-de fuentes (research/fuentes/codice.md) y las señales sociales al registro social (research/fuentes/registro_social.md).
+de fuentes (research/fuentes/codice.md) si son rigurosas (A, B o C), y la prensa y las señales sociales al archivo social
+(research/fuentes/archivo_social.md).
 
 Regla (la misma que usa la página "Pregúntale a Mu"):
   Obligatoria (Mu no tiene con qué responder):

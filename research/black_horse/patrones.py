@@ -22,6 +22,19 @@ Reglas fijas (diseño del 12-dic-2026, con las recomendaciones por defecto):
   · Un patrón no es respaldo: no lleva código F-n y el Criterio no lo cuenta. Solo entra a las respuestas de Mu cuando
     Alejandro lo revisó (`revisar`); hasta entonces se ve solo en la sección Patrones.
 
+Además del banco, lee lo más reciente del códice y del archivo social (pedido de Alejandro, 2026-12-25: "Cada dos días
+el mecanismo que crea los patrones en mu deberá revisar tanto el archivo social como el códice. En ambos casos solo
+revisa lo más reciente y úsalo para la creación de patrones"). Reciente = entró en los últimos 60 días (RECIENTE) y,
+en el códice, publicado este año o el anterior (un estudio viejo registrado ayer no es un hecho nuevo). Esas entradas
+no se guardan en ejes.json: se asignan en cada cálculo a los ejes de su mismo nodo con 3 palabras clave o más
+(MIN_PALABRAS_EXT) y quedan marcadas «por reglas». Cómo pesan en la regla:
+  · ficha del códice con rigor A, B o C → con método (cuenta como sólida); D, E o sin rigor → prensa
+  · prensa del archivo social (P-n) → prensa; redes y foros (S-n) → social. Nunca cuentan como oficiales ni con método.
+  · su fecha es la de entrada a Mu (el códice solo guarda el año de publicación; la prensa usa la de publicación)
+  · una ficha o entrada que ya es el registro de una señal del banco no se cuenta dos veces; tampoco una ficha marcada
+    como no vigente en fichas_meta.json
+`patrones.py quitar F-n <eje>` la saca de un eje para siempre (lista `excluidas` del eje); `asignar` la fija.
+
 Uso:
   patrones.py calcular [--hoy AAAA-MM-DD]     recalcula y escribe patrones.json y PATRONES.md
   patrones.py listar                           resumen legible
@@ -56,6 +69,10 @@ MIN_DIAS = 14
 VENTANA = 180
 HISTORICO = 90
 MIN_PALABRAS = 2      # palabras clave distintas para asignar un eje por reglas
+MIN_PALABRAS_EXT = 3  # para fichas del códice y entradas del archivo social (son muchas más: se pide más coincidencia)
+RECIENTE = 60         # días: lo que entró al códice o al archivo social en este lapso cuenta para los patrones
+DE = {"banco": "banco de señales", "codice": "códice", "prensa": "archivo social (prensa)",
+      "social": "archivo social (redes)"}
 SOLIDAS = ("oficial", "metodo")
 SENTIDOS = ("refuerza", "matiza", "contradice")
 TIPOS = {
@@ -154,21 +171,90 @@ def fuentes(grupo, origenes):
     return sorted(out, key=lambda f: f["ids"][0])
 
 
-def calcular(hasta=None, previo=None, ejes=None, todas=None):
+def _celdas(ln):
+    return [x.strip() for x in ln.strip().strip("|").split("|")]
+
+
+def externas(hasta=None, banco_ids=None):
+    """Lo más reciente del códice y del archivo social, con la forma de una señal del banco (para agrupar por eje).
+    Cada una lleva `de` (codice|prensa|social), `nodos` (los que toca) y su texto en `que`."""
+    hasta = hasta or hoy()
+    lim = (hasta - dt.timedelta(days=RECIENTE)).isoformat()
+    stems = {p.stem for p in bh.NODES.glob("*.md")}
+    todas_bh = bh.senales()
+    ya = {str(s.get("registro", "")) for s in todas_bh} | set(banco_ids or ())
+    out = []
+    meta = bh.leer_json(bh.META, {}).get("fichas", {})
+    for ln in (bh.CODICE.read_text(encoding="utf-8").splitlines() if bh.CODICE.exists() else []):
+        if not re.match(r"^\| F-\d+ \|", ln):
+            continue
+        c = _celdas(ln)
+        if len(c) < 9 or not (lim <= c[8] <= hasta.isoformat()) or c[0] in ya:
+            continue
+        m = meta.get(c[0], {})
+        if m.get("estado", "vigente") != "vigente" or m.get("duplicado_de"):
+            continue
+        anio = re.search(r"\d{4}", c[2])
+        if not anio or int(anio.group()) < hasta.year - 1:
+            continue
+        r = re.search(r"[🟢🔵🟡🟠🔴] ?([A-E])", c[4])
+        url = re.search(r"https?://[^\s)·]+", c[7])
+        nodos = sorted({x for x in re.findall(r"[a-z0-9]+(?:-[a-z0-9]+)+", c[6]) if x in stems})
+        out.append({"id": c[0], "de": "codice", "nodos": nodos, "nodo": nodos[0] if nodos else "",
+                    "solidez": "metodo" if r and r.group(1) in ("A", "B", "C") else "prensa",
+                    "rigor": r.group(1) if r else "", "fecha_publicacion": c[8], "quien": c[1],
+                    "enlace": url.group() if url else "", "que": f"{c[3]} {c[5]}", "estado": "vigente",
+                    "efecto": "", "preprint": bool(m.get("preprint"))})
+    try:
+        sys.path.insert(0, str(bh.RAIZ / "research" / "grafo"))
+        import archivo_social as AS
+        for f in AS.recientes(RECIENTE, hasta):
+            if f["id"] in ya:
+                continue
+            nodo = f.get("nodo", "").split("/")[-1].removesuffix(".md")
+            prensa = f["tipo"] == "prensa"
+            out.append({"id": f["id"], "de": "prensa" if prensa else "social", "nodos": [nodo] if nodo in stems else [],
+                        "nodo": nodo, "solidez": "prensa" if prensa else "social",
+                        "fecha_publicacion": f["publicado"] if prensa else f["capturado"],
+                        "quien": (f"{f['medio']}, {f['quien']}" if f.get("quien") else f["medio"]) if prensa else f["plataformas"],
+                        "enlace": (AS.enlaces_de(f) or [""])[0],
+                        "que": " ".join([f.get("titular", ""), f.get("que", ""), f.get("cita", "")]) if prensa
+                        else f"{f['tema']} {f['dice']}", "estado": "vigente", "efecto": "", "preprint": False})
+    except Exception as e:  # el archivo social nunca impide calcular los patrones
+        print(f"patrones: no se pudo leer el archivo social ({e})", file=sys.stderr)
+    return out
+
+
+def miembros_de(e, ext):
+    """Señales del eje: las que guarda ejes.json y las externas recientes de su nodo con suficientes palabras clave."""
+    m = dict(e.get("senales", {}))
+    fuera = set(e.get("excluidas", []))
+    for s in ext:
+        if s["id"] in m or s["id"] in fuera or e["nodo"] not in s["nodos"]:
+            continue
+        if len(puntaje(s, e)) >= MIN_PALABRAS_EXT:
+            m[s["id"]] = {"sentido": "refuerza", "por": "reglas"}
+    return m
+
+
+def calcular(hasta=None, previo=None, ejes=None, todas=None, ext=None):
     """Recalcula los patrones. Pura: no escribe nada. Devuelve el documento de patrones.json."""
     hasta = hasta or hoy()
     ejes = ejes if ejes is not None else leer_ejes()
     previo = previo if previo is not None else bh.leer_json(PATRONES, {})
     todas = todas if todas is not None else bh.banco(hasta)
+    ext = ext if ext is not None else externas(hasta, {s["id"] for s in todas})
+    for s in todas:
+        s.setdefault("de", "banco")
     origenes = ejes.get("origenes", {})
-    por_id = {s["id"]: s for s in todas}
+    por_id = {s["id"]: s for s in todas + ext}
     lim = (hasta - dt.timedelta(days=VENTANA)).isoformat()
     prev = {p["eje"]: p for p in previo.get("patrones", [])}
     usados = [int(p["id"][2:]) for p in previo.get("patrones", []) if p.get("id")]
     siguiente = max(usados + [0]) + 1
     out = []
     for e in ejes.get("ejes", []):
-        miembros = e.get("senales", {})
+        miembros = miembros_de(e, ext)
         g = [por_id[i] for i in miembros if i in por_id and por_id[i]["estado"] != "descartada"
              and por_id[i]["fecha_publicacion"] >= lim]
         g.sort(key=lambda s: (s["fecha_publicacion"], s["id"]))
@@ -176,7 +262,8 @@ def calcular(hasta=None, previo=None, ejes=None, todas=None):
             continue
         fs = fuentes(g, origenes)
         sentido = {s["id"]: miembros[s["id"]].get("sentido", "refuerza") for s in g}
-        solidas = sum(1 for s in g if s["solidez"] in SOLIDAS)
+        # Lo del archivo social nunca cuenta como sólido, venga como venga.
+        solidas = sum(1 for s in g if s["solidez"] in SOLIDAS and s.get("de", "banco") in ("banco", "codice"))
         fechas = [dt.date.fromisoformat(s["fecha_publicacion"]) for s in g]
         dias = (max(fechas) - min(fechas)).days
         una_oficial = len(fs) == 1 and all(s["solidez"] == "oficial" for s in g)
@@ -227,7 +314,7 @@ def calcular(hasta=None, previo=None, ejes=None, todas=None):
             "fuentes": fs,
             "senales": [{"id": s["id"], "fecha": s["fecha_publicacion"], "origen": origen_de(s, origenes),
                          "solidez": s["solidez"], "estado": s["estado"], "efecto": s.get("efecto", ""),
-                         "sentido": sentido[s["id"]], "preprint": bool(s.get("preprint")),
+                         "sentido": sentido[s["id"]], "preprint": bool(s.get("preprint")), "de": s.get("de", "banco"),
                          "por": miembros[s["id"]].get("por", "sesión"), "que": s["que"]} for s in g],
             "por_reglas": [s["id"] for s in g if miembros[s["id"]].get("por") == "reglas"],
             "revisado": bool(p0.get("revisado")) and bool(pid), "revisado_fecha": p0.get("revisado_fecha", ""),
@@ -429,7 +516,7 @@ def cmd_listar(a, doc=None):
 def cmd_check(a):
     d = leer_ejes()
     err, vistos = [], set()
-    ids_s = {s["id"] for s in bh.senales()}
+    ids_s = ids_conocidos()
     for e in d.get("ejes", []):
         if not re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", e.get("id", "")) or e["id"] in vistos:
             err.append(f"eje con id repetido o mal formado: {e.get('id')}")
@@ -444,6 +531,9 @@ def cmd_check(a):
             err.append(f"{e.get('id')}: afirma debe empezar con «Si …» (lo inferido va en condicional)")
         if e.get("frase_nodo") and bh.plano(e["frase_nodo"]) not in bh.plano((bh.NODES / f"{e['nodo']}.md").read_text(encoding="utf-8")):
             err.append(f"{e['id']}: frase_nodo no está tal cual en el nodo")
+        for i in e.get("excluidas", []):
+            if i not in ids_s:
+                err.append(f"{e['id']}: excluye {i}, que no existe")
         for i, m in e.get("senales", {}).items():
             if i not in ids_s:
                 err.append(f"{e['id']}: la señal {i} no existe")
@@ -478,6 +568,15 @@ def cmd_auto(a):
         print(f"{i}: " + (", ".join(es) if es else "sin eje (créale uno con patrones.py eje)"))
 
 
+def ids_conocidos():
+    """Señales del banco, fichas del códice y entradas del archivo social: lo que un eje puede nombrar."""
+    ids = {s["id"] for s in bh.senales()}
+    for p in (bh.CODICE, bh.SOCIAL):
+        if p.exists():
+            ids |= set(re.findall(r"(?m)^\| ([FNS]-\d+) \|", p.read_text(encoding="utf-8")))
+    return ids
+
+
 def un_eje(d, eid):
     e = next((e for e in d["ejes"] if e["id"] == eid), None)
     if not e:
@@ -487,16 +586,22 @@ def un_eje(d, eid):
 
 def cmd_asignar(a):
     d = leer_ejes()
-    if a.id not in {s["id"] for s in bh.senales()}:
-        sys.exit(f"no existe la señal {a.id}")
-    un_eje(d, a.eje).setdefault("senales", {})[a.id] = {"sentido": a.sentido, "por": "sesión"}
+    if a.id not in ids_conocidos():
+        sys.exit(f"no existe la señal, ficha o entrada {a.id}")
+    e = un_eje(d, a.eje)
+    e.setdefault("senales", {})[a.id] = {"sentido": a.sentido, "por": "sesión"}
+    if a.id in e.get("excluidas", []):
+        e["excluidas"].remove(a.id)
     guardar_ejes(d)
     print(f"ok: {a.id} en {a.eje} ({a.sentido}). Corre patrones.py calcular.")
 
 
 def cmd_quitar(a):
     d = leer_ejes()
-    un_eje(d, a.eje).get("senales", {}).pop(a.id, None)
+    e = un_eje(d, a.eje)
+    e.get("senales", {}).pop(a.id, None)
+    if not a.id.startswith("B-") and a.id not in e.setdefault("excluidas", []):
+        e["excluidas"].append(a.id)   # una ficha o entrada externa se asigna sola por palabras: se excluye para siempre
     guardar_ejes(d)
     print(f"ok: {a.id} fuera de {a.eje}. Corre patrones.py calcular.")
 

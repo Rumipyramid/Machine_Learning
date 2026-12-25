@@ -1,6 +1,6 @@
 ---
 name: gossiper
-description: Investigar qué se dice sobre un tema, rumor, evento, marca o persona en espacios sociales — X/Twitter, Reddit, foros, TikTok, comentarios de noticias — con el mismo ancho de banda de búsqueda que `seeker` pero restringido al registro social/mediático informal. Activar SIEMPRE que el usuario pida "qué se dice de", "busca rumores/chismes sobre", "qué opina la gente en redes sobre", "revisa reddit/twitter sobre", "hay ruido sobre X", o quiera medir percepción pública, sentimiento o viralidad. El grado de validez aquí NO es rigor académico sino la FRECUENCIA/CANTIDAD de cobertura y el volumen y tono de la validación de comentarios de personas reales. Complementa a `seeker` (que cubre lo empírico/teórico) cubriendo el chisme, la noticia viral y la reacción social. Las fuentes usadas se registran también en el ledger de `cronista`.
+description: Investigar qué se dice sobre un tema, rumor, evento, marca o persona en espacios sociales — X/Twitter, Reddit, foros, TikTok, comentarios de noticias — con el mismo ancho de banda de búsqueda que `seeker` pero restringido al registro social/mediático informal. Activar SIEMPRE que el usuario pida "qué se dice de", "busca rumores/chismes sobre", "qué opina la gente en redes sobre", "revisa reddit/twitter sobre", "hay ruido sobre X", o quiera medir percepción pública, sentimiento o viralidad. El grado de validez aquí NO es rigor académico sino la FRECUENCIA/CANTIDAD de cobertura y el volumen y tono de la validación de comentarios de personas reales. Complementa a `seeker` (que cubre lo empírico/teórico) cubriendo el chisme, la noticia viral y la reacción social. Las fuentes usadas se registran en el archivo social de Mu (`/social`), no en el códice.
 ---
 
 # Gossiper — Investigación de Espectro Social
@@ -243,19 +243,17 @@ Formato: `(Plataforma, autor/medio, fecha)`. Ejemplos:
   instalación social y la existencia de un desmentido son cosas distintas — buscar el
   segundo no invalida al primero, solo lo completa (Paso 10).
 
-## Registro en el cronista
+## Registro: archivo social (prensa y redes), no el códice
 
-Al terminar una investigación de `gossiper`, registra las fuentes usadas en el ledger de
-`cronista` (`research/fuentes/codice.md`), igual que haría cualquier otro skill
-que se apoye en evidencia externa:
+Desde el 2026-12-25 (regla del usuario) al códice (`research/fuentes/codice.md`) solo entra lo riguroso (A, B o C).
+Lo que trae `gossiper` (prensa y blogs sin método propio, redes, foros, opinión) va al **archivo social de Mu**
+(`research/fuentes/archivo_social.md`, `/social`) con `python research/grafo/archivo_social.py agregar --json …`:
+redes y foros como `S-n`, notas de prensa como `N-n`. Si una nota trae un dato con método verificable (encuesta con
+muestra, cifra oficial), registra la fuente original en el códice con `cronista`, con su rigor real.
 
-- La mayoría de las fuentes de `gossiper` caerán en los niveles **D** (prensa/blogs sin
-  método propio) o **E** (redes sociales, foros, opinión sin metodología) de la rúbrica
-  de rigurosidad de `cronista` — eso es esperado y correcto, no un defecto: `gossiper`
-  no busca rigor académico sino tracción social.
-- En el campo **Resumen breve**, incluye el dato de frecuencia/validación que motivó el
+- La mayoría de lo que encuentra `gossiper` sería **D** o **E** en la rúbrica de `cronista`: por eso no va al códice.
+  Es esperado y correcto: `gossiper` no busca rigor académico sino tracción social.
+- En `dice` o `que`, incluye el dato de frecuencia/validación que motivó el
   registro (p. ej. *"8 medios cubrieron el rumor en 5 días; comentarios de Reddit en su
-  mayoría lo desmienten"*), para que quien lea el ledger después entienda por qué se
-  registró una fuente de rigor bajo.
-- Si el mismo rumor/tema ya tiene entradas previas en el ledger, deduplica y actualiza
-  el campo *Usado en / fundamenta* en vez de crear filas nuevas.
+  mayoría lo desmienten"*), para que quien lea el archivo después entienda por qué circula.
+- El archivo social no duplica enlaces: si el mismo rumor ya tiene entrada, no crees otra.

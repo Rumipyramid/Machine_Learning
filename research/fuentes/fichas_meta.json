@@ -21177,8 +21177,8 @@
    "temas": [
     "clima"
    ],
-   "estado": "no_usar_como_dato",
-   "reemplazada_por": null,
+   "estado": "reemplazada",
+   "reemplazada_por": "F-1537",
    "duplicado_de": null,
    "preprint": false,
    "coyuntura": false,
@@ -21190,6 +21190,165 @@
     "nota",
     "preprint",
     "reemplazada_por"
+   ]
+  },
+  "F-1533": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "ia",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "nota": "Señal B-2 de Black Horse enviada al registro en la revisión semanal el 2026-12-25: se leyó la página para confirmar la cita, no el documento completo.",
+   "revisado": [
+    "lectura",
+    "nota",
+    "preprint"
+   ]
+  },
+  "F-1534": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": true,
+   "revisar_antes": "2027-12-25",
+   "nota": "Señal B-3 de Black Horse enviada al registro en la revisión semanal el 2026-12-25: se leyó la página para confirmar la cita, no el documento completo.",
+   "revisado": [
+    "lectura",
+    "nota",
+    "preprint"
+   ]
+  },
+  "F-1535": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "ia",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "nota": "Señal B-4 de Black Horse enviada al registro en la revisión semanal el 2026-12-25: se leyó la página para confirmar la cita, no el documento completo.",
+   "revisado": [
+    "lectura",
+    "nota",
+    "preprint"
+   ]
+  },
+  "F-1536": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "ia",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "nota": "Señal B-5 de Black Horse enviada al registro en la revisión semanal el 2026-12-25: se leyó la página para confirmar la cita, no el documento completo.",
+   "revisado": [
+    "lectura",
+    "nota",
+    "preprint"
+   ]
+  },
+  "F-1537": {
+   "lectura": "fragmento",
+   "contexto": "peru",
+   "temas": [
+    "clima"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": true,
+   "revisar_antes": "2027-12-25",
+   "nota": "Señal B-6 de Black Horse enviada al registro en la revisión semanal el 2026-12-25: se leyó la página para confirmar la cita, no el documento completo.",
+   "revisado": [
+    "lectura",
+    "nota",
+    "preprint"
+   ]
+  },
+  "F-1538": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "ia",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "nota": "Señal B-7 de Black Horse enviada al registro en la revisión semanal el 2026-12-25: se leyó la página para confirmar la cita, no el documento completo.",
+   "revisado": [
+    "lectura",
+    "nota",
+    "preprint"
+   ]
+  },
+  "F-1539": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "salud",
+    "diseno",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "nota": "Señal B-10 de Black Horse enviada al registro en la revisión semanal el 2026-12-25: se leyó la página para confirmar la cita, no el documento completo.",
+   "revisado": [
+    "lectura",
+    "nota",
+    "preprint"
+   ]
+  },
+  "F-1540": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "ia",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "nota": "Señal B-11 de Black Horse enviada al registro en la revisión semanal el 2026-12-25: se leyó la página para confirmar la cita, no el documento completo.",
+   "revisado": [
+    "lectura",
+    "nota",
+    "preprint"
    ]
   }
  }

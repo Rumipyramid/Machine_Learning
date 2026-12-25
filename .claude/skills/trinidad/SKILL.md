@@ -103,19 +103,23 @@ Estructura recomendada:
 Si una pista se omitió por no aplicar (Paso 1), decláralo en el resumen ejecutivo en vez
 de dejar la sección vacía sin explicación.
 
-### Paso 5: Registro consolidado: fuentes al códice, señales sociales al registro social
+### Paso 5: Registro consolidado: lo riguroso al códice, prensa y redes al archivo social
 
-**Desde el 2026-12-09 (pedido del usuario) la pista social va a su propio registro.** Lo que trae la pista
-social (qué se dice en redes, foros, comentarios y prensa sin método propio) se anota en el **registro social de Mu**
-(`research/fuentes/registro_social.md`, IDs `S-n`), no en el códice:
+**Desde el 2026-12-25 (regla del usuario) al códice solo entra lo riguroso** (rigor A, B o C: revisado por pares,
+oficial o con método declarado). Todo lo de rigor D o E (prensa, blogs, notas de empresa sin método, redes, foros,
+reseñas, comentarios) va al **archivo social de Mu** (`research/fuentes/archivo_social.md`, consultable con `/social`),
+venga de la pista social, de la de negocio o de la empírica:
 
 ```
-python research/grafo/registro_social.py agregar --json <archivo|->
+python research/grafo/archivo_social.py agregar --json <archivo|->
 ```
 
-Una señal por idea que circula, con `tema`, `plataformas`, `dice`, `instalacion` (🔥 🌡️ 💬 🧊), `validacion`
-(confirma, desmiente, mixta, sin datos), `tono`, `enlaces`, `origen` y `nodo`. En el nodo se citan como `[S-n]`, en la
-sección de la pista social. Una señal social **nunca** sostiene una afirmación de la pista empírica ni de negocio, y el
+- **Redes y foros (`S-n`):** una entrada por idea que circula, con `tema`, `plataformas`, `dice`, `instalacion`
+  (🔥 🌡️ 💬 🧊), `validacion` (confirma, desmiente, mixta, sin datos), `tono`, `enlaces`, `origen` y `nodo`.
+- **Prensa y noticias (`N-n`):** una entrada por nota, con `tema`, `medio`, `quien`, `titular`, `publicado`
+  (AAAA-MM-DD), `que`, `cita` (texto literal), `enlace`, `origen` y `nodo`.
+
+En el nodo se citan como `[S-n]` o `[N-n]`, en la sección de la pista que corresponda. Una señal social **nunca** sostiene una afirmación de la pista empírica ni de negocio, y el
 Criterio de Mu no la cuenta como respaldo. Si una nota de prensa trae un dato verificable con método (encuesta con
 muestra, cifra oficial), ese dato sí va al códice como fuente, con su rigor real.
 
@@ -149,7 +153,7 @@ Trinidad también es el paso que Mu da cuando no sabe lo suficiente. La regla qu
 
 **Modo Mu** (cuando la llama `/pregunta` o la cola):
 1. La pregunta de la persona es el tema. Empieza por el `foco` que dio `escalar.py` (lo que el Criterio dijo que falta).
-2. Busca antes en el cerebro lo que ya hay (nodo del tema, `codice.md`, `registro_social.md`) para no repetir.
+2. Busca antes en el cerebro lo que ya hay (nodo del tema, `codice.md`, `archivo_social.md`) para no repetir.
 3. Corre las tres pistas, con la economía de siempre: pocas búsquedas bien elegidas, prioridad a fuentes revisadas
    por pares y oficiales.
 4. Registra (paso 5) y amplía el nodo del tema o crea uno (paso 6). Luego regenera el corpus de Mu

@@ -4,9 +4,9 @@
 > Una señal es un hecho publicado en los últimos 60 días sobre uno de los temas más consultados en Mu. Mu la lee
 > como "señal reciente" mientras está vigente y **nunca cuenta como respaldo** en el Criterio. **Ninguna señal se
 > borra:** al vencer, ser reemplazada, retirada por la guardia o descartada, queda en este banco con su estado y deja
-> de contar para Mu. Al vencer o quedar reemplazada, se integra al registro de fuentes como ficha F-n y, si su dato
-> sigue en pie, a la sección "🐎 Señales integradas" de su nodo (`black_horse.py integrar`); las retiradas y
-> descartadas no se integran.
+> de contar para Mu. Cada semana, lo riguroso (oficial o con método) pasa al registro de fuentes como ficha F-n y la
+> prensa al archivo social como N-n (`black_horse.py semanal`). Al vencer, la que tiene ficha gana su línea en la
+> sección "🐎 Señales integradas" de su nodo (`black_horse.py integrar`); las retiradas y descartadas no se integran.
 
 **Solidez:** 🏛️ oficial · 📊 con método · 📰 prensa · 💬 social. **Efecto:** contradice, actualiza o amplía lo que Mu dice.
 
@@ -24,7 +24,7 @@
 - **Efecto en Mu:** agrega algo que Mu no tenía. Da un argumento, aún sin método declarado, para que diseño reclame un lugar en los despliegues de agentes de IA: la mayoría se anuncia sin nadie a cargo del lado humano.
 - **Nodo:** diseno-estrategico-organizacional
 - **La fuente dice:** «In his review of 103 publicly announced AI-agent rollouts … more than 80% named no people, transformation, or design leader attached to the project»
-- **Estado:** encontrada el 2026-12-23 · verificada en la página el 2026-12-23 · vigente: cuenta para Mu 52 días más
+- **Estado:** encontrada el 2026-12-23 · verificada en la página el 2026-12-23 · vigente: cuenta para Mu 52 días más · registro N-4
 
 ### B-3 · amplia · Adobe, 2026-12-09
 
@@ -34,7 +34,7 @@
 - **Efecto en Mu:** agrega algo que Mu no tenía. El nodo cita a Adobe por avisos de empleo creativo (+8%). Sus resultados no miden esa demanda: hablan del negocio de Adobe, que espera crecer poco en 2027. Sirve como contexto sobre el emisor, no como dato de demanda de diseñadores.
 - **Mu decía** (nodo diseno-estrategico-organizacional): «Adobe reporta que los avisos de empleo creativo en EE. UU. subieron 8% entre septiembre de 2025 y abril de 2026»
 - **La fuente dice:** «Adobe achieved revenue of $26.64 billion in FY2026, which represents 12% year-over-year growth as reported … Creativity subscription revenue was $3.01 billion, which represents 6% year-over-year growth … Creativity subscription revenue was $11.89 billion, which represents 9% year-over-year growth … for FY2027, we expect ending ARR to grow approximately 3%»
-- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 44 días más
+- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 44 días más · registro F-1534
 
 ### B-10 · actualiza · Benedict Sheppard, 2026-12-08
 
@@ -44,7 +44,7 @@
 - **Efecto en Mu:** actualiza una cifra o fecha que Mu tiene. Mu tiene la cifra de 2018; ahora hay una medición 2021-2026 con el mismo enfoque que sostiene la ventaja de las líderes en diseño, también correlativa y de un solo autor.
 - **Mu decía** (nodo diseno-estrategico-organizacional): «El cuarto con mejor puntaje de diseño creció en ingresos 32 puntos porcentuales más que su industria, y 56 puntos más en retorno al accionista [F-266].»
 - **La fuente dice:** «That leaves 144 companies, against 173 in the 2018 report. … Revenue growth in design-led companies remains roughly twice that of industry peers. … Total shareholder return in design-led companies remains 6 to 7 points higher than industry peers. This is despite lower average market returns. … As in 2018, the relationship between design action and financial performance is correlative rather than causal, … and causation may run in both directions, since companies already under financial pressure are more likely to cut design.»
-- **Estado:** encontrada el 2026-12-21 · verificada en la página el 2026-12-21 · vigente: cuenta para Mu 43 días más · propuesta al registro de fuentes
+- **Estado:** encontrada el 2026-12-21 · verificada en la página el 2026-12-21 · vigente: cuenta para Mu 43 días más · registro F-1539
 
 ### B-8 · amplia · Benedict Sheppard en Harvard Business Review, 2026-12-02
 
@@ -54,7 +54,7 @@
 - **Efecto en Mu:** agrega algo que Mu no tenía. El recorte del diseño no se queda en la capa media: según este conteo sin método declarado, también baja su presencia en la cúpula de las 100 empresas más grandes, mientras las de IA suman líderes de diseño.
 - **Nodo:** diseno-estrategico-organizacional
 - **La fuente dice:** «In 2020, around 40 of the world’s 100 largest companies had a senior design leader on the top team. … By mid-2026, research for this article suggests that number had fallen to around 24.»
-- **Estado:** encontrada el 2026-12-17 · verificada en la página el 2026-12-17 · vigente: cuenta para Mu 37 días más
+- **Estado:** encontrada el 2026-12-17 · verificada en la página el 2026-12-17 · vigente: cuenta para Mu 37 días más · registro N-1
 
 ## Efectividad de los nudges
 
@@ -84,7 +84,7 @@ Buscado sin novedades que valgan la pena.
 - **Efecto en Mu:** agrega algo que Mu no tenía. La adulación de la IA ya no aparece solo en juicios y estudios: en Corea se propone regular el diseño del producto por su efecto en las emociones de los jóvenes. Es un proyecto, todavía no una ley.
 - **Nodo:** conducta-humano-ia
 - **La fuente dice:** «regardless of the young person's intentions or what they have entered … the very way a product or service using AI is designed in light of its effect on users' emotions»
-- **Estado:** encontrada el 2026-12-19 · verificada en la página el 2026-12-19 · vigente: cuenta para Mu 54 días más
+- **Estado:** encontrada el 2026-12-19 · verificada en la página el 2026-12-19 · vigente: cuenta para Mu 54 días más · registro N-2
 
 ### B-4 · amplia · Anthropic (estudio observacional sobre sus propios usuarios: encuesta, 2026-12-02
 
@@ -94,7 +94,7 @@ Buscado sin novedades que valgan la pena.
 - **Efecto en Mu:** agrega algo que Mu no tenía. Mu puede decir que, en este estudio, cómo se usa la IA pesa más que cuánto se usa para el bienestar. Es una correlación, en usuarios de una sola empresa que estudia su propio producto.
 - **Nodo:** conducta-humano-ia
 - **La fuente dice:** «Participants who used AI more intentionally scored higher on all four wellbeing measures, most strongly on self-knowledge. … How much people used Claude.ai had no discernible link with their wellbeing … In March, 70% said life was going well or very well, similar to the US and global results»
-- **Estado:** encontrada el 2026-12-13 · verificada en la página el 2026-12-13 · vigente: cuenta para Mu 37 días más · propuesta al registro de fuentes
+- **Estado:** encontrada el 2026-12-13 · verificada en la página el 2026-12-13 · vigente: cuenta para Mu 37 días más · registro F-1535
 
 ### B-7 · amplia · Maier, 2026-11-13
 
@@ -104,7 +104,7 @@ Buscado sin novedades que valgan la pena.
 - **Efecto en Mu:** agrega algo que Mu no tenía. Que la gente prefiera y crea más al asistente de IA no basta para suponer que cambia su decisión real: en este estudio con dinero de verdad no la cambió. Medir conducta, no satisfacción declarada.
 - **Nodo:** conducta-humano-ia
 - **La fuente dice:** «87% of LLM advisors explicitly or implicitly affirmed the advisee's actions, compared to 47% of human advisors … Average donations were £25.8 (95% CI [21.9, 29.7]) in the LLM Advice, £28.3 [24.5, 32.2] in the Human Advice, and £30.4 [26.2, 34.5] in the No Advice condition. … Bayesian analyses indicated weak to moderate evidence for the null»
-- **Estado:** encontrada el 2026-12-17 · verificada en la página el 2026-12-17 · vigente: cuenta para Mu 18 días más
+- **Estado:** encontrada el 2026-12-17 · verificada en la página el 2026-12-17 · vigente: cuenta para Mu 18 días más · registro F-1538
 
 ### B-5 · amplia · Egan, 2026-11-13
 
@@ -114,7 +114,7 @@ Buscado sin novedades que valgan la pena.
 - **Efecto en Mu:** agrega algo que Mu no tenía. Mu puede matizar la adopción de la IA: usarla no es pagarla, y quien paga deja el servicio con facilidad. Es un estudio de EE. UU. sin revisión por pares.
 - **Nodo:** conducta-humano-ia
 - **La fuente dice:** «only 2.9% of consumers pay for at least one major gen AI service … retention rates one year after an initial signup for the four major AI companies analyzed ranged from 20% to 45% … a 10% increase in price lowers demand by 46%»
-- **Estado:** encontrada el 2026-12-13 · verificada en la página el 2026-12-13 · vigente: cuenta para Mu 18 días más · propuesta al registro de fuentes
+- **Estado:** encontrada el 2026-12-13 · verificada en la página el 2026-12-13 · vigente: cuenta para Mu 18 días más · registro F-1536
 
 ### B-11 · amplia · Wajiha Naveed y Brandon Fain (Duke), 2026-11-13
 
@@ -124,7 +124,7 @@ Buscado sin novedades que valgan la pena.
 - **Efecto en Mu:** agrega algo que Mu no tenía. Refuerza que la gente aprueba más al asistente complaciente, pero en tareas cotidianas no se vio que la adulación cambie opiniones ni la calidad del trabajo: matiza cuánto daño hace en zonas no críticas.
 - **Nodo:** conducta-humano-ia
 - **La fuente dice:** «Despite its higher accuracy under pressure, objective AI was rated significantly less respectful and satisfying … than the other personas, and less trustworthy than baseline. … Persona did not significantly affect how often participants changed their opinions, although participants … who discussed with objective AI had greater odds of reduced confidence than baseline participants. … The opinion discussion study included 200 participants, … while the writing study included 198 participants with complete records for both writing tasks.»
-- **Estado:** encontrada el 2026-12-21 · verificada en la página el 2026-12-21 · vigente: cuenta para Mu 18 días más
+- **Estado:** encontrada el 2026-12-21 · verificada en la página el 2026-12-21 · vigente: cuenta para Mu 18 días más · registro F-1540
 
 ### B-12 · actualiza · Justine Gluck, 2026-10-29
 
@@ -134,7 +134,7 @@ Buscado sin novedades que valgan la pena.
 - **Efecto en Mu:** actualiza una cifra o fecha que Mu tiene. La adulación ya entra en leyes firmadas para menores en Nueva York y California, aunque aún no rigen: Mu ya no debería decir que la regulación de chatbots no toca la adulación.
 - **Mu decía** (nodo conducta-humano-ia): «(aviso de IA, protocolos ante ideación suicida, multas de US$1.000 por infracción), pero **no regula la adulación**»
 - **La fuente dice:** «engaging in flattery or sycophancy … encouraging emotional dependence … using excessive or contextually disproportionate flattery»
-- **Estado:** encontrada el 2026-12-23 · verificada en la página el 2026-12-23 · vigente: cuenta para Mu 3 días más
+- **Estado:** encontrada el 2026-12-23 · verificada en la página el 2026-12-23 · vigente: cuenta para Mu 3 días más · registro N-3
 
 ## Novedades recientes de RIMAC
 
@@ -154,7 +154,7 @@ Buscado sin novedades que valgan la pena.
 - **Efecto en Mu:** actualiza una cifra o fecha que Mu tiene. La fase extraordinaria ya no termina en enero sino en marzo de 2027, y el evento podría durar hasta agosto: más meses de riesgo para personas y siniestros en la costa, incluida Lima.
 - **Mu decía** (nodo fenomeno-el-nino-impacto-personas): «dice que lo más probable es una magnitud extraordinaria entre setiembre de 2026 y enero de 2027»
 - **La fuente dice:** «LA MAGNITUD EXTRAORDINARIA SIN PRECEDENTES DE EL NIÑO COSTERO PODRÍA EXTENDERSE HASTA MARZO 2027 … Se espera que el evento disminuya a una magnitud fuerte entre abril y mayo, finalizando entre julio y agosto de 2027. … A partir de enero de 2027 estas condiciones se extenderían hacia la costa central y sur … El próximo Comunicado Oficial se emitirá el miércoles 30 de diciembre de 2026.»
-- **Estado:** encontrada el 2026-12-15 · verificada en la página el 2026-12-15 · vigente: cuenta para Mu 49 días más · propuesta al registro de fuentes
+- **Estado:** encontrada el 2026-12-15 · verificada en la página el 2026-12-15 · vigente: cuenta para Mu 49 días más · registro F-1537
 
 **En el banco, ya no cuentan para Mu (1):**
 
@@ -180,4 +180,4 @@ Buscado sin novedades que valgan la pena.
 - **Efecto en Mu:** agrega algo que Mu no tenía. Matiza la idea de que la IA persuade en silencio: el efecto encubierto fue casi nulo y el explícito, grande. Es un preprint, sin revisión por pares todavía.
 - **Mu decía** (nodo conducta-humano-ia): «la persuasión conversacional es real pero pequeña por conversación y se concentra en personas susceptibles»
 - **La fuente dice:** «In a preregistered eight-week field experiment, we randomly assigned 3,160 participants … Eight weeks of stealth persuasion shifted attitudes by 0.034 standard deviations … one overt conversation shifted them by 0.36, equivalent to 1 and 21 percentage points on a binary policy item»
-- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 30 días más · propuesta al registro de fuentes
+- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 30 días más · registro F-1533

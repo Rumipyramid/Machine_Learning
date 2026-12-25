@@ -87,6 +87,13 @@ conclusión. Asigna un nivel y justifícalo en una línea.
 | **D** | 🟠 Baja | **Prensa, blogs corporativos o fuentes secundarias** que citan a otros sin método propio. | Notas de Infobae, blogs de bancos/marcas, agregadores de mercado. |
 | **E** | 🔴 Débil | **Opinión sin metodología**, dato sin origen verificable, contenido anónimo o de fecha desconocida. | Posts de opinión, foros, afirmaciones sin respaldo. |
 
+**Qué entra al códice (regla del usuario, 2026-12-25): solo A, B o C.** Una fuente que sería D (prensa, blogs, notas
+sin método) o E (redes, foros, opinión) no se registra aquí: va al **archivo social de Mu**
+(`research/fuentes/archivo_social.md`, `/social`) con `python research/grafo/archivo_social.py agregar --json …` (prensa
+como `N-n`, redes y foros como `S-n`). Si una nota de prensa cita un dato primario fuerte, registra en el códice la
+fuente primaria con su rigor real y la nota en el archivo social. Las fichas D y E anteriores a esa fecha se quedan
+donde están (los nodos las citan). `archivo_social.py check` avisa si entra al códice una ficha nueva que no es rigurosa.
+
 Reglas de la rúbrica:
 - Si una fuente **secundaria** (D) cita un dato **primario** fuerte, lo ideal es
   registrar la fuente primaria. Si solo tienes la secundaria, califícala como D y

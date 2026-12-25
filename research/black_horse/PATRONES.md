@@ -4,9 +4,17 @@
 
 Un patrón se forma cuando **3 señales o más** sobre la misma afirmación (eje), de **2 fuentes independientes** (o una sola fuente oficial que se repite), con **al menos 1 oficial o con método**, se separan **14 días o más**, dentro de **180 días**. Un patrón no es respaldo: el Criterio no lo cuenta y solo entra a las respuestas de Mu cuando Alejandro lo revisa.
 
-## Formados (0)
+## Formados (1)
 
-Ninguno.
+### P-1 · La adulación de los chatbots entra a la ley
+
+- **Tipo:** Fuentes independientes llegan a lo mismo por caminos distintos
+- **Muestran:** 3 señales de 3 fuentes independientes, entre el 29 de octubre de 2026 y el 19 de diciembre de 2026 (1 oficial o con método): B-12, F-1194, B-9.
+- **Inferimos:** Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.
+- **Mu dice hoy:** «no regula la adulación»
+- **Fuentes:** Legislaturas de Nueva York y California (B-12); Cho Kyoung-tae y otros diputados de Corea del Sur (B-9); techcrunch.com (F-1194)
+- **Agrupadas por reglas de palabras, sin revisar:** F-1194
+- **Revisado por Alejandro:** todavía no (no entra a las respuestas de Mu)
 
 ## En formación (4)
 
@@ -27,14 +35,14 @@ Ninguno.
 - **Le falta:** 1 señal más sobre lo mismo; 1 fuente independiente más; una señal oficial o con método (la prensa sola no forma patrón).
 - **Fuentes:** Benedict Sheppard (B-8, B-13)
 
-### La adulación de los chatbots entra a la ley
+### La demanda de trabajo creativo y de sus herramientas
 
 - **Tipo:** Fuentes independientes llegan a lo mismo por caminos distintos
-- **Muestran:** 2 señales de 2 fuentes independientes, entre el 29 de octubre de 2026 y el 19 de diciembre de 2026 (ninguna oficial ni con método): B-12, B-9.
-- **Si se forma o se sostiene:** Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.
-- **Le falta:** 1 señal más sobre lo mismo; una señal oficial o con método (la prensa sola no forma patrón).
-- **Mu dice hoy:** «no regula la adulación»
-- **Fuentes:** Legislaturas de Nueva York y California (B-12); Cho Kyoung-tae y otros diputados de Corea del Sur (B-9)
+- **Muestran:** 2 señales de 1 fuente independiente, entre el 8 de diciembre de 2026 y el 9 de diciembre de 2026 (2 oficiales o con método): F-1149, B-3.
+- **Si se forma o se sostiene:** Si se sostiene, la demanda de trabajo creativo crecería despacio, según lo que muestran sus herramientas y avisos de empleo.
+- **Le falta:** 1 señal más sobre lo mismo; 1 fuente independiente más; que las señales se separen al menos 14 días (hoy 1).
+- **Fuentes:** adobe.com (F-1149, B-3)
+- **Agrupadas por reglas de palabras, sin revisar:** F-1149
 
 ### La gente prefiere a la IA que le da la razón, pero eso cambia poco lo que hace
 
@@ -52,14 +60,13 @@ Ninguno.
 
 Ninguno.
 
-## Semillas (6)
+## Semillas (5)
 
 Ejes con una sola señal: todavía no comparan nada.
 
 - Cuánto persuade una conversación con IA (B-2)
 - Cómo se usa la IA pesa más que cuánto se usa para el bienestar (B-4)
 - La IA cede ante la insistencia aunque el daño sea claro (B-14)
-- La demanda de trabajo creativo y de sus herramientas (B-3)
 - Las empresas líderes en diseño siguen rindiendo más (B-10)
 - Usar la IA no es pagarla (B-5)
 

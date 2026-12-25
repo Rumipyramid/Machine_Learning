@@ -17,17 +17,20 @@ con su estado calculado; `para_mu()` da solo las vigentes. `restaurar` deshace r
 
 Mientras está vigente, Mu la lee como "señal reciente" en el corpus y nunca cuenta como respaldo en el Criterio.
 
-Al salir del panel (regla de Alejandro, 2026-12-25: "Al salir del panel de señales intégralas al códice y a mu"):
-cuando una señal vence o queda reemplazada, `integrar` la registra como ficha F-n en el registro de fuentes
-(research/fuentes/codice.md, con sus metadatos en fichas_meta.json) y, si sigue en pie, agrega una línea en la sección
-"🐎 Señales integradas" de su nodo. Sigue en el banco con su estado; queda marcada `integrada`. No se integran:
-  retirada / descartada   la guardia o una persona la sacaron: no entra como conocimiento
-  social                  ya tiene su S-n en el registro social; lo social no va al registro de fuentes
+Al códice solo lo riguroso (regla de Alejandro, 2026-12-25: "Tú debes revisar cada semana la bóveda de señales y
+enviar solo los documentos rigurosos al códice"). Riguroso = oficial o con método, o rigor A, B o C fijado al verificar.
+La prensa va al archivo social (research/fuentes/archivo_social.md, N-n) y lo social ya tiene su S-n allí:
+  semanal        la revisión de cada semana: propone (o con --aplicar ejecuta) a dónde va cada señal aún sin destino.
+                 Rigurosa → ficha F-n en el registro de fuentes (codice.md y fichas_meta.json); prensa → N-n en el
+                 archivo social. Se puede excluir una señal, mandarla al archivo social o fijarle el rigor.
+  integrar       al salir del panel (regla del mismo día: "Al salir del panel de señales intégralas al códice y a mu"):
+                 una señal vencida con ficha F-n gana su línea en la sección "🐎 Señales integradas" de su nodo; la que
+                 nadie ruteó todavía se rutea con la misma regla. No se integran las retiradas ni las descartadas.
 Una reemplazada entra al registro marcada para no usarse como dato (su cifra quedó vieja) y sin línea en el nodo;
 cuando la que la reemplazó se integre, su ficha pasa a "reemplazada por" la nueva. El rigor sale de la solidez
-(oficial B, con método C, prensa D) salvo que la señal traiga `rigor` fijado al verificarla. La integración nunca
-reescribe el texto del nodo: si la señal contradice o actualiza una frase que sigue igual, la línea lo dice para que
-Alejandro decida si se corrige. No escribe en los archivos de El Lobo.
+(oficial B, con método C) salvo que la señal traiga `rigor` fijado al verificarla. La integración nunca reescribe el
+texto del nodo: si la señal contradice o actualiza una frase que sigue igual, la línea lo dice para que Alejandro
+decida si se corrige. No escribe en los archivos de El Lobo.
 
 Solo stdlib.
 
@@ -44,8 +47,12 @@ Solo stdlib.
   banco [--tema T] [--json]  todas las señales con su estado (vigentes y las que ya no cuentan para Mu)
   descartar B-n --motivo …   la deja en el banco como descartada; ya no cuenta para Mu
   restaurar B-n              vuelve a contarla para Mu si aún no vence (deshace reemplazada, retirada o descartada)
-  integrar [--prueba]        integra al registro de fuentes y a su nodo las señales que salieron del panel (vencidas o
-                             reemplazadas) y aún no se integraron. `entrega` lo corre solo. --prueba: solo dice qué haría
+  semanal [--dias 7] [--json] [--aplicar] [--decision ARCHIVO]
+                             revisión semanal: a dónde va cada señal sin destino (códice si es rigurosa, archivo social
+                             si es prensa). Sin --aplicar solo propone. ARCHIVO: {"excluir": [...], "a_social": [...],
+                             "rigor": {"B-n": "A"}} con lo que decidió quien revisó
+  integrar [--prueba]        al salir del panel: línea en el nodo para las señales con ficha F-n que vencieron, y
+                             ruteo de las que nadie ruteó. `entrega` lo corre solo. --prueba: solo dice qué haría
   check                      valida senales.json (lo corre la CI)
   md                         regenera SENALES.md
 """
@@ -67,7 +74,7 @@ TEMAS = BH / "temas.json"
 ESTADO = BH / "estado.json"
 NODES = RAIZ / "research" / "_nodes"
 BACKLOG = RAIZ / "research" / "garaje" / "backlog_temas.md"
-SOCIAL = RAIZ / "research" / "fuentes" / "registro_social.md"
+SOCIAL = RAIZ / "research" / "fuentes" / "archivo_social.md"
 EXAMEN = RAIZ / "research" / "grafo" / "examen"
 CODICE = RAIZ / "research" / "fuentes" / "codice.md"
 META = RAIZ / "research" / "fuentes" / "fichas_meta.json"
@@ -75,8 +82,8 @@ ALMA = RAIZ / "research" / "alma.md"
 SECCION = "## 🐎 Señales integradas"
 INTEGRAN = ("vencida", "reemplazada")              # salidas del panel que se integran
 RIGOR = {"oficial": ("B", "🔵 B", "fuente oficial"),
-         "metodo": ("C", "🟡 C", "estudio o informe con método declarado, sin revisión por pares verificada"),
-         "prensa": ("D", "🟠 D", "prensa que informa el hecho, sin método propio")}
+         "metodo": ("C", "🟡 C", "estudio o informe con método declarado, sin revisión por pares verificada")}
+RIGUROSO = ("A", "B", "C")                          # lo único que entra al códice (regla del 2026-12-25)
 RIGOR_ETIQ = {"A": "🟢 A", "B": "🔵 B", "C": "🟡 C", "D": "🟠 D", "E": "🔴 E"}
 
 VENTANA = 60          # días: una señal más vieja no entra, y sale de Mu al cumplirlos
@@ -348,9 +355,9 @@ def validar(s, todas, nuevo=True):
     if len(s["que"]) > 320 or len(s["que_cambia"]) > 260:
         err.append("que (≤320) o que_cambia (≤260) es demasiado largo")
     if s["solidez"] == "social" and s.get("registro") not in ids_sociales():
-        err.append("una señal social necesita su S-n en el registro social (registro_social.py agregar)")
-    if s.get("registro") and not re.match(r"^(S|F)-\d+$", s["registro"]):
-        err.append("registro debe ser S-n o F-n")
+        err.append("una señal social necesita su S-n en el archivo social (archivo_social.py agregar)")
+    if s.get("registro") and not re.match(r"^(S|F|N)-\d+$", s["registro"]):
+        err.append("registro debe ser F-n (códice), N-n o S-n (archivo social)")
     otras = [x for x in todas if x.get("id") != s.get("id")]
     if any(x["enlace"] == s["enlace"] for x in otras):
         err.append("ese enlace ya está guardado como señal")
@@ -622,7 +629,24 @@ def sacar_de_mu(razon):
     sys.exit(1)
 
 
-# ---------- al salir del panel: al registro de fuentes y a Mu ----------
+# ---------- a dónde va cada señal: códice (lo riguroso) o archivo social (prensa y redes) ----------
+def riguroso(s):
+    """Regla del 2026-12-25: al códice solo entra lo oficial, con método o revisado por pares (rigor A, B o C)."""
+    if s.get("rigor") in RIGOR_ETIQ:
+        return s["rigor"] in RIGUROSO
+    return s["solidez"] in ("oficial", "metodo")
+
+
+def destino(s):
+    """codice | archivo (prensa que va como N-n) | social (ya tiene su S-n) | hecho (ya tiene ficha o entrada)."""
+    reg = str(s.get("registro", ""))
+    if reg[:2] in ("F-", "N-") or (reg.startswith("S-") and s["solidez"] != "social"):
+        return "hecho"
+    if s["solidez"] == "social":
+        return "social"
+    return "codice" if riguroso(s) else "archivo"
+
+
 def por_integrar(hasta=None):
     """Señales que salieron del panel (vencidas o reemplazadas) y aún no se integraron."""
     return [s for s in banco(hasta) if s["estado"] in INTEGRAN and not s.get("integrada")]
@@ -648,23 +672,30 @@ def _rigor(s):
 
 
 def _fila(fid, s, estado_salida, desde):
+    """Fila del códice. estado_salida: vencida | reemplazada (salió del panel) o vigente (revisión semanal)."""
     letra, etiq, razon = _rigor(s)
     pre = "; preprint, sin revisión por pares" if s.get("preprint") else ""
     ver = (f"se confirmó la cita en la página el {s['verificada']}" if s.get("verificada")
            else "la cita no se confirmó en la página")
     titulo = s.get("titulo") or f"(título no registrado) {s['que'][:90]}"
-    salida = ("venció en el panel" if estado_salida == "vencida"
-              else f"quedó reemplazada por {s.get('reemplazada_por') or 'otra señal'}")
-    uso = (f"`research/_nodes/{s['nodo']}.md` § 🐎 Señales integradas · señal {s['id']} de Black Horse "
-           f"(publicada {s['fecha_publicacion']}, {salida} el {desde}; integrada {hoy().isoformat()})")
-    if estado_salida == "reemplazada":
+    if estado_salida == "vigente":
+        uso = (f"señal {s['id']} de Black Horse sobre el nodo `{s['nodo']}`, enviada al registro en la revisión semanal "
+               f"del {hoy().isoformat()} (publicada {s['fecha_publicacion']}; gana su línea en el nodo al salir del panel)")
+    elif estado_salida == "reemplazada":
         uso = (f"señal {s['id']} de Black Horse, sin línea en el nodo `{s['nodo']}` porque su dato quedó viejo "
-               f"(publicada {s['fecha_publicacion']}, {salida} el {desde}; integrada {hoy().isoformat()})")
+               f"(publicada {s['fecha_publicacion']}, quedó reemplazada por {s.get('reemplazada_por') or 'otra señal'} "
+               f"el {desde}; integrada {hoy().isoformat()})")
+    else:
+        uso = (f"`research/_nodes/{s['nodo']}.md` § 🐎 Señales integradas · señal {s['id']} de Black Horse "
+               f"(publicada {s['fecha_publicacion']}, venció en el panel el {desde}; integrada {hoy().isoformat()})")
     tema = (nombre_tema(s["tema_id"]) if any(f["tema_id"] == s["tema_id"] for f in leer_json(TEMAS, {}).get("temas", []))
             else s["nodo"].replace("-", " "))
     resumen = (f"[🐎 Señal · {tema}] {s['que']} La fuente dice: «{s['cita'][:400]}»"
                if s.get("cita") else f"[🐎 Señal · {tema}] {s['que']}")
-    rig = f"{etiq} — {razon} (regla de Black Horse por solidez{pre}); {ver}, no se leyó el documento completo"
+    regla = "fijado al verificar la señal" if s.get("rigor") in RIGOR_ETIQ else "regla de Black Horse por solidez"
+    rig = f"{etiq} — {razon} ({regla}{pre}); {ver}, no se leyó el documento completo"
+    if razon == "fijado al verificar la señal":
+        rig = f"{etiq} — rigor fijado al verificar la señal{pre}; {ver}, no se leyó el documento completo"
     c = [fid, s["quien"], s["fecha_publicacion"][:4], titulo, rig, resumen, uso, s["enlace"], hoy().isoformat()]
     return "| " + " | ".join(celda(x) for x in c) + " |", f"{etiq}"
 
@@ -716,8 +747,9 @@ def _meta(fid, s, estado_salida, por_ficha):
     e = FM.por_regla(fid, r, {})
     if re.search(r"\.gob\.pe/|\.pe/", s["enlace"]):
         e["contexto"] = "peru"
+    cuando = "enviada al registro en la revisión semanal" if estado_salida == "vigente" else "integrada"
     e.update({"lectura": "fragmento", "preprint": bool(s.get("preprint")),
-              "nota": f"Señal {s['id']} de Black Horse integrada el {hoy().isoformat()}: se leyó la página para confirmar "
+              "nota": f"Señal {s['id']} de Black Horse {cuando} el {hoy().isoformat()}: se leyó la página para confirmar "
                       f"la cita, no el documento completo."})
     rev = ["lectura", "preprint", "nota"]
     if estado_salida == "reemplazada":
@@ -730,8 +762,46 @@ def _meta(fid, s, estado_salida, por_ficha):
     return e
 
 
+def _a_archivo(s, prueba=False):
+    """La señal de prensa como entrada N-n del archivo social. Devuelve el N-n (o el que ya tenía su enlace)."""
+    sys.path.insert(0, str(RAIZ / "research" / "grafo"))
+    import archivo_social as AS
+    previo = next((f["id"] for f in AS.filas("prensa") if f["enlace"] == s["enlace"]), None)
+    if previo or prueba:
+        return previo or "N-?"
+    medio = re.sub(r"^https?://(www\.)?", "", s["enlace"]).split("/")[0]
+    tema = (nombre_tema(s["tema_id"]) if any(f["tema_id"] == s["tema_id"] for f in leer_json(TEMAS, {}).get("temas", []))
+            else s["nodo"].replace("-", " "))
+    res = AS.agregar({"tipo": "prensa", "tema": tema, "medio": medio, "quien": s["quien"], "titular": s.get("titulo", ""),
+                      "publicado": s["fecha_publicacion"], "capturado": s.get("encontrada") or hoy().isoformat(),
+                      "que": s["que"], "cita": s.get("cita", ""), "enlace": s["enlace"],
+                      "origen": f"Black Horse {s['id']}", "nodo": s["nodo"]}, salir=False)
+    return res[0][0] or next(f["id"] for f in AS.filas("prensa") if f["enlace"] == s["enlace"])
+
+
+def _escribir_fichas(filas, metas, por_ficha, todas, lineas):
+    """Agrega filas al códice y sus metadatos a fichas_meta.json; apunta las fichas «no usar» a la que las reemplazó."""
+    if filas:
+        CODICE.write_text(_fichas_codice().rstrip("\n") + "\n" + "\n".join(filas) + "\n", encoding="utf-8")
+    if not (metas or por_ficha):
+        return
+    M = json.loads(META.read_text(encoding="utf-8"))
+    F = M["fichas"]
+    for fid, (s, est) in metas.items():
+        F[fid] = _meta(fid, s, est, por_ficha)
+    for s in todas:
+        vieja, nueva = s.get("registro"), por_ficha.get(s.get("reemplazada_por"))
+        e = F.get(vieja or "")
+        if e and s.get("integrada") and nueva and e.get("estado") == "no_usar_como_dato" and nueva in _fichas_codice():
+            e.update({"estado": "reemplazada", "reemplazada_por": nueva})
+            e["revisado"] = sorted(set(e.get("revisado", [])) | {"estado", "reemplazada_por"})
+            lineas.append(f"  {vieja} pasa a reemplazada por {nueva}")
+    M["fichas"] = dict(sorted(F.items(), key=lambda kv: int(kv[0][2:])))
+    META.write_text(json.dumps(M, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 def integrar(prueba=False, hasta=None):
-    """Integra al registro de fuentes y a Mu las señales que salieron del panel. Devuelve líneas para el informe."""
+    """Al salir del panel. Devuelve líneas para el informe."""
     pend = por_integrar(hasta)
     if not pend:
         return []
@@ -740,20 +810,29 @@ def integrar(prueba=False, hasta=None):
     txt = _fichas_codice()
     n = _max_ficha(txt)
     por_ficha = {s["id"]: s["registro"] for s in todas if str(s.get("registro", "")).startswith("F-")}
-    lineas, filas, metas, nodos = [], [], {}, set()
+    lineas, filas, metas = [], [], {}
     for b in sorted(pend, key=lambda x: int(x["id"][2:])):
         s, est, desde = porid[b["id"]], b["estado"], b["desde"]
         info = {"fecha": hoy().isoformat(), "salida": est, "ficha": None, "nodo": False}
-        if s["solidez"] == "social":
-            info["nota"] = "lo social no va al registro de fuentes; queda su registro social " + (s.get("registro") or "")
-            lineas.append(f"  {s['id']}: social, queda en el registro social (no va al registro de fuentes)")
-        elif str(s.get("registro", "")).startswith("F-"):
-            fid = s["registro"]
-            info["ficha"] = fid
+        dst = destino(s)
+        reg = str(s.get("registro", ""))
+        if dst == "social":
+            info["nota"] = "lo social no va al registro de fuentes; queda en el archivo social como " + (reg or "S-n")
+            lineas.append(f"  {s['id']}: social, queda en el archivo social (no va al registro de fuentes)")
+        elif reg.startswith("N-") or dst == "archivo":
+            pid = reg if reg.startswith("N-") else _a_archivo(s, prueba)
+            info["archivo"] = pid
+            info["nota"] = f"prensa: queda en el archivo social como {pid}; no va al registro de fuentes ni al nodo"
+            if not prueba:
+                s["registro"] = pid
+            lineas.append(f"  {s['id']}: prensa, al archivo social como {pid} (no va al registro de fuentes)")
+        elif reg.startswith("F-"):
+            info["ficha"] = reg
             if not prueba and est == "vencida":
                 t_n = (NODES / f"{s['nodo']}.md").read_text(encoding="utf-8")
-                info["nodo"] = fid in t_n or _agregar_al_nodo(s["nodo"], fid, _linea_nodo(fid, _rigor_ficha(fid), s, t_n))
-            lineas.append(f"  {s['id']}: ya estaba en el registro como {fid}")
+                info["nodo"] = reg in t_n or _agregar_al_nodo(s["nodo"], reg, _linea_nodo(reg, _rigor_ficha(reg), s, t_n))
+            lineas.append(f"  {s['id']}: ya estaba en el registro como {reg}"
+                          + (", con su línea en el nodo" if est == "vencida" else ""))
         else:
             n += 1
             fid = f"F-{n}"
@@ -767,8 +846,6 @@ def integrar(prueba=False, hasta=None):
                 if not prueba:
                     t_n = (NODES / f"{s['nodo']}.md").read_text(encoding="utf-8")
                     info["nodo"] = _agregar_al_nodo(s["nodo"], fid, _linea_nodo(fid, etiq, s, t_n))
-                    if info["nodo"]:
-                        nodos.add(s["nodo"])
                 lineas.append(f"  {s['id']} → {fid} ({etiq}) y una línea en el nodo {s['nodo']}")
             else:
                 lineas.append(f"  {s['id']} → {fid} ({etiq}), marcada para no usarse como dato: la dejó vieja "
@@ -778,31 +855,113 @@ def integrar(prueba=False, hasta=None):
             s["integrada"] = info
     if prueba:
         return ["(prueba) " + x.strip() for x in lineas]
-    if filas:
-        CODICE.write_text(txt.rstrip("\n") + "\n" + "\n".join(filas) + "\n", encoding="utf-8")
-    if metas or por_ficha:
-        M = json.loads(META.read_text(encoding="utf-8"))
-        F = M["fichas"]
-        for fid, (s, est) in metas.items():
-            F[fid] = _meta(fid, s, est, por_ficha)
-        # una ficha que quedó como "no usar" esperando a la que la reemplazó: ahora apunta a ella
-        for s in todas:
-            vieja, nueva = s.get("registro"), por_ficha.get(s.get("reemplazada_por"))
-            e = F.get(vieja or "")
-            if e and s.get("integrada") and nueva and e.get("estado") == "no_usar_como_dato" and nueva in _fichas_codice():
-                e.update({"estado": "reemplazada", "reemplazada_por": nueva})
-                e["revisado"] = sorted(set(e.get("revisado", [])) | {"estado", "reemplazada_por"})
-                lineas.append(f"  {vieja} pasa a reemplazada por {nueva}")
-        M["fichas"] = dict(sorted(F.items(), key=lambda kv: int(kv[0][2:])))
-        META.write_text(json.dumps(M, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    _escribir_fichas(filas, metas, por_ficha, todas, lineas)
     guardar_json(SENALES, todas)
     escribir_md()
-    return [f"integradas al registro de fuentes y a Mu: {len(pend)}"] + lineas
+    return [f"salieron del panel e integradas: {len(pend)}"] + lineas
 
 
 def cmd_integrar(a):
     out = integrar(prueba=a.prueba)
     print("\n".join(out) if out else "nada por integrar: ninguna señal salió del panel sin integrarse")
+
+
+# ---------- revisión semanal de la bóveda de señales ----------
+def semanal(dias=7, aplicar=False, decision=None, hasta=None):
+    """Propone (o con aplicar=True ejecuta) a dónde va cada señal del banco que todavía no tiene destino.
+    `decision`: {"excluir": [B-n], "a_social": [B-n], "rigor": {B-n: A-E}} con lo que decidió quien revisó.
+    Devuelve un dict con la propuesta y, si aplicó, lo que hizo."""
+    hasta = hasta or hoy()
+    decision = decision or {}
+    excluir, a_social = set(decision.get("excluir", [])), set(decision.get("a_social", []))
+    rig = {k: v for k, v in decision.get("rigor", {}).items() if v in RIGOR_ETIQ}
+    desde = (hasta - dt.timedelta(days=dias)).isoformat()
+    todas = senales()
+    porid = {s["id"]: s for s in todas}
+    est = {b["id"]: b for b in banco(hasta)}
+    filas_p, hechas, nuevas_semana = [], [], 0
+    for s in sorted(todas, key=lambda x: int(x["id"][2:])):
+        b = est[s["id"]]
+        if b["estado"] in ("retirada", "descartada"):
+            continue
+        semana = s.get("encontrada", "") >= desde
+        nuevas_semana += semana
+        if s["id"] in rig:
+            s = {**s, "rigor": rig[s["id"]]}
+        d = destino(s)
+        if d == "hecho" and not semana:
+            continue
+        if s["id"] in a_social and d == "codice":
+            d = "archivo"
+        filas_p.append({"id": s["id"], "estado": b["estado"], "solidez": s["solidez"], "rigor": s.get("rigor", ""),
+                        "preprint": bool(s.get("preprint")), "destino": d, "registro": s.get("registro", ""),
+                        "de_la_semana": semana, "excluida": s["id"] in excluir, "quien": s["quien"],
+                        "fecha_publicacion": s["fecha_publicacion"], "enlace": s["enlace"], "que": s["que"]})
+    out = {"fecha": hasta.isoformat(), "dias": dias, "senales_de_la_semana": nuevas_semana, "propuesta": filas_p,
+           "codice_no_riguroso": [], "hecho": []}
+    try:
+        sys.path.insert(0, str(RAIZ / "research" / "grafo"))
+        import archivo_social as AS
+        out["codice_no_riguroso"] = AS.codice_no_riguroso()
+    except Exception:
+        pass
+    if not aplicar:
+        return out
+    txt = _fichas_codice()
+    n = _max_ficha(txt)
+    por_ficha = {s["id"]: s["registro"] for s in todas if str(s.get("registro", "")).startswith("F-")}
+    filas, metas, lineas = [], {}, []
+    for f in filas_p:
+        if f["excluida"] or f["destino"] not in ("codice", "archivo"):
+            continue
+        s = porid[f["id"]]
+        if f["id"] in rig:
+            s["rigor"] = rig[f["id"]]
+        ruteo = {"fecha": hasta.isoformat(), "por": "revisión semanal", "destino": f["destino"]}
+        if f["destino"] == "codice":
+            n += 1
+            fid = f"F-{n}"
+            estado_salida = f["estado"] if f["estado"] in INTEGRAN else "vigente"
+            fila, etiq = _fila(fid, s, estado_salida, est[s["id"]]["desde"])
+            filas.append(fila)
+            metas[fid] = (s, estado_salida)
+            s["registro"] = por_ficha[s["id"]] = ruteo["ficha"] = fid
+            hechas.append(f"  {s['id']} → {fid} ({etiq}) en el registro de fuentes")
+        else:
+            pid = _a_archivo(s)
+            s["registro"] = ruteo["archivo"] = pid
+            hechas.append(f"  {s['id']} → {pid} en el archivo social (prensa)")
+        s["ruteo"] = ruteo
+    _escribir_fichas(filas, metas, por_ficha, todas, lineas)
+    guardar_json(SENALES, todas)
+    escribir_md()
+    out["hecho"] = hechas + lineas + integrar(hasta=hasta)   # las que ya salieron del panel ganan su línea en el nodo
+    return out
+
+
+def cmd_semanal(a):
+    dec = json.loads(Path(a.decision).read_text(encoding="utf-8")) if a.decision else None
+    r = semanal(a.dias, a.aplicar, dec)
+    if a.json:
+        print(json.dumps(r, ensure_ascii=False, indent=1))
+        return
+    nombre = {"codice": "al códice (rigurosa)", "archivo": "al archivo social (prensa)",
+              "social": "ya está en el archivo social (redes)", "hecho": "ya tiene destino"}
+    print(f"revisión semanal al {r['fecha']}: {r['senales_de_la_semana']} señales nuevas en {r['dias']} días")
+    for f in r["propuesta"]:
+        marca = " [excluida esta vez]" if f["excluida"] else ""
+        extra = (f" rigor {f['rigor']}" if f["rigor"] else "") + (" preprint" if f["preprint"] else "")
+        print(f"  {f['id']} · {f['solidez']}{extra} · {f['estado']} · {nombre[f['destino']]}{marca}"
+              f"{' · ' + f['registro'] if f['registro'] else ''} · {f['quien'][:60]}")
+    if not r["propuesta"]:
+        print("  nada pendiente: todas las señales ya tienen destino")
+    if r["codice_no_riguroso"]:
+        print("aviso: fichas del códice que no son rigurosas y entraron después de la regla (decide si se mueven): "
+              + ", ".join(f"{m['id']} ({m['rigor']})" for m in r["codice_no_riguroso"]))
+    for x in r["hecho"]:
+        print(x)
+    if not a.aplicar and any(f["destino"] in ("codice", "archivo") and not f["excluida"] for f in r["propuesta"]):
+        print("para ejecutarla: black_horse.py semanal --aplicar [--decision <archivo>]")
 
 
 def cmd_check(a):
@@ -905,9 +1064,9 @@ def escribir_md():
 > Una señal es un hecho publicado en los últimos {VENTANA} días sobre uno de los temas más consultados en Mu. Mu la lee
 > como "señal reciente" mientras está vigente y **nunca cuenta como respaldo** en el Criterio. **Ninguna señal se
 > borra:** al vencer, ser reemplazada, retirada por la guardia o descartada, queda en este banco con su estado y deja
-> de contar para Mu. Al vencer o quedar reemplazada, se integra al registro de fuentes como ficha F-n y, si su dato
-> sigue en pie, a la sección "🐎 Señales integradas" de su nodo (`black_horse.py integrar`); las retiradas y
-> descartadas no se integran.
+> de contar para Mu. Cada semana, lo riguroso (oficial o con método) pasa al registro de fuentes como ficha F-n y la
+> prensa al archivo social como N-n (`black_horse.py semanal`). Al vencer, la que tiene ficha gana su línea en la
+> sección "🐎 Señales integradas" de su nodo (`black_horse.py integrar`); las retiradas y descartadas no se integran.
 
 **Solidez:** {" · ".join(v.split(" (")[0] for v in SOLIDEZ.values())}. **Efecto:** contradice, actualiza o amplía lo que Mu dice.
 
@@ -938,6 +1097,8 @@ def main():
     p.set_defaults(f=cmd_descartar)
     p = sp.add_parser("restaurar"); p.add_argument("id"); p.set_defaults(f=cmd_restaurar)
     p = sp.add_parser("integrar"); p.add_argument("--prueba", action="store_true"); p.set_defaults(f=cmd_integrar)
+    p = sp.add_parser("semanal"); p.add_argument("--dias", type=int, default=7); p.add_argument("--json", action="store_true")
+    p.add_argument("--aplicar", action="store_true"); p.add_argument("--decision"); p.set_defaults(f=cmd_semanal)
     sp.add_parser("md").set_defaults(f=lambda a: (escribir_md(), print("ok: SENALES.md")))
     a = ap.parse_args()
     a.f(a)

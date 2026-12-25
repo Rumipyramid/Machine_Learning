@@ -104,5 +104,31 @@ t11 = t3 + [s("B-3", "2026-12-09", "oficial", "Adobe", "https://sec.gov/a")]
 al = P.alertas(t11, {"origenes": {}}, "2026-06-01")
 caso("alerta de eco cuando un origen concentra la mitad", al and al[0]["ids"] == ["B-8", "B-10", "B-13"])
 
+# 12. Lo reciente del códice y del archivo social entra por palabras clave; lo social nunca cuenta como sólido.
+def x(i, fecha, de, solidez, quien, que, nodos=("n",)):
+    return {"id": i, "de": de, "nodos": list(nodos), "nodo": nodos[0] if nodos else "", "fecha_publicacion": fecha,
+            "solidez": solidez, "quien": quien, "enlace": f"https://{quien.lower().replace(' ', '')}.org/x", "que": que,
+            "estado": "vigente", "efecto": "", "preprint": False}
+E12 = {"origenes": {}, "ejes": [{"id": "e", "nodo": "n", "nombre": "Eje", "afirma": "Si …",
+                                 "palabras": ["adulacion", "chatbot", "ley", "menores"], "senales": {"B-1": {"sentido": "refuerza", "por": "sesión"}}}]}
+b12 = [s("B-1", "2026-11-01", "prensa", "Diario Uno")]
+ext = [x("S-9", "2026-11-20", "social", "metodo", "Foro Dos", "chatbot con adulacion a menores en un hilo"),  # mal marcado a propósito
+       x("N-9", "2026-11-25", "prensa", "prensa", "Medio Tres", "nueva ley sobre chatbot y menores"),
+       x("F-99", "2026-12-05", "codice", "metodo", "Autora Cuatro", "estudio de adulacion de un chatbot y la ley"),
+       x("F-98", "2026-12-05", "codice", "metodo", "Autora Cinco", "adulacion chatbot ley", nodos=("otro",)),
+       x("F-97", "2026-12-06", "codice", "metodo", "Autora Seis", "solo habla de chatbot")]
+d12 = P.calcular(D("2026-12-24"), {}, copy.deepcopy(E12), copy.deepcopy(b12), ext)
+p12 = d12["patrones"][0]
+ids12 = {q["id"] for q in p12["senales"]}
+caso("entran las externas de su nodo con 3 palabras clave", ids12 == {"B-1", "S-9", "N-9", "F-99"})
+caso("una ficha de otro nodo o con pocas palabras no entra", "F-98" not in ids12 and "F-97" not in ids12)
+caso("lo del archivo social nunca cuenta como sólido; la ficha rigurosa del códice sí", p12["solidas"] == 1)
+caso("se forma con la ficha rigurosa del códice", p12["estado"] == "formado")
+caso("las externas quedan marcadas por reglas y con su origen", set(p12["por_reglas"]) == {"S-9", "N-9", "F-99"}
+     and {q["id"]: q["de"] for q in p12["senales"]}["F-99"] == "codice")
+e12b = copy.deepcopy(E12); e12b["ejes"][0]["excluidas"] = ["F-99"]
+p12b = P.calcular(D("2026-12-24"), {}, e12b, copy.deepcopy(b12), ext)["patrones"][0]
+caso("sin la ficha del códice, prensa y redes solas no forman patrón", p12b["estado"] != "formado" and p12b["solidas"] == 0)
+
 print(f"\n{total[0] - len(fallas)} de {total[0]} bien")
 sys.exit(1 if fallas else 0)

@@ -7,6 +7,7 @@ Ensambla en `dist/pages/` (ignorado por git vía `dist/`):
   - `grafo.html`        Visor interactivo del grafo de conocimiento (temas, entregables y fuentes)
   - `relaciones.html`   Visor del grafo semántico de entidades y tensiones
   - `mu_guia.html`      Arquitectura e identidad visual del sistema
+  - `social.html`       Archivo social: prensa y redes (/social)
   - `bolsillo.html`     Mu de bolsillo (si `preguntar/build_bolsillo.py` o `mu-bolsillo.html` existe en la rama)
   - `lapuerta/`         Simulador interactivo por reglas de consumidores sintéticos de seguros (Perú)
   - `buenas-mierdas/`   Archivo 3D (si se pasa `--buenas-mierdas <dist_dir>`). No es parte de Mu: se publica en su
@@ -447,6 +448,18 @@ def main():
             "desc": "Diagrama de las seis capas del segundo cerebro (investigación, registro, temas, grafo, panel y auditoría) y reglas de diseño industrial de Mu.",
             "href": "mu_guia.html",
             "cta": "VER ARQUITECTURA",
+        })
+
+    # 5 bis. Archivo social: prensa y redes (/social). Lo que circula; nunca respaldo.
+    social_py = HERE / "archivo_social.py"
+    if social_py.exists():
+        run_step([py, social_py, "html", "--out", out_dir / "social.html"])
+        tools.append({
+            "title": "Archivo Social",
+            "tag": "PRENSA · REDES · FOROS",
+            "desc": "Noticias y conversación en redes, foros y reseñas sobre los temas de Mu. Al códice solo entra lo riguroso; esto sirve para saber qué circula y nunca respalda una respuesta.",
+            "href": "social.html",
+            "cta": "ABRIR ARCHIVO",
         })
 
     # 6. Simulador La Puerta (reglas)
