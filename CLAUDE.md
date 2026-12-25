@@ -398,9 +398,12 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
   del teclado; primero las vigentes y al final las que ya no cuentan; los días se recalculan en el navegador con la fecha
   de hoy. Las que ya no cuentan salen en un bloque aparte, «Fuera de vigencia», con su estado (reemplazada, vencida,
   retirada por la guardia o descartada); nunca entran al aviso bajo una respuesta. Bajo una respuesta que buscó en un
-  nodo con señales vigentes sale un aviso de borde discontinuo («fuera del respaldo») que lleva al panel. Para que una
-  señal nueva aparezca: guardar en `senales.json`, `python research/grafo/preguntar/build_corpus.py` y republicar
-  `mu-corpus.json` (solo ese archivo) en el artefacto.
+  nodo con señales vigentes sale un aviso de borde discontinuo («fuera del respaldo») que lleva al panel. **Después de
+  cada guardado** (regla del usuario, 2026-12-25: los patrones se actualizan solos con cada señal), la sesión que guarda
+  pone al día Pregúntale a Mu: `python research/grafo/preguntar/build_corpus.py`, baja el `mu-corpus.json` en vivo del
+  artefacto, corre `python research/grafo/preguntar/parchar_senales.py <en_vivo.json> <salida.json>` (cambia solo
+  señales, patrones y sus fragmentos; conserva el conocimiento interno cifrado) y vuelve a subir solo `mu-corpus.json`.
+  GitHub Pages y Mu web se reconstruyen solos con cada push a `main`.
 - **Patrones (pedido del usuario, 2026-12-24):** `research/black_horse/patrones.py` vive detrás de cualquier interfaz:
   lee el banco entero (vigentes y fuera de vigencia, salvo las descartadas, hasta 180 días), lo agrupa por **eje**
   (`ejes.json`: una afirmación concreta, con su nodo, las palabras clave y su frase del nodo si la cambia) y escribe
@@ -413,9 +416,15 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
   condicional («Si …»). **No es respaldo**: sin código F-n, el Criterio no lo cuenta, y solo entra a las respuestas de
   Mu cuando Alejandro lo revisa (`patrones.py revisar P-n`, solo a pedido suyo). `entrega` asigna eje a cada señal
   nueva (el que trae en `ejes`, o por palabras clave, marcado «por reglas») y origen (`origen`), recalcula y suma al
-  aviso los patrones que se forman, cambian de tipo o caen. Además avisa cuando un mismo origen concentra la mitad o
-  más de las señales de un nodo (eco). La página muestra la sección «Patrones» bajo Señales (`senales.patrones` en
-  `mu-corpus.json`); la revisión de los lunes lista los formados sin revisar. Pruebas: `prueba_patrones.py`.
+  aviso los patrones que se forman, cambian de tipo o caen; también recalculan `senal`, `descartar`, `restaurar` y la
+  guardia, y `build_corpus.py` los calcula al momento (sin escribir) para que cuente el paso del tiempo. Además avisa
+  cuando un mismo origen concentra la mitad o más de las señales de un nodo (eco). La página muestra la sección
+  «Patrones» bajo Señales (`senales.patrones` en `mu-corpus.json`) como **manchas** (2026-12-25, pedido del usuario):
+  tamaño por cantidad de señales, condensación por cuántos mínimos cumple (gotas sueltas, relleno pálido y borde
+  punteado mientras se forma; amarillo sólido al formarse; borde marcado si se revisó; gris si quedó fuera de vigencia),
+  un punto por señal, la señal más nueva entra a su mancha, quietas con reducir movimiento; al tocar una se abre su
+  detalle, y debajo van una leyenda y la lista en texto. La revisión de los lunes lista los formados sin revisar.
+  Pruebas: `prueba_patrones.py`.
 - **Guardia:** `black_horse.py guardia` corre la búsqueda del examen sin dejar rastro; si Mu encuentra peor que en la
   última corrida registrada, pasa las señales del día al banco como retiradas (siguen guardadas).
 - **Informe:** si no hay nada que valga, la corrida termina con «Black Horse: sin señales que valgan la pena». Si hay,

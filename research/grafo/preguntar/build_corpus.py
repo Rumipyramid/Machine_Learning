@@ -162,13 +162,27 @@ def senales_panel(titulos):
     return {"ventana": ventana, "temas": out_t, "lista": out_s, "banco": out_b, "patrones": patrones_panel(titulos)}
 
 
+def patrones_al_dia():
+    """Los patrones calculados en el momento con el banco y los ejes de hoy (research/black_horse/patrones.py), para que
+    el paso del tiempo (histórico a los 90 días, ventana de 180) cuente aunque no haya entrado una señal. Conserva los
+    códigos P-n y las revisiones de patrones.json; no escribe nada. Si falla, usa patrones.json tal cual."""
+    try:
+        sys.path.insert(0, str(ROOT / "research" / "black_horse"))
+        import patrones as _pt
+        return _pt.calcular(previo=_pt.bh.leer_json(_pt.PATRONES, {}))
+    except Exception:
+        try:
+            return json.loads((ROOT / "research" / "black_horse" / "patrones.json").read_text(encoding="utf-8"))
+        except Exception:
+            return None
+
+
 def patrones_panel(titulos):
     """Datos de la sección «Patrones» (bajo Señales): lo que calculó research/black_horse/patrones.py y quedó en
     patrones.json. Un patrón no es respaldo y viaja aparte de los fragmentos. Las semillas (una sola señal) solo se
     cuentan."""
-    try:
-        doc = json.loads((ROOT / "research" / "black_horse" / "patrones.json").read_text(encoding="utf-8"))
-    except Exception:
+    doc = patrones_al_dia()
+    if not doc:
         return None
     campos = ("eje", "id", "nodo", "nombre", "afirma", "frase_nodo", "tipo", "estado", "desde", "faltan", "n",
               "n_fuentes", "solidas", "dias", "preprints", "primera", "ultima", "fuentes", "senales", "por_reglas", "revisado")
@@ -184,9 +198,8 @@ def patrones_panel(titulos):
 def patrones_black_horse(titulos):
     """Patrones formados y revisados por Alejandro como fragmentos del nodo que tocan, para que Mu pueda decir «varias
     señales recientes sugieren…». Nunca llevan código F-n: el Criterio no los cuenta como respaldo."""
-    try:
-        doc = json.loads((ROOT / "research" / "black_horse" / "patrones.json").read_text(encoding="utf-8"))
-    except Exception:
+    doc = patrones_al_dia()
+    if not doc:
         return []
     out = []
     for p in doc.get("patrones", []):

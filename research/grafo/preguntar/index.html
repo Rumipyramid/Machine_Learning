@@ -1,5 +1,5 @@
 <title>Pregúntale a Mu</title>
-<meta name="claude:search" content="Buscador de preguntas a un segundo cerebro de investigación sobre diseño, conducta, seguros y Perú. Se escribe o se dicta una pregunta y la página responde citando fuentes, con un nivel de respaldo y un panel de señales recientes. Estilo brutalista en blanco y negro.">
+<meta name="claude:search" content="Buscador de preguntas a un segundo cerebro de investigación sobre diseño, conducta, seguros y Perú. Se escribe o se dicta una pregunta y la página responde citando fuentes, con un nivel de respaldo, un panel de señales recientes y los patrones que forman, dibujados como manchas. Estilo sobrio en blanco y negro con amarillo.">
 <style>
 /* Layout: una columna. Arriba: MU, cifras, pregunta y sugerencias en rejilla. Cada respuesta se lee en orden fijo:
    01 respuesta, 02 criterio (lo más directo), respaldo medido, dónde buscó, otras miradas. Registro (backlog e impacto)
@@ -469,6 +469,59 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
 .pt-inf b{display:block;font:700 12px var(--display);letter-spacing:.04em;text-transform:uppercase;margin-bottom:2px}
 .pt-nota{margin:8px 0 0;font-size:12px;color:var(--g2);max-width:72ch}
 @media (max-width:600px){.pt-req{grid-template-columns:repeat(2,minmax(0,1fr))}.pt-req li:nth-child(2){border-right:0}.pt-req li:nth-child(-n+2){border-bottom:1px solid var(--hair)}.pt-nom{font-size:17px}}
+/* Patrones como manchas (2026-12-25): amarillo de señales en relleno plano, sin degradados ni sombras, líneas finas. */
+#patrones{--am:#ffe500}
+.pt-hoy{margin:0;padding:12px 16px;font-size:15px;max-width:none;border-bottom:1px solid var(--hair)}
+.pt-campo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-bottom:1px solid var(--hair)}
+@media (min-width:900px){.pt-campo{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pt-campo>div{min-width:0;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);margin:0 -1px -1px 0}
+.pt-m{all:unset;box-sizing:border-box;cursor:pointer;display:grid;justify-items:center;gap:2px;width:100%;padding:10px 10px 14px;text-align:center;min-height:44px}
+.pt-m:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
+.pt-m{position:relative}.pt-m.on:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--fg)}.pt-m.on .pt-m-n{text-decoration:underline;text-underline-offset:3px}
+.pt-svg{width:100%;max-width:190px;height:auto;display:block;overflow:visible}
+.pt-m-n{font:600 14px/1.3 var(--sans);max-width:24ch}
+.pt-m-e{font-size:12px;color:var(--g2)}
+.pt-forma{fill:var(--am);fill-opacity:var(--op);stroke:var(--fg);stroke-width:1;vector-effect:non-scaling-stroke}
+.e-en_formacion .pt-forma{stroke-dasharray:3 4}
+.e-formado .pt-forma{stroke-width:1.5}
+.e-revisado_demo .pt-forma{stroke-width:3.5}
+.fuera .pt-forma{fill:var(--g3);fill-opacity:.5;stroke:var(--g2);stroke-dasharray:1 4}
+.fuera{opacity:.55}
+.pt-gota{fill:var(--am);fill-opacity:var(--op);stroke:var(--fg);stroke-width:1;stroke-dasharray:2 3;vector-effect:non-scaling-stroke}
+.pt-dot{fill:var(--fg)}
+.e-formado .pt-dot,.e-revisado_demo .pt-dot{fill:#000}
+.pt-dot.vieja{fill:none;stroke:var(--fg);stroke-width:1.2;vector-effect:non-scaling-stroke}
+@media (prefers-reduced-motion:no-preference){
+  .pt-blob{transform-origin:100px 100px;animation:pt-resp 7s ease-in-out infinite alternate}
+  .pt-campo>div:nth-child(2n) .pt-blob{animation-duration:9s}.pt-campo>div:nth-child(3n) .pt-blob{animation-duration:11s;animation-direction:alternate-reverse}
+  .pt-dot.llega{animation:pt-llega 1.6s cubic-bezier(.2,.7,.2,1) .4s both}
+  .pt-campo .pt-blob{animation:pt-contrae 1.4s ease-out 1.4s both,pt-resp 8s ease-in-out 2.8s infinite alternate}
+}
+@keyframes pt-resp{from{transform:scale(1) rotate(0)}to{transform:scale(1.035) rotate(4deg)}}
+@keyframes pt-llega{from{transform:translate(var(--dx),var(--dy));opacity:0}30%{opacity:1}to{transform:none;opacity:1}}
+@keyframes pt-contrae{0%{transform:scale(1)}40%{transform:scale(.93)}100%{transform:scale(1)}}
+.pt-det{border-bottom:1px solid var(--fg)}
+.pt-det .pt-card{border-bottom:0}
+.pt-ley{list-style:none;margin:0;padding:8px 10px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;border-bottom:1px solid var(--hair)}
+.pt-ley li{display:grid;justify-items:center;text-align:center;gap:2px;font-size:12px;color:var(--g2);min-width:0}
+.pt-ley .pt-svg{max-width:56px}
+.pt-ley .pt-ley-t{grid-column:1/-1;text-align:left;justify-items:start;padding:4px 6px 2px}
+.pt-ley .pt-blob{animation:none}
+.pt-lista summary{list-style:none;cursor:pointer;padding:10px 16px;font:700 15px var(--display);display:flex;justify-content:space-between;gap:10px;min-height:44px;align-items:center}
+.pt-lista summary::-webkit-details-marker{display:none}
+.pt-lista summary:before{content:"▸";margin-right:6px}.pt-lista[open] summary:before{content:"▾"}
+.pt-lista summary small{font:12px var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--g2);margin-left:auto}
+.pt-lista summary:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
+.pt-lista ol{margin:0;padding:0 16px 12px 34px;font-size:14px}
+.pt-lista li{margin:0 0 6px}
+@media (max-width:600px){.pt-ley{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Noche: el amarillo transparente sobre negro se ve oliva; la mancha en formación queda oscura con borde amarillo. */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pt-forma,:root:not([data-theme="light"]) .pt-gota{fill-opacity:calc(var(--op) * .4);stroke:var(--am)}
+  :root:not([data-theme="light"]) .e-formado .pt-forma,:root:not([data-theme="light"]) .e-revisado_demo .pt-forma{fill-opacity:1;stroke:var(--fg)}
+  :root:not([data-theme="light"]) .fuera .pt-forma{fill:var(--g2);fill-opacity:.3;stroke:var(--g2)}}
+:root[data-theme="dark"] .pt-forma,:root[data-theme="dark"] .pt-gota{fill-opacity:calc(var(--op) * .4);stroke:var(--am)}
+:root[data-theme="dark"] .e-formado .pt-forma,:root[data-theme="dark"] .e-revisado_demo .pt-forma{fill-opacity:1;stroke:var(--fg)}
+:root[data-theme="dark"] .fuera .pt-forma{fill:var(--g2);fill-opacity:.3;stroke:var(--g2)}
 </style>
 
 <div class="wrap">
@@ -2059,11 +2112,7 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     $("#pt-in").innerHTML = `Lo que se repite entre las señales. Un patrón se forma con <b>${R.min_senales} señales sobre lo mismo</b>, de <b>${R.min_fuentes} fuentes independientes</b> (o una sola fuente oficial que se repite), con <b>al menos ${R.min_solidas} oficial o con método</b> y <b>${R.min_dias} días</b> entre la primera y la última. <b>No respalda respuestas</b>: dice qué podría estar cambiando.`;
     $("#pt-al").innerHTML = (P.alertas || []).map(a => `<p class="pt-alerta"><b>Mismo origen</b>${esc(String(a.nodo_titulo).split(":")[0])}: ${esc(a.texto)} (${a.ids.map(i => esc(i)).join(", ")})</p>`).join("");
     const grupos = [["formado", "FORMADOS"], ["en_formacion", "EN FORMACIÓN"], ["caido", "CAÍDOS"], ["historico", "HISTÓRICOS"]];
-    const vacio = nf ? "" : `<p class="sn-vacio">Todavía no hay ningún patrón formado. ${ne ? `Hay ${ne} en formación: cada uno dice qué le falta.` : "Aparecen cuando varias señales coinciden."}</p>`;
-    $("#pt-cuerpo").innerHTML = vacio + grupos.map(([e, tit]) => {
-      const ps = P.lista.filter(p => p.estado === e); if (!ps.length) return "";
-      return `<div class="pt-grupo"><h3>${tit} <small>${ps.length} ${ps.length === 1 ? "patrón" : "patrones"}</small></h3>${ps.map(p => tarjetaPatron(p, R)).join("")}</div>`;
-    }).join("");
+    pintarManchas(P, R);
     $("#pt-pie").textContent = `Los agrupa Black Horse con reglas fijas, por afirmación y nunca entre temas distintos.${P.semillas ? ` Otras ${P.semillas} señales todavía no tienen con qué compararse.` : ""} Calculado el ${fFecha(fUTC(P.fecha), true)}. Toca una señal para verla arriba.`;
   }
   function tarjetaPatron(p, R) {
@@ -2088,7 +2137,66 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
       <p class="pt-inf"><b>${inf}</b>${esc(p.afirma)}</p>
       ${notas.length ? `<p class="pt-nota">${esc(notas.join(" "))}</p>` : ""}</article>`;
   }
+  // ---------- Patrones como manchas (2026-12-25) ----------
+  // Cada patrón es una mancha y cada señal un punto dentro de ella. Tamaño: cantidad de señales. Condensación: cuánto de
+  // la regla ya cumple (señales, fuentes, oficial o con método, días). Que esté formado lo decide la regla, no el tamaño.
+  const PT = { lista: [], R: null, sel: "" };
+  const semilla = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return () => ((h = Math.imul(h ^ (h >>> 15), 2246822507), h ^= h >>> 13, (h >>> 0) / 4294967296)); };
+  function fuerza(p, R) {
+    const needF = p.tipo === "tendencia" ? 1 : R.min_fuentes;
+    const parte = [Math.min(1, p.n / R.min_senales), Math.min(1, p.n_fuentes / needF), Math.min(1, p.solidas / R.min_solidas), Math.min(1, p.dias / R.min_dias)];
+    return { s: parte.reduce((a, b) => a + b, 0) / 4, cumple: parte.filter(x => x >= 1).length };
+  }
+  function manchaSVG(p, R, mini) {
+    const rnd = semilla(p.eje), { s } = fuerza(p, R), est = p.estado;
+    const fuera = est === "caido" || est === "historico", formado = est === "formado" || est === "revisado_demo";
+    const C = 100, r = Math.min(86, 38 + 10 * p.n), amp = (1 - s) * 0.32 + 0.04, k = 9;
+    const pts = Array.from({ length: k }, (_, i) => { const a = i / k * Math.PI * 2, rr = r * (1 - amp / 2 + amp * rnd()); return [C + rr * Math.cos(a), C + rr * Math.sin(a)]; });
+    // curva cerrada suave (Catmull-Rom → Bézier) por los puntos del borde
+    let d = `M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;
+    for (let i = 0; i < k; i++) { const p0 = pts[(i - 1 + k) % k], p1 = pts[i], p2 = pts[(i + 1) % k], p3 = pts[(i + 2) % k];
+      d += `C${(p1[0] + (p2[0] - p0[0]) / 6).toFixed(1)},${(p1[1] + (p2[1] - p0[1]) / 6).toFixed(1)} ${(p2[0] - (p3[0] - p1[0]) / 6).toFixed(1)},${(p2[1] - (p3[1] - p1[1]) / 6).toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`; }
+    const disp = r * (0.78 - 0.55 * s), tam = { oficial: 9, metodo: 8, prensa: 6, social: 4.5 };
+    const nueva = [...p.senales].sort((a, b) => (b.fecha > a.fecha ? 1 : -1))[0]?.id;
+    const dots = (mini ? [] : p.senales).map((x, i, a) => { const ang = (i / a.length) * Math.PI * 2 + rnd() * 0.9, rr = disp * (0.35 + 0.65 * rnd()), cx = C + rr * Math.cos(ang), cy = C + rr * Math.sin(ang);
+      const vieja = x.estado && x.estado !== "vigente", R0 = tam[x.solidez] || 4;
+      const dx = ((cx - C) / (rr || 1)) * 120, dy = ((cy - C) / (rr || 1)) * 120;
+      return `<circle class="pt-dot${vieja ? " vieja" : ""}${x.id === nueva ? " llega" : ""}" cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${R0}" style="--dx:${dx.toFixed(0)}px;--dy:${dy.toFixed(0)}px"><title>${esc(x.id)} · ${esc(x.origen)}</title></circle>`; }).join("");
+    const op = formado ? 1 : fuera ? 0.5 : (0.1 + 0.32 * s).toFixed(2);
+    // Gotas sueltas alrededor: cuanto menos cumple la regla, más dispersa está la mancha. Al formarse, se funden.
+    const nG = formado || mini ? (mini && est === "en_formacion" ? 3 : 0) : Math.round((1 - s) * 7) + 1;
+    const gotas = Array.from({ length: nG }, () => { const a = rnd() * Math.PI * 2, rr = r + 6 + rnd() * (16 + 30 * (1 - s)), rg = 3 + rnd() * 6;
+      return `<circle class="pt-gota" cx="${(C + rr * Math.cos(a)).toFixed(1)}" cy="${(C + rr * Math.sin(a)).toFixed(1)}" r="${rg.toFixed(1)}" style="--op:${op}"/>`; }).join("");
+    const cls = `pt-blob e-${est}${fuera ? " fuera" : ""}`;
+    return `<svg class="pt-svg" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><g class="${cls}">${gotas}<path class="pt-forma" d="${d}" style="--op:${op}"/>${dots}</g></svg>`;
+  }
+  function pintarManchas(P, R) {
+    PT.R = R;
+    const orden = { formado: 0, en_formacion: 1, caido: 2, historico: 3 };
+    PT.lista = [...P.lista].sort((a, b) => (orden[a.estado] - orden[b.estado]) || (fuerza(b, R).s - fuerza(a, R).s) || (b.n - a.n));
+    const nf = PT.lista.filter(p => p.estado === "formado").length;
+    const leyenda = [["formado", "Formado: compacta, borde nítido"], ["revisado_demo", "Revisado por ti: borde marcado"], ["en_formacion", "En formación: dispersa y pálida"], ["historico", "Fuera de vigencia: se desvanece"]]
+      .map(([e, t]) => `<li>${manchaSVG({ eje: "leyenda-" + e, estado: e, n: 2, n_fuentes: e === "en_formacion" ? 1 : 2, solidas: e === "en_formacion" ? 0 : 1, dias: e === "en_formacion" ? 3 : 20, tipo: "convergencia", senales: [] }, R, true)}<span>${esc(t)}</span></li>`).join("");
+    $("#pt-cuerpo").innerHTML = `${nf ? "" : `<p class="pt-hoy">Todavía no hay ningún patrón formado. ${PT.lista.length ? `Estas ${PT.lista.length} manchas son patrones en formación: toca una para ver qué le falta.` : ""}</p>`}
+      <div class="pt-campo" role="list">${PT.lista.map(p => { const f = fuerza(p, R);
+        return `<div role="listitem"><button type="button" class="pt-m" data-pm="${esc(p.eje)}" aria-expanded="false" aria-controls="pt-det" aria-label="${esc(p.nombre)}: ${esc(PT_EST[p.estado] || p.estado)}, ${p.n} señales, cumple ${f.cumple} de 4 mínimos">
+          ${manchaSVG(p, R)}<span class="pt-m-n">${esc(p.nombre)}</span><span class="pt-m-e">${esc(PT_EST[p.estado] || p.estado)} · ${f.cumple} de 4 mínimos</span></button></div>`; }).join("")}</div>
+      <div id="pt-det" class="pt-det" hidden></div>
+      <ul class="pt-ley" aria-label="Cómo leer las manchas">${leyenda}<li class="pt-ley-t"><span>Cada punto es una señal: más grande si es oficial o con método, hueco si ya no está vigente. El tamaño de la mancha no la hace más cierta: que esté formada lo decide la regla.</span></li></ul>
+      <details class="pt-lista"><summary>LISTA EN TEXTO <small>${PT.lista.length} ${PT.lista.length === 1 ? "patrón" : "patrones"}</small></summary>
+        <ol>${PT.lista.map(p => `<li><b>${esc(p.nombre)}</b> · ${esc(PT_EST[p.estado] || p.estado)} · ${p.senales.map(s => esc(s.id)).join(", ")}${p.faltan?.length ? `. Le falta: ${esc(p.faltan.join("; "))}.` : "."}</li>`).join("")}</ol></details>`;
+  }
+  function abrirMancha(eje) {
+    const det = $("#pt-det"), p = PT.lista.find(x => x.eje === eje);
+    const abrir = p && PT.sel !== eje;
+    PT.sel = abrir ? eje : "";
+    for (const b of document.querySelectorAll(".pt-m")) { const on = b.dataset.pm === PT.sel; b.setAttribute("aria-expanded", String(on)); b.classList.toggle("on", on); }
+    if (!abrir) { det.hidden = true; det.innerHTML = ""; return; }
+    det.innerHTML = tarjetaPatron(p, PT.R); det.hidden = false;
+    det.scrollIntoView({ behavior: suave(), block: "nearest" });
+  }
   $("#pt-cuerpo").addEventListener("click", e => {
+    const m = e.target.closest("button[data-pm]"); if (m) { abrirMancha(m.dataset.pm); return; }
     const b = e.target.closest("button[data-pts]"); if (!b) return;
     verSenal(b.dataset.pts, true);
   });

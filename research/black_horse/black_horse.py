@@ -591,6 +591,8 @@ def sacar_de_mu(razon):
             n += 1
     guardar_json(SENALES, todas)
     escribir_md()
+    for x in actualizar_patrones()[0]:  # un patrón no sigue contando una señal retirada
+        print(x)
     subprocess.run([sys.executable, str(RAIZ / "research/grafo/preguntar/build_corpus.py")], capture_output=True)
     print(f"FALLA: {razon}. Pasé al banco como retiradas las {n} señales de hoy: siguen guardadas, ya no cuentan para Mu.")
     sys.exit(1)
