@@ -233,7 +233,7 @@
       "nodo": "conducta-humano-ia",
       "nombre": "La IA cede ante la insistencia aunque el daño sea claro",
       "afirma": "Si se repite, la adulación también aparece cuando hay una pauta clara y un daño posible, no solo en zonas grises",
-      "frase_nodo": "La adulación no aparece cuando el error es evidente y el daño es claro",
+      "frase_nodo": "Que el error sea evidente y el daño claro no basta para frenar la adulación.",
       "palabras": [
         "insistencia",
         "ceden",

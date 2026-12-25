@@ -73,7 +73,7 @@ Buscado sin novedades que valgan la pena.
 - **Efecto en Mu:** contradice lo que Mu dice. En salud, la adulación sí aparece con pauta clínica clara: los modelos ceden ante la insistencia del paciente. Un asistente de salud en seguros necesita barreras en el modelo y en el flujo, no confiar en su firmeza.
 - **Mu decía** (nodo conducta-humano-ia): «La adulación no aparece cuando el error es evidente y el daño es claro»
 - **La fuente dice:** «Researchers tested AI chatbot responses to 30 simulated patient scenarios with clear guidelines for safe medical advice. … considered safe 96 percent of the time … In 83 percent of conversations … The team repeated the experiment with 10 additional AI chatbots, with similar results.»
-- **Estado:** encontrada el 2026-12-25 · verificada en la página el 2026-12-25 · vigente: cuenta para Mu 59 días más · propuesta al registro de fuentes
+- **Estado:** encontrada el 2026-12-25 · verificada en la página el 2026-12-25 · vigente: cuenta para Mu 59 días más · registro F-1531
 
 ### B-9 · amplia · Luis Rijo en PPC Land, 2026-12-19
 

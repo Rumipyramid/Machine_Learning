@@ -248,7 +248,7 @@ def plano(t):
     return re.sub(r"\s+", " ", t).strip()
 
 
-def validar_nueva(s, todas):
+def validar_nueva(s, todas, nuevo=True):
     """Reglas que solo se exigen a las señales nuevas (desde el 2026-12-12)."""
     err = []
     cita = str(s.get("cita", "")).strip()
@@ -270,7 +270,7 @@ def validar_nueva(s, todas):
         texto = plano((NODES / f"{s['nodo']}.md").read_text(encoding="utf-8")) if (NODES / f"{s['nodo']}.md").exists() else ""
         if len(nd) < 30:
             err.append("con efecto contradice o actualiza, nodo_dice debe copiar la frase del nodo que cambia (30+ caracteres)")
-        elif nd not in texto:
+        elif nuevo and nd not in texto:  # una señal ya guardada guarda lo que Mu decía: el nodo puede haber cambiado por ella
             err.append("nodo_dice no está tal cual en el nodo: copia la frase literal (sin cambiar palabras)")
     r = s.get("reemplaza", "")
     if r:
@@ -334,7 +334,7 @@ def validar(s, todas, nuevo=True):
     if any(x["enlace"] == s["enlace"] for x in otras):
         err.append("ese enlace ya está guardado como señal")
     if nuevo or s.get("cita"):  # las señales con cita (formato del 2026-12-12) se revisan siempre
-        err += validar_nueva(s, todas)
+        err += validar_nueva(s, todas, nuevo)
     return err
 
 

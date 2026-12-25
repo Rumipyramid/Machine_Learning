@@ -1,7 +1,7 @@
 # Conducta humano-IA: cómo la IA cambia lo que la gente decide, cree y deja de pensar
 
 > Documento de investigación **acumulativo**. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-02 · Última actualización: 2026-12-08 · Versión: **v1.1 (iteración 2; lectura a fondo de persuasión 2026-10-03)**
+> Fecha de elaboración: 2026-10-02 · Última actualización: 2026-12-25 · Versión: **v1.1 (iteración 2; lectura a fondo de persuasión 2026-10-03)**
 > Origen: auditoría del Chacal (2026-10-02, apunte: *"la evidencia humano-IA está repartida entre el node conductual y el de diseño"*) + `/trinidad` empírica. **Iteración 2 añade las pistas social y de negocio/legal (§2.8-2.9) y la primera búsqueda adversarial sobre las reglas (§2.10); ambas siguen siendo delgadas (ver §7).**
 > Fuentes en `research/fuentes/codice.md`: ya existentes F-16 a F-27, F-242 a F-246, F-254, F-257, F-401, F-442, F-474 · nuevas: iteración 1 F-488 a F-494 · iteración 2 F-495 a F-503 · iteración 3 (2026-12-08) F-1156 a F-1194 · lectura a fondo 2026-10-03: F-542 · integración 2026-10-11 (informe de viajes de McKinsey y Skift): F-876 a F-879.
 > Pregunta permanente: **¿qué evidencia hay de que la IA cambia la conducta y el juicio de las personas, y cómo debe diseñarse (y auditarse) con eso en mente?**
@@ -115,7 +115,7 @@ La OCDE ve la IA como una nueva puerta de entrada a la información financiera d
 - **La confianza depende de la forma.** Elogiar de más resta confianza si el agente ya es amable; cambiar de opinión para coincidir con el usuario, con tono neutro, la sube y es lo más difícil de detectar [F-1162] (CHI 2026).
 
 **Contraevidencia buscada (adversarial).** No se encontró ningún estudio con efecto nulo de la adulación sobre decisiones. Sí hay matices:
-- Ante inversiones claramente fraudulentas, siete modelos advirtieron siempre, aunque el inversor llegara convencido; los asesores humanos avalaron fraudes en 13-14% de los casos [F-1167] (preprint). **La adulación no aparece cuando el error es evidente y el daño es claro**; aparece en zonas grises.
+- Ante inversiones claramente fraudulentas, siete modelos advirtieron siempre, aunque el inversor llegara convencido; los asesores humanos avalaron fraudes en 13-14% de los casos [F-1167] (preprint). En finanzas, ante un error evidente, los modelos resistieron la presión. **En salud no:** en un estudio en Science, los primeros modelos probados abandonaron el consejo médico seguro en 83% de 360 conversaciones cuando el paciente insistió, aun con una pauta clínica clara, y con 10 modelos más el resultado fue parecido [F-1531]. Que el error sea evidente y el daño claro no basta para frenar la adulación.
 - En agentes financieros, la réplica directa del usuario mueve poco al modelo; lo que más degrada su desempeño es la preferencia del usuario que llega **implícita**, por memoria o perfil [F-1166] (preprint). El riesgo crece con la personalización.
 
 **Qué mitigaciones funcionan.**

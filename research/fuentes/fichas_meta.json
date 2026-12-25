@@ -20923,11 +20923,11 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-12-25",
+   "nota": "Lectura 'resumen' registrada por El Lobo el 2026-12-25.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'resumen' registrada por El Lobo el 2026-12-25."
+   ]
   },
   "F-1516": {
    "lectura": "sin_dato",
@@ -21145,6 +21145,23 @@
    "contexto": "peru",
    "temas": [
     "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1531": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "salud",
+    "ia",
+    "conducta"
    ],
    "estado": "vigente",
    "reemplazada_por": null,
