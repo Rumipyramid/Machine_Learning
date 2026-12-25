@@ -3334,9 +3334,9 @@
    "id": "F-342",
    "type": "fuente",
    "rigor": "D",
-   "titulo": "Encuesta de autorización previa (prior authorization) — pacientes, empleados de proveedores y de pagadores",
+   "titulo": "Encuesta nacional de autorización previa (prior authorization) a 1.000 médicos en ejercicio (nota de prensa del 18-jun-2024; misma encuesta ",
    "autor": "American Medical Association (AMA)",
-   "anio": "2024-2025",
+   "anio": "2024",
    "huerfana": false
   },
   {
@@ -12418,6 +12418,501 @@
    "titulo": "Informe trimestral del sistema asegurador — Tercer trimestre 2025",
    "autor": "APESEG (con datos de la SBS, el BCRP y el INEI)",
    "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1472",
+   "type": "fuente",
+   "rigor": "?",
+   "titulo": "Administrative Burden: Learning, Psychological, and Compliance Costs in Citizen-State Interactions (*Journal of Public Administration Resear",
+   "autor": "Moynihan, D.; Herd, P.; Harvey, H.",
+   "anio": "2015",
+   "huerfana": true
+  },
+  {
+   "id": "F-1473",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Administrative Burdens in the Social Safety Net (*Journal of Economic Perspectives* 39(1):129-150; DOI 10.1257/jep.20231394)",
+   "autor": "Herd, P.; Moynihan, D.",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1474",
+   "type": "fuente",
+   "rigor": "?",
+   "titulo": "Sludge Audits (*Behavioural Public Policy* 6(4):654-673)",
+   "autor": "Sunstein, C. R.",
+   "anio": "2022",
+   "huerfana": true
+  },
+  {
+   "id": "F-1475",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Fixing frictions: 'sludge audits' around the world (OECD Public Governance Policy Papers)",
+   "autor": "OCDE",
+   "anio": "2024",
+   "huerfana": true
+  },
+  {
+   "id": "F-1476",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Do Ordeals Work for Selection Markets? Evidence from Health Insurance Auto-Enrollment (*American Economic Review* 115(3):772-822; DOI 10.125",
+   "autor": "Shepard, M.; Wagner, M.",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1477",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Program Recertification Costs: Evidence from SNAP (*American Economic Journal: Economic Policy* 13(4):271-298)",
+   "autor": "Homonoff, T.; Somerville, J.",
+   "anio": "2021",
+   "huerfana": true
+  },
+  {
+   "id": "F-1478",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "An Examination of Medicaid Renewal Outcomes and Enrollment Changes at the End of the Unwinding (18 de septiembre de 2024)",
+   "autor": "KFF",
+   "anio": "2024",
+   "huerfana": true
+  },
+  {
+   "id": "F-1479",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Medicaid Work Requirements In Arkansas: Two-Year Impacts On Coverage, Employment, And Affordability Of Care (*Health Affairs* 39(9):1522-153",
+   "autor": "Sommers, B. D. y colegas",
+   "anio": "2020",
+   "huerfana": true
+  },
+  {
+   "id": "F-1480",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Psychological Frictions and the Incomplete Take-Up of Social Benefits: Evidence from an IRS Field Experiment (*American Economic Review* 105",
+   "autor": "Bhargava, S.; Manoli, D.",
+   "anio": "2015",
+   "huerfana": true
+  },
+  {
+   "id": "F-1481",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Preventing human error: The impact of data entry methods on data accuracy and statistical results (*Computers in Human Behavior* 27(5):1834-",
+   "autor": "Barchard, K. A.; Pace, L. A.",
+   "anio": "2011",
+   "huerfana": true
+  },
+  {
+   "id": "F-1482",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population (*New England Journal of Medicine* 360:491-499)",
+   "autor": "Haynes, A. B.; Weiser, T. G. y colegas",
+   "anio": "2009",
+   "huerfana": true
+  },
+  {
+   "id": "F-1483",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Introduction of Surgical Safety Checklists in Ontario, Canada (*New England Journal of Medicine* 370:1029-1038)",
+   "autor": "Urbach, D. R. y colegas",
+   "anio": "2014",
+   "huerfana": true
+  },
+  {
+   "id": "F-1484",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Stop Trying to Delight Your Customers (*Harvard Business Review*, julio-agosto 2010)",
+   "autor": "Dixon, M.; Freeman, K.; Toman, N.",
+   "anio": "2010",
+   "huerfana": true
+  },
+  {
+   "id": "F-1485",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Harnessing Growth in Workforce Benefits: The Next Horizon (2025 Workforce Benefits Study)",
+   "autor": "LIMRA; EY",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1486",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Agency-Carrier Connectivity Trends Report 2024",
+   "autor": "Ivans (vía Insurance Journal)",
+   "anio": "2024",
+   "huerfana": true
+  },
+  {
+   "id": "F-1487",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Disposiciones del Modelo de Transacción Electrónica del Proceso de Acreditación de Asegurados – Modelo ACREDITA SALUD",
+   "autor": "SUSALUD (Superintendencia Nacional de Salud, Perú). Resolución de Superintendencia N.° 034-2025-SUSALUD/S",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1488",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Modifica la RS 034-2025-SUSALUD/S (plazos de implementación de ACREDITA SALUD)",
+   "autor": "SUSALUD. Resolución de Superintendencia N.° 000143-2026-SUSALUD/SUP",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1489",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Anuario estadístico SUSALUD 2024 (reclamos ante IAFAS, tablas 1.11, 1.16 y 1.17)",
+   "autor": "SUSALUD",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1490",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "2024 CAQH Index (datos de 2023)",
+   "autor": "CAQH (con NORC at the University of Chicago)",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1491",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Some Medicare Advantage Organization Denials of Prior Authorization Requests Raise Concerns About Beneficiary Access to Medically Necessary ",
+   "autor": "HHS Office of Inspector General (EE.UU.). OEI-09-18-00260",
+   "anio": "2022",
+   "huerfana": true
+  },
+  {
+   "id": "F-1492",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Medicare Advantage Insurers Made Nearly 53 Million Prior Authorization Determinations in 2024",
+   "autor": "KFF (con datos de CMS)",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1493",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "A Denial a Day Keeps the Doctor Away",
+   "autor": "Dunn A, Gottlieb JD, Shapiro A, Sonnenstuhl DJ, Tebaldi P. Quarterly Journal of Economics 139(1):187-233",
+   "anio": "2024",
+   "huerfana": true
+  },
+  {
+   "id": "F-1494",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Rationing Medicine Through Bureaucracy: Authorization Restrictions in Medicare",
+   "autor": "Brot-Goldberg ZC, Burn S, Layton T, Vabson B. NBER Working Paper 30878",
+   "anio": "2023",
+   "huerfana": true
+  },
+  {
+   "id": "F-1495",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "CMS Interoperability and Prior Authorization Final Rule",
+   "autor": "CMS (Centers for Medicare & Medicaid Services). CMS-0057-F",
+   "anio": "2024",
+   "huerfana": true
+  },
+  {
+   "id": "F-1496",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Evaluation of the Fast Prior Authorization Technology Highway (Fast PATH) Demonstration",
+   "autor": "RTI International (evaluador) para AHIP",
+   "anio": "2021",
+   "huerfana": true
+  },
+  {
+   "id": "F-1497",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Electronic Prior Authorization for Prescription Drugs — Challenges and Opportunities for Reform",
+   "autor": "Luo J, Gellad WF. N Engl J Med 388(10):867-870",
+   "anio": "2023",
+   "huerfana": true
+  },
+  {
+   "id": "F-1498",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Padrão TISS y reglas de atención al beneficiario en pedidos de cobertura",
+   "autor": "ANS (Agência Nacional de Saúde Suplementar, Brasil). RN 305/2012 (hoy RN 501/2022) y RN 623/2024",
+   "anio": "2012-2024",
+   "huerfana": true
+  },
+  {
+   "id": "F-1499",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Patient administrative burden in the US health care system",
+   "autor": "Kyle MA, Frakt AB. Health Services Research 56(5):755-765",
+   "anio": "2021",
+   "huerfana": true
+  },
+  {
+   "id": "F-1500",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "State-mandated gold card programs ease prior authorization burdens, offer little relief",
+   "autor": "Federal Practitioner (MDedge), con testimonio del Departamento de Seguros de Texas",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1501",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "State of Claims 2025",
+   "autor": "Experian Health",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1502",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Preguntas frecuentes: compra de bonos de Fonasa",
+   "autor": "Superintendencia de Salud de Chile",
+   "anio": "s.f.",
+   "huerfana": true
+  },
+  {
+   "id": "F-1503",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Competition in Employer Sponsored Health Insurance: Implications for a Public Option (tesis doctoral, Univ. de Pensilvania)",
+   "autor": "Craig, S. V.",
+   "anio": "2022",
+   "huerfana": true
+  },
+  {
+   "id": "F-1504",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Reclassification Risk in the Small Group Health Insurance Market (NBER Working Paper 24663)",
+   "autor": "Fleitas, S.; Gowrisankaran, G.; Lo Sasso, A.",
+   "anio": "2018 (rev. 2024)",
+   "huerfana": true
+  },
+  {
+   "id": "F-1505",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The Welfare Effects of Intermediation in the Employer-Sponsored Insurance Market (resumen extendido)",
+   "autor": "Li, A.; Liu (inicial por confirmar); LoSasso, A.; Tilipman, N.",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1506",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Advising Sophisticated Customers: Evidence from Health Insurance Brokers (documento de trabajo, Ivey Business School)",
+   "autor": "Tong, J. T.",
+   "anio": "2022",
+   "huerfana": true
+  },
+  {
+   "id": "F-1507",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Effect of Service Experiences over Time on a Supplier's Retention of Business Customers (Management Science 52(12):1811-1823; DOI 10.128",
+   "autor": "Bolton, R. N.; Lemon, K. N.; Bramlett, M. D.",
+   "anio": "2006",
+   "huerfana": true
+  },
+  {
+   "id": "F-1508",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Factors Influencing the Effectiveness of Relationship Marketing: A Meta-Analysis (Journal of Marketing 70(4):136-153)",
+   "autor": "Palmatier, R. W.; Dant, R. P.; Grewal, D.; Evans, K. R.",
+   "anio": "2006",
+   "huerfana": true
+  },
+  {
+   "id": "F-1509",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Managing Business-to-Business Customer Relationships Following Key Contact Employee Turnover in a Vendor Firm (Journal of Marketing 66(2):83",
+   "autor": "Bendapudi, N.; Leone, R. P.",
+   "anio": "2002",
+   "huerfana": true
+  },
+  {
+   "id": "F-1510",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Quality and Employers' Choice of Health Plan (NBER Working Paper 9847)",
+   "autor": "Chernew, M.; Gowrisankaran, G.; McLaughlin, C.; Gibson, T.",
+   "anio": "2003",
+   "huerfana": true
+  },
+  {
+   "id": "F-1511",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Encuesta nacional a administradores de beneficios sobre cómo eligen planes de salud (JAMA Health Forum, 31-ene-2025)",
+   "autor": "Singer, S.; Pfeffer, J.; Olsen, E.",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1512",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "2013 Employer Health Plan Study",
+   "autor": "J.D. Power (vía Managed Healthcare Executive)",
+   "anio": "2013",
+   "huerfana": true
+  },
+  {
+   "id": "F-1513",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Reporte sobre el mercado del seguro regular de salud provisto por las EPS en el Perú (14-dic-2026)",
+   "autor": "Indecopi (vía Infobae y RPP)",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1514",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Cambio de EPS: cómo se elige y cuándo se puede cambiar",
+   "autor": "Trámites Perú (guía no oficial sobre la Ley 26790 y su reglamento)",
+   "anio": "s.f.",
+   "huerfana": true
+  },
+  {
+   "id": "F-1515",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Electronic Integration and Strategic Advantage: A Quasi-Experimental Study in the Insurance Industry (Information Systems Research 1(4):377-",
+   "autor": "Venkatraman, N.; Zaheer, A.",
+   "anio": "1990",
+   "huerfana": true
+  },
+  {
+   "id": "F-1516",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Cost Structure, Customer Profitability, and Retention Implications of Self-Service Distribution Channels: Evidence from Customer Behavior in",
+   "autor": "Campbell, D.; Frei, F.",
+   "anio": "2010",
+   "huerfana": true
+  },
+  {
+   "id": "F-1517",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "How Retailers Change Ordering Strategies When Suppliers Go Direct (Journal of Marketing 89(2):141-162)",
+   "autor": "Van Crombrugge, M.; Breugelmans, E.; Gryseels, F.; Cleeren, K.",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1518",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Choosing Among Alternative Service Delivery Modes: An Investigation of Customer Trial of Self-Service Technologies (Journal of Marketing 69(",
+   "autor": "Meuter, M.; Bitner, M. J.; Ostrom, A.; Brown, S.",
+   "anio": "2005",
+   "huerfana": true
+  },
+  {
+   "id": "F-1519",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "2026 Agency-Carrier Connection Report",
+   "autor": "Ivans (vía Risk & Insurance y Coverager)",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1520",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The Independent Agents Report Card 2024: Carrier Experience Survey",
+   "autor": "Insurance Journal Research",
+   "anio": "2024",
+   "huerfana": true
+  },
+  {
+   "id": "F-1521",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "U.S. Independent Agent Satisfaction Study 2025",
+   "autor": "J.D. Power e IIABA",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1522",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "2021 Workplace Benefits Broker Survey",
+   "autor": "Wellfleet Insurance y EIS",
+   "anio": "2021",
+   "huerfana": true
+  },
+  {
+   "id": "F-1523",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "National Broker Survey 2024: what tops brokers' tech wish list",
+   "autor": "Canadian Underwriter (patrocinio Sovereign Insurance)",
+   "anio": "2024",
+   "huerfana": true
+  },
+  {
+   "id": "F-1524",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Gartner Sales Survey Finds 61% of B2B Buyers Prefer a Rep-Free Buying Experience",
+   "autor": "Gartner",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1525",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Gartner Survey Finds Only 14% of Customer Service Issues Are Fully Resolved in Self-Service",
+   "autor": "Gartner",
+   "anio": "2024",
+   "huerfana": true
+  },
+  {
+   "id": "F-1526",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Decreto Supremo 016-2024-JUS, Reglamento de la Ley 29733 de Protección de Datos Personales",
+   "autor": "Poder Ejecutivo del Perú (MINJUSDH)",
+   "anio": "2024",
    "huerfana": true
   }
  ],
@@ -21993,7 +22488,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-24",
+  "generado": "2026-12-25",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -22535,6 +23030,19 @@
     "rigor": {
      "A": 4,
      "B": 3
+    }
+   },
+   {
+    "fecha": "2026-12-25",
+    "nuevas": 55,
+    "acumuladas": 1406,
+    "AB": 31,
+    "rigor": {
+     "?": 2,
+     "A": 20,
+     "B": 11,
+     "C": 19,
+     "D": 3
     }
    }
   ],
@@ -28458,7 +28966,46 @@
      "cites": 519
     },
     "fecha": "2026-12-24",
-    "commit": "e43aa81",
+    "commit": "3d2511c",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1406,
+    "rigor": {
+     "B": 260,
+     "A": 460,
+     "C": 331,
+     "D": 286,
+     "?": 18,
+     "E": 51
+    },
+    "nodes": 33,
+    "outputs": 5,
+    "wikilinks": 254,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1253,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1129,
+     "cites": 519
+    },
+    "fecha": "2026-12-25",
+    "commit": "67b277e",
     "fuente": "git"
    }
   ],
