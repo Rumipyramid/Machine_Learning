@@ -8,7 +8,7 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 36 | 11,247 líneas |
+| Nodes (`_nodes/`) | 36 | 11,313 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
 | Fuentes en el ledger | 1458 | 🟢A 464 · 🔵B 269 · 🟡C 348 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
 | Aristas wikilink (node→node) | 278 | recíprocas: 278 de 278 (100%) |
@@ -22,7 +22,7 @@
 | Indicador | Valor | Cómo leerlo |
 |---|---|---|
 | Iteraciones de bitácora | 10 (2026-07-26, 2026-07-29, 2026-08-02, 2026-10-02, 2026-10-12, 2026-12-11) | cuántas veces se confrontó el node |
-| Tamaño | 1,129 líneas | crecimiento ≠ calidad; ver trazabilidad |
+| Tamaño | 1,135 líneas | crecimiento ≠ calidad; ver trazabilidad |
 | Fuentes citadas explícitamente | 523 | F-n individuales dentro del node |
 | …de rigor A/B | 265 (51%) | solidez de la base |
 | Hipótesis vivas | 36: abierta 7 · parcial 18 · respaldada 3 · refutada 6 · cerrada sin veredicto 2 | tablero §6 |
@@ -166,7 +166,7 @@
 | 2026-12-22 | `54539f4` | 1338 | 33 | 5 | 254 | 1247 | 1129 | 7 | 29 | 22 |
 | 2026-12-23 | `2238d62` | 1344 | 33 | 5 | 254 | 1250 | 1129 | 7 | 29 | 22 |
 | 2026-12-24 | `523a563` | 1391 | 34 | 5 | 262 | 1293 | 1129 | 7 | 29 | 22 |
-| 2026-12-25 | `703811f` | 1458 | 36 | 5 | 278 | 1362 | 1129 | 7 | 29 | 22 |
+| 2026-12-25 | `8d9060f` | 1458 | 36 | 5 | 278 | 1362 | 1135 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -197,18 +197,18 @@
 
 | Node | Líneas | F-n citadas | A/B | Enlaces ent./sal. | Última modif. visible (git) | alma |
 |---|---|---|---|---|---|---|
-| `tendencias-diseno-innovacion` | 1129 | 290 | 146 | 25/25 | 2026-12-11 | 2026-12-11 v4.1 |
+| `tendencias-diseno-innovacion` | 1135 | 290 | 146 | 25/25 | 2026-12-25 | 2026-12-25 v4.1 |
 | `diseno-producto-digital` | 789 | 151 | 62 | 6/6 | 2026-12-25 | 2026-12-25 v1.0 |
 | `convergencia-psicologia-economia-ia` | 262 | 123 | 53 | 14/14 | 2026-11-30 | 2026-11-30 v1.0 |
 | `fenomenos-psicologicos` | 562 | 115 | 112 | 11/11 | 2026-11-30 | 2026-11-30 v1.0 |
-| `conducta-humano-ia` | 282 | 91 | 51 | 12/12 | 2026-12-25 | 2026-12-25 v1.1 |
+| `conducta-humano-ia` | 325 | 91 | 51 | 12/12 | 2026-12-25 | 2026-12-25 v1.1 |
 | `diseno-estrategico-organizacional` | 238 | 81 | 35 | 3/3 | 2026-12-25 | 2026-12-25 v1.0 |
 | `conciencia-cuantica` | 352 | 72 | 36 | 3/3 | 2026-10-10 | 2026-10-10 v1.0 |
 | `mecanismos-seguros-salud` | 387 | 65 | 37 | 16/16 | 2026-12-25 | 2026-12-25 v1.2 |
 | `fenomeno-el-nino-impacto-personas` | 413 | 59 | 32 | 6/6 | 2026-10-25 | 2026-10-25 v1.1 |
 | `innovacion-evidencia` | 329 | 55 | 22 | 2/2 | 2026-10-25 | 2026-10-25 v1.0 |
 | `modelo-salud-ia-farmacias-peru` | 708 | 55 | 36 | 8/8 | 2026-12-25 | 2026-12-25 v1.0 |
-| `seguros-comportamiento-mundo-peru` | 465 | 49 | 20 | 21/21 | 2026-12-24 | 2026-12-24 v1.1 |
+| `seguros-comportamiento-mundo-peru` | 482 | 49 | 20 | 21/21 | 2026-12-25 | 2026-12-25 v1.1 |
 | `lealtad-gamificacion-recompensas-retail` | 223 | 44 | 17 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
 | `diseno-servicios-politicas-salud` | 58 | 41 | 22 | 6/6 | 2026-12-25 | 2026-12-25 v1.0 |
 | `palancas-captura-valor-seguros` | 158 | 40 | 16 | 10/10 | 2026-12-25 | 2026-12-25 v1.1 |
