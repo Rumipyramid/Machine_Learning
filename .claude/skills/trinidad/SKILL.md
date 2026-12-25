@@ -165,13 +165,14 @@ Trinidad también es el paso que Mu da cuando no sabe lo suficiente. La regla qu
 `motivo`, `estado: "pendiente"`, `at`. Para procesarla desde Claude Code (`/trinidad cola`):
 
 **Regla del usuario (2026-12-09): nada se investiga sin autorización, y la autorización es un checklist.**
-- En la página, el dueño ve "Cola de Trinidad" en el Registro de Mu: un checklist por tema, con botones "Autorizar
+- En la página, el dueño ve "Pendientes de investigar o leer" en el Registro de Mu (antes "Cola de Trinidad"; desde el
+  2026-12-25 junta los pedidos a Trinidad y los del botón LEER, cada uno con su tipo): un checklist con botones "Ejecutar
   marcados" (pasa los pedidos a `estado: "autorizado"`) y "Descartar marcados" (`descartado`).
 - En Claude Code, `/babilonia` muestra el checklist (`.claude/skills/babilonia/SKILL.md`). Los pedidos `pendiente` se preguntan con AskUserQuestion en forma de checklist (`multiSelect: true`,
   una opción por tema con el número de preguntas, si es obligatoria o sugerida, un ejemplo y el motivo; hasta 4 temas
   por pregunta).
 - Se investigan solo los `autorizado` y los que el usuario marque. Los no marcados siguen pendientes; sin respuesta, no
-  se hace nada. La rutina de los lunes ("Protocolo de temas e impacto de Mu") hace las dos cosas.
+  se hace nada. La rutina de los lunes «Revisión de feedback» lista lo autorizado en la página para que el canal lo pase a Trinidad.
 
 1. `ArtifactData list` de `investigar`; toma las autorizadas (y las pendientes que el usuario marque en el checklist) y agrúpalas por tema (una investigación por tema, no
    por pregunta). Primero las obligatorias, luego las que más se repiten.

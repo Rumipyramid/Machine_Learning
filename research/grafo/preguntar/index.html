@@ -165,6 +165,8 @@ details.dd summary:hover small,details.dd summary:focus-visible small{color:var(
 .co input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--fg)}
 .co b{font:700 16px/1.15 var(--display);letter-spacing:.02em}
 .co small{grid-column:2;font-size:12px;color:var(--g2)}
+.co .tp{display:inline-block;border:1px solid var(--fg);padding:0 4px;font-size:10px;text-transform:uppercase;letter-spacing:.06em;margin-right:6px;vertical-align:2px}
+.co .tp.lee{background:#ffe500;color:#000}
 .co .ob{background:var(--acc);color:#000;padding:0 4px;font-size:10px;text-transform:uppercase;letter-spacing:.06em;margin-left:6px;vertical-align:2px}
 .co-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 12px}
 .co-bar span{font-size:12px;color:var(--g2)}
@@ -604,14 +606,14 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
 
   <section class="reg" aria-label="Registro de uso">
     <p id="reg-t" hidden>Registro de Mu · solo lo ves tú, como dueño de la página</p>
-  <details class="dd" id="cola" hidden><summary>COLA DE TRINIDAD <small id="co-sum">cargando…</small></summary>
+  <details class="dd" id="cola" hidden><summary>PENDIENTES DE INVESTIGAR O LEER <small id="co-sum">cargando…</small></summary>
     <ul class="co" id="co-list"></ul>
-    <div class="co-bar" id="co-bar" hidden><button type="button" id="co-ok">Autorizar marcados</button><button type="button" class="ghost" id="co-no">Descartar marcados</button><span id="co-st"></span></div>
-    <p class="bl-nota">Preguntas que Mu no pudo respaldar. Trinidad solo investiga los temas que marques y autorices aquí (o en la revisión de los lunes); nada se investiga sin tu permiso. Lo que encuentre entra al cerebro: estudios y negocio al registro de fuentes, lo que se dice en redes al registro social.</p>
+    <div class="co-bar" id="co-bar" hidden><button type="button" id="co-ok">Ejecutar marcados</button><button type="button" class="ghost" id="co-no">Descartar marcados</button><span id="co-st"></span></div>
+    <p class="bl-nota">Dos tipos de pedido, tal como se hicieron: <b>INVESTIGAR</b>, temas que Mu no pudo respaldar y que pasan a Trinidad, y <b>LEER</b>, fuentes que alguien pidió leer completas con el botón amarillo. Marca los que quieres ejecutar y pulsa «Ejecutar marcados»: quedan aprobados y salen de esta lista. La revisión de los lunes recoge lo aprobado y lo pasa a quien lo hace (Trinidad investiga; la lectura la hace el hilo Black Horse). Nada se ejecuta sin tu marca. Lo investigado entra al registro de fuentes o al archivo social; lo leído, al tema que cita la fuente.</p>
   </details>
   <details class="dd" id="valorar" hidden><summary><span id="va-t">VALORA TUS RESPUESTAS PENDIENTES</span> <small id="va-sum">cargando…</small></summary>
     <div id="va-list"></div>
-    <p class="bl-nota">Las 3 respuestas más recientes de Mu que todavía no tienen feedback, guardadas tal como salieron. Puedes valorarlas ahora con la misma ficha que bajo cada respuesta; cada respuesta acepta un solo feedback. Cada valoración cuenta para el nivel de impacto (N7).</p>
+    <p class="bl-nota">Las 3 respuestas más recientes de Mu de los últimos 7 días que todavía no tienen feedback, guardadas tal como salieron; las más viejas salen de la lista (siguen guardadas). Puedes valorarlas ahora con la misma ficha que bajo cada respuesta; cada respuesta acepta un solo feedback. Cada valoración cuenta para el nivel de impacto (N7).</p>
   </details>
   <details class="dd" id="backlog" hidden><summary>BACKLOG DE TEMAS <small id="bl-sum">cargando…</small></summary>
     <ul class="bl" id="bl-list"></ul>
@@ -1101,30 +1103,42 @@ Estado actual del cerebro (panel): ${estado}`;
     DB.collection("temas").onSnapshot(s => { TEMAS = new Map(s.docs.map(d => [d.id, d.data()])); renderBacklog(); }, () => { });
     DB.collection("usos").orderBy("at", "desc").limit(1000).onSnapshot(s => { USOS = s.docs.map(d => ({ id: d.id, ...d.data() })); renderImpacto(); }, () => { });
     // Cola de Trinidad: solo el dueño la ve y la autoriza (regla del usuario: nada se investiga sin su permiso).
-    if (DUENIO) DB.collection("investigar").where("estado", "==", "pendiente").onSnapshot(s => renderCola(s.docs.map(d => ({ id: d.id, ...d.data() }))), () => { });
+    // Desde el 2026-12-25 junta también los pedidos del botón LEER (colección "lectura"), en una sola lista con casillas.
+    if (DUENIO) {
+      DB.collection("investigar").where("estado", "==", "pendiente").onSnapshot(s => { COLA_INV = s.docs.map(d => ({ id: d.id, ...d.data() })); renderCola(); }, () => { });
+      DB.collection("lectura").where("estado", "==", "pendiente").onSnapshot(s => { COLA_LEE = s.docs.map(d => ({ id: d.id, ...d.data() })); renderCola(); }, () => { });
+    }
     ojoCuenta();
   }
   // ---------- cola de Trinidad (checklist de autorización) ----------
-  let COLA = [];
-  function renderCola(docs) {
+  let COLA = [], COLA_INV = [], COLA_LEE = [];
+  function renderCola() {
     const g = new Map();
-    for (const d of docs) { const k = d.tema_id || d.tema || d.q; if (!g.has(k)) g.set(k, { tema: d.tema || d.q, docs: [], oblig: false }); const x = g.get(k); x.docs.push(d); if (d.tipo === "obligatoria") x.oblig = true; }
-    COLA = [...g.values()].sort((a, b) => (b.oblig - a.oblig) || (b.docs.length - a.docs.length));
+    for (const d of COLA_INV) { const k = d.tema_id || d.tema || d.q; if (!g.has(k)) g.set(k, { tipo: "inv", tema: d.tema || d.q, docs: [], oblig: false }); const x = g.get(k); x.docs.push(d); if (d.tipo === "obligatoria") x.oblig = true; }
+    const inv = [...g.values()].sort((a, b) => (b.oblig - a.oblig) || (b.docs.length - a.docs.length));
+    const lee = COLA_LEE.sort((a, b) => String(b.at || "").localeCompare(String(a.at || ""))).map(d => ({ tipo: "lee", docs: [d] }));
+    COLA = [...inv, ...lee];
     const box = $("#cola"); box.hidden = false;
-    $("#co-sum").textContent = COLA.length ? `${COLA.length} tema(s) esperan tu autorización` : "vacía · nada que autorizar";
+    $("#co-sum").textContent = COLA.length ? [inv.length ? `${inv.length} por investigar` : "", lee.length ? `${lee.length} por leer` : ""].filter(Boolean).join(" · ") : "vacía · nada que ejecutar";
     $("#co-bar").hidden = !COLA.length;
-    $("#co-list").innerHTML = COLA.map((t, i) => `<li><label><input type="checkbox" data-i="${i}"><span><b>${esc(t.tema)}</b>${t.oblig ? '<span class="ob">obligatoria</span>' : ""}</span><small>${t.docs.length} pregunta(s) · ej.: «${esc(t.docs[0].q || "")}» · ${esc(t.docs[0].motivo || "")}</small></label></li>`).join("");
+    $("#co-list").innerHTML = COLA.map((t, i) => {
+      if (t.tipo === "inv") return `<li><label><input type="checkbox" data-i="${i}"><span><span class="tp">investigar</span><b>${esc(t.tema)}</b>${t.oblig ? '<span class="ob">obligatoria</span>' : ""}</span><small>${t.docs.length} pregunta(s) · ej.: «${esc(t.docs[0].q || "")}» · ${esc(t.docs[0].motivo || "")}</small></label></li>`;
+      const d = t.docs[0], f = FUENTES.get(d.fuente || d.id) || {};
+      return `<li><label><input type="checkbox" data-i="${i}"><span><span class="tp lee">leer</span><b>${esc(d.fuente || d.id)} · ${esc(limpio(d.autor || f.autor || "").slice(0, 60))} (${esc(String(d.anio || f.anio || "s.f."))})</b></span><small>${esc(limpio(d.titulo || f.titulo || "").slice(0, 120))} · Mu leyó ${LEC_CORTA[f.lec || d.lectura_actual || "sin_dato"] || LEC_CORTA.sin_dato}${d.q ? ` · pedida en: «${esc(String(d.q).slice(0, 90))}»` : ""}</small></label></li>`;
+    }).join("");
   }
   async function decidirCola(estado) {
     const marcados = [...document.querySelectorAll("#co-list input:checked")].map(x => COLA[+x.dataset.i]).filter(Boolean);
     const st = $("#co-st");
-    if (!marcados.length) { st.textContent = "Marca al menos un tema."; return; }
+    if (!marcados.length) { st.textContent = "Marca al menos un pedido."; return; }
     st.textContent = "Guardando…";
     const now = new Date().toISOString();
     const campos = estado === "autorizado" ? { estado, autorizado_at: now } : { estado, motivo_descarte: "no autorizado por el usuario", descartado_at: now };
     try {
-      for (const t of marcados) for (const d of t.docs) await DB.collection("investigar").doc(d.id).update(campos);
-      st.textContent = estado === "autorizado" ? `${marcados.length} tema(s) autorizado(s). Trinidad los investiga en la próxima revisión o con /trinidad cola.` : `${marcados.length} tema(s) descartado(s).`;
+      for (const t of marcados) for (const d of t.docs) await DB.collection(t.tipo === "lee" ? "lectura" : "investigar").doc(d.id).update(campos);
+      const ni = marcados.filter(t => t.tipo === "inv").length, nl = marcados.length - ni;
+      const cuenta = [ni ? `${ni} por investigar` : "", nl ? `${nl} por leer` : ""].filter(Boolean).join(" y ");
+      st.textContent = estado === "autorizado" ? `Aprobados: ${cuenta}. Se ejecutan en la revisión de los lunes (o antes, si lo pides en el canal).` : `Descartados: ${cuenta}.`;
     } catch { st.textContent = "No se pudo guardar. Intenta de nuevo."; }
   }
   $("#co-ok").addEventListener("click", () => decidirCola("autorizado"));
@@ -1139,7 +1153,10 @@ Estado actual del cerebro (panel): ${estado}`;
     // Pendientes de valoración: las 3 respuestas guardadas más recientes sin feedback. Cada quien ve las suyas;
     // los editores ven las de todos, para poder calificarlas en desfase (pedido del usuario, 2026-12-11).
     const hechas = new Set(USOS.map(u => u.consulta_id || u.id));
-    const mias = CONS.filter(c => c.respuesta && !hechas.has(c.id) && !EN_VIVO.has(c.id) && (editor || c.quien === UID))
+    // Solo las de los últimos 7 días (pedido del usuario, 2026-12-25): las más viejas salen de la lista para dar paso a
+    // las nuevas; los datos guardados no se tocan.
+    const desde = new Date(Date.now() - 7 * 864e5).toISOString();
+    const mias = CONS.filter(c => c.respuesta && !hechas.has(c.id) && !EN_VIVO.has(c.id) && (editor || c.quien === UID) && String(c.at || "") >= desde)
       .sort((a, b) => String(b.at || "").localeCompare(String(a.at || ""))).slice(0, 3);
     box.hidden = false;
     $("#va-t").textContent = editor ? "RESPUESTAS PENDIENTES DE VALORAR" : "VALORA TUS RESPUESTAS PENDIENTES";
@@ -1800,6 +1817,7 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
       try {
         const ref = DB.collection("lectura").doc(id), ya = await ref.get();
         if (ya.exists && (ya.data() || {}).estado === "pendiente") { b.textContent = "YA EN COLA"; return; }
+        if (ya.exists && (ya.data() || {}).estado === "autorizado") { b.textContent = "YA APROBADA"; b.title = "Ya está aprobada para leer; se lee en la próxima revisión."; return; }
         if (ya.exists && (ya.data() || {}).estado === "leida") { b.textContent = "YA LEÍDA"; b.title = "Ya se leyó; la página la mostrará como leída cuando se actualice el cerebro."; return; }
         const reg = entry.reg || {};
         await ref.set({ fuente: id, titulo: limpio(f.titulo || "").slice(0, 200), autor: limpio(f.autor || "").slice(0, 120), anio: f.anio || null,

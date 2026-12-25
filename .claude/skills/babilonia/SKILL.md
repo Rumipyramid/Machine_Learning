@@ -8,7 +8,7 @@ description: Babilonia muestra el checklist de investigaciones pendientes de Mu 
 Cuando Mu no puede respaldar una respuesta, deja un pedido de investigación en la cola de Trinidad (colección
 `investigar` de la página "Pregúntale a Mu", https://claude.ai/artifact/3564MJATLFeuP7soFwpPSm). **Regla del usuario
 (2026-12-09): nada se investiga sin su autorización, y la autorización es un checklist.** Babilonia es ese checklist
-desde Claude Code; el mismo existe en la página, en "Registro de Mu", como "Cola de Trinidad".
+desde Claude Code; el mismo existe en la página, en "Registro de Mu", como "Pendientes de investigar o leer" (antes "Cola de Trinidad"; ahí salen también los pedidos de lectura).
 
 ## Pasos
 

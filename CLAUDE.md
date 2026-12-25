@@ -172,7 +172,7 @@ todo el archivo social; `marketer`, sobre todo el códice (filings, informes de 
   base", "solo heurística" o sin ninguna fuente citada; **sugerida** con respaldo parcial y flojo (fuentes de otro
   contexto, ninguna directa o mayoría débiles). En `/pregunta` la obligatoria corre sola; en la página, la sección
   "03 · Trinidad" deja el pedido en la colección `investigar` del artefacto, que se procesa con `/trinidad cola`. **La cola nunca se investiga sin autorización del usuario, y la autorización es un
-  checklist:** en la página ("Cola de Trinidad", solo para el dueño), con **`/babilonia`** desde Claude Code
+  checklist:** en la página ("Pendientes de investigar o leer", antes "Cola de Trinidad", solo para el dueño; desde el 2026-12-25 junta también los pedidos del botón LEER, con casillas y "Ejecutar marcados", y "Respuestas pendientes de valorar" muestra solo las de los últimos 7 días), con **`/babilonia`** desde Claude Code
   (`.claude/skills/babilonia/`) o en la rutina de los lunes (AskUserQuestion con casillas). Solo se investiga lo marcado.
 - **Archivo social: prensa y redes (`/social`; regla del usuario, 2026-12-25: "necesito que crees otro repositorio
   como el códice pero que se llame archivo social prensa y redes, evocable con comando /social. Ahí deberán ir las

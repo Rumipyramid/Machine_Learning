@@ -52,24 +52,32 @@ def anotar(fid, que):
 def cola(a):
     M = json.loads(META.read_text(encoding="utf-8"))["fichas"]
     d = Path(a.db) / "lectura"
-    pend = []
+    grupos = {"autorizado": [], "pendiente": []}
     for p in sorted(d.glob("*.json")) if d.exists() else []:
         j = json.loads(p.read_text(encoding="utf-8"))
         j = j.get("data", j) if isinstance(j, dict) else j
-        if isinstance(j, dict) and j.get("estado", "pendiente") == "pendiente":
-            pend.append(j.get("fuente") or p.stem)
-    if not pend:
-        print("sin pedidos de lectura pendientes")
+        if isinstance(j, dict) and j.get("estado", "pendiente") in grupos:
+            grupos[j.get("estado", "pendiente")].append(j.get("fuente") or p.stem)
+    if not any(grupos.values()):
+        print("sin pedidos de lectura pendientes ni aprobados")
         return
     textos = {x.name.lower() for x in TEXTOS.glob("*")} if TEXTOS.exists() else set()
-    print(f"{len(pend)} pedidos de lectura pendientes")
-    for fid in pend:
-        f = ficha(fid) or {}
-        lec = M.get(fid, {}).get("lectura", "sin_dato")
-        txt = [t for t in textos if t.startswith(fid.lower() + "_") or t.startswith(fid.lower() + ".")]
-        estado = "ya figura como completa: solo marcar el pedido" if lec == "completa" else f"leída hasta hoy: {lec}"
-        print(f"- {fid} · {f.get('autor', '?')[:50]} ({f.get('anio', '?')}) · {f.get('titulo', '')[:80]}\n"
-              f"  {estado} · texto en el repo: {', '.join(txt) or 'no'} · enlace: {f.get('url') or '(sin enlace)'}")
+    # "autorizado": Alejandro ya los marcó en la página (Ejecutar marcados): se leen sin volver a preguntar.
+    # "pendiente": nadie los ha aprobado todavía; solo se cuentan.
+    for est, titulo in (("autorizado", "aprobados para leer (marcados en la página)"), ("pendiente", "pendientes de aprobación")):
+        if grupos[est]:
+            print(f"{len(grupos[est])} pedidos de lectura {titulo}")
+        for fid in grupos[est]:
+            _linea(fid, M, textos)
+
+
+def _linea(fid, M, textos):
+    f = ficha(fid) or {}
+    lec = M.get(fid, {}).get("lectura", "sin_dato")
+    txt = [t for t in textos if t.startswith(fid.lower() + "_") or t.startswith(fid.lower() + ".")]
+    estado = "ya figura como completa: solo marcar el pedido" if lec == "completa" else f"leída hasta hoy: {lec}"
+    print(f"- {fid} · {f.get('autor', '?')[:50]} ({f.get('anio', '?')}) · {f.get('titulo', '')[:80]}\n"
+          f"  {estado} · texto en el repo: {', '.join(txt) or 'no'} · enlace: {f.get('url') or '(sin enlace)'}")
 
 
 def leida(a):
