@@ -367,7 +367,8 @@ def guardar(s, todas, verificada=False):
 def cmd_senal(a):
     raw = sys.stdin.read() if a.json == "-" else Path(a.json).read_text(encoding="utf-8")
     todas = senales()
-    s, err, avisos = guardar(json.loads(raw), todas, verificada=a.verificada)
+    entrada = json.loads(raw)
+    s, err, avisos = guardar(entrada, todas, verificada=a.verificada)
     if err:
         sys.exit("no se guardó: " + "; ".join(err))
     guardar_json(SENALES, todas)
@@ -375,6 +376,8 @@ def cmd_senal(a):
     print(f"ok: {s['id']} · {s['tema_id']} · {SOLIDEZ[s['solidez']].split(' (')[0]}")
     for x in avisos:
         print("  aviso:", x)
+    for x in actualizar_patrones([(s, entrada)])[0]:
+        print(x)
 
 
 def cmd_entrega(a):
@@ -384,13 +387,14 @@ def cmd_entrega(a):
     if isinstance(e, list):
         e = {"senales": e}
     todas = senales()
-    ok, malas = [], []
+    ok, malas, crudas = [], [], {}
     for i, s in enumerate(e.get("senales", []), 1):
         g, err, avisos = guardar(s, todas, verificada=a.verificada)
         if err:
             malas.append((i, s.get("enlace", "?"), err))
         else:
             ok.append((g, avisos))
+            crudas[g["id"]] = s
     if ok:
         guardar_json(SENALES, todas)
     est = leer_json(ESTADO, {})
@@ -407,9 +411,35 @@ def cmd_entrega(a):
             print("     aviso:", x)
     for i, enl, err in malas:
         print(f"  rechazada #{i} ({enl}): " + "; ".join(err))
-    print("avisar: " + ("sí" if any(fuerte(g) for g, _ in ok) else "no"))
+    lineas, aviso_p = actualizar_patrones([(g, crudas[g["id"]]) for g, _ in ok]) if ok else ([], False)
+    for x in lineas:
+        print(x)
+    print("avisar: " + ("sí" if any(fuerte(g) for g, _ in ok) or aviso_p else "no"))
     if malas:
         sys.exit(1)
+
+
+def actualizar_patrones(nuevas=()):
+    """Tras guardar o cambiar señales: les asigna eje y origen (patrones.py) y recalcula los patrones.
+    `nuevas` son pares (señal guardada, lo que llegó en la entrega): si la entrega trae `ejes` u `origen`, se usan;
+    si no, el eje se asigna por palabras clave y queda marcado «por reglas». Devuelve (líneas, avisar)."""
+    try:
+        import patrones as P
+        d = P.leer_ejes()
+        sin = []
+        for g, raw in nuevas:
+            if raw.get("origen"):
+                d.setdefault("origenes", {})[g["id"]] = str(raw["origen"]).strip()
+            pedidos = [e for e in raw.get("ejes", []) if any(x["id"] == e for x in d["ejes"])]
+            for e in pedidos:
+                next(x for x in d["ejes"] if x["id"] == e).setdefault("senales", {})[g["id"]] = {"sentido": "refuerza", "por": "sesión"}
+            if not pedidos:
+                sin.append(g["id"])
+        P.auto(sin, d)
+        P.guardar_ejes(d)
+        return P.recalcular_y_contar()
+    except Exception as e:  # los patrones nunca impiden guardar señales
+        return [f"patrones: no se pudieron recalcular ({e})"], False
 
 
 def fuerte(s):
@@ -500,6 +530,8 @@ def cmd_descartar(a):
     guardar_json(SENALES, todas)
     escribir_md()
     print(f"ok: {a.id} queda en el banco como descartada; ya no cuenta para Mu")
+    for x in actualizar_patrones()[0]:
+        print(x)
 
 
 def cmd_restaurar(a):
@@ -510,6 +542,8 @@ def cmd_restaurar(a):
     guardar_json(SENALES, todas)
     escribir_md()
     print(f"ok: {a.id} vuelve a estar {estado(x)}")
+    for x in actualizar_patrones()[0]:
+        print(x)
 
 
 def cmd_guardia(a):
@@ -557,6 +591,8 @@ def sacar_de_mu(razon):
             n += 1
     guardar_json(SENALES, todas)
     escribir_md()
+    for x in actualizar_patrones()[0]:  # un patrón no sigue contando una señal retirada
+        print(x)
     subprocess.run([sys.executable, str(RAIZ / "research/grafo/preguntar/build_corpus.py")], capture_output=True)
     print(f"FALLA: {razon}. Pasé al banco como retiradas las {n} señales de hoy: siguen guardadas, ya no cuentan para Mu.")
     sys.exit(1)
