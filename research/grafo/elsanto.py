@@ -16,6 +16,11 @@ se deshace al terminar, así que el repositorio queda igual que antes.
                   como las da list_triggers. Sin él, las rutinas se juzgan solo por lo que dejaron en el repositorio.
   --sin-examen    no corre el examen de búsqueda.     --sin-pruebas  no corre las pruebas de la página (node).
 
+El área de razonamiento va primero y pesa más (pedido de Alejandro, 2026-12-25: "El santo también debe revisar el
+sistema de razonamiento de Mu y poner especial énfasis en eso"): revisa las reglas con que Mu arma la respuesta, los
+cambios recientes a ellas y, con --db, cada respuesta guardada (respaldo del Criterio, fuentes inventadas o lejanas,
+afirmaciones con cifra sin fuente, coherencia con lo que se buscó, forma de la redacción) comparada en el tiempo.
+
 Salida: Markdown por la salida estándar (o en --md) y, con --json, el detalle para la sesión que arma el informe.
 Nada de lo que sale lleva preguntas de las personas ni datos internos: solo conteos, nombres de archivo y códigos.
 """
@@ -33,6 +38,7 @@ PY = sys.executable
 SEV_ORDEN = {"alta": 0, "media": 1, "baja": 2}
 ICONO = {"verde": "🟢", "amarillo": "🟡", "rojo": "🔴", "gris": "⚪"}
 AREAS = [
+    ("razonamiento", "Sistema de razonamiento de Mu (énfasis)"),
     ("integridad", "Integridad de archivos y chequeos"),
     ("registro", "Registro de fuentes (códice) y su deuda"),
     ("coherencia", "Coherencia entre repositorio, Pregúntale a Mu y el portal"),
@@ -118,6 +124,139 @@ class Reporte:
 
 
 R = Reporte()
+
+
+# ---------------------------------------------------------------- 0. razonamiento (énfasis)
+MU_ARCHIVOS = ("research/grafo/preguntar/index.html", "research/grafo/preguntar/build_corpus.py", "research/grafo/criterio.py",
+               "research/grafo/papisa.py", "research/grafo/escalar.py")
+REGLAS_CLAVE = {"plan en dos pasos": "PLANIFICAR", "cierre con lo que no sabe": "Lo que Mu no sabe",
+                "validación de códigos del plan": "planTexto", "Criterio de respaldo": "CRITERIO"}
+HEDGE = re.compile(r"(?i)\b(inferencia|no hay evidencia|no se sabe|falta|sin datos|probablemente|podría|sugiere|según)\b")
+
+
+def _commits(rutas, dias_atras):
+    out = git("log", f"--since={dias_atras} days ago", "--format=%h|%cI|%s", "--", *rutas)
+    return [l.split("|", 2) for l in out.splitlines() if l.count("|") >= 2]
+
+
+def razonamiento(db):
+    pagina = leer(ROOT / MU_ARCHIVOS[0])
+    faltan = [k for k, v in REGLAS_CLAVE.items() if v not in pagina]
+    if faltan:
+        R.amenaza("razonamiento", "alta", "Faltan piezas del método de razonamiento en la página", ", ".join(faltan),
+                  MU_ARCHIVOS[0], "Ver qué commit las quitó: sin ellas Mu responde sin plan o sin Criterio.")
+    else:
+        R.evidencia("razonamiento", "El método completo sigue en la página: plan en dos pasos, validación de los códigos del "
+                                    "plan, Criterio de respaldo y cierre con «Lo que Mu no sabe».")
+    cambios = _commits(MU_ARCHIVOS, 7)
+    R.datos["razonamiento_cambios_7d"] = cambios
+    R.evidencia("razonamiento", f"{len(cambios)} cambios a las reglas, la búsqueda o el corpus de Mu en 7 días"
+                + (": " + "; ".join(f"{c[1][:10]} {c[2][:70]}" for c in cambios[:6]) if cambios else "."))
+    hist = [json.loads(l) for l in leer(RES / "grafo/examen/historial.jsonl").splitlines() if l.strip()]
+    base = next((h for h in reversed(hist) if "linea-base" in (h.get("etiqueta") or "")), None)
+    ult = cambios[0][1][:10] if cambios else None
+    if base and ult and ult > base["fecha"] or (base and ult == base["fecha"] and len([c for c in cambios if c[1][:10] == ult]) > 1):
+        R.amenaza("razonamiento", "media", "Mu cambió después de la última línea base aprobada del examen",
+                  f"línea base {base['fecha']}; último cambio {ult} ({len(cambios)} en 7 días)", "research/grafo/examen/historial.jsonl",
+                  "Registrar una línea base nueva con su visto bueno, para que el próximo cambio se compare contra lo vigente.")
+    if len(cambios) >= 4:
+        R.amenaza("razonamiento", "media", f"{len(cambios)} cambios al razonamiento en una semana",
+                  "muchos cambios seguidos hacen difícil saber cuál movió la calidad", "research/grafo/preguntar/",
+                  "Valorar respuestas entre un cambio y otro, o agrupar los cambios con un examen antes y después de cada tanda.")
+    if not db:
+        R.sin_datos.add("razonamiento")
+        return
+    import criterio as cr
+    sys.path.insert(0, str(H / "examen"))
+    import redaccion as rd
+    d = Path(db)
+    docs = {}
+    for col in ("consultas", "usos"):
+        for pth in sorted((d / col).glob("*.json")):
+            j = json.loads(pth.read_text(encoding="utf-8"))
+            k = j.get("consulta_id") or pth.stem
+            if j.get("respuesta") and j.get("q"):
+                docs.setdefault(k, {}).update({"q": j["q"], "respuesta": j["respuesta"], "at": j.get("at", ""),
+                                               "node": j.get("node")})
+            if col == "usos":
+                docs.setdefault(k, {}).update({"valor": j.get("valor"), "logica": j.get("logica"),
+                                               "comprension": j.get("comprension"), "buscados": j.get("nodos_buscados") or []})
+    resp = [v for v in docs.values() if v.get("respuesta")]
+    if not resp:
+        R.evidencia("razonamiento", "La base no tiene respuestas guardadas para revisar.")
+        return
+    nodos_txt = {p.stem: leer(p) for p in (RES / "_nodes").glob("*.md")}
+    filas = []
+    for v in sorted(resp, key=lambda x: x["at"]):
+        try:
+            b = cr.balanza(v["q"], v["respuesta"])
+        except Exception as e:  # noqa: BLE001
+            R.amenaza("razonamiento", "media", "El Criterio no pudo pesar una respuesta guardada", str(e)[:160], "research/grafo/criterio.py")
+            continue
+        red = rd.revisar(v["respuesta"])
+        cit = b["citadas"]
+        val = cit["validas"]
+        lej = b["relevancia"]["lejanas"]
+        donde = set(v.get("buscados") or [])  # solo se juzga cuando la ficha de valoración guardó los nodos buscados
+        fuera = [c for c in val if donde and not any(re.search(rf"\b{c}\b", nodos_txt.get(n, "")) for n in donde)]
+        filas.append({"at": v["at"][:16], "nivel": b["nivel"], "citadas": len(val), "inventadas": len(cit["inventadas"]),
+                      "no_vigentes": len(cit["no_vigentes"]), "lejanas": len(lej), "sin_fuente": len(b["sin_fuente"]) if isinstance(b["sin_fuente"], list) else b["sin_fuente"],
+                      "fuera_de_lo_buscado": len(fuera), "palabras": red["palabras"], "puntos": red["puntos"],
+                      "proceso": len(red["proceso"]), "redaccion_ok": red["ok"], "matices": len(HEDGE.findall(v["respuesta"])),
+                      "valor": v.get("valor"), "logica": v.get("logica"), "comprension": v.get("comprension")})
+    R.datos["razonamiento_respuestas"] = filas
+    pag = _commits([MU_ARCHIVOS[0]], 30)
+    corte = pag[0][1].replace("+00:00", "")[:16] if pag else None   # último cambio a las reglas de la página (UTC)
+    grupos = {f"antes del último cambio a las reglas ({pag[0][1][:16].replace('T', ' ')} UTC: {pag[0][2][:60]})" if pag else "todas":
+              [f for f in filas if corte and f["at"] < corte],
+              "después de ese cambio": [f for f in filas if not corte or f["at"] >= corte]}
+    media = lambda xs, k: round(sum(x[k] for x in xs) / len(xs), 1) if xs else None
+    for g, xs in grupos.items():
+        if xs:
+            R.evidencia("razonamiento", f"Respuestas guardadas {g}: {len(xs)} — " + ", ".join([
+                f"{sum(1 for x in xs if x['nivel'] == 'firme')} firmes", f"fuentes citadas {media(xs, 'citadas')} en promedio",
+                f"frases con cifra o absoluto sin fuente {media(xs, 'sin_fuente')}", f"fuentes lejanas {media(xs, 'lejanas')}",
+                f"marcas de inferencia o duda {media(xs, 'matices')}", f"palabras {media(xs, 'palabras')}",
+                f"redacción en regla {sum(x['redaccion_ok'] for x in xs)}/{len(xs)}"]) + ".")
+        else:
+            R.evidencia("razonamiento", f"Sin respuestas guardadas {g}: todavía no se puede medir el efecto del último cambio.")
+    tot = len(filas)
+    inv = sum(f["inventadas"] for f in filas)
+    if inv:
+        R.amenaza("razonamiento", "alta", f"{inv} códigos de fuente inventados en respuestas guardadas",
+                  f"en {sum(1 for f in filas if f['inventadas'])} de {tot} respuestas", "Pregúntale a Mu · respuestas",
+                  "Revisar planTexto(): debería descartarlos antes de redactar.")
+    nv = sum(f["no_vigentes"] for f in filas)
+    if nv:
+        R.amenaza("razonamiento", "media", f"{nv} citas a fichas no vigentes en respuestas guardadas",
+                  f"en {sum(1 for f in filas if f['no_vigentes'])} de {tot} respuestas", "Pregúntale a Mu · respuestas",
+                  "El Criterio ya no las cuenta, pero la respuesta las presenta como respaldo.")
+    sf = media(filas, "sin_fuente")
+    if sf and sf >= 2:
+        R.amenaza("razonamiento", "media", f"Las respuestas afirman cifras o absolutos sin fuente ({sf} por respuesta en promedio)",
+                  f"{sum(f['sin_fuente'] for f in filas)} frases en {tot} respuestas (regla del Criterio: cifra o absoluto sin F-n)",
+                  "research/grafo/preguntar/index.html (reglas de redacción)",
+                  "Una frase con cifra sin código es dato sin respaldo a ojos del lector; parte puede ser cifra repetida de una frase citada.")
+    lj = sum(f["lejanas"] for f in filas); ct = sum(f["citadas"] for f in filas)
+    if ct and lj / ct > 0.25:
+        R.amenaza("razonamiento", "media", f"{round(100 * lj / ct)}% de las fuentes citadas no estudian lo que se preguntó",
+                  f"{lj} de {ct} citas con relevancia lejana", "búsqueda de Pregúntale a Mu",
+                  "Una fuente lejana no sostiene la conclusión: la respuesta se ve respaldada sin estarlo.")
+    fu = sum(f["fuera_de_lo_buscado"] for f in filas)
+    if ct and fu / ct > 0.2:
+        R.amenaza("razonamiento", "media", "Respuestas que citan fuentes que no están en los nodos buscados",
+                  f"{fu} de {ct} citas", "Pregúntale a Mu · respuestas",
+                  "Puede ser una fuente traída por el grafo o un código mal copiado: revisar las respuestas con más casos.")
+    malas = [f for f in filas if not f["redaccion_ok"]]
+    if tot and len(malas) / tot > 0.3:
+        R.amenaza("razonamiento", "media", f"{len(malas)} de {tot} respuestas guardadas fallan el control de redacción",
+                  "fallas: largo, puntos o frases de proceso", "research/grafo/examen/redaccion.py",
+                  "Vigilar tras el ajuste de redacción en curso: si siguen fallando, el prompt no se está aplicando.")
+    flojas = [f for f in filas if f.get("logica") in ("en_parte", "no") or f.get("comprension") in ("a_medias", "no")]
+    if flojas:
+        R.amenaza("razonamiento", "media", f"{len(flojas)} respuesta(s) valoradas con razonamiento o comprensión a medias",
+                  ", ".join(f"{f['at'][:10]} (lógica {f.get('logica')}, se entiende {f.get('comprension')})" for f in flojas),
+                  "base de Pregúntale a Mu · usos", "Leerlas con el Chacal: qué salto o qué falta de claridad vio el lector.")
 
 
 # ---------------------------------------------------------------- 1. integridad
@@ -692,7 +831,7 @@ def main():
     R.datos["sin_commitear"] = [l[3:] for l in git("status", "--porcelain").splitlines() if l.strip()]
     foto = foto_repo()
     try:
-        for paso, f in (("integridad", lambda: integridad(a.sin_pruebas)), ("registro", registro),
+        for paso, f in (("razonamiento", lambda: razonamiento(a.db)), ("integridad", lambda: integridad(a.sin_pruebas)), ("registro", registro),
                         ("coherencia", lambda: coherencia(a.corpus_vivo, a.pagina_viva)), ("rutinas", lambda: rutinas(a.rutinas)),
                         ("busqueda", lambda: busqueda(a.sin_examen)), ("respuesta", lambda: respuesta(a.db)),
                         ("senales", senales), ("errores", errores), ("chacal", chacal)):

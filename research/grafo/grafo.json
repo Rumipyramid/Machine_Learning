@@ -24,7 +24,7 @@
   {
    "id": "conducta-humano-ia",
    "type": "node",
-   "lines": 282,
+   "lines": 325,
    "cites": 91,
    "design": false
   },
@@ -227,14 +227,14 @@
   {
    "id": "seguros-comportamiento-mundo-peru",
    "type": "node",
-   "lines": 465,
+   "lines": 482,
    "cites": 49,
    "design": false
   },
   {
    "id": "tendencias-diseno-innovacion",
    "type": "node",
-   "lines": 1129,
+   "lines": 1135,
    "cites": 290,
    "design": true
   },
@@ -30236,11 +30236,11 @@
       "⚔️": 4
      },
      "iterations": 10,
-     "lines": 1129,
+     "lines": 1135,
      "cites": 523
     },
     "fecha": "2026-12-25",
-    "commit": "703811f",
+    "commit": "8d9060f",
     "fuente": "git"
    }
   ],
@@ -30261,7 +30261,7 @@
     "⚔️": 4
    },
    "iterations": 10,
-   "lines": 1129,
+   "lines": 1135,
    "iter_dates": [
     "2026-07-26",
     "2026-07-29",

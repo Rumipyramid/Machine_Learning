@@ -16,6 +16,15 @@ Las rutas son relativas a la raíz del repositorio de Mu (`Rumipyramid/Machine_L
 tiene `research/alma.md`, usa `$MU_HOME` o `~/mu-cerebro` (clónalo con `git clone --depth 1` si no existe). Trabaja
 sobre `main` actualizado (`git fetch origin main` y revisa `origin/main`).
 
+## Énfasis: el sistema de razonamiento
+Pedido de Alejandro (2026-12-25): "El santo también debe revisar el sistema de razonamiento de Mu y poner especial
+énfasis en eso". Es la primera área del reporte y la que más pesa en las sugerencias. Mira cómo Mu arma la respuesta:
+las reglas de la página (plan en dos pasos, validación de códigos, Criterio, cierre), los cambios recientes a esas
+reglas y, sobre cada respuesta guardada en la base, el respaldo del Criterio, las fuentes inventadas, no vigentes o
+lejanas, las frases con cifra o absoluto sin fuente, las citas que no están en lo que se buscó y la forma de la
+redacción (`research/grafo/examen/redaccion.py`), comparadas antes y después del último cambio a las reglas. El script
+da las cifras; la lectura la hace la sesión con el Chacal (paso 4 bis).
+
 ## Regla de oro: El Santo solo lee
 El Santo **no corrige nada**. No edita nodos, fichas, `alma.md`, el examen, el corpus, la página ni las rutinas, y no
 cambia reglas de redacción ni prompts de respuesta. Todo lo que encuentra sale como amenaza con su sugerencia, y cada
@@ -41,9 +50,9 @@ Lo único que puede escribir es lo que El Chacal deja en `research/garaje/` con 
    python research/grafo/elsanto.py --db <tmp>/mudb --corpus-vivo <tmp>/vivo-corpus.json \
        --pagina-viva <tmp>/vivo-index.html --rutinas <tmp>/rutinas.json --json <tmp>/santo.json --md <tmp>/santo.md
    ```
-   Tarda alrededor de un minuto (corre los 14 chequeos y pruebas que usa GitHub, el examen de búsqueda sin navegador y
-   la medición del Chacal). Revisa nueve áreas, cada una con semáforo y evidencia:
-   integridad · registro de fuentes y su deuda · coherencia entre repo, Pregúntale a Mu y el portal · rutinas ·
+   Tarda alrededor de un minuto (revisa primero el sistema de razonamiento, luego corre los 14 chequeos y pruebas que usa GitHub, el examen de búsqueda sin navegador y
+   la medición del Chacal). Revisa diez áreas, cada una con semáforo y evidencia:
+   **razonamiento (énfasis)** · integridad · registro de fuentes y su deuda · coherencia entre repo, Pregúntale a Mu y el portal · rutinas ·
    calidad de búsqueda (examen frente a la última línea base aprobada) · calidad de respuesta (valoraciones y feedback,
    respaldo del Criterio, cola de Trinidad) · señales, patrones y archivo social · riesgo de errores humanos o de la IA
    (cifras sin cita, calificador del examen tocado junto con Mu, duplicados, huérfanos, skills fuera del mapa) ·
@@ -58,6 +67,17 @@ Lo único que puede escribir es lo que El Chacal deja en `research/garaje/` con 
    en el cerebro, el Chacal juzga cada respuesta y guarda con `chacal.py guardar`. Usa del reporte del Santo lo que
    el Chacal no ve solo: valoraciones «no me sirvió», respaldo firme escaso, fuentes clave fuera de las 10 primeras.
 
+4 bis. **El Chacal lee el razonamiento.** Toma las 3 respuestas guardadas más recientes (y, si existe, una misma
+   pregunta respondida en momentos distintos, que es la mejor comparación) y juzga, con la evidencia del cerebro a mano:
+   - **hecho frente a inferencia:** ¿cada afirmación dice si es dato medido o deducción, y el verbo calza con la firmeza?
+   - **saltos:** conclusiones que no se siguen de lo citado, estudios de otro contexto aplicados a Perú o a seguros sin
+     decirlo, asociaciones presentadas como causa;
+   - **afirmaciones heredadas sin fuente:** frases del nodo sin código que la respuesta repite como hecho;
+   - **coherencia con el nodo:** que la respuesta no contradiga lo que el nodo dice hoy, ni su resumen;
+   - **claridad:** que todo grupo, causa u opción nombrada se desarrolle (regla 4 y 5 de la página).
+   No cita las preguntas de las personas en el repositorio; en el reporte privado las nombra por tema. No cambia
+   reglas de redacción ni prompts: si encuentra una falla, la propone con un ejemplo.
+
 5. **Sugerencias, ordenadas por impacto.** Junta las amenazas del Santo y las prioridades del Chacal en una sola lista,
    sin repetir. Orden: primero lo que hace que Mu responda mal hoy (datos, búsqueda, respaldo), luego lo que lo deja
    sin control (rutinas, examen, valoraciones), al final la deuda. Cada sugerencia: qué hacer (verbo), por qué (la
@@ -65,7 +85,7 @@ Lo único que puede escribir es lo que El Chacal deja en `research/garaje/` con 
 
 6. **Entregar.** Un reporte con tres partes, en lenguaje claro (regla de redacción de `CLAUDE.md`; sin códigos sin
    explicar):
-   - **Reporte de salud:** estado general en una línea y el semáforo de las nueve áreas, cada una con su evidencia.
+   - **Reporte de salud:** estado general en una línea y el semáforo de las diez áreas, con el razonamiento primero, cada una con su evidencia.
    - **Amenazas detectadas:** cada una con severidad, evidencia y dónde.
    - **Sugerencias** (paso 5), con las del Chacal marcadas como suyas.
    Publícalo como página privada (estilo de Mu: `.claude/skills/mu/IDENTIDAD.md`, con opción de descarga) y da en el

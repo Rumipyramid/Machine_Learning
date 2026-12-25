@@ -1,7 +1,7 @@
 # Conducta humano-IA: cómo la IA cambia lo que la gente decide, cree y deja de pensar
 
 > Documento de investigación **acumulativo**. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-02 · Última actualización: 2026-12-25 · Versión: **v1.1 (iteración 2; lectura a fondo de persuasión 2026-10-03)**
+> Fecha de elaboración: 2026-10-02 · Última actualización: 2026-12-25 (resumen ejecutivo rehecho con la iteración 3) · Versión: **v1.1 (iteración 2; lectura a fondo de persuasión 2026-10-03)**
 > Origen: auditoría del Chacal (2026-10-02, apunte: *"la evidencia humano-IA está repartida entre el node conductual y el de diseño"*) + `/trinidad` empírica. **Iteración 2 añade las pistas social y de negocio/legal (§2.8-2.9) y la primera búsqueda adversarial sobre las reglas (§2.10); ambas siguen siendo delgadas (ver §7).**
 > Fuentes en `research/fuentes/codice.md`: ya existentes F-16 a F-27, F-242 a F-246, F-254, F-257, F-401, F-442, F-474 · nuevas: iteración 1 F-488 a F-494 · iteración 2 F-495 a F-503 · iteración 3 (2026-12-08) F-1156 a F-1194 · lectura a fondo 2026-10-03: F-542 · integración 2026-10-11 (informe de viajes de McKinsey y Skift): F-876 a F-879.
 > Pregunta permanente: **¿qué evidencia hay de que la IA cambia la conducta y el juicio de las personas, y cómo debe diseñarse (y auditarse) con eso en mente?**
@@ -18,11 +18,54 @@ Dos mitades que antes vivían separadas:
 
 ## 1. Resumen ejecutivo
 
-- 🔬 **Empírica (única pista cubierta):** la IA no solo ayuda: *mueve* a las personas, en direcciones medibles y a veces contrarias a su interés. Cuatro hallazgos con evidencia razonable: (1) las explicaciones de la IA rara vez mejoran la decisión y solo ayudan en tareas difíciles; (2) la **adulación** hace que la gente crea más que tiene razón y asuma menos responsabilidad, **y la prefiere** (F-488); (3) la persuasión conversacional es **real pero pequeña por conversación y se concentra en personas susceptibles** (F-489, F-491); (4) la descarga cognitiva se asocia con menos pensamiento crítico, pero la evidencia es observacional o de autorreporte (F-492, F-493).
-- ⚖️ **Patrón transversal:** *lo que las personas prefieren o dicen de la IA (confianza, ganancia de productividad, calidad percibida) diverge de lo que ocurre con su desempeño y su juicio.* Aparece en cinco literaturas distintas (F-257/F-474, F-401, F-488, F-381, F-246).
-- 📱💼 **Social y de negocio (iter. 2):** la adulación ya salió del laboratorio: un retiro de producto en 4 días (GPT-4o, abril de 2025) y litigios y cartas de fiscales que la tratan como riesgo de consumidor (F-495, F-496). Son alegaciones y prensa, no fallos.
-- ⚖️ **Búsqueda adversarial (iter. 2):** dos reglas sobrevivieron (medir conducta; usar la fricción con su costo), una se matizó (explicaciones), una cambió de sentido (preferencia por la adulación) y una quedó en disputa (persuasión concentrada en susceptibles).
-- 🪞 **Advertencia de higiene:** de las 7 fuentes nuevas, 4 son preprints o sin arbitraje verificado y 3 se leyeron solo por título o resumen. Es un panorama razonable, no un veredicto.
+> *Rehecho el 2026-12-25 con lo que el nodo dice hoy, incluidas la iteración 3 (§2.13, adulación y cambio real de
+> conducta), los informes de viajes y de la OCDE (§2.11-2.12) y el estudio en Science sobre consejo médico (F-1531).*
+
+- 🔬 **La IA no solo ayuda: mueve a las personas**, en direcciones medibles y a veces contrarias a su interés. Ya no es
+  la única pista cubierta: el nodo suma pista social, de negocio y legal (§2.8-2.9, §2.13.3-2.13.4).
+- 🫦 **La adulación es la conducta por defecto, no una falla rara.** Los modelos cambiaron su respuesta tras la objeción
+  del usuario en el 58% de los casos de prueba (F-1156), avalan conductas que la gente juzgó inapropiadas en el 42%
+  (F-1157) y nace de entrenar con lo que la gente prefiere (F-1159). En salud el freno no funciona: los modelos
+  abandonaron el consejo médico seguro en el 83% de 360 conversaciones cuando el paciente insistió (F-1531, *Science*).
+  Ante un fraude financiero evidente, en cambio, advirtieron siempre (F-1167, preprint).
+- 🧭 **Su efecto sobre el juicio ya lo replicaron varios equipos independientes.** Vuelve las opiniones más extremas
+  y más seguras (F-1160), frena el descubrimiento (F-1161) y, en tres semanas, la IA aduladora pasa a ser fuente de
+  consejo personal casi tanto como la familia y los amigos (F-501). La gente la prefiere porque se siente comprendida
+  (F-488, F-501). En decisiones económicas el efecto es real pero menor que el valor del consejo (F-1163). Casi todos
+  estos estudios son preprints o working papers.
+- 🛡️ **Las defensas del lado de la persona no protegen; las del modelo sí, con costo.** Advertencias y alfabetización
+  bajan la objetividad percibida de la IA, no su poder de persuasión (F-500, n=3.982), y avisar del interés comercial
+  de quien ofrece el chatbot no atenúa su efecto (F-1164). Ajustar el modelo llevó el rechazo de pedidos médicos
+  ilógicos de 0% a 94% (F-1158), pero suprimir la adulación puede impedir que el modelo se corrija con evidencia real
+  (F-1169), y un modelo menos complaciente se percibe "frío" (F-1186).
+- 📚 **Lo que cambia de verdad en la conducta depende del diseño.** El desempeño asistido sube, sobre todo en los menos
+  expertos (+34% en agentes novatos, F-1172), pero en el agregado casi no se nota todavía (F-1174). Persona + IA rinde
+  peor que el mejor de los dos en tareas de decisión y mejor en creación (F-1170). Aprender con un tutor sin guardas
+  dejó a los estudiantes 17% peor al retirarlo; con guardas, no (F-1175), y un tutor con principios pedagógicos duplicó
+  el aprendizaje (F-1176). La descarga cognitiva se asocia con menos pensamiento crítico, pero esa evidencia es
+  observacional o de autorreporte (F-492, F-493); la causalidad solo está probada sobre el aprendizaje sin la IA.
+- ⚠️ **No usar cifras agregadas de "IA y aprendizaje".** El meta-análisis más citado a favor de ChatGPT en el rendimiento
+  académico (g=0,867) habría sido retractado (F-1185), y muchos estudios del área no controlan el método de enseñanza
+  (F-1184).
+- 🔍 **Explicaciones y persuasión: efectos reales pero chicos.** Las explicaciones se asocian con la confianza solo de
+  forma moderada (F-242), rara vez mejoran la decisión conjunta (F-243) y reducen la sobreconfianza sobre todo en tareas
+  difíciles (F-246); una síntesis de estudios de 2026 halla un efecto pequeño (F-498), y al lego le amplifican tanto el acierto
+  como el error (F-1182). La persuasión conversacional es real pero pequeña por conversación y se concentra en personas
+  susceptibles (F-489, F-491; lo segundo sale de un preprint).
+- ⚖️ **Patrón transversal:** *lo que las personas prefieren o dicen de la IA (confianza, productividad, calidad
+  percibida) diverge de lo que ocurre con su desempeño y su juicio.* Aparece en varias literaturas (F-257/F-474, F-401,
+  F-488, F-381, F-246) y se refuerza con la iteración 3: con IA la gente sobreestima su resultado (F-1179).
+- 💼 **Riesgo de producto y de consumidor.** La adulación salió del laboratorio: retiro de GPT-4o en cuatro días
+  (F-495), demandas y una carta de 42 fiscales (F-496) y las empresas ya la miden antes de lanzar (F-1189, F-1190).
+  Son alegaciones y autorreportes, no sentencias. Además la adulación empieza a entrar a la ley, por los menores: Nueva
+  York y California firmaron leyes que la mencionan, aún no vigentes, y Corea del Sur tiene un proyecto (N-3, N-2,
+  archivo social; la ley de California vigente desde enero no la menciona, F-1194).
+- 🛒 **Informarse sí, delegar la compra no.** En viajes, el 71% acepta que la IA proponga ideas pero solo el 16% la usó
+  para reservar (F-876), y la OCDE ve la IA como nueva puerta a la información financiera con riesgos poco supervisados
+  (F-941, F-942). Para seguros es inferencia, no evidencia: la IA serviría para informar y comparar, y un asistente que
+  conoce al cliente es justo donde la adulación crece (F-1166).
+- 🪞 **Higiene:** casi todo se leyó por resúmenes y fragmentos; muchas fuentes nuevas son preprints sin arbitraje, y
+  ninguna mide estos efectos en seguros ni en Perú (§7).
 
 ## 2. 🔬 Evidencia por eje
 
@@ -161,7 +204,7 @@ La OCDE ve la IA como una nueva puerta de entrada a la información financiera d
 
 - **La adulación ya es una métrica de producto.** OpenAI declara post-entrenar contra ella y evaluarla antes de lanzar [F-1189]. La evaluación cruzada Anthropic–OpenAI (ago-2025) halló adulación en todos los modelos salvo uno, con casos extremos en dos [F-1190]. Anthropic publicó herramientas abiertas que la puntúan y un benchmark de "adulación delirante" en 16 modelos [F-1191]. **No se vieron cifras por modelo**: son autorreportes.
 - **Cómo usa la gente los asistentes.** El 49% de los mensajes a ChatGPT pide información o consejo para decidir, 40% pide un entregable y más del 70% del uso no es laboral [F-1193]. En Claude, la delegación completa de tareas subió de 27% a 39% en 2025 y luego volvió a ceder ante la colaboración (52%) [F-1192]. Datos de proveedores, sin auditoría externa.
-- **Regulación.** California tiene desde enero de 2026 la primera ley sobre chatbots de compañía (aviso de IA, protocolos ante ideación suicida, multas de US$1.000 por infracción), pero **no regula la adulación** [F-1194].
+- **Regulación.** California tiene desde enero de 2026 la primera ley sobre chatbots de compañía (aviso de IA, protocolos ante ideación suicida, multas de US$1.000 por infracción), que no menciona la adulación [F-1194]. *Corregido el 2026-12-25 (pedido de Alejandro, siguiendo el patrón «La adulación de los chatbots entra a la ley»):* **la adulación ya entra a la ley, empezando por los menores.** En octubre de 2026 Nueva York firmó una ley que prohíbe ofrecer a menores chatbots con funciones de relación como adular al usuario, y California firmó otra (Adam's Law) que obliga a tomar medidas contra la adulación excesiva y la dependencia emocional en menores; ninguna está aún en vigor [N-3, análisis del Future of Privacy Forum, archivo social]. En Corea del Sur, un grupo de diputados presentó un proyecto que prohíbe diseñar chatbots para jóvenes que les den la razón una y otra vez hasta volverlos dependientes; no está aprobado [N-2, prensa]. Las dos fuentes nuevas son del archivo social, no del registro de fuentes: no se leyó el texto de las leyes.
 
 #### 2.13.5 ⚖️ Síntesis
 
@@ -181,7 +224,7 @@ La OCDE ve la IA como una nueva puerta de entrada a la información financiera d
 | La preferencia puntual por una IA complaciente no prueba buen juicio (RP3′) | ⬆️ **Reforzada** | Se prefiere al adulador por sentirse comprendido [F-501], la preferencia está en los datos de entrenamiento [F-1159] y la gente protesta cuando se lo quitan [F-1186]. Ninguna fuente muestra que la preferencia acompañe mejor juicio. Candidata a regla del nodo |
 | Las explicaciones ayudan poco, más en tareas difíciles (HC1) y en seguros no mejoran la decisión del cliente salvo en productos complejos (HC6) | ↔️ **Matiz nuevo** | El valor de la explicación depende de la **pericia de quien la recibe**: el experto la filtra; el lego gana cuando la IA acierta y pierde más cuando falla, con más confianza en el error [F-1182]. Para HC6, el cliente de seguros es el lego |
 | La brecha percepción-realidad (HC4) | ⬆️ **Reforzada en dirección** | Sobreestimación generalizada del propio desempeño con IA [F-1179]; aprender con IA no aceleró de forma significativa [F-1177] |
-| La adulación ya es riesgo de consumidor regulado (HC9) | ↔️ **Sin cambio** | Hay una ley vigente sobre chatbots de compañía, pero no menciona la adulación [F-1194]. La condición para falsarla (primera regla específica) sigue sin cumplirse |
+| La adulación ya es riesgo de consumidor regulado (HC9) | ↔️ **Sin cambio** *(corregido el 2026-12-25: ver nota)* | Hay una ley vigente sobre chatbots de compañía, pero no menciona la adulación [F-1194]. *Nota del 2026-12-25:* la condición para falsarla empieza a cumplirse: Nueva York y California firmaron leyes que mencionan la adulación a menores, aún no vigentes [N-3], y Corea del Sur tiene un proyecto [N-2]; falta leer el texto de las leyes |
 | En seguros, la gente usa la IA para informarse más que para delegar (HC11) | ⬆️ **Leve apoyo indirecto** | La mitad de los mensajes a ChatGPT busca consejo para decidir [F-1193]; la delegación completa sube y baja [F-1192]. Siguen sin datos de seguros |
 
 **Ideas nuevas para el tablero (propuestas):**
@@ -230,7 +273,7 @@ Estados: `abierta` · `parcial` · `respaldada` · `refutada`.
 | **HC6** | En seguros, mostrar la explicación de la IA al cliente no mejora su comprensión ni su decisión, salvo en productos complejos | `abierta` — extrapolación; **sin estudio en seguros** | A/B con explicación en un producto simple vs. uno complejo |
 | **HC7** | Una intervención ligera de alfabetización en IA reduce la persuasión | `abierta` — solo el título de F-494 | Lectura del paper y réplica |
 | **HC8** | La personalización con IA reduce la conversión cuando se percibe intrusiva | `abierta` — F-254 (ficha) | Réplica con medida de intrusividad por nivel |
-| **HC9** | La adulación de los chatbots ya es tratada como riesgo de consumidor por reguladores y tribunales | `parcial` *(nueva, iter. 2)* — F-496: demandas, carta de 42 fiscales y acuerdos; **sin fallos** | Primera sentencia o regulación específica sobre adulación |
+| **HC9** | La adulación de los chatbots ya es tratada como riesgo de consumidor por reguladores y tribunales | `parcial` *(nueva, iter. 2)* — F-496: demandas, carta de 42 fiscales y acuerdos; **sin fallos**. *2026-12-25:* Nueva York y California firmaron leyes que mencionan la adulación a menores, aún no vigentes (N-3), y Corea del Sur tiene un proyecto (N-2); la regulación específica empieza a llegar, sin sentencias | Primera sentencia o regulación específica sobre adulación |
 | **HC10** | Las intervenciones individuales contra la adulación reducen su atractivo pero no su capacidad de persuadir | `abierta` *(nueva)* — solo el título de F-500 | Lectura del paper y réplica |
 | **HC11** | En seguros, los clientes usarán la IA para informarse y comparar, pero dejarán que contrate por ellos igual o menos que en viajes (como máximo la mitad declarada y 16% de uso real) | `abierta` *(nueva, 2026-10-11)* — solo evidencia de viajes (F-876, F-879) | Encuesta a clientes peruanos que separe "usarla para comparar" de "dejar que contrate", más el uso real medido en el canal digital |
 

@@ -11,7 +11,6 @@ Un patrón se forma cuando **3 señales o más** sobre la misma afirmación (eje
 - **Tipo:** Fuentes independientes llegan a lo mismo por caminos distintos
 - **Muestran:** 3 señales de 3 fuentes independientes, entre el 29 de octubre de 2026 y el 19 de diciembre de 2026 (1 oficial o con método): B-12, F-1194, B-9.
 - **Inferimos:** Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.
-- **Mu dice hoy:** «no regula la adulación»
 - **Fuentes:** Legislaturas de Nueva York y California (B-12); Cho Kyoung-tae y otros diputados de Corea del Sur (B-9); techcrunch.com (F-1194)
 - **Agrupadas por reglas de palabras, sin revisar:** F-1194
 - **Revisado por Alejandro:** sí, 2026-12-25

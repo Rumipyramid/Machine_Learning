@@ -231,8 +231,8 @@ def plan_texto(p, ledger):
         return ""
     lista = lambda xs: "\n".join(f"- {S(x)}" for x in (xs or [])[:5] if S(x)) or "- (ninguno)"
     return (f"PLAN DE RAZONAMIENTO (lo hizo Mu antes de escribir; no lo muestres ni lo menciones, redáctalo):\n"
-            f"Tipo de pregunta: {S(p.get('tipo'))}\nCriterio: {S(p.get('criterio'))}\nConclusión: {S(p.get('conclusion'))}\n"
-            f"Afirmaciones, en orden de peso:\n" + "\n".join(afs) +
+            f"Tipo de pregunta: {S(p.get('tipo'))}\nCriterio: {S(p.get('criterio'))}\nMensaje central: {S(p.get('conclusion'))}\n"
+            f"Afirmaciones, en orden de importancia:\n" + "\n".join(afs) +
             f"\nHilo que las conecta: {S(p.get('hilo')) or '(ninguno)'}\nChoques y cifras sin verificar:\n{lista(p.get('choques'))}\n"
             f"Descartado por no servir a esta pregunta:\n{lista(p.get('descartado'))}\n"
             f"Implicación para el equipo: {S(p.get('implicacion'))}\nLo que falta saber: {S(p.get('no_sabe'))}")
