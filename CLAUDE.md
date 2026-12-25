@@ -593,6 +593,12 @@ nada de `.claude/skills/` — el plugin declara ese mismo directorio como su fue
   no a los 1.800 caracteres exactos. (4) `research/grafo/examen/redaccion.py` revisa la forma (largo, puntos, frases
   de proceso) y `examen.py calificar` la reporta aparte del puntaje. (5) La revisión semanal del feedback tiene prompt
   nuevo en `research/grafo/PROMPT_FEEDBACK_SEMANAL.md` (la rutina solo propone; aplica el hilo Black Horse con su sí).
+  Tarde del mismo día (pedido del usuario: «Puedes agregar un poco de extensión a cambio de que recuperemos claridad»):
+  respuestas de 300 a 600 palabras (tope 650), regla 10 «claridad antes que brevedad» (frases de 20 palabras o menos,
+  palabras de uso diario, términos técnicos nombrados y explicados), cada punto abre con su idea central en palabras
+  simples y los puntos van por importancia para quien pregunta. El plan ya no obliga a cruzar dominios: une temas solo si
+  aclara el porqué y prefiere fuentes de Perú y del mismo sector. Antes y después en
+  `research/garaje/redaccion_claridad_2026-12-25.md`.
 - **"Diseño" es global, no digital (regla del usuario, 2026-10-12).** Cuando el usuario dice "diseño" sin precisar, se
   entiende la disciplina completa: producto digital e interfaces, servicios y experiencia, políticas e intervenciones
   públicas, salud, comunicación y marca, estratégico y organizacional, producto físico e industrial, espacios y ciudad,
