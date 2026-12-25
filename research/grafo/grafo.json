@@ -9853,9 +9853,9 @@
    "id": "F-1065",
    "type": "fuente",
    "rigor": "D",
-   "titulo": "Protecta Seguros de Vida: para aumentar la penetración de los seguros masivos se debe fortalecer la confianza del público",
-   "autor": "Gestión (cita a un directivo que cita a Ipsos)",
-   "anio": "2023",
+   "titulo": "Para aumentar la penetración de los seguros masivos se debe fortalecer la confianza del público",
+   "autor": "Rosell, D. (gerente comercial de Negocios Masivos de Protecta Security), columna en Gestión",
+   "anio": "2024",
    "huerfana": false
   },
   {
@@ -10303,8 +10303,8 @@
    "id": "F-1115",
    "type": "fuente",
    "rigor": "B",
-   "titulo": "Pulso del consumidor peruano de seguros de vida / El consumidor de seguros en la región",
-   "autor": "APESEG (Castañeda, G. & Spak, S., 2022; Morales, A. & Ortiz, R., 2023)",
+   "titulo": "Entendiendo a los consumidores de seguros en Perú (El consumidor de seguros en la región)",
+   "autor": "Ortiz, R. y Morales, A. (BCG), estudio publicado por APESEG",
    "anio": "2023",
    "huerfana": false
   },
@@ -30240,7 +30240,7 @@
      "cites": 523
     },
     "fecha": "2026-12-25",
-    "commit": "30bf756",
+    "commit": "cba4022",
     "fuente": "git"
    }
   ],
