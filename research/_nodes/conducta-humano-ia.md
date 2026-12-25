@@ -50,15 +50,16 @@ Dos mitades que antes vivían separadas:
 - 🔍 **Explicaciones y persuasión: efectos reales pero chicos.** Las explicaciones se asocian con la confianza solo de
   forma moderada (F-242), rara vez mejoran la decisión conjunta (F-243) y reducen la sobreconfianza sobre todo en tareas
   difíciles (F-246); una síntesis de estudios de 2026 halla un efecto pequeño (F-498), y al lego le amplifican tanto el acierto
-  como el error (F-1182). La persuasión conversacional es fiable pero pequeña por conversación (F-489) y, según un
-  preprint, se concentra en personas susceptibles (F-491).
+  como el error (F-1182). La persuasión conversacional es real pero pequeña por conversación y se concentra en personas
+  susceptibles (F-489, F-491; lo segundo sale de un preprint).
 - ⚖️ **Patrón transversal:** *lo que las personas prefieren o dicen de la IA (confianza, productividad, calidad
   percibida) diverge de lo que ocurre con su desempeño y su juicio.* Aparece en varias literaturas (F-257/F-474, F-401,
   F-488, F-381, F-246) y se refuerza con la iteración 3: con IA la gente sobreestima su resultado (F-1179).
 - 💼 **Riesgo de producto y de consumidor.** La adulación salió del laboratorio: retiro de GPT-4o en cuatro días
   (F-495), demandas y una carta de 42 fiscales (F-496) y las empresas ya la miden antes de lanzar (F-1189, F-1190).
-  Son alegaciones y autorreportes, no sentencias; la ley de California sobre chatbots de compañía no menciona la
-  adulación (F-1194).
+  Son alegaciones y autorreportes, no sentencias. Además la adulación empieza a entrar a la ley, por los menores: Nueva
+  York y California firmaron leyes que la mencionan, aún no vigentes, y Corea del Sur tiene un proyecto (N-3, N-2,
+  archivo social; la ley de California vigente desde enero no la menciona, F-1194).
 - 🛒 **Informarse sí, delegar la compra no.** En viajes, el 71% acepta que la IA proponga ideas pero solo el 16% la usó
   para reservar (F-876), y la OCDE ve la IA como nueva puerta a la información financiera con riesgos poco supervisados
   (F-941, F-942). Para seguros es inferencia, no evidencia: la IA serviría para informar y comparar, y un asistente que
@@ -203,7 +204,7 @@ La OCDE ve la IA como una nueva puerta de entrada a la información financiera d
 
 - **La adulación ya es una métrica de producto.** OpenAI declara post-entrenar contra ella y evaluarla antes de lanzar [F-1189]. La evaluación cruzada Anthropic–OpenAI (ago-2025) halló adulación en todos los modelos salvo uno, con casos extremos en dos [F-1190]. Anthropic publicó herramientas abiertas que la puntúan y un benchmark de "adulación delirante" en 16 modelos [F-1191]. **No se vieron cifras por modelo**: son autorreportes.
 - **Cómo usa la gente los asistentes.** El 49% de los mensajes a ChatGPT pide información o consejo para decidir, 40% pide un entregable y más del 70% del uso no es laboral [F-1193]. En Claude, la delegación completa de tareas subió de 27% a 39% en 2025 y luego volvió a ceder ante la colaboración (52%) [F-1192]. Datos de proveedores, sin auditoría externa.
-- **Regulación.** California tiene desde enero de 2026 la primera ley sobre chatbots de compañía (aviso de IA, protocolos ante ideación suicida, multas de US$1.000 por infracción), pero **no regula la adulación** [F-1194].
+- **Regulación.** California tiene desde enero de 2026 la primera ley sobre chatbots de compañía (aviso de IA, protocolos ante ideación suicida, multas de US$1.000 por infracción), que no menciona la adulación [F-1194]. *Corregido el 2026-12-25 (pedido de Alejandro, siguiendo el patrón «La adulación de los chatbots entra a la ley»):* **la adulación ya entra a la ley, empezando por los menores.** En octubre de 2026 Nueva York firmó una ley que prohíbe ofrecer a menores chatbots con funciones de relación como adular al usuario, y California firmó otra (Adam's Law) que obliga a tomar medidas contra la adulación excesiva y la dependencia emocional en menores; ninguna está aún en vigor [N-3, análisis del Future of Privacy Forum, archivo social]. En Corea del Sur, un grupo de diputados presentó un proyecto que prohíbe diseñar chatbots para jóvenes que les den la razón una y otra vez hasta volverlos dependientes; no está aprobado [N-2, prensa]. Las dos fuentes nuevas son del archivo social, no del registro de fuentes: no se leyó el texto de las leyes.
 
 #### 2.13.5 ⚖️ Síntesis
 
@@ -223,7 +224,7 @@ La OCDE ve la IA como una nueva puerta de entrada a la información financiera d
 | La preferencia puntual por una IA complaciente no prueba buen juicio (RP3′) | ⬆️ **Reforzada** | Se prefiere al adulador por sentirse comprendido [F-501], la preferencia está en los datos de entrenamiento [F-1159] y la gente protesta cuando se lo quitan [F-1186]. Ninguna fuente muestra que la preferencia acompañe mejor juicio. Candidata a regla del nodo |
 | Las explicaciones ayudan poco, más en tareas difíciles (HC1) y en seguros no mejoran la decisión del cliente salvo en productos complejos (HC6) | ↔️ **Matiz nuevo** | El valor de la explicación depende de la **pericia de quien la recibe**: el experto la filtra; el lego gana cuando la IA acierta y pierde más cuando falla, con más confianza en el error [F-1182]. Para HC6, el cliente de seguros es el lego |
 | La brecha percepción-realidad (HC4) | ⬆️ **Reforzada en dirección** | Sobreestimación generalizada del propio desempeño con IA [F-1179]; aprender con IA no aceleró de forma significativa [F-1177] |
-| La adulación ya es riesgo de consumidor regulado (HC9) | ↔️ **Sin cambio** | Hay una ley vigente sobre chatbots de compañía, pero no menciona la adulación [F-1194]. La condición para falsarla (primera regla específica) sigue sin cumplirse |
+| La adulación ya es riesgo de consumidor regulado (HC9) | ↔️ **Sin cambio** *(corregido el 2026-12-25: ver nota)* | Hay una ley vigente sobre chatbots de compañía, pero no menciona la adulación [F-1194]. *Nota del 2026-12-25:* la condición para falsarla empieza a cumplirse: Nueva York y California firmaron leyes que mencionan la adulación a menores, aún no vigentes [N-3], y Corea del Sur tiene un proyecto [N-2]; falta leer el texto de las leyes |
 | En seguros, la gente usa la IA para informarse más que para delegar (HC11) | ⬆️ **Leve apoyo indirecto** | La mitad de los mensajes a ChatGPT busca consejo para decidir [F-1193]; la delegación completa sube y baja [F-1192]. Siguen sin datos de seguros |
 
 **Ideas nuevas para el tablero (propuestas):**
@@ -272,7 +273,7 @@ Estados: `abierta` · `parcial` · `respaldada` · `refutada`.
 | **HC6** | En seguros, mostrar la explicación de la IA al cliente no mejora su comprensión ni su decisión, salvo en productos complejos | `abierta` — extrapolación; **sin estudio en seguros** | A/B con explicación en un producto simple vs. uno complejo |
 | **HC7** | Una intervención ligera de alfabetización en IA reduce la persuasión | `abierta` — solo el título de F-494 | Lectura del paper y réplica |
 | **HC8** | La personalización con IA reduce la conversión cuando se percibe intrusiva | `abierta` — F-254 (ficha) | Réplica con medida de intrusividad por nivel |
-| **HC9** | La adulación de los chatbots ya es tratada como riesgo de consumidor por reguladores y tribunales | `parcial` *(nueva, iter. 2)* — F-496: demandas, carta de 42 fiscales y acuerdos; **sin fallos** | Primera sentencia o regulación específica sobre adulación |
+| **HC9** | La adulación de los chatbots ya es tratada como riesgo de consumidor por reguladores y tribunales | `parcial` *(nueva, iter. 2)* — F-496: demandas, carta de 42 fiscales y acuerdos; **sin fallos**. *2026-12-25:* Nueva York y California firmaron leyes que mencionan la adulación a menores, aún no vigentes (N-3), y Corea del Sur tiene un proyecto (N-2); la regulación específica empieza a llegar, sin sentencias | Primera sentencia o regulación específica sobre adulación |
 | **HC10** | Las intervenciones individuales contra la adulación reducen su atractivo pero no su capacidad de persuadir | `abierta` *(nueva)* — solo el título de F-500 | Lectura del paper y réplica |
 | **HC11** | En seguros, los clientes usarán la IA para informarse y comparar, pero dejarán que contrate por ellos igual o menos que en viajes (como máximo la mitad declarada y 16% de uso real) | `abierta` *(nueva, 2026-10-11)* — solo evidencia de viajes (F-876, F-879) | Encuesta a clientes peruanos que separe "usarla para comparar" de "dejar que contrate", más el uso real medido en el canal digital |
 
