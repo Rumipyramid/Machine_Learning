@@ -64,7 +64,16 @@ def black_horse(hoy):
               for s in todas if s.get("encontrada", "") >= desde]
     al_registro = [{"id": s["id"], "quien": s["quien"], "enlace": s["enlace"]}
                    for s in todas if s.get("al_codice") and not s.get("registro", "").startswith("F-")]
-    return {"senales_semana": semana, "propuestas_al_registro": al_registro}
+    # Patrones (research/black_horse/patrones.py): los formados que Alejandro aún no revisó y los que proponen revisar
+    # una frase del nodo. Solo se listan: revisar o cambiar el nodo es decisión suya.
+    pr = RAIZ / "research" / "black_horse" / "patrones.json"
+    pats = json.loads(pr.read_text(encoding="utf-8")).get("patrones", []) if pr.exists() else []
+    por_revisar = [{"id": p["id"], "nombre": p["nombre"], "senales": [s["id"] for s in p["senales"]]}
+                   for p in pats if p["estado"] == "formado" and not p.get("revisado")]
+    revisar_nodo = [{"id": p["id"], "nodo": p["nodo"], "frase_nodo": p.get("frase_nodo", "")}
+                    for p in pats if p["estado"] == "formado" and p["tipo"] in ("contradiccion", "divergencia")]
+    return {"senales_semana": semana, "propuestas_al_registro": al_registro,
+            "patrones_por_revisar": por_revisar, "patrones_que_piden_revisar_nodo": revisar_nodo}
 
 
 def novedades(db):

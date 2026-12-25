@@ -62,6 +62,7 @@ Bóveda persistente que Claude Code carga al iniciar cualquier sesión sobre
 | `research/lobo/fuentes_leidas_lobo.md` | Registro de qué fuentes ya leyó a fondo El Lobo para intuición | Evita repetir lectura; independiente del `revision_profunda.md` de `cronista` (ver sección abajo) |
 | `research/lobo/lobo.py` · `retos.md` · `predicciones.md` · `intuiciones_casos.md` · `madres.json` · `pendientes_cronista.md` · `aportes_mu.md` · `PROMPT_RUTINA.md` | Mecanismo de corrección de El Lobo (2026-12-05) y de cómo alimenta a Mu (2026-12-11) | `lobo.py estado/reto/sorteo/madres/cerrar` y `pendientes/leida/aporte/destino/cita/vigencia/guardia` (ver "El Lobo alimenta a Mu"); retos diarios a sus tesis, predicciones con vencimiento y calibración, 360 casos de lectura agrupados en 24 heurísticas madre, cola de avisos para `cronista`, prompt de la rutina |
 | `research/black_horse/` (`black_horse.py`, `senales.json` → `SENALES.md`, `PROMPT_RUTINA.md`) | **Black Horse** (2026-12-12): rutina cada 2 días que busca señales recientes (últimos 60 días) sobre los 5 temas más consultados en Mu | `black_horse.py temas|turno|entrega|senal|buscado|resumen|banco|descartar|restaurar|guardia|check|md`; ver "Black Horse" abajo. No toca el registro de fuentes, los nodos ni a El Lobo |
+| `research/black_horse/patrones.py` · `ejes.json` → `patrones.json` · `PATRONES.md` | **Patrones entre señales** (2026-12-24): agrupa el banco de señales por eje (afirmación concreta) y forma un patrón con 3 señales, 2 fuentes independientes (o una sola oficial que se repite), 1 oficial o con método y 14 días de separación, en 180 días | `patrones.py calcular|listar|check|auto|asignar|quitar|origen|eje|revisar`; `entrega` lo recalcula solo. Sección «Patrones» bajo Señales en Pregúntale a Mu. Ver "Black Horse" abajo |
 | `.claude/skills/lapuerta/` | Skill `/lapuerta`: generar + simular usuarios sintéticos | Autocontenido (incluye generador, ipf, validate, simulate_rules) |
 | `.claude/skills/cerrajero/` | Skill `/cerrajero`: barrido incremental (grupos de 5) de literatura 🟢A del códice para el modelo `lapuerta` | Nunca aplica solo — memoria en `research/updates/cerrajero_barrido_estado.json`, siempre pregunta antes de tocar el modelo |
 | `.claude/skills/edipo2/` | Skill `/edipo2`: oráculo personal (I Ching + astros sobre Lima + tarot de Marsella en clave junguiana) cruzado con lo que se sabe del usuario | Autocontenido (solo stdlib); efemérides calculadas en local; no persiste lecturas salvo pedido explícito |
@@ -397,9 +398,33 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
   del teclado; primero las vigentes y al final las que ya no cuentan; los días se recalculan en el navegador con la fecha
   de hoy. Las que ya no cuentan salen en un bloque aparte, «Fuera de vigencia», con su estado (reemplazada, vencida,
   retirada por la guardia o descartada); nunca entran al aviso bajo una respuesta. Bajo una respuesta que buscó en un
-  nodo con señales vigentes sale un aviso de borde discontinuo («fuera del respaldo») que lleva al panel. Para que una
-  señal nueva aparezca: guardar en `senales.json`, `python research/grafo/preguntar/build_corpus.py` y republicar
-  `mu-corpus.json` (solo ese archivo) en el artefacto.
+  nodo con señales vigentes sale un aviso de borde discontinuo («fuera del respaldo») que lleva al panel. **Después de
+  cada guardado** (regla del usuario, 2026-12-25: los patrones se actualizan solos con cada señal), la sesión que guarda
+  pone al día Pregúntale a Mu: `python research/grafo/preguntar/build_corpus.py`, baja el `mu-corpus.json` en vivo del
+  artefacto, corre `python research/grafo/preguntar/parchar_senales.py <en_vivo.json> <salida.json>` (cambia solo
+  señales, patrones y sus fragmentos; conserva el conocimiento interno cifrado) y vuelve a subir solo `mu-corpus.json`.
+  GitHub Pages y Mu web se reconstruyen solos con cada push a `main`.
+- **Patrones (pedido del usuario, 2026-12-24):** `research/black_horse/patrones.py` vive detrás de cualquier interfaz:
+  lee el banco entero (vigentes y fuera de vigencia, salvo las descartadas, hasta 180 días), lo agrupa por **eje**
+  (`ejes.json`: una afirmación concreta, con su nodo, las palabras clave y su frase del nodo si la cambia) y escribe
+  `patrones.json` y `PATRONES.md`. Un patrón se forma con **3 señales** del mismo eje, **2 fuentes independientes** (o
+  una sola fuente oficial que se repite: tendencia), **1 oficial o con método** y **14 días** entre la primera y la
+  última; si no, queda «en formación» con lo que le falta. Dos señales son de la misma fuente si comparten origen,
+  dominio (salvo arXiv y similares) o un apellido u organización en «quien» (regla conservadora). Tipos: convergencia,
+  tendencia, contradicción acumulada y divergencia; nunca se cruzan temas. Un patrón formado conserva su `P-n`, cae si
+  deja de cumplir los mínimos y pasa a histórico a los 90 días sin señal nueva: nunca se borra. Lo que infiere va en
+  condicional («Si …»). **No es respaldo**: sin código F-n, el Criterio no lo cuenta, y solo entra a las respuestas de
+  Mu cuando Alejandro lo revisa (`patrones.py revisar P-n`, solo a pedido suyo). `entrega` asigna eje a cada señal
+  nueva (el que trae en `ejes`, o por palabras clave, marcado «por reglas») y origen (`origen`), recalcula y suma al
+  aviso los patrones que se forman, cambian de tipo o caen; también recalculan `senal`, `descartar`, `restaurar` y la
+  guardia, y `build_corpus.py` los calcula al momento (sin escribir) para que cuente el paso del tiempo. Además avisa
+  cuando un mismo origen concentra la mitad o más de las señales de un nodo (eco). La página muestra la sección
+  «Patrones» bajo Señales (`senales.patrones` en `mu-corpus.json`) como **manchas** (2026-12-25, pedido del usuario):
+  tamaño por cantidad de señales, condensación por cuántos mínimos cumple (gotas sueltas, relleno pálido y borde
+  punteado mientras se forma; amarillo sólido al formarse; borde marcado si se revisó; gris si quedó fuera de vigencia),
+  un punto por señal, la señal más nueva entra a su mancha, quietas con reducir movimiento; al tocar una se abre su
+  detalle, y debajo van una leyenda y la lista en texto. La revisión de los lunes lista los formados sin revisar.
+  Pruebas: `prueba_patrones.py`.
 - **Guardia:** `black_horse.py guardia` corre la búsqueda del examen sin dejar rastro; si Mu encuentra peor que en la
   última corrida registrada, pasa las señales del día al banco como retiradas (siguen guardadas).
 - **Informe:** si no hay nada que valga, la corrida termina con «Black Horse: sin señales que valgan la pena». Si hay,

@@ -1,7 +1,8 @@
 # Seguros de salud colectiva y empresariales en Latinoamérica: cómo funcionan, cómo se operan y qué los presiona
 
 *Node · v1.0 · creado 2026-12-24 (`/trinidad`: oficial y académica + negocio + prensa y conversación social, pedido del
-usuario) · fuentes F-1432 a F-1471 y señales sociales S-15 a S-22.*
+usuario) · fuentes F-1432 a F-1471 (sin F-1462 ni F-1463, que repetían fichas ya registradas) más F-1489 y F-1513, y señales sociales S-15 a S-22.*
+*Actualizado 2026-12-25: datos del reporte del Indecopi sobre las EPS (F-1513) y del anuario de SUSALUD (F-1489), que entraron por otra exploración.*
 
 > **Pregunta de origen.** ¿Cómo funcionan los seguros empresariales en Latinoamérica, sobre todo los de salud colectiva?
 > ¿Cómo hacen eficiente su operación las aseguradoras, cuáles son los retos y cómo se manejan estos negocios en cada
@@ -37,9 +38,10 @@ usuario) · fuentes F-1432 a F-1471 y señales sociales S-15 a S-22.*
 5. **Cuando el sistema público se deteriora, la póliza de empresa crece.** Colombia es el caso más claro: con las EPS
    en siniestralidad de 110% y deuda récord, las pólizas privadas crecen 23% al año y la prepagada 35% en tres años
    (F-1455 a F-1457). En Chile pasó lo mismo con el seguro complementario tras la crisis de las isapres (F-1465 a F-1467).
-6. **Perú: el canal es chico, concentrado y poco transparente.** Dos EPS reúnen casi 9 de cada 10 afiliados, y el
-   Indecopi acaba de concluir que los trabajadores no pueden comparar planes y que eso limita la competencia (F-1463,
-   F-1462). Los costos ya crecen más rápido que las primas (F-1458).
+6. **Perú: el canal es chico, concentrado y poco transparente.** Dos EPS reúnen cerca del 91% de los aportes, la
+   siniestralidad ronda 85% y menos del 4% de los afiliados cambia de EPS al año. El Indecopi concluyó que los
+   trabajadores no pueden comparar planes y que eso limita la competencia (F-1513, leído por prensa; F-1489). Los
+   costos ya crecen más rápido que las primas (F-1458).
 
 ## 1. 🔬 Pista oficial y académica
 
@@ -51,7 +53,7 @@ usuario) · fuentes F-1432 a F-1471 y señales sociales S-15 a S-22.*
 | **México** | La empresa compra una póliza colectiva de gastos médicos mayores como prestación, encima de la seguridad social (IMSS) | Cerca del 70% del ramo lo compran empleadores; 9,73 millones de asegurados colectivos y 4,64 millones individuales a fin de 2025 | F-1450 |
 | **Colombia** | Encima del aseguramiento obligatorio (EPS), la empresa ofrece pólizas de salud o medicina prepagada como beneficio | Planes voluntarios con ingresos proyectados de COP 16,5 billones en 2026; Sura tiene 68,6% de las pólizas y Colsanitas 42,3% de la prepagada; más de 1,7 millones con póliza privada | F-1454 a F-1456 |
 | **Chile** | El seguro complementario de salud colectivo, pagado total o en parte por el empleador, cubre lo que no cubren Fonasa o la isapre | Salud es 7,7% del mercado asegurador; 40% de los usuarios encuestados tiene un seguro complementario y la mitad de ellos lo recibe del empleador | F-1467 |
-| **Perú** | La empresa puede derivar parte del aporte a EsSalud a una EPS, que cubre la atención simple; los trabajadores eligen la EPS en un concurso que organiza el empleador. Aparte existen seguros de salud de grupo de aseguradoras y prepagadas | Cinco EPS; en 2024, Pacífico (477.479 afiliados) y Rímac (474.440) concentran casi el 90% | F-1463, F-1462 |
+| **Perú** | La empresa puede derivar parte del aporte a EsSalud a una EPS, que cubre la atención simple; los trabajadores eligen la EPS en un concurso que organiza el empleador. Aparte existen seguros de salud de grupo de aseguradoras y prepagadas | Cinco EPS; en 2024, Pacífico (477.479 afiliados) y Rímac (474.440) concentran casi el 90% | F-1489, F-1513 |
 | **Argentina** | Las prepagas venden planes corporativos a empresas; desde 2024-2025 fijan precios libremente | Decreto 102/2025: precios libres y alzas distintas por plan, con la cuota de los mayores limitada a tres veces la de los jóvenes | F-1468 |
 
 ### 1.2 Lo que dicen los estudios con método
@@ -63,11 +65,14 @@ usuario) · fuentes F-1432 a F-1471 y señales sociales S-15 a S-22.*
   Brasil (1999-2018), las operadoras de planes compraron hospitales, laboratorios y atención primaria para formar
   redes propias (Kamia y Vargas, 2023, revista arbitrada; F-1447).
 - **Perú, según el regulador de la competencia.** El Indecopi concluye que comparar primas, copagos, coberturas y redes
-  es tan difícil, y cambiar de EPS tan costoso, que la competencia pierde intensidad. Propone un formulario
-  estandarizado, estándares de información en los concursos de selección y estadísticas públicas de renovaciones y
-  cambios (F-1462; el reporte original no se leyó, solo la nota oficial).
+  es tan difícil, y cambiar de EPS tan costoso, que la competencia pierde intensidad. Entre 2015 y 2025 los afiliados
+  pasaron de 804 mil a 944 mil, la prima mensual media subió 52% y el gasto de bolsillo de los afiliados se duplicó
+  (S/ 274,3 millones a S/ 606,7 millones); la siniestralidad ronda 85%. En 2024-2025 solo el 2,7% de las empresas
+  cambió de EPS y la retención fue 87,7%; el precio es lo peor calificado. Propone un formulario estandarizado,
+  estándares de información en los concursos de selección y estadísticas públicas de renovaciones y cambios (F-1513;
+  cifras leídas en la prensa que reporta el informe, el reporte original no se abrió).
 - **Perú, reclamos por afiliado.** Las EPS chicas tienen más reclamos por cada diez mil afiliados (Mapfre 105,2,
-  La Positiva 91,7, Sanitas 77,9) que las grandes (Rímac 38,4, Pacífico 20,3) (F-1463).
+  La Positiva 91,7, Sanitas 77,9) que las grandes (Rímac 38,4, Pacífico 20,3) (F-1489).
 
 ### 1.3 Contraevidencia buscada
 
@@ -131,7 +136,7 @@ usuario) · fuentes F-1432 a F-1471 y señales sociales S-15 a S-22.*
   crecen 23-25% al año (F-1456).
 - **Chile.** Las isapres perdieron cerca de 900 mil beneficiarios y siguen con siniestralidad sobre 90% (F-1466); con
   topes de 3,5-3,7%, las alzas ya no se ganan en tribunales (F-1465).
-- **Perú.** El Indecopi recomienda transparentar la elección de EPS (F-1462); un proyecto de ley de seis meses de
+- **Perú.** El Indecopi recomienda transparentar la elección de EPS (F-1513); un proyecto de ley de seis meses de
   cobertura tras el cese subiría el costo, según abogados (F-1464); Pacífico y Sanitas amplían red propia (F-1460,
   F-1461).
 - **Argentina.** Tras la desregulación, las prepagas subieron 32,4% en 2025 contra 31,5% de inflación (F-1469); en una
@@ -164,7 +169,7 @@ sale de quejas oficiales, comparadores y prensa.
 | 4 | La integración vertical baja la siniestralidad | 🟠 Sin probar: casos mixtos, sin evaluación independiente (F-1442 a F-1445, F-1447) |
 | 5 | La IA baja el costo de siniestros | 🟠 Solo dichos de empresas y expectativas (F-1443, F-1434) |
 | 6 | La crisis del sistema público empuja la póliza de empresa | 🟡 Parcial: coincide en Colombia y Chile, sin estudio causal (F-1455 a F-1457, F-1466, F-1467) |
-| 7 | En Perú la falta de comparabilidad limita la competencia entre EPS | 🟡 Parcial: conclusión del regulador, leída en la nota oficial (F-1462) |
+| 7 | En Perú la falta de comparabilidad limita la competencia entre EPS | 🟡 Parcial: conclusión del regulador, leída en la nota oficial (F-1513) |
 
 ## 5. Implicaciones para Perú
 
@@ -175,9 +180,9 @@ sale de quejas oficiales, comparadores y prensa.
    primaria propia (F-1460, F-1461, F-1458); Hapvida enseña que una red propia mal integrada o adquirida puede empeorar
    el costo (F-1444).
 3. **La transparencia puede volverse regla.** Si SuSalud adopta lo que propone el Indecopi (formulario estándar,
-   estadísticas de renovación y cambio de EPS), la competencia en la renovación será más visible y más dura (F-1462).
+   estadísticas de renovación y cambio de EPS), la competencia en la renovación será más visible y más dura (F-1513).
 4. **La calidad de servicio ya se mide en público.** Los reclamos por diez mil afiliados varían cinco veces entre EPS
-   (F-1463); es un indicador que un cliente corporativo puede usar en su concurso.
+   (F-1489); es un indicador que un cliente corporativo puede usar en su concurso.
 5. **No sobrevender la IA ni el bienestar como ahorro.** Ninguna fuente de la región mide su efecto con grupo de control
    (ver también [[salud-colectiva-que-funciona]]).
 
@@ -189,12 +194,13 @@ sale de quejas oficiales, comparadores y prensa.
   original no se abrió.
 - La "siniestralidad" se mide distinto según la fuente (caja, consolidada, regulador, costo por cada 100 de prima): no
   conviene comparar países con ella sin advertirlo.
-- Los afiliados a EPS no cuadran entre fuentes: la tabla de SUSALUD de 2024 suma unos 1,08 millones en cinco EPS; una
-  nota de prensa de 2025 da 3,29 millones citando a SUSALUD (F-1463, F-1464).
+- Los afiliados a EPS no cuadran entre fuentes: el Indecopi da 944 mil en 2025 (F-1513), la tabla de reclamos de
+  SUSALUD de 2024 suma unos 1,08 millones en cinco EPS (F-1489) y una nota de prensa de 2025 da 3,29 millones citando a
+  SUSALUD (F-1464). Probablemente miden cosas distintas (titulares, dependientes, otros productos).
 - No hay datos públicos de siniestralidad de salud colectiva separados por aseguradora en Perú, ni de renovación de
   cuentas corporativas en ningún país.
 - Reddit y LinkedIn no se pudieron leer; la pista social es indirecta.
-- No se abrieron: el reporte completo del Indecopi, el informe de la Contraloría colombiana, el panel de reajustes de la
+- No se abrieron: el reporte completo del Indecopi (sus cifras vienen de prensa), el informe de la Contraloría colombiana, el panel de reajustes de la
   ANS, la estadística de seguros complementarios de la CMF chilena y los datos de afiliados de SUSALUD 2025.
 
 ## Conexiones

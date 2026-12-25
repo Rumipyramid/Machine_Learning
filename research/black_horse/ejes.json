@@ -1,0 +1,232 @@
+{
+  "nota": "Ejes del banco de señales: cada uno es una afirmación concreta sobre la que se juntan señales. Un patrón solo puede formarse dentro de un eje. Lo mantiene research/black_horse/patrones.py (asignar, quitar, eje, origen); los patrones se calculan en patrones.json.",
+  "origenes": {
+    "B-1": "ENFEN",
+    "B-2": "Velez, Nikolovski y Kalla (Columbia y Yale)",
+    "B-3": "Adobe",
+    "B-4": "Anthropic",
+    "B-5": "Egan, Russel, Shi y Yao (Harvard Business School)",
+    "B-6": "ENFEN",
+    "B-7": "Maier, Wong, Yang, Lieder y Cheung (Warwick, Bath, UCLA y UCL)",
+    "B-8": "Benedict Sheppard",
+    "B-9": "Cho Kyoung-tae y otros diputados de Corea del Sur",
+    "B-10": "Benedict Sheppard",
+    "B-11": "Naveed y Fain (Duke)",
+    "B-12": "Legislaturas de Nueva York y California",
+    "B-13": "Benedict Sheppard"
+  },
+  "ejes": [
+    {
+      "id": "el-nino-se-alarga",
+      "nodo": "fenomeno-el-nino-impacto-personas",
+      "nombre": "El ENFEN alarga la fase extraordinaria de El Niño",
+      "afirma": "Si un tercer comunicado vuelve a alargarla, El Niño 2026-27 duraría más de lo que Mu prevé, con más meses de riesgo para las personas y de siniestros en la costa.",
+      "frase_nodo": "dice que lo más probable es una magnitud extraordinaria entre setiembre de 2026 y enero de 2027",
+      "palabras": [
+        "enfen",
+        "comunicado",
+        "extraordinari",
+        "magnitud",
+        "caudal",
+        "costero"
+      ],
+      "creado": "2026-12-24",
+      "senales": {
+        "B-1": {
+          "sentido": "refuerza",
+          "por": "sesión"
+        },
+        "B-6": {
+          "sentido": "refuerza",
+          "por": "sesión"
+        }
+      }
+    },
+    {
+      "id": "adulacion-agrada-pero-no-mueve-conducta",
+      "nodo": "conducta-humano-ia",
+      "nombre": "La gente prefiere a la IA que le da la razón, pero eso cambia poco lo que hace",
+      "afirma": "Si se sostiene, medir cuánto agrada un asistente premiaría la adulación sin mostrar si cambia decisiones: habría que medir la conducta, no el agrado.",
+      "frase_nodo": "",
+      "palabras": [
+        "complacien",
+        "prefier",
+        "satisf",
+        "respetuos",
+        "donacion",
+        "dinero real",
+        "decisión real",
+        "calidad final"
+      ],
+      "creado": "2026-12-24",
+      "senales": {
+        "B-7": {
+          "sentido": "refuerza",
+          "por": "sesión"
+        },
+        "B-11": {
+          "sentido": "refuerza",
+          "por": "sesión"
+        }
+      }
+    },
+    {
+      "id": "adulacion-entra-a-la-ley",
+      "nodo": "conducta-humano-ia",
+      "nombre": "La adulación de los chatbots entra a la ley",
+      "afirma": "Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.",
+      "frase_nodo": "no regula la adulación",
+      "palabras": [
+        "ley",
+        "proyecto de ley",
+        "prohíbe",
+        "menores",
+        "jóvenes",
+        "regul",
+        "adul",
+        "dependen"
+      ],
+      "creado": "2026-12-24",
+      "senales": {
+        "B-12": {
+          "sentido": "refuerza",
+          "por": "sesión"
+        },
+        "B-9": {
+          "sentido": "refuerza",
+          "por": "sesión"
+        }
+      }
+    },
+    {
+      "id": "persuasion-conversacional",
+      "nodo": "conducta-humano-ia",
+      "nombre": "Cuánto persuade una conversación con IA",
+      "afirma": "Si se sostiene, la IA persuadiría sobre todo cuando lo hace a la vista, no de forma encubierta.",
+      "frase_nodo": "la persuasión conversacional es real pero pequeña por conversación y se concentra en personas susceptibles",
+      "palabras": [
+        "persua",
+        "encubiert",
+        "votante",
+        "opinion",
+        "desviaciones"
+      ],
+      "creado": "2026-12-24",
+      "senales": {
+        "B-2": {
+          "sentido": "refuerza",
+          "por": "sesión"
+        }
+      }
+    },
+    {
+      "id": "uso-deliberado-y-bienestar",
+      "nodo": "conducta-humano-ia",
+      "nombre": "Cómo se usa la IA pesa más que cuánto se usa para el bienestar",
+      "afirma": "Si se sostiene, el bienestar dependería de usar la IA con intención, no de usarla menos.",
+      "frase_nodo": "",
+      "palabras": [
+        "bienestar",
+        "deliberad",
+        "cantidad de uso",
+        "intención"
+      ],
+      "creado": "2026-12-24",
+      "senales": {
+        "B-4": {
+          "sentido": "refuerza",
+          "por": "sesión"
+        }
+      }
+    },
+    {
+      "id": "usar-ia-no-es-pagarla",
+      "nodo": "conducta-humano-ia",
+      "nombre": "Usar la IA no es pagarla",
+      "afirma": "Si se sostiene, la adopción de la IA medida por uso exageraría cuánto está dispuesta a pagar la gente.",
+      "frase_nodo": "",
+      "palabras": [
+        "paga",
+        "precio",
+        "demanda",
+        "suscrip",
+        "transacciones"
+      ],
+      "creado": "2026-12-24",
+      "senales": {
+        "B-5": {
+          "sentido": "refuerza",
+          "por": "sesión"
+        }
+      }
+    },
+    {
+      "id": "diseno-pierde-lugar-en-la-direccion",
+      "nodo": "diseno-estrategico-organizacional",
+      "nombre": "El diseño pierde lugar en la dirección de las empresas",
+      "afirma": "Si se sostiene, el diseño estaría perdiendo voz en las decisiones de las empresas justo cuando estas despliegan IA de cara al cliente.",
+      "frase_nodo": "",
+      "palabras": [
+        "líder de diseño",
+        "equipo directivo",
+        "cúpula",
+        "a cargo",
+        "recorte",
+        "despliegues"
+      ],
+      "creado": "2026-12-24",
+      "senales": {
+        "B-8": {
+          "sentido": "refuerza",
+          "por": "sesión"
+        },
+        "B-13": {
+          "sentido": "refuerza",
+          "por": "sesión"
+        }
+      }
+    },
+    {
+      "id": "valor-del-diseno-se-sostiene",
+      "nodo": "diseno-estrategico-organizacional",
+      "nombre": "Las empresas líderes en diseño siguen rindiendo más",
+      "afirma": "Si se sostiene, la ventaja de las empresas líderes en diseño no sería una foto de 2018, aunque seguiría siendo una correlación.",
+      "frase_nodo": "",
+      "palabras": [
+        "valor del diseño",
+        "accionista",
+        "líderes en diseño",
+        "mckinsey",
+        "cotizadas"
+      ],
+      "creado": "2026-12-24",
+      "senales": {
+        "B-10": {
+          "sentido": "refuerza",
+          "por": "sesión"
+        }
+      }
+    },
+    {
+      "id": "demanda-creativa-y-herramientas",
+      "nodo": "diseno-estrategico-organizacional",
+      "nombre": "La demanda de trabajo creativo y de sus herramientas",
+      "afirma": "Si se sostiene, la demanda de trabajo creativo crecería despacio, según lo que muestran sus herramientas y avisos de empleo.",
+      "frase_nodo": "",
+      "palabras": [
+        "adobe",
+        "empleo creativo",
+        "creativ",
+        "suscrip",
+        "avisos de empleo"
+      ],
+      "creado": "2026-12-24",
+      "senales": {
+        "B-3": {
+          "sentido": "refuerza",
+          "por": "sesión"
+        }
+      }
+    }
+  ]
+}
