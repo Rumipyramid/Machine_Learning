@@ -12,7 +12,8 @@ Uso:  python research/grafo/examen/congelado.py <commit_base> [<commit_final>]  
 import json, subprocess, sys
 
 CALIFICADOR = ("research/grafo/examen/examen.py", "research/grafo/examen/recuperar.cjs",
-               "research/grafo/examen/recuperar_sin_navegador.cjs", "research/grafo/examen/preguntas.json")
+               "research/grafo/examen/recuperar_sin_navegador.cjs", "research/grafo/examen/preguntas.json",
+               "research/grafo/examen/redaccion.py")
 MU = ("research/grafo/preguntar/index.html", "research/grafo/criterio.py", "research/grafo/preguntar/build_corpus.py",
       "research/grafo/papisa.py", "research/grafo/escalar.py")
 PREG = "research/grafo/examen/preguntas.json"
