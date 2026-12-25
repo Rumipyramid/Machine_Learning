@@ -604,6 +604,15 @@ nada de `.claude/skills/` — el plugin declara ese mismo directorio como su fue
   simples y los puntos van por importancia para quien pregunta. El plan ya no obliga a cruzar dominios: une temas solo si
   aclara el porqué y prefiere fuentes de Perú y del mismo sector. Antes y después en
   `research/garaje/redaccion_claridad_2026-12-25.md`.
+  Ajuste del usuario (2026-12-25: «el lugar no sea un contexto que excluya respuestas que pueden ser principios humanos
+  universales»): los estudios de otros países o sectores que muestran un principio humano general entran como
+  complemento de lo local, diciendo dónde se midieron; solo se descarta lo propio de otro mercado. **Botón amarillo
+  LEER:** bajo cada respuesta, la página lista las fuentes citadas que Mu no leyó completas (`lec` distinto de
+  `completa` en `fichas_meta.json`) y el botón deja un pedido en la colección `lectura` del artefacto (id = F-n,
+  estado `pendiente`; muestra «En cola de lectura» o «Ya en cola»). La revisión semanal del feedback los lista
+  (`research/grafo/lectura.py cola --db DIR`); Alejandro marca cuáles leer y el hilo Black Horse los lee, sube la ficha
+  con `lectura.py leida F-n completa` (o `no_se_pudo`), suma lo que aporte al nodo y marca el pedido `leida`. Registro
+  sin datos personales en `research/garaje/lectura_pedidos.md`.
 - **"Diseño" es global, no digital (regla del usuario, 2026-10-12).** Cuando el usuario dice "diseño" sin precisar, se
   entiende la disciplina completa: producto digital e interfaces, servicios y experiencia, políticas e intervenciones
   públicas, salud, comunicación y marca, estratégico y organizacional, producto físico e industrial, espacios y ciudad,
