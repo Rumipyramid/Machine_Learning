@@ -2,7 +2,7 @@
 
 > Documento de investigación consolidado. Fuente persistente y versionada en el repositorio.
 > Desarrollado con `/trinidad` (investigación de 360°) y `/seeker` (estrategias de testeo).
-> Fecha de elaboración: 2026-07-06. · Última actualización: 2026-12-24 (rescate de evidencia sobre telesalud, triage y desvío de pacientes, F-329 a F-358).
+> Fecha de elaboración: 2026-07-06. · Última actualización: 2026-12-25 (verificadores de síntomas y consulta virtual, F-1386 a F-1388, F-1427 y F-1428).
 > Fuentes citadas indexadas en [`research/fuentes/codice.md`](fuentes/codice.md) (F-35 a F-66).
 
 ## 0. Propuesta evaluada
@@ -645,6 +645,31 @@ Este material llegó al cerebro desde un documento externo del usuario sobre tri
 Lo más firme, con estudios revisados por pares, es que el triage remoto puede bajar costos y visitas a urgencias de forma segura en una parte de los casos [F-329] [F-330] [F-331]. Pero ninguno de esos estudios se hizo en una aseguradora privada ni en Perú. Lo más sensible es la confianza: si el afiliado lee la derivación a farmacia como una forma de ahorrar a su costa, el patrón de EE.UU. sugiere reversiones y presión regulatoria, que en Perú pasaría por INDECOPI, el ente de protección al consumidor [F-336] [F-343] [F-345]. Esto es una deducción por analogía, no un hallazgo local.
 
 La acción concreta es agregar al piloto dos medidas: cuántos derivados terminan igual en urgencias y fueron mal clasificados, como en el estudio de NHS 111 [F-333], y cuántos sienten que el sistema los "rebotó" sin resolverles. La segunda pregunta se puede sumar a las de alcance y efectividad del §3.
+
+### Actualización 2026-12-25: verificadores de síntomas y consulta virtual
+
+*Fuentes F-1386 a F-1388, F-1427 y F-1428, que llegaron al cerebro por retos de El Lobo a sus tesis sobre triaje y
+telesalud. Los dos estudios británicos de triaje telefónico (F-1425, F-1426) están en los aportes de El Lobo, abajo.*
+
+- **Los verificadores de síntomas aciertan poco y derivan de más.** Una revisión sistemática de 27 estudios encontró
+  que la precisión diagnóstica varía entre sistemas y en general es baja; el triaje por algoritmo es más cauto que el de
+  profesionales y casi no hay datos de si los pacientes siguen el consejo (F-1386, BMJ Open). Una auditoría de 23
+  verificadores con 45 casos simulados dio consejo de triaje apropiado entre 33% y 78% de las veces, con tendencia a
+  mandar a consulta cuando bastaba el autocuidado (F-1388, BMJ, casos simulados).
+- **Un servicio digital atrae a los sanos y no carga con los complejos.** La evaluación de Babylon GP at Hand encontró
+  pacientes más jóvenes, sanos y acomodados, que consultaban más que lo comparable, con mayores y complejos
+  subrepresentados; recomendó cambiar el pago porque el servicio no cargaba con su costo (F-1387, evaluación
+  independiente leída por prensa).
+- **La consulta virtual ahorra por episodio, pero no siempre en total.** En afiliados de una aseguradora privada de
+  EE. UU., el episodio que empezó por atención virtual costó entre 9% y 33% menos en 12 de 16 enfermedades agudas
+  comunes (F-1427, observacional con ponderación). En Suecia, con asignación casi aleatoria, quien pasó a consulta en
+  línea fue más a urgencias y a consultas presenciales en los primeros 30 días; el ahorro total fue modesto y se
+  concentró en pacientes sin urgencias ni hospitalizaciones previas (F-1428, documento de trabajo).
+
+**Qué cambia para este modelo.** Junto con el triaje telefónico británico, que repartió el trabajo sin reducirlo
+(F-1425, F-1426), esta evidencia matiza la idea de que un triaje digital ahorra por sí solo. Un triaje que deriva de más
+suma consultas, y uno que atrae solo a los sanos parece barato sin serlo. Para el piloto, conviene medir el gasto total
+por afiliado a 30 días, no solo el costo de la primera consulta, y comparar quién usa el canal con quién no lo usa.
 
 ---
 

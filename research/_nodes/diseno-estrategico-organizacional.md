@@ -1,7 +1,7 @@
 # Diseño estratégico y organizacional: qué impacto está medido
 
 > Nodo de dominio del diseño. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-25 · Última actualización: 2026-12-23 · Versión: **v1.0**
+> Fecha de elaboración: 2026-10-25 · Última actualización: 2026-12-25 · Versión: **v1.0**
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio), pedida al revisar Mu como experto.
 > Pregunta: ¿qué impacto tangible y medido tiene hoy el diseño de diseño estratégico y organizacional para las personas y los negocios, y qué se afirma sin respaldo?
 > Fuentes: F-986 a F-996 · iteración 2 (2026-12-08): F-1132 a F-1155 + ya registradas: F-266, F-267, F-271, F-524 · iteración 3 (2026-12-14): F-1320 a F-1341, señales sociales S-7 a S-11. Lectura por resumen oficial vía búsqueda; ningún texto completo leído.
@@ -200,6 +200,28 @@ El orden combina dos cosas: cuánto cambia la práctica en todos los dominios y 
 - **Dominios sin evidencia nueva:** diseño social y especulativo; producto físico más allá de la regulación; comunicación y marca con resultados de venta medidos; servicios públicos a escala.
 - **Perú y Latinoamérica:** solo índices y lineamientos [F-1337] [F-1338] [F-1341]; ninguna medición de efecto del diseño.
 - **El orden es un juicio:** pondera alcance y solidez; otra ponderación podría subir el diseño de espacios por su peso en salud.
+
+## Actualización 2026-12-25: capacidad de diseño de producto y crecimiento de ventas
+
+*Fuentes F-1419 y F-1421, que llegaron al cerebro por un reto de El Lobo a su tesis sobre el valor del diseño; F-1420 y
+F-1422 ya están en los aportes de El Lobo, abajo.*
+
+- **La capacidad de diseño se asocia con más crecimiento de ventas, si la acompañan marketing y operaciones.** En 651
+  empresas seguidas 20 años, la capacidad de diseño de producto, medida con patentes de diseño, se asocia con más
+  crecimiento de ventas. Las capacidades de marketing y de operaciones refuerzan esa relación; la de I+D la debilita
+  (F-1419, revista arbitrada, panel observacional, leído por fragmentos del resumen).
+- **Un diseño novedoso vende menos al principio y crece más rápido después.** En autos (2.757 datos modelo-año) y motos
+  (2.847) de EE. UU., los diseños más novedosos tuvieron peores ventas iniciales y crecimiento más rápido; una marca
+  fuerte y más publicidad agravaron la caída inicial y reforzaron el crecimiento posterior (F-1421, Marketing Science,
+  datos de mercado reales).
+- **Un artículo que repetía este hallazgo fue retractado.** El estudio de 2022 que decía que el diseño sube las ventas si
+  la tecnología es buena copió sin atribución la tesis de la que sale F-1419; no es una segunda prueba y no debe usarse
+  (F-1423, retractado).
+
+**Qué cambia.** Con F-1420 y F-1422, ya son cuatro estudios arbitrados que asocian la capacidad de diseño de producto
+con ventas o valor de mercado. Todos son observacionales y casi todos miden producto físico con patentes; ninguno
+prueba que invertir en diseño cause el crecimiento, y ninguno es de servicios ni de seguros. Lo que agregan es que el
+efecto depende de lo que acompaña al diseño: marketing, operaciones y una marca única.
 
 ## 🐺 Aportes de El Lobo
 

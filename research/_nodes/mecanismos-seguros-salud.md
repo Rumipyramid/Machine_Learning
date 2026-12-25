@@ -4,7 +4,7 @@
 > originalmente solo vivían en el chat (2026-07-10). Fuentes indexadas en
 > `fuentes/codice.md` (F-86 a F-116, F-193 a F-207; actualización 2026-10-02: F-477 a F-478, F-480, F-481 (y F-198), F-487).
 >
-> Fecha de elaboración: 2026-07-10 · Última actualización: 2026-10-12 · Versión: v1.2
+> Fecha de elaboración: 2026-07-10 · Última actualización: 2026-12-25 (§2.7: PBM integradas y GLP-1, F-1407 a F-1412) · Versión: v1.2
 > (v1.1 amplía con §2: balance financiero global/rentabilidad de la categoría; v1.2 amplía
 > con §2.6: contraste regional Europa/Asia/Perú-Latam — corrida adicional de `/trinidad`)
 
@@ -131,6 +131,31 @@ solo año (Mercer, F-202, 🟡C, encuesta propia a empleadores). Es un ejemplo c
 actual de "nueva tecnología médica" — la causa #1 de presión de costo que ya identificaba
 §1 (F-88) — no una categoría nueva de reto, sino la manifestación más reciente y aguda de
 la misma causa.
+
+### 2.7 Actualización 2026-12-25: las PBM integradas cambian de modelo y el GLP-1 no abarata solo
+
+*Fuentes F-1407 a F-1412, que llegaron al cerebro por un reto de El Lobo a su tesis sobre la integración vertical.*
+
+- **La PBM sigue ganando, con menos recetas.** En el tercer trimestre de 2026, la utilidad operativa de Optum Rx subió
+  10,9% a US$ 1.720 millones, con margen de 4,3%, aunque las recetas cayeron 5,1% por la pérdida de afiliados (F-1407,
+  prensa financiera sobre resultados oficiales). En CVS, la PBM quedó casi plana en 2025, mientras la aseguradora Aetna
+  pasó de US$ 307 millones a US$ 2.939 millones de utilidad operativa ajustada (F-1408, comunicado de resultados). La
+  utilidad del grupo integrado no siempre viene de la misma pieza cada año.
+- **El modelo de cobro está cambiando por presión regulatoria.** Optum Rx pasará sus compras de grupo a tarifas fijas
+  por servicio para fines de 2027 y trasladará 100% de los descuentos de fabricantes a sus clientes desde 2028;
+  UnitedHealth anunció en diciembre de 2026 que la separa como PBM independiente dentro de Optum, y Cigna anunció un
+  modelo sin descuentos ocultos desde 2027 (F-1409, prensa especializada). Una ley federal de 2026 obliga a trasladar los
+  descuentos en Medicare Parte D y suma reportes de transparencia para planes de empleadores (F-1410, resumen de un
+  despacho; falta verificar el texto de la ley). Esto confirma y extiende lo que §2.4 ya registraba (F-200).
+- **Un GLP-1 más barato por receta no baja solo el gasto del empleador.** Caremark proyecta para 2026 una baja de cerca
+  de 15% en el costo neto por receta de los GLP-1 y una subida de 25% en su uso para control de peso (F-1411, débil: la
+  PBM tiene interés comercial). Novo Nordisk bajará a la mitad el precio de lista de Wegovy en EE. UU. desde 2027, pero
+  WTW advierte que, si la cobertura no cambia, el gasto del empleador puede subir al perderse descuentos, y que no habrá
+  ahorro real hasta que lleguen los genéricos (F-1412, consultora).
+
+**Lectura para el proyecto:** la tesis de §2.4 se sostiene, pero el negocio de la PBM se está regulando hacia tarifas
+transparentes, y el costo del GLP-1 depende más de cómo se cubre (quién califica, con qué condiciones) que del precio de
+lista. Para Perú es evidencia **lejana**: no hay PBM integradas en el mercado peruano.
 
 ### 2.6 Fuera de EE.UU.: ¿el mismo patrón de margen delgado?
 
