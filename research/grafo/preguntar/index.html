@@ -750,6 +750,10 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
   const patronAfin = (c, q) => !Array.isArray(c.patron_palabras) || c.patron_palabras.some(w => {
     const k = norm(String(w)).trim(); return k && new RegExp("(^|[^a-z0-9])" + k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).test(norm(q)); });
   const FICHA_AFIN = 0.12; // fracción del puntaje de la mejor ficha que una ficha citada debe alcanzar para entrar
+  // Una ficha A o B que el fragmento cita entra con un umbral algo menor (2026-12-25, aprobado por Alejandro): la encuesta
+  // de la SBS quedaba en 11,8% en la pregunta del 14% de Ipsos. Dejarlas entrar todas sin umbral duplicaba las fuentes
+  // lejanas (12% -> 25% en el examen); con 0,10 quedan igual (12%) y la fuente clave vuelve a las 10 primeras.
+  const FICHA_AFIN_SOLIDA = 0.10;
   function retrieve(q) {
     // 1) Salto 1 (léxico ponderado por solidez): elige primero los nodos que tratan directamente la pregunta.
     const sc = scored(IDX.nodes, q), top = sc.length ? sc[0][0] : 0, agg = new Map();
@@ -773,8 +777,9 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
     // tema puede citar, de paso, estudios de otra cosa (productividad de programadores, seguros de empleadores en EE. UU.).
     const fval = new Map(fsc.map(([v, i]) => [IDX.fuentes.docs[i].id, v]));
     const afin = id => (fval.get(id) || 0) >= ftop * FICHA_AFIN;
+    const afinSolida = id => { const f = FUENTES.get(id); return !!f && (f.rig === "A" || f.rig === "B") && (fval.get(id) || 0) >= ftop * FICHA_AFIN_SOLIDA; };
     for (const c of nodes) {
-      const cit = extraerFids(c.texto).filter(afin);
+      const cit = extraerFids(c.texto).filter(id => afin(id) || afinSolida(id));
       cit.sort((a, b) => RIGOR_ORDEN(FUENTES.get(a)) - RIGOR_ORDEN(FUENTES.get(b)));
       for (const id of cit.slice(0, 6)) if (ids.size < 15) ids.add(id);
     }
