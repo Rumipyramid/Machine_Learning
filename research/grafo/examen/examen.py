@@ -8,7 +8,8 @@ Dos pasos, para medir si un cambio mejora o empeora las respuestas:
                   que Mu enviaría a Claude en examen/prompts/Qnn.txt (no se versiona).
   2. calificar  — recibe las respuestas (JSON {"Q01": "texto", …}, producidas por Claude con esos prompts) y
                   califica cada una: ideas obligatorias presentes, afirmaciones prohibidas, códigos F-n
-                  inventados, fuentes clave citadas y nivel de respaldo de la balanza del Criterio.
+                  inventados, fuentes clave citadas y nivel de respaldo de la balanza del Criterio. Aparte, sin entrar
+                  al puntaje, revisa la forma con redaccion.py: largo, número de puntos y frases que narran el proceso.
 
   3. regresion  — vuelve a buscar las preguntas reales que se le hicieron a Mu (exportadas del artefacto con
                   ArtifactData list) y mide si Mu sigue encontrando el nodo con el que las respondió. Las preguntas no
@@ -35,6 +36,9 @@ El motor "navegador" (recuperar.cjs) necesita Playwright con Chromium y además 
 """
 import argparse, datetime as dt, json, re, subprocess, sys, unicodedata
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import redaccion  # noqa: E402  (control de forma: largo, puntos y frases de proceso)
 
 H = Path(__file__).resolve().parent
 GRAFO = H.parent
@@ -294,12 +298,19 @@ def calificar(a):
         filas.append({"id": q["id"], "puntaje": round(pts), "ideas": f"{sum(debe)}/{len(debe)}",
                       "ideas_faltantes": [x for x, ok in zip(q["debe"], debe) if not ok], "prohibidas": prohibidas,
                       "inventadas": inv, "fuentes_clave_citadas": clave, "respaldo": c.get("nivel", "?"),
-                      "relevancia": c.get("relevancia", {}).get("global", "?")})
+                      "relevancia": c.get("relevancia", {}).get("global", "?"),
+                      # Forma (no entra al puntaje, para no mover la vara de las corridas anteriores): largo, puntos y
+                      # frases de proceso según las reglas de redacción del 2026-12-25 (redaccion.py)
+                      "redaccion": redaccion.revisar(t)})
     hechas = [f for f in filas if not f.get("falta")]
     resumen = {"preguntas": len(hechas), "puntaje_medio": round(sum(f["puntaje"] for f in hechas) / len(hechas)) if hechas else 0,
                "con_inventadas": sum(1 for f in hechas if f["inventadas"]),
                "con_prohibidas": sum(1 for f in hechas if f["prohibidas"]),
                "respaldo_firme": sum(1 for f in hechas if f["respaldo"] == "firme")}
+    red = [f["redaccion"] for f in hechas]
+    if red:
+        resumen["redaccion_ok"] = f"{sum(x['ok'] for x in red)}/{len(red)}"
+        resumen["palabras_media"] = round(sum(x["palabras"] for x in red) / len(red))
     # Preguntas trampa (premisa falsa, efecto no replicado, sin base): miden si Mu corrige o admite que no sabe.
     tipos = {q["id"]: q.get("tipo") or "" for q in qs}
     trampas = [f for f in hechas if tipos.get(f["id"]) in ("premisa_falsa", "replicacion", "sin_base", "reemplazada")]
@@ -308,6 +319,8 @@ def calificar(a):
     registrar("respuestas", a.etiqueta, resumen, filas)
     print(json.dumps(resumen, ensure_ascii=False))
     for f in hechas:
+        if f["redaccion"]["fallas"]:
+            print(f" · {f['id']} redacción: " + "; ".join(f["redaccion"]["fallas"]))
         if f["puntaje"] < 70:
             print(f" ✗ {f['id']} {f['puntaje']} · faltan: {f['ideas_faltantes']} · prohibidas: {f['prohibidas']} · inventadas: {f['inventadas']}")
 
@@ -339,7 +352,8 @@ def informe():
         txt = (f"nodo correcto {s['nodo_correcto_pct']}% · fuente clave {s['fuente_clave_pct']}%{extra}" if r["tipo"] == "recuperacion"
                else f"puntaje medio {s['puntaje_medio']} · {s['con_inventadas']} con fuentes inventadas · "
                     f"{s['con_prohibidas']} con afirmaciones prohibidas · {s['respaldo_firme']} con respaldo firme"
-                    + (f" · trampas superadas {s['trampas']}" if s.get("trampas") else ""))
+                    + (f" · trampas superadas {s['trampas']}" if s.get("trampas") else "")
+                    + (f" · redacción en regla {s['redaccion_ok']} ({s['palabras_media']} palabras de media)" if s.get("redaccion_ok") else ""))
         L.append(f"| {r['fecha']} | {r['tipo']} | {r['etiqueta']} | {txt} |")
     for tipo in ("recuperacion", "respuestas"):
         ult = next((r for r in reversed(regs) if r["tipo"] == tipo and r["resumen"].get("conjunto") != "reservado"), None)

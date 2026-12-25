@@ -690,6 +690,9 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
       }
       if (s > 0 && ix.docs[i].seccion && /alcance/i.test(ix.docs[i].seccion)) s *= .6;
       if (s > 0 && ix.docs[i].seccion && /secciones movidas|bit[aá]cora/i.test(ix.docs[i].seccion)) s *= .2;
+      // Secciones de método (limitaciones de una iteración, tableros de hipótesis): hablan de cómo se investigó, no del
+      // tema. Las hipótesis ya entran por su propio índice. Pesan menos salvo que la pregunta sea sobre el método.
+      if (s > 0 && ix.docs[i].seccion && /limitaciones|tablero de hip[oó]tesis|metodolog[ií]a de la iteraci/i.test(ix.docs[i].seccion) && !/hip[oó]tesis|m[eé]todo|limitaci/i.test(q)) s *= .5;
       if (s > 0 && ix.docs[i].k === "node" && ix.docs[i].texto.length < 400) s *= .6; // un párrafo suelto gana por ser corto, no por tratar el tema
       if (s > 0 && bg.length) { const hits = bg.filter(b => ix.raw[i].includes(b)).length; if (hits >= 2) s *= 1 + .35 * Math.min(hits, 5); }
       if (s > 0) out.push([s, i]);
@@ -736,6 +739,7 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
   // Alejandro, 2026-12-25: "que aparezca pero solo si la pregunta está relacionada"); el resto de fragmentos pasa igual.
   const patronAfin = (c, q) => !Array.isArray(c.patron_palabras) || c.patron_palabras.some(w => {
     const k = norm(String(w)).trim(); return k && new RegExp("(^|[^a-z0-9])" + k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).test(norm(q)); });
+  const FICHA_AFIN = 0.12; // fracción del puntaje de la mejor ficha que una ficha citada debe alcanzar para entrar
   function retrieve(q) {
     // 1) Salto 1 (léxico ponderado por solidez): elige primero los nodos que tratan directamente la pregunta.
     const sc = scored(IDX.nodes, q), top = sc.length ? sc[0][0] : 0, agg = new Map();
@@ -755,8 +759,12 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
     const fsc = scored(IDX.fuentes, q), ftop = fsc.length ? fsc[0][0] : 0;
     const ids = new Set();
     for (const m of q.matchAll(/F-?\s?(\d+)/gi)) if (FUENTES.has("F-" + m[1])) ids.add("F-" + m[1]);
+    // Una ficha citada en el fragmento entra solo si ella misma comparte palabras con la pregunta: un fragmento sobre el
+    // tema puede citar, de paso, estudios de otra cosa (productividad de programadores, seguros de empleadores en EE. UU.).
+    const fval = new Map(fsc.map(([v, i]) => [IDX.fuentes.docs[i].id, v]));
+    const afin = id => (fval.get(id) || 0) >= ftop * FICHA_AFIN;
     for (const c of nodes) {
-      const cit = extraerFids(c.texto);
+      const cit = extraerFids(c.texto).filter(afin);
       cit.sort((a, b) => RIGOR_ORDEN(FUENTES.get(a)) - RIGOR_ORDEN(FUENTES.get(b)));
       for (const id of cit.slice(0, 6)) if (ids.size < 15) ids.add(id);
     }
@@ -815,14 +823,14 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
     const juicioCandidatos = sc.filter(([, i]) => /s[ií]ntesis|escala de madurez|criterio e intuici|reglas de criterio|veredicto|respaldado vs|resumen ejecutivo|patrones transversales|qu[eé] cambia/i.test(IDX.nodes.docs[i].seccion || ""))
       .map(([, i]) => IDX.nodes.docs[i]).filter(c => !vistos.has(c) && (EVALUATIVA.test(q) || nodosTocados.has(c.node)));
     const juicio = juicioCandidatos.slice(0, 3);
-    for (const j of juicio) for (const id of extraerFids(j.texto).slice(0, 3)) if (ids.size < 25) ids.add(id);
+    for (const j of juicio) for (const id of extraerFids(j.texto).filter(afin).slice(0, 3)) if (ids.size < 25) ids.add(id);
 
     const qGrafo = `${q} ${entidadesActivas.slice(0, 3).join(" ")}`;
     const puentes = IDX.mago ? mejores(IDX.mago, qGrafo, 4, 0.45).map(x => x.txt) : [];
-    for (const p of puentes) for (const id of extraerFids(p).slice(0, 3)) if (ids.size < 26) ids.add(id);
+    for (const p of puentes) for (const id of extraerFids(p).filter(afin).slice(0, 3)) if (ids.size < 26) ids.add(id);
 
     const tesisLobo = IDX.tesisLobo ? mejores(IDX.tesisLobo, q, 2, 0.48) : [];
-    for (const tl of tesisLobo) for (const id of extraerFids(tl.texto).slice(0, 3)) if (ids.size < 28) ids.add(id);
+    for (const tl of tesisLobo) for (const id of extraerFids(tl.texto).filter(afin).slice(0, 3)) if (ids.size < 28) ids.add(id);
 
     const reglas = IDX.reglas ? mejores(IDX.reglas, q, 3, 0.48) : [];
     // Lecciones del equipo: El Lobo guarda heurísticas madre y, dentro de cada una, los casos concretos que la sostienen.
