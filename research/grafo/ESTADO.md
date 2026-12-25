@@ -10,11 +10,11 @@
 |---|---|---|
 | Nodes (`_nodes/`) | 36 | 11,247 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1450 | 🟢A 464 · 🔵B 267 · 🟡C 342 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
+| Fuentes en el ledger | 1458 | 🟢A 464 · 🔵B 269 · 🟡C 348 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
 | Aristas wikilink (node→node) | 278 | recíprocas: 278 de 278 (100%) |
-| Fuentes citadas por ≥1 node | 1362 de 1450 | 94% del ledger; **88 viven solo en el ledger** |
+| Fuentes citadas por ≥1 node | 1362 de 1458 | 93% del ledger; **96 viven solo en el ledger** |
 | Fuentes citadas por ≥2 nodes (transversales) | 268 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1450 fuentes (77%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1458 fuentes (76%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -121,7 +121,7 @@
 | 2026-12-22 | 6 | 1338 | 2 | ██ |
 | 2026-12-23 | 6 | 1344 | 5 | ██ |
 | 2026-12-24 | 45 | 1389 | 14 | ███████████ |
-| 2026-12-25 | 61 | 1450 | 35 | ███████████████ |
+| 2026-12-25 | 69 | 1458 | 37 | █████████████████ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -166,7 +166,7 @@
 | 2026-12-22 | `54539f4` | 1338 | 33 | 5 | 254 | 1247 | 1129 | 7 | 29 | 22 |
 | 2026-12-23 | `2238d62` | 1344 | 33 | 5 | 254 | 1250 | 1129 | 7 | 29 | 22 |
 | 2026-12-24 | `523a563` | 1391 | 34 | 5 | 262 | 1293 | 1129 | 7 | 29 | 22 |
-| 2026-12-25 | `3870c21` | 1450 | 36 | 5 | 278 | 1362 | 1129 | 7 | 29 | 22 |
+| 2026-12-25 | `703811f` | 1458 | 36 | 5 | 278 | 1362 | 1129 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -175,7 +175,7 @@
 | Métrica | Valor | Qué dice | Qué NO dice |
 |---|---|---|---|
 | M1 Base sólida (A+B / ledger) | 50% | proporción de evidencia primaria/oficial | no que el hallazgo sea cierto |
-| M2 Cobertura de citación | 94% | cuánto del ledger sostiene algún node | un node puede citar mal |
+| M2 Cobertura de citación | 93% | cuánto del ledger sostiene algún node | un node puede citar mal |
 | M3 Reciprocidad de enlaces | 100% | cumplimiento de la regla 5 de `alma.md` | calidad del enlace |
 | M4 Falsabilidad ejercida (diseño) | 75% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |

@@ -13331,6 +13331,78 @@
    "autor": "Comisión Multisectorial ENFEN, comunicado oficial N° 21-2026",
    "anio": "2026",
    "huerfana": true
+  },
+  {
+   "id": "F-1533",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
+   "autor": "Velez y Nikolovski (Columbia) y Kalla (Yale), preprint en arXiv 2611.36730",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1534",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Adobe Closes FY26 With Record Revenue and Operating Cash Flow",
+   "autor": "Adobe, resultados del cuarto trimestre presentados a la SEC (8-K)",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1535",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Wellbeing and AI use: a study of 2,000 Claude users",
+   "autor": "Anthropic (estudio observacional sobre sus propios usuarios: encuesta, entrevistas y datos de uso; sin revisión por pares declarada)",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1536",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Competition in Generative AI: Evidence from Consumer Demand (resumido en HBS Working Knowledge: Gen AI Has Many Fans, but Few Consumers Pay ",
+   "autor": "Egan, Russel, Shi y Yao, documento de trabajo de Harvard Business School 27-037 (octubre de 2026), resumido por HBS Working Knowledge",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1537",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Comunicado Oficial ENFEN N° 22-2026",
+   "autor": "Comisión Multisectorial ENFEN, comunicado oficial N° 22-2026",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1538",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "People prefer AI to human advice in multi-turn conversations but neither changes incentivised behaviour",
+   "autor": "Maier, Wong, Yang, Lieder y Cheung (Warwick Business School, Universidad de Bath, UCLA, UCL), preprint en arXiv",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1539",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The Trillion-Dollar Design Bet",
+   "autor": "Benedict Sheppard, ex socio de McKinsey y coautor del estudio de 2018, en The Trillion-Dollar Design Bet (informe independiente, no de McKinsey)",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1540",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Mind the Accuracy–Approval Gap: How Users Evaluate Sycophantic AI in Everyday Tasks",
+   "autor": "Wajiha Naveed y Brandon Fain (Duke), preprint en arXiv",
+   "anio": "2026",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -24197,14 +24269,14 @@
    },
    {
     "fecha": "2026-12-25",
-    "nuevas": 61,
-    "acumuladas": 1450,
-    "AB": 35,
+    "nuevas": 69,
+    "acumuladas": 1458,
+    "AB": 37,
     "rigor": {
      "?": 2,
      "A": 22,
-     "B": 13,
-     "C": 21,
+     "B": 15,
+     "C": 27,
      "D": 3
     }
    }
@@ -30133,11 +30205,11 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1450,
+    "fuentes": 1458,
     "rigor": {
-     "B": 267,
+     "B": 269,
      "A": 464,
-     "C": 342,
+     "C": 348,
      "D": 308,
      "?": 18,
      "E": 51
@@ -30168,7 +30240,7 @@
      "cites": 523
     },
     "fecha": "2026-12-25",
-    "commit": "3870c21",
+    "commit": "703811f",
     "fuente": "git"
    }
   ],
