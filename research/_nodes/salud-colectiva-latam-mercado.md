@@ -1,7 +1,7 @@
 # Seguros de salud colectiva y empresariales en Latinoamérica: cómo funcionan, cómo se operan y qué los presiona
 
 *Node · v1.0 · creado 2026-12-24 (`/trinidad`: oficial y académica + negocio + prensa y conversación social, pedido del
-usuario) · fuentes F-1432 a F-1471 (sin F-1462 ni F-1463, que repetían fichas ya registradas) más F-1489 y F-1513, y señales sociales S-15 a S-22.*
+usuario) · fuentes F-1432 a F-1471 (dos números quedaron libres al fusionar fichas repetidas) más F-1489 y F-1513, y señales sociales S-15 a S-22.*
 *Actualizado 2026-12-25: datos del reporte del Indecopi sobre las EPS (F-1513) y del anuario de SUSALUD (F-1489), que entraron por otra exploración.*
 
 > **Pregunta de origen.** ¿Cómo funcionan los seguros empresariales en Latinoamérica, sobre todo los de salud colectiva?

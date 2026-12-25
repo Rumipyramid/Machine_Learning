@@ -1,6 +1,6 @@
 # Patrones del banco de señales
 
-*Generado por `research/black_horse/patrones.py calcular` el 2026-12-24. No editar a mano.*
+*Generado por `research/black_horse/patrones.py calcular` el 2026-12-25. No editar a mano.*
 
 Un patrón se forma cuando **3 señales o más** sobre la misma afirmación (eje), de **2 fuentes independientes** (o una sola fuente oficial que se repite), con **al menos 1 oficial o con método**, se separan **14 días o más**, dentro de **180 días**. Un patrón no es respaldo: el Criterio no lo cuenta y solo entra a las respuestas de Mu cuando Alejandro lo revisa.
 
