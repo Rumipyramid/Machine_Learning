@@ -4,8 +4,9 @@
 > Una señal es un hecho publicado en los últimos 60 días sobre uno de los temas más consultados en Mu. Mu la lee
 > como "señal reciente" mientras está vigente y **nunca cuenta como respaldo** en el Criterio. **Ninguna señal se
 > borra:** al vencer, ser reemplazada, retirada por la guardia o descartada, queda en este banco con su estado y deja
-> de contar para Mu. Las de solidez oficial o con método marcadas para el registro de fuentes esperan que `cronista`
-> las registre.
+> de contar para Mu. Al vencer o quedar reemplazada, se integra al registro de fuentes como ficha F-n y, si su dato
+> sigue en pie, a la sección "🐎 Señales integradas" de su nodo (`black_horse.py integrar`); las retiradas y
+> descartadas no se integran.
 
 **Solidez:** 🏛️ oficial · 📊 con método · 📰 prensa · 💬 social. **Efecto:** contradice, actualiza o amplía lo que Mu dice.
 
@@ -165,7 +166,7 @@ Buscado sin novedades que valgan la pena.
 - **Efecto en Mu:** actualiza una cifra o fecha que Mu tiene. El nodo tenía la magnitud extraordinaria hasta enero de 2027 (comunicado de setiembre); ahora llega a febrero y el evento dura hasta julio. Suma riesgo de desborde en ríos de Lima desde enero.
 - **Mu decía** (nodo fenomeno-el-nino-impacto-personas): «dice que lo más probable es una magnitud extraordinaria entre setiembre de 2026 y enero de 2027»
 - **La fuente dice:** «LA MAGNITUD EXTRAORDINARIA DE EL NIÑO COSTERO CONTINUARÍA HASTA FEBRERO DE 2027 … para luego cambiar a fuerte hasta mayo … se extendería hasta julio de 2027 … a partir de enero de 2027 esta condición sobre lo normal se extenderían hacia la costa central y sur, principalmente en los ríos Chillón, Rímac, Lurín, Pisco e Ica. … El próximo Comunicado Oficial se emitirá el lunes 14 de diciembre de 2026.»
-- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · reemplazada desde el 2026-12-15: la dejó vieja B-6; ya no cuenta para Mu · propuesta al registro de fuentes
+- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · reemplazada desde el 2026-12-15: la dejó vieja B-6; ya no cuenta para Mu · integrada el 2026-12-25 al registro de fuentes como F-1532
 
 ## ia sycophancy adulacion sesgo
 

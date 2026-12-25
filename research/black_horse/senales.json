@@ -14,14 +14,21 @@
     "cita": "LA MAGNITUD EXTRAORDINARIA DE EL NIÑO COSTERO CONTINUARÍA HASTA FEBRERO DE 2027 … para luego cambiar a fuerte hasta mayo … se extendería hasta julio de 2027 … a partir de enero de 2027 esta condición sobre lo normal se extenderían hacia la costa central y sur, principalmente en los ríos Chillón, Rímac, Lurín, Pisco e Ica. … El próximo Comunicado Oficial se emitirá el lunes 14 de diciembre de 2026.",
     "preprint": false,
     "reemplaza": "",
-    "registro": "",
+    "registro": "F-1532",
     "al_codice": true,
     "encontrada": "2026-12-12",
     "verificada": "2026-12-12",
     "estado": "reemplazada",
     "estado_fecha": "2026-12-15",
     "estado_motivo": "la dejó vieja B-6",
-    "reemplazada_por": "B-6"
+    "reemplazada_por": "B-6",
+    "titulo": "Comunicado Oficial ENFEN N° 21-2026",
+    "integrada": {
+      "fecha": "2026-12-25",
+      "salida": "reemplazada",
+      "ficha": "F-1532",
+      "nodo": false
+    }
   },
   {
     "id": "B-2",
@@ -41,7 +48,8 @@
     "registro": "",
     "al_codice": true,
     "encontrada": "2026-12-12",
-    "verificada": "2026-12-12"
+    "verificada": "2026-12-12",
+    "titulo": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment"
   },
   {
     "id": "B-3",
@@ -61,7 +69,8 @@
     "registro": "",
     "al_codice": false,
     "encontrada": "2026-12-12",
-    "verificada": "2026-12-12"
+    "verificada": "2026-12-12",
+    "titulo": "Adobe Closes FY26 With Record Revenue and Operating Cash Flow"
   },
   {
     "id": "B-4",
@@ -81,7 +90,8 @@
     "registro": "",
     "al_codice": true,
     "encontrada": "2026-12-13",
-    "verificada": "2026-12-13"
+    "verificada": "2026-12-13",
+    "titulo": "Wellbeing and AI use: a study of 2,000 Claude users"
   },
   {
     "id": "B-5",
@@ -101,7 +111,8 @@
     "registro": "",
     "al_codice": true,
     "encontrada": "2026-12-13",
-    "verificada": "2026-12-13"
+    "verificada": "2026-12-13",
+    "titulo": "Competition in Generative AI: Evidence from Consumer Demand (resumido en HBS Working Knowledge: Gen AI Has Many Fans, but Few Consumers Pay For It)"
   },
   {
     "id": "B-6",
@@ -121,7 +132,8 @@
     "registro": "",
     "al_codice": true,
     "encontrada": "2026-12-15",
-    "verificada": "2026-12-15"
+    "verificada": "2026-12-15",
+    "titulo": "Comunicado Oficial ENFEN N° 22-2026"
   },
   {
     "id": "B-7",
@@ -141,7 +153,8 @@
     "registro": "",
     "al_codice": false,
     "encontrada": "2026-12-17",
-    "verificada": "2026-12-17"
+    "verificada": "2026-12-17",
+    "titulo": "People prefer AI to human advice in multi-turn conversations but neither changes incentivised behaviour"
   },
   {
     "id": "B-8",
@@ -161,7 +174,8 @@
     "registro": "",
     "al_codice": false,
     "encontrada": "2026-12-17",
-    "verificada": "2026-12-17"
+    "verificada": "2026-12-17",
+    "titulo": "Companies Are Cutting Design Budgets to Pay for AI—and It's Costing Them"
   },
   {
     "id": "B-9",
@@ -181,7 +195,8 @@
     "registro": "",
     "al_codice": false,
     "encontrada": "2026-12-19",
-    "verificada": "2026-12-19"
+    "verificada": "2026-12-19",
+    "titulo": "Korean bill would ban chatbots designed to make teens emotionally dependent"
   },
   {
     "id": "B-10",
@@ -201,7 +216,8 @@
     "registro": "",
     "al_codice": true,
     "encontrada": "2026-12-21",
-    "verificada": "2026-12-21"
+    "verificada": "2026-12-21",
+    "titulo": "The Trillion-Dollar Design Bet"
   },
   {
     "id": "B-11",
@@ -221,7 +237,8 @@
     "registro": "",
     "al_codice": false,
     "encontrada": "2026-12-21",
-    "verificada": "2026-12-21"
+    "verificada": "2026-12-21",
+    "titulo": "Mind the Accuracy–Approval Gap: How Users Evaluate Sycophantic AI in Everyday Tasks"
   },
   {
     "id": "B-12",
@@ -241,7 +258,8 @@
     "registro": "",
     "al_codice": false,
     "encontrada": "2026-12-23",
-    "verificada": "2026-12-23"
+    "verificada": "2026-12-23",
+    "titulo": "Back in the Chat: California and New York Take Diverging Paths in Second Wave of Chatbot Regulations"
   },
   {
     "id": "B-13",
@@ -261,7 +279,8 @@
     "registro": "",
     "al_codice": false,
     "encontrada": "2026-12-23",
-    "verificada": "2026-12-23"
+    "verificada": "2026-12-23",
+    "titulo": "Companies are cutting chief design officers. The exception? Big Tech"
   },
   {
     "id": "B-14",
@@ -281,6 +300,7 @@
     "registro": "F-1531",
     "al_codice": true,
     "encontrada": "2026-12-25",
-    "verificada": "2026-12-25"
+    "verificada": "2026-12-25",
+    "titulo": "Abandonment of Safe Medical Advice by Large Language Models Under Patient Resistance"
   }
 ]

@@ -156,7 +156,10 @@ def senales_panel(titulos):
     # respuestas de Mu: los fragmentos salen solo de las vigentes.
     out_b = [{**{k: s.get(k) for k in campos}, "nodo_titulo": titulos.get(s["nodo"], s["nodo"]),
               "solidez_txt": solidez.get(s["solidez"], s["solidez"]), "estado": s["estado"], "estado_fecha": s.get("desde", ""),
-              "reemplazada_por": s.get("reemplazada_por", ""), "motivo": s.get("estado_motivo", "")}
+              "reemplazada_por": s.get("reemplazada_por", ""), "motivo": s.get("estado_motivo", ""),
+              # al salir del panel se integra al registro de fuentes y a su nodo (regla del usuario, 2026-12-25)
+              "integrada": ({"ficha": s["integrada"].get("ficha"), "nodo": bool(s["integrada"].get("nodo"))}
+                            if (s.get("integrada") or {}).get("ficha") else None)}
              for s in todas if not s["cuenta_para_mu"] and s.get("tema_id")]
     out_b.sort(key=lambda s: (s["estado_fecha"] or s["fecha_publicacion"], s["id"]), reverse=True)
     return {"ventana": ventana, "temas": out_t, "lista": out_s, "banco": out_b, "patrones": patrones_panel(titulos)}

@@ -1,6 +1,6 @@
 # Prompt de la rutina de Black Horse (cada 2 días)
 
-> Texto para pegar en la tarea programada que dispara a Black Horse. Versión del 2026-12-12 (d): la rutina busca y entrega; una sesión fija con acceso al repositorio verifica y guarda. Si este archivo y
+> Texto para pegar en la tarea programada que dispara a Black Horse. Versión del 2026-12-25 (e; el guardado integra al registro de fuentes y a los nodos las señales que salen del panel): la rutina busca y entrega; una sesión fija con acceso al repositorio verifica y guarda. Si este archivo y
 > `CLAUDE.md` §"Black Horse" difieren, manda `CLAUDE.md`.
 
 ---
@@ -51,7 +51,7 @@ PASOS:
 
 GUARDADO (lo hace la sesión fija con acceso al repositorio, no la rutina):
 1. Rama: la del paso 1. `git pull`.
-2. Abre cada enlace y comprueba que la `cita` está en la página y que la fecha es la de publicación. Corrige o descarta lo que no esté; anota qué cambiaste.
-3. Guarda el bloque con `python research/black_horse/black_horse.py entrega --json <archivo> --verificada`. Valida todo antes de guardar: rechaza cifras que no están en la cita, `nodo_dice` que no está tal cual en el nodo, lo de más de 60 días, enlaces repetidos y nodos que no existen; avisa si una señal se parece a otra ya guardada. Marca los temas buscados. Antes, para cada señal social, corre `python research/grafo/registro_social.py agregar --json <su objeto social>` y pon el `S-n` en `registro`.
-4. Si guardó al menos una señal: `black_horse.py guardia`. Luego `check` y `md`. Descarta cualquier cambio fuera de `research/black_horse/` y `research/fuentes/registro_social.md` (por ejemplo `git checkout -- research/grafo/mu.html`).
+2. Abre cada enlace y comprueba que la `cita` está en la página y que la fecha es la de publicación. Corrige o descarta lo que no esté; anota qué cambiaste. Agrega a cada señal `titulo` con el título de la página tal cual (lo usa su ficha cuando entra al registro de fuentes) y, si al leerla ves que es un artículo revisado por pares, `rigor: "A"` (si no, el rigor sale de la solidez).
+3. Guarda el bloque con `python research/black_horse/black_horse.py entrega --json <archivo> --verificada`. Valida todo antes de guardar: rechaza cifras que no están en la cita, `nodo_dice` que no está tal cual en el nodo, lo de más de 60 días, enlaces repetidos y nodos que no existen; avisa si una señal se parece a otra ya guardada. Marca los temas buscados. Al final integra solo las señales que salieron del panel (vencidas o reemplazadas): las registra en `research/fuentes/codice.md` y `fichas_meta.json` y agrega su línea en la sección «🐎 Señales integradas» de su nodo (regla de Alejandro, 2026-12-25). Antes, para cada señal social, corre `python research/grafo/registro_social.py agregar --json <su objeto social>` y pon el `S-n` en `registro`.
+4. Si guardó al menos una señal o integró alguna: `black_horse.py guardia`. Luego `check` y `md`. Descarta cualquier cambio fuera de `research/black_horse/`, `research/fuentes/registro_social.md` y, si `entrega` integró señales, de `research/fuentes/codice.md`, `research/fuentes/fichas_meta.json`, los nodos que nombró y `research/alma.md` (por ejemplo `git checkout -- research/grafo/mu.html`).
 5. Commit «Black Horse: señales (AAAA-MM-DD)» solo con esos archivos y push a la rama del paso 1, sin pull request. Responde en 1-3 líneas qué quedó guardado, qué se corrigió y la línea «avisar» que imprimió `entrega` (con las señales ya verificadas, manda sobre la de la rutina).

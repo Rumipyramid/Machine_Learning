@@ -99,6 +99,7 @@ jobs:
           if [ -f research/black_horse/patrones.py ]; then
             python3 research/black_horse/patrones.py check
             python3 research/black_horse/prueba_patrones.py
+            python3 research/black_horse/prueba_integrar.py
           fi
           if [ -f research/grafo/registro_social.py ]; then
             python3 research/grafo/registro_social.py check

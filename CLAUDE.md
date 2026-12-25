@@ -376,10 +376,20 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
   con `buscados` y `senales`); una sesión fija con acceso al repositorio abre cada enlace, confirma la cita y lo guarda
   con `black_horse.py entrega --json <archivo> --verificada`, que valida todo antes. `turno` avisa si pasaron más de 3
   días sin una corrida guardada.
-- **Dónde queda:** `research/black_horse/senales.json` (IDs `B-n`), con vista por tema en `SENALES.md`. Black Horse no escribe
-  en el registro de fuentes, en los nodos, en `alma.md` ni en `research/lobo/`. Si una señal oficial o con método
-  debería entrar al registro, queda marcada `al_codice` y la revisión de los lunes la propone (`revision_semanal.py`
-  la lista en `black_horse.propuestas_al_registro`); la registra `cronista`, con la autorización de siempre.
+- **Dónde queda:** `research/black_horse/senales.json` (IDs `B-n`), con vista por tema en `SENALES.md`. Mientras está
+  vigente, Black Horse no escribe en el registro de fuentes, en los nodos ni en `alma.md`, y nunca en `research/lobo/`.
+- **Al salir del panel, al códice y a Mu (regla del usuario, 2026-12-25: "Al salir del panel de señales intégralas al
+  códice y a mu"):** cuando una señal vence (60 días) o queda reemplazada, `black_horse.py integrar` (lo corre solo
+  `entrega`) la registra como ficha `F-n` en `research/fuentes/codice.md` con sus metadatos en `fichas_meta.json`
+  (lectura «fragmento»: se confirmó la cita, no se leyó el documento) y, si su dato sigue en pie, agrega una línea a la
+  sección «🐎 Señales integradas» de su nodo (fecha del nodo y de `alma.md` al día). Rigor por solidez: oficial B, con
+  método C, prensa D, salvo `rigor` fijado al verificarla (p. ej. A si es revisado por pares). Queda en el banco con
+  `integrada` y `registro`. **No se integran** las retiradas ni las descartadas; lo social no va al códice (queda su
+  `S-n`). Una reemplazada entra marcada `no_usar_como_dato`, sin línea en el nodo, y pasa a «reemplazada por» la ficha
+  de la nueva cuando esa se integra. La integración nunca reescribe el texto del nodo: si contradice o actualiza una
+  frase que sigue igual, la línea lo señala para que el usuario decida. Si ya tenía `F-n` (como B-14), no se duplica.
+  `check` avisa de las que salieron sin integrarse. Pruebas: `prueba_integrar.py`. El marcador `al_codice` queda como
+  dato histórico.
 - **Cómo llega a Mu:** `build_corpus.py` agrega cada señal vigente como fragmento del nodo que toca, con la sección
   "🐎 Señal reciente B-n". No lleva código `F-n`, así que el Criterio nunca la cuenta como respaldo.
 - **Banco de señales (regla del usuario, 2026-12-12: "Las señales no deben desaparecer, deben ir a un banco de

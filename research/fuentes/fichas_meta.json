@@ -21170,6 +21170,27 @@
    "coyuntura": false,
    "revisar_antes": null,
    "revisado": []
+  },
+  "F-1532": {
+   "lectura": "fragmento",
+   "contexto": "peru",
+   "temas": [
+    "clima"
+   ],
+   "estado": "no_usar_como_dato",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "nota": "Señal B-1 de Black Horse integrada el 2026-12-25: se leyó la página para confirmar la cita, no el documento completo. La dejó vieja la señal B-6; cuando esa se integre, esta ficha pasa a reemplazada por ella.",
+   "revisado": [
+    "estado",
+    "lectura",
+    "nota",
+    "preprint",
+    "reemplazada_por"
+   ]
   }
  }
 }

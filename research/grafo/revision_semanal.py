@@ -56,14 +56,17 @@ def lobo(hoy):
 
 
 def black_horse(hoy):
-    """Señales de Black Horse de la semana y las propuestas para el registro de fuentes."""
+    """Señales de Black Horse de la semana y las que se integraron al registro de fuentes y a Mu al salir del panel."""
     ruta = RAIZ / "research" / "black_horse" / "senales.json"
     todas = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else []
     desde = (hoy - dt.timedelta(days=7)).isoformat()
     semana = [{"id": s["id"], "tema": s["tema_id"], "que": s["que"], "solidez": s["solidez"]}
               for s in todas if s.get("encontrada", "") >= desde]
-    al_registro = [{"id": s["id"], "quien": s["quien"], "enlace": s["enlace"]}
-                   for s in todas if s.get("al_codice") and not s.get("registro", "").startswith("F-")]
+    # Al salir del panel se integran solas al registro de fuentes y a su nodo (regla de Alejandro, 2026-12-25):
+    # aquí se listan las de la semana, y las que señalan una frase del nodo que sigue sin corregir (decisión suya).
+    integradas = [{"id": s["id"], "ficha": s["integrada"].get("ficha"), "nodo": s["nodo"] if s["integrada"].get("nodo") else None,
+                   "frase_sin_corregir": s.get("nodo_dice", "") if s["integrada"].get("nodo") and s.get("efecto") in ("contradice", "actualiza") else ""}
+                  for s in todas if (s.get("integrada") or {}).get("fecha", "") >= desde]
     # Patrones (research/black_horse/patrones.py): los formados que Alejandro aún no revisó y los que proponen revisar
     # una frase del nodo. Solo se listan: revisar o cambiar el nodo es decisión suya.
     pr = RAIZ / "research" / "black_horse" / "patrones.json"
@@ -72,7 +75,7 @@ def black_horse(hoy):
                    for p in pats if p["estado"] == "formado" and not p.get("revisado")]
     revisar_nodo = [{"id": p["id"], "nodo": p["nodo"], "frase_nodo": p.get("frase_nodo", "")}
                     for p in pats if p["estado"] == "formado" and p["tipo"] in ("contradiccion", "divergencia")]
-    return {"senales_semana": semana, "propuestas_al_registro": al_registro,
+    return {"senales_semana": semana, "integradas_semana": integradas,
             "patrones_por_revisar": por_revisar, "patrones_que_piden_revisar_nodo": revisar_nodo}
 
 
