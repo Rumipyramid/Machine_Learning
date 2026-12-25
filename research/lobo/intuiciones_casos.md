@@ -6963,3 +6963,30 @@ F-1402 (Handel, *American Economic Review*, 2013). Una empresa grande cambió su
 - **Conexión razonada, no forzada:** pone un costo a la tesis 7 y a cualquier ayuda para elegir plan. El efecto es de un modelo sobre una sola empresa de EE. UU. No cambia confianzas.
 - **Heurística madre:** 18 (En seguros, todo diseño de producto es también un filtro de riesgo)
 - **Lectura:** débil
+
+### 419. La multa que casi nadie pelea
+F-1317 (Andina, 2016). El Indecopi sancionó a cinco cadenas de farmacias con S/ 8,98 millones por concertar precios de 36 productos. Lo que vino después dice más que la multa: solo Nortfarma apeló; perdió en la Sala y luego en un juzgado (F-1530). Las grandes anunciaron que no apelarían.
+**Heurística:** cuando el sancionado grande paga sin pelear, la multa le salió barata frente al litigio o al ruido. Antes de asociarse con un canal dominante, mirar cómo reaccionó a su última sanción, no solo si la tuvo.
+- **Fuente:** F-1317 (🟡C según el ledger; agencia oficial sobre resolución de primera instancia)
+- **Leído a fondo:** 2026-12-25 (búsqueda; andina.pe no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** respalda la parte de la tesis 9 que advierte sobre el dueño del canal. Que la multa fuera barata es lectura mía. No cambia confianzas.
+- **Heurística madre:** 22 (El riesgo regulatorio se mide por quién hace cumplir y por la multa real)
+- **Lectura:** débil
+
+### 420. La ley ya repartió el riesgo antes que el actuario
+F-1382 (Ley 26790 y su reglamento, 1997). La empresa que contrata una EPS usa como crédito un cuarto de su aporte: 2,25% de la planilla. La EPS atiende lo frecuente y simple; EsSalud conserva lo complejo. El crédito crece con los sueldos, no con el costo médico.
+**Heurística:** antes de culpar a la gestión por un margen, mirar qué riesgo y qué ingreso asigna la norma. Si el crédito sube con la planilla y el gasto con la inflación médica, la diferencia la pagan la empresa, el trabajador o el margen.
+- **Fuente:** F-1382 (🔵B según el ledger; norma oficial)
+- **Leído a fondo:** 2026-12-25 (búsqueda y guías contables; el texto de la ley no abre desde el entorno; persiste la duda de si el crédito está en el artículo 15 o el 16; lectura débil, declarada)
+- **Conexión razonada, no forzada:** da un mecanismo posible a la pérdida de la EPS de Rímac en 2025 (F-1459), sin probarlo. No cambia confianzas.
+- **Heurística madre:** 18 (En seguros, todo diseño de producto es también un filtro de riesgo)
+- **Lectura:** débil
+
+### 421. Todo mejoró, pero solo una cosa mejoró por el sistema
+F-1515 (Venkatraman y Zaheer, *Information Systems Research*, 1990). Seis meses después de conectarse al sistema de una aseguradora, los agentes reportaron mejoras en cuatro medidas. Al compararlos con agentes parecidos sin conexión, solo una resistió: las pólizas nuevas. Primas, comisiones y eficiencia no se distinguieron.
+**Heurística:** un portal para corredores compra preferencia de colocación, no ahorro ni prima. Sin el grupo comparable, el caso de negocio se habría atribuido cuatro mejoras y tres no eran suyas.
+- **Fuente:** F-1515 (🟢A según el ledger; cuasiexperimento arbitrado)
+- **Leído a fondo:** 2026-12-25 (resumen completo en OpenAlex; el artículo no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** suma a la tesis 16 qué mueve al intermediario. Es una sola aseguradora de EE. UU. y tiene 36 años. No cambia confianzas.
+- **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
+- **Lectura:** débil

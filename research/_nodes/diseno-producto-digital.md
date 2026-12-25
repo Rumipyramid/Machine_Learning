@@ -1,7 +1,7 @@
 # Diseño de producto digital: confrontaciones de hipótesis y evidencia de conversión
 
 > Nodo de dominio del diseño, separado de [[tendencias-diseno-innovacion]] el 2026-10-25 sin cambiar su contenido.
-> Fecha de elaboración: 2026-07-29 (como secciones del nodo principal) · Última actualización: 2026-10-25 · Versión: **v1.0 (separación)**
+> Fecha de elaboración: 2026-07-29 (como secciones del nodo principal) · Última actualización: 2026-12-25 · Versión: **v1.0 (separación)**
 > Contiene las secciones §10, §11, §13, §14 y §15 del nodo principal, con su numeración original para que las referencias como "§11.3" sigan valiendo. Dominio: producto digital e interfaces (iteraciones 2, 3, 5, 6 y 7).
 > La escala de madurez (§5), el tablero de hipótesis (§6), las reglas (§7) y la bitácora (§8) siguen en el nodo principal.
 
@@ -770,6 +770,13 @@ Un análisis de 25 millones de comentarios de Hacker News y Reddit (2023-2026) e
 uso de IA crecieron más de diez veces, mientras insultos de control como "troll" no subieron; "slop" es 94% de esas
 menciones [F-1059] (preprint, B). Los autores las leen como forma de marcar quién pertenece, no como detección de IA: no
 verifican si el contenido acusado era de IA. Para producto: que te acusen de "slop" no prueba que tu contenido sea de IA.
+
+## 🐺 Aportes de El Lobo
+
+> Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.
+
+- **2026-12-25 · F-1527 (A) · leído en resumen oficial:** En un estudio con 24 personas, una interfaz que la persona y un agente de IA construyen juntos durante la tarea mejoró la eficiencia y la usabilidad frente a una línea base: ya hay evidencia de desempeño, no solo de preferencia, aunque el resumen no prueba uso repetido.
+- **2026-12-25 · F-1528 (B) · leído en resumen oficial:** Generar controles gráficos dentro de un chat redujo el tiempo de tarea, el esfuerzo y la demanda mental frente a un chat de solo texto, sobre todo cuando hay varias preguntas de aclaración; no se comparó con una pantalla diseñada por personas.
 
 ## Conexiones
 

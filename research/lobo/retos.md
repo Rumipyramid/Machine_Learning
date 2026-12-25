@@ -31,11 +31,12 @@
 | 21 | El "valor del diseño" que sostiene cualquier caso de negocio interno debe argumentarse por | 2026-12-23 | **Resiste con matiz:** las cifras virales siguen caídas, pero ya hay prueba arbitrada de que el diseño acompaña al crecimiento: 651 empresas en 20 años (F-1419) y 1.659 cotizadas (F-1420). El efecto es condicional: nulo si la empresa no vende bajo su marca (F-1422) y negativo al inicio si el diseño es muy nuevo (F-1421). Y «el valor se acumula en mejoras de 0,1-0,2%» era demasiado amplio: en Bing pocas ideas dan casi toda la ganancia (F-917). Alta en descartar multiplicadores; Alta → Media en el goteo; P26 |
 | 22 | La personalización con IA puede reducir la conversión en vez de aumentarla cuando el dato  | 2026-12-18 | **Cae en parte:** dos metaanálisis dan efecto promedio a favor de personalizar, por relevancia y no por intrusividad (F-1394, 53 experimentos), y sin U invertida sino curva en J (F-1395, 290 estudios, solo resumen). El rebote existe, pero condicionado a privacidad visible (F-253) o consejo intrusivo (F-254); nadie lo midió con datos de salud o manejo. Alta → Media en la reducción de conversión; Alta en la sobre-confianza por explicaciones; P21 |
 | 23 | El steering hacia un canal de atención más barato (triaje remoto/telesalud) sí ahorra cost | 2026-12-24 | **Cae en parte:** en un ensayo con 20.990 pacientes, el triaje telefónico por enfermera subió 48% los contactos sin bajar el costo (F-1425); el piloto del NHS 111 no movió urgencias y subió 2,9% las salidas de ambulancia (F-1426). Lo virtual sí abarata el episodio en una aseguradora privada (F-1427), sin medir uso nuevo. Alta → Media en que el triaje humano ahorre por sí mismo; Alta en la reactancia (no retada); P27 |
-| 24 | La interfaz generada dinámicamente por IA ("generative UI") ya tiene evidencia real | — | — |
+| 24 | La interfaz generada dinámicamente por IA ("generative UI") ya tiene evidencia real | 2026-12-25 | **Cae en parte:** ya hay desempeño, no solo gusto: 24 personas trabajan con más eficiencia (F-1527) y los controles generados ganan en tiempo y esfuerzo al chat de texto (F-1528, F-1529). Pero nadie la comparó con una pantalla bien diseñada ni en uso repetido. Error propio: F-382 y F-384 miden herramientas de diseño, no interfaces generadas frente al usuario. Alta → Media; P28 |
 | 25 | La rentabilidad del insurtech no depende del canal digital ni de la IA | 2026-12-19 | **Cae en parte:** la divergencia existe pero se achica y la tesis usaba un número que la ficha ya corrigió (Root no tuvo 91,4% sino 98,2% en 2025; 97,2% en el 3T 2026, F-1396). Lemonade sigue con pérdida neta pero guía su primer EBITDA ajustado positivo (F-1397). Y «no depende de la IA» es falso como dicotomía: las aseguradoras con analítica avanzada tienen ratios 6 puntos mejores (F-1398, encuesta, asociación). Root muestra disciplina usando tecnología (deja pasar crecimiento que no rinde). Alta → Media en la divergencia; Media-baja en la causa. |
 | 26 | Ante El Niño 2026-27 el hueco de RIMAC no está en los activos corporativos sino en la liqu | — | — |
 | 27 | Las muestras sintéticas generadas por LLM sirven para ordenar hipótesis, no para estimar e | — | — |
 | 28 | En lealtad y gamificación retail, lo que mueve la compra es el programa bien diseñado, no  | — | — |
+| 29 | En salud empresarial la cuenta se queda por inercia, no por satisfacción | — | — |
 
 ## Registro
 
@@ -307,3 +308,13 @@
   emergencias; el NHS 111 usaba operadores sin formación clínica; todo es de 2010-2022 y nada es de Perú. F-1425 a F-1427 se
   leyeron por el resumen completo; F-1428, por búsqueda. Veredicto: cae en parte. Confianza: Alta → Media en el ahorro del
   triaje humano; Alta en la reactancia, que no se retó. Predicción asociada: P27.
+
+- **2026-12-25 · tesis 24 (interfaz generada por IA: gusta más, funciona peor).** Contraevidencia buscada: estudios que midan
+  desempeño en la tarea y no preferencia. En el ledger no había. En la web aparecieron tres: DuetUI (24 personas, más eficiencia
+  y usabilidad; F-1527), GenerativeGUI (menos tiempo y esfuerzo que un chat de texto; F-1528) y DOMSteer (182 s frente a 242 s con
+  un chat lateral; F-1529, preprint). Error propio: apoyé la mitad «funciona peor» en F-382 y F-384, que evalúan herramientas para
+  diseñar o crear aplicaciones, no interfaces que se arman mientras el cliente las usa. A favor de la tesis: el rival siempre es un
+  chat u otra herramienta de IA, las muestras son chicas y de una sesión, y una búsqueda dirigida no halló pruebas publicadas con
+  clientes reales. Límites: F-1527 y F-1528 leídas por el resumen oficial; los tiempos de F-1529, por fragmento de búsqueda; ningún
+  resumen da tamaños de efecto. Veredicto: cae en parte. Confianza: Alta → Media en el «empate técnico»; Media en que los controles
+  generados ganan al chat; Baja en que ganen a una pantalla bien diseñada. Predicción asociada: P28.

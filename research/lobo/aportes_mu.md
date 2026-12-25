@@ -34,3 +34,11 @@
 | 2026-12-24 | nodo | F-1426 | modelo-salud-ia-farmacias-peru: En su primer año, el piloto de la línea de triaje NHS 111, con operadores sin formación clínica y apoyo de enfermeras, n | aplicado |
 | 2026-12-24 | nodo | F-1318 | modelo-salud-ia-farmacias-peru: En una revisión de 37 estudios de triaje en farmacia, el farmacéutico y el médico coincidieron en el problema del pacien | aplicado |
 | 2026-12-24 | cita | F-740 | volumen 29(7) y páginas 1159-1177 verificados contra Crossref | aplicado |
+| 2026-12-25 | lectura | F-1515 | sin_dato → resumen | aplicado |
+| 2026-12-25 | cita | F-383 | autores (Okopnyi, Nordberg y Guribye) verificados contra Crossref | aplicado |
+| 2026-12-25 | nodo | F-1515 | futuro-asesores-seguros-venta-digital: En un cuasiexperimento de 1990 con agentes independientes de daños en EE. UU., conectarse al sistema de una aseguradora  | aplicado |
+| 2026-12-25 | nodo | F-1527 | diseno-producto-digital: En un estudio con 24 personas, una interfaz que la persona y un agente de IA construyen juntos durante la tarea mejoró l | aplicado |
+| 2026-12-25 | nodo | F-1528 | diseno-producto-digital: Generar controles gráficos dentro de un chat redujo el tiempo de tarea, el esfuerzo y la demanda mental frente a un chat | aplicado |
+| 2026-12-25 | cita | F-382 | autores (Aljedaani, Aldeghaither, Koumu y Almalki) verificados contra Crossref | aplicado |
+| 2026-12-25 | cita | F-384 | autores (Irmak y Mahmoud) verificados contra Crossref | aplicado |
+| 2026-12-25 | cita | F-385 | autor (Cifliku) verificado contra el resumen oficial del preprint en OpenAlex | aplicado |

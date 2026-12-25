@@ -20911,7 +20911,7 @@
    "revisado": []
   },
   "F-1515": {
-   "lectura": "sin_dato",
+   "lectura": "resumen",
    "contexto": "global",
    "temas": [
     "seguros",
@@ -20923,7 +20923,11 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-12-25",
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'resumen' registrada por El Lobo el 2026-12-25."
   },
   "F-1516": {
    "lectura": "sin_dato",
@@ -21084,6 +21088,63 @@
     "seguros",
     "salud",
     "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1527": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1528": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "ia",
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1529": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "diseno"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1530": {
+   "lectura": "fragmento",
+   "contexto": "peru",
+   "temas": [
+    "salud"
    ],
    "estado": "vigente",
    "reemplazada_por": null,

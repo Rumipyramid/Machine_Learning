@@ -442,3 +442,6 @@
 | F-1318 | 🔵 B | 2026-12-24 | Intuición 416 — triaje en farmacia: 70%-97,6% de coincidencia con el médico si hay protocolo (resumen en OpenAlex; lectura débil) |
 | F-507 | 🔵 B | 2026-12-24 | Intuición 417 — penetración ~2%: la SBS no abre; APESEG da 2,04% y muestra que solo vida empuja (contraste; lectura débil) |
 | F-1402 | 🟢 A | 2026-12-24 | Intuición 418 — reducir la inercia al elegir plan duplica la pérdida por selección adversa (resumen en OpenAlex; lectura débil) |
+| F-1317 | 🟡 C | 2026-12-25 | Intuición 419 — concertación de farmacias: solo una de cinco cadenas apeló, y perdió (búsqueda; lectura débil) |
+| F-1382 | 🔵 B | 2026-12-25 | Intuición 420 — crédito EPS de 2,25% de la planilla: el ingreso sigue al sueldo, no al costo médico (búsqueda; lectura débil) |
+| F-1515 | 🟢 A | 2026-12-25 | Intuición 421 — agentes conectados: más pólizas nuevas, no más primas ni eficiencia (resumen en OpenAlex; lectura débil) |

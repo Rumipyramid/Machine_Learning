@@ -61,7 +61,10 @@ Fnac Darty) confirman la versión genérica: mostrar el índice no cambió lo qu
 - **Confianza:** **Alta** en que la divulgación genérica no convierte; Alta → **Media** en
   el titular general («explicar mejor es débil»), porque la información personalizada en
   dinero es la excepción probada.
-- **Actualizado:** 2026-12-09
+**[Ledger 2026-12-25]** Otra excepción con experimento de campo (35.050 contribuyentes, F-1480, 🟢A): poner el beneficio en el titular
+del aviso subió la respuesta de 23% a 31%; complicarlo la bajó a 14%, y sumar un folleto explicativo también la bajó. Es la misma
+regla: quitar texto y mostrar la plata mueve; agregar explicación, no. Vale para reclamar un beneficio propio, no para comprar.
+- **Actualizado:** 2026-12-25
 
 ### 2. El coaseguro variable es el cuello de botella de comprensión #1 en seguros de salud
 Dos estudios (uno con dos encuestas representativas EE.UU., otro con encuesta
@@ -298,7 +301,11 @@ renovación por defecto con un aviso claro de qué cambió (tesis 8).
   trabajar antes la confianza de entrada. El mecanismo validado es feedback+incentivo, no
   pricing dinámico real — no generalizar automáticamente de uno a otro. Pendiente: verificar
   conflicto de interés del financiador del RCT antes de usarlo como prueba neutral en un deck.
-- **Actualizado:** 2026-12-20
+**[Ledger 2026-12-25]** El defecto también cuida la mezcla de riesgos. En Massachusetts, pedir un formulario en vez de inscribir
+automáticamente bajó la inscripción 33%, y se fue sobre todo la gente joven y sana (F-1476, 🟢A). Un trámite no filtra a los
+menos interesados: filtra a los más baratos de asegurar. Refuerza la confianza en el diseño del producto; no toca la persistencia
+de la telemática.
+- **Actualizado:** 2026-12-25
 
 ### 8. El riesgo regulatorio por contacto comercial no consentido en seguros peruanos ya no es teórico — es expediente activo, y ya tocó a Rimac directamente (matizada el 2026-12-17: el criterio se endurece, pero la sanción firme tarda más de un año y la multa real queda lejos del techo)
 INDECOPI fiscaliza con IA más de 7 millones de audios de llamadas comerciales al
@@ -772,7 +779,13 @@ grave; pantalla en la posventa simple, con pase inmediato a una persona cuando e
 - **Confianza tras el reto:** Alta en que el intermediario se redistribuye por complejidad; Media en que el reclamo complejo
   sea donde lo digital falla más (encuestas de consultoras, EE. UU.); Alta → Media en esa afirmación para Perú, donde solo hay
   preferencia declarada. Predicción asociada: P25.
-- **Actualizado:** 2026-12-22 (reto). Antes: 2026-12-11 (reclamo bajo supervisión, F-1237 y F-1238). Antes: 2026-12-01 (sube la transferencia a Perú con F-1115; la confianza no cambia: sigue Alta en la dirección y Media en las cifras, porque el dato nuevo es gremial y de alcance mixto)
+**[Ledger 2026-12-25]** Entra evidencia sobre qué mueve al corredor, y es más dura que «valorar al canal». En Nueva York, quitar un
+bono fijo bajó 11 puntos la probabilidad de que la empresa eligiera a esa aseguradora (F-1505, 🟡C, preliminar). En un
+cuasiexperimento de 1990, conectar al agente al sistema de la aseguradora subió las pólizas nuevas, no las primas ni la
+eficiencia (F-1515, 🟢A). En encuestas de proveedores, los agentes dicen que recortan negocio por fricción (F-1519, 🟡C, declarado).
+Jugada: el portal del corredor se justifica por colocación, no por ahorro, y se mide contra corredores comparables sin portal.
+Confianza sin cambio: es de EE. UU. y lo causal es viejo o preliminar.
+- **Actualizado:** 2026-12-25
 
 ### 17. La rentabilidad real del seguro de salud no viene de suscribir riesgo — viene de integrarse verticalmente con farmacia/PBM, y el costo especializado (GLP-1) es hoy el driver más agudo (matizada el 2026-12-21: la farmacia integrada amortigua la utilidad, no reemplaza a la suscripción, y su renta se está regulando hacia tarifa fija)
 Datos oficiales de EE.UU. (mercado que concentra ~80% de las primas de salud privadas
@@ -822,7 +835,13 @@ empresas no abren desde el entorno.
 servicios ya son cerca de la mitad del resultado de 2025, mientras el seguro tradicional creció 3% en el cuarto
 trimestre (F-1222, 🟡C, resultados leídos por prensa). No es integración con farmacia, pero sí la misma lógica: la
 utilidad se mueve al negocio adyacente. No cambia la confianza: es un caso y viene por prensa.
-- **Actualizado:** 2026-12-21
+**[Ledger 2026-12-25]** América Latina refuerza el matiz: tener red propia no salva una mala suscripción. Hapvida, el mayor
+modelo integrado de Brasil, cerró el tercer trimestre de 2026 con la siniestralidad en alza (77,2%, +2,0 puntos) y el lucro
+ajustado 68,3% abajo (F-1442, 🟡C), mientras SulAmérica, también dentro de un grupo hospitalario, la bajó a 77,7% (F-1445, 🟡C).
+En Perú, la EPS de Rímac pasó de ganar S/ 55,4 millones en 2024 a perder S/ 28,5 millones en 2025 (F-1459, 🔵B, auditado), y en
+el sistema asegurador los siniestros de asistencia médica crecieron 11,7% frente a 5,1% de las primas (F-1458, 🔵B). Lectura: la
+integración da control del costo solo si se usa; el precio y la selección de cuentas siguen mandando. Confianza sin cambio.
+- **Actualizado:** 2026-12-25
 
 ### 18. El playbook de venta de RIMAC mezclaba una técnica real de persuasión conductual con una heurística de ventas sin base científica, vendidas como si fueran del mismo tipo
 Auditoría dedicada (2026-07-24, a pedido del usuario) del Bloque 4 del Playbook del Asesor —
@@ -1110,7 +1129,7 @@ como empuje no consentido hereda el riesgo regulatorio ya documentado en tesis 8
   este reto no puso a prueba.
 - **Actualizado:** 2026-12-24
 
-### 24. La interfaz generada dinámicamente por IA ("generative UI") ya tiene evidencia real — y es un empate técnico, no la ventaja que promete el marketing: sube la preferencia declarada, baja específicamente la usabilidad de soporte
+### 24. La interfaz generada dinámicamente por IA ("generative UI") ya tiene evidencia real — y es un empate técnico, no la ventaja que promete el marketing: sube la preferencia declarada, baja específicamente la usabilidad de soporte (matizada el 2026-12-25: frente a un chat de texto sí mejora la tarea; frente a una pantalla bien diseñada, nadie lo ha probado)
 Barrido de la iteración 2 del node de tendencias de diseño trae el primer cluster de evidencia
 empírica sustancial sobre interfaces que un modelo de IA genera on-the-fly (no una pantalla fija
 diseñada por humanos). El propio paper insignia del optimismo (Google, F-380) reconoce que sus
@@ -1147,7 +1166,21 @@ o comete un error?" — que es justo donde la evidencia dice que falla hoy.
   2025, F-1322, 🔵B); en equipos con un agente de IA, el texto mejora y las imágenes humanas siguen rindiendo más en
   campo (Ju y Aral, 2025, F-1320, 🔵B). Jugada: usar IA para abrir opciones y para que los no diseñadores prototipen,
   no para cerrar la pieza final. Confianza sin cambio.
-- **Actualizado:** 2026-12-15
+**[Reto 2026-12-25 — cae en parte]** Yo decía que toda la evidencia a favor era gusto y no desempeño. Ya no es cierto. Un
+estudio con 24 personas halló más eficiencia y usabilidad cuando la persona y el agente arman juntos la interfaz (F-1527,
+🟢A); generar controles dentro de un chat bajó el tiempo de tarea y el esfuerzo mental frente al texto (F-1528, 🔵B); y
+añadir ayudas sobre la página original tomó unos 182 segundos frente a 242 con un chat lateral (F-1529, 🟡C, preprint).
+**Error propio corregido:** usé como prueba en contra dos trabajos que miden otra cosa. F-382 evalúa pantallas estáticas
+hechas con herramientas para diseñadores, y F-384 revisa herramientas para crear aplicaciones sin código. Ninguno mide una
+interfaz que se arma frente al cliente; ahí sus fallas de ayuda, errores y consistencia son una alerta razonable, no un
+resultado. **Lo que sigue en pie:** el rival en los estudios favorables es un chat u otra herramienta de IA, no una pantalla
+hecha por un buen equipo; las muestras son chicas, de una sola sesión, y no hallé pruebas publicadas con clientes reales ni uso repetido.
+**Jugada:** en un asistente de seguros, no hacer escribir al cliente lo que puede marcar. Generar controles dentro de la
+conversación, con piezas ya aprobadas, y dejar fijas las pantallas de pago, siniestro y firma (instinto razonado).
+- **Confianza tras el reto:** Alta → Media en el «empate técnico», que mezclaba rivales distintos; Media en que los controles
+  generados superan al chat de texto en tareas con varias preguntas; Baja en que superen a una pantalla bien diseñada; sin
+  prueba en seguros ni en Perú. Predicción asociada: P28.
+- **Actualizado:** 2026-12-25
 
 ### 25. La rentabilidad del insurtech no depende del canal digital ni de la IA — depende de disciplina de suscripción, y hoy hay evidencia auditada de ambos signos dentro del mismo subsector (matizada el 2026-12-19: la brecha se achicó a Root apenas rentable frente a Lemonade cerca del equilibrio, y la disciplina se ejerce con tecnología, no contra ella)
 La iteración 4 del node de tendencias (ampliado a "diseño e innovación") abrió un ángulo de negocio
@@ -1235,8 +1268,32 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 - **Confianza:** Media-baja (la dirección la sostienen cuatro fuentes A, pero casi todas se leyeron por resumen y la mejor prueba de gamificación es un solo experimento; sin dato de Perú).
 - **Actualizado:** 2026-10-16
 
+### 29. En salud empresarial la cuenta se queda por inercia, no por satisfacción — y esa inercia es una renta que el regulador peruano ya empezó a mirar
+Cambiar de aseguradora de grupo es raro y caro. En Massachusetts, el empleador casi no reacciona al precio de su aseguradora
+actual y sí al de las demás; el costo de cambiar se estima cerca de la mitad de la prima (F-1503). En Perú, solo 2,7% de las
+empresas cambió de EPS entre 2024 y 2025, y dos EPS concentran cerca del 91% de los aportes (F-1513). El precio es lo peor
+calificado, y aun así nadie se va. El empleador, además, decide por costo: 74% sigue la tendencia del costo y solo 17,2% recibe
+datos de satisfacción en sus reportes (F-1511). **Dónde está la plata:** ganar una cuenta exige un descuento de entrada; la
+utilidad está en renovarla bien y en saber cuál no conviene renovar. **Dónde se quema:** subir el precio confiando en la inercia
+mientras el costo médico crece más que la prima (tesis 17). El Indecopi ya recomendó publicar estadísticas de renovaciones y
+cambios (F-1513): si se cumple, el cliente podrá comparar y la renta se achica.
+**En contra:** la inercia no es universal. En una aseguradora de EE. UU. con empresas pequeñas y medianas solo se quedó cerca del
+54%, y las que se fueron tenían un costo esperado 9% mayor (F-1504). Y retener no prueba inercia: también puede ser que cambiar
+exige votación de los trabajadores (F-1514, guía no oficial).
+**Jugada:** entregar al empleador, antes de la renovación, un reporte de costo evitado, uso y tiempos de respuesta de su propia
+cuenta. Es barato, le da a recursos humanos con qué defender la compra y prepara el terreno para cuando haya comparación pública
+(instinto razonado, sin prueba causal).
+- **Evidencia:** F-1503 y F-1504 (🟡C, documentos de trabajo de EE. UU.), F-1513 (🟠D, prensa sobre informe oficial), F-1511 (🟢A,
+  leída por nota de Stanford), F-1514 (🟠D)
+- **Confianza:** Media en que cambiar es raro en Perú; Media-baja en que la causa sea inercia y no reglas o conformidad.
+- **Actualizado:** 2026-12-25
+
 ## 💰 Oportunidades
 
+- **El reporte de renovación como producto (2026-12-25).** En salud empresarial, el empleador decide por costo y casi nunca ve
+  datos de satisfacción (F-1511). Quien le entregue el costo evitado y los tiempos de atención de su propia gente llega a la
+  renovación con un argumento que el competidor no tiene. Probarlo con la mitad de la cartera y comparar renovación y descuento
+  concedido (tesis 29).
 - **Producto paramétrico de bajo costo contra sismos.** Categoría con ~96.7% de
   hogares sin cobertura (tesis 4), y ahora con mercado global creciendo a
   ~USD 39B para 2030 y marco de diseño técnico ya publicado (tesis 4/11). SOAT
@@ -1359,6 +1416,9 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## ⚠️ Riesgos
 
+- **Confundir cuenta retenida con cuenta contenta (2026-12-25).** Con 2,7% de cambio anual entre EPS y el precio como lo peor
+  calificado (F-1513, 🟠D), una retención alta dice poco del servicio. Si el regulador hace pública la comparación, la
+  insatisfacción guardada puede salir de golpe. Señal temprana: empresas que piden cotización aunque renueven (instinto).
 - **Un asesor de IA que adula vende mal y deja rastro (2026-12-09).** Los modelos de frontera ceden ante la réplica
   del usuario en ~58% de los casos (F-1156, 🟢A) y prefieren la respuesta que coincide con lo que la persona ya cree
   (F-1159, 🟢A). Un chatbot que empuja la opción dominada lleva a peores elecciones aunque se avise que está sesgado
@@ -1593,11 +1653,11 @@ El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un c
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 418 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 421 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 413 débiles,
+> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 416 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1636,10 +1696,10 @@ Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen med
 ### 5. Asociación no es efecto: buscar la selección y el contrafactual
 Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalonados que no controlan la tendencia del tiempo y paneles que comparan estímulos distintos: muchas cifras de impacto son selección o diseño, no efecto. Cuando dos análisis serios del mismo dato discrepan, lo honesto es decir «en disputa».
 **Cómo se usa:** ¿Con quién se compara y quién no recibió la intervención? Sin contrafactual creíble, la cifra es un techo, no un efecto.
-- **Casos (18):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393, 399, 403, 411, 414, 415
+- **Casos (19):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393, 399, 403, 411, 414, 415, 421
 - **Fuentes más sólidas:** F-59 (A), F-237 (A), F-420 (A), F-434 (A), F-514 (A), F-646 (A)
-- **Solidez:** provisional — 0 de 18 casos con lectura completa
-- **Último caso:** 415 (2026-12-23)
+- **Solidez:** provisional — 0 de 19 casos con lectura completa
+- **Último caso:** 421 (2026-12-25)
 
 ### 6. Laboratorio, campo y negocio son tres pruebas distintas
 Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua fría, milisegundos) puede desaparecer cuando el cliente vive el producto o cuando la decisión tiene consecuencia real. La disposición simulada sobreestima la real, y un estudio en una sola empresa puede ser riguroso por dentro y no viajar.
@@ -1740,10 +1800,10 @@ Los modelos de lenguaje imitan el promedio, fallan con ciertos grupos, aplanan l
 ### 18. En seguros, todo diseño de producto es también un filtro de riesgo
 Dar elección, fijar precio, cobertura o red de proveedores atrae a unos clientes y repele a otros. La selección adversa puede hundir al plan generoso en pocos años, y una fórmula de asignación puede dejar afuera necesidades reales. Lo bueno para quien participa no siempre es bueno para el sistema.
 **Cómo se usa:** Correr el test de selección antes que el de demanda y preguntar qué necesidad real queda fuera de la fórmula.
-- **Casos (13):** 1, 2, 16, 17, 22, 25, 28, 57, 65, 69, 163, 396, 418
+- **Casos (14):** 1, 2, 16, 17, 22, 25, 28, 57, 65, 69, 163, 396, 418, 420
 - **Fuentes más sólidas:** F-36 (A), F-82 (A), F-89 (A), F-91 (A), F-92 (A), F-97 (A)
-- **Solidez:** provisional — 0 de 13 casos con lectura completa
-- **Último caso:** 418 (2026-12-24)
+- **Solidez:** provisional — 0 de 14 casos con lectura completa
+- **Último caso:** 420 (2026-12-25)
 
 ### 19. La utilidad de un trimestre dice dónde está el ciclo, no cuánto dura
 Un combined ratio sano, un salto de utilidad o el crecimiento de un segmento pueden ser ciclo, mezcla de productos o una partida de una sola vez. La disciplina de suscripción compra tiempo, no valuación, y la dilución o el churn no publicado desmienten titulares de crecimiento.
@@ -1772,10 +1832,10 @@ El Niño y otros choques golpean la liquidez, la salud y la educación de los hi
 ### 22. El riesgo regulatorio se mide por quién hace cumplir y por la multa real
 Un expediente tiene una multa amenazada y otra resuelta, y la brecha suele ser enorme. Un fallo que anula una regla no la deroga. La primera sanción de una ley nueva suele ser una orden de corregir pedida por un demandante organizado.
 **Cómo se usa:** Preguntar quién demandaría, por qué canal y qué resolvió el último precedente.
-- **Casos (10):** 142, 151, 154, 160, 167, 346, 355, 392, 410, 413
+- **Casos (11):** 142, 151, 154, 160, 167, 346, 355, 392, 410, 413, 419
 - **Fuentes más sólidas:** F-70 (B), F-117 (B), F-132 (B), F-138 (B), F-173 (B), F-197 (B)
-- **Solidez:** provisional — 0 de 10 casos con lectura completa
-- **Último caso:** 413 (2026-12-23)
+- **Solidez:** provisional — 0 de 11 casos con lectura completa
+- **Último caso:** 419 (2026-12-25)
 
 ### 23. El valor del diseño y la innovación se argumenta por mecanismo y por poder, no por multiplicador
 Las cifras de retorno del diseño que más circulan no tienen fuente primaria. La correlación entre diseño y desempeño es observacional, la tasa de fracaso de productos nuevos no es 90%, e innovar rinde según la apropiación y la escala. En el Perú, el primer problema del diseño estratégico es estar en la mesa donde se decide.
@@ -1891,3 +1951,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-24** — Ledger sin cambios al empezar. Reto a la tesis 23 (canal de atención más barato): **cae en parte**; el triaje por teléfono suma
   contactos y no baja el costo total (entran F-1425 a F-1431); Alta → Media; P27. Casos 416-418 (F-1318, F-507, F-1402), débiles. A Mu: F-1318 y F-1402 leídas por resumen,
   3 aportes al nodo de salud, IA y farmacias (guardia en orden). Avisos de F-739 y F-723 aplicados; F-329 ya tiene autores; 2 nuevos.
+- **2026-12-25** — Entran 93 fuentes (salud empresarial en Latinoamérica, trámites, corredores): nace la tesis 29 (la cuenta de salud se queda por inercia) y suman datos la 1, 7, 16 y 17.
+  Reto a la tesis 24 (interfaz generada por IA): **cae en parte**; ya gana al chat en la tarea, no se probó contra una pantalla bien diseñada (entran F-1527 a F-1530); Alta → Media; P28 y P29. Casos 419-421 (F-1317, F-1382, F-1515), débiles.
+  A Mu: F-1515 leída por resumen, 3 aportes a nodos (corredores y producto digital; guardia en orden) y autores de F-382 a F-385. Avisos de F-714 y F-686: requieren autorización; 3 nuevos.
