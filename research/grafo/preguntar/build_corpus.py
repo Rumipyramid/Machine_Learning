@@ -224,6 +224,42 @@ def patrones_black_horse(titulos):
     return out
 
 
+# Dónde cortar un texto largo sin partir una frase: los nodos vienen con líneas partidas a ~120 caracteres, así que un
+# salto de línea cualquiera suele caer a mitad de frase. Se prefiere, en este orden y sin bajar del 40% de MAX:
+# un párrafo en blanco, el inicio de un ítem de lista, fila de tabla o subtítulo, el fin de una frase, cualquier salto
+# de línea y, en último caso, un espacio.
+FIN_FRASE = re.compile(r"[.!?…:;)\]»”\"](\*\*|\*|_)?(?=\s+[\-*•|#>¿¡(\[\"“«0-9A-ZÁÉÍÓÚÑ])")
+ITEM = re.compile(r"\n(?=[ \t]*(?:[-*•]\s|[|#>]|\d+[.)]\s))")
+
+
+def punto_de_corte(body):
+    c = _corte(body)
+    # Un subtítulo va con el texto que sigue, no al final del fragmento anterior
+    ini = body.rfind("\n", 0, c - 1) + 1 if c > 1 else 0
+    while ini > MAX * 0.4 and body[ini:c].lstrip().startswith("#"):
+        c = ini
+        ini = body.rfind("\n", 0, c - 1) + 1
+    return c
+
+
+def _corte(body):
+    lim = int(MAX * 0.4)
+    c = body.rfind("\n\n", 0, MAX)
+    if c > lim:
+        return c
+    items = [m.start() for m in ITEM.finditer(body, 0, MAX)]
+    if items and items[-1] > lim:
+        return items[-1]
+    frases = [m.end() for m in FIN_FRASE.finditer(body, 0, MAX)]
+    if frases and frases[-1] > lim:
+        return frases[-1]
+    for sep in ("\n", " "):
+        c = body.rfind(sep, 0, MAX)
+        if c > MAX // 2:
+            return c
+    return MAX
+
+
 def split_node(stem, text):
     title = node_title(text, stem)
     parts, head, buf = [], title, []
@@ -247,9 +283,8 @@ def split_node(stem, text):
             if len(body) <= MAX:
                 piece, body = body, ""
             else:
-                cut = body.rfind("\n", 0, MAX)
-                cut = cut if cut > MAX // 2 else MAX
-                piece, body = body[:cut], body[cut:].lstrip()
+                cut = punto_de_corte(body)
+                piece, body = body[:cut].rstrip(), body[cut:].lstrip()
             chunks.append({"k": "node", "node": stem, "titulo": title, "seccion": head, "texto": piece})
     return chunks
 
