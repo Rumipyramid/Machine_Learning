@@ -8,12 +8,12 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 35 | 11,023 líneas |
+| Nodes (`_nodes/`) | 36 | 11,175 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
 | Fuentes en el ledger | 1449 | 🟢A 464 · 🔵B 266 · 🟡C 342 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
-| Aristas wikilink (node→node) | 270 | recíprocas: 270 de 270 (100%) |
-| Fuentes citadas por ≥1 node | 1338 de 1449 | 92% del ledger; **111 viven solo en el ledger** |
-| Fuentes citadas por ≥2 nodes (transversales) | 263 | evidencia reutilizada entre temas |
+| Aristas wikilink (node→node) | 278 | recíprocas: 278 de 278 (100%) |
+| Fuentes citadas por ≥1 node | 1349 de 1449 | 93% del ledger; **100 viven solo en el ledger** |
+| Fuentes citadas por ≥2 nodes (transversales) | 267 | evidencia reutilizada entre temas |
 | **Grafo semántico** (relaciones extraídas) | 1114 de 1449 fuentes (77%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
@@ -62,6 +62,7 @@
 | `matriz-productos-vida-rimac` | 0 | 0.0 | ❌ sin enlace |
 | `recomendaciones-acciones-2026` | 0 | 0.0 | ❌ sin enlace |
 | `rentabilidad-modelos-seguros` | 0 | 0.0 | ❌ sin enlace |
+| `retencion-cuentas-corporativas-salud` | 0 | 0.0 | ❌ sin enlace |
 | `salud-colectiva-latam-mercado` | 0 | 0.0 | ❌ sin enlace |
 | `venta-vida-digital-hibrida-latam` | 0 | 0.0 | ✅ |
 
@@ -165,7 +166,7 @@
 | 2026-12-22 | `54539f4` | 1338 | 33 | 5 | 254 | 1247 | 1129 | 7 | 29 | 22 |
 | 2026-12-23 | `2238d62` | 1344 | 33 | 5 | 254 | 1250 | 1129 | 7 | 29 | 22 |
 | 2026-12-24 | `523a563` | 1391 | 34 | 5 | 262 | 1293 | 1129 | 7 | 29 | 22 |
-| 2026-12-25 | `751c53d` | 1449 | 35 | 5 | 270 | 1338 | 1129 | 7 | 29 | 22 |
+| 2026-12-25 | `0c388f5` | 1449 | 36 | 5 | 278 | 1349 | 1129 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -174,11 +175,11 @@
 | Métrica | Valor | Qué dice | Qué NO dice |
 |---|---|---|---|
 | M1 Base sólida (A+B / ledger) | 50% | proporción de evidencia primaria/oficial | no que el hallazgo sea cierto |
-| M2 Cobertura de citación | 92% | cuánto del ledger sostiene algún node | un node puede citar mal |
+| M2 Cobertura de citación | 93% | cuánto del ledger sostiene algún node | un node puede citar mal |
 | M3 Reciprocidad de enlaces | 100% | cumplimiento de la regla 5 de `alma.md` | calidad del enlace |
 | M4 Falsabilidad ejercida (diseño) | 75% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
-| M6 Integración (diseño↔resto) | 17/26 nodes enlazados; 18 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
+| M6 Integración (diseño↔resto) | 17/27 nodes enlazados; 18 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
 | M7 Lectura profunda (Lobo) | 422 fuentes leídas = 29% del ledger (2 con texto completo); 421 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
 | M8 Uso externo (`impacto.json`) | 63 preguntas · 2 personas · 3 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
@@ -210,17 +211,18 @@
 | `seguros-comportamiento-mundo-peru` | 465 | 49 | 20 | 21/21 | 2026-12-24 | 2026-12-24 v1.1 |
 | `lealtad-gamificacion-recompensas-retail` | 223 | 44 | 17 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
 | `diseno-servicios-politicas-salud` | 58 | 41 | 22 | 6/6 | 2026-12-25 | 2026-12-25 v1.0 |
-| `palancas-captura-valor-seguros` | 156 | 40 | 16 | 9/9 | 2026-12-25 | 2026-12-25 v1.1 |
-| `salud-colectiva-latam-mercado` | 217 | 40 | 8 | 5/5 | 2026-12-25 | 2026-12-25 v1.0 |
-| `salud-colectiva-que-funciona` | 191 | 35 | 23 | 4/4 | 2026-12-25 | 2026-12-25 v1.0 |
+| `palancas-captura-valor-seguros` | 158 | 40 | 16 | 10/10 | 2026-12-25 | 2026-12-25 v1.1 |
+| `salud-colectiva-latam-mercado` | 218 | 40 | 8 | 6/6 | 2026-12-25 | 2026-12-25 v1.0 |
 | `proyecto-back-to-basics-ffvv-vida` | 987 | 34 | 30 | 15/15 | 2026-12-09 | 2026-12-09 v1.4 |
-| `carga-administrativa-seguros-salud` | 195 | 31 | 24 | 4/4 | 2026-12-25 | 2026-12-25 v1.0 |
+| `salud-colectiva-que-funciona` | 191 | 34 | 22 | 5/5 | 2026-12-25 | 2026-12-25 v1.0 |
+| `carga-administrativa-seguros-salud` | 196 | 31 | 24 | 5/5 | 2026-12-25 | 2026-12-25 v1.0 |
 | `transicion-venta-fria-a-opt-in` | 418 | 31 | 12 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
 | `futuro-asesores-seguros-venta-digital` | 401 | 26 | 5 | 10/10 | 2026-12-25 | 2026-12-25 v1.0 |
 | `diseno-sostenibilidad-circularidad` | 67 | 23 | 13 | 4/4 | 2026-12-09 | 2026-12-09 v1.0 |
 | `rentabilidad-modelos-seguros` | 86 | 19 | 4 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |
 | `evaluacion-calidad-agentes-conversacionales-ia` | 259 | 17 | 11 | 4/4 | 2026-12-09 | 2026-12-09 v1.0 |
 | `material-visual-venta-consultiva` | 382 | 17 | 12 | 10/10 | 2026-12-09 | 2026-12-09 v1.1 |
+| `retencion-cuentas-corporativas-salud` | 148 | 17 | 6 | 4/4 | 2026-12-25 | 2026-12-25 v1.0 |
 | `diseno-producto-fisico-industrial` | 58 | 16 | 11 | 4/4 | 2026-12-23 | 2026-12-23 v1.0 |
 | `diseno-espacios-ciudad` | 87 | 15 | 10 | 4/4 | 2026-10-25 | 2026-10-25 v1.0 |
 | `diseno-social-participativo` | 59 | 14 | 9 | 3/3 | 2026-10-25 | 2026-10-25 v1.0 |

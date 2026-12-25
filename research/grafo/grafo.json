@@ -10,7 +10,7 @@
   {
    "id": "carga-administrativa-seguros-salud",
    "type": "node",
-   "lines": 195,
+   "lines": 196,
    "cites": 31,
    "design": false
   },
@@ -178,7 +178,7 @@
   {
    "id": "palancas-captura-valor-seguros",
    "type": "node",
-   "lines": 156,
+   "lines": 158,
    "cites": 40,
    "design": false
   },
@@ -204,9 +204,16 @@
    "design": false
   },
   {
+   "id": "retencion-cuentas-corporativas-salud",
+   "type": "node",
+   "lines": 148,
+   "cites": 17,
+   "design": false
+  },
+  {
    "id": "salud-colectiva-latam-mercado",
    "type": "node",
-   "lines": 217,
+   "lines": 218,
    "cites": 40,
    "design": false
   },
@@ -214,7 +221,7 @@
    "id": "salud-colectiva-que-funciona",
    "type": "node",
    "lines": 191,
-   "cites": 35,
+   "cites": 34,
    "design": false
   },
   {
@@ -13062,7 +13069,7 @@
    "titulo": "Competition in Employer Sponsored Health Insurance: Implications for a Public Option (tesis doctoral, Univ. de Pensilvania)",
    "autor": "Craig, S. V.",
    "anio": "2022",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1504",
@@ -13071,7 +13078,7 @@
    "titulo": "Reclassification Risk in the Small Group Health Insurance Market (NBER Working Paper 24663)",
    "autor": "Fleitas, S.; Gowrisankaran, G.; Lo Sasso, A.",
    "anio": "2018 (rev. 2024)",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1505",
@@ -13080,7 +13087,7 @@
    "titulo": "The Welfare Effects of Intermediation in the Employer-Sponsored Insurance Market (resumen extendido)",
    "autor": "Li, A.; Liu (inicial por confirmar); LoSasso, A.; Tilipman, N.",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1506",
@@ -13089,7 +13096,7 @@
    "titulo": "Advising Sophisticated Customers: Evidence from Health Insurance Brokers (documento de trabajo, Ivey Business School)",
    "autor": "Tong, J. T.",
    "anio": "2022",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1507",
@@ -13098,7 +13105,7 @@
    "titulo": "The Effect of Service Experiences over Time on a Supplier's Retention of Business Customers (Management Science 52(12):1811-1823; DOI 10.128",
    "autor": "Bolton, R. N.; Lemon, K. N.; Bramlett, M. D.",
    "anio": "2006",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1508",
@@ -13107,7 +13114,7 @@
    "titulo": "Factors Influencing the Effectiveness of Relationship Marketing: A Meta-Analysis (Journal of Marketing 70(4):136-153)",
    "autor": "Palmatier, R. W.; Dant, R. P.; Grewal, D.; Evans, K. R.",
    "anio": "2006",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1509",
@@ -13116,7 +13123,7 @@
    "titulo": "Managing Business-to-Business Customer Relationships Following Key Contact Employee Turnover in a Vendor Firm (Journal of Marketing 66(2):83",
    "autor": "Bendapudi, N.; Leone, R. P.",
    "anio": "2002",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1510",
@@ -13125,7 +13132,7 @@
    "titulo": "Quality and Employers' Choice of Health Plan (NBER Working Paper 9847)",
    "autor": "Chernew, M.; Gowrisankaran, G.; McLaughlin, C.; Gibson, T.",
    "anio": "2003",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1511",
@@ -13134,7 +13141,7 @@
    "titulo": "Encuesta nacional a administradores de beneficios sobre cómo eligen planes de salud (JAMA Health Forum, 31-ene-2025)",
    "autor": "Singer, S.; Pfeffer, J.; Olsen, E.",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1512",
@@ -13143,7 +13150,7 @@
    "titulo": "2013 Employer Health Plan Study",
    "autor": "J.D. Power (vía Managed Healthcare Executive)",
    "anio": "2013",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1513",
@@ -13161,7 +13168,7 @@
    "titulo": "Cambio de EPS: cómo se elige y cuándo se puede cambiar",
    "autor": "Trámites Perú (guía no oficial sobre la Ley 26790 y su reglamento)",
    "anio": "s.f.",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1515",
@@ -13411,6 +13418,12 @@
   {
    "s": "carga-administrativa-seguros-salud",
    "t": "palancas-captura-valor-seguros",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "carga-administrativa-seguros-salud",
+   "t": "retencion-cuentas-corporativas-salud",
    "k": "wikilink",
    "recip": true
   },
@@ -14376,6 +14389,12 @@
   },
   {
    "s": "palancas-captura-valor-seguros",
+   "t": "retencion-cuentas-corporativas-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
    "t": "salud-colectiva-latam-mercado",
    "k": "wikilink",
    "recip": true
@@ -14549,6 +14568,30 @@
    "recip": true
   },
   {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "carga-administrativa-seguros-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "palancas-captura-valor-seguros",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "salud-colectiva-latam-mercado",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "salud-colectiva-que-funciona",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
    "s": "salud-colectiva-latam-mercado",
    "t": "carga-administrativa-seguros-salud",
    "k": "wikilink",
@@ -14563,6 +14606,12 @@
   {
    "s": "salud-colectiva-latam-mercado",
    "t": "palancas-captura-valor-seguros",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "retencion-cuentas-corporativas-salud",
    "k": "wikilink",
    "recip": true
   },
@@ -14593,6 +14642,12 @@
   {
    "s": "salud-colectiva-que-funciona",
    "t": "palancas-captura-valor-seguros",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "retencion-cuentas-corporativas-salud",
    "k": "wikilink",
    "recip": true
   },
@@ -22509,6 +22564,11 @@
    "k": "cita"
   },
   {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "F-1206",
+   "k": "cita"
+  },
+  {
    "s": "salud-colectiva-que-funciona",
    "t": "F-1206",
    "k": "cita"
@@ -22565,6 +22625,11 @@
   },
   {
    "s": "palancas-captura-valor-seguros",
+   "t": "F-1216",
+   "k": "cita"
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
    "t": "F-1216",
    "k": "cita"
   },
@@ -22919,12 +22984,17 @@
    "k": "cita"
   },
   {
-   "s": "salud-colectiva-que-funciona",
+   "s": "retencion-cuentas-corporativas-salud",
    "t": "F-1378",
    "k": "cita"
   },
   {
    "s": "salud-colectiva-que-funciona",
+   "t": "F-1378",
+   "k": "cita"
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
    "t": "F-1379",
    "k": "cita"
   },
@@ -22936,6 +23006,11 @@
   {
    "s": "salud-colectiva-que-funciona",
    "t": "F-1381",
+   "k": "cita"
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "F-1382",
    "k": "cita"
   },
   {
@@ -23349,8 +23424,68 @@
    "k": "cita"
   },
   {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "F-1503",
+   "k": "cita"
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "F-1504",
+   "k": "cita"
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "F-1505",
+   "k": "cita"
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "F-1506",
+   "k": "cita"
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "F-1507",
+   "k": "cita"
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "F-1508",
+   "k": "cita"
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "F-1509",
+   "k": "cita"
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "F-1510",
+   "k": "cita"
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "F-1511",
+   "k": "cita"
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "F-1512",
+   "k": "cita"
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "F-1513",
+   "k": "cita"
+  },
+  {
    "s": "salud-colectiva-latam-mercado",
    "t": "F-1513",
+   "k": "cita"
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "F-1514",
    "k": "cita"
   },
   {
@@ -29928,11 +30063,11 @@
      "?": 18,
      "E": 51
     },
-    "nodes": 35,
+    "nodes": 36,
     "outputs": 5,
-    "wikilinks": 270,
+    "wikilinks": 278,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1338,
+    "fuentes_citadas_en_nodes": 1349,
     "diseno": {
      "hyp": {
       "parcial": 18,
@@ -29954,7 +30089,7 @@
      "cites": 521
     },
     "fecha": "2026-12-25",
-    "commit": "751c53d",
+    "commit": "0c388f5",
     "fuente": "git"
    }
   ],
