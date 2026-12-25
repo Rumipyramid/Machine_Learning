@@ -150,7 +150,7 @@
   {
    "id": "mecanismos-seguros-salud",
    "type": "node",
-   "lines": 361,
+   "lines": 362,
    "cites": 59,
    "design": false
   },
@@ -171,7 +171,7 @@
   {
    "id": "palancas-captura-valor-seguros",
    "type": "node",
-   "lines": 88,
+   "lines": 89,
    "cites": 25,
    "design": false
   },
@@ -197,16 +197,23 @@
    "design": false
   },
   {
+   "id": "salud-colectiva-latam-mercado",
+   "type": "node",
+   "lines": 216,
+   "cites": 40,
+   "design": false
+  },
+  {
    "id": "salud-colectiva-que-funciona",
    "type": "node",
-   "lines": 189,
+   "lines": 190,
    "cites": 35,
    "design": false
   },
   {
    "id": "seguros-comportamiento-mundo-peru",
    "type": "node",
-   "lines": 464,
+   "lines": 465,
    "cites": 49,
    "design": false
   },
@@ -12421,6 +12428,348 @@
    "huerfana": true
   },
   {
+   "id": "F-1432",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Encuesta Global de Tendencias Médicas 2027 (393 aseguradoras y 180 corredores, 92 países)",
+   "autor": "WTW (Willis Towers Watson)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1433",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The Global Medical Trend Rates Report 2026",
+   "autor": "Aon",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1434",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Comunicado: Tendencias en Salud 2027 — el cáncer representa el principal desafío de costos de salud en Latinoamérica",
+   "autor": "Marsh (Mercer Marsh Benefits)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1435",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Panorama Saúde Suplementar, 11ª edição (dados do 1T26)",
+   "autor": "ANS (Agência Nacional de Saúde Suplementar)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1436",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "TD 120 – Resultados econômico-financeiros das operadoras médico-hospitalares em 2025",
+   "autor": "IESS (Instituto de Estudos de Saúde Suplementar)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1437",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Planos de saúde fecham o 3º trimestre com lucro de R$ 15,6 bi e 82,6% de sinistralidade",
+   "autor": "Futuro da Saúde (prensa especializada, con datos de la ANS)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1438",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Planos de saúde coletivos têm reajuste médio de 9,9%, mostra ANS",
+   "autor": "Bruno de Freitas Moura (Agência Brasil), con datos de la ANS",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1439",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Reajuste de planos coletivos desacelera e fica abaixo de 10% no início de 2026, diz ANS",
+   "autor": "Júlia Galvão (Folha de S.Paulo, vía Diário do Comércio), con datos de la ANS",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1440",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Planos são obrigados na Justiça a aplicar aos 'falsos coletivos' o mesmo reajuste de contratos individuais",
+   "autor": "Folha de S.Paulo (republicado por Idec)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1441",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Planos de saúde com até 30 beneficiários não poderão ser cancelados unilateralmente",
+   "autor": "InfoMoney (Agência O Globo)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1442",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Hapvida (HAPV3) 3T26: Execução avança, mas deterioração da sinistralidade impede recuperação das margens",
+   "autor": "William Bertan (BB Investimentos)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1443",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Transcrição da teleconferência de resultados do 3T25",
+   "autor": "Hapvida (conferencia de resultados)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1444",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Hapvida: reestruturação, o que muda na tese",
+   "autor": "Safra (O Especialista)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1445",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Rede D'Or (RDOR3) 3T26",
+   "autor": "BB Investimentos",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1446",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "UnitedHealth to sell Brazilian business Amil",
+   "autor": "Healthcare Dive",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1447",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Capital estrangeiro e mudança estrutural no mercado privado de serviços de saúde brasileiro (*Cadernos de Saúde Pública* 39(9):e00171222; DO",
+   "autor": "Kamia, F. D.; Vargas, M. A.",
+   "anio": "2023",
+   "huerfana": false
+  },
+  {
+   "id": "F-1448",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Análise de tendência da sinistralidade e impacto na diminuição do número de operadoras de saúde suplementar no Brasil (*Ciência & Saúde Cole",
+   "autor": "Araújo, A. A. S.; Silva, J. R. S.",
+   "anio": "2018",
+   "huerfana": false
+  },
+  {
+   "id": "F-1449",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Seguro de gastos médicos reporta caída en utilidades de 52.3%; impactan inflación elevada y siniestros más caros",
+   "autor": "Antonio Hernández (Expansión), con datos de la CNSF",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1450",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "El seguro médico sube de precio, pero empresas buscan mantener la prestación a sus colaboradores",
+   "autor": "Antonio Hernández (Expansión), con datos de AMIS, CNSF y Aon",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1451",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Seguros más caros, menos beneficios: la presión que ya sienten las prestaciones laborales",
+   "autor": "Nancy Malacara (Expansión)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1452",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Alza de precios en seguros de gastos médicos mayores, principal motivo de cancelación, dice Condusef",
+   "autor": "Antonio Hernández (Expansión), con datos de la CNSF y la Condusef",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1453",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Seguros de gastos médicos seguirán caros; siniestros consumen casi todo lo que cobran las aseguradoras",
+   "autor": "Antonio Hernández (Expansión), con datos de Swiss Re Institute y WTW",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1454",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Informe trimestral 2T2026",
+   "autor": "Grupo SURA",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1455",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Planes voluntarios de salud aumentan ingresos y afiliaciones y alcanzan $14,5 billones proyectados",
+   "autor": "Portafolio, con datos de ACEMI",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1456",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Creciente desconfianza en el sistema de salud impulsa la demanda de seguros médicos voluntarios en Colombia",
+   "autor": "Javier Acosta (Portafolio), con datos de Fasecolda",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1457",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Tras la intervención, las EPS siguen en crisis: patrimonio negativo y pérdidas ponen en duda su recuperación total",
+   "autor": "Diana K. Rodríguez (Portafolio), con datos de la Contraloría",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1458",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Informe de clasificación MAPFRE Perú, a diciembre de 2025",
+   "autor": "PCR (Pacific Credit Rating)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1459",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Estados financieros consolidados de Rímac Seguros y Reaseguros y Subsidiarias 2025 (informe público auditado)",
+   "autor": "Tanaka, Valdivia, Arribas & Asociados (EY), auditores",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1460",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Arequipa y Trujillo: las provincias donde Sanitas Perú crecerá con servicios",
+   "autor": "Mayumi García (Gestión)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1461",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Sanna y Clínica San Felipe alistan nuevas sedes: cuáles son los planes de expansión de Pacífico Salud",
+   "autor": "Gestión",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1464",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Costo de atención en EPS podría elevarse, ¿cuál sería el detonante?",
+   "autor": "Guillermo Westreicher (Gestión)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1465",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Abogados abandonan la batalla judicial contra las isapres: aseguran que impugnar nuevas alzas no tendría éxito",
+   "autor": "Ignacia Canales (La Tercera)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1466",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Las isapres se preparan para consolidar un repunte operativo y financiero en 2026",
+   "autor": "Jorge Isla (Diario Financiero)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1467",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Seguros complementarios de salud (presentación al Colegio Médico)",
+   "autor": "Alzérreca, A. (Asociación de Aseguradores de Chile)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1468",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Prepagas: por decreto, habilitan a subir las cuotas en distintos porcentajes según el plan",
+   "autor": "Silvia Stang (La Nación)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1469",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "El 90% de los afiliados a prepagas cree que paga más que la inflación: ¿cuánto aumentaron en realidad?",
+   "autor": "El Cronista (Ayelén Trujillo)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1470",
+   "type": "fuente",
+   "rigor": "D",
+   "titulo": "Cuántas empresas cambiaron de prepaga por la inflación",
+   "autor": "Paula Krizanovic (iProfesional), con datos de WTW y Adecco",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1471",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Latin America Market Report 2026",
+   "autor": "Swiss Re Institute",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
    "id": "F-1472",
    "type": "fuente",
    "rigor": "?",
@@ -12580,7 +12929,7 @@
    "titulo": "Anuario estadístico SUSALUD 2024 (reclamos ante IAFAS, tablas 1.11, 1.16 y 1.17)",
    "autor": "SUSALUD",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1490",
@@ -12796,7 +13145,7 @@
    "titulo": "Reporte sobre el mercado del seguro regular de salud provisto por las EPS en el Perú (14-dic-2026)",
    "autor": "Indecopi (vía Infobae y RPP)",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1514",
@@ -13789,6 +14138,12 @@
   },
   {
    "s": "mecanismos-seguros-salud",
+   "t": "salud-colectiva-latam-mercado",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mecanismos-seguros-salud",
    "t": "salud-colectiva-que-funciona",
    "k": "wikilink",
    "recip": true
@@ -13928,6 +14283,12 @@
   {
    "s": "palancas-captura-valor-seguros",
    "t": "modelo-salud-ia-farmacias-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
+   "t": "salud-colectiva-latam-mercado",
    "k": "wikilink",
    "recip": true
   },
@@ -14100,6 +14461,30 @@
    "recip": true
   },
   {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "mecanismos-seguros-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "palancas-captura-valor-seguros",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "salud-colectiva-que-funciona",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "seguros-comportamiento-mundo-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
    "s": "salud-colectiva-que-funciona",
    "t": "mecanismos-seguros-salud",
    "k": "wikilink",
@@ -14108,6 +14493,12 @@
   {
    "s": "salud-colectiva-que-funciona",
    "t": "palancas-captura-valor-seguros",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "salud-colectiva-que-funciona",
+   "t": "salud-colectiva-latam-mercado",
    "k": "wikilink",
    "recip": true
   },
@@ -14210,6 +14601,12 @@
   {
    "s": "seguros-comportamiento-mundo-peru",
    "t": "rentabilidad-modelos-seguros",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "salud-colectiva-latam-mercado",
    "k": "wikilink",
    "recip": true
   },
@@ -22485,6 +22882,206 @@
    "s": "modelo-salud-ia-farmacias-peru",
    "t": "F-1426",
    "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1432",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1433",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1434",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1435",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1436",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1437",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1438",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1439",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1440",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1441",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1442",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1443",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1444",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1445",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1446",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1447",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1448",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1449",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1450",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1451",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1452",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1453",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1454",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1455",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1456",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1457",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1458",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1459",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1460",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1461",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1464",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1465",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1466",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1467",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1468",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1469",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1470",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1471",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1489",
+   "k": "cita"
+  },
+  {
+   "s": "salud-colectiva-latam-mercado",
+   "t": "F-1513",
+   "k": "cita"
   }
  ],
  "meta": {
@@ -23024,18 +23621,20 @@
    },
    {
     "fecha": "2026-12-24",
-    "nuevas": 7,
-    "acumuladas": 1351,
-    "AB": 7,
+    "nuevas": 45,
+    "acumuladas": 1389,
+    "AB": 14,
     "rigor": {
-     "A": 4,
-     "B": 3
+     "A": 6,
+     "B": 8,
+     "C": 9,
+     "D": 22
     }
    },
    {
     "fecha": "2026-12-25",
     "nuevas": 55,
-    "acumuladas": 1406,
+    "acumuladas": 1444,
     "AB": 31,
     "rigor": {
      "?": 2,
@@ -28931,20 +29530,20 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1351,
+    "fuentes": 1391,
     "rigor": {
-     "B": 249,
-     "A": 440,
-     "C": 312,
-     "D": 283,
+     "B": 255,
+     "A": 442,
+     "C": 321,
+     "D": 306,
      "?": 16,
      "E": 51
     },
-    "nodes": 33,
+    "nodes": 34,
     "outputs": 5,
-    "wikilinks": 254,
+    "wikilinks": 262,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1253,
+    "fuentes_citadas_en_nodes": 1293,
     "diseno": {
      "hyp": {
       "parcial": 18,
@@ -28966,24 +29565,24 @@
      "cites": 519
     },
     "fecha": "2026-12-24",
-    "commit": "3d2511c",
+    "commit": "523a563",
     "fuente": "git"
    },
    {
-    "fuentes": 1406,
+    "fuentes": 1444,
     "rigor": {
-     "B": 260,
-     "A": 460,
-     "C": 331,
-     "D": 286,
+     "B": 265,
+     "A": 462,
+     "C": 340,
+     "D": 308,
      "?": 18,
      "E": 51
     },
-    "nodes": 33,
+    "nodes": 34,
     "outputs": 5,
-    "wikilinks": 254,
+    "wikilinks": 262,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1253,
+    "fuentes_citadas_en_nodes": 1293,
     "diseno": {
      "hyp": {
       "parcial": 18,
@@ -29005,7 +29604,7 @@
      "cites": 519
     },
     "fecha": "2026-12-25",
-    "commit": "67b277e",
+    "commit": "4153fc7",
     "fuente": "git"
    }
   ],

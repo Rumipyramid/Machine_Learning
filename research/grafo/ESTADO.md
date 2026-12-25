@@ -8,13 +8,13 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 33 | 10,530 líneas |
+| Nodes (`_nodes/`) | 34 | 10,750 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1406 | 🟢A 460 · 🔵B 260 · 🟡C 331 · 🟠D 286 · 🔴E 51 · otras/sin clasificar 18 |
-| Aristas wikilink (node→node) | 254 | recíprocas: 254 de 254 (100%) |
-| Fuentes citadas por ≥1 node | 1253 de 1406 | 89% del ledger; **153 viven solo en el ledger** |
+| Fuentes en el ledger | 1444 | 🟢A 462 · 🔵B 265 · 🟡C 340 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
+| Aristas wikilink (node→node) | 262 | recíprocas: 262 de 262 (100%) |
+| Fuentes citadas por ≥1 node | 1293 de 1444 | 90% del ledger; **151 viven solo en el ledger** |
 | Fuentes citadas por ≥2 nodes (transversales) | 260 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1406 fuentes (79%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1444 fuentes (77%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -61,6 +61,7 @@
 | `matriz-productos-vida-rimac` | 0 | 0.0 | ❌ sin enlace |
 | `recomendaciones-acciones-2026` | 0 | 0.0 | ❌ sin enlace |
 | `rentabilidad-modelos-seguros` | 0 | 0.0 | ❌ sin enlace |
+| `salud-colectiva-latam-mercado` | 0 | 0.0 | ❌ sin enlace |
 | `venta-vida-digital-hibrida-latam` | 0 | 0.0 | ✅ |
 
 ## 3. Evolución
@@ -117,8 +118,8 @@
 | 2026-12-21 | 6 | 1332 | 1 | ██ |
 | 2026-12-22 | 6 | 1338 | 2 | ██ |
 | 2026-12-23 | 6 | 1344 | 5 | ██ |
-| 2026-12-24 | 7 | 1351 | 7 | ██ |
-| 2026-12-25 | 55 | 1406 | 31 | ██████████████ |
+| 2026-12-24 | 45 | 1389 | 14 | ███████████ |
+| 2026-12-25 | 55 | 1444 | 31 | ██████████████ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -162,8 +163,8 @@
 | 2026-12-21 | `2b92ba7` | 1332 | 33 | 5 | 254 | 1245 | 1129 | 7 | 29 | 22 |
 | 2026-12-22 | `54539f4` | 1338 | 33 | 5 | 254 | 1247 | 1129 | 7 | 29 | 22 |
 | 2026-12-23 | `2238d62` | 1344 | 33 | 5 | 254 | 1250 | 1129 | 7 | 29 | 22 |
-| 2026-12-24 | `3d2511c` | 1351 | 33 | 5 | 254 | 1253 | 1129 | 7 | 29 | 22 |
-| 2026-12-25 | `67b277e` | 1406 | 33 | 5 | 254 | 1253 | 1129 | 7 | 29 | 22 |
+| 2026-12-24 | `523a563` | 1391 | 34 | 5 | 262 | 1293 | 1129 | 7 | 29 | 22 |
+| 2026-12-25 | `4153fc7` | 1444 | 34 | 5 | 262 | 1293 | 1129 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -171,13 +172,13 @@
 
 | Métrica | Valor | Qué dice | Qué NO dice |
 |---|---|---|---|
-| M1 Base sólida (A+B / ledger) | 51% | proporción de evidencia primaria/oficial | no que el hallazgo sea cierto |
-| M2 Cobertura de citación | 89% | cuánto del ledger sostiene algún node | un node puede citar mal |
+| M1 Base sólida (A+B / ledger) | 50% | proporción de evidencia primaria/oficial | no que el hallazgo sea cierto |
+| M2 Cobertura de citación | 90% | cuánto del ledger sostiene algún node | un node puede citar mal |
 | M3 Reciprocidad de enlaces | 100% | cumplimiento de la regla 5 de `alma.md` | calidad del enlace |
 | M4 Falsabilidad ejercida (diseño) | 75% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
-| M6 Integración (diseño↔resto) | 17/24 nodes enlazados; 17 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
-| M7 Lectura profunda (Lobo) | 419 fuentes leídas = 30% del ledger (2 con texto completo); 418 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
+| M6 Integración (diseño↔resto) | 17/25 nodes enlazados; 17 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
+| M7 Lectura profunda (Lobo) | 419 fuentes leídas = 29% del ledger (2 con texto completo); 418 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
 | M8 Uso externo (`impacto.json`) | 63 preguntas · 2 personas · 3 valoradas (100% útiles) · 0 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
 ## 5. Auditoría de integridad (fallas reales, sin maquillar)
@@ -202,17 +203,18 @@
 | `diseno-estrategico-organizacional` | 216 | 78 | 33 | 3/3 | 2026-12-23 | 2026-12-23 v1.0 |
 | `conciencia-cuantica` | 352 | 72 | 36 | 3/3 | 2026-10-10 | 2026-10-10 v1.0 |
 | `fenomeno-el-nino-impacto-personas` | 413 | 59 | 32 | 6/6 | 2026-10-25 | 2026-10-25 v1.1 |
-| `mecanismos-seguros-salud` | 361 | 59 | 36 | 15/15 | 2026-12-14 | 2026-12-14 v1.2 |
+| `mecanismos-seguros-salud` | 362 | 59 | 36 | 16/16 | 2026-12-24 | 2026-12-24 v1.2 |
 | `innovacion-evidencia` | 329 | 55 | 22 | 2/2 | 2026-10-25 | 2026-10-25 v1.0 |
 | `modelo-salud-ia-farmacias-peru` | 683 | 50 | 31 | 8/8 | 2026-12-24 | 2026-12-24 v1.0 |
-| `seguros-comportamiento-mundo-peru` | 464 | 49 | 20 | 20/20 | 2026-12-22 | 2026-12-22 v1.1 |
+| `seguros-comportamiento-mundo-peru` | 465 | 49 | 20 | 21/21 | 2026-12-24 | 2026-12-24 v1.1 |
 | `lealtad-gamificacion-recompensas-retail` | 223 | 44 | 17 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
 | `diseno-servicios-politicas-salud` | 57 | 41 | 22 | 5/5 | 2026-10-25 | 2026-10-25 v1.0 |
-| `salud-colectiva-que-funciona` | 189 | 35 | 23 | 2/2 | 2026-12-14 | 2026-12-14 v1.0 |
+| `salud-colectiva-latam-mercado` | 216 | 40 | 8 | 4/4 | 2026-12-25 | 2026-12-25 v1.0 |
+| `salud-colectiva-que-funciona` | 190 | 35 | 23 | 3/3 | 2026-12-24 | 2026-12-24 v1.0 |
 | `proyecto-back-to-basics-ffvv-vida` | 987 | 34 | 30 | 15/15 | 2026-12-09 | 2026-12-09 v1.4 |
 | `transicion-venta-fria-a-opt-in` | 418 | 31 | 12 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
 | `futuro-asesores-seguros-venta-digital` | 400 | 25 | 4 | 10/10 | 2026-12-22 | 2026-12-22 v1.0 |
-| `palancas-captura-valor-seguros` | 88 | 25 | 10 | 7/7 | 2026-12-14 | 2026-12-14 v1.0 |
+| `palancas-captura-valor-seguros` | 89 | 25 | 10 | 8/8 | 2026-12-24 | 2026-12-24 v1.0 |
 | `diseno-sostenibilidad-circularidad` | 67 | 23 | 13 | 4/4 | 2026-12-09 | 2026-12-09 v1.0 |
 | `rentabilidad-modelos-seguros` | 86 | 19 | 4 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |
 | `evaluacion-calidad-agentes-conversacionales-ia` | 259 | 17 | 11 | 4/4 | 2026-12-09 | 2026-12-09 v1.0 |
