@@ -412,7 +412,7 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
   cada guardado** (regla del usuario, 2026-12-25: los patrones se actualizan solos con cada señal), la sesión que guarda
   pone al día Pregúntale a Mu: `python research/grafo/preguntar/build_corpus.py`, baja el `mu-corpus.json` en vivo del
   artefacto, corre `python research/grafo/preguntar/parchar_senales.py <en_vivo.json> <salida.json>` (cambia solo
-  señales, patrones y sus fragmentos; conserva el conocimiento interno cifrado) y vuelve a subir solo `mu-corpus.json`.
+  señales, patrones, sus fragmentos y las fichas que vienen de una señal integrada; conserva el conocimiento interno cifrado) y vuelve a subir solo `mu-corpus.json`.
   GitHub Pages y Mu web se reconstruyen solos con cada push a `main`.
 - **Patrones (pedido del usuario, 2026-12-24):** `research/black_horse/patrones.py` vive detrás de cualquier interfaz:
   lee el banco entero (vigentes y fuera de vigencia, salvo las descartadas, hasta 180 días), lo agrupa por **eje**
