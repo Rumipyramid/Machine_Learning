@@ -213,6 +213,16 @@ details.dd summary:hover small,details.dd summary:focus-visible small{color:var(
 .cr .b p{margin:0 0 10px;max-width:72ch}.cr .b p:last-child{margin-bottom:0}
 .cr .b ul{margin:0 0 10px;padding:0;list-style:none}
 .cr .b li{border-left:1px solid var(--fg);padding:1px 0 1px 10px;margin:6px 0;max-width:72ch}
+.lp{border-top:1px solid var(--fg);padding:10px 16px}
+.lp .t{font:700 12px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.lp .nt{font-size:12px;color:var(--g2);margin:0 0 8px;max-width:72ch}
+.lp ul{margin:0;padding:0;list-style:none}
+.lp li{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;border-left:1px solid var(--fg);padding:2px 0 2px 10px;margin:6px 0;max-width:80ch;font-size:14px}
+.lp li .q{flex:1 1 280px}
+.lp li small{color:var(--g2)}
+button.lee{background:#ffe500;color:#000;border:1px solid var(--fg);font:600 12px/1.2 var(--sans);letter-spacing:.04em;padding:5px 10px;cursor:pointer}
+button.lee:hover{background:#000;color:#ffe500}
+button.lee:disabled{background:transparent;color:var(--g2);border-style:dashed;cursor:default}
 .tr{border-top:1px solid var(--fg)}
 .tr .h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;background:var(--acc);color:#000;padding:6px 14px}
 .tr .h>span:first-child{font:700 17px/1.1 var(--display);letter-spacing:.05em}
@@ -914,8 +924,8 @@ ${previa ? `PREGUNTA ANTERIOR DE LA CONVERSACIÓN: ${previa}\n` : ""}PREGUNTA: $
 Piensa así:
 1. Tipo de pregunta: "dato", "mecanismo", "comparacion", "prioridad", "decision" o "fuera_de_alcance".
 2. Criterio: con qué vara se responde. Apóyate en las TESIS CRUZADAS, REGLAS OPERATIVAS, JUICIO ACUMULADO y LECCIONES DEL EQUIPO cuando toquen el tema. En preguntas de prioridad o decisión, define la vara para este equipo (por ejemplo: efecto causal medido × aplicabilidad real a seguros/Perú × costo o fricción).
-3. Conexiones que aclaran: si dos piezas de temas distintos explican juntas por qué pasa algo (por ejemplo, un sesgo de conducta que explica un dato de negocio en Perú), anótalo. No fuerces cruces: una fuente de otro país o sector entra solo si ninguna de Perú o del mismo sector sostiene la idea. No resumas fuentes por separado: agrupa las que dicen lo mismo.
-4. Afirmaciones candidatas (de 2 a 3, en orden de importancia para quien pregunta: primero lo que más cambia su decisión; un cuarto solo si es indispensable): cada una es una idea que se entiende sola, apoyada en las fuentes que la sostienen [F-n]. Prefiere las fuentes que estudian lo mismo en el mismo contexto (Perú, seguros); después, las de rigor A y B de otros contextos. Di dónde deja de cumplirse solo cuando ese límite cambia lo que conviene hacer. Si una afirmación distingue grupos, segmentos o tipos, escribe en la idea quién es cada uno, qué los distingue y qué hacer con cada uno.
+3. Conexiones que aclaran: si dos piezas de temas distintos explican juntas por qué pasa algo (por ejemplo, un sesgo de conducta que explica un dato de negocio en Perú), anótalo. No fuerces cruces. El lugar no excluye: los estudios de otros países o sectores que muestran un principio humano general (cómo decide, confía, recuerda o cambia de hábito la gente) entran como complemento de lo local, anotando dónde se midieron; descarta solo los que describen algo propio de otro mercado. No resumas fuentes por separado: agrupa las que dicen lo mismo.
+4. Afirmaciones candidatas (de 2 a 3, en orden de importancia para quien pregunta: primero lo que más cambia su decisión; un cuarto solo si es indispensable): cada una es una idea que se entiende sola, apoyada en las fuentes que la sostienen [F-n]. Empieza por las fuentes que estudian lo mismo en el mismo contexto (Perú, seguros); suma como complemento las de rigor A y B de otros contextos cuando muestran un principio general. Di dónde deja de cumplirse solo cuando ese límite cambia lo que conviene hacer. Si una afirmación distingue grupos, segmentos o tipos, escribe en la idea quién es cada uno, qué los distingue y qué hacer con cada uno.
 5. Repregunta al cerebro ("busquedas_extra"): si notas que en los extractos falta un ángulo crucial que el cerebro podría tener (por ejemplo, el dato específico en Perú, el efecto en márgenes de negocio, la réplica crítica de un experimento o un dominio vecino), escribe 1 o 2 búsquedas cortas de 2 a 4 palabras en español para ampliar el expediente antes de redactar; si ya tienes todo lo necesario, devuelve [].
 6. Mensaje central e implicación: en "conclusion", la respuesta en 1 o 2 frases sencillas, como se la dirías a una persona inteligente que no es especialista, con la firmeza que permite la evidencia; en "implicacion", qué hacer, evitar o medir en concreto.
 
@@ -954,8 +964,8 @@ Lo que falta saber: ${S(p.no_sabe)}`;
 Reglas:
 1. Cero invención: no rellenes huecos con conocimiento externo. Si algo clave no está en el expediente, dilo en "Lo que Mu no sabe:" y sugiere investigarlo con /trinidad.
 2. Cita rigurosa: respalda cada cifra, hallazgo o afirmación fuerte con su código entre corchetes justo al lado, por ejemplo [F-16]. Nunca inventes un código ni dejes porcentajes o palabras absolutas ("siempre", "nunca", "demuestra") sin su [F-n] en la misma oración.
-3. Explica, no apiles estudios: prohibido escribir puntos que sean fichas sueltas ("1. El estudio X halló A. 2. El estudio Y halló B."). Cada punto parte de una idea y la sostiene con la evidencia más directa: primero la de Perú o del mismo sector; después, si hace falta, la de otros países o sectores (como máximo una por punto, y solo si ninguna directa sostiene la idea). Une piezas de temas distintos cuando eso explica por qué pasa algo, por ejemplo un experimento controlado [F-a] que corrige una cifra comercial [F-b]; nunca para lucir conexiones.
-4. Entrega lo ya razonado, no tu proceso: el lector quiere la conclusión clara, no ver cómo piensas. Nunca escribas cómo ordenas, eliges o pesas ("ordeno los puntos por peso de evidencia", "mantengo una firmeza media", "es deducción mía", "deduzco", "no la uso", "esta lectura es una inferencia entre dominios"). La firmeza se dice con el verbo y la fuente dentro de la misma frase: "la encuesta de la SBS mostró" para un hecho; "esto sugiere" o "probablemente" para una inferencia. Si una fuente es de otro país o industria, dilo una sola vez, pegado al dato ("en bancos británicos, no en aseguradoras peruanas"). Lo descartado no se menciona; si el lector podría tropezar con una cifra dudosa, dilo como hecho ("la cifra de 14% atribuida a Ipsos no tiene estudio original [F-1065]"), no como decisión tuya. No cuentes cómo se leyó cada fuente ("se leyó por prensa, sin abrir el texto"): si una conclusión depende solo de una nota de prensa, dilo una vez y corto ("según la prensa"). Lo que falta va solo en "Lo que Mu no sabe", no repartido en los puntos.
+3. Explica, no apiles estudios: prohibido escribir puntos que sean fichas sueltas ("1. El estudio X halló A. 2. El estudio Y halló B."). Cada punto parte de una idea y la sostiene con la evidencia más directa, empezando por la de Perú o del mismo sector. El lugar no excluye: un estudio de otro país o sector que muestra un principio humano general (cómo decide, confía, recuerda o cambia de hábito la gente) se suma como complemento, diciendo dónde se midió ("lo mismo se vio en bancos británicos [F-9]"). Descarta solo lo que describe algo propio de otro mercado. Une piezas de temas distintos cuando eso explica por qué pasa algo, por ejemplo un experimento controlado [F-a] que corrige una cifra comercial [F-b]; nunca para lucir conexiones.
+4. Entrega lo ya razonado, no tu proceso: el lector quiere la conclusión clara, no ver cómo piensas. Nunca escribas cómo ordenas, eliges o pesas ("ordeno los puntos por peso de evidencia", "mantengo una firmeza media", "es deducción mía", "deduzco", "no la uso", "esta lectura es una inferencia entre dominios"). La firmeza se dice con el verbo y la fuente dentro de la misma frase: "la encuesta de la SBS mostró" para un hecho; "esto sugiere" o "probablemente" para una inferencia. Si una fuente es de otro país o industria, dilo una sola vez, pegado al dato ("en bancos británicos, no en aseguradoras peruanas"). Lo descartado no se menciona; si el lector podría tropezar con una cifra dudosa, dilo como hecho ("la cifra de 14% atribuida a Ipsos no tiene estudio original [F-1065]"), no como decisión tuya. No repitas cómo se leyó cada fuente. Si una idea importante se apoya en una fuente que Mu leyó solo en parte (su resumen, un fragmento o solo su ficha), dilo una vez y corto ("Mu solo leyó el resumen de ese estudio"); debajo de la respuesta, la página ofrece pedir que la lea completa. Si una conclusión depende solo de una nota de prensa, dilo igual de corto ("según la prensa"). Lo que falta va solo en "Lo que Mu no sabe", no repartido en los puntos.
 5. Arquitectura y extensión (entre 300 y 600 palabras; nunca más de 650; usa el espacio para explicar mejor, no para sumar datos):
    - Párrafo de apertura (sin título, 2 a 4 frases sencillas): primero el mensaje central, lo que quien pregunta debe llevarse aunque no lea más; luego el porqué y qué conviene hacer. Cierra el párrafo con una sola frase breve sobre qué tan sólida es la base en conjunto (por ejemplo: "El diagnóstico viene de una encuesta oficial; lo que ayuda a recuperar la confianza se apoya en estudios de otros países."). No digas cómo ordenaste la respuesta.
    - De 2 a 3 puntos numerados ("1. ", "2. "…; un cuarto solo si es indispensable), en orden de importancia para quien pregunta. Cada punto abre en **negrita** con su idea central en palabras simples (una frase de unas 20 palabras que se entienda sola). Después: qué significa, dicho como se lo explicarías a alguien que no es especialista; la evidencia que la sostiene (quién midió qué y cuándo [F-n]); y qué cambia para decidir. Usa un ejemplo concreto cuando haga la idea más fácil de entender. No repitas advertencias de firmeza en cada punto: la firmeza general ya va en la apertura; dentro de un punto, solo si cambia la decisión.
@@ -1005,7 +1015,7 @@ Estado actual del cerebro (panel): ${estado}`;
   function newEntry(q) {
     const art = document.createElement("article");
     art.setAttribute("aria-busy", "true");
-    art.innerHTML = `<h2 class="q" tabindex="-1"></h2><div class="a"><div class="h"><span>01 · RESPUESTA</span></div><p class="vd" hidden></p><div class="b"><p class="think">Buscando en el cerebro</p></div><div class="cr" hidden></div><div class="tr" hidden></div><details class="cs"><summary>CÓMO SE SOSTIENE <small>buscando en el cerebro…</small></summary><div class="sem" hidden></div><div class="ev" hidden></div></details><div class="mg" hidden></div></div>`;
+    art.innerHTML = `<h2 class="q" tabindex="-1"></h2><div class="a"><div class="h"><span>01 · RESPUESTA</span></div><p class="vd" hidden></p><div class="b"><p class="think">Buscando en el cerebro</p></div><div class="cr" hidden></div><div class="lp" hidden></div><div class="tr" hidden></div><details class="cs"><summary>CÓMO SE SOSTIENE <small>buscando en el cerebro…</small></summary><div class="sem" hidden></div><div class="ev" hidden></div></details><div class="mg" hidden></div></div>`;
     art.querySelector(".q").textContent = q;
     thread.prepend(art);
     return { art, vd: art.querySelector(".vd"), cs: art.querySelector(".cs"), body: art.querySelector(".b"), ev: art.querySelector(".ev"), sem: art.querySelector(".sem"), cr: art.querySelector(".cr"), tr: art.querySelector(".tr"), mg: art.querySelector(".mg"), box: art.querySelector(".a") };
@@ -1764,6 +1774,40 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     invalid_request: "La página armó mal la llamada a Claude; es un error de la página, no tuyo.",
   };
 
+  // ---------- Leer completas las fuentes que Mu solo leyó en parte (pedido del usuario, 2026-12-25) ----------
+  // Bajo cada respuesta: las fuentes citadas que Mu no leyó enteras (solo resumen, fragmento o ficha), cada una con un
+  // botón amarillo LEER. El botón deja el pedido en la colección "lectura" (un documento por fuente, F-n), que la
+  // revisión semanal lista y la sesión fija del hilo Black Horse procesa: lee el texto completo si puede abrirlo,
+  // sube la lectura de la ficha, suma lo que aporte al nodo y marca el pedido como "leida" (o "no_se_pudo", con motivo).
+  const LEC_CORTA = { resumen: "solo su resumen", fragmento: "solo un fragmento", ficha: "solo su ficha de registro", sin_dato: "no consta cómo se leyó" };
+  function lecturaPendiente(entry, text, q) {
+    const el = entry.art.querySelector(".lp"); if (!el) return;
+    const ids = [...citadasEn(text)].filter(id => (FUENTES.get(id)?.lec || "sin_dato") !== "completa").slice(0, 8);
+    if (!ids.length) return;
+    const fila = id => { const f = FUENTES.get(id); return `<li><span class="q">${inline(id)} ${esc(limpio(f.autor).slice(0, 60))} (${esc(String(f.anio))}). <small>Mu leyó ${LEC_CORTA[f.lec || "sin_dato"] || LEC_CORTA.sin_dato}.</small></span><button type="button" class="lee" data-lee="${id}">LEER</button></li>`; };
+    el.innerHTML = `<p class="t">Fuentes que Mu no ha leído completas</p><p class="nt">Esta respuesta se apoya en fuentes que Mu no leyó enteras. Pide que las lea y su contenido entrará al cerebro con más detalle.</p><ul>${ids.map(fila).join("")}</ul>`;
+    el.hidden = false;
+    el.addEventListener("click", async e => {
+      const b = e.target.closest("button.lee"); if (!b || b.disabled) return;
+      const id = b.dataset.lee, f = FUENTES.get(id) || {};
+      b.disabled = true; b.textContent = "PIDIENDO…";
+      if (!DB || canWrite === false) { b.textContent = "SIN PERMISO"; b.title = "Tu acceso no permite dejar pedidos. Pídelo como comentario en esta respuesta."; return; }
+      try {
+        const ref = DB.collection("lectura").doc(id), ya = await ref.get();
+        if (ya.exists && (ya.data() || {}).estado === "pendiente") { b.textContent = "YA EN COLA"; return; }
+        if (ya.exists && (ya.data() || {}).estado === "leida") { b.textContent = "YA LEÍDA"; b.title = "Ya se leyó; la página la mostrará como leída cuando se actualice el cerebro."; return; }
+        const reg = entry.reg || {};
+        await ref.set({ fuente: id, titulo: limpio(f.titulo || "").slice(0, 200), autor: limpio(f.autor || "").slice(0, 120), anio: f.anio || null,
+          lectura_actual: f.lec || "sin_dato", q: q.slice(0, 300), consulta_id: reg.consulta_id || null, estado: "pendiente",
+          at: new Date().toISOString(), quien: reg.quien || null });
+        b.textContent = "EN COLA DE LECTURA";
+      } catch (err) {
+        if (err?.code === "invalid_argument" || err?.code === "permission_denied") canWrite = false;
+        b.disabled = false; b.textContent = "REINTENTAR";
+      }
+    });
+  }
+
   // ---------- Trinidad: si el respaldo no alcanza, Mu pide investigar ----------
   // Misma regla que research/grafo/escalar.py. Obligatoria: Mu no tiene con qué responder y la pide sola.
   // Sugerida: Mu responde, pero el respaldo es flojo; la persona decide. La cola (colección "investigar") la procesa
@@ -2299,6 +2343,7 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
       const res = await sample(input, opts);
       entry.body.innerHTML = md(res.text);
       renderSem(entry.sem, res.text);
+      lecturaPendiente(entry, res.text, q);
       if (res.truncated) entry.body.insertAdjacentHTML("beforeend", "<p><i>La respuesta quedó cortada. Pide algo más acotado.</i></p>");
       turns.push({ role: "user", content: `PREGUNTA: ${q}`, q }, { role: "assistant", content: res.text.slice(0, 4000) });
       const B = balanza(q, res.text);
