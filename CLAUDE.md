@@ -579,6 +579,12 @@ nada de `.claude/skills/` — el plugin declara ese mismo directorio como su fue
   back-to-basics" → ✓ la lección, la idea o el tema dichos con palabras (el código, si hace falta, va entre paréntesis
   después). Las fuentes se cuentan (qué encontró, quién, cuándo, qué tan sólida es). Guía completa:
   `.claude/skills/mentes/REDACCION.md`.
+- **Las respuestas de Mu entregan lo razonado, no el proceso (regla del usuario, 2026-12-25: "Yo necesito ya lo
+  razonado y que seas más claro con lo que dices").** Nada de "ordeno los puntos por…", "es deducción mía" o "mantengo
+  una firmeza media": la firmeza va en una frase breve de la apertura y en el verbo de cada afirmación. Todo grupo,
+  causa u opción que se nombra se desarrolla: quiénes son, qué los distingue y qué hacer con cada uno. Vive en las
+  reglas 4 y 5 de `research/grafo/preguntar/index.html` (también Mu web y `/pregunta`); antes y después en
+  `research/garaje/redaccion_antes_despues_2026-12-25.md`.
 - **"Diseño" es global, no digital (regla del usuario, 2026-10-12).** Cuando el usuario dice "diseño" sin precisar, se
   entiende la disciplina completa: producto digital e interfaces, servicios y experiencia, políticas e intervenciones
   públicas, salud, comunicación y marca, estratégico y organizacional, producto físico e industrial, espacios y ciudad,
