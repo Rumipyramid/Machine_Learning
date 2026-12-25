@@ -4,7 +4,7 @@
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
 > Fecha de elaboración: 2026-06-21
-> Última actualización: 2026-12-25 (resumen ejecutivo rehecho con §3.9, §3.10 y la actualización del 2026-10-25) · Versión: v1.1 (amplía alcance: mercado global por ramo)
+> Última actualización: 2026-12-25 (resumen ejecutivo rehecho con §3.9, §3.10 y la actualización del 2026-10-25; lectura completa de F-484, F-1065, F-1115, F-1128 y F-1238) · Versión: v1.1 (amplía alcance: mercado global por ramo)
 
 ---
 
@@ -32,9 +32,13 @@
   (encuesta de la SBS a 1.223 jefes de hogar de Lima, Callao, Arequipa, Junín y Piura, 2023; no es nacional) [F-1].
   Quien desconfía lo atribuye sobre todo a que las aseguradoras **no cumplen el servicio ofrecido** (47%); la falta de
   información es la razón principal de quienes no confían ni desconfían (43%). No hay encuesta nueva desde 2023, y el
-  14% atribuido a Ipsos no tiene estudio original [F-1065, F-1128]. Los estudios gremiales de APESEG confirman que la
-  confianza en la aseguradora es el primer factor de elección (43%) y que solo ~20% cierra en digital pese a que 76%
-  cotiza en línea [F-1115].
+  14% atribuido a Ipsos no tiene estudio original: solo lo dijo el gerente de Interseguro en una nota de Gestión de junio
+  de 2023 [F-1128]. La columna de Protecta en Gestión (mayo de 2024) no trae esa cifra; pone la desconfianza entre las
+  cuatro causas de la baja penetración de los seguros masivos y pide transparencia y lenguaje sencillo [F-1065]. En la
+  encuesta en línea de BCG publicada por APESEG (480 clientes peruanos, abril de 2023), confianza en la aseguradora,
+  precio y cobertura son los tres factores de compra, pero la lámina no deja ver cuál pesa más en cada ramo; 85%
+  recomienda a su aseguradora y solo 45% le es fiel [F-1115]. El "76% cotiza en línea y ~20% cierra en digital" no está
+  en ese estudio: viene del otro informe de APESEG que cita la ficha, que no se ha leído.
 - **El punto débil está en el reclamo.** Las tres pistas coinciden: el regulador y el Indecopi ponen la vara en el
   momento del siniestro (sanción a Rímac por un SOAT pagado tarde, F-1237; reglas de la SBS sobre rechazos y siniestros
   en emergencias, F-1238, F-484), lo que circula en internet trata del rechazo [S-5], y las aseguradoras provisionan
@@ -401,10 +405,15 @@ tabla oficial de la SBS.*
   2031, CAGR 12,18% [F-1235]. Otra firma proyecta 8,11% [F-1236]. Mordor atribuye 78% del mercado a no vida, cuando la
   SBS da a vida entre 46% y 58%: su base no es comparable con la estadística peruana. **Ya no se usa como dato.**
 - **Canales.** No hay cifra oficial de primas por canal. Mordor estima bancaseguros en ~38% del mercado [F-1235]; Interseguro
-  atribuye su crecimiento a digital, bancaseguros y alianzas [F-1233]; APESEG midió que solo ~20% cierra en digital
+  atribuye su crecimiento a digital, bancaseguros y alianzas [F-1233]; el "~20% cierra en digital" atribuido a APESEG
+  no está en el estudio de BCG que se leyó; en él, 48% prefiere comprar en persona, 41% en digital y 11% por teléfono
   [F-1115]. Corredores: sin cifra 2026 encontrada.
-- **Regulación del reclamo.** La SBS prepublicó reglas para atender siniestros en estados de emergencia y nuevos reportes
-  que separan los rechazos no acreditados [F-1238]. Va en la misma línea que la Res. 01923-2026 de §3.9 [F-484].
+- **Regulación del reclamo.** El 30 de noviembre de 2026 la SBS puso en consulta dos proyectos. Uno fija medidas
+  extraordinarias para atender siniestros en estados de emergencia (Res. 02832-2026, 7 días de consulta). El otro cambia
+  el Reglamento de Gestión y Pago de Siniestros y agrega dos reportes: el de siniestros consentidos y el de siniestros
+  cuyo rechazo no se comunicó de forma acreditada (Res. 02836-2026, 15 días de consulta) [F-1238]. Va en la misma línea
+  que la Res. 01923-2026 de §3.9, que además sanciona fallas en el registro y la valorización de inversiones, en seguros
+  de caución y fianzas, y a los ajustadores que entregan tarde sus informes [F-484].
 
 ### ⚖️ Síntesis
 

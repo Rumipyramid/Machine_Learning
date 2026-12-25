@@ -4,7 +4,7 @@
  "generado": "2026-12-25",
  "fichas": {
   "F-1": {
-   "lectura": "ficha",
+   "lectura": "completa",
    "contexto": "peru",
    "temas": [
     "seguros",
@@ -16,7 +16,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Leída completa el 2026-12-08 al ampliar la ficha (informe de resultados de la SBS); se corrige la marca."
   },
   "F-2": {
    "lectura": "resumen",
@@ -7077,7 +7081,7 @@
    "revisado": []
   },
   "F-484": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "peru",
    "temas": [
     "seguros",
@@ -7089,7 +7093,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Nota completa de La República (Rosa Grandez, 27-jul-2026); la norma misma no se abrió."
   },
   "F-485": {
    "lectura": "resumen",
@@ -15451,7 +15459,7 @@
    "revisado": []
   },
   "F-1065": {
-   "lectura": "ficha",
+   "lectura": "completa",
    "contexto": "peru",
    "temas": [
     "seguros"
@@ -15462,7 +15470,11 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-10-25",
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Columna completa de Diego Rosell (Protecta) en Gestión, 10-may-2024: no menciona Ipsos ni el 14%."
   },
   "F-1066": {
    "lectura": "resumen",
@@ -16120,7 +16132,7 @@
    "revisado": []
   },
   "F-1115": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "peru",
    "temas": [
     "seguros"
@@ -16131,7 +16143,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Leído completo el PDF de BCG para APESEG (Ortiz y Morales, abril de 2023); el otro estudio que cita la ficha (Castañeda y Spak, 2022) no se leyó."
   },
   "F-1116": {
    "lectura": "sin_dato",
@@ -16313,7 +16329,7 @@
    "revisado": []
   },
   "F-1128": {
-   "lectura": "sin_dato",
+   "lectura": "completa",
    "contexto": "peru",
    "temas": [
     "seguros"
@@ -16324,7 +16340,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Nota completa de Gestión (Zulema Ramírez, 12-jun-2023): Gonzalo Basadre (Interseguro) cita a Ipsos con 14%; no dice en qué evento."
   },
   "F-1129": {
    "lectura": "sin_dato",
@@ -17969,7 +17989,7 @@
    "revisado": []
   },
   "F-1238": {
-   "lectura": "sin_dato",
+   "lectura": "completa",
    "contexto": "peru",
    "temas": [
     "seguros",
@@ -17981,7 +18001,11 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-12-11",
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Leídas completas las dos notas de El Peruano del 30-nov-2026 (Res. SBS 02832-2026 y 02836-2026); el texto de los proyectos no se abrió."
   },
   "F-1239": {
    "lectura": "sin_dato",
