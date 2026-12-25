@@ -732,6 +732,10 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
   function extraerFids(txt) {
     return [...new Set([...String(txt || "").matchAll(/\bF-(\d{1,4})\b/g)].map(m => "F-" + m[1]))].filter(id => FUENTES.has(id));
   }
+  // Un patrón entre señales revisado solo entra si la pregunta nombra alguna palabra clave de su eje (regla de
+  // Alejandro, 2026-12-25: "que aparezca pero solo si la pregunta está relacionada"); el resto de fragmentos pasa igual.
+  const patronAfin = (c, q) => !Array.isArray(c.patron_palabras) || c.patron_palabras.some(w => {
+    const k = norm(String(w)).trim(); return k && new RegExp("(^|[^a-z0-9])" + k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).test(norm(q)); });
   function retrieve(q) {
     // 1) Salto 1 (léxico ponderado por solidez): elige primero los nodos que tratan directamente la pregunta.
     const sc = scored(IDX.nodes, q), top = sc.length ? sc[0][0] : 0, agg = new Map();
@@ -742,7 +746,7 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
     for (const [v, i] of sc) {
       if (nodes.length >= 7 || (v < top * .25 && nodes.length >= 4)) break;
       const c = IDX.nodes.docs[i];
-      if ((!keep.has(c.node) && v < top * .7) || (per.get(c.node) || 0) >= 3) continue;
+      if ((!keep.has(c.node) && v < top * .7) || (per.get(c.node) || 0) >= 3 || !patronAfin(c, q)) continue;
       per.set(c.node, (per.get(c.node) || 0) + 1); nodes.push(c);
     }
     const nodosPrimarios = new Set(nodes.map(c => c.node));
@@ -783,7 +787,7 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
       if (nodosSalto2.has(vc.nodo)) continue;
       const chunkVecino = CORPUS.nodes.find(c => c.node === vc.nodo && c.texto.includes(vc.fid))
         || search({ ...IDX.nodes, docs: CORPUS.nodes }, `${vc.nodo.replace(/-/g, " ")} ${vc.entKey}`, 1).find(c => c.node === vc.nodo);
-      if (chunkVecino && !nodes.includes(chunkVecino)) {
+      if (chunkVecino && !nodes.includes(chunkVecino) && patronAfin(chunkVecino, q)) {
         nodosSalto2.add(vc.nodo);
         salto2.push(chunkVecino);
         if (ids.size < 23) ids.add(vc.fid);
@@ -840,7 +844,7 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
     const yaNodes = new Set(r.nodes), yaIds = new Set(r.fuentes.map(f => f.id)), aplicadas = [];
     for (const subQ of consultas) {
       const qExp = ampliarDiseno(ampliarIA(subQ));
-      const nuevos = mejores(IDX.nodes, qExp, 4, 0.55).filter(c => !yaNodes.has(c)).slice(0, 2);
+      const nuevos = mejores(IDX.nodes, qExp, 4, 0.55).filter(c => !yaNodes.has(c) && patronAfin(c, subQ)).slice(0, 2);
       const nuevasF = mejores(IDX.fuentes, qExp, 5, 0.6).filter(f => !yaIds.has(f.id))
         .sort((a, b) => RIGOR_ORDEN(a) - RIGOR_ORDEN(b)).slice(0, 3);
       if (!nuevos.length && !nuevasF.length) continue;

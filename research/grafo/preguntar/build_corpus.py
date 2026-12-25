@@ -200,10 +200,16 @@ def patrones_panel(titulos):
 
 def patrones_black_horse(titulos):
     """Patrones formados y revisados por Alejandro como fragmentos del nodo que tocan, para que Mu pueda decir «varias
-    señales recientes sugieren…». Nunca llevan código F-n: el Criterio no los cuenta como respaldo."""
+    señales recientes sugieren…». Nunca llevan código F-n: el Criterio no los cuenta como respaldo. Llevan las palabras
+    clave de su eje (`patron_palabras`): Alejandro pidió el 2026-12-25 que un patrón aparezca "solo si la pregunta está
+    relacionada", así que la página lo descarta si la pregunta no nombra ninguna."""
     doc = patrones_al_dia()
     if not doc:
         return []
+    try:  # palabras clave del eje: la página solo muestra el patrón si la pregunta nombra alguna (regla del 2026-12-25)
+        ejes = {e["id"]: e for e in json.loads((ROOT / "research" / "black_horse" / "ejes.json").read_text(encoding="utf-8"))["ejes"]}
+    except (OSError, ValueError, KeyError):
+        ejes = {}
     out = []
     for p in doc.get("patrones", []):
         if p["estado"] != "formado" or not p.get("revisado") or p["nodo"] not in titulos:
@@ -213,7 +219,8 @@ def patrones_black_horse(titulos):
                  f"{p['n']} señales de {p['n_fuentes']} fuentes, entre {p['primera']} y {p['ultima']}: {fuentes}. "
                  f"{p['afirma']} No es una fuente del registro ni respaldo.")
         out.append({"k": "node", "node": p["nodo"], "titulo": titulos[p["nodo"]],
-                    "seccion": f"🧩 Patrón {p['id']} ({p['ultima']})", "texto": texto[:MAX]})
+                    "seccion": f"🧩 Patrón {p['id']} ({p['ultima']})", "texto": texto[:MAX],
+                    "patron_palabras": ejes.get(p["eje"], {}).get("palabras", [])})
     return out
 
 

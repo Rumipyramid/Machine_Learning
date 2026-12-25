@@ -441,7 +441,12 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
   tendencia, contradicción acumulada y divergencia; nunca se cruzan temas. Un patrón formado conserva su `P-n`, cae si
   deja de cumplir los mínimos y pasa a histórico a los 90 días sin señal nueva: nunca se borra. Lo que infiere va en
   condicional («Si …»). **No es respaldo**: sin código F-n, el Criterio no lo cuenta, y solo entra a las respuestas de
-  Mu cuando Alejandro lo revisa (`patrones.py revisar P-n`, solo a pedido suyo). `entrega` asigna eje a cada señal
+  Mu cuando Alejandro lo revisa (`patrones.py revisar P-n`, solo a pedido suyo), y aun entonces **solo si la pregunta
+  está relacionada** (regla del usuario, 2026-12-25: "Si ya es un patrón que aparezca pero solo si la pregunta está
+  relacionada"): su fragmento lleva las palabras clave de su eje (`patron_palabras`) y la búsqueda de la página
+  (`patronAfin()` en `index.html`, también en Mu web y `/pregunta`) lo descarta si la pregunta no nombra ninguna; además
+  tiene que ganar su lugar en la búsqueda como cualquier fragmento. Prueba: `preguntar/prueba_patron_afin.cjs` (corre en
+  CI). Primer patrón revisado: P-1, «La adulación de los chatbots entra a la ley» (aprobado el 2026-12-25). `entrega` asigna eje a cada señal
   nueva (el que trae en `ejes`, o por palabras clave, marcado «por reglas») y origen (`origen`), recalcula y suma al
   aviso los patrones que se forman, cambian de tipo o caen; también recalculan `senal`, `descartar`, `restaurar` y la
   guardia, y `build_corpus.py` los calcula al momento (sin escribir) para que cuente el paso del tiempo. Además avisa

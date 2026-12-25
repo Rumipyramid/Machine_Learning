@@ -14,7 +14,7 @@ Un patrón se forma cuando **3 señales o más** sobre la misma afirmación (eje
 - **Mu dice hoy:** «no regula la adulación»
 - **Fuentes:** Legislaturas de Nueva York y California (B-12); Cho Kyoung-tae y otros diputados de Corea del Sur (B-9); techcrunch.com (F-1194)
 - **Agrupadas por reglas de palabras, sin revisar:** F-1194
-- **Revisado por Alejandro:** todavía no (no entra a las respuestas de Mu)
+- **Revisado por Alejandro:** sí, 2026-12-25
 
 ## En formación (4)
 
