@@ -227,7 +227,7 @@
   {
    "id": "seguros-comportamiento-mundo-peru",
    "type": "node",
-   "lines": 482,
+   "lines": 491,
    "cites": 49,
    "design": false
   },
@@ -30240,7 +30240,7 @@
      "cites": 523
     },
     "fecha": "2026-12-25",
-    "commit": "8d9060f",
+    "commit": "30bf756",
     "fuente": "git"
    }
   ],
