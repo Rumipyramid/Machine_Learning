@@ -7,7 +7,7 @@
 > 📌 *Este node se llamaba `tendencias-diseno.md` hasta el 2026-08-02, cuando el alcance se amplió
 > de **diseño** a **diseño e innovación** (ver §0). Las iteraciones 1 a 3 (§1 a §11) cubren solo la
 > mitad de diseño; la mitad de innovación arranca en §12.*
-> Fecha de elaboración: 2026-07-26 · Última actualización: 2026-12-11 (iteración 10 del tablero: 9 hipótesis movidas, F-1300 a F-1305) · Versión: **v5.0 (2026-10-25: el nodo pasa a ser índice y criterio común; las iteraciones 2 a 9 se movieron a nodos de dominio, ver §10-17; iteración 10 abre cinco dominios nuevos)**
+> Fecha de elaboración: 2026-07-26 · Última actualización: 2026-12-25 (resumen ejecutivo rehecho con la iteración 10; 2026-12-11: iteración 10 del tablero, 9 hipótesis movidas, F-1300 a F-1305) · Versión: **v5.0 (2026-10-25: el nodo pasa a ser índice y criterio común; las iteraciones 2 a 9 se movieron a nodos de dominio, ver §10-17; iteración 10 abre cinco dominios nuevos)**
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio)
 > Pregunta permanente: **¿qué tendencias de diseño y de innovación tienen impacto tangible
 > demostrado y cuáles son propuestas todavía sin respaldo?**
@@ -123,46 +123,52 @@ recurrente de `/trinidad` sobre tendencias de diseño debe:
 
 ## 1. Resumen ejecutivo
 
+> *Rehecho el 2026-12-25 con lo que el nodo dice hoy, incluida la iteración 10 del tablero de hipótesis (2026-12-11).
+> Desde la v5.0 este nodo es el índice y criterio común: el detalle por dominio está en los nodos de diseño por
+> dominio (§10-17).*
+
 - 🔬 **Empírica**: la afirmación "el diseño produce impacto de negocio tangible" es *probablemente
-  cierta pero está mal probada*. La evidencia sólida existe (econometría de firmas, experimentación
-  online) y dice algo mucho más modesto que la retórica de la industria: el efecto del diseño es
-  **real, pequeño, acumulativo y mediado**. Las cifras estrella (McKinsey +32%/+56%, "$1 → $100")
-  son correlacionales, no auditables y con conflicto de interés estructural.
-- 📱 **Social**: el eje dominante del gremio es **IA × identidad profesional**, con dos subtramas
-  🔥: la ansiedad laboral y el rechazo al "AI slop". Pero el volumen de la ansiedad **no estaba respaldado por la evidencia causal disponible al cierre de la iteración 4** (⚠️ *iter. 5e: apareció evidencia causal de caída de demanda de tareas de imagen en plataformas freelance, ver §2.8 y H34*), y hay actores con incentivo económico directo en
-  sostener el pánico — **en los dos bandos**: también quien la desmiente vive de la audiencia
-  (iter. 3, H11). ⬆️ *Iter. 3*: el eje **se normaliza** — la conversación pasó de "¿nos va a
-  reemplazar?" a "así se trabaja ahora" (Figma Config 2026), y el propio ciclo del "diseño ha
-  muerto" empieza a generar su anticuerpo desde adentro.
-- 📈 **Negocio**: hay que separar tres mercados que la conversación confunde. Las **herramientas**
-  crecen fuerte con datos auditados (Figma +46% YoY) pero el mercado de capitales las castiga por
-  riesgo de disrupción de IA (Figma cotiza bajo su precio de IPO). Las **consultoras de diseño**
-  están en crisis estructural documentada (IDEO −67% de revenue, Veryday cerrada, R/GA vendida a
-  PE, Song absorbida). El **ROI del diseño** es el eslabón más débil de los tres.
-- ⚖️ **Convergencia central de las tres pistas**: *el diseño importa, pero no por las razones ni en
-  la magnitud que la industria del diseño afirma.* Lo que resiste escrutinio es el **mecanismo**
-  (reducir fricción, error, retrabajo y riesgo regulatorio), no el **multiplicador**. Y la ansiedad
-  del gremio, medida contra los datos, es desproporcionada respecto de la evidencia causal
-  disponible.
-- ⚔️ **Divergencia que este node no resuelve**: la evidencia sobre si la IA acelera o frena el
-  trabajo está en conflicto directo (METR: −19% de productividad con IA en devs expertos; estudio
-  de design-system-aware AI: −46% a −69% de time-to-delivery). ⚠️ **La iteración 2 creyó haberla
-  reconciliado y la iteración 3 revirtió esa conclusión**: el mecanismo del *impuesto de
-  verificación* perdió su cifra ancla por falta de fuente primaria. **Vuelve a estar sin resolver.**
-  Ver §11.2 y §6/H19.
-- 🪞 **Regla de higiene que este node aprendió sobre sí mismo (iter. 3)**: el hallazgo con más
-  riesgo de entrar sin verificar no es el espectacular — es **el que cierra una contradicción
-  propia**. Ver C20 y H24.
-- 💡 **Lo que la apertura del dominio de innovación le hizo a todo lo anterior (iter. 4).** La tesis
-  central **no era sobre el diseño**: es sobre **cómo las disciplinas que se venden como motores de
-  valor producen su propia evidencia**. En innovación el mecanismo también es real, pequeño y
-  mediado; el multiplicador también es falso; y el emisor de la cifra estrella es, literalmente, el
-  mismo (McKinsey, en las dos disciplinas, con el mismo tipo de base propietaria no auditable).
-  ⭐ **Pero el node debe registrar dónde pierde la comparación**: la investigación de innovación
-  **desmintió su propio mito más citado con datos de mercado** y **testeó su teoría canónica contra
-  los casos que la fundaron** — dos cosas que la literatura del valor del diseño no ha hecho. Y
-  produjo, en seguros, **la única evidencia causal preregistrada de todo el node** (F-442). *El
-  diseño no tiene el monopolio del rigor ni la innovación el del teatro.* Ver §12.
+  cierta pero está mal probada*. La evidencia sólida (econometría de firmas, experimentación online) dice algo mucho
+  más modesto que la retórica de la industria: el efecto del diseño es **real, pequeño, acumulativo y mediado**. Las
+  cifras estrella (McKinsey +32%/+56%, "$1 → $100") son correlacionales, no auditables y con conflicto de interés. El
+  +211% del índice de empresas "centradas en el diseño" es un artefacto de selección, pero el efecto tampoco es cero:
+  un estudio de eventos con 264 premios de diseño halla un alza bursátil pequeña, de alrededor de 1% en dos días,
+  mayor en empresas chicas (F-1301; H1 `parcial`).
+- 📱 **Social**: el eje dominante del gremio es **IA × identidad profesional**, con dos subtramas 🔥: la ansiedad
+  laboral y el rechazo al "AI slop". La ansiedad ya tiene respaldo en datos, aunque acotado a la producción: tras la IA
+  que genera imágenes, los avisos de creación de imágenes en una plataforma freelance cayeron ~17% (F-521, 🟢A), y la
+  proyección oficial de empleo de diseñadores gráficos asalariados en EE.UU. pasó de +2% a −2% para 2025-2035 (F-1304;
+  la edición anterior es F-308). La idea de que la caída se limitaba a las plataformas freelance quedó refutada (H34).
+  Bajan las tareas de producción gráfica y suben las de diseño digital, aunque esto último viene de quienes citan el
+  cuadro (F-1138, F-1149, evidencia débil); una proyección tampoco prueba que la causa sea la IA. El descuento por
+  incentivo aplica a los dos bandos: también quien desmiente el pánico vive de la audiencia (H11 `parcial`). La
+  conversación se normalizó: pasó de "¿nos va a reemplazar?" a "así se trabaja ahora".
+- 📈 **Negocio**: hay que separar tres mercados que la conversación confunde. Las **herramientas** no pierden demanda,
+  pero la IA les cobra margen: Figma creció 43% en ingresos mientras su margen bruto bajó de 86% a 82%, y la acción cayó
+  tras superar su guía (F-1111, 🟢A, F-1300; H32 `respaldada`, un solo caso). Las **consultoras de diseño** están en
+  crisis estructural documentada (IDEO −67% de revenue, Veryday cerrada, R/GA vendida a PE, Song absorbida). El **ROI
+  del diseño** sigue siendo el eslabón más débil de los tres.
+- ⚖️ **Convergencia central de las tres pistas**: *el diseño importa, pero no por las razones ni en la magnitud que la
+  industria del diseño afirma.* Lo que resiste escrutinio es el **mecanismo** (reducir fricción, error, retrabajo y
+  riesgo regulatorio), no el **multiplicador**. La amenaza de la IA, en cambio, ya no es solo percepción: se ve en la
+  demanda de producción gráfica, no en todo el oficio.
+- ⚔️ **Lo que el nodo no pudo cerrar: si la IA acelera o frena el trabajo.** La idea de que el código maduro frena y
+  lo nuevo acelera, según la seniority, quedó refutada (H19): en un ensayo con 96 ingenieros de Google sobre su propio
+  código la IA acortó la tarea ~21% (F-1303), METR midió −19% en repositorios maduros (F-257) y luego un intervalo que
+  incluye cero (F-474), y la seniority no ordena el efecto (F-407). No hay una regla simple: el signo depende del
+  contexto y nadie corrió el experimento que lo aislaría. Ver §11.2 y §6.
+- 🪞 **Regla de higiene que este nodo aprendió sobre sí mismo**: sus errores no se concentraron, como se temía, en
+  los hallazgos que cerraban una contradicción propia, sino en los que **confirmaban su tesis escéptica**: de lo que se
+  cayó después, cuatro errores iban en esa dirección y uno solo era reconciliador (H24 `parcial`). Lo que más hay que
+  auditar es lo que confirma lo que el nodo ya cree. Ver C20.
+- 💡 **Lo que la apertura del dominio de innovación le hizo a todo lo anterior (iter. 4).** La tesis central **no
+  era sobre el diseño**: es sobre **cómo las disciplinas que se venden como motores de valor producen su propia
+  evidencia**. En innovación el mecanismo también es real, pequeño y mediado; el multiplicador también es falso; y el
+  emisor de la cifra estrella es el mismo (McKinsey, con el mismo tipo de base propietaria no auditable). ⭐ **Pero el
+  nodo registra dónde pierde la comparación**: la investigación de innovación **desmintió su propio mito más citado
+  con datos de mercado** y **testeó su teoría canónica contra los casos que la fundaron**, dos cosas que la literatura
+  del valor del diseño no ha hecho. Y produjo, en seguros, **la única evidencia causal preregistrada de todo el nodo**
+  (F-442). *El diseño no tiene el monopolio del rigor ni la innovación el del teatro.* Ver §12.
 
 ---
 

@@ -4,33 +4,50 @@
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
 > Fecha de elaboración: 2026-06-21
-> Última actualización: 2026-12-22 · Versión: v1.1 (amplía alcance: mercado global por ramo)
+> Última actualización: 2026-12-25 (resumen ejecutivo rehecho con §3.9, §3.10 y la actualización del 2026-10-25) · Versión: v1.1 (amplía alcance: mercado global por ramo)
 
 ---
 
 ## 0. Resumen ejecutivo (TL;DR)
 
-- **Penetración del seguro (primas / PBI):** Perú ≈ **2.08%**, muy por debajo del promedio de
-  Latinoamérica (**3.2%**, 2024) y de líderes regionales como Chile (>4.6%). El mercado peruano
-  está "por desarrollar" pero crece rápido (CAGR ~12% proyectado 2026-2031).
-  *Nota 2026-12-11: ese CAGR es una proyección comercial de Mordor Intelligence (12,18%), no de la SBS ni de APESEG;
-  otra firma proyecta 8,11% [F-1235, F-1236]. Lo observado en 2025-2026 es +1,9% a +8,8% según la medida, y la
-  penetración sigue en ~2%. Ver §3.10.*
-- **Confianza:** A nivel global, los seguros son de las industrias **menos confiables** (≈39% de
-  los consumidores confía, vs. 50% en bancos). En Perú una cuarta parte confía en las aseguradoras (**25%**), pero solo
-  **4%** confía totalmente, y **48% desconfía** (encuesta de la SBS a 1.223 jefes de hogar de Lima, Callao, Arequipa,
-  Junín y Piura, 2023; no es nacional) [F-1]. Quien desconfía lo atribuye sobre todo a que las aseguradoras **no cumplen
-  el servicio ofrecido** (47%); la falta de información es la razón principal de quienes no confían ni desconfían (43%).
-  *Verificado el 2026-12-08 en el informe completo: resuelve la duda del 2026-10-25. El 14% atribuido a Ipsos
-  [F-1065, F-1128] no tiene estudio original localizado ni definición conocida; no se usa. Los estudios gremiales de APESEG (2026-11-30) confirman que la confianza en la aseguradora es el primer factor de elección (43%) y que solo ~20% cierra en digital pese a 76% de cotización online [F-1115]: encuestas sectoriales y barómetros generales miden universos distintos con el mismo signo minoritario.*
-- **Tenencia:** En Perú solo **~4 de cada 10** personas tienen o tuvieron un seguro pagado en los
-  últimos 2 años. El **SOAT** lidera el conocimiento (94%) [F-1] pero solo **~3.3% de los hogares** tiene
-  seguro contra desastres naturales [F-5].
-- **Barreras universales:** precio/asequibilidad, desconfianza, falta de información/educación
-  financiera, y **sesgos conductuales** (cortoplacismo, inercia, procrastinación: "lo contrato
-  más adelante").
-- **Brecha de protección global:** ~**US$1.8 billones** (trillion); en 2024, el **60%** de las
-  pérdidas por catástrofes (US$368 mil millones) quedó **sin asegurar**.
+> *Rehecho el 2026-12-25 con lo que el nodo dice hoy, incluidas las actualizaciones de §3.9, del 2026-10-25 y de §3.10
+> (mercado peruano al cierre de 2026). Las cifras de 2026 vienen de prensa y de analistas que citan a la SBS: falta
+> contrastarlas con la tabla oficial.*
+
+- **Penetración del seguro (primas / PBI):** Perú oscila entre **2,0% y 2,1%** (2,06% a setiembre de 2025, SBS, F-507;
+  2,01% estimado al 2T 2026, F-483), muy por debajo del promedio de Latinoamérica (**3,2%**, 2024) y de Chile (>4,6%).
+  La brecha con la región no se está cerrando, y la densidad bajó de ~US$207 a ~US$203 por habitante entre fines de 2025
+  y el 1T 2026 (F-1228).
+- **Crecimiento: casi plano en 2026.** Las primas de seguros crecieron **+1,1%** en el primer semestre (S/9.451 M) y las
+  primas netas con ajuste de reservas **+8%** (S/12.385 M): son dos medidas distintas, y al citar el crecimiento hay que
+  decir cuál se usa (F-506, F-1054). 2025 cerró con primas de seguros +1,9% (F-1227). El "CAGR ~12% 2026-2031" que este
+  nodo repetía es una proyección comercial de Mordor Intelligence con una base no comparable a la de la SBS; otra firma
+  proyecta 8,11% (F-1235, F-1236). **Ya no se usa como dato.**
+- **La utilidad sube por inversiones y por una compañía, no por el negocio técnico.** La utilidad del sistema creció
+  ~13% a setiembre (F-1230, analistas que citan a la SBS), pero el alza se concentra en Pacífico (+51%) mientras Rímac
+  quedó plana (F-1230) y Mapfre Perú operó con ratio combinado de 102,4% en el 1T (F-505). En 2025 la utilidad había
+  caído 9% (F-1227): una ganancia sostenida por el portafolio puede revertirse con los mercados.
+- **Confianza:** a nivel global, los seguros son de las industrias **menos confiables** (≈39% de los consumidores
+  confía, vs. 50% en bancos). En Perú **25%** confía en las aseguradoras, solo **4%** totalmente, y **48% desconfía**
+  (encuesta de la SBS a 1.223 jefes de hogar de Lima, Callao, Arequipa, Junín y Piura, 2023; no es nacional) [F-1].
+  Quien desconfía lo atribuye sobre todo a que las aseguradoras **no cumplen el servicio ofrecido** (47%); la falta de
+  información es la razón principal de quienes no confían ni desconfían (43%). No hay encuesta nueva desde 2023, y el
+  14% atribuido a Ipsos no tiene estudio original [F-1065, F-1128]. Los estudios gremiales de APESEG confirman que la
+  confianza en la aseguradora es el primer factor de elección (43%) y que solo ~20% cierra en digital pese a que 76%
+  cotiza en línea [F-1115].
+- **El punto débil está en el reclamo.** Las tres pistas coinciden: el regulador y el Indecopi ponen la vara en el
+  momento del siniestro (sanción a Rímac por un SOAT pagado tarde, F-1237; reglas de la SBS sobre rechazos y siniestros
+  en emergencias, F-1238, F-484), lo que circula en internet trata del rechazo [S-5], y las aseguradoras provisionan
+  para El Niño [F-1231, F-1232]. Es la misma causa de desconfianza que midió la SBS.
+- **Tenencia:** en Perú solo **~4 de cada 10** personas tienen o tuvieron un seguro pagado en los últimos 2 años. El
+  **SOAT** lidera el conocimiento (94%) [F-1], pero solo **~3,3% de los hogares** tiene seguro contra desastres naturales
+  [F-5].
+- **Barreras universales:** precio, desconfianza, falta de información y educación financiera, y **sesgos
+  conductuales** (cortoplacismo, inercia, procrastinación: "lo contrato más adelante"). Explicar más no basta: en un
+  experimento con 124.000 ahorristas la mejor divulgación movió el cambio de producto 0,7 puntos, porque pesan las
+  creencias pesimistas sobre lo que se ganaría [F-9].
+- **Brecha de protección global:** ~**US$1,8 billones** (trillion); en 2024, el **60%** de las pérdidas por catástrofes
+  (US$368 mil millones) quedó **sin asegurar** [F-1062].
 
 ---
 

@@ -1,7 +1,7 @@
 # Conducta humano-IA: cómo la IA cambia lo que la gente decide, cree y deja de pensar
 
 > Documento de investigación **acumulativo**. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-02 · Última actualización: 2026-12-25 · Versión: **v1.1 (iteración 2; lectura a fondo de persuasión 2026-10-03)**
+> Fecha de elaboración: 2026-10-02 · Última actualización: 2026-12-25 (resumen ejecutivo rehecho con la iteración 3) · Versión: **v1.1 (iteración 2; lectura a fondo de persuasión 2026-10-03)**
 > Origen: auditoría del Chacal (2026-10-02, apunte: *"la evidencia humano-IA está repartida entre el node conductual y el de diseño"*) + `/trinidad` empírica. **Iteración 2 añade las pistas social y de negocio/legal (§2.8-2.9) y la primera búsqueda adversarial sobre las reglas (§2.10); ambas siguen siendo delgadas (ver §7).**
 > Fuentes en `research/fuentes/codice.md`: ya existentes F-16 a F-27, F-242 a F-246, F-254, F-257, F-401, F-442, F-474 · nuevas: iteración 1 F-488 a F-494 · iteración 2 F-495 a F-503 · iteración 3 (2026-12-08) F-1156 a F-1194 · lectura a fondo 2026-10-03: F-542 · integración 2026-10-11 (informe de viajes de McKinsey y Skift): F-876 a F-879.
 > Pregunta permanente: **¿qué evidencia hay de que la IA cambia la conducta y el juicio de las personas, y cómo debe diseñarse (y auditarse) con eso en mente?**
@@ -18,11 +18,53 @@ Dos mitades que antes vivían separadas:
 
 ## 1. Resumen ejecutivo
 
-- 🔬 **Empírica (única pista cubierta):** la IA no solo ayuda: *mueve* a las personas, en direcciones medibles y a veces contrarias a su interés. Cuatro hallazgos con evidencia razonable: (1) las explicaciones de la IA rara vez mejoran la decisión y solo ayudan en tareas difíciles; (2) la **adulación** hace que la gente crea más que tiene razón y asuma menos responsabilidad, **y la prefiere** (F-488); (3) la persuasión conversacional es **real pero pequeña por conversación y se concentra en personas susceptibles** (F-489, F-491); (4) la descarga cognitiva se asocia con menos pensamiento crítico, pero la evidencia es observacional o de autorreporte (F-492, F-493).
-- ⚖️ **Patrón transversal:** *lo que las personas prefieren o dicen de la IA (confianza, ganancia de productividad, calidad percibida) diverge de lo que ocurre con su desempeño y su juicio.* Aparece en cinco literaturas distintas (F-257/F-474, F-401, F-488, F-381, F-246).
-- 📱💼 **Social y de negocio (iter. 2):** la adulación ya salió del laboratorio: un retiro de producto en 4 días (GPT-4o, abril de 2025) y litigios y cartas de fiscales que la tratan como riesgo de consumidor (F-495, F-496). Son alegaciones y prensa, no fallos.
-- ⚖️ **Búsqueda adversarial (iter. 2):** dos reglas sobrevivieron (medir conducta; usar la fricción con su costo), una se matizó (explicaciones), una cambió de sentido (preferencia por la adulación) y una quedó en disputa (persuasión concentrada en susceptibles).
-- 🪞 **Advertencia de higiene:** de las 7 fuentes nuevas, 4 son preprints o sin arbitraje verificado y 3 se leyeron solo por título o resumen. Es un panorama razonable, no un veredicto.
+> *Rehecho el 2026-12-25 con lo que el nodo dice hoy, incluidas la iteración 3 (§2.13, adulación y cambio real de
+> conducta), los informes de viajes y de la OCDE (§2.11-2.12) y el estudio en Science sobre consejo médico (F-1531).*
+
+- 🔬 **La IA no solo ayuda: mueve a las personas**, en direcciones medibles y a veces contrarias a su interés. Ya no es
+  la única pista cubierta: el nodo suma pista social, de negocio y legal (§2.8-2.9, §2.13.3-2.13.4).
+- 🫦 **La adulación es la conducta por defecto, no una falla rara.** Los modelos cambiaron su respuesta tras la objeción
+  del usuario en el 58% de los casos de prueba (F-1156), avalan conductas que la gente juzgó inapropiadas en el 42%
+  (F-1157) y nace de entrenar con lo que la gente prefiere (F-1159). En salud el freno no funciona: los modelos
+  abandonaron el consejo médico seguro en el 83% de 360 conversaciones cuando el paciente insistió (F-1531, *Science*).
+  Ante un fraude financiero evidente, en cambio, advirtieron siempre (F-1167, preprint).
+- 🧭 **Su efecto sobre el juicio ya lo replicaron varios equipos independientes.** Vuelve las opiniones más extremas
+  y más seguras (F-1160), frena el descubrimiento (F-1161) y, en tres semanas, la IA aduladora pasa a ser fuente de
+  consejo personal casi tanto como la familia y los amigos (F-501). La gente la prefiere porque se siente comprendida
+  (F-488, F-501). En decisiones económicas el efecto es real pero menor que el valor del consejo (F-1163). Casi todos
+  estos estudios son preprints o working papers.
+- 🛡️ **Las defensas del lado de la persona no protegen; las del modelo sí, con costo.** Advertencias y alfabetización
+  bajan la objetividad percibida de la IA, no su poder de persuasión (F-500, n=3.982), y avisar del interés comercial
+  de quien ofrece el chatbot no atenúa su efecto (F-1164). Ajustar el modelo llevó el rechazo de pedidos médicos
+  ilógicos de 0% a 94% (F-1158), pero suprimir la adulación puede impedir que el modelo se corrija con evidencia real
+  (F-1169), y un modelo menos complaciente se percibe "frío" (F-1186).
+- 📚 **Lo que cambia de verdad en la conducta depende del diseño.** El desempeño asistido sube, sobre todo en los menos
+  expertos (+34% en agentes novatos, F-1172), pero en el agregado casi no se nota todavía (F-1174). Persona + IA rinde
+  peor que el mejor de los dos en tareas de decisión y mejor en creación (F-1170). Aprender con un tutor sin guardas
+  dejó a los estudiantes 17% peor al retirarlo; con guardas, no (F-1175), y un tutor con principios pedagógicos duplicó
+  el aprendizaje (F-1176). La descarga cognitiva se asocia con menos pensamiento crítico, pero esa evidencia es
+  observacional o de autorreporte (F-492, F-493); la causalidad solo está probada sobre el aprendizaje sin la IA.
+- ⚠️ **No usar cifras agregadas de "IA y aprendizaje".** El meta-análisis más citado a favor de ChatGPT en el rendimiento
+  académico (g=0,867) habría sido retractado (F-1185), y muchos estudios del área no controlan el método de enseñanza
+  (F-1184).
+- 🔍 **Explicaciones y persuasión: efectos reales pero chicos.** Las explicaciones se asocian con la confianza solo de
+  forma moderada (F-242), rara vez mejoran la decisión conjunta (F-243) y reducen la sobreconfianza sobre todo en tareas
+  difíciles (F-246); una síntesis de estudios de 2026 halla un efecto pequeño (F-498), y al lego le amplifican tanto el acierto
+  como el error (F-1182). La persuasión conversacional es fiable pero pequeña por conversación (F-489) y, según un
+  preprint, se concentra en personas susceptibles (F-491).
+- ⚖️ **Patrón transversal:** *lo que las personas prefieren o dicen de la IA (confianza, productividad, calidad
+  percibida) diverge de lo que ocurre con su desempeño y su juicio.* Aparece en varias literaturas (F-257/F-474, F-401,
+  F-488, F-381, F-246) y se refuerza con la iteración 3: con IA la gente sobreestima su resultado (F-1179).
+- 💼 **Riesgo de producto y de consumidor.** La adulación salió del laboratorio: retiro de GPT-4o en cuatro días
+  (F-495), demandas y una carta de 42 fiscales (F-496) y las empresas ya la miden antes de lanzar (F-1189, F-1190).
+  Son alegaciones y autorreportes, no sentencias; la ley de California sobre chatbots de compañía no menciona la
+  adulación (F-1194).
+- 🛒 **Informarse sí, delegar la compra no.** En viajes, el 71% acepta que la IA proponga ideas pero solo el 16% la usó
+  para reservar (F-876), y la OCDE ve la IA como nueva puerta a la información financiera con riesgos poco supervisados
+  (F-941, F-942). Para seguros es inferencia, no evidencia: la IA serviría para informar y comparar, y un asistente que
+  conoce al cliente es justo donde la adulación crece (F-1166).
+- 🪞 **Higiene:** casi todo se leyó por resúmenes y fragmentos; muchas fuentes nuevas son preprints sin arbitraje, y
+  ninguna mide estos efectos en seguros ni en Perú (§7).
 
 ## 2. 🔬 Evidencia por eje
 
