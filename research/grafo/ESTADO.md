@@ -10,11 +10,11 @@
 |---|---|---|
 | Nodes (`_nodes/`) | 34 | 10,758 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1448 | 🟢A 463 · 🔵B 266 · 🟡C 342 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
+| Fuentes en el ledger | 1449 | 🟢A 464 · 🔵B 266 · 🟡C 342 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
 | Aristas wikilink (node→node) | 262 | recíprocas: 262 de 262 (100%) |
-| Fuentes citadas por ≥1 node | 1296 de 1448 | 90% del ledger; **152 viven solo en el ledger** |
+| Fuentes citadas por ≥1 node | 1297 de 1449 | 90% del ledger; **152 viven solo en el ledger** |
 | Fuentes citadas por ≥2 nodes (transversales) | 260 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1448 fuentes (77%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1449 fuentes (77%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -119,7 +119,7 @@
 | 2026-12-22 | 6 | 1338 | 2 | ██ |
 | 2026-12-23 | 6 | 1344 | 5 | ██ |
 | 2026-12-24 | 45 | 1389 | 14 | ███████████ |
-| 2026-12-25 | 59 | 1448 | 33 | ███████████████ |
+| 2026-12-25 | 60 | 1449 | 34 | ███████████████ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -164,7 +164,7 @@
 | 2026-12-22 | `54539f4` | 1338 | 33 | 5 | 254 | 1247 | 1129 | 7 | 29 | 22 |
 | 2026-12-23 | `2238d62` | 1344 | 33 | 5 | 254 | 1250 | 1129 | 7 | 29 | 22 |
 | 2026-12-24 | `523a563` | 1391 | 34 | 5 | 262 | 1293 | 1129 | 7 | 29 | 22 |
-| 2026-12-25 | `ccbcf73` | 1448 | 34 | 5 | 262 | 1296 | 1129 | 7 | 29 | 22 |
+| 2026-12-25 | `6e9fddd` | 1449 | 34 | 5 | 262 | 1297 | 1129 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -199,7 +199,7 @@
 | `diseno-producto-digital` | 789 | 151 | 62 | 6/6 | 2026-12-25 | 2026-12-25 v1.0 |
 | `convergencia-psicologia-economia-ia` | 262 | 123 | 53 | 14/14 | 2026-11-30 | 2026-11-30 v1.0 |
 | `fenomenos-psicologicos` | 562 | 115 | 112 | 11/11 | 2026-11-30 | 2026-11-30 v1.0 |
-| `conducta-humano-ia` | 282 | 90 | 50 | 12/12 | 2026-12-09 | 2026-12-09 v1.1 |
+| `conducta-humano-ia` | 282 | 91 | 51 | 12/12 | 2026-12-25 | 2026-12-25 v1.1 |
 | `diseno-estrategico-organizacional` | 216 | 78 | 33 | 3/3 | 2026-12-23 | 2026-12-23 v1.0 |
 | `conciencia-cuantica` | 352 | 72 | 36 | 3/3 | 2026-10-10 | 2026-10-10 v1.0 |
 | `fenomeno-el-nino-impacto-personas` | 413 | 59 | 32 | 6/6 | 2026-10-25 | 2026-10-25 v1.1 |

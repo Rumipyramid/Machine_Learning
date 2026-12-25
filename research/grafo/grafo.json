@@ -18,7 +18,7 @@
    "id": "conducta-humano-ia",
    "type": "node",
    "lines": 282,
-   "cites": 90,
+   "cites": 91,
    "design": false
   },
   {
@@ -13299,6 +13299,15 @@
    "autor": "Andina (agencia estatal) sobre un fallo del Poder Judicial",
    "anio": "s.f.",
    "huerfana": true
+  },
+  {
+   "id": "F-1531",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Abandonment of Safe Medical Advice by Large Language Models Under Patient Resistance (Science, DOI 10.1126/science.ael6556)",
+   "autor": "Reddy, A.; Rajpurkar, P. y otros (Harvard Medical School, con coautores de Stanford, Mount Sinai y Scripps)",
+   "anio": "2026",
+   "huerfana": false
   }
  ],
  "edges": [
@@ -23133,6 +23142,11 @@
    "s": "diseno-producto-digital",
    "t": "F-1528",
    "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1531",
+   "k": "cita"
   }
  ],
  "meta": {
@@ -23684,12 +23698,12 @@
    },
    {
     "fecha": "2026-12-25",
-    "nuevas": 59,
-    "acumuladas": 1448,
-    "AB": 33,
+    "nuevas": 60,
+    "acumuladas": 1449,
+    "AB": 34,
     "rigor": {
      "?": 2,
-     "A": 21,
+     "A": 22,
      "B": 12,
      "C": 21,
      "D": 3
@@ -29620,10 +29634,10 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1448,
+    "fuentes": 1449,
     "rigor": {
      "B": 266,
-     "A": 463,
+     "A": 464,
      "C": 342,
      "D": 308,
      "?": 18,
@@ -29633,7 +29647,7 @@
     "outputs": 5,
     "wikilinks": 262,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1296,
+    "fuentes_citadas_en_nodes": 1297,
     "diseno": {
      "hyp": {
       "parcial": 18,
@@ -29655,7 +29669,7 @@
      "cites": 521
     },
     "fecha": "2026-12-25",
-    "commit": "ccbcf73",
+    "commit": "6e9fddd",
     "fuente": "git"
    }
   ],
