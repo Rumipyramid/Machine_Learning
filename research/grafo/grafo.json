@@ -13322,6 +13322,15 @@
    "autor": "Reddy, A.; Rajpurkar, P. y otros (Harvard Medical School, con coautores de Stanford, Mount Sinai y Scripps)",
    "anio": "2026",
    "huerfana": false
+  },
+  {
+   "id": "F-1532",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Comunicado Oficial ENFEN N° 21-2026",
+   "autor": "Comisión Multisectorial ENFEN, comunicado oficial N° 21-2026",
+   "anio": "2026",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -24188,13 +24197,13 @@
    },
    {
     "fecha": "2026-12-25",
-    "nuevas": 60,
-    "acumuladas": 1449,
-    "AB": 34,
+    "nuevas": 61,
+    "acumuladas": 1450,
+    "AB": 35,
     "rigor": {
      "?": 2,
      "A": 22,
-     "B": 12,
+     "B": 13,
      "C": 21,
      "D": 3
     }
@@ -30124,9 +30133,9 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1449,
+    "fuentes": 1450,
     "rigor": {
-     "B": 266,
+     "B": 267,
      "A": 464,
      "C": 342,
      "D": 308,
@@ -30159,7 +30168,7 @@
      "cites": 523
     },
     "fecha": "2026-12-25",
-    "commit": "b9e00d9",
+    "commit": "3870c21",
     "fuente": "git"
    }
   ],
