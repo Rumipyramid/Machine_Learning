@@ -470,7 +470,8 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
 /* Patrones como manchas (vista previa): amarillo de señales en relleno plano, sin degradados ni sombras, líneas finas. */
 #patrones{--am:#ffe500}
 .pt-hoy{margin:0;padding:12px 16px;font-size:15px;max-width:none;border-bottom:1px solid var(--hair)}
-.pt-campo{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,46%),1fr));gap:0;border-bottom:1px solid var(--hair)}
+.pt-campo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-bottom:1px solid var(--hair)}
+@media (min-width:900px){.pt-campo{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .pt-campo>div{min-width:0;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);margin:0 -1px -1px 0}
 .pt-m{all:unset;box-sizing:border-box;cursor:pointer;display:grid;justify-items:center;gap:2px;width:100%;padding:10px 10px 14px;text-align:center;min-height:44px}
 .pt-m:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
@@ -512,6 +513,12 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
 .pt-lista ol{margin:0;padding:0 16px 12px 34px;font-size:14px}
 .pt-lista li{margin:0 0 6px}
 @media (max-width:600px){.pt-ley{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Noche: el amarillo transparente sobre negro se ve oliva; la mancha en formación queda oscura con borde amarillo. */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pt-forma,:root:not([data-theme="light"]) .pt-gota{fill-opacity:calc(var(--op) * .4);stroke:var(--am)}
+  :root:not([data-theme="light"]) .e-formado .pt-forma,:root:not([data-theme="light"]) .e-revisado_demo .pt-forma{fill-opacity:1;stroke:var(--fg)}}
+:root[data-theme="dark"] .pt-forma,:root[data-theme="dark"] .pt-gota{fill-opacity:calc(var(--op) * .4);stroke:var(--am)}
+:root[data-theme="dark"] .e-formado .pt-forma,:root[data-theme="dark"] .e-revisado_demo .pt-forma{fill-opacity:1;stroke:var(--fg)}
+:root[data-theme="dark"] .fuera .pt-forma{stroke:var(--g2)}
 </style>
 <script>const q=new URLSearchParams(location.search).get("tema");if(q==="oscuro")document.documentElement.dataset.theme="dark";if(q==="claro")document.documentElement.dataset.theme="light";</script>
 </head><body><div class="wrap"><section class="sn pt" id="patrones" aria-labelledby="pt-t">
