@@ -2220,13 +2220,37 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     verSenal(b.dataset.pts, true);
   });
 
-  // Bajo una respuesta: si Mu buscó en un nodo con señales vigentes, lo avisa aparte, fuera del respaldo.
-  function avisoSenales(entry, r) {
-    if (!SN.lista.length) return;
-    const nodos = new Set((r.nodes || []).map(c => c.node)), hay = SN.lista.filter(s => nodos.has(s.nodo));
+  // Señales que tratan lo mismo que la pregunta (regla de Alejandro, 2026-12-25: bajo una respuesta "solo debe aparecer
+  // una señal si es relevante para la pregunta"). Antes bastaba con que la señal fuera del mismo tema que algún fragmento
+  // hallado, y salía la primera de la lista aunque hablara de otra cosa. Ahora pide las dos cosas:
+  //  · tema: su nodo está entre los que la búsqueda eligió de entrada (no los del segundo salto), y
+  //  · contenido: comparte con la pregunta palabras que pesan (las raras en el cerebro pesan más; «diseño», «IA» o
+  //    «salud» casi nada) y al menos una es específica. «paga» y «pagan» cuentan como la misma palabra (no «crea» y «creativo»).
+  //    Si ninguna pasa, no se muestra nada. Sale la de más coincidencia.
+  const SA_MIN_PUNTOS = 4, SA_ESPECIFICA = 2.5, SA_MIN_IDF = .5;
+  function senalesRelevantes(q, r) {
+    if (!SN.lista.length || !IDX) return [];
+    const salto2 = new Set(r.salto2 || []);
+    const prim = new Set((r.nodes || []).map(c => c.node).filter(n => !salto2.has(n)));
+    const N = IDX.nodes.N, idf = t => { const d = IDX.nodes.df.get(t) || 0; return Math.log(1 + (N - d + .5) / (d + .5)); };
+    const igual = (a, b) => a === b || (Math.min(a.length, b.length) >= 4 && Math.abs(a.length - b.length) === 1 && (a.startsWith(b) || b.startsWith(a)));
+    const qt = qtoks(q).filter(t => !QSTOP.has(t));
+    const out = [];
+    for (const s of SN.lista) {
+      if (!prim.has(s.nodo)) continue;
+      const st = [...new Set(toks(`${s.que} ${s.que_cambia || ""} ${s.cita || ""} ${s.nodo_dice || ""}`))];
+      const comunes = qt.filter(t => idf(t) >= SA_MIN_IDF && st.some(x => igual(t, x)));
+      const puntos = comunes.reduce((a, t) => a + idf(t), 0);
+      if (puntos >= SA_MIN_PUNTOS && comunes.some(t => idf(t) >= SA_ESPECIFICA)) out.push([puntos, s]);
+    }
+    return out.sort((a, b) => b[0] - a[0]).map(x => x[1]);
+  }
+  // Bajo una respuesta: si hay una señal vigente que trata lo que se preguntó, lo avisa aparte, fuera del respaldo.
+  function avisoSenales(entry, r, q) {
+    const hay = senalesRelevantes(q, r);
     if (!hay.length) return;
     const s = hay[0], el = document.createElement("div"); el.className = "sa";
-    el.innerHTML = `<b>🐎 Señal reciente · fuera del respaldo</b><span>${hay.length > 1 ? `${hay.length} hechos nuevos` : "Un hecho nuevo"} sobre «${esc(etiq(s))}», publicado ${hace(s.edad)}: ${esc(s.que.split(/(?<=\.)\s/)[0])}</span><button type="button" class="ghost">VER EN SEÑALES</button>`;
+    el.innerHTML = `<b>🐎 Señal reciente · fuera del respaldo</b><span>${hay.length > 1 ? `${hay.length} hechos nuevos` : "Un hecho nuevo"} sobre lo que preguntaste, publicado ${hace(s.edad)}: ${esc(s.que.split(/(?<=\.)\s/)[0])}</span><button type="button" class="ghost">VER EN SEÑALES</button>`;
     el.querySelector("button").addEventListener("click", () => verSenal(s.id, true));
     entry.box.after(el);
   }
@@ -2243,7 +2267,7 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     const previa = toks(q).length < 4 ? turns.filter(t => t.role === "user").slice(-1).map(t => t.q).join(" ") : "";
     const r = retrieve(ampliarDiseno(ampliarIA(q)) + " " + previa);
     evidence(entry.ev, r, r.salto2?.length ? `${r.salto2.length} puente(s) de 2.º salto` : "");
-    avisoSenales(entry, r);
+    avisoSenales(entry, r, q);
     if (!sampleChecked) { try { sample = await window.claude?.use?.("sample"); } catch { sample = null; } sampleChecked = true; try { toolsOk = !!(sample && (await sample.limits()).tools); } catch { toolsOk = false; } }
     if (!sample) { offline(entry, r, "Para que Mu redacte una respuesta, abre esta página en claude.ai con tu sesión iniciada."); listo(); return; }
     const estado = (CORPUS.estado.lineas || []).join(" / ");

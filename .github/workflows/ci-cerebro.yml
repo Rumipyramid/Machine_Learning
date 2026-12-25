@@ -141,3 +141,4 @@ jobs:
           python3 research/grafo/preguntar/build_corpus.py
           python3 research/grafo/preguntar/prueba_criterio.py
           node research/grafo/preguntar/prueba_patron_afin.cjs
+          node research/grafo/preguntar/prueba_senal_relevante.cjs

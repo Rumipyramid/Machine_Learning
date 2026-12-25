@@ -425,8 +425,13 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
   (2026-12-14, vista previa): se pasa de una a otra deslizando con el dedo, con ◀ ▶, con los puntos o con las flechas
   del teclado; primero las vigentes y al final las que ya no cuentan; los días se recalculan en el navegador con la fecha
   de hoy. Las que ya no cuentan salen en un bloque aparte, «Fuera de vigencia», con su estado (reemplazada, vencida,
-  retirada por la guardia o descartada); nunca entran al aviso bajo una respuesta. Bajo una respuesta que buscó en un
-  nodo con señales vigentes sale un aviso de borde discontinuo («fuera del respaldo») que lleva al panel. **Después de
+  retirada por la guardia o descartada); nunca entran al aviso bajo una respuesta. Bajo una respuesta sale un aviso de
+  borde discontinuo («fuera del respaldo») que lleva al panel **solo si una señal vigente trata lo que se preguntó**
+  (regla del usuario, 2026-12-25: "en esta sección solo debe aparecer una señal si es relevante para la pregunta"):
+  `senalesRelevantes()` en `index.html` pide que su nodo esté entre los que la búsqueda eligió de entrada y que comparta
+  con la pregunta palabras que pesan (al menos una específica, rara en el cerebro); si ninguna pasa, no sale nada.
+  Antes bastaba con el mismo nodo y salía la primera de la lista. Prueba: `preguntar/prueba_senal_relevante.cjs` (en CI;
+  con preguntas como argumentos muestra la regla vieja frente a la nueva). **Después de
   cada guardado** (regla del usuario, 2026-12-25: los patrones se actualizan solos con cada señal), la sesión que guarda
   pone al día Pregúntale a Mu: `python research/grafo/preguntar/build_corpus.py`, baja el `mu-corpus.json` en vivo del
   artefacto, corre `python research/grafo/preguntar/parchar_senales.py <en_vivo.json> <salida.json>` (cambia solo
