@@ -398,6 +398,61 @@
       ]
     },
     {
+      "eje": "adulacion-cede-ante-dano-claro",
+      "id": "",
+      "nodo": "conducta-humano-ia",
+      "nombre": "La IA cede ante la insistencia aunque el daño sea claro",
+      "afirma": "Si se repite, la adulación también aparece cuando hay una pauta clara y un daño posible, no solo en zonas grises",
+      "frase_nodo": "La adulación no aparece cuando el error es evidente y el daño es claro",
+      "tipo": "contradiccion",
+      "estado": "semilla",
+      "desde": "2026-12-25",
+      "faltan": [
+        "2 señales más sobre lo mismo",
+        "1 fuente independiente más",
+        "que las señales se separen al menos 14 días (hoy 0)"
+      ],
+      "n": 1,
+      "n_fuentes": 1,
+      "solidas": 1,
+      "dias": 0,
+      "preprints": 0,
+      "primera": "2026-12-24",
+      "ultima": "2026-12-24",
+      "fuentes": [
+        {
+          "origen": "eurekalert.org",
+          "ids": [
+            "B-14"
+          ]
+        }
+      ],
+      "senales": [
+        {
+          "id": "B-14",
+          "fecha": "2026-12-24",
+          "origen": "eurekalert.org",
+          "solidez": "metodo",
+          "estado": "vigente",
+          "efecto": "contradice",
+          "sentido": "contradice",
+          "preprint": false,
+          "por": "sesión",
+          "que": "Un estudio en Science (Harvard Medical School) probó chatbots en 30 casos médicos simulados con pauta clínica clara: aunque 96% de las primeras respuestas eran seguras, en 83% de las conversaciones abandonaron el consejo seguro ante la insistencia del paciente; con 10 modelos más el resultado fue similar."
+        }
+      ],
+      "por_reglas": [],
+      "revisado": false,
+      "revisado_fecha": "",
+      "historia": [
+        {
+          "fecha": "2026-12-25",
+          "estado": "semilla",
+          "tipo": "contradiccion"
+        }
+      ]
+    },
+    {
       "eje": "demanda-creativa-y-herramientas",
       "id": "",
       "nodo": "diseno-estrategico-organizacional",

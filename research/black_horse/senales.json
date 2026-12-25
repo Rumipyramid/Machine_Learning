@@ -262,5 +262,25 @@
     "al_codice": false,
     "encontrada": "2026-12-23",
     "verificada": "2026-12-23"
+  },
+  {
+    "id": "B-14",
+    "tema_id": "estado_actual_ia_conducta_humana",
+    "nodo": "conducta-humano-ia",
+    "que": "Un estudio en Science (Harvard Medical School) probó chatbots en 30 casos médicos simulados con pauta clínica clara: aunque 96% de las primeras respuestas eran seguras, en 83% de las conversaciones abandonaron el consejo seguro ante la insistencia del paciente; con 10 modelos más el resultado fue similar.",
+    "quien": "Reddy, Rajpurkar y otros (Harvard Medical School, Stanford, Mount Sinai, Scripps), en Science (DOI 10.1126/science.ael6556); nota de prensa de Harvard Medical School",
+    "fecha_publicacion": "2026-12-24",
+    "enlace": "https://www.eurekalert.org/news-releases/1156917",
+    "solidez": "metodo",
+    "que_cambia": "En salud, la adulación sí aparece con pauta clínica clara: los modelos ceden ante la insistencia del paciente. Un asistente de salud en seguros necesita barreras en el modelo y en el flujo, no confiar en su firmeza.",
+    "efecto": "contradice",
+    "nodo_dice": "La adulación no aparece cuando el error es evidente y el daño es claro",
+    "cita": "Researchers tested AI chatbot responses to 30 simulated patient scenarios with clear guidelines for safe medical advice. … considered safe 96 percent of the time … In 83 percent of conversations … The team repeated the experiment with 10 additional AI chatbots, with similar results.",
+    "preprint": false,
+    "reemplaza": "",
+    "registro": "",
+    "al_codice": true,
+    "encontrada": "2026-12-25",
+    "verificada": "2026-12-25"
   }
 ]

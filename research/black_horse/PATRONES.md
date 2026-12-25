@@ -52,12 +52,13 @@ Ninguno.
 
 Ninguno.
 
-## Semillas (5)
+## Semillas (6)
 
 Ejes con una sola señal: todavía no comparan nada.
 
 - Cuánto persuade una conversación con IA (B-2)
 - Cómo se usa la IA pesa más que cuánto se usa para el bienestar (B-4)
+- La IA cede ante la insistencia aunque el daño sea claro (B-14)
 - La demanda de trabajo creativo y de sus herramientas (B-3)
 - Las empresas líderes en diseño siguen rindiendo más (B-10)
 - Usar la IA no es pagarla (B-5)

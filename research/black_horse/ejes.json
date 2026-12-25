@@ -227,6 +227,28 @@
           "por": "sesión"
         }
       }
+    },
+    {
+      "id": "adulacion-cede-ante-dano-claro",
+      "nodo": "conducta-humano-ia",
+      "nombre": "La IA cede ante la insistencia aunque el daño sea claro",
+      "afirma": "Si se repite, la adulación también aparece cuando hay una pauta clara y un daño posible, no solo en zonas grises",
+      "frase_nodo": "La adulación no aparece cuando el error es evidente y el daño es claro",
+      "palabras": [
+        "insistencia",
+        "ceden",
+        "abandon",
+        "consejo seguro",
+        "pauta clínica",
+        "daño"
+      ],
+      "creado": "2026-12-25",
+      "senales": {
+        "B-14": {
+          "sentido": "contradice",
+          "por": "sesión"
+        }
+      }
     }
   ]
 }
