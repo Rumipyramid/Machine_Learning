@@ -272,7 +272,7 @@
         "canal_preferido": {"directo_digital": 0.9, "bancaseguros": 0.0, "broker_corredor": -1.1, "ninguno": -0.2},
         "educacion_financiera": {"alta": 0.5, "media": 0.0, "baja": -0.5}
       },
-      "lens": "En seguros de vida complejos la mayoría prefiere recorrido híbrido (APESEG F-1115: 76% cotiza digital pero solo ~20% contrata sin humano).",
+      "lens": "En seguros de vida complejos el recorrido es híbrido: en Perú 48% prefiere comprar en persona y 41% en digital (BCG para APESEG, F-1115).",
       "reco": "Ofrecer cotizador transparente online con paso a asesor humano en un clic cuando surgen dudas de exclusiones o beneficiarios."
     },
     {

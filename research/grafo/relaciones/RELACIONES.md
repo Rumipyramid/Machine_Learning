@@ -14,7 +14,7 @@
 | Barridos | 132 |
 | Entidades | 2279 |
 | Relaciones | 2386 |
-| Nivel de lectura | abstract 1430 · ficha 947 · completa 9 |
+| Nivel de lectura | abstract 1429 · ficha 946 · completa 11 |
 | Fuerza de las afirmaciones | descriptiva 1375 · observacional 369 · causal 324 · teorica 318 |
 
 ## 2. Relaciones por tipo
@@ -720,7 +720,7 @@
 | Presupuesto participativo municipal | F-1043, F-1044 |
 | Diseño participativo de sistemas de IA y aprendizaje automático | F-1046, F-1047 |
 | Penetración de seguros en Latinoamérica (3,2% del PBI en 2024) | F-1063, F-1064 |
-| Confianza de los peruanos en las aseguradoras | F-1065, F-1115 |
+| Confianza de los peruanos en las aseguradoras | F-1115, F-1128 |
 | Efecto de progreso dotado (avance inicial artificial hacia la meta) | F-1066, F-1067 |
 | Retención de clientes en programas de retail | F-1067, F-1092 |
 | Bajar de nivel a un cliente en un programa jerárquico (customer demotion) | F-1077, F-1078 |
@@ -1252,9 +1252,9 @@
 - **Menor variación entre encuestados sintéticos que entre personas** —contradice→ **Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística** (F-1061, observacional) · **estado: refutacion_directa**
   - Coinciden ~79% con elecciones de marca reales, pero sobreestiman actitudes positivas y muestran menos variación que las personas.
   - *Resolución (2026-10-25):* Con menos variación y sesgo positivo frente a personas (F-1061), y lo que ya sostienen las fuentes A del nodo de convergencia, las muestras sintéticas no reemplazan encuestas para inferencia estadística.
-- **Confianza de los peruanos en las aseguradoras** —contradice→ **La confianza plena en aseguradoras en Perú ronda 23-25%** (F-1065, descriptiva) · **estado: alcance_distinto**
-  - Una encuesta de Ipsos citada en prensa da solo 14% de confianza en las aseguradoras, por debajo del 23-25% que el cerebro usaba sin fuente.
-  - *Resolución (2026-11-30):* Miden constructos y muestras distintas: estudios sectoriales del consumidor asegurador (APESEG, F-1115) evalúan vínculo y elección dentro de la categoría, mientras el 14% de Ipsos en prensa (F-1065) sale de un barómetro general de instituciones; ambos coinciden en confianza minoritaria.
+- **Confianza de los peruanos en las aseguradoras** —contradice→ **La confianza plena en aseguradoras en Perú ronda 23-25%** (F-1128, descriptiva) · **estado: alcance_distinto**
+  - El gerente de Interseguro dijo en Gestión (junio de 2023) que, según Ipsos, solo 14% de los peruanos confía en las aseguradoras; por debajo del 23-25% que el cerebro usaba sin fuente. Sin estudio original.
+  - *Resolución (2026-11-30):* Miden constructos y muestras distintas: estudios sectoriales del consumidor asegurador (APESEG, F-1115) evalúan vínculo y elección dentro de la categoría, mientras el 14% de Ipsos sale de la cita de un ejecutivo en prensa (F-1128), sin estudio original; ambos coinciden en confianza minoritaria.
 - **Gamificación** —refuta→ **Las mecánicas de gamificación e insignias elevan las ventas de retail de forma consistente** (F-1082, causal) · **estado: alcance_distinto**
   - Högberg, Shams & Wästlund (JRCS 2019, RCT en supermercado): la publicidad móvil gamificada tuvo efecto nulo sobre la elección de productos objetivo.
   - *Resolución (2026-11-30):* En retail no hay efecto universal de la gamificación: funciona con estatus competitivo en un centro comercial asiático (F-1071), pero da nulo en publicidad gamificada en supermercado (F-1082) y en insignias simples de un e-tailer europeo (F-1084). Depende de la mecánica y del contexto.

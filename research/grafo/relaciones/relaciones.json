@@ -2617,7 +2617,7 @@
    "tipo": "afirmacion",
    "grado": 1,
    "fuentes": [
-    "F-1065"
+    "F-1128"
    ]
   },
   {
@@ -6342,8 +6342,8 @@
    "tipo": "resultado",
    "grado": 2,
    "fuentes": [
-    "F-1065",
-    "F-1115"
+    "F-1115",
+    "F-1128"
    ]
   },
   {
@@ -16601,7 +16601,7 @@
   },
   {
    "id": "preferencia_hibrida_seguros_peru",
-   "nombre": "Preferencia híbrida en seguros en Perú (76% cotiza digital, ~20% contrata digital)",
+   "nombre": "Preferencia híbrida en seguros en Perú (48% prefiere comprar en persona, 41% en digital)",
    "tipo": "resultado",
    "grado": 1,
    "fuentes": [
@@ -49824,9 +49824,9 @@
    "s": "confianza_aseguradoras_peru",
    "p": "contradice",
    "o": "c_confianza_peru_23_25",
-   "f": "F-1065",
-   "apoyo": "Una encuesta de Ipsos citada en prensa da solo 14% de confianza en las aseguradoras, por debajo del 23-25% que el cerebro usaba sin fuente.",
-   "lectura": "ficha",
+   "f": "F-1128",
+   "apoyo": "El gerente de Interseguro dijo en Gestión (junio de 2023) que, según Ipsos, solo 14% de los peruanos confía en las aseguradoras; por debajo del 23-25% que el cerebro usaba sin fuente. Sin estudio original.",
+   "lectura": "completa",
    "fuerza": "descriptiva",
    "fecha": "2026-10-25",
    "clase": "evidencia"
@@ -50581,8 +50581,8 @@
    "p": "asocia_con",
    "o": "preferencia_hibrida_seguros_peru",
    "f": "F-1115",
-   "apoyo": "APESEG (2022-2023): 43% prioriza confianza en la aseguradora al elegir, y aunque 76% cotiza online solo ~20% contrata por vía digital.",
-   "lectura": "abstract",
+   "apoyo": "BCG para APESEG (480 clientes peruanos, abril de 2023): confianza, precio y cobertura son los factores de compra, y 48% prefiere comprar en persona frente a 41% en digital.",
+   "lectura": "completa",
    "fuerza": "descriptiva",
    "fecha": "2026-11-30",
    "clase": "efecto"

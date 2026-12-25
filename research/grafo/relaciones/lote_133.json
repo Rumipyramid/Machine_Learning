@@ -20,7 +20,7 @@
   },
   {
    "id": "preferencia_hibrida_seguros_peru",
-   "nombre": "Preferencia híbrida en seguros en Perú (76% cotiza digital, ~20% contrata digital)",
+   "nombre": "Preferencia híbrida en seguros en Perú (48% prefiere comprar en persona, 41% en digital)",
    "tipo": "resultado"
   }
  ],
@@ -66,8 +66,8 @@
    "p": "asocia_con",
    "o": "preferencia_hibrida_seguros_peru",
    "f": "F-1115",
-   "apoyo": "APESEG (2022-2023): 43% prioriza confianza en la aseguradora al elegir, y aunque 76% cotiza online solo ~20% contrata por vía digital.",
-   "lectura": "abstract",
+   "apoyo": "BCG para APESEG (480 clientes peruanos, abril de 2023): confianza, precio y cobertura son los factores de compra, y 48% prefiere comprar en persona frente a 41% en digital.",
+   "lectura": "completa",
    "fuerza": "descriptiva"
   }
  ],

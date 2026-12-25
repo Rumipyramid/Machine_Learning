@@ -729,14 +729,12 @@ agente, no lo reemplaza (F-360). Contraejemplo adicional dentro del propio ledge
 trayectoria de loss ratio de Lemonade (166%→86%→~90%, 2017-2022) muestra que digitalizar
 sin potenciar el juicio humano no resolvió la economía del seguro años después del IPO
 (F-361, cifra sin fuente primaria confirmada — tratar como dirección, no dato exacto).
-**Primer dato peruano (2026-12-01):** los estudios gremiales de APESEG (F-1115, 🔵B) dicen que el 76% de
-los consumidores cotiza en canales digitales, pero solo ~20% contrata por ahí; y que la confianza en la
-aseguradora es el primer factor de compra (43%), por encima del precio (40%) y la cobertura (32%). Es la
-misma forma del embudo que el resto de la tesis describe en otros mercados: lo digital abre la conversación,
-la confianza la cierra. Dos cautelas: la ficha mezcla un estudio peruano (2022) y uno regional (2023), así que
-no todas las cifras son solo de Perú; y la fuente es el gremio de las aseguradoras, que tiene interés en el
-canal intermediado. **Jugada:** medir la conversión por tramo (cotiza digital → contacto humano → contrata),
-no la conversión digital pura; un 20% de cierre digital no es fracaso del canal, es su función.
+**Primer dato peruano (2026-12-01; corregido el 2026-12-25):** el dato que se usó aquí (76% cotiza en digital, ~20%
+contrata así; la confianza como primer factor de compra con 43%) no está en el estudio de BCG que publica APESEG
+(F-1115, 🔵B), que se leyó completo. Ese estudio pone confianza, precio y cobertura como los tres factores de compra, sin
+que se vea cuál pesa más, y halla que 85% recomienda a su aseguradora pero solo 45% le es fiel. El dato de canal leído
+completo está más abajo. **Jugada:** medir la conversión por tramo (cotiza digital → contacto humano → contrata), no la
+conversión digital pura.
 - **Evidencia:** F-1115 (🔵B, APESEG, primer dato de Perú sobre recorrido híbrido), F-180 (🟢A, marco causal), F-191 (🔵B, confianza+complejidad), F-192
   (⚠️ no verificado, tratar con cautela), F-181 a F-186, F-189, F-190 (🟡C/🟠D, datos de
   negocio convergentes de 3 mercados independientes), F-183 (🟡C, falla de reclamos

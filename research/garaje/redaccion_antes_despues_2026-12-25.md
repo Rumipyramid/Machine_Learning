@@ -1,5 +1,7 @@
 # Redacción de Mu: antes y después del ajuste del 2026-12-25
 
+> ⚠️ Nota del 2026-12-25: las respuestas de abajo citan el 43% de APESEG como primer factor de compra; esa cifra no está en el estudio leído completo (F-1115, corregida con autorización del usuario). Se conservan tal cual como registro de lo que Mu respondió.
+
 Regla nueva (pedido del usuario, 2026-12-25): Mu entrega lo ya razonado, no su proceso. La firmeza va en una sola
 frase breve de la apertura y en el verbo de cada afirmación; todo grupo, causa u opción que nombra se desarrolla
 (quiénes son, qué los distingue y qué hacer con cada uno). Cambios en `research/grafo/preguntar/index.html`: reglas 4

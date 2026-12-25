@@ -1,5 +1,7 @@
 # Redacción de Mu: claridad antes que brevedad (2026-12-25, tarde)
 
+> ⚠️ Nota del 2026-12-25: las respuestas de abajo citan el 43% de APESEG como primer factor de compra; esa cifra no está en el estudio leído completo (F-1115, corregida con autorización del usuario). Se conservan tal cual como registro de lo que Mu respondió.
+
 Pedido del usuario (2026-12-25): «Necesito que sea más claro con su forma de redactar. Puedes agregar un poco de
 extensión a cambio de que recuperemos claridad y que sea más sencillo de entender», y revisar el sistema de
 razonamiento y síntesis.
