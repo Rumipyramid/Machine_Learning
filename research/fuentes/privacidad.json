@@ -332,6 +332,18 @@
       "riesgo": "medio",
       "alcance": "secciones",
       "motivo": "Desk research con fuentes públicas, pero el encargo, las preguntas para el campo y la lectura de hipótesis vienen del estudio interno de RIMAC."
+    },
+    {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-16_entrevista_ejecutiva-corredores.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC con nombres de brokers y clientes, montos de cuentas, circuitos internos de emisión, renovación, cobranza y anulación, y casos de asegurados en implementación."
+    },
+    {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-17_entrevista_ejecutiva-comercial-corredores.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC con nombres de brokers, clientes y clínicas, juicios sobre áreas y gerencias, permisos comerciales entre brokers, desfase de la data de siniestralidad y factores de renovación."
     }
   ],
   "revisados_sin_riesgo_alto": [
