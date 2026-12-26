@@ -427,6 +427,7 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
 .sn-h{background:transparent;color:var(--fg);padding:14px 16px 12px}
 .sn-h h2{font:800 clamp(28px,5.5vw,40px)/1 var(--display);letter-spacing:-.025em}
 #senales .sn-h{border-bottom:6px solid var(--sn-am)}
+.sn-ico{display:inline-block;width:.82em;height:.82em;margin-left:.28em;vertical-align:-.08em;flex:none;overflow:visible}
 .sn-in{padding:10px 16px}
 .sn-temas button{font-size:12px;font-weight:500}
 .sn-temas button i{font:700 15px var(--display)}
@@ -587,7 +588,7 @@ details.dd summary{font-size:16px;letter-spacing:.01em;padding:10px 14px}
   <div id="thread"></div>
 
   <section class="sn" id="senales" aria-labelledby="sn-t" hidden>
-    <div class="sn-h"><h2 id="sn-t" tabindex="-1">SEÑALES</h2><span id="sn-n">—</span></div>
+    <div class="sn-h"><h2 id="sn-t" tabindex="-1">SEÑALES<svg class="sn-ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="2.4 3.2"/><circle cx="24" cy="24" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="24" cy="24" r="3.4" fill="currentColor"/><circle cx="24" cy="6" r="3.2" fill="currentColor"/><circle cx="39.6" cy="33" r="3.2" fill="currentColor"/><circle cx="8.4" cy="33" r="3.2" fill="currentColor"/><path d="M24 15V9.2M31.8 28.5l5 2.9M16.2 28.5l-5 2.9" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></h2><span id="sn-n">—</span></div>
     <p class="sn-in">Hechos recientes que <b>Black Horse</b> busca cada 2 días sobre lo que más se le pregunta a Mu. <b>No respaldan respuestas</b>: avisan qué podría cambiar. A los 60 días de publicada, si otra la reemplaza o si se descarta, una señal deja de contar para Mu y pasa al banco: no se borra.</p>
     <div class="sn-temas" id="sn-temas" role="group" aria-label="Banco de señales por tema"></div>
     <div class="sn-det" id="sn-det"></div>
@@ -2031,10 +2032,13 @@ ${B.camino.map(c => "- " + c).join("\n") || "(ninguno)"}`;
     // Las que vencieron desde que se armó el corpus pasan al banco aquí mismo, con la fecha en que salieron.
     const vencidas = todas.filter(s => s.quedan <= 0).map(s => ({ ...s, estado: "vencida", estado_fecha: new Date(s.sale).toISOString().slice(0, 10), reemplazada_por: "", motivo: "" }));
     S.banco = vencidas.concat((S.banco || []).map(conEdad)).sort((a, b) => (b.estado_fecha || b.fecha_publicacion).localeCompare(a.estado_fecha || a.fecha_publicacion));
+    // Solo los temas con una o más señales (pedido del usuario, 2026-12-26); el resto se cuenta como vigilado.
+    const vigilados = S.vigilados || (S.temas || []).length;
+    S.temas = (S.temas || []).filter(t => S.lista.some(s => s.tema_id === t.tema_id) || S.banco.some(s => s.tema_id === t.tema_id));
     SN.d = S; SN.lista = S.lista; SN.banco = S.banco;
     $("#senales").hidden = false;
     const nt = new Set(S.lista.map(s => s.tema_id)).size, nb = S.banco.length;
-    $("#sn-n").textContent = (S.lista.length ? `${S.lista.length} vigente${S.lista.length > 1 ? "s" : ""} · ${nt} tema${nt > 1 ? "s" : ""}` : "sin señales vigentes") + (nb ? ` · ${nb} fuera de vigencia` : "") + ` · ${S.temas.length} vigilados`;
+    $("#sn-n").textContent = (S.lista.length ? `${S.lista.length} vigente${S.lista.length > 1 ? "s" : ""} · ${nt} tema${nt > 1 ? "s" : ""}` : "sin señales vigentes") + (nb ? ` · ${nb} fuera de vigencia` : "") + ` · ${vigilados} temas vigilados`;
     SN.sel = S.lista[0]?.id || "";
     pintarSenales();
   }

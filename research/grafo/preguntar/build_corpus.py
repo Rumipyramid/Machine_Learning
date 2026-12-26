@@ -162,7 +162,13 @@ def senales_panel(titulos):
                             if (s.get("integrada") or {}).get("ficha") else None)}
              for s in todas if not s["cuenta_para_mu"] and s.get("tema_id")]
     out_b.sort(key=lambda s: (s["estado_fecha"] or s["fecha_publicacion"], s["id"]), reverse=True)
-    return {"ventana": ventana, "temas": out_t, "lista": out_s, "banco": out_b, "patrones": patrones_panel(titulos)}
+    # En el panel solo salen los temas en los que Black Horse ya encontró una o más señales (pedido del usuario,
+    # 2026-12-26); los demás siguen en su rotación y solo se cuentan como vigilados.
+    con_senal = {s["tema_id"] for s in todas if s.get("tema_id")}
+    vigilados = len(out_t)
+    out_t = [t for t in out_t if t["tema_id"] in con_senal]
+    return {"ventana": ventana, "temas": out_t, "vigilados": vigilados, "lista": out_s, "banco": out_b,
+            "patrones": patrones_panel(titulos)}
 
 
 def patrones_al_dia():
