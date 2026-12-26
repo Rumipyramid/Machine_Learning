@@ -377,8 +377,10 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
   temas del backlog (ninguno sale: el que ya estaba y no aparece se conserva con sus conteos). Cada tema tiene un
   intervalo ideal entre búsquedas, 2 × (puntaje del más consultado / su puntaje)^0,75 días, entre 2 y 30 (puntaje =
   consultas + consultas de los últimos 60 días). Cada corrida, `turno` toma los 4 temas más atrasados frente a su
-  intervalo (un tema nunca buscado va primero). En la práctica los más consultados se buscan cada ~4 días y los de una
-  sola consulta cada ~30; `turno --simular 120` lo muestra con los datos del día. La sesión que guarda cada entrega
+  intervalo (un tema nunca buscado va primero). **Solo entran a la rotación los temas con 3 consultas o más** (regla del
+  usuario, 2026-12-26: "Pongamos un umbral de mínimo 3 consultas sobre el tema para que black horse busque"); los demás
+  siguen en `temas.json` sin intervalo y entran solos al llegar a 3. Con los datos del 2026-12-26 quedan 9 temas: los
+  más consultados se buscan cada 2 o 3 días y los de 3 consultas cada ~10; `turno --simular 120` lo muestra. La sesión que guarda cada entrega
   regenera `temas.json` desde la base de Pregúntale a Mu, así que la rutina siempre lee una lista de hace 2 días o
   menos; `turno` avisa si tiene más de 7. Si un tema no tiene nodo en las consultas, el nodo sale por palabras y el
   turno pide confirmarlo.

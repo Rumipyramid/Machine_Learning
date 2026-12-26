@@ -513,7 +513,7 @@ def rutinas(archivo):
     # esperan hasta 30 días). Solo es amenaza el tema que se pasó de 2,5 veces su intervalo (mínimo 10 días).
     temas_bh = {f["tema_id"]: f for f in json.loads(leer(RES / "black_horse/temas.json") or "{}").get("temas", [])}
     limite = lambda t: max(10, round(2.5 * (temas_bh.get(t, {}).get("intervalo") or 4)))
-    viejos = [t for t, f in bus.items() if t in temas_bh and (dias(f) or 0) > limite(t)]
+    viejos = [t for t, f in bus.items() if (temas_bh.get(t) or {}).get("intervalo") and (dias(f) or 0) > limite(t)]
     if viejos:
         R.amenaza("rutinas", "baja", f"{len(viejos)} temas de Black Horse llevan más de lo previsto sin búsqueda",
                   ", ".join(f"{t} ({bus[t]}, toca cada {temas_bh[t].get('intervalo')} días)" for t in viejos),

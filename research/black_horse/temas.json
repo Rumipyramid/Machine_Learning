@@ -145,7 +145,7 @@
       "puntaje": 4,
       "nodo": "diseno-servicios-politicas-salud",
       "nodo_por": "consultas",
-      "intervalo": 7,
+      "intervalo": null,
       "core": "diseño",
       "core_por": "su nodo (diseno-servicios-politicas-salud)",
       "core_estado": "core"
@@ -199,7 +199,7 @@
       "puntaje": 2,
       "nodo": "fenomenos-psicologicos",
       "nodo_por": "consultas",
-      "intervalo": 12,
+      "intervalo": null,
       "core": "conducta",
       "core_por": "su nodo (fenomenos-psicologicos)",
       "core_estado": "core"
@@ -217,7 +217,7 @@
       "puntaje": 2,
       "nodo": "diseno-producto-digital",
       "nodo_por": "consultas",
-      "intervalo": 12,
+      "intervalo": null,
       "core": "diseño",
       "core_por": "su nodo (diseno-producto-digital)",
       "core_estado": "core"
@@ -235,7 +235,7 @@
       "puntaje": 2,
       "nodo": "palancas-captura-valor-seguros",
       "nodo_por": "consultas",
-      "intervalo": 12,
+      "intervalo": null,
       "core": "seguros",
       "core_por": "su nodo (palancas-captura-valor-seguros)",
       "core_estado": "core"
@@ -253,7 +253,7 @@
       "puntaje": 2,
       "nodo": "innovacion-evidencia",
       "nodo_por": "consultas",
-      "intervalo": 12,
+      "intervalo": null,
       "core": "diseño",
       "core_por": "su nodo (innovacion-evidencia)",
       "core_estado": "core"
@@ -271,7 +271,7 @@
       "puntaje": 2,
       "nodo": "salud-colectiva-que-funciona",
       "nodo_por": "consultas",
-      "intervalo": 12,
+      "intervalo": null,
       "core": "seguros",
       "core_por": "su nodo (salud-colectiva-que-funciona)",
       "core_estado": "core"
@@ -289,7 +289,7 @@
       "puntaje": 2,
       "nodo": "tendencias-diseno-innovacion",
       "nodo_por": "palabras del tema",
-      "intervalo": 12,
+      "intervalo": null,
       "core": "fuera",
       "core_por": "",
       "core_estado": "fuera"
@@ -307,7 +307,7 @@
       "puntaje": 1,
       "nodo": "conciencia-cuantica",
       "nodo_por": "consultas",
-      "intervalo": 21,
+      "intervalo": null,
       "core": "fuera",
       "core_por": "",
       "core_estado": "fuera"
@@ -325,7 +325,7 @@
       "puntaje": 1,
       "nodo": "fenomeno-el-nino-impacto-personas",
       "nodo_por": "palabras del tema",
-      "intervalo": 21,
+      "intervalo": null,
       "core": "fuera",
       "core_por": "",
       "core_estado": "fuera"
@@ -343,7 +343,7 @@
       "puntaje": 1,
       "nodo": "diseno-estrategico-organizacional",
       "nodo_por": "palabras del tema",
-      "intervalo": 21,
+      "intervalo": null,
       "core": "seguros",
       "core_por": "su nombre (seguros)",
       "core_estado": "core"
@@ -361,7 +361,7 @@
       "puntaje": 1,
       "nodo": "fenomeno-el-nino-impacto-personas",
       "nodo_por": "consultas",
-      "intervalo": 21,
+      "intervalo": null,
       "core": "seguros",
       "core_por": "su nombre (seguros)",
       "core_estado": "core"

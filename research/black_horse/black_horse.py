@@ -49,7 +49,8 @@ pregunta a mu dándole prioridad a los más consultados"): cada tema tiene un in
 cuanto menos se consulta: 2 × (puntaje del más consultado / su puntaje)^0,75 días, entre 2 y 30 (puntaje = consultas +
 consultas de los últimos 60 días). Cada corrida toma los k temas más atrasados frente a su intervalo; un tema nunca
 buscado va primero. Así los más consultados se buscan casi en cada corrida y los poco consultados igual entran cada
-tanto. La sesión que guarda cada entrega regenera temas.json desde la base de Pregúntale a Mu.
+tanto. Solo entran a la rotación los temas con 3 consultas o más (2026-12-26); los demás siguen en temas.json y entran
+solos al llegar a 3. La sesión que guarda cada entrega regenera temas.json desde la base de Pregúntale a Mu.
 
 CORE (pedido de Alejandro, 2026-12-26: "si algún tema que está por fuera de esos parámetros es muy recurrente en las
 consultas, en el backlog de temas, debemos evaluar sumarlo también al core de temáticas de Mu"): core.json dice qué es
@@ -111,7 +112,8 @@ VENTANA = 60          # días: una señal más vieja no entra, y sale de Mu al c
 MAX_DIA = 5           # señales guardadas por día, como máximo
 PRINCIPALES = 5       # temas que se muestran como principales (todos los del backlog entran a la rotación)
 CADA = 2              # días entre corridas de la rutina
-POR_CORRIDA = 4       # temas que busca cada corrida (eran 3 de 5; con todo el backlog, 4 dejan que los poco consultados entren al menos cada 30 días)
+POR_CORRIDA = 4       # temas que busca cada corrida (eran 3 de 5)
+MIN_CONSULTAS = 3     # un tema entra a la rotación con 3 consultas o más (regla de Alejandro, 2026-12-26)
 INTERVALO_MAX = 30    # ningún tema espera más que esto, en teoría
 EXPONENTE = 0.75     # cuánto más esperan los temas poco consultados (con 4 temas por corrida: los más consultados cada ~4 días, los menos cada ~30)
 TEMAS_VIEJOS = 7      # días: si temas.json es más viejo, turno avisa
@@ -274,7 +276,8 @@ def cmd_temas(a):
     print(f"ok: {len(top)} temas en la rotación ({origen})")
     for i, f in enumerate(top, 1):
         rec = "sin fechas en la foto" if f["recientes"] is None else f"{f['recientes']} en {VENTANA} días"
-        print(f"  {i}. {f['tema']} · {f['consultas']} consultas ({rec}) · cada {f['intervalo']} días · nodo {f['nodo']}"
+        cada = f"cada {f['intervalo']} días" if f["intervalo"] else f"fuera de la rotación (menos de {MIN_CONSULTAS} consultas)"
+        print(f"  {i}. {f['tema']} · {f['consultas']} consultas ({rec}) · {cada} · nodo {f['nodo']}"
               f" (por {f['nodo_por']})" + (" · conservado de la lista anterior" if f.get("conservado") else ""))
     nuevos = [f for f in top if f["core_estado"] == "candidato" and f["tema_id"] not in previos_cand]
     for f in [f for f in top if f["core_estado"] == "candidato"]:
@@ -283,17 +286,29 @@ def cmd_temas(a):
         print("avisar: sí (hay un candidato nuevo al core de Mu; decide Alejandro: core, lateral o descartado)")
 
 
+def en_rotacion(f):
+    """Black Horse busca un tema solo si tiene 3 consultas o más (pedido de Alejandro, 2026-12-26: "Pongamos un umbral
+    de mínimo 3 consultas sobre el tema para que black horse busque"). Los demás siguen en el backlog y entran solos."""
+    return (f.get("consultas") or 0) >= MIN_CONSULTAS
+
+
 def poner_intervalos(temas):
-    """Intervalo ideal entre búsquedas: CADA × (puntaje máximo / puntaje)^EXPONENTE, entre CADA y INTERVALO_MAX días."""
-    pmax = max([f.get("puntaje") or 0 for f in temas] + [1])
+    """Intervalo ideal entre búsquedas, solo para los temas en la rotación: CADA × (puntaje máximo / puntaje)^EXPONENTE,
+    entre CADA y INTERVALO_MAX días. Los que no están en la rotación quedan sin intervalo."""
+    rot = [f for f in temas if en_rotacion(f)]
+    pmax = max([f.get("puntaje") or 0 for f in rot] + [1])
     for f in temas:
+        if not en_rotacion(f):
+            f["intervalo"] = None
+            continue
         p = max(f.get("puntaje") or 0, 1)
         f["intervalo"] = max(CADA, min(INTERVALO_MAX, round(CADA * (pmax / p) ** EXPONENTE)))
     return temas
 
 
 def elegir(temas, buscado, dia, k):
-    """Los k temas más atrasados frente a su intervalo. Nunca buscado va primero; empate, más consultado."""
+    """Los k temas de la rotación más atrasados frente a su intervalo. Nunca buscado va primero; empate, más consultado."""
+    temas = [f for f in temas if f.get("intervalo")]
     def atraso(f):
         u = buscado.get(f["tema_id"])
         if not u:
@@ -312,7 +327,8 @@ def simular(temas, buscado, dias, k, desde=None):
             b[f["tema_id"]] = d.isoformat()
             if i >= calentar:
                 veces[f["tema_id"]] += 1
-    return {f["tema_id"]: (round(dias / veces[f["tema_id"]], 1) if veces[f["tema_id"]] else None) for f in temas}
+    return {f["tema_id"]: (round(dias / veces[f["tema_id"]], 1) if veces[f["tema_id"]] else None)
+            for f in temas if f.get("intervalo")}
 
 
 # ---------- core de Mu ----------
@@ -434,7 +450,8 @@ def cmd_turno(a):
     if t.get("fecha") and (hoy() - dt.date.fromisoformat(t["fecha"])).days > TEMAS_VIEJOS:
         print(f"AVISO: la lista de temas es del {t['fecha']}; nadie la regeneró desde la base de Pregúntale a Mu "
               "en más de una semana.\n")
-    temas = poner_intervalos([dict(f) for f in t["temas"]])
+    todos = poner_intervalos([dict(f) for f in t["temas"]])
+    temas = [f for f in todos if f["intervalo"]]
     if a.simular:
         frec = simular(temas, est, a.simular, a.k)
         print(f"En {a.simular} días, con {a.k} temas cada {CADA} días, cada tema se buscaría cada:")
@@ -445,7 +462,8 @@ def cmd_turno(a):
         return
     orden = elegir(temas, est, hoy(), a.k)
     vigentes = [s for s in senales() if s["fecha_publicacion"] >= (hoy() - dt.timedelta(days=VENTANA)).isoformat()]
-    print(f"Temas de hoy (de {len(temas)} en la rotación, según {t['origen']} del {t.get('fecha', '?')}):")
+    print(f"Temas de hoy (de {len(temas)} en la rotación, con {MIN_CONSULTAS} consultas o más; {len(todos) - len(temas)} "
+          f"temas del backlog esperan llegar a {MIN_CONSULTAS}; según {t['origen']} del {t.get('fecha', '?')}):")
     for f in orden:
         ya = [s for s in vigentes if s["tema_id"] == f["tema_id"]]
         print(f"\n- {f['tema']} ({f['tema_id']}) · nodo {f['nodo']} · {f.get('consultas', 0)} consultas · toca cada "

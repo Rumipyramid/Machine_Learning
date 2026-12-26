@@ -165,7 +165,7 @@ def senales_panel(titulos):
     # En el panel solo salen los temas en los que Black Horse ya encontró una o más señales (pedido del usuario,
     # 2026-12-26); los demás siguen en su rotación y solo se cuentan como vigilados.
     con_senal = {s["tema_id"] for s in todas if s.get("tema_id")}
-    vigilados = len(out_t)
+    vigilados = sum(1 for t in temas if _bh.en_rotacion(t))  # Black Horse busca solo los de 3 consultas o más
     out_t = [t for t in out_t if t["tema_id"] in con_senal]
     return {"ventana": ventana, "temas": out_t, "vigilados": vigilados, "lista": out_s, "banco": out_b,
             "patrones": patrones_panel(titulos)}
