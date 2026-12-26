@@ -10,7 +10,7 @@
   {
    "id": "carga-administrativa-seguros-salud",
    "type": "node",
-   "lines": 196,
+   "lines": 202,
    "cites": 31,
    "design": false
   },
@@ -122,8 +122,8 @@
   {
    "id": "glosario-seguro-vida-peru",
    "type": "node",
-   "lines": 221,
-   "cites": 8,
+   "lines": 228,
+   "cites": 10,
    "design": false
   },
   {
@@ -7468,7 +7468,7 @@
    "id": "F-800",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "Index Insurance for Developing Country Agriculture: A Reassessment (Annual Review of Resource Economics, 9:421-438)",
+   "titulo": "Index Insurance for Developing Country Agriculture: A Reassessment (Annual Review of Resource Economics, 9:421-438; DOI 10.1146/annurev-reso",
    "autor": "Carter, M.; de Janvry, A.; Sadoulet, E.; Sarris, A.",
    "anio": "2017",
    "huerfana": false
@@ -13030,7 +13030,7 @@
    "id": "F-1499",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "Patient administrative burden in the US health care system",
+   "titulo": "Patient administrative burden in the US health care system (DOI 10.1111/1475-6773.13861) — ⚠️ DOI agregado 2026-12-26 contra el resumen ofic",
    "autor": "Kyle MA, Frakt AB. Health Services Research 56(5):755-765",
    "anio": "2021",
    "huerfana": false
@@ -13401,6 +13401,42 @@
    "rigor": "C",
    "titulo": "Mind the Accuracy–Approval Gap: How Users Evaluate Sycophantic AI in Everyday Tasks",
    "autor": "Wajiha Naveed y Brandon Fain (Duke), preprint en arXiv",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1541",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Nudging Life Insurance Holdings in the Workplace (*Economic Inquiry* 55(2):951-981; DOI 10.1111/ecin.12390)",
+   "autor": "Harris, T. F.; Yelowitz, A. S.",
+   "anio": "2017",
+   "huerfana": false
+  },
+  {
+   "id": "F-1542",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "How Does Price Presentation Influence Consumer Choice? The Case of Life Insurance Products (*Journal of Risk and Insurance* 82(2):401-432; D",
+   "autor": "Huber, C.; Gatzert, N.; Schmeiser, H.",
+   "anio": "2015",
+   "huerfana": false
+  },
+  {
+   "id": "F-1543",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Price and Information Type in Life Microinsurance Demand: Experimental Evidence from Mexico (documento de trabajo, Financial Access Initiati",
+   "autor": "Bauchet, J.",
+   "anio": "2012",
+   "huerfana": true
+  },
+  {
+   "id": "F-1544",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Unshrouding Product-Specific Attributes Through Financial Education (*Journal of Development Economics* 178:103604; DOI 10.1016/j.jdeveco.20",
+   "autor": "Balakina, O.; Balasubramaniam, V.; Dimri, A.; Sane, R.",
    "anio": "2026",
    "huerfana": true
   }
@@ -23718,10 +23754,20 @@
    "s": "conducta-humano-ia",
    "t": "F-1531",
    "k": "cita"
+  },
+  {
+   "s": "glosario-seguro-vida-peru",
+   "t": "F-1541",
+   "k": "cita"
+  },
+  {
+   "s": "glosario-seguro-vida-peru",
+   "t": "F-1542",
+   "k": "cita"
   }
  ],
  "meta": {
-  "generado": "2026-12-25",
+  "generado": "2026-12-26",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -24278,6 +24324,16 @@
      "B": 15,
      "C": 27,
      "D": 3
+    }
+   },
+   {
+    "fecha": "2026-12-26",
+    "nuevas": 4,
+    "acumuladas": 1462,
+    "AB": 3,
+    "rigor": {
+     "A": 3,
+     "C": 1
     }
    }
   ],
@@ -30240,7 +30296,46 @@
      "cites": 523
     },
     "fecha": "2026-12-25",
-    "commit": "cba4022",
+    "commit": "4e8df00",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1462,
+    "rigor": {
+     "B": 269,
+     "A": 467,
+     "C": 349,
+     "D": 308,
+     "?": 18,
+     "E": 51
+    },
+    "nodes": 36,
+    "outputs": 5,
+    "wikilinks": 278,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1364,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1135,
+     "cites": 523
+    },
+    "fecha": "2026-12-26",
+    "commit": "8784c2f",
     "fuente": "git"
    }
   ],
