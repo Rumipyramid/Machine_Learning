@@ -34,9 +34,18 @@ decida si se corrige. No escribe en los archivos de El Lobo.
 
 Solo stdlib.
 
-  temas [--db DIR] [--n 5]   ordena los temas de Mu por consultas (las de los últimos 60 días pesan doble)
-                             y guarda temas.json. Sin --db usa la foto research/garaje/backlog_temas.md.
-  turno [--k 3]              los temas que tocan hoy: de los 5 principales, los buscados hace más tiempo
+  temas [--db DIR] [--n 0]   ordena todos los temas del backlog de Mu por consultas (las de los últimos 60 días
+                             pesan doble) y guarda temas.json. Sin --db usa la foto research/garaje/backlog_temas.md.
+                             Ningún tema sale: el que ya estaba y no aparece se conserva con sus conteos de antes
+  turno [--k 4] [--simular D] los temas que tocan hoy, de todo el backlog: rotación ponderada (ver ROTACIÓN abajo).
+                             --simular D muestra cada cuántos días se buscaría cada tema en D días de corridas
+
+ROTACIÓN (pedido de Alejandro, 2026-12-26: "que black horse busque señales a partir del backlog de temas que se le
+pregunta a mu dándole prioridad a los más consultados"): cada tema tiene un intervalo ideal entre búsquedas que crece
+cuanto menos se consulta: 2 × (puntaje del más consultado / su puntaje)^0,75 días, entre 2 y 30 (puntaje = consultas +
+consultas de los últimos 60 días). Cada corrida toma los k temas más atrasados frente a su intervalo; un tema nunca
+buscado va primero. Así los más consultados se buscan casi en cada corrida y los poco consultados igual entran cada
+tanto. La sesión que guarda cada entrega regenera temas.json desde la base de Pregúntale a Mu.
   entrega --json <archivo|-> guarda una entrega entera de la rutina: {"buscados": [...], "senales": [...]}.
                              Valida todo antes, guarda lo que pasa, marca los temas buscados y dice qué rechazó
   senal --json <archivo|->   guarda una señal (objeto) y le da el siguiente B-n
@@ -88,7 +97,12 @@ RIGOR_ETIQ = {"A": "🟢 A", "B": "🔵 B", "C": "🟡 C", "D": "🟠 D", "E": "
 
 VENTANA = 60          # días: una señal más vieja no entra, y sale de Mu al cumplirlos
 MAX_DIA = 5           # señales guardadas por día, como máximo
-PRINCIPALES = 5       # temas que vigila
+PRINCIPALES = 5       # temas que se muestran como principales (todos los del backlog entran a la rotación)
+CADA = 2              # días entre corridas de la rutina
+POR_CORRIDA = 4       # temas que busca cada corrida (eran 3 de 5; con todo el backlog, 4 dejan que los poco consultados entren al menos cada 30 días)
+INTERVALO_MAX = 30    # ningún tema espera más que esto, en teoría
+EXPONENTE = 0.75     # cuánto más esperan los temas poco consultados (con 4 temas por corrida: los más consultados cada ~4 días, los menos cada ~30)
+TEMAS_VIEJOS = 7      # días: si temas.json es más viejo, turno avisa
 SOLIDEZ = {
     "oficial": "🏛️ oficial (regulador, gobierno, reporte o comunicado de la propia empresa)",
     "metodo": "📊 con método (estudio, encuesta o informe con datos y método declarados)",
@@ -152,17 +166,27 @@ def palabras(t):
     return {w for w in re.findall(r"[a-záéíóúñü]{4,}", t.lower().replace("_", " ")) if w not in VACIAS}
 
 
-def nodo_probable(tema_id, textos):
-    """El nodo que más usa las palabras raras del nombre del tema (raíz de 5 letras, peso tf-idf)."""
-    raices = {w[:5] for w in palabras(tema_id)}
+def nodo_probable(tema_id, textos, etiqueta=""):
+    """El nodo que más usa las palabras raras del nombre del tema (raíz de 5 letras, peso tf-idf).
+    Usa el id y el nombre legible del tema. Si ninguna palabra es rara, prueba con todas: nunca queda sin nodo."""
+    raices = {w[:5] for w in palabras(tema_id) | palabras(etiqueta)}
     n = len(textos)
     tf = {r: {s: len(re.findall(r"\b" + r, t.lower())) for s, t in textos.items()} for r in raices}
+    for tope in (n / 2, n):
+        mejor = _mejor_nodo(textos, raices, tf, tope)
+        if mejor:
+            return mejor
+    return ""
+
+
+def _mejor_nodo(textos, raices, tf, tope):
+    n = len(textos)
     mejor, pmejor = "", 0.0
     for stem in textos:
         p = 0.0
         for r in raices:
             df = sum(1 for v in tf[r].values() if v)
-            if tf[r][stem] and df <= n / 2:
+            if tf[r][stem] and df <= tope:
                 p += math.log(1 + tf[r][stem]) * math.log(n / df) + (2 if r in stem else 0)
         if p > pmejor:
             mejor, pmejor = stem, p
@@ -212,24 +236,62 @@ def cmd_temas(a):
     for f in filas:
         f["puntaje"] = f["consultas"] + (f["recientes"] or 0)
         nod = [n for n, _ in f["nodos"].most_common() if n in textos]
-        f["nodo"] = nod[0] if nod else nodo_probable(f["tema_id"], textos)
+        f["nodo"] = nod[0] if nod else nodo_probable(f["tema_id"], textos, f.get("tema", ""))
         f["nodo_por"] = "consultas" if nod else "palabras del tema"
         if NODO_FIJO.get(f["tema_id"]) in textos:
             f["nodo"], f["nodo_por"] = NODO_FIJO[f["tema_id"]], "fijado por Alejandro"
         del f["nodos"]
     # Solo conteos y nombres de tema: las preguntas no se copian al repo (puede ser público).
+    anteriores = leer_json(TEMAS, {}).get("temas", [])
+    vistos = {f["tema_id"] for f in filas}
+    for f in anteriores:  # ningún tema sale de la lista: si ya no aparece, queda con sus conteos de antes
+        if f["tema_id"] not in vistos:
+            filas.append(dict(f, conservado=True))
     filas.sort(key=lambda f: (-f["puntaje"], -f["consultas"], f["tema_id"]))
-    top = filas[:a.n]
-    previas = {f["tema_id"]: f.get("etiqueta") for f in leer_json(TEMAS, {}).get("temas", [])}
+    top = filas[:a.n] if a.n else filas
+    poner_intervalos(top)
+    previas = {f["tema_id"]: f.get("etiqueta") for f in anteriores}
     for f in top:  # el nombre legible que puso una persona se conserva
         if previas.get(f["tema_id"]):
             f["etiqueta"] = previas[f["tema_id"]]
     guardar_json(TEMAS, {"fecha": hoy().isoformat(), "origen": origen, "temas": top})
-    print(f"ok: {len(top)} temas principales ({origen})")
+    print(f"ok: {len(top)} temas en la rotación ({origen})")
     for i, f in enumerate(top, 1):
         rec = "sin fechas en la foto" if f["recientes"] is None else f"{f['recientes']} en {VENTANA} días"
-        print(f"  {i}. {f['tema']} · {f['consultas']} consultas ({rec}) · nodo {f['nodo']}"
-              f" (por {f['nodo_por']})")
+        print(f"  {i}. {f['tema']} · {f['consultas']} consultas ({rec}) · cada {f['intervalo']} días · nodo {f['nodo']}"
+              f" (por {f['nodo_por']})" + (" · conservado de la lista anterior" if f.get("conservado") else ""))
+
+
+def poner_intervalos(temas):
+    """Intervalo ideal entre búsquedas: CADA × (puntaje máximo / puntaje)^EXPONENTE, entre CADA y INTERVALO_MAX días."""
+    pmax = max([f.get("puntaje") or 0 for f in temas] + [1])
+    for f in temas:
+        p = max(f.get("puntaje") or 0, 1)
+        f["intervalo"] = max(CADA, min(INTERVALO_MAX, round(CADA * (pmax / p) ** EXPONENTE)))
+    return temas
+
+
+def elegir(temas, buscado, dia, k):
+    """Los k temas más atrasados frente a su intervalo. Nunca buscado va primero; empate, más consultado."""
+    def atraso(f):
+        u = buscado.get(f["tema_id"])
+        if not u:
+            return float("inf")
+        return (dia - dt.date.fromisoformat(u)).days / f["intervalo"]
+    return sorted(temas, key=lambda f: (-atraso(f), -(f.get("puntaje") or 0), f["tema_id"]))[:k]
+
+
+def simular(temas, buscado, dias, k, desde=None):
+    """Cada cuántos días se buscaría cada tema si la rutina corre cada CADA días con k temas."""
+    dia, b, veces = desde or hoy(), dict(buscado), Counter()
+    calentar = 60   # los primeros días van a los nunca buscados: no se cuentan, para medir el ritmo estable
+    for i in range(0, calentar + dias, CADA):
+        d = dia + dt.timedelta(days=i)
+        for f in elegir(temas, b, d, k):
+            b[f["tema_id"]] = d.isoformat()
+            if i >= calentar:
+                veces[f["tema_id"]] += 1
+    return {f["tema_id"]: (round(dias / veces[f["tema_id"]], 1) if veces[f["tema_id"]] else None) for f in temas}
 
 
 def cmd_turno(a):
@@ -245,12 +307,28 @@ def cmd_turno(a):
     foto = re.search(r"\((\d{4}-\d\d-\d\d)\)", t.get("origen", ""))
     if foto and (hoy() - dt.date.fromisoformat(foto.group(1))).days > 14:
         print(f"AVISO: los temas salen de una foto del {foto.group(1)}; puede que ya no sean los más consultados.\n")
-    orden = sorted(t["temas"], key=lambda f: (est.get(f["tema_id"], ""), -f["puntaje"]))[:a.k]
+    if t.get("fecha") and (hoy() - dt.date.fromisoformat(t["fecha"])).days > TEMAS_VIEJOS:
+        print(f"AVISO: la lista de temas es del {t['fecha']}; nadie la regeneró desde la base de Pregúntale a Mu "
+              "en más de una semana.\n")
+    temas = poner_intervalos([dict(f) for f in t["temas"]])
+    if a.simular:
+        frec = simular(temas, est, a.simular, a.k)
+        print(f"En {a.simular} días, con {a.k} temas cada {CADA} días, cada tema se buscaría cada:")
+        for f in temas:
+            v = frec[f["tema_id"]]
+            print(f"  {f['tema_id']} · puntaje {f.get('puntaje')} · ideal {f['intervalo']} · real "
+                  + (f"{v} días" if v else "nunca"))
+        return
+    orden = elegir(temas, est, hoy(), a.k)
     vigentes = [s for s in senales() if s["fecha_publicacion"] >= (hoy() - dt.timedelta(days=VENTANA)).isoformat()]
-    print(f"Temas de hoy (de los {len(t['temas'])} principales, según {t['origen']}):")
+    print(f"Temas de hoy (de {len(temas)} en la rotación, según {t['origen']} del {t.get('fecha', '?')}):")
     for f in orden:
         ya = [s for s in vigentes if s["tema_id"] == f["tema_id"]]
-        print(f"\n- {f['tema']} ({f['tema_id']}) · nodo {f['nodo']} · última búsqueda {est.get(f['tema_id'], 'nunca')}")
+        print(f"\n- {f['tema']} ({f['tema_id']}) · nodo {f['nodo']} · {f.get('consultas', 0)} consultas · toca cada "
+              f"{f['intervalo']} días · última búsqueda {est.get(f['tema_id'], 'nunca')}")
+        if f.get("nodo_por") == "palabras del tema":
+            print("    ese nodo salió solo por las palabras del tema (Mu respondió sin nodo): confírmalo leyéndolo, o pon "
+                  "en la señal el nodo que de verdad trate el tema")
         for s in ya:
             print(f"    ya guardada: {s['id']} {s['fecha_publicacion']} · {s['que'][:110]} · {s['enlace']}")
     print(f"\nBusca lo publicado desde {(hoy() - dt.timedelta(days=VENTANA)).isoformat()}. Un día sin señales es válido.")
@@ -371,7 +449,7 @@ def guardar(s, todas, verificada=False):
     s = {k: (v.strip() if isinstance(v, str) else v) for k, v in s.items()}
     s["encontrada"] = hoy().isoformat()
     if TEMAS.exists() and s.get("tema_id") not in {f["tema_id"] for f in leer_json(TEMAS, {}).get("temas", [])}:
-        return None, ["ese tema no está entre los temas principales de temas.json"], []
+        return None, ["ese tema no está en el backlog de temas.json"], []
     if sum(1 for x in todas if x["encontrada"] == s["encontrada"]) >= MAX_DIA:
         return None, [f"ya hay {MAX_DIA} señales hoy: guarda solo las que más cambian algo"], []
     err = validar(s, todas)
@@ -1014,14 +1092,15 @@ def escribir_md():
     est = leer_json(ESTADO, {})
     temas = [f["tema_id"] for f in leer_json(TEMAS, {}).get("temas", [])]
     temas += [k for k in dict.fromkeys(s["tema_id"] for s in todas) if k not in temas]
-    bloques = []
+    bloques, sin = [], []
     for k in temas:
         mias = [s for s in todas if s["tema_id"] == k]
         cab = f"## {nombre_tema(k)}\n\n"
         busc = est.get("buscado", {}).get(k)
         cab += f"*Última búsqueda: {busc or 'nunca'} · {len(mias)} {'señal guardada' if len(mias) == 1 else 'señales guardadas'}.*\n"
-        if not mias:
-            bloques.append(cab + ("\nBuscado sin novedades que valgan la pena.\n" if busc else ""))
+        if not mias:  # los temas sin señales van juntos al final: con todo el backlog en la rotación son muchos
+            sin.append(f"- {nombre_tema(k)} · " + (f"buscado el {busc}, sin novedades que valgan la pena" if busc
+                                                  else "aún no buscado"))
             continue
         items, viejas = [], []
         for s in mias:
@@ -1058,6 +1137,8 @@ def escribir_md():
         if viejas:
             cuerpo += f"\n\n**En el banco, ya no cuentan para Mu ({len(viejas)}):**\n\n" + "\n\n".join(viejas)
         bloques.append(cab + "\n" + cuerpo + "\n")
+    if sin:
+        bloques.append("## Temas en la rotación sin señales todavía\n\n" + "\n".join(sin) + "\n")
     SENALES_MD.write_text(f"""# 🐎 Black Horse: señales recientes sobre lo más consultado en Mu
 
 > Generado por `python research/black_horse/black_horse.py md`; no editarlo a mano (la fuente es `senales.json`).
@@ -1078,9 +1159,10 @@ def escribir_md():
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest="cmd", required=True)
-    p = sp.add_parser("temas"); p.add_argument("--db"); p.add_argument("--n", type=int, default=PRINCIPALES)
+    p = sp.add_parser("temas"); p.add_argument("--db"); p.add_argument("--n", type=int, default=0)
     p.set_defaults(f=cmd_temas)
-    p = sp.add_parser("turno"); p.add_argument("--k", type=int, default=3); p.set_defaults(f=cmd_turno)
+    p = sp.add_parser("turno"); p.add_argument("--k", type=int, default=POR_CORRIDA); p.add_argument("--simular", type=int)
+    p.set_defaults(f=cmd_turno)
     p = sp.add_parser("senal"); p.add_argument("--json", required=True)
     p.add_argument("--verificada", action="store_true", help="la sesión de guardado abrió la página y confirmó la cita")
     p.set_defaults(f=cmd_senal)

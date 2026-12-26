@@ -509,11 +509,15 @@ def rutinas(archivo):
     if rev.get("ultimo_resumen"):
         R.evidencia("rutinas", f"Último resumen mensual de uso: {rev['ultimo_resumen']}.")
     bus = bh.get("buscado") or {}
-    viejos = [t for t, f in bus.items() if (dias(f) or 0) > 10]
+    # Desde el 2026-12-26 Black Horse rota por todo el backlog: cada tema tiene su intervalo (los poco consultados
+    # esperan hasta 30 días). Solo es amenaza el tema que se pasó de 2,5 veces su intervalo (mínimo 10 días).
+    temas_bh = {f["tema_id"]: f for f in json.loads(leer(RES / "black_horse/temas.json") or "{}").get("temas", [])}
+    limite = lambda t: max(10, round(2.5 * (temas_bh.get(t, {}).get("intervalo") or 4)))
+    viejos = [t for t, f in bus.items() if t in temas_bh and (dias(f) or 0) > limite(t)]
     if viejos:
-        R.amenaza("rutinas", "baja", f"{len(viejos)} temas vigilados por Black Horse sin búsqueda en más de 10 días",
-                  ", ".join(f"{t} ({bus[t]})" for t in viejos), "research/black_horse/estado.json",
-                  "Normal si salen del top 5; si siguen entre los más consultados, revisar el turno.")
+        R.amenaza("rutinas", "baja", f"{len(viejos)} temas de Black Horse llevan más de lo previsto sin búsqueda",
+                  ", ".join(f"{t} ({bus[t]}, toca cada {temas_bh[t].get('intervalo')} días)" for t in viejos),
+                  "research/black_horse/estado.json", "Revisar que el turno los esté eligiendo.")
     if not archivo:
         R.sin_datos.add("rutinas")
         return

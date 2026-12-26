@@ -371,8 +371,17 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
 
 - **Temas:** `black_horse.py temas --db <dir>` ordena los temas de la base del artefacto "Pregúntale a Mu" (colección
   `consultas`) por número de consultas, y las de los últimos 60 días pesan doble. Sin la base, usa la foto
-  `research/garaje/backlog_temas.md`. Vigila los 5 primeros; `turno` da los 3 buscados hace más tiempo. Al repo solo
-  van conteos y nombres de tema, nunca las preguntas.
+  `research/garaje/backlog_temas.md`. Al repo solo van conteos y nombres de tema, nunca las preguntas.
+- **Rotación por todo el backlog (pedido del usuario, 2026-12-26: "que black horse busque señales a partir del
+  backlog de temas que se le pregunta a mu dándole prioridad a los más consultados"):** `temas.json` guarda todos los
+  temas del backlog (ninguno sale: el que ya estaba y no aparece se conserva con sus conteos). Cada tema tiene un
+  intervalo ideal entre búsquedas, 2 × (puntaje del más consultado / su puntaje)^0,75 días, entre 2 y 30 (puntaje =
+  consultas + consultas de los últimos 60 días). Cada corrida, `turno` toma los 4 temas más atrasados frente a su
+  intervalo (un tema nunca buscado va primero). En la práctica los más consultados se buscan cada ~4 días y los de una
+  sola consulta cada ~30; `turno --simular 120` lo muestra con los datos del día. La sesión que guarda cada entrega
+  regenera `temas.json` desde la base de Pregúntale a Mu, así que la rutina siempre lee una lista de hace 2 días o
+  menos; `turno` avisa si tiene más de 7. Si un tema no tiene nodo en las consultas, el nodo sale por palabras y el
+  turno pide confirmarlo.
 - **Qué es una señal:** un hecho publicado en los últimos 60 días, leído en la página misma, nuevo frente al nodo y que
   cambia algo que Mu respondería o una decisión de negocio. Lleva tema, nodo, qué pasó, quién lo dice, fecha, enlace,
   solidez (🏛️ oficial · 📊 con método · 📰 prensa · 💬 social) y qué cambia. Máximo 5 por día. Lo social se registra

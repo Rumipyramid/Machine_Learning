@@ -1,35 +1,69 @@
 {
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-26",
   "origen": "base del artefacto Pregúntale a Mu",
   "temas": [
     {
       "tema_id": "relevancia_actual_diseno_estrategico",
       "tema": "Qué es lo más relevante hoy en diseño",
       "consultas": 19,
-      "recientes": 7,
-      "puntaje": 26,
+      "recientes": 4,
+      "puntaje": 23,
       "nodo": "tendencias-diseno-innovacion",
       "nodo_por": "consultas",
+      "intervalo": 2,
       "etiqueta": "Relevancia actual del diseño estratégico"
     },
     {
       "tema_id": "efectividad_nudges_comportamiento",
       "tema": "Efectividad y limitaciones de los nudges",
       "consultas": 15,
-      "recientes": 6,
-      "puntaje": 21,
+      "recientes": 5,
+      "puntaje": 20,
       "nodo": "behavioral-design-estado-disciplina",
       "nodo_por": "consultas",
+      "intervalo": 2,
       "etiqueta": "Efectividad de los nudges"
+    },
+    {
+      "tema_id": "desconfianza_aseguradoras_peru_confianza",
+      "tema": "Desconfianza hacia aseguradoras en Perú",
+      "consultas": 8,
+      "recientes": 8,
+      "puntaje": 16,
+      "nodo": "seguros-comportamiento-mundo-peru",
+      "nodo_por": "consultas",
+      "intervalo": 3
+    },
+    {
+      "tema_id": "mercado_seguros_peru_general",
+      "tema": "Mercado de seguros en Perú",
+      "consultas": 6,
+      "recientes": 5,
+      "puntaje": 11,
+      "nodo": "seguros-comportamiento-mundo-peru",
+      "nodo_por": "consultas",
+      "intervalo": 3
     },
     {
       "tema_id": "estado_actual_ia_conducta_humana",
       "tema": "Estado actual de la IA y la conducta humana",
-      "consultas": 4,
+      "consultas": 5,
       "recientes": 3,
-      "puntaje": 7,
+      "puntaje": 8,
       "nodo": "conducta-humano-ia",
-      "nodo_por": "consultas"
+      "nodo_por": "consultas",
+      "intervalo": 4
+    },
+    {
+      "tema_id": "fenomeno_el_nino_impacto_personas",
+      "tema": "Duración del Fenómeno El Niño y efectos",
+      "consultas": 4,
+      "recientes": 2,
+      "puntaje": 6,
+      "nodo": "fenomeno-el-nino-impacto-personas",
+      "nodo_por": "consultas",
+      "intervalo": 5,
+      "etiqueta": "El Niño y su impacto en las personas"
     },
     {
       "tema_id": "novedades_recientes_rimac_2026",
@@ -38,17 +72,128 @@
       "recientes": 3,
       "puntaje": 6,
       "nodo": "seguros-comportamiento-mundo-peru",
-      "nodo_por": "fijado por Alejandro"
+      "nodo_por": "fijado por Alejandro",
+      "intervalo": 5
     },
     {
-      "tema_id": "fenomeno_el_nino_impacto_personas",
-      "tema": "Seguros paramétricos climáticos para hogares en Perú",
-      "consultas": 4,
+      "tema_id": "salud_colectiva_intervenciones_efectivas",
+      "tema": "Intervenciones efectivas en salud colectiva",
+      "consultas": 2,
+      "recientes": 2,
+      "puntaje": 4,
+      "nodo": "diseno-servicios-politicas-salud",
+      "nodo_por": "consultas",
+      "intervalo": 7
+    },
+    {
+      "tema_id": "ia_sycophancy_adulacion_sesgo",
+      "tema": "IA que da la razón al usuario (sycophancy)",
+      "consultas": 3,
+      "recientes": 0,
+      "puntaje": 3,
+      "nodo": "conducta-humano-ia",
+      "nodo_por": "consultas",
+      "intervalo": 9
+    },
+    {
+      "tema_id": "validez_predictiva_autocontrol_temprano",
+      "tema": "Validez predictiva del autocontrol en la infancia",
+      "consultas": 3,
+      "recientes": 0,
+      "puntaje": 3,
+      "nodo": "fenomenos-psicologicos",
+      "nodo_por": "consultas",
+      "intervalo": 9
+    },
+    {
+      "tema_id": "fenomenos_psicologicos_aplicados_diseno",
+      "tema": "Fenómenos psicológicos clásicos y su replicabilidad",
+      "consultas": 2,
+      "recientes": 0,
+      "puntaje": 2,
+      "nodo": "fenomenos-psicologicos",
+      "nodo_por": "consultas",
+      "intervalo": 12
+    },
+    {
+      "tema_id": "cambios_diseno_digital_conversion_retencion",
+      "tema": "Cambios de diseño digital que mueven conversión y retención",
+      "consultas": 1,
       "recientes": 1,
-      "puntaje": 5,
+      "puntaje": 2,
+      "nodo": "diseno-producto-digital",
+      "nodo_por": "consultas",
+      "intervalo": 12
+    },
+    {
+      "tema_id": "copiloto_ia_asesores_captura_valor",
+      "tema": "Captura de valor de un copiloto de IA para asesores de venta",
+      "consultas": 1,
+      "recientes": 1,
+      "puntaje": 2,
+      "nodo": "palancas-captura-valor-seguros",
+      "nodo_por": "consultas",
+      "intervalo": 12
+    },
+    {
+      "tema_id": "prioridades_inversion_diseno_aseguradoras",
+      "tema": "Prioridades de inversión en diseño para aseguradoras",
+      "consultas": 1,
+      "recientes": 1,
+      "puntaje": 2,
+      "nodo": "innovacion-evidencia",
+      "nodo_por": "consultas",
+      "intervalo": 12
+    },
+    {
+      "tema_id": "seguros_colectivos_latam_mercado",
+      "tema": "Seguros colectivos en Latinoamérica",
+      "consultas": 1,
+      "recientes": 1,
+      "puntaje": 2,
+      "nodo": "salud-colectiva-que-funciona",
+      "nodo_por": "consultas",
+      "intervalo": 12
+    },
+    {
+      "tema_id": "conciencia_cuantica_evidencia_hipotesis",
+      "tema": "Conciencia cuántica: evidencia frente a especulación",
+      "consultas": 1,
+      "recientes": 0,
+      "puntaje": 1,
+      "nodo": "conciencia-cuantica",
+      "nodo_por": "consultas",
+      "intervalo": 21
+    },
+    {
+      "tema_id": "fenomenologia_infancia_desarrollo_psicologico",
+      "tema": "Fenomenología del niño y desarrollo psicológico",
+      "consultas": 1,
+      "recientes": 0,
+      "puntaje": 1,
+      "nodo": "fenomeno-el-nino-impacto-personas",
+      "nodo_por": "palabras del tema",
+      "intervalo": 21
+    },
+    {
+      "tema_id": "seguros_empresariales_peru_mercado",
+      "tema": "Seguros para empresas en Perú",
+      "consultas": 1,
+      "recientes": 0,
+      "puntaje": 1,
+      "nodo": "diseno-estrategico-organizacional",
+      "nodo_por": "palabras del tema",
+      "intervalo": 21
+    },
+    {
+      "tema_id": "seguros_parametricos_clima_hogares_peru",
+      "tema": "Seguros paramétricos climáticos para hogares en Perú",
+      "consultas": 1,
+      "recientes": 0,
+      "puntaje": 1,
       "nodo": "fenomeno-el-nino-impacto-personas",
       "nodo_por": "consultas",
-      "etiqueta": "El Niño y su impacto en las personas"
+      "intervalo": 21
     }
   ]
 }
