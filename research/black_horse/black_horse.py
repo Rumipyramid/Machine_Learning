@@ -37,6 +37,10 @@ Solo stdlib.
   temas [--db DIR] [--n 0]   ordena todos los temas del backlog de Mu por consultas (las de los últimos 60 días
                              pesan doble) y guarda temas.json. Sin --db usa la foto research/garaje/backlog_temas.md.
                              Ningún tema sale: el que ya estaba y no aparece se conserva con sus conteos de antes
+  core [--json]              qué temas del backlog son del core de Mu (diseño, conducta, seguros), cuáles quedan
+                             fuera y cuáles de fuera ya son candidatos al core (ver CORE abajo)
+  core --decidir TEMA_ID --como core|lateral|descartado --motivo "…"
+                             guarda la decisión de Alejandro sobre un candidato (solo con su sí)
   turno [--k 4] [--simular D] los temas que tocan hoy, de todo el backlog: rotación ponderada (ver ROTACIÓN abajo).
                              --simular D muestra cada cuántos días se buscaría cada tema en D días de corridas
 
@@ -46,6 +50,13 @@ cuanto menos se consulta: 2 × (puntaje del más consultado / su puntaje)^0,75 d
 consultas de los últimos 60 días). Cada corrida toma los k temas más atrasados frente a su intervalo; un tema nunca
 buscado va primero. Así los más consultados se buscan casi en cada corrida y los poco consultados igual entran cada
 tanto. La sesión que guarda cada entrega regenera temas.json desde la base de Pregúntale a Mu.
+
+CORE (pedido de Alejandro, 2026-12-26: "si algún tema que está por fuera de esos parámetros es muy recurrente en las
+consultas, en el backlog de temas, debemos evaluar sumarlo también al core de temáticas de Mu"): core.json dice qué es
+diseño, conducta y seguros (por nodo y por palabras). Un tema de fuera es candidato al core si tiene 3 consultas o más
+y, además, está entre los 5 temas con más puntaje del backlog o tiene 3 consultas o más en los últimos 60 días. Con 2
+consultas queda en observación. `temas` avisa cuando aparece un candidato nuevo; Alejandro decide (core, lateral o
+descartado) y la decisión queda en core.json. La rotación de Black Horse no cambia por esto.
   entrega --json <archivo|-> guarda una entrega entera de la rutina: {"buscados": [...], "senales": [...]}.
                              Valida todo antes, guarda lo que pasa, marca los temas buscados y dice qué rechazó
   senal --json <archivo|->   guarda una señal (objeto) y le da el siguiente B-n
@@ -81,6 +92,7 @@ SENALES = BH / "senales.json"
 SENALES_MD = BH / "SENALES.md"
 TEMAS = BH / "temas.json"
 ESTADO = BH / "estado.json"
+CORE = BH / "core.json"
 NODES = RAIZ / "research" / "_nodes"
 BACKLOG = RAIZ / "research" / "garaje" / "backlog_temas.md"
 SOCIAL = RAIZ / "research" / "fuentes" / "archivo_social.md"
@@ -203,8 +215,10 @@ def desde_db(d):
         if not k:
             continue
         f = filas.setdefault(k, {"tema_id": k, "tema": j.get("tema") or k, "consultas": 0, "recientes": 0,
-                                 "nodos": Counter()})
+                                 "nodos": Counter(), "cobertura": {"si": 0, "parcial": 0, "no": 0}})
         f["consultas"] += 1
+        if j.get("cubierto") in f["cobertura"]:
+            f["cobertura"][j["cubierto"]] += 1
         if str(j.get("at", ""))[:10] >= (hoy() - dt.timedelta(days=VENTANA)).isoformat():
             f["recientes"] += 1
         if j.get("node"):
@@ -250,6 +264,8 @@ def cmd_temas(a):
     filas.sort(key=lambda f: (-f["puntaje"], -f["consultas"], f["tema_id"]))
     top = filas[:a.n] if a.n else filas
     poner_intervalos(top)
+    previos_cand = {f["tema_id"] for f in anteriores if f.get("core_estado") == "candidato"}
+    marcar_core(top, leer_json(CORE, {}))
     previas = {f["tema_id"]: f.get("etiqueta") for f in anteriores}
     for f in top:  # el nombre legible que puso una persona se conserva
         if previas.get(f["tema_id"]):
@@ -260,6 +276,11 @@ def cmd_temas(a):
         rec = "sin fechas en la foto" if f["recientes"] is None else f"{f['recientes']} en {VENTANA} días"
         print(f"  {i}. {f['tema']} · {f['consultas']} consultas ({rec}) · cada {f['intervalo']} días · nodo {f['nodo']}"
               f" (por {f['nodo_por']})" + (" · conservado de la lista anterior" if f.get("conservado") else ""))
+    nuevos = [f for f in top if f["core_estado"] == "candidato" and f["tema_id"] not in previos_cand]
+    for f in [f for f in top if f["core_estado"] == "candidato"]:
+        print(("CANDIDATO NUEVO AL CORE" if f in nuevos else "candidato al core") + f": {f['tema']} · " + f["core_evidencia"])
+    if nuevos:
+        print("avisar: sí (hay un candidato nuevo al core de Mu; decide Alejandro: core, lateral o descartado)")
 
 
 def poner_intervalos(temas):
@@ -292,6 +313,109 @@ def simular(temas, buscado, dias, k, desde=None):
             if i >= calentar:
                 veces[f["tema_id"]] += 1
     return {f["tema_id"]: (round(dias / veces[f["tema_id"]], 1) if veces[f["tema_id"]] else None) for f in temas}
+
+
+# ---------- core de Mu ----------
+def dominio_de(f, core):
+    """(dominio, por qué) de un tema: decisión de Alejandro, nodo del dominio o palabra del nombre; si no, fuera."""
+    dec = core.get("decisiones", {}).get(f["tema_id"], {})
+    if dec.get("decision") == "core":
+        return "core por decisión", "decisión de Alejandro"
+    texto = (f["tema_id"].replace("_", " ") + " " + (f.get("tema") or "") + " " + (f.get("etiqueta") or "")).lower()
+    pal = set(re.findall(r"[a-záéíóúñü]+", texto))
+    for nombre, d in core.get("dominios", {}).items():
+        nodo = f.get("nodo") or ""
+        if f.get("nodo_por") != "palabras del tema" and (nodo in d.get("nodos", [])
+                                                          or any(nodo.startswith(x) for x in d.get("prefijos", []))):
+            return nombre, f"su nodo ({nodo})"
+    for nombre, d in core.get("dominios", {}).items():
+        hit = sorted(pal & set(d.get("palabras", [])))
+        if hit:
+            return nombre, f"su nombre ({hit[0]})"
+    return "fuera", ""
+
+
+def fuentes_en_nodo(nodo):
+    p = NODES / f"{nodo}.md"
+    return len(set(re.findall(r"F-\d+", p.read_text(encoding="utf-8")))) if nodo and p.exists() else 0
+
+
+def marcar_core(temas, core):
+    """Pone en cada tema: core (dominio), core_por, core_estado (core, candidato, observacion, fuera, lateral,
+    descartado) y, si es candidato u observado, core_evidencia. No decide nada: solo propone."""
+    u = core.get("umbral", {})
+    minc, top, minr, obs = u.get("min_consultas", 3), u.get("top", 5), u.get("min_recientes", 3), u.get("observacion_consultas", 2)
+    orden = sorted(temas, key=lambda f: -(f.get("puntaje") or 0))
+    corte = (orden[top - 1].get("puntaje") or 0) if len(orden) >= top else 0
+    for f in temas:
+        dom, por = dominio_de(f, core)
+        f["core"], f["core_por"] = dom, por
+        dec = core.get("decisiones", {}).get(f["tema_id"], {}).get("decision")
+        c, r = f.get("consultas") or 0, f.get("recientes") or 0
+        if dom != "fuera":
+            f["core_estado"] = "core"
+        elif dec in ("lateral", "descartado"):
+            f["core_estado"] = dec
+        elif c >= minc and ((f.get("puntaje") or 0) >= corte or r >= minr):
+            f["core_estado"] = "candidato"
+        elif c >= obs:
+            f["core_estado"] = "observacion"
+        else:
+            f["core_estado"] = "fuera"
+        if f["core_estado"] in ("candidato", "observacion"):
+            f["core_evidencia"] = evidencia_core(f)
+        else:
+            f.pop("core_evidencia", None)
+    return temas
+
+
+def evidencia_core(f):
+    cob = f.get("cobertura") or {}
+    propio = f.get("nodo_por") != "palabras del tema" and f.get("nodo")
+    nf = fuentes_en_nodo(f.get("nodo")) if propio else 0
+    partes = [f"{f.get('consultas', 0)} consultas ({f.get('recientes') or 0} en los últimos {VENTANA} días)"]
+    if cob:
+        partes.append(f"respuestas con fuentes: {cob.get('si', 0)} completas, {cob.get('parcial', 0)} parciales, "
+                      f"{cob.get('no', 0)} sin fuentes")
+    if propio:
+        partes.append(f"Mu tiene el nodo {f['nodo']} con {nf} fuentes")
+        falta = "ampliar ese nodo en lo que más se pregunta" if cob.get("no", 0) + cob.get("parcial", 0) else \
+            "decidir si ese nodo pasa a ser parte del core"
+    else:
+        partes.append("Mu no tiene un nodo propio del tema")
+        falta = "una investigación con /trinidad que cree su nodo"
+    return "; ".join(partes) + f". Para cubrirlo: {falta}."
+
+
+def cmd_core(a):
+    core = leer_json(CORE, {})
+    if a.decidir:
+        if a.como not in ("core", "lateral", "descartado") or not (a.motivo or "").strip():
+            sys.exit("usa --como core|lateral|descartado y --motivo con lo que dijo Alejandro")
+        core.setdefault("decisiones", {})[a.decidir] = {"decision": a.como, "fecha": hoy().isoformat(),
+                                                         "motivo": a.motivo.strip()}
+        guardar_json(CORE, core)
+        t = leer_json(TEMAS, {})
+        if t.get("temas"):
+            marcar_core(t["temas"], core)
+            guardar_json(TEMAS, t)
+        print(f"ok: {a.decidir} → {a.como}")
+        return
+    temas = marcar_core([dict(f) for f in leer_json(TEMAS, {}).get("temas", [])], core)
+    if a.json:
+        print(json.dumps([{k: f.get(k) for k in ("tema_id", "tema", "consultas", "recientes", "nodo", "core",
+                                                   "core_por", "core_estado", "core_evidencia")} for f in temas],
+                         ensure_ascii=False, indent=1))
+        return
+    for est, titulo in (("candidato", "Candidatos al core"), ("observacion", "En observación (de fuera, 2 consultas o más)"),
+                        ("fuera", "Fuera del core, poco consultados"), ("lateral", "Temas laterales (decisión)"),
+                        ("descartado", "Descartados (decisión)"), ("core", "Del core")):
+        fs = [f for f in temas if f["core_estado"] == est]
+        if fs:
+            print(f"{titulo} ({len(fs)}):")
+        for f in fs:
+            extra = f" · {f['core_evidencia']}" if f.get("core_evidencia") else (f" · {f['core']} por {f['core_por']}" if est == "core" else "")
+            print(f"  - {f.get('etiqueta') or f['tema']} ({f['tema_id']}) · {f.get('consultas', 0)} consultas{extra}")
 
 
 def cmd_turno(a):
@@ -1062,6 +1186,14 @@ def cmd_check(a):
             err.append(f"{s['id']}: integrada como {s['integrada']['ficha']} pero registro dice {s.get('registro')!r}")
         if s.get("integrada", {}).get("ficha") and f"| {s['integrada']['ficha']} |" not in _fichas_codice():
             err.append(f"{s['id']}: su ficha {s['integrada']['ficha']} no está en el registro de fuentes")
+    core = leer_json(CORE, {})
+    for k, d in core.get("decisiones", {}).items():
+        if d.get("decision") not in ("core", "lateral", "descartado") or not d.get("fecha") or not d.get("motivo"):
+            err.append(f"core.json: decisión de {k} incompleta (decision core|lateral|descartado, fecha y motivo)")
+    for nombre, d in core.get("dominios", {}).items():
+        for n in d.get("nodos", []):
+            if not (NODES / f"{n}.md").exists():
+                err.append(f"core.json: el nodo {n} del dominio {nombre} no existe")
     if err:
         sys.exit("señales de Black Horse con problemas:\n- " + "\n- ".join(err))
     pend = por_integrar()
@@ -1161,6 +1293,8 @@ def main():
     sp = ap.add_subparsers(dest="cmd", required=True)
     p = sp.add_parser("temas"); p.add_argument("--db"); p.add_argument("--n", type=int, default=0)
     p.set_defaults(f=cmd_temas)
+    p = sp.add_parser("core"); p.add_argument("--json", action="store_true"); p.add_argument("--decidir")
+    p.add_argument("--como"); p.add_argument("--motivo"); p.set_defaults(f=cmd_core)
     p = sp.add_parser("turno"); p.add_argument("--k", type=int, default=POR_CORRIDA); p.add_argument("--simular", type=int)
     p.set_defaults(f=cmd_turno)
     p = sp.add_parser("senal"); p.add_argument("--json", required=True)

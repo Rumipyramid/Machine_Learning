@@ -183,6 +183,7 @@
 - Captura de valor de un copiloto de IA para asesores de venta · aún no buscado
 - Prioridades de inversión en diseño para aseguradoras · aún no buscado
 - Seguros colectivos en Latinoamérica · aún no buscado
+- Vida personal de celebridades (farándula) · aún no buscado
 - Conciencia cuántica: evidencia frente a especulación · aún no buscado
 - Fenomenología del niño y desarrollo psicológico · aún no buscado
 - Seguros para empresas en Perú · aún no buscado

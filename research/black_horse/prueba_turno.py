@@ -33,5 +33,26 @@ caso("en la simulación todos entran", all(fr.values()))
 caso("el más consultado se busca más seguido que el menos", fr["a"] < fr["d"])
 caso("el menos consultado entra al menos cada 30 días", max(fr.values()) <= bh.INTERVALO_MAX)
 
+# Core de Mu: qué tema de fuera se vuelve candidato.
+CORE = {"dominios": {"seguros": {"nodos": ["n-seg"], "prefijos": [], "palabras": ["seguros"]}},
+        "umbral": {"min_consultas": 3, "top": 2, "min_recientes": 3, "observacion_consultas": 2}, "decisiones": {}}
+TC = [{"tema_id": "s", "tema": "x", "nodo": "n-seg", "nodo_por": "consultas", "consultas": 10, "recientes": 1, "puntaje": 11},
+      {"tema_id": "seguros_raros", "tema": "y", "nodo": "otro", "nodo_por": "palabras del tema", "consultas": 1, "recientes": 0, "puntaje": 1},
+      {"tema_id": "f1", "tema": "Farándula", "nodo": "otro", "nodo_por": "consultas", "consultas": 4, "recientes": 4, "puntaje": 8},
+      {"tema_id": "f2", "tema": "Astros", "nodo": "otro", "nodo_por": "consultas", "consultas": 3, "recientes": 0, "puntaje": 3},
+      {"tema_id": "f3", "tema": "Cocina", "nodo": "otro", "nodo_por": "consultas", "consultas": 2, "recientes": 0, "puntaje": 2},
+      {"tema_id": "f4", "tema": "Viajes", "nodo": "otro", "nodo_por": "palabras del tema", "consultas": 1, "recientes": 0, "puntaje": 1}]
+est = {f["tema_id"]: f["core_estado"] for f in bh.marcar_core([dict(f) for f in TC], CORE)}
+caso("un tema con nodo del dominio es del core", est["s"] == "core")
+caso("un tema con una palabra del dominio en el nombre es del core", est["seguros_raros"] == "core")
+caso("de fuera, recurrente y entre los primeros: candidato", est["f1"] == "candidato")
+caso("de fuera con 3 consultas pero sin recientes ni puesto alto: en observación", est["f2"] == "observacion")
+caso("de fuera con 2 consultas: en observación", est["f3"] == "observacion")
+caso("de fuera con 1 consulta: fuera", est["f4"] == "fuera")
+CORE["decisiones"]["f1"] = {"decision": "lateral", "fecha": "2026-12-26", "motivo": "prueba"}
+caso("la decisión de Alejandro manda sobre el umbral", bh.marcar_core([dict(TC[2])], CORE)[0]["core_estado"] == "lateral")
+CORE["decisiones"]["f1"] = {"decision": "core", "fecha": "2026-12-26", "motivo": "prueba"}
+caso("un tema sumado por decisión pasa al core", bh.marcar_core([dict(TC[2])], CORE)[0]["core_estado"] == "core")
+
 print(f"\n{total[0] - len(fallas)} de {total[0]} bien")
 sys.exit(1 if fallas else 0)

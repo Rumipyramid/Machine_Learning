@@ -382,6 +382,16 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
   regenera `temas.json` desde la base de Pregúntale a Mu, así que la rutina siempre lee una lista de hace 2 días o
   menos; `turno` avisa si tiene más de 7. Si un tema no tiene nodo en las consultas, el nodo sale por palabras y el
   turno pide confirmarlo.
+- **Temas fuera del core que se vuelven recurrentes (pedido del usuario, 2026-12-26: "si algún tema que está por fuera
+  de esos parámetros es muy recurrente en las consultas, en el backlog de temas, debemos evaluar sumarlo también al
+  core de temáticas de Mu"):** `research/black_horse/core.json` define la identidad de Mu (diseño, conducta, seguros)
+  por nodos y palabras. `temas` marca cada tema como del core, candidato, en observación o fuera. **Candidato al core:**
+  un tema de fuera con 3 consultas o más que además está entre los 5 temas con más puntaje del backlog o tiene 3
+  consultas o más en los últimos 60 días; con 2 consultas queda en observación. Cada candidato lleva su evidencia
+  (consultas, cobertura de las respuestas, si Mu tiene nodo y cuántas fuentes, qué faltaría). `temas` avisa al guardar
+  cuando aparece uno nuevo, y la revisión de feedback de los lunes los lista (`black_horse.py core`). **Sumar al core es
+  decisión de Alejandro, caso por caso:** `core --decidir <tema> --como core|lateral|descartado --motivo "…"`, solo con
+  su sí. La decisión no cambia la rotación de Black Horse.
 - **Qué es una señal:** un hecho publicado en los últimos 60 días, leído en la página misma, nuevo frente al nodo y que
   cambia algo que Mu respondería o una decisión de negocio. Lleva tema, nodo, qué pasó, quién lo dice, fecha, enlace,
   solidez (🏛️ oficial · 📊 con método · 📰 prensa · 💬 social) y qué cambia. Máximo 5 por día. Lo social se registra
