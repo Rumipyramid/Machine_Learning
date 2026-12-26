@@ -445,3 +445,6 @@
 | F-1317 | 🟡 C | 2026-12-25 | Intuición 419 — concertación de farmacias: solo una de cinco cadenas apeló, y perdió (búsqueda; lectura débil) |
 | F-1382 | 🔵 B | 2026-12-25 | Intuición 420 — crédito EPS de 2,25% de la planilla: el ingreso sigue al sueldo, no al costo médico (búsqueda; lectura débil) |
 | F-1515 | 🟢 A | 2026-12-25 | Intuición 421 — agentes conectados: más pólizas nuevas, no más primas ni eficiencia (resumen en OpenAlex; lectura débil) |
+| F-508 | 🟡 C | 2026-12-26 | Intuición 422 — proyecto de ley de farmacias: dictamen sin voto del Pleno encontrado (búsqueda; lectura débil) |
+| F-1513 | 🟠 D | 2026-12-26 | Intuición 423 — EPS: retención de 87,7% y cambio de 2,7% no cierran entre sí (El Peruano y ficha; lectura débil) |
+| F-1499 | 🟢 A | 2026-12-26 | Intuición 424 — trámites: 24,4% demoró o dejó atención; el daño no cae donde hay más trámites (resumen en OpenAlex; lectura débil) |

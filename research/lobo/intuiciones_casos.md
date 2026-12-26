@@ -6990,3 +6990,30 @@ F-1515 (Venkatraman y Zaheer, *Information Systems Research*, 1990). Seis meses 
 - **Conexión razonada, no forzada:** suma a la tesis 16 qué mueve al intermediario. Es una sola aseguradora de EE. UU. y tiene 36 años. No cambia confianzas.
 - **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
 - **Lectura:** débil
+
+### 422. Un proyecto de ley no es un cliente
+F-508 (Proyecto de Ley 08488/2024-CR, Perú, 2024). Propone sumar farmacias y boticas al sistema nacional de salud. La Comisión de Salud lo dictaminó a favor (F-1315) y un gremio pidió archivarlo (F-1316). Dos años después de presentarlo no encuentro voto del Pleno, y el Congreso que lo tramitó ya terminó.
+**Heurística:** un dictamen mide interés, no obligación. Un plan de negocio que necesita la ley para cerrar números todavía no tiene números: calcularlo primero sin ella y tratar la ley como premio.
+- **Fuente:** F-508 (🟡C según el ledger; ficha del proyecto)
+- **Leído a fondo:** 2026-12-26 (búsqueda; el portal del Congreso no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** respalda la rebaja de la tesis 9 y su predicción P17. No cambia confianzas.
+- **Heurística madre:** 22 (El riesgo regulatorio se mide por quién hace cumplir y por la multa real)
+- **Lectura:** débil
+
+### 423. Retener 87,7% y perder 2,7% no son la misma cuenta
+F-1513 (Indecopi, informe sobre las EPS, diciembre de 2026, vía prensa). La retención es 87,7%, pero solo 2,7% de las empresas cambió de EPS. Entre una cifra y otra quedan cerca de 10 puntos que la ficha no explica. Pueden ser bases distintas, o empresas y afiliados que salieron del sistema en vez de irse a un rival.
+**Heurística:** cuando la retención y la fuga a la competencia no suman, preguntar por el que se va a ninguna parte. A ese no se le gana con mejor oferta que la del rival.
+- **Fuente:** F-1513 (🟠D según el ledger; prensa sobre informe oficial)
+- **Leído a fondo:** 2026-12-26 (nota del diario oficial El Peruano, que no trae cifras, y la ficha; el informe no se encontró; lectura débil, declarada)
+- **Conexión razonada, no forzada:** matiza la tesis 29. La resta es mía y puede mezclar unidades. No cambia confianzas.
+- **Heurística madre:** 4 (Toda cifra tiene ventana, base y fecha de caducidad)
+- **Lectura:** débil
+
+### 424. El que hace más trámites no es el que más pierde
+F-1499 (Kyle y Frakt, *Health Services Research*, 2021). En una encuesta a 4.155 adultos asegurados de EE. UU., 73% hizo al menos un trámite de salud en el año y 24,4% demoró o dejó atención por eso. Los universitarios hacen más trámites. Los de mayor ingreso sufren menos las consecuencias. Las personas con discapacidad cargan más de las dos cosas.
+**Heurística:** contar trámites señala al cliente activo, no al dañado. Medir quién abandonó después del trámite, y por grupo, antes de decidir qué paso quitar.
+- **Fuente:** F-1499 (🟢A según el ledger; encuesta arbitrada)
+- **Leído a fondo:** 2026-12-26 (resumen completo en OpenAlex; el artículo no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** va con el matiz de la tesis 7: un trámite filtra, y no filtra parejo. Es autorreporte y asociación, no efecto. No cambia confianzas.
+- **Heurística madre:** 2 (El promedio esconde: pedir el desglose antes de creer la cifra)
+- **Lectura:** débil

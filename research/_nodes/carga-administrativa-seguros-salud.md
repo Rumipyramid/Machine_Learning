@@ -181,6 +181,12 @@ costo por transacción; casi nadie mide las dos cosas a la vez en un seguro priv
   Latinoamérica.
 - No se verificó el avance de ACREDITA SALUD después de la norma de 2026 (F-1488).
 
+## 🐺 Aportes de El Lobo
+
+> Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.
+
+- **2026-12-26 · F-1499 (A) · leído en resumen oficial:** En una encuesta representativa a 4.155 adultos asegurados de EE. UU. (marzo de 2019), 73% hizo al menos un trámite de salud en el año y 24,4% demoró o dejó atención por un trámite; las personas con discapacidad cargan más trámites y más daño, y las de mayor ingreso sufren menos consecuencias. Es autorreporte.
+
 ## Conexiones
 
 - [[retencion-cuentas-corporativas-salud|Retención de cuentas corporativas de salud]] — qué pesa en la renovación de una cuenta corporativa, donde el servicio y el trámite son parte de lo que el empleador evalúa (2026-12-25).

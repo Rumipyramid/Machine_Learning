@@ -42,3 +42,9 @@
 | 2026-12-25 | cita | F-382 | autores (Aljedaani, Aldeghaither, Koumu y Almalki) verificados contra Crossref | aplicado |
 | 2026-12-25 | cita | F-384 | autores (Irmak y Mahmoud) verificados contra Crossref | aplicado |
 | 2026-12-25 | cita | F-385 | autor (Cifliku) verificado contra el resumen oficial del preprint en OpenAlex | aplicado |
+| 2026-12-26 | lectura | F-1499 | fragmento → resumen | aplicado |
+| 2026-12-26 | cita | F-800 | DOI agregado, verificado contra Crossref | aplicado |
+| 2026-12-26 | cita | F-1499 | DOI agregado, verificado contra el resumen oficial en OpenAlex | aplicado |
+| 2026-12-26 | nodo | F-1499 | carga-administrativa-seguros-salud: En una encuesta representativa a 4.155 adultos asegurados de EE. UU. (marzo de 2019), 73% hizo al menos un trámite de sa | aplicado |
+| 2026-12-26 | nodo | F-1542 | glosario-seguro-vida-peru: En un experimento con seguros de vida ligados a fondos, presentar el precio de otra forma no tuvo un efecto claro en la  | aplicado |
+| 2026-12-26 | nodo | F-1541 | glosario-seguro-vida-peru: Cuando una universidad de EE. UU. subió el seguro de vida básico de sus empleados, quienes podían deshacer el cambio cas | aplicado |

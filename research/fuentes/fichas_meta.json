@@ -1,7 +1,7 @@
 {
  "_nota": "Metadatos de calidad de cada ficha de research/fuentes/codice.md. Los genera research/grafo/fichas_meta.py: todo campo que no esté en 'revisado' lo calculó una regla por palabras clave y puede estar mal. Para fijar un valor a mano, edítalo y agrega el nombre del campo a 'revisado'; prellenar no lo vuelve a tocar.",
  "version": 1,
- "generado": "2026-12-25",
+ "generado": "2026-12-26",
  "fichas": {
   "F-1": {
    "lectura": "completa",
@@ -16,11 +16,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Leída completa el 2026-12-08 al ampliar la ficha (informe de resultados de la SBS); se corrige la marca.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Leída completa el 2026-12-08 al ampliar la ficha (informe de resultados de la SBS); se corrige la marca."
+   ]
   },
   "F-2": {
    "lectura": "resumen",
@@ -7093,11 +7093,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Nota completa de La República (Rosa Grandez, 27-jul-2026); la norma misma no se abrió.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Nota completa de La República (Rosa Grandez, 27-jul-2026); la norma misma no se abrió."
+   ]
   },
   "F-485": {
    "lectura": "resumen",
@@ -15462,7 +15462,9 @@
    "lectura": "completa",
    "contexto": "peru",
    "temas": [
-    "seguros"
+    "seguros",
+    "salud",
+    "finanzas"
    ],
    "estado": "vigente",
    "reemplazada_por": null,
@@ -15470,11 +15472,11 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-10-25",
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Columna completa de Diego Rosell (Protecta) en Gestión, 10-may-2024: no menciona Ipsos ni el 14%.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Columna completa de Diego Rosell (Protecta) en Gestión, 10-may-2024: no menciona Ipsos ni el 14%."
+   ]
   },
   "F-1066": {
    "lectura": "resumen",
@@ -16143,11 +16145,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Leído completo el PDF de BCG para APESEG (Ortiz y Morales, abril de 2023); el otro estudio que cita la ficha (Castañeda y Spak, 2022) no se leyó.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Leído completo el PDF de BCG para APESEG (Ortiz y Morales, abril de 2023); el otro estudio que cita la ficha (Castañeda y Spak, 2022) no se leyó."
+   ]
   },
   "F-1116": {
    "lectura": "sin_dato",
@@ -16340,11 +16342,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Nota completa de Gestión (Zulema Ramírez, 12-jun-2023): Gonzalo Basadre (Interseguro) cita a Ipsos con 14%; no dice en qué evento.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Nota completa de Gestión (Zulema Ramírez, 12-jun-2023): Gonzalo Basadre (Interseguro) cita a Ipsos con 14%; no dice en qué evento."
+   ]
   },
   "F-1129": {
    "lectura": "sin_dato",
@@ -18001,11 +18003,11 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-12-11",
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Leídas completas las dos notas de El Peruano del 30-nov-2026 (Res. SBS 02832-2026 y 02836-2026); el texto de los proyectos no se abrió.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-25. Leídas completas las dos notas de El Peruano del 30-nov-2026 (Res. SBS 02832-2026 y 02836-2026); el texto de los proyectos no se abrió."
+   ]
   },
   "F-1239": {
    "lectura": "sin_dato",
@@ -19002,7 +19004,7 @@
   },
   "F-1386": {
    "lectura": "resumen",
-   "contexto": "global",
+   "contexto": "peru",
    "temas": [
     "salud",
     "ia"
@@ -19017,9 +19019,10 @@
   },
   "F-1387": {
    "lectura": "sin_dato",
-   "contexto": "global",
+   "contexto": "peru",
    "temas": [
     "salud",
+    "ia",
     "finanzas"
    ],
    "estado": "vigente",
@@ -19032,9 +19035,10 @@
   },
   "F-1388": {
    "lectura": "fragmento",
-   "contexto": "global",
+   "contexto": "peru",
    "temas": [
-    "salud"
+    "salud",
+    "ia"
    ],
    "estado": "vigente",
    "reemplazada_por": null,
@@ -19311,6 +19315,7 @@
    "lectura": "fragmento",
    "contexto": "global",
    "temas": [
+    "seguros",
     "salud",
     "finanzas"
    ],
@@ -19356,6 +19361,7 @@
    "lectura": "fragmento",
    "contexto": "global",
    "temas": [
+    "seguros",
     "salud"
    ],
    "estado": "vigente",
@@ -19370,6 +19376,7 @@
    "lectura": "fragmento",
    "contexto": "global",
    "temas": [
+    "seguros",
     "salud"
    ],
    "estado": "vigente",
@@ -19384,6 +19391,7 @@
    "lectura": "fragmento",
    "contexto": "global",
    "temas": [
+    "seguros",
     "salud",
     "finanzas"
    ],
@@ -19598,10 +19606,11 @@
   },
   "F-1427": {
    "lectura": "resumen",
-   "contexto": "global",
+   "contexto": "peru",
    "temas": [
     "seguros",
-    "salud"
+    "salud",
+    "ia"
    ],
    "estado": "vigente",
    "reemplazada_por": null,
@@ -19613,9 +19622,10 @@
   },
   "F-1428": {
    "lectura": "fragmento",
-   "contexto": "global",
+   "contexto": "peru",
    "temas": [
     "salud",
+    "ia",
     "finanzas"
    ],
    "estado": "vigente",
@@ -20254,6 +20264,7 @@
    "lectura": "resumen",
    "contexto": "global",
    "temas": [
+    "seguros",
     "salud",
     "conducta"
    ],
@@ -20271,6 +20282,8 @@
    "lectura": "resumen",
    "contexto": "global",
    "temas": [
+    "seguros",
+    "salud",
     "conducta"
    ],
    "estado": "vigente",
@@ -20287,6 +20300,8 @@
    "lectura": "resumen",
    "contexto": "global",
    "temas": [
+    "seguros",
+    "salud",
     "conducta"
    ],
    "estado": "vigente",
@@ -20302,7 +20317,10 @@
   "F-1475": {
    "lectura": "resumen",
    "contexto": "global",
-   "temas": [],
+   "temas": [
+    "seguros",
+    "salud"
+   ],
    "estado": "vigente",
    "reemplazada_por": null,
    "duplicado_de": null,
@@ -20333,7 +20351,10 @@
   "F-1477": {
    "lectura": "resumen",
    "contexto": "global",
-   "temas": [],
+   "temas": [
+    "seguros",
+    "salud"
+   ],
    "estado": "vigente",
    "reemplazada_por": null,
    "duplicado_de": null,
@@ -20348,6 +20369,7 @@
    "lectura": "sin_dato",
    "contexto": "global",
    "temas": [
+    "seguros",
     "salud"
    ],
    "estado": "vigente",
@@ -20362,6 +20384,7 @@
    "lectura": "resumen",
    "contexto": "global",
    "temas": [
+    "seguros",
     "salud"
    ],
    "estado": "vigente",
@@ -20377,7 +20400,10 @@
   "F-1480": {
    "lectura": "completa",
    "contexto": "global",
-   "temas": [],
+   "temas": [
+    "seguros",
+    "salud"
+   ],
    "estado": "vigente",
    "reemplazada_por": null,
    "duplicado_de": null,
@@ -20392,6 +20418,8 @@
    "lectura": "resumen",
    "contexto": "global",
    "temas": [
+    "seguros",
+    "salud",
     "conducta"
    ],
    "estado": "vigente",
@@ -20408,6 +20436,7 @@
    "lectura": "resumen",
    "contexto": "global",
    "temas": [
+    "seguros",
     "salud"
    ],
    "estado": "vigente",
@@ -20424,6 +20453,7 @@
    "lectura": "resumen",
    "contexto": "global",
    "temas": [
+    "seguros",
     "salud"
    ],
    "estado": "vigente",
@@ -20439,7 +20469,10 @@
   "F-1484": {
    "lectura": "sin_dato",
    "contexto": "global",
-   "temas": [],
+   "temas": [
+    "seguros",
+    "salud"
+   ],
    "estado": "vigente",
    "reemplazada_por": null,
    "duplicado_de": null,
@@ -20672,7 +20705,7 @@
    "revisado": []
   },
   "F-1499": {
-   "lectura": "fragmento",
+   "lectura": "resumen",
    "contexto": "global",
    "temas": [
     "seguros",
@@ -20684,8 +20717,10 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'resumen' registrada por El Lobo el 2026-12-26.",
    "revisado": [
-    "lectura"
+    "lectura",
+    "nota"
    ]
   },
   "F-1500": {
@@ -20938,8 +20973,7 @@
    "lectura": "resumen",
    "contexto": "global",
    "temas": [
-    "seguros",
-    "conducta"
+    "seguros"
    ],
    "estado": "vigente",
    "reemplazada_por": null,
@@ -20973,8 +21007,7 @@
    "lectura": "sin_dato",
    "contexto": "global",
    "temas": [
-    "seguros",
-    "conducta"
+    "seguros"
    ],
    "estado": "vigente",
    "reemplazada_por": null,
@@ -20988,8 +21021,7 @@
    "lectura": "sin_dato",
    "contexto": "global",
    "temas": [
-    "seguros",
-    "conducta"
+    "seguros"
    ],
    "estado": "vigente",
    "reemplazada_por": null,
@@ -21003,8 +21035,7 @@
    "lectura": "sin_dato",
    "contexto": "global",
    "temas": [
-    "seguros",
-    "conducta"
+    "seguros"
    ],
    "estado": "vigente",
    "reemplazada_por": null,
@@ -21018,8 +21049,7 @@
    "lectura": "sin_dato",
    "contexto": "global",
    "temas": [
-    "seguros",
-    "conducta"
+    "seguros"
    ],
    "estado": "vigente",
    "reemplazada_por": null,
@@ -21034,8 +21064,7 @@
    "contexto": "global",
    "temas": [
     "seguros",
-    "diseno",
-    "conducta"
+    "diseno"
    ],
    "estado": "vigente",
    "reemplazada_por": null,
@@ -21049,8 +21078,7 @@
    "lectura": "sin_dato",
    "contexto": "global",
    "temas": [
-    "seguros",
-    "conducta"
+    "seguros"
    ],
    "estado": "vigente",
    "reemplazada_por": null,
@@ -21064,8 +21092,7 @@
    "lectura": "sin_dato",
    "contexto": "global",
    "temas": [
-    "seguros",
-    "conducta"
+    "seguros"
    ],
    "estado": "vigente",
    "reemplazada_por": null,
@@ -21079,8 +21106,7 @@
    "lectura": "sin_dato",
    "contexto": "global",
    "temas": [
-    "seguros",
-    "conducta"
+    "seguros"
    ],
    "estado": "vigente",
    "reemplazada_por": null,
@@ -21094,8 +21120,7 @@
    "lectura": "sin_dato",
    "contexto": "global",
    "temas": [
-    "seguros",
-    "conducta"
+    "seguros"
    ],
    "estado": "vigente",
    "reemplazada_por": null,
@@ -21110,8 +21135,7 @@
    "contexto": "peru",
    "temas": [
     "seguros",
-    "salud",
-    "conducta"
+    "salud"
    ],
    "estado": "vigente",
    "reemplazada_por": null,
@@ -21197,7 +21221,7 @@
   },
   "F-1532": {
    "lectura": "fragmento",
-   "contexto": "peru",
+   "contexto": "global",
    "temas": [
     "clima"
    ],
@@ -21297,7 +21321,7 @@
   },
   "F-1537": {
    "lectura": "fragmento",
-   "contexto": "peru",
+   "contexto": "global",
    "temas": [
     "clima"
    ],
@@ -21372,6 +21396,66 @@
    "revisado": [
     "lectura",
     "nota",
+    "preprint"
+   ]
+  },
+  "F-1541": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "seguros"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1542": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "seguros"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1543": {
+   "lectura": "fragmento",
+   "contexto": "latam",
+   "temas": [
+    "seguros",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1544": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": [
     "preprint"
    ]
   }

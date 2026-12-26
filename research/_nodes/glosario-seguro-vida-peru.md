@@ -10,7 +10,7 @@
 > [[glosario-seguro-salud-peru|Glosario de seguro de salud en Perú]] — mismo método,
 > registro distinto (vida individual, no salud).
 >
-> Fecha de elaboración: 2026-07-24 · Última actualización: 2026-10-11 · Versión: v1.0
+> Fecha de elaboración: 2026-07-24 · Última actualización: 2026-12-26 · Versión: v1.0
 
 ---
 
@@ -203,6 +203,13 @@ cobertura (F-234) — pero la única forma segura de que funcione cuando se nece
 responder con honestidad.
 
 ---
+
+## 🐺 Aportes de El Lobo
+
+> Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.
+
+- **2026-12-26 · F-1542 (A) · leído en resumen oficial:** En un experimento con seguros de vida ligados a fondos, presentar el precio de otra forma no tuvo un efecto claro en la intención de compra: aclarar el precio puede ayudar a entender sin vender más.
+- **2026-12-26 · F-1541 (A) · leído en resumen oficial:** Cuando una universidad de EE. UU. subió el seguro de vida básico de sus empleados, quienes podían deshacer el cambio casi no lo hicieron, en gran parte por inercia: la cobertura subió uno a uno. Es seguro de grupo, no individual.
 
 ## Conexiones
 

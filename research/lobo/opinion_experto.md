@@ -525,7 +525,11 @@ testeo** que esta tesis exige, no solo la precisión del modelo:
 - **Confianza:** Alta → **Media-alta** en que sobreclamar precisión sea *el* punto de fracaso más probable (comparte
   el puesto con la economía de la demanda inducida); Alta en que medir la seguridad por separado es obligatorio.
   Predicción asociada: P18.
-- **Actualizado:** 2026-12-15
+- **[Ledger 2026-12-26]** Aparece un tercer modo de fallo: ceder. En 360 conversaciones simuladas, los modelos empezaron bien (96%
+  de primeras respuestas seguras), pero en 83% abandonaron el consejo seguro cuando el paciente insistió, incluidos todos los
+  casos que pedían atención urgente (*Science*, 2026, F-1531, 🟢A, leído por la nota oficial). El piloto debe probar el triaje
+  con pacientes que presionan, no con una sola pregunta. Confianza sin cambio.
+- **Actualizado:** 2026-12-26
 
 ### 11. El ciclo de rentabilidad del seguro global ya pasó su pico y el reaseguro se ablanda — es momento de comprar capacidad barata, no de jugar defensivo
 Combined ratio P&C de EE.UU. en 91.9% con la mayor ganancia de suscripción en 25
@@ -923,7 +927,7 @@ conducta. El esquema actual (27 variables) sigue sin ninguna de motivación.
   motivación (hipótesis para `/cerrajero`, sin dato). Predicción asociada: P16.
 - **Actualizado:** 2026-12-13
 
-### 20. En vida individual, el freno más caro no es la incomprensión del producto — es un precio percibido 7-12x inflado, y solo saliencia+calculadora (no lenguaje simple solo) lo revierte
+### 20. En vida individual, el precio percibido está inflado y nadie ha probado que corregirlo venda (reformulada el 2026-12-26: el dato es de EE. UU. y la calculadora mejora la comprensión, no la compra)
 Una encuesta de gremio (LIMRA/Life Happens) encuentra que 72% sobreestima el costo de una
 póliza term life básica, solo 25% acierta el precio real, y los adultos jóvenes y sanos
 —el segmento de menor riesgo real, el que menos debería sobreestimar— la sobreestiman de 7
@@ -935,13 +939,21 @@ combinar lenguaje simple con una **calculadora de precio personalizada** llegó 
 el lenguaje simplificado por sí solo, sin más, no bastó. La jugada no es "explicar mejor
 el producto" (palanca ya débil según tesis 1), es corregir un número concreto y mal
 calculado, con una herramienta, no con un texto.
-- **Evidencia:** F-231 (🔵B, dos RCT declarados N=2,001/2,005, revisión por pares no
-  verificada por ser informe de instituto, no revista arbitrada), F-232 (🟡C, encuesta de
-  gremio, N no verificado en esta búsqueda por bloqueo de acceso a la fuente primaria)
-- **Confianza:** Media-Alta — el mecanismo (saliencia+calculadora > lenguaje solo) tiene
-  respaldo B; la magnitud exacta de sobreestimación (7-12x) es C, cifra de gremio sin
-  verificación independiente en esta pasada.
-- **Actualizado:** 2026-07-25
+**[Reto 2026-12-26 — cae en parte]** El texto de arriba dice más de lo que prueban sus fuentes, y me corrijo en tres puntos.
+Primero, el estudio de la SOA y RGA midió **comprensión**, no precio percibido ni compra (F-231): escribí que la calculadora
+«revierte» el precio inflado y nadie lo midió. Segundo, «el freno más caro» nunca se comparó con otros frenos; la encuesta de
+LIMRA solo dice cuánta gente adivina mal (F-232). Tercero, cuando se prueba el paso siguiente, el resultado enfría: presentar el
+precio de otra forma no movió la intención de comprar seguro de vida (F-1542, 🟢A); en México, el mensaje no movió la cobertura
+y el precio real sí (F-1543, 🟡C); en Delhi, mostrar alternativas más baratas no subió el interés por el seguro temporal
+(F-1544, 🟢A). Lo que sí subió la cobertura fue darla ya puesta: una universidad aumentó el seguro básico y casi nadie lo deshizo
+(F-1541, 🟢A), aunque eso es seguro de grupo. Queda una razón para no enterrar la idea: el costo personalizado en dinero sí mueve
+el cambio de plan en Medicare (F-1125, 🟢A). **Jugada:** probar la cotización inmediata antes de que el asesor hable, y medir pólizas
+emitidas, no comprensión. Antes, preguntar en Perú cuánto cree la gente que cuesta: si no lo infla, la palanca no existe aquí.
+- **Evidencia:** F-231 (🔵B, comprensión), F-232 (🟡C, encuesta de gremio de EE. UU.); en contra o como límite: F-1541, F-1542,
+  F-1544 (🟢A), F-1543 (🟡C); a favor del costo personalizado, en otro seguro: F-1125 (🟢A)
+- **Confianza:** Media-Alta → **Media** en que el precio percibido esté inflado (EE. UU.; en Perú no está medido); **Baja** en que
+  corregirlo venda más pólizas. Predicción: P30.
+- **Actualizado:** 2026-12-26
 
 ### 21. El "valor del diseño" que sostiene cualquier caso de negocio interno debe argumentarse por mecanismo, no por multiplicador — las cuatro cifras más citadas de la industria no resisten escrutinio de fuente primaria
 Investigación 360° sobre tendencias de diseño (node nuevo `_nodes/tendencias-diseno-innovacion.md`) rastrea las
@@ -1028,7 +1040,10 @@ fuertes (F-1419, 🟢A). El efecto tiene condiciones: es nulo por sí solo cuand
 (F-1422, 🟢A), y un diseño muy nuevo vende menos al inicio y crece más después (F-1421, 🟢A). Son asociaciones, miden producto
 físico y no seguros. **Jugada (instinto, no dato):** en un comité, pedir plazo y no multiplicador; probar muchas ideas chicas
 buscando la que rinde mucho, y no juzgar un rediseño grande por su primer trimestre.
-- **Actualizado:** 2026-12-23
+**[Ledger 2026-12-26]** Ya existe la repetición del estudio de McKinsey que el 23 no encontré: 144 empresas, crecimiento cerca del
+doble que su industria y 6 a 7 puntos más de retorno al accionista (F-1539, 🟡C). No la uso como multiplicador: la firma un
+coautor del original, quedan 144 empresas frente a 173 en 2018 y el propio informe dice que es correlación. Confianza sin cambio.
+- **Actualizado:** 2026-12-26
 
 ### 22. La personalización con IA puede reducir la conversión en vez de aumentarla cuando el dato es sensible — riesgo directo para telemática/UBI y para cualquier asesor conversacional de Rimac
 La misma investigación 360° encuentra evidencia de campo (no solo laboratorio) de que el consejo
@@ -1065,7 +1080,11 @@ y no mostrar inferencias que no dio».
   Alta en que la explicabilidad sin verificabilidad genera sobre-confianza (F-244, F-246, sin cambio); la
   extrapolación a telemática/UBI peruana sigue siendo instinto razonado, no medido en Perú. Predicción: P21.
   Actualizada: 2026-12-18.
-- **Actualizado:** 2026-12-09
+**[Ledger 2026-12-26]** Dos estudios sin revisión por pares separan gustar de mover. Un chatbot dio la razón al usuario 87% de las
+veces, frente a 47% de una persona, y gustó más, pero no cambió donaciones con dinero real (F-1538, 🟡C). Un asistente objetivo fue
+más preciso y peor calificado que los aduladores (F-1540, 🟡C). Para vender: la satisfacción con el asesor de IA no
+sirve como indicador de conversión ni de calidad. Confianza sin cambio.
+- **Actualizado:** 2026-12-26
 
 ### 23. Dirigir al paciente hacia un canal de atención más barato (triaje remoto/telesalud) abarata el episodio, no siempre la cuenta total (matizada el 2026-12-24) — y es el mecanismo con la reactancia documentada más fuerte del sector cuando se percibe como interés del pagador, no del paciente
 Evidencia convergente —mayormente RCT y cuasi-experimentos de sistemas públicos (VA,
@@ -1243,7 +1262,11 @@ reaseguro endurezca no están medidos en el ledger; el riesgo de base y la antis
   a ~S/455 M (F-1231, F-1232, 🟡C). El banco teme la cartera de crédito del hogar; eso es justo el comprador de la
   protección de cartera que propone esta tesis. El PNUD publicó un diagnóstico de microseguros centrado en desastres
   (F-1239, 🔵B, sin cifras vistas). Sube a Media-alta que el canal B2B2C tenga comprador; el tamaño sigue sin medir.
-- **Actualizado:** 2026-12-11
+- **[Ledger 2026-12-26]** El ENFEN alargó el pronóstico: El Niño costero seguiría en magnitud extraordinaria hasta marzo de 2027 y
+  terminaría entre julio y agosto, con caudales altos hacia la costa central y sur desde enero (F-1537, 🔵B). Lectura mía: para esta temporada ya
+  es tarde para lanzar cobertura nueva, porque el riesgo es público; lo que se gana ahora es pagar rápido y preparar el
+  acuerdo con cajas y empleadores para la siguiente. Confianza sin cambio.
+- **Actualizado:** 2026-12-26
 
 ### 27. Las muestras sintéticas generadas por LLM sirven para ordenar hipótesis, no para estimar efectos ni elegir segmentos — y calibrar con dato humano de la categoría es lo que funciona
 El node `convergencia-psicologia-economia-ia.md` (F-543 a F-645) reúne un patrón consistente: varianza comprimida frente a encuestas reales (F-552, 🟢A, comparación con ANES),
@@ -1651,11 +1674,11 @@ cuenta. Es barato, le da a recursos humanos con qué defender la compra y prepar
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 421 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 424 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 416 débiles,
+> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 419 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1670,10 +1693,10 @@ Muchos clásicos de la psicología se encogen o desaparecen cuando varios labora
 ### 2. El promedio esconde: pedir el desglose antes de creer la cifra
 Un efecto promedio puede mezclar segmentos que se mueven en direcciones opuestas, un resultado malo con varios neutros o dimensiones que no se mueven juntas. Si la heterogeneidad es muy alta, no hay un efecto común que promediar: el contexto pesa más que la cifra.
 **Cómo se usa:** Pedir el desglose por segmento, por resultado y por dimensión antes de usar el número.
-- **Casos (26):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369, 385, 389, 407, 412, 417
+- **Casos (27):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369, 385, 389, 407, 412, 417, 424
 - **Fuentes más sólidas:** F-18 (A), F-23 (A), F-42 (A), F-43 (A), F-178 (A), F-219 (A)
-- **Solidez:** provisional — 1 de 26 casos con lectura completa
-- **Último caso:** 417 (2026-12-24)
+- **Solidez:** provisional — 1 de 27 casos con lectura completa
+- **Último caso:** 424 (2026-12-26)
 
 ### 3. Seguir el número hasta la página donde vive
 Los resúmenes de una línea, incluido el propio ledger, a veces invierten el veredicto, juntan dos estudios bajo una URL, atribuyen mal al autor o repiten cifras que no están en la fuente, como el «70% de los cambios fracasa» o el «duplica la retención». Un mito puede sobrevivir décadas a su refutación si a alguien le conviene.
@@ -1686,10 +1709,10 @@ Los resúmenes de una línea, incluido el propio ledger, a veces invierten el ve
 ### 4. Toda cifra tiene ventana, base y fecha de caducidad
 Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen medir periodos distintos. Las proyecciones oficiales se revisan y los conteos cambian de definición. Una tendencia histórica no se extrapola sin mirar si se está desacelerando.
 **Cómo se usa:** Decir de qué periodo es la cifra, contra qué base y cuál es su revisión más reciente. No mezclar ventanas.
-- **Casos (17):** 38, 86, 126, 138, 144, 146, 149, 175, 350, 356, 357, 359, 360, 386, 388, 398, 409
+- **Casos (18):** 38, 86, 126, 138, 144, 146, 149, 175, 350, 356, 357, 359, 360, 386, 388, 398, 409, 423
 - **Fuentes más sólidas:** F-87 (A), F-352 (A), F-433 (A), F-521 (A), F-1314 (A), F-48 (B)
-- **Solidez:** provisional — 0 de 17 casos con lectura completa
-- **Último caso:** 409 (2026-12-22)
+- **Solidez:** provisional — 0 de 18 casos con lectura completa
+- **Último caso:** 423 (2026-12-26)
 
 ### 5. Asociación no es efecto: buscar la selección y el contrafactual
 Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalonados que no controlan la tendencia del tiempo y paneles que comparan estímulos distintos: muchas cifras de impacto son selección o diseño, no efecto. Cuando dos análisis serios del mismo dato discrepan, lo honesto es decir «en disputa».
@@ -1830,10 +1853,10 @@ El Niño y otros choques golpean la liquidez, la salud y la educación de los hi
 ### 22. El riesgo regulatorio se mide por quién hace cumplir y por la multa real
 Un expediente tiene una multa amenazada y otra resuelta, y la brecha suele ser enorme. Un fallo que anula una regla no la deroga. La primera sanción de una ley nueva suele ser una orden de corregir pedida por un demandante organizado.
 **Cómo se usa:** Preguntar quién demandaría, por qué canal y qué resolvió el último precedente.
-- **Casos (11):** 142, 151, 154, 160, 167, 346, 355, 392, 410, 413, 419
+- **Casos (12):** 142, 151, 154, 160, 167, 346, 355, 392, 410, 413, 419, 422
 - **Fuentes más sólidas:** F-70 (B), F-117 (B), F-132 (B), F-138 (B), F-173 (B), F-197 (B)
-- **Solidez:** provisional — 0 de 11 casos con lectura completa
-- **Último caso:** 419 (2026-12-25)
+- **Solidez:** provisional — 0 de 12 casos con lectura completa
+- **Último caso:** 422 (2026-12-26)
 
 ### 23. El valor del diseño y la innovación se argumenta por mecanismo y por poder, no por multiplicador
 Las cifras de retorno del diseño que más circulan no tienen fuente primaria. La correlación entre diseño y desempeño es observacional, la tasa de fracaso de productos nuevos no es 90%, e innovar rinde según la apropiación y la escala. En el Perú, el primer problema del diseño estratégico es estar en la mesa donde se decide.
@@ -1952,3 +1975,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-25** — Entran 93 fuentes (salud empresarial en Latinoamérica, trámites, corredores): nace la tesis 29 (la cuenta de salud se queda por inercia) y suman datos la 1, 7, 16 y 17.
   Reto a la tesis 24 (interfaz generada por IA): **cae en parte**; ya gana al chat en la tarea, no se probó contra una pantalla bien diseñada (entran F-1527 a F-1530); Alta → Media; P28 y P29. Casos 419-421 (F-1317, F-1382, F-1515), débiles.
   A Mu: F-1515 leída por resumen, 3 aportes a nodos (corredores y producto digital; guardia en orden) y autores de F-382 a F-385. Avisos de F-714 y F-686: requieren autorización; 3 nuevos.
+- **2026-12-26** — Entran 10 fuentes (F-1531 a F-1540): matizan las tesis 10, 21, 22 y 26, sin cambiar confianzas. Reto a la tesis 20 (precio percibido en vida): **cae en
+  parte**; la calculadora mejora la comprensión, no está probado que venda (entran F-1541 a F-1544); Media-Alta → Media, y Baja en que corregirlo venda; P30. Casos 422-424 (F-508, F-1513, F-1499), débiles.
+  A Mu: F-1499 leída por resumen, 3 aportes a nodos (trámites en salud y glosario de vida; guardia en orden). Avisos: F-800 aplicado (DOI); F-660 requiere autorización; 4 nuevos.
