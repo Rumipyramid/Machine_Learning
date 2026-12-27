@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-25",
+  "fecha": "2026-12-27",
   "reglas": {
     "min_senales": 3,
     "min_fuentes": 2,
@@ -430,6 +430,92 @@
       "nombres_anteriores": []
     },
     {
+      "eje": "primas-2026-crecen-en-la-medida-neta",
+      "id": "",
+      "nodo": "seguros-comportamiento-mundo-peru",
+      "nombre": "Las primas netas del mercado peruano crecen cerca de 8% en 2026",
+      "afirma": "Si se sostiene, el mercado peruano estaría creciendo en 2026 cerca de 8% en primas netas, aunque las primas de seguros del primer semestre apenas subieran.",
+      "frase_nodo": "No apareció ninguna cifra de primas del sistema a setiembre de 2026.",
+      "tipo": "convergencia",
+      "estado": "en_formacion",
+      "desde": "2026-12-27",
+      "faltan": [
+        "1 señal más sobre lo mismo",
+        "que las señales se separen al menos 14 días (hoy 6)"
+      ],
+      "n": 2,
+      "n_fuentes": 2,
+      "solidas": 1,
+      "dias": 6,
+      "preprints": 0,
+      "primera": "2026-12-11",
+      "ultima": "2026-12-17",
+      "fuentes": [
+        {
+          "origen": "revistaeconomia.com",
+          "ids": [
+            "B-16"
+          ]
+        },
+        {
+          "origen": "gestion.pe",
+          "ids": [
+            "F-1228"
+          ]
+        }
+      ],
+      "senales": [
+        {
+          "id": "F-1228",
+          "fecha": "2026-12-11",
+          "origen": "gestion.pe",
+          "solidez": "metodo",
+          "estado": "vigente",
+          "efecto": "",
+          "sentido": "refuerza",
+          "preprint": false,
+          "de": "codice",
+          "por": "reglas",
+          "que": "Seguros en Perú: ¿en qué indemnizaron más a clientes y qué puede venir? [📈 Negocio · siniestralidad del sistema 1T 2026] Al 1T 2026 la siniestralidad directa anualizada fue 40,2% y la retenida 40,6%; las primas netas anualizadas sumaron S/24.520 M (+8,8% frente a marzo de 2025). Sin catástrofes grandes en riesgos generales; densidad ~US$203 por habitante (APESEG). Salud y vehículos, los ramos de mayor frecuencia, enfrentarían renovaciones más exigentes; el analista no descarta más siniestralidad por clima."
+        },
+        {
+          "id": "B-16",
+          "fecha": "2026-12-17",
+          "origen": "revistaeconomia.com",
+          "solidez": "prensa",
+          "estado": "vigente",
+          "efecto": "actualiza",
+          "sentido": "refuerza",
+          "preprint": false,
+          "de": "banco",
+          "por": "sesión",
+          "que": "Con cifras de la SBS, el mercado asegurador peruano sumó S/ 21.390 millones en primas netas entre enero y octubre de 2026, frente a S/ 19.694 millones del mismo periodo del año anterior: un crecimiento de 8,6%."
+        }
+      ],
+      "por_reglas": [
+        "F-1228"
+      ],
+      "revisado": false,
+      "revisado_fecha": "",
+      "historia": [
+        {
+          "fecha": "2026-12-27",
+          "estado": "en_formacion",
+          "tipo": "convergencia"
+        }
+      ],
+      "nombre_por_revisar": false,
+      "nombres_anteriores": [
+        {
+          "nombre": "Las primas de 2026 crecen más en la medida neta que en primas de seguros",
+          "afirma": "Si se sostiene, el mercado peruano estaría creciendo en 2026 a un ritmo cercano al 8% en primas netas, aunque las primas de seguros del primer semestre apenas subieran.",
+          "hasta": "2026-12-27",
+          "con": [],
+          "motivo": "Sus dos señales miden lo mismo: primas netas anualizadas +8,8% al primer trimestre (F-1228) y primas netas +8,6% de enero a octubre (B-16). La comparación con primas de seguros está en Mu, no en las señales. Quedaron fuera por no tratar el crecimiento del mercado: Mapfre (F-1129, F-1130) y la utilidad del sistema (F-1229, S-4)."
+        }
+      ]
+    },
+    {
       "eje": "persuasion-conversacional",
       "id": "",
       "nodo": "conducta-humano-ia",
@@ -654,6 +740,65 @@
       "historia": [
         {
           "fecha": "2026-12-24",
+          "estado": "semilla",
+          "tipo": "convergencia"
+        }
+      ],
+      "nombre_por_revisar": false,
+      "nombres_anteriores": []
+    },
+    {
+      "eje": "rimac-microseguros-fuera-de-lima",
+      "id": "",
+      "nodo": "seguros-comportamiento-mundo-peru",
+      "nombre": "RIMAC lleva microseguros por bancaseguros fuera de Lima",
+      "afirma": "Si se sostiene, RIMAC estaría creciendo en microseguros con aliados bancarios en regiones, no solo con venta propia en Lima.",
+      "frase_nodo": "",
+      "tipo": "convergencia",
+      "estado": "semilla",
+      "desde": "2026-12-27",
+      "faltan": [
+        "2 señales más sobre lo mismo",
+        "1 fuente independiente más",
+        "una señal oficial o con método (la prensa sola no forma patrón)",
+        "que las señales se separen al menos 14 días (hoy 0)"
+      ],
+      "n": 1,
+      "n_fuentes": 1,
+      "solidas": 0,
+      "dias": 0,
+      "preprints": 0,
+      "primera": "2026-11-06",
+      "ultima": "2026-11-06",
+      "fuentes": [
+        {
+          "origen": "revistaeconomia.com",
+          "ids": [
+            "B-15"
+          ]
+        }
+      ],
+      "senales": [
+        {
+          "id": "B-15",
+          "fecha": "2026-11-06",
+          "origen": "revistaeconomia.com",
+          "solidez": "prensa",
+          "estado": "vigente",
+          "efecto": "amplia",
+          "sentido": "refuerza",
+          "preprint": false,
+          "de": "banco",
+          "por": "sesión",
+          "que": "RIMAC y Efectibank ampliaron una alianza de bancaseguros de más de 15 años: por el banco se venden cerca de 30.000 seguros al mes, y RIMAC refuerza su operación comercial en Arequipa, Trujillo y Cusco."
+        }
+      ],
+      "por_reglas": [],
+      "revisado": false,
+      "revisado_fecha": "",
+      "historia": [
+        {
+          "fecha": "2026-12-27",
           "estado": "semilla",
           "tipo": "convergencia"
         }

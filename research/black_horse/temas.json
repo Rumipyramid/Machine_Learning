@@ -1,18 +1,18 @@
 {
-  "fecha": "2026-12-26",
+  "fecha": "2026-12-27",
   "origen": "base del artefacto Pregúntale a Mu",
   "temas": [
     {
       "tema_id": "relevancia_actual_diseno_estrategico",
       "tema": "Qué es lo más relevante hoy en diseño",
       "consultas": 19,
-      "recientes": 4,
+      "recientes": 3,
       "cobertura": {
         "si": 12,
         "parcial": 7,
         "no": 0
       },
-      "puntaje": 23,
+      "puntaje": 22,
       "nodo": "tendencias-diseno-innovacion",
       "nodo_por": "consultas",
       "intervalo": 2,

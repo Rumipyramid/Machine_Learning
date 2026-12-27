@@ -329,6 +329,79 @@
       ],
       "nombre_revisado_fecha": "2026-12-25",
       "nombre_mantenido_motivo": "Tiene una sola señal y el nombre sale de ella."
+    },
+    {
+      "id": "primas-2026-crecen-en-la-medida-neta",
+      "nodo": "seguros-comportamiento-mundo-peru",
+      "nombre": "Las primas netas del mercado peruano crecen cerca de 8% en 2026",
+      "afirma": "Si se sostiene, el mercado peruano estaría creciendo en 2026 cerca de 8% en primas netas, aunque las primas de seguros del primer semestre apenas subieran.",
+      "frase_nodo": "No apareció ninguna cifra de primas del sistema a setiembre de 2026.",
+      "palabras": [
+        "primas",
+        "netas",
+        "sbs",
+        "crecimiento",
+        "mercado",
+        "asegurador",
+        "2026"
+      ],
+      "creado": "2026-12-27",
+      "senales": {
+        "B-16": {
+          "sentido": "refuerza",
+          "por": "sesión"
+        }
+      },
+      "excluidas": [
+        "F-1129",
+        "F-1130",
+        "F-1229",
+        "S-4"
+      ],
+      "nombres_anteriores": [
+        {
+          "nombre": "Las primas de 2026 crecen más en la medida neta que en primas de seguros",
+          "afirma": "Si se sostiene, el mercado peruano estaría creciendo en 2026 a un ritmo cercano al 8% en primas netas, aunque las primas de seguros del primer semestre apenas subieran.",
+          "hasta": "2026-12-27",
+          "con": [],
+          "motivo": "Sus dos señales miden lo mismo: primas netas anualizadas +8,8% al primer trimestre (F-1228) y primas netas +8,6% de enero a octubre (B-16). La comparación con primas de seguros está en Mu, no en las señales. Quedaron fuera por no tratar el crecimiento del mercado: Mapfre (F-1129, F-1130) y la utilidad del sistema (F-1229, S-4)."
+        }
+      ],
+      "nombre_revisado_con": [
+        "B-16",
+        "F-1228"
+      ],
+      "nombre_revisado_fecha": "2026-12-27"
+    },
+    {
+      "id": "rimac-microseguros-fuera-de-lima",
+      "nodo": "seguros-comportamiento-mundo-peru",
+      "nombre": "RIMAC lleva microseguros por bancaseguros fuera de Lima",
+      "afirma": "Si se sostiene, RIMAC estaría creciendo en microseguros con aliados bancarios en regiones, no solo con venta propia en Lima.",
+      "frase_nodo": "",
+      "palabras": [
+        "rimac",
+        "microseguros",
+        "bancaseguros",
+        "alianza",
+        "banco",
+        "arequipa",
+        "trujillo",
+        "cusco",
+        "regiones"
+      ],
+      "creado": "2026-12-27",
+      "senales": {
+        "B-15": {
+          "sentido": "refuerza",
+          "por": "sesión"
+        }
+      },
+      "nombre_revisado_con": [
+        "B-15"
+      ],
+      "nombre_revisado_fecha": "2026-12-27",
+      "nombre_mantenido_motivo": "Tiene una sola señal y el nombre sale de ella."
     }
   ]
 }

@@ -273,7 +273,8 @@ def cmd_temas(a):
         if previas.get(f["tema_id"]):
             f["etiqueta"] = previas[f["tema_id"]]
     guardar_json(TEMAS, {"fecha": hoy().isoformat(), "origen": origen, "temas": top})
-    print(f"ok: {len(top)} temas en la rotación ({origen})")
+    print(f"ok: {len(top)} temas en el backlog, {sum(1 for f in top if f['intervalo'])} en la rotación de Black Horse "
+          f"({MIN_CONSULTAS} consultas o más) ({origen})")
     for i, f in enumerate(top, 1):
         rec = "sin fechas en la foto" if f["recientes"] is None else f"{f['recientes']} en {VENTANA} días"
         cada = f"cada {f['intervalo']} días" if f["intervalo"] else f"fuera de la rotación (menos de {MIN_CONSULTAS} consultas)"

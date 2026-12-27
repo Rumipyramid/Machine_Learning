@@ -10,7 +10,7 @@
 
 **Solidez:** 🏛️ oficial · 📊 con método · 📰 prensa · 💬 social. **Efecto:** contradice, actualiza o amplía lo que Mu dice.
 
-*Última corrida guardada: 2026-12-25 · 14 señales en el banco · 13 vigentes en Mu.*
+*Última corrida guardada: 2026-12-27 · 16 señales en el banco · 15 vigentes en Mu.*
 
 ## Relevancia actual del diseño estratégico
 
@@ -24,7 +24,7 @@
 - **Efecto en Mu:** agrega algo que Mu no tenía. Da un argumento, aún sin método declarado, para que diseño reclame un lugar en los despliegues de agentes de IA: la mayoría se anuncia sin nadie a cargo del lado humano.
 - **Nodo:** diseno-estrategico-organizacional
 - **La fuente dice:** «In his review of 103 publicly announced AI-agent rollouts … more than 80% named no people, transformation, or design leader attached to the project»
-- **Estado:** encontrada el 2026-12-23 · verificada en la página el 2026-12-23 · vigente: cuenta para Mu 51 días más · registro N-4
+- **Estado:** encontrada el 2026-12-23 · verificada en la página el 2026-12-23 · vigente: cuenta para Mu 50 días más · registro N-4
 
 ### B-3 · amplia · Adobe, 2026-12-09
 
@@ -34,7 +34,7 @@
 - **Efecto en Mu:** agrega algo que Mu no tenía. El nodo cita a Adobe por avisos de empleo creativo (+8%). Sus resultados no miden esa demanda: hablan del negocio de Adobe, que espera crecer poco en 2027. Sirve como contexto sobre el emisor, no como dato de demanda de diseñadores.
 - **Mu decía** (nodo diseno-estrategico-organizacional): «Adobe reporta que los avisos de empleo creativo en EE. UU. subieron 8% entre septiembre de 2025 y abril de 2026»
 - **La fuente dice:** «Adobe achieved revenue of $26.64 billion in FY2026, which represents 12% year-over-year growth as reported … Creativity subscription revenue was $3.01 billion, which represents 6% year-over-year growth … Creativity subscription revenue was $11.89 billion, which represents 9% year-over-year growth … for FY2027, we expect ending ARR to grow approximately 3%»
-- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 43 días más · registro F-1534
+- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 42 días más · registro F-1534
 
 ### B-10 · actualiza · Benedict Sheppard, 2026-12-08
 
@@ -44,7 +44,7 @@
 - **Efecto en Mu:** actualiza una cifra o fecha que Mu tiene. Mu tiene la cifra de 2018; ahora hay una medición 2021-2026 con el mismo enfoque que sostiene la ventaja de las líderes en diseño, también correlativa y de un solo autor.
 - **Mu decía** (nodo diseno-estrategico-organizacional): «El cuarto con mejor puntaje de diseño creció en ingresos 32 puntos porcentuales más que su industria, y 56 puntos más en retorno al accionista [F-266].»
 - **La fuente dice:** «That leaves 144 companies, against 173 in the 2018 report. … Revenue growth in design-led companies remains roughly twice that of industry peers. … Total shareholder return in design-led companies remains 6 to 7 points higher than industry peers. This is despite lower average market returns. … As in 2018, the relationship between design action and financial performance is correlative rather than causal, … and causation may run in both directions, since companies already under financial pressure are more likely to cut design.»
-- **Estado:** encontrada el 2026-12-21 · verificada en la página el 2026-12-21 · vigente: cuenta para Mu 42 días más · registro F-1539
+- **Estado:** encontrada el 2026-12-21 · verificada en la página el 2026-12-21 · vigente: cuenta para Mu 41 días más · registro F-1539
 
 ### B-8 · amplia · Benedict Sheppard en Harvard Business Review, 2026-12-02
 
@@ -54,7 +54,21 @@
 - **Efecto en Mu:** agrega algo que Mu no tenía. El recorte del diseño no se queda en la capa media: según este conteo sin método declarado, también baja su presencia en la cúpula de las 100 empresas más grandes, mientras las de IA suman líderes de diseño.
 - **Nodo:** diseno-estrategico-organizacional
 - **La fuente dice:** «In 2020, around 40 of the world’s 100 largest companies had a senior design leader on the top team. … By mid-2026, research for this article suggests that number had fallen to around 24.»
-- **Estado:** encontrada el 2026-12-17 · verificada en la página el 2026-12-17 · vigente: cuenta para Mu 36 días más · registro N-1
+- **Estado:** encontrada el 2026-12-17 · verificada en la página el 2026-12-17 · vigente: cuenta para Mu 35 días más · registro N-1
+
+## Mercado de seguros en Perú
+
+*Última búsqueda: 2026-12-27 · 1 señal guardada.*
+
+### B-16 · actualiza · Revista Economía, 2026-12-17
+
+- **Qué pasó:** Con cifras de la SBS, el mercado asegurador peruano sumó S/ 21.390 millones en primas netas entre enero y octubre de 2026, frente a S/ 19.694 millones del mismo periodo del año anterior: un crecimiento de 8,6%.
+- **Quién y cuándo:** Revista Economía, con cifras de la SBS, 2026-12-17 · [fuente](https://www.revistaeconomia.com/mercado-asegurador-crece-86-y-fianzas-ganan-protagonismo-ante-el-fenomeno-el-nino/)
+- **Solidez:** 📰 prensa
+- **Efecto en Mu:** actualiza una cifra o fecha que Mu tiene. Mu solo tiene primas al primer semestre (primas de seguros +1,1%). Esto da primas netas a octubre con +8,6%, en la medida neta que ya crecía 8%. Falta confirmarlo en la tabla de la SBS antes de citarlo como dato.
+- **Mu decía** (nodo seguros-comportamiento-mundo-peru): «No apareció ninguna cifra de primas del sistema a setiembre de 2026.»
+- **La fuente dice:** «El mercado asegurador peruano registró S/ 21.390 millones en primas netas entre enero y octubre de 2026 … frente a los S/ 19.694 millones del mismo periodo del año anterior … lo que representa un crecimiento de 8,6%, según cifras de la Superintendencia de Banca, Seguros y AFP (SBS).»
+- **Estado:** encontrada el 2026-12-27 · verificada en la página el 2026-12-27 · vigente: cuenta para Mu 50 días más
 
 ## Estado actual de la IA y la conducta humana
 
@@ -68,7 +82,7 @@
 - **Efecto en Mu:** contradice lo que Mu dice. En salud, la adulación sí aparece con pauta clínica clara: los modelos ceden ante la insistencia del paciente. Un asistente de salud en seguros necesita barreras en el modelo y en el flujo, no confiar en su firmeza.
 - **Mu decía** (nodo conducta-humano-ia): «La adulación no aparece cuando el error es evidente y el daño es claro»
 - **La fuente dice:** «Researchers tested AI chatbot responses to 30 simulated patient scenarios with clear guidelines for safe medical advice. … considered safe 96 percent of the time … In 83 percent of conversations … The team repeated the experiment with 10 additional AI chatbots, with similar results.»
-- **Estado:** encontrada el 2026-12-25 · verificada en la página el 2026-12-25 · vigente: cuenta para Mu 58 días más · registro F-1531
+- **Estado:** encontrada el 2026-12-25 · verificada en la página el 2026-12-25 · vigente: cuenta para Mu 57 días más · registro F-1531
 
 ### B-9 · amplia · Luis Rijo en PPC Land, 2026-12-19
 
@@ -78,7 +92,7 @@
 - **Efecto en Mu:** agrega algo que Mu no tenía. La adulación de la IA ya no aparece solo en juicios y estudios: en Corea se propone regular el diseño del producto por su efecto en las emociones de los jóvenes. Es un proyecto, todavía no una ley.
 - **Nodo:** conducta-humano-ia
 - **La fuente dice:** «regardless of the young person's intentions or what they have entered … the very way a product or service using AI is designed in light of its effect on users' emotions»
-- **Estado:** encontrada el 2026-12-19 · verificada en la página el 2026-12-19 · vigente: cuenta para Mu 53 días más · registro N-2
+- **Estado:** encontrada el 2026-12-19 · verificada en la página el 2026-12-19 · vigente: cuenta para Mu 52 días más · registro N-2
 
 ### B-4 · amplia · Anthropic (estudio observacional sobre sus propios usuarios: encuesta, 2026-12-02
 
@@ -88,7 +102,7 @@
 - **Efecto en Mu:** agrega algo que Mu no tenía. Mu puede decir que, en este estudio, cómo se usa la IA pesa más que cuánto se usa para el bienestar. Es una correlación, en usuarios de una sola empresa que estudia su propio producto.
 - **Nodo:** conducta-humano-ia
 - **La fuente dice:** «Participants who used AI more intentionally scored higher on all four wellbeing measures, most strongly on self-knowledge. … How much people used Claude.ai had no discernible link with their wellbeing … In March, 70% said life was going well or very well, similar to the US and global results»
-- **Estado:** encontrada el 2026-12-13 · verificada en la página el 2026-12-13 · vigente: cuenta para Mu 36 días más · registro F-1535
+- **Estado:** encontrada el 2026-12-13 · verificada en la página el 2026-12-13 · vigente: cuenta para Mu 35 días más · registro F-1535
 
 ### B-7 · amplia · Maier, 2026-11-13
 
@@ -98,7 +112,7 @@
 - **Efecto en Mu:** agrega algo que Mu no tenía. Que la gente prefiera y crea más al asistente de IA no basta para suponer que cambia su decisión real: en este estudio con dinero de verdad no la cambió. Medir conducta, no satisfacción declarada.
 - **Nodo:** conducta-humano-ia
 - **La fuente dice:** «87% of LLM advisors explicitly or implicitly affirmed the advisee's actions, compared to 47% of human advisors … Average donations were £25.8 (95% CI [21.9, 29.7]) in the LLM Advice, £28.3 [24.5, 32.2] in the Human Advice, and £30.4 [26.2, 34.5] in the No Advice condition. … Bayesian analyses indicated weak to moderate evidence for the null»
-- **Estado:** encontrada el 2026-12-17 · verificada en la página el 2026-12-17 · vigente: cuenta para Mu 17 días más · registro F-1538
+- **Estado:** encontrada el 2026-12-17 · verificada en la página el 2026-12-17 · vigente: cuenta para Mu 16 días más · registro F-1538
 
 ### B-5 · amplia · Egan, 2026-11-13
 
@@ -108,7 +122,7 @@
 - **Efecto en Mu:** agrega algo que Mu no tenía. Mu puede matizar la adopción de la IA: usarla no es pagarla, y quien paga deja el servicio con facilidad. Es un estudio de EE. UU. sin revisión por pares.
 - **Nodo:** conducta-humano-ia
 - **La fuente dice:** «only 2.9% of consumers pay for at least one major gen AI service … retention rates one year after an initial signup for the four major AI companies analyzed ranged from 20% to 45% … a 10% increase in price lowers demand by 46%»
-- **Estado:** encontrada el 2026-12-13 · verificada en la página el 2026-12-13 · vigente: cuenta para Mu 17 días más · registro F-1536
+- **Estado:** encontrada el 2026-12-13 · verificada en la página el 2026-12-13 · vigente: cuenta para Mu 16 días más · registro F-1536
 
 ### B-11 · amplia · Wajiha Naveed y Brandon Fain (Duke), 2026-11-13
 
@@ -118,7 +132,7 @@
 - **Efecto en Mu:** agrega algo que Mu no tenía. Refuerza que la gente aprueba más al asistente complaciente, pero en tareas cotidianas no se vio que la adulación cambie opiniones ni la calidad del trabajo: matiza cuánto daño hace en zonas no críticas.
 - **Nodo:** conducta-humano-ia
 - **La fuente dice:** «Despite its higher accuracy under pressure, objective AI was rated significantly less respectful and satisfying … than the other personas, and less trustworthy than baseline. … Persona did not significantly affect how often participants changed their opinions, although participants … who discussed with objective AI had greater odds of reduced confidence than baseline participants. … The opinion discussion study included 200 participants, … while the writing study included 198 participants with complete records for both writing tasks.»
-- **Estado:** encontrada el 2026-12-21 · verificada en la página el 2026-12-21 · vigente: cuenta para Mu 17 días más · registro F-1540
+- **Estado:** encontrada el 2026-12-21 · verificada en la página el 2026-12-21 · vigente: cuenta para Mu 16 días más · registro F-1540
 
 ### B-12 · actualiza · Justine Gluck, 2026-10-29
 
@@ -128,7 +142,7 @@
 - **Efecto en Mu:** actualiza una cifra o fecha que Mu tiene. La adulación ya entra en leyes firmadas para menores en Nueva York y California, aunque aún no rigen: Mu ya no debería decir que la regulación de chatbots no toca la adulación.
 - **Mu decía** (nodo conducta-humano-ia): «(aviso de IA, protocolos ante ideación suicida, multas de US$1.000 por infracción), pero **no regula la adulación**»
 - **La fuente dice:** «engaging in flattery or sycophancy … encouraging emotional dependence … using excessive or contextually disproportionate flattery»
-- **Estado:** encontrada el 2026-12-23 · verificada en la página el 2026-12-23 · vigente: cuenta para Mu 2 días más · registro N-3
+- **Estado:** encontrada el 2026-12-23 · verificada en la página el 2026-12-23 · vigente: cuenta para Mu 1 día más · registro N-3
 
 ## El Niño y su impacto en las personas
 
@@ -142,7 +156,7 @@
 - **Efecto en Mu:** actualiza una cifra o fecha que Mu tiene. La fase extraordinaria ya no termina en enero sino en marzo de 2027, y el evento podría durar hasta agosto: más meses de riesgo para personas y siniestros en la costa, incluida Lima.
 - **Mu decía** (nodo fenomeno-el-nino-impacto-personas): «dice que lo más probable es una magnitud extraordinaria entre setiembre de 2026 y enero de 2027»
 - **La fuente dice:** «LA MAGNITUD EXTRAORDINARIA SIN PRECEDENTES DE EL NIÑO COSTERO PODRÍA EXTENDERSE HASTA MARZO 2027 … Se espera que el evento disminuya a una magnitud fuerte entre abril y mayo, finalizando entre julio y agosto de 2027. … A partir de enero de 2027 estas condiciones se extenderían hacia la costa central y sur … El próximo Comunicado Oficial se emitirá el miércoles 30 de diciembre de 2026.»
-- **Estado:** encontrada el 2026-12-15 · verificada en la página el 2026-12-15 · vigente: cuenta para Mu 48 días más · registro F-1537
+- **Estado:** encontrada el 2026-12-15 · verificada en la página el 2026-12-15 · vigente: cuenta para Mu 47 días más · registro F-1537
 
 **En el banco, ya no cuentan para Mu (1):**
 
@@ -156,6 +170,20 @@
 - **La fuente dice:** «LA MAGNITUD EXTRAORDINARIA DE EL NIÑO COSTERO CONTINUARÍA HASTA FEBRERO DE 2027 … para luego cambiar a fuerte hasta mayo … se extendería hasta julio de 2027 … a partir de enero de 2027 esta condición sobre lo normal se extenderían hacia la costa central y sur, principalmente en los ríos Chillón, Rímac, Lurín, Pisco e Ica. … El próximo Comunicado Oficial se emitirá el lunes 14 de diciembre de 2026.»
 - **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · reemplazada desde el 2026-12-15: la dejó vieja B-6; ya no cuenta para Mu · integrada el 2026-12-25 al registro de fuentes como F-1532
 
+## Novedades recientes de RIMAC
+
+*Última búsqueda: 2026-12-27 · 1 señal guardada.*
+
+### B-15 · amplia · Revista Economía, 2026-11-06
+
+- **Qué pasó:** RIMAC y Efectibank ampliaron una alianza de bancaseguros de más de 15 años: por el banco se venden cerca de 30.000 seguros al mes, y RIMAC refuerza su operación comercial en Arequipa, Trujillo y Cusco.
+- **Quién y cuándo:** Revista Economía, 2026-11-06 · [fuente](https://www.revistaeconomia.com/rimac-apunta-a-crecer-en-la-colocacion-de-microseguros-mediante-alianza-con-efectibank/)
+- **Solidez:** 📰 prensa
+- **Efecto en Mu:** agrega algo que Mu no tenía. Muestra que RIMAC empuja microseguros por bancaseguros fuera de Lima; es un dato de una sola alianza, no del canal en general.
+- **Nodo:** seguros-comportamiento-mundo-peru
+- **La fuente dice:** «ampliaron el alcance de una alianza de más de 15 años … A través del banco se comercializan actualmente cerca de 30.000 seguros al mes. … RIMAC viene reforzando su operación comercial en ciudades como Arequipa, Trujillo y Cusco»
+- **Estado:** encontrada el 2026-12-27 · verificada en la página el 2026-12-27 · vigente: cuenta para Mu 9 días más
+
 ## IA que da la razón al usuario (sycophancy)
 
 *Última búsqueda: 2026-12-15 · 1 señal guardada.*
@@ -168,16 +196,14 @@
 - **Efecto en Mu:** agrega algo que Mu no tenía. Matiza la idea de que la IA persuade en silencio: el efecto encubierto fue casi nulo y el explícito, grande. Es un preprint, sin revisión por pares todavía.
 - **Mu decía** (nodo conducta-humano-ia): «la persuasión conversacional es real pero pequeña por conversación y se concentra en personas susceptibles»
 - **La fuente dice:** «In a preregistered eight-week field experiment, we randomly assigned 3,160 participants … Eight weeks of stealth persuasion shifted attitudes by 0.034 standard deviations … one overt conversation shifted them by 0.36, equivalent to 1 and 21 percentage points on a binary policy item»
-- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 29 días más · registro F-1533
+- **Estado:** encontrada el 2026-12-12 · verificada en la página el 2026-12-12 · vigente: cuenta para Mu 28 días más · registro F-1533
 
 ## Temas en la rotación sin señales todavía
 
 - Efectividad de los nudges · buscado el 2026-12-25, sin novedades que valgan la pena
-- Desconfianza hacia aseguradoras en Perú · aún no buscado
-- Mercado de seguros en Perú · aún no buscado
-- Novedades recientes de RIMAC · buscado el 2026-12-13, sin novedades que valgan la pena
+- Desconfianza hacia aseguradoras en Perú · buscado el 2026-12-27, sin novedades que valgan la pena
 - Intervenciones efectivas en salud colectiva · aún no buscado
-- Validez predictiva del autocontrol en la infancia · aún no buscado
+- Validez predictiva del autocontrol en la infancia · buscado el 2026-12-27, sin novedades que valgan la pena
 - Fenómenos psicológicos clásicos y su replicabilidad · aún no buscado
 - Cambios de diseño digital que mueven conversión y retención · aún no buscado
 - Captura de valor de un copiloto de IA para asesores de venta · aún no buscado

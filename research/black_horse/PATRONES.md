@@ -1,6 +1,6 @@
 # Patrones del banco de señales
 
-*Generado por `research/black_horse/patrones.py calcular` el 2026-12-25. No editar a mano.*
+*Generado por `research/black_horse/patrones.py calcular` el 2026-12-27. No editar a mano.*
 
 Un patrón se forma cuando **3 señales o más** sobre la misma afirmación (eje), de **2 fuentes independientes** (o una sola fuente oficial que se repite), con **al menos 1 oficial o con método**, se separan **14 días o más**, dentro de **180 días**. Un patrón no es respaldo: el Criterio no lo cuenta y solo entra a las respuestas de Mu cuando Alejandro lo revisa.
 
@@ -16,7 +16,7 @@ Un patrón se forma cuando **3 señales o más** sobre la misma afirmación (eje
 - **Agrupadas por reglas de palabras, sin revisar:** F-1194
 - **Revisado por Alejandro:** sí, 2026-12-25
 
-## En formación (4)
+## En formación (5)
 
 ### El ENFEN alarga la fase extraordinaria de El Niño
 
@@ -54,6 +54,17 @@ Un patrón se forma cuando **3 señales o más** sobre la misma afirmación (eje
 - **Le falta:** 1 señal más sobre lo mismo; que las señales se separen al menos 14 días (hoy 0).
 - **Fuentes:** Naveed y Fain (Duke) (B-11); Maier, Wong, Yang, Lieder y Cheung (Warwick, Bath, UCLA y UCL) (B-7)
 
+### Las primas netas del mercado peruano crecen cerca de 8% en 2026
+
+- **Tipo:** Fuentes independientes llegan a lo mismo por caminos distintos
+- **Muestran:** 2 señales de 2 fuentes independientes, entre el 11 de diciembre de 2026 y el 17 de diciembre de 2026 (1 oficial o con método): F-1228, B-16.
+- **Si se forma o se sostiene:** Si se sostiene, el mercado peruano estaría creciendo en 2026 cerca de 8% en primas netas, aunque las primas de seguros del primer semestre apenas subieran.
+- **Le falta:** 1 señal más sobre lo mismo; que las señales se separen al menos 14 días (hoy 6).
+- **Antes se llamaba:** «Las primas de 2026 crecen más en la medida neta que en primas de seguros» (hasta el 2026-12-27). Sus dos señales miden lo mismo: primas netas anualizadas +8,8% al primer trimestre (F-1228) y primas netas +8,6% de enero a octubre (B-16). La comparación con primas de seguros está en Mu, no en las señales. Quedaron fuera por no tratar el crecimiento del mercado: Mapfre (F-1129, F-1130) y la utilidad del sistema (F-1229, S-4).
+- **Mu dice hoy:** «No apareció ninguna cifra de primas del sistema a setiembre de 2026.»
+- **Fuentes:** revistaeconomia.com (B-16); gestion.pe (F-1228)
+- **Agrupadas por reglas de palabras, sin revisar:** F-1228
+
 ## Caídos (0)
 
 Ninguno.
@@ -62,7 +73,7 @@ Ninguno.
 
 Ninguno.
 
-## Semillas (5)
+## Semillas (6)
 
 Ejes con una sola señal: todavía no comparan nada.
 
@@ -70,6 +81,7 @@ Ejes con una sola señal: todavía no comparan nada.
 - Cómo se usa la IA pesa más que cuánto se usa para el bienestar (B-4)
 - La IA cede ante la insistencia aunque el daño sea claro (B-14)
 - Las empresas líderes en diseño siguen rindiendo más (B-10)
+- RIMAC lleva microseguros por bancaseguros fuera de Lima (B-15)
 - Usar la IA no es pagarla (B-5)
 
 ## Alertas
