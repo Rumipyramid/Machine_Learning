@@ -8,6 +8,7 @@ Junta dos orígenes:
      fecha, decision, donde, node, fuentes, evidencia).
 
 Uso: python research/grafo/impacto.py [--db DIR]
+Lo corre solo `black_horse.py temas --db DIR` cuando la exportación trae `usos` (cada guardado de Black Horse, cada 2 días).
 Sin --db conserva la última foto de la base guardada en impacto.json y solo recalcula lo manual.
 No guarda ids de personas en el repo: solo las cuenta.
 """
@@ -32,6 +33,10 @@ prev = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
 base = prev.get("base", {})
 if "--db" in sys.argv:
     d = Path(sys.argv[sys.argv.index("--db") + 1])
+    faltan = [c for c in ("consultas", "usos") if not (d / c).is_dir()]
+    if faltan:  # una exportación incompleta dejaría el panel en cero: mejor no tocar la foto anterior
+        sys.exit(f"impacto: a la exportación le falta {', '.join(faltan)}; la foto de la base sigue en "
+                 f"{base.get('foto', 'nunca')}")
     cons, usos = docs(d / "consultas"), docs(d / "usos")
     val = Counter(u.get("valor") for u in usos)
     base = {

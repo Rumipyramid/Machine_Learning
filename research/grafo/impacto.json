@@ -1,43 +1,72 @@
 {
  "_nota": "Generado por impacto.py. Decisiones autodeclaradas: prueban uso, no que la decisión fuera buena.",
- "generado": "2026-12-25",
+ "generado": "2026-12-27",
  "base": {
-  "foto": "2026-12-21",
-  "consultas": 63,
+  "foto": "2026-12-27",
+  "consultas": 79,
   "personas": 2,
-  "dias_activos": 15,
-  "valoradas": 3,
-  "decision": 0,
-  "util": 3,
-  "no_util": 0,
+  "dias_activos": 18,
+  "valoradas": 8,
+  "decision": 1,
+  "util": 6,
+  "no_util": 1,
   "nodes_consultados": {
    "tendencias-diseno-innovacion": 16,
    "behavioral-design-estado-disciplina": 15,
-   "conducta-humano-ia": 7,
+   "seguros-comportamiento-mundo-peru": 11,
+   "(ninguno)": 8,
+   "conducta-humano-ia": 8,
+   "fenomeno-el-nino-impacto-personas": 5,
    "fenomenos-psicologicos": 5,
-   "(ninguno)": 4,
-   "fenomeno-el-nino-impacto-personas": 4,
-   "seguros-comportamiento-mundo-peru": 3,
    "diseno-producto-fisico-industrial": 2,
    "boveda-rimac": 1,
    "diseno-servicios-politicas-salud": 1,
+   "salud-colectiva-que-funciona": 1,
    "innovacion-evidencia": 1,
    "emision-salud-colectiva-modelo-operativo": 1,
    "palancas-captura-valor-seguros": 1,
    "diseno-estrategico-organizacional": 1,
-   "conciencia-cuantica": 1
+   "conciencia-cuantica": 1,
+   "diseno-producto-digital": 1
   },
-  "decisiones": []
+  "decisiones": [
+   {
+    "fecha": "2026-12-25",
+    "decision": "Agregar info a una diapositiva",
+    "donde": "",
+    "node": "conducta-humano-ia",
+    "fuentes": [
+     "F-876",
+     "F-879",
+     "F-401",
+     "F-488"
+    ],
+    "origen": "artefacto"
+   }
+  ]
  },
  "manuales": 1,
  "metricas": {
-  "consultas_reales": 63,
+  "consultas_reales": 79,
   "personas": 2,
-  "valoradas": 3,
-  "util_pct": 100,
-  "decisiones": 1
+  "valoradas": 8,
+  "util_pct": 88,
+  "decisiones": 2
  },
  "decisiones": [
+  {
+   "fecha": "2026-12-25",
+   "decision": "Agregar info a una diapositiva",
+   "donde": "",
+   "node": "conducta-humano-ia",
+   "fuentes": [
+    "F-876",
+    "F-879",
+    "F-401",
+    "F-488"
+   ],
+   "origen": "artefacto"
+  },
   {
    "fecha": "2026-12-25",
    "decision": "Crear en Mu los nodos de carga administrativa en seguros de salud y de retención de cuentas corporativas de salud, y una sección sobre servicio y portales para el corredor",

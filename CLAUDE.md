@@ -266,8 +266,11 @@ Desde 2026-10-04 el impacto de Mu fuera del repo se mide (antes N7 era inalcanza
   producto), agrégalo como una línea JSON en `research/grafo/impacto_manual.jsonl` (`fecha`, `decision`, `donde`, `node`,
   `fuentes`, `evidencia`).
 - **Foto en el repo:** `python research/grafo/impacto.py --db <dir exportado con ArtifactData list out_dir>` →
-  `research/grafo/impacto.json` (solo conteos, nunca ids de personas) → lo leen `/mu` (N7) y `ESTADO.md` (M8). La rutina
-  semanal lo regenera. Criterios N7 en `niveles.json`: ≥30 preguntas reales, ≥2 personas, ≥10 valoradas, ≥60% útiles,
+  `research/grafo/impacto.json` (solo conteos, nunca ids de personas) → lo leen `/mu` (N7) y `ESTADO.md` (M8). **Se pone
+  al día solo en cada guardado de Black Horse (cada 2 días; pedido del usuario, 2026-12-27: "Sí, actualízalo"):** la
+  sesión fija exporta también `usos` y `black_horse.py temas --db` corre `impacto.py --db`; el push a `main` reconstruye
+  el panel. Si la exportación no trae `usos` o `consultas`, `impacto.py` no toca la foto anterior (antes la dejaba en
+  cero). Antes de esto, la última foto de la base era del 2026-12-21. Criterios N7 en `niveles.json`: ≥30 preguntas reales, ≥2 personas, ≥10 valoradas, ≥60% útiles,
   ≥3 decisiones. Las decisiones son **autodeclaradas**: prueban uso, no que la decisión fuera buena.
 
 ### 📌 Skill: `lapuerta` (usuarios sintéticos de seguros)
@@ -371,7 +374,7 @@ la cuenta cada 2 días con `research/black_horse/PROMPT_RUTINA.md`; esta secció
 
 - **Temas:** `black_horse.py temas --db <dir>` ordena los temas de la base del artefacto "Pregúntale a Mu" (colección
   `consultas`) por número de consultas, y las de los últimos 60 días pesan doble. Sin la base, usa la foto
-  `research/garaje/backlog_temas.md`. Al repo solo van conteos y nombres de tema, nunca las preguntas.
+  `research/garaje/backlog_temas.md`. Al repo solo van conteos y nombres de tema, nunca las preguntas. Si la exportación trae también `usos`, `temas` pone al día `research/grafo/impacto.json` (panel de salud, N7).
 - **Rotación por todo el backlog (pedido del usuario, 2026-12-26: "que black horse busque señales a partir del
   backlog de temas que se le pregunta a mu dándole prioridad a los más consultados"):** `temas.json` guarda todos los
   temas del backlog (ninguno sale: el que ya estaba y no aparece se conserva con sus conteos). Cada tema tiene un

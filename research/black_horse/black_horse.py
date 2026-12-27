@@ -284,6 +284,23 @@ def cmd_temas(a):
         print(("CANDIDATO NUEVO AL CORE" if f in nuevos else "candidato al core") + f": {f['tema']} · " + f["core_evidencia"])
     if nuevos:
         print("avisar: sí (hay un candidato nuevo al core de Mu; decide Alejandro: core, lateral o descartado)")
+    refrescar_impacto(a.db)
+
+
+def refrescar_impacto(db):
+    """Pone al día el panel de salud con las valoraciones y decisiones de Pregúntale a Mu (pedido de Alejandro,
+    2026-12-27: "Sí, actualízalo"): si la exportación trae `usos` y `consultas`, corre impacto.py --db y deja
+    research/grafo/impacto.json al día. Sin `usos`, no toca la foto anterior y lo dice."""
+    if not db:
+        return
+    d = Path(db)
+    if not ((d / "usos").is_dir() and (d / "consultas").is_dir()):
+        print("impacto: la exportación no trae `usos`; el panel de salud sigue con su foto anterior "
+              "(exporta también la colección usos para ponerlo al día)")
+        return
+    r = subprocess.run([sys.executable, str(RAIZ / "research" / "grafo" / "impacto.py"), "--db", str(d)],
+                       capture_output=True, text=True)
+    print((r.stdout or r.stderr).strip() or "impacto: sin salida")
 
 
 def en_rotacion(f):
