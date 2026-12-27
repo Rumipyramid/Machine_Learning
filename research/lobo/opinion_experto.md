@@ -1268,7 +1268,7 @@ reaseguro endurezca no están medidos en el ledger; el riesgo de base y la antis
   acuerdo con cajas y empleadores para la siguiente. Confianza sin cambio.
 - **Actualizado:** 2026-12-26
 
-### 27. Las muestras sintéticas generadas por LLM sirven para ordenar hipótesis, no para estimar efectos ni elegir segmentos — y calibrar con dato humano de la categoría es lo que funciona
+### 27. Las muestras sintéticas generadas por LLM sirven para ordenar hipótesis, no para estimar efectos ni elegir segmentos — y calibrar con dato humano de la categoría es lo que funciona (matizada el 2026-12-27: ordenar ya tiene prueba en *Nature*; el tamaño empieza a poder pronosticarse, pero no simulando personas)
 El node `convergencia-psicologia-economia-ia.md` (F-543 a F-645) reúne un patrón consistente: varianza comprimida frente a encuestas reales (F-552, 🟢A, comparación con ANES),
 efectos inflados y falsos positivos (F-556, F-550), segmentos exagerados 2-4x (F-558) y peor desempeño en personas con menos educación e ingresos (F-559); los tres
 últimos son preprints (🟡C) y pesan menos. Lo que sí funciona es anclar con datos humanos de la categoría (F-547, F-597). Hasta el modelo fundacional de cognición mejor
@@ -1279,9 +1279,16 @@ humano; el estudio completo con simulaciones (F-1113, 🔵B) lo describe como un
 entrenó. Predecir no es explicar: un simulador puede acertar la respuesta típica del cliente por razones que no son las del cliente. Para `lapuerta` (generador por reglas
 calibrado con ENAHO/IPF) el riesgo es menor que en un LLM puro, pero no en la app de preguntas libres con Claude ni en NSE C/D/E, la mayoría peruana. **Jugada:** usar simulación para
 priorizar qué probar y reportar dispersión, no solo media; nunca citar un tamaño de efecto simulado como estimación; validar primero en NSE bajos con personas reales.
-- **Evidencia:** F-552, F-597, F-563, F-1112 (🟢A); F-1113 (🔵B, preimpresión); F-547, F-556, F-558, F-559 (🟡C, preprints/documentos de trabajo)
-- **Confianza:** Media-alta en la dirección (sube el 2026-12-01: la crítica al mejor modelo de cognición pasó a un artículo arbitrado en PNAS); Baja en los tamaños de las fallas, que siguen dependiendo de preprints.
-- **Actualizado:** 2026-12-01
+
+**Reto del 2026-12-27: cae en parte.** Lo de «sirven para ordenar» sale más fuerte: el estudio de los 70 experimentos ya está publicado en *Nature* (F-1545, 🟢A) y el modelo acierta casi como
+un grupo de pronosticadores humanos, aunque infla los tamaños. Lo de «no estiman efectos» era demasiado redondo. Pedirle a un modelo reciente que pronostique el efecto a partir del plan de un estudio dio un error
+mediano de 0,053 desviaciones estándar en 36 artículos de economía (F-1546, 🟡C, preprint). Eso es pronosticar, no simular clientes: mezclé dos usos distintos. Para la simulación la advertencia sigue: que las respuestas
+se parezcan a las humanas casi no dice si aciertan el efecto, y menos en conducta (F-1547, 🟡C); y 72% de las coincidencias de GPT-4 también las lograba decir «efecto cero» (F-1548, 🟡C). Tampoco calibrar es lo único que
+funciona: cambiar la forma de preguntar llevó a consumidores sintéticos a 90% de la consistencia humana en intención de compra, en datos de una sola empresa de cuidado personal (F-1549, 🟡C). Nada de esto es de seguros ni de Perú.
+**Jugada actualizada:** para decidir qué mensaje probar primero, pedirle al modelo el pronóstico del experimento y compararlo siempre con «no pasa nada»; usar al cliente sintético para escuchar razones, no para medir; y cerrar con personas reales.
+- **Evidencia:** F-552, F-597, F-563, F-1112, F-1545 (🟢A); F-1546 a F-1549 (🟡C, preprints, reto del 2026-12-27); F-1113 (🔵B, preimpresión); F-547, F-556, F-558, F-559 (🟡C, preprints/documentos de trabajo)
+- **Confianza:** Alta en que sirven para ordenar hipótesis (sube el 2026-12-27, F-1545; encuestas de EE. UU.); Media-alta en que simular personas no estima bien el tamaño ni los segmentos; Media en que ningún uso de estos modelos lo estime (baja, F-1546); Media en que calibrar sea el camino principal; Baja en seguros y en Perú, sin prueba directa.
+- **Actualizado:** 2026-12-27
 
 ### 28. En lealtad y gamificación retail, lo que mueve la compra es el programa bien diseñado, no el juego — y en Perú y LatAm no hay una sola prueba causal
 El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un cuadro corto. El meta-análisis de 429 efectos (F-1068, 🟢A) confirma que los programas de lealtad mueven la compra más que la actitud. Pero al corregir la autoselección de los miembros, el efecto sobre la cuota de gasto es unas 7 veces menor que el ingenuo (F-1069, clásico de 2007). Un programa de umbral subió ventas de tienda ~6% durante 8 semanas (F-1075, leído solo por secundaria). El único experimento fuerte de gamificación (F-1071, centro comercial de Asia) dio +21-23% con insignias y tablas, y el efecto sobrevivió al retiro; el cupón subió más pero se apagó. En supermercado, el único campo aleatorizado dio nulo (F-1082). Los rediseños que quitan valor al cliente generan rechazo (Starbucks 2016 y 2026, F-1087 a F-1091) y las cifras de éxito de las empresas son correlaciones (F-1097, F-1098, 🔴E/🟡C). En Perú y LatAm solo hay prensa e intenciones declaradas (Mifarma, Cencosud, Falabella; F-1099 a F-1101, 🟠D). **Jugada:** si RIMAC o un aliado de farmacia/retail va a premiar conductas (renovar, chequeos, uso de beneficios), tratarlo como hipótesis a testear con grupo control propio y medir margen y retiro del premio; no importar el +21% de Asia como proyección. Nunca citar el 6% ni los porcentajes de F-1075 hacia fuera sin abrir el original. **Instinto (sin fuente en el ledger):** en seguros el premio por conducta choca con la selección adversa y con el riesgo de debilitar la motivación de quien ya cumplía; la entrada 6 de Intuición apunta a lo mismo.
@@ -1674,11 +1681,11 @@ cuenta. Es barato, le da a recursos humanos con qué defender la compra y prepar
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 424 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 427 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 419 débiles,
+> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 422 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1693,10 +1700,10 @@ Muchos clásicos de la psicología se encogen o desaparecen cuando varios labora
 ### 2. El promedio esconde: pedir el desglose antes de creer la cifra
 Un efecto promedio puede mezclar segmentos que se mueven en direcciones opuestas, un resultado malo con varios neutros o dimensiones que no se mueven juntas. Si la heterogeneidad es muy alta, no hay un efecto común que promediar: el contexto pesa más que la cifra.
 **Cómo se usa:** Pedir el desglose por segmento, por resultado y por dimensión antes de usar el número.
-- **Casos (27):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369, 385, 389, 407, 412, 417, 424
+- **Casos (28):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369, 385, 389, 407, 412, 417, 424, 426
 - **Fuentes más sólidas:** F-18 (A), F-23 (A), F-42 (A), F-43 (A), F-178 (A), F-219 (A)
-- **Solidez:** provisional — 1 de 27 casos con lectura completa
-- **Último caso:** 424 (2026-12-26)
+- **Solidez:** provisional — 1 de 28 casos con lectura completa
+- **Último caso:** 426 (2026-12-27)
 
 ### 3. Seguir el número hasta la página donde vive
 Los resúmenes de una línea, incluido el propio ledger, a veces invierten el veredicto, juntan dos estudios bajo una URL, atribuyen mal al autor o repiten cifras que no están en la fuente, como el «70% de los cambios fracasa» o el «duplica la retención». Un mito puede sobrevivir décadas a su refutación si a alguien le conviene.
@@ -1709,10 +1716,10 @@ Los resúmenes de una línea, incluido el propio ledger, a veces invierten el ve
 ### 4. Toda cifra tiene ventana, base y fecha de caducidad
 Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen medir periodos distintos. Las proyecciones oficiales se revisan y los conteos cambian de definición. Una tendencia histórica no se extrapola sin mirar si se está desacelerando.
 **Cómo se usa:** Decir de qué periodo es la cifra, contra qué base y cuál es su revisión más reciente. No mezclar ventanas.
-- **Casos (18):** 38, 86, 126, 138, 144, 146, 149, 175, 350, 356, 357, 359, 360, 386, 388, 398, 409, 423
-- **Fuentes más sólidas:** F-87 (A), F-352 (A), F-433 (A), F-521 (A), F-1314 (A), F-48 (B)
-- **Solidez:** provisional — 0 de 18 casos con lectura completa
-- **Último caso:** 423 (2026-12-26)
+- **Casos (19):** 38, 86, 126, 138, 144, 146, 149, 175, 350, 356, 357, 359, 360, 386, 388, 398, 409, 423, 427
+- **Fuentes más sólidas:** F-87 (A), F-352 (A), F-433 (A), F-521 (A), F-1314 (A), F-1511 (A)
+- **Solidez:** provisional — 0 de 19 casos con lectura completa
+- **Último caso:** 427 (2026-12-27)
 
 ### 5. Asociación no es efecto: buscar la selección y el contrafactual
 Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalonados que no controlan la tendencia del tiempo y paneles que comparan estímulos distintos: muchas cifras de impacto son selección o diseño, no efecto. Cuando dos análisis serios del mismo dato discrepan, lo honesto es decir «en disputa».
@@ -1853,10 +1860,10 @@ El Niño y otros choques golpean la liquidez, la salud y la educación de los hi
 ### 22. El riesgo regulatorio se mide por quién hace cumplir y por la multa real
 Un expediente tiene una multa amenazada y otra resuelta, y la brecha suele ser enorme. Un fallo que anula una regla no la deroga. La primera sanción de una ley nueva suele ser una orden de corregir pedida por un demandante organizado.
 **Cómo se usa:** Preguntar quién demandaría, por qué canal y qué resolvió el último precedente.
-- **Casos (12):** 142, 151, 154, 160, 167, 346, 355, 392, 410, 413, 419, 422
+- **Casos (13):** 142, 151, 154, 160, 167, 346, 355, 392, 410, 413, 419, 422, 425
 - **Fuentes más sólidas:** F-70 (B), F-117 (B), F-132 (B), F-138 (B), F-173 (B), F-197 (B)
-- **Solidez:** provisional — 0 de 12 casos con lectura completa
-- **Último caso:** 422 (2026-12-26)
+- **Solidez:** provisional — 0 de 13 casos con lectura completa
+- **Último caso:** 425 (2026-12-27)
 
 ### 23. El valor del diseño y la innovación se argumenta por mecanismo y por poder, no por multiplicador
 Las cifras de retorno del diseño que más circulan no tienen fuente primaria. La correlación entre diseño y desempeño es observacional, la tasa de fracaso de productos nuevos no es 90%, e innovar rinde según la apropiación y la escala. En el Perú, el primer problema del diseño estratégico es estar en la mesa donde se decide.
@@ -1978,3 +1985,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-26** — Entran 10 fuentes (F-1531 a F-1540): matizan las tesis 10, 21, 22 y 26, sin cambiar confianzas. Reto a la tesis 20 (precio percibido en vida): **cae en
   parte**; la calculadora mejora la comprensión, no está probado que venda (entran F-1541 a F-1544); Media-Alta → Media, y Baja en que corregirlo venda; P30. Casos 422-424 (F-508, F-1513, F-1499), débiles.
   A Mu: F-1499 leída por resumen, 3 aportes a nodos (trámites en salud y glosario de vida; guardia en orden). Avisos: F-800 aplicado (DOI); F-660 requiere autorización; 4 nuevos.
+- **2026-12-27** — Ledger sin cambios al empezar. Reto a la tesis 27 (muestras sintéticas): **cae en parte**; ordenar hipótesis sube a Alta (ya está en *Nature*) y «no estiman efectos» baja a Media: un modelo que
+  pronostica se acerca, una persona simulada no (entran F-1545 a F-1549); P31. Casos 425-427 (F-1316, F-1489, F-1511), débiles. A Mu: 3 aportes (dos al nodo de psicología, economía e IA; uno al de fenómenos
+  psicológicos, con F-1550), F-550 marcada como reemplazada por F-1545 (por confirmar) y citas de F-737 y F-1511. Avisos: F-737 y F-702 cerrados; 5 nuevos.

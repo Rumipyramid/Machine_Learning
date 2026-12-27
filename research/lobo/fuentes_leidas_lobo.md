@@ -448,3 +448,6 @@
 | F-508 | 🟡 C | 2026-12-26 | Intuición 422 — proyecto de ley de farmacias: dictamen sin voto del Pleno encontrado (búsqueda; lectura débil) |
 | F-1513 | 🟠 D | 2026-12-26 | Intuición 423 — EPS: retención de 87,7% y cambio de 2,7% no cierran entre sí (El Peruano y ficha; lectura débil) |
 | F-1499 | 🟢 A | 2026-12-26 | Intuición 424 — trámites: 24,4% demoró o dejó atención; el daño no cae donde hay más trámites (resumen en OpenAlex; lectura débil) |
+| F-1316 | 🟠 D | 2026-12-27 | Intuición 425 — farmacias: el gremio objetó dos veces la falta de mecanismo (búsqueda; lectura débil) |
+| F-1489 | 🔵 B | 2026-12-27 | Intuición 426 — reclamos por EPS: la peor tasa es de Mapfre, el mayor volumen de Rímac (ficha; lectura débil) |
+| F-1511 | 🟢 A | 2026-12-27 | Intuición 427 — empleadores: miden el costo y no la experiencia (resumen en OpenAlex; lectura débil) |

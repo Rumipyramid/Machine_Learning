@@ -48,3 +48,9 @@
 | 2026-12-26 | nodo | F-1499 | carga-administrativa-seguros-salud: En una encuesta representativa a 4.155 adultos asegurados de EE. UU. (marzo de 2019), 73% hizo al menos un trámite de sa | aplicado |
 | 2026-12-26 | nodo | F-1542 | glosario-seguro-vida-peru: En un experimento con seguros de vida ligados a fondos, presentar el precio de otra forma no tuvo un efecto claro en la  | aplicado |
 | 2026-12-26 | nodo | F-1541 | glosario-seguro-vida-peru: Cuando una universidad de EE. UU. subió el seguro de vida básico de sus empleados, quienes podían deshacer el cambio cas | aplicado |
+| 2026-12-27 | vigencia | F-550 | reemplazada por F-1545: el preprint ya se publicó arbitrado en Nature con muestra y cifras finales; reto a la tesis 27 | por confirmar |
+| 2026-12-27 | cita | F-737 | volumen, páginas y DOI, verificados contra el resumen oficial en OpenAlex | aplicado |
+| 2026-12-27 | cita | F-1511 | orden de autores, volumen y DOI, verificados contra el resumen oficial en OpenAlex | aplicado |
+| 2026-12-27 | nodo | F-1546 | convergencia-psicologia-economia-ia: Pedirle a un modelo de lenguaje que pronostique el efecto de un estudio a partir de su plan registrado se acercó al tama | aplicado |
+| 2026-12-27 | nodo | F-1547 | convergencia-psicologia-economia-ia: Que las respuestas simuladas se parezcan a las humanas no prueba que acierten el efecto de una intervención: con 59.508  | aplicado |
+| 2026-12-27 | nodo | F-1550 | fenomenos-psicologicos: Poder elegir casi nunca crea ilusión de control: en 17 experimentos con 10.825 personas, la gente no se sintió más capaz | aplicado |

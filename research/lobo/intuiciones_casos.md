@@ -7017,3 +7017,30 @@ F-1499 (Kyle y Frakt, *Health Services Research*, 2021). En una encuesta a 4.155
 - **Conexión razonada, no forzada:** va con el matiz de la tesis 7: un trámite filtra, y no filtra parejo. Es autorreporte y asociación, no efecto. No cambia confianzas.
 - **Heurística madre:** 2 (El promedio esconde: pedir el desglose antes de creer la cifra)
 - **Lectura:** débil
+
+### 425. El opositor avisó dos veces dónde estaba el hueco
+F-1316 (COMEXPERU, carta a la Comisión de Salud, febrero de 2025). El gremio pidió archivar el dictamen que mete a las farmacias en el sistema público de salud. Ya había escrito en setiembre de 2024, antes del dictamen, con el mismo argumento: el proyecto no dice cómo ni con qué incentivo se integra una botica privada.
+**Heurística:** la carta del que se opone es la lista gratis de lo que le falta al proyecto. Quien quiera ese negocio tiene que llegar con el mecanismo escrito: quién paga, por qué servicio y con qué tarifa.
+- **Fuente:** F-1316 (🟠D según el ledger; posición de un gremio)
+- **Leído a fondo:** 2026-12-27 (extractos por búsqueda de las cartas de setiembre de 2024 y febrero de 2025; el sitio no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** respalda la rebaja de la tesis 9 y su predicción P17. No cambia confianzas.
+- **Heurística madre:** 22 (El riesgo regulatorio se mide por quién hace cumplir y por la multa real)
+- **Lectura:** débil
+
+### 426. La peor tasa y el mayor problema no son de la misma empresa
+F-1489 (SUSALUD, anuario 2024). Mapfre tiene la peor tasa de reclamos entre las EPS: 105,2 por diez mil afiliados. Pero son unos 250 reclamos. Rímac, con 38,4, junta cerca de 1.820, casi la mitad de los de las cinco EPS. Pacífico, con los mismos afiliados, tiene cerca de 970.
+**Heurística:** la tasa compara y el volumen duele. Para competir, mirarse contra el rival del mismo tamaño, no contra el peor de la tabla.
+- **Fuente:** F-1489 (🔵B según el ledger; registro administrativo)
+- **Leído a fondo:** 2026-12-27 (la ficha; el PDF de SUSALUD no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** va con la tesis 29: la cuenta se queda por inercia aunque se queje el doble. Los volúmenes son cálculo mío (afiliados por tasa) y suman 15% del total nacional, como dice la ficha. Un reclamo también mide qué tan fácil es reclamar. No cambia confianzas.
+- **Heurística madre:** 2 (El promedio esconde: pedir el desglose antes de creer la cifra)
+- **Lectura:** débil
+
+### 427. Lo que el cliente no mide, no te lo va a pagar
+F-1511 (Pfeffer, Olsen y Singer, *JAMA Health Forum*, 2025). Encuesta a empresas de EE. UU. sobre sus planes de salud. El 74% sigue la tendencia del costo; 8%, el tiempo que pierden los empleados en consultas; 7%, cuántos postergan atención por culpa de la aseguradora. Dos de cada tres usan una consultora de beneficios, que también mira sobre todo la plata.
+**Heurística:** un servicio mejor no gana la cuenta si no aparece en el tablero del comprador. Primero hay que meter la métrica en el reporte, y convencer a la consultora que lo arma; después, vender la mejora.
+- **Fuente:** F-1511 (🟢A según el ledger; encuesta arbitrada)
+- **Leído a fondo:** 2026-12-27 (resumen oficial completo en OpenAlex; el artículo no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** da mecanismo a la tesis 29. Respondió 22% de las empresas contactadas y los porcentajes salen sobre unas 170, no 221. Es de EE. UU.; en Perú el papel de la consultora lo tendría el corredor (instinto). No cambia confianzas.
+- **Heurística madre:** 4 (Toda cifra tiene ventana, base y fecha de caducidad)
+- **Lectura:** débil

@@ -1,7 +1,7 @@
 {
  "_nota": "Metadatos de calidad de cada ficha de research/fuentes/codice.md. Los genera research/grafo/fichas_meta.py: todo campo que no esté en 'revisado' lo calculó una regla por palabras clave y puede estar mal. Para fijar un valor a mano, edítalo y agrega el nombre del campo a 'revisado'; prellenar no lo vuelve a tocar.",
  "version": 1,
- "generado": "2026-12-26",
+ "generado": "2026-12-27",
  "fichas": {
   "F-1": {
    "lectura": "completa",
@@ -8077,13 +8077,18 @@
     "ia",
     "conducta"
    ],
-   "estado": "vigente",
-   "reemplazada_por": null,
+   "estado": "reemplazada",
+   "reemplazada_por": "F-1545",
    "duplicado_de": null,
    "preprint": true,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "estado",
+    "nota",
+    "reemplazada_por"
+   ],
+   "nota": "El Lobo, 2026-12-27: el preprint ya se publicó arbitrado en Nature con muestra y cifras finales; reto a la tesis 27 (por confirmar)"
   },
   "F-551": {
    "lectura": "fragmento",
@@ -21457,6 +21462,95 @@
    "revisar_antes": null,
    "revisado": [
     "preprint"
+   ]
+  },
+  "F-1545": {
+   "lectura": "fragmento",
+   "contexto": "global",
+   "temas": [
+    "ia"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": [
+    "preprint"
+   ]
+  },
+  "F-1546": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "ia"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1547": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "ia",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1548": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "ia"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1549": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "ia"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1550": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": [
+    "temas"
    ]
   }
  }

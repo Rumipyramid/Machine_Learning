@@ -34,7 +34,7 @@
 | 24 | La interfaz generada dinámicamente por IA ("generative UI") ya tiene evidencia real | 2026-12-25 | **Cae en parte:** ya hay desempeño, no solo gusto: 24 personas trabajan con más eficiencia (F-1527) y los controles generados ganan en tiempo y esfuerzo al chat de texto (F-1528, F-1529). Pero nadie la comparó con una pantalla bien diseñada ni en uso repetido. Error propio: F-382 y F-384 miden herramientas de diseño, no interfaces generadas frente al usuario. Alta → Media; P28 |
 | 25 | La rentabilidad del insurtech no depende del canal digital ni de la IA | 2026-12-19 | **Cae en parte:** la divergencia existe pero se achica y la tesis usaba un número que la ficha ya corrigió (Root no tuvo 91,4% sino 98,2% en 2025; 97,2% en el 3T 2026, F-1396). Lemonade sigue con pérdida neta pero guía su primer EBITDA ajustado positivo (F-1397). Y «no depende de la IA» es falso como dicotomía: las aseguradoras con analítica avanzada tienen ratios 6 puntos mejores (F-1398, encuesta, asociación). Root muestra disciplina usando tecnología (deja pasar crecimiento que no rinde). Alta → Media en la divergencia; Media-baja en la causa. |
 | 26 | Ante El Niño 2026-27 el hueco de RIMAC no está en los activos corporativos sino en la liqu | — | — |
-| 27 | Las muestras sintéticas generadas por LLM sirven para ordenar hipótesis, no para estimar e | — | — |
+| 27 | Las muestras sintéticas generadas por LLM sirven para ordenar hipótesis, no para estimar e | 2026-12-27 | **Cae en parte:** ordenar hipótesis queda probado en encuestas de EE. UU. (*Nature*, F-1545), pero «no estiman efectos» era demasiado redondo: un modelo que pronostica desde el plan del estudio falla por 0,053 desviaciones estándar en la mediana (F-1546, preprint). Simular personas sí sigue flojo: el parecido no predice el acierto (F-1547) y 72% de las coincidencias las lograba el cero (F-1548). Calibrar no es la única vía (F-1549). Alta en ordenar; Media en que ningún uso estime el tamaño; Baja en seguros y Perú; P31 |
 | 28 | En lealtad y gamificación retail, lo que mueve la compra es el programa bien diseñado, no  | — | — |
 | 29 | En salud empresarial la cuenta se queda por inercia, no por satisfacción | — | — |
 
@@ -330,3 +330,13 @@
   búsqueda; ninguno prueba la calculadora ni es de Perú. Nadie ha medido en Perú cuánto cree la gente que cuesta (una sola
   búsqueda). Veredicto: cae en parte. Confianza: Media-Alta → Media en que el precio esté inflado; Baja en que corregirlo venda.
   Predicción asociada: P30.
+
+- **2026-12-27 · tesis 27 (muestras sintéticas).** Contraevidencia buscada: pruebas de que un modelo de lenguaje sí acierta el tamaño de un efecto, y de que funciona sin
+  calibrar. En el ledger: F-550 ya mostraba buen orden y tamaños inflados, como preprint. En la web: ese estudio salió en *Nature* con 469 efectos y 119.330 personas
+  (F-1545). La contraevidencia más dura es de Vivalt (F-1546): 1.459 preguntas de 36 artículos, error mediano de 0,053 desviaciones estándar, mejor que suponer cero.
+  Y consumidores sintéticos llegan a 90% de la consistencia humana cambiando cómo se les pregunta (F-1549). A favor de la tesis: el parecido con las respuestas
+  humanas casi no se relaciona con acertar el efecto, en 62 países (F-1547); y 72% de las coincidencias de GPT-4 también las lograba decir «efecto cero» (F-1548).
+  Error propio: metí en una sola frase dos usos, pronosticar un resultado y simular personas. Límites: F-1545 se leyó por búsqueda y los otros cuatro por el resumen
+  completo; cuatro de cinco son preprints; ninguno es de seguros ni de América Latina; un error de 0,053 puede ser grande si el efecto real también es chico. La
+  predicción P6 (nadie muestra estimación fiable del tamaño, arbitrada) sigue abierta y hoy la veo menos segura. Veredicto: cae en parte. Confianza: sube a Alta en
+  ordenar; baja a Media en que ningún uso estime el tamaño. Predicción asociada: P31.

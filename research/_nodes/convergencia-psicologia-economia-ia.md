@@ -1,7 +1,7 @@
 # Convergencia psicología + economía + IA: qué se está juntando, qué funciona y qué es humo
 
 > Documento de investigación **acumulativo**. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-03 · Última actualización: 2026-10-25 · Versión: **v1.0 (iteración 1, `/trinidad`: empírica + social + negocio)**
+> Fecha de elaboración: 2026-10-03 · Última actualización: 2026-12-27 · Versión: **v1.0 (iteración 1, `/trinidad`: empírica + social + negocio)**
 > Origen: pedido del usuario: *"investigación profunda de cómo están acercándose la psicología, la economía y la IA"*.
 > Fuentes en `research/fuentes/codice.md`: **nuevas F-543 a F-645** (empírica F-543 a F-598 · social F-599 a F-616 · negocio F-617 a F-645) · ya existentes que se reusan: F-16, F-17, F-20, F-21, F-24, F-25, F-27, F-29, F-257, F-488, F-489, F-495, F-499, F-542.
 > Pregunta permanente: **¿en qué se están fundiendo la psicología, la economía y la IA, qué de eso tiene evidencia y qué implica para un equipo que diseña conducta en seguros y usa usuarios sintéticos (`lapuerta`)?**
@@ -242,6 +242,13 @@ Estados: `abierta` · `parcial` · `respaldada` · `refutada`.
   las fuentes académicas de este nodo.
 - **El fallo electoral de Aaru no prueba que lo sintético sea peor.** En 2024 Aaru dio ventaja a Harris y ganó Trump, pero
   pronosticadores tradicionales también la favorecían; no hay una comparación independiente del error [F-1060] (prensa, D).
+
+## 🐺 Aportes de El Lobo
+
+> Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.
+
+- **2026-12-27 · F-1546 (C) · leído en resumen oficial:** Pedirle a un modelo de lenguaje que pronostique el efecto de un estudio a partir de su plan registrado se acercó al tamaño real: error mediano de 0,053 desviaciones estándar en 1.459 preguntas de 36 artículos de economía, mejor que suponer efecto cero. Es pronosticar, no simular personas; preprint sin arbitraje.
+- **2026-12-27 · F-1547 (C) · leído en resumen oficial:** Que las respuestas simuladas se parezcan a las humanas no prueba que acierten el efecto de una intervención: con 59.508 personas de 62 países la relación fue débil, y elegir el modelo por ese parecido pudo empeorar el acierto, sobre todo en conducta. Preprint sin arbitraje.
 
 ## Conexiones
 
