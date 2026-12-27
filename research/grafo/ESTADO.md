@@ -1,6 +1,6 @@
 # 🕸️ Grafo del segundo cerebro — ESTADO
 
-*Generado: 2026-12-26 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
+*Generado: 2026-12-27 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
 
 > **Transparencia:** cada cifra de este reporte sale de contar archivos del repo. Lo que no se puede medir está listado en §7. Un número alto aquí significa *más material y mejor enlazado*, **no** que el conocimiento sea *verdadero* ni que haya tenido impacto fuera del repo.
 
@@ -8,13 +8,13 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 36 | 11,335 líneas |
+| Nodes (`_nodes/`) | 36 | 11,348 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1462 | 🟢A 467 · 🔵B 269 · 🟡C 349 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
+| Fuentes en el ledger | 1468 | 🟢A 469 · 🔵B 269 · 🟡C 353 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
 | Aristas wikilink (node→node) | 278 | recíprocas: 278 de 278 (100%) |
-| Fuentes citadas por ≥1 node | 1364 de 1462 | 93% del ledger; **98 viven solo en el ledger** |
+| Fuentes citadas por ≥1 node | 1367 de 1468 | 93% del ledger; **101 viven solo en el ledger** |
 | Fuentes citadas por ≥2 nodes (transversales) | 268 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1462 fuentes (76%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1468 fuentes (76%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -123,6 +123,7 @@
 | 2026-12-24 | 45 | 1389 | 14 | ███████████ |
 | 2026-12-25 | 69 | 1458 | 37 | █████████████████ |
 | 2026-12-26 | 4 | 1462 | 3 | █ |
+| 2026-12-27 | 6 | 1468 | 2 | ██ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -168,7 +169,8 @@
 | 2026-12-23 | `2238d62` | 1344 | 33 | 5 | 254 | 1250 | 1129 | 7 | 29 | 22 |
 | 2026-12-24 | `523a563` | 1391 | 34 | 5 | 262 | 1293 | 1129 | 7 | 29 | 22 |
 | 2026-12-25 | `4e8df00` | 1458 | 36 | 5 | 278 | 1362 | 1135 | 7 | 29 | 22 |
-| 2026-12-26 | `8784c2f` | 1462 | 36 | 5 | 278 | 1364 | 1135 | 7 | 29 | 22 |
+| 2026-12-26 | `4e0be08` | 1462 | 36 | 5 | 278 | 1364 | 1135 | 7 | 29 | 22 |
+| 2026-12-27 | `6daac22` | 1468 | 36 | 5 | 278 | 1367 | 1135 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -182,8 +184,8 @@
 | M4 Falsabilidad ejercida (diseño) | 75% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
 | M6 Integración (diseño↔resto) | 17/27 nodes enlazados; 18 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
-| M7 Lectura profunda (Lobo) | 425 fuentes leídas = 29% del ledger (2 con texto completo); 424 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
-| M8 Uso externo (`impacto.json`) | 63 preguntas · 2 personas · 3 valoradas (100% útiles) · 1 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
+| M7 Lectura profunda (Lobo) | 428 fuentes leídas = 29% del ledger (2 con texto completo); 427 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
+| M8 Uso externo (`impacto.json`) | 79 preguntas · 2 personas · 8 valoradas (88% útiles) · 2 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
 ## 5. Auditoría de integridad (fallas reales, sin maquillar)
 
@@ -201,8 +203,8 @@
 |---|---|---|---|---|---|---|
 | `tendencias-diseno-innovacion` | 1135 | 290 | 146 | 25/25 | 2026-12-25 | 2026-12-25 v4.1 |
 | `diseno-producto-digital` | 789 | 151 | 62 | 6/6 | 2026-12-25 | 2026-12-25 v1.0 |
-| `convergencia-psicologia-economia-ia` | 262 | 123 | 53 | 14/14 | 2026-11-30 | 2026-11-30 v1.0 |
-| `fenomenos-psicologicos` | 562 | 115 | 112 | 11/11 | 2026-11-30 | 2026-11-30 v1.0 |
+| `convergencia-psicologia-economia-ia` | 269 | 125 | 53 | 14/14 | 2026-12-27 | 2026-12-27 v1.0 |
+| `fenomenos-psicologicos` | 568 | 116 | 113 | 11/11 | 2026-12-27 | 2026-12-27 v1.0 |
 | `conducta-humano-ia` | 325 | 91 | 51 | 12/12 | 2026-12-25 | 2026-12-25 v1.1 |
 | `diseno-estrategico-organizacional` | 238 | 81 | 35 | 3/3 | 2026-12-25 | 2026-12-25 v1.0 |
 | `conciencia-cuantica` | 352 | 72 | 36 | 3/3 | 2026-10-10 | 2026-10-10 v1.0 |

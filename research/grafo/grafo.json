@@ -31,8 +31,8 @@
   {
    "id": "convergencia-psicologia-economia-ia",
    "type": "node",
-   "lines": 262,
-   "cites": 123,
+   "lines": 269,
+   "cites": 125,
    "design": false
   },
   {
@@ -101,8 +101,8 @@
   {
    "id": "fenomenos-psicologicos",
    "type": "node",
-   "lines": 562,
-   "cites": 115,
+   "lines": 568,
+   "cites": 116,
    "design": false
   },
   {
@@ -6901,7 +6901,7 @@
    "id": "F-737",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "The illusion of control (Journal of Personality and Social Psychology (1975; volumen y páginas no vistos en fuente oficial))",
+   "titulo": "The illusion of control (Journal of Personality and Social Psychology 32(2):311-328; DOI 10.1037/0022-3514.32.2.311; cita verificada el 2026",
    "autor": "Langer, E. J.",
    "anio": "1975",
    "huerfana": false
@@ -13138,8 +13138,8 @@
    "id": "F-1511",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "Encuesta nacional a administradores de beneficios sobre cómo eligen planes de salud (JAMA Health Forum, 31-ene-2025)",
-   "autor": "Singer, S.; Pfeffer, J.; Olsen, E.",
+   "titulo": "Encuesta nacional a administradores de beneficios sobre cómo eligen planes de salud (JAMA Health Forum 6(1):e245229, 31-ene-2025; DOI 10.100",
+   "autor": "Pfeffer, J.; Olsen, E.; Singer, S. J.",
    "anio": "2025",
    "huerfana": false
   },
@@ -13439,6 +13439,60 @@
    "autor": "Balakina, O.; Balasubramaniam, V.; Dimri, A.; Sane, R.",
    "anio": "2026",
    "huerfana": true
+  },
+  {
+   "id": "F-1545",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Large language models can predict the results of social science experiments (*Nature* 656(8126):115-122; DOI 10.1038/s41586-026-10742-x)",
+   "autor": "Ashokkumar, A.; Hewitt, L.; Ghezae, I.; Willer, R.",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1546",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Can Artificial Intelligence Forecast Treatment Effects in Economics? (arXiv 2610.38883)",
+   "autor": "Vivalt, E.",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1547",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Statistical realism is not evidence that LLMs can estimate treatment effects in social science experiments (arXiv 2604.02458)",
+   "autor": "Li, Z.; Ji, F.",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1548",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "What Does Matching a Human Intervention Effect Establish? Benchmark Checks for LLM Simulations (arXiv 2611.27186)",
+   "autor": "Shao, T.; Rezaei, A.; Kamali, A. R.",
+   "anio": "2026",
+   "huerfana": true
+  },
+  {
+   "id": "F-1549",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings (arXiv 2510.08338)",
+   "autor": "Maier, B. F.; Aslak, U.; Fiaschi, L.; Rismal, N.; Fletcher, K.; Luhmann, C. C.; Dow, R.; Pappas, K.; Wiecki, T. V.",
+   "anio": "2025",
+   "huerfana": true
+  },
+  {
+   "id": "F-1550",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Does Choice Cause an Illusion of Control? (*Psychological Science* 32(2):159-172; DOI 10.1177/0956797620958009)",
+   "autor": "Klusowski, J.; Small, D. A.; Simmons, J. P.",
+   "anio": "2021",
+   "huerfana": false
   }
  ],
  "edges": [
@@ -23764,10 +23818,25 @@
    "s": "glosario-seguro-vida-peru",
    "t": "F-1542",
    "k": "cita"
+  },
+  {
+   "s": "convergencia-psicologia-economia-ia",
+   "t": "F-1546",
+   "k": "cita"
+  },
+  {
+   "s": "convergencia-psicologia-economia-ia",
+   "t": "F-1547",
+   "k": "cita"
+  },
+  {
+   "s": "fenomenos-psicologicos",
+   "t": "F-1550",
+   "k": "cita"
   }
  ],
  "meta": {
-  "generado": "2026-12-26",
+  "generado": "2026-12-27",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -24334,6 +24403,16 @@
     "rigor": {
      "A": 3,
      "C": 1
+    }
+   },
+   {
+    "fecha": "2026-12-27",
+    "nuevas": 6,
+    "acumuladas": 1468,
+    "AB": 2,
+    "rigor": {
+     "A": 2,
+     "C": 4
     }
    }
   ],
@@ -30335,7 +30414,46 @@
      "cites": 523
     },
     "fecha": "2026-12-26",
-    "commit": "8784c2f",
+    "commit": "4e0be08",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1468,
+    "rigor": {
+     "B": 269,
+     "A": 469,
+     "C": 353,
+     "D": 308,
+     "?": 18,
+     "E": 51
+    },
+    "nodes": 36,
+    "outputs": 5,
+    "wikilinks": 278,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1367,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1135,
+     "cites": 523
+    },
+    "fecha": "2026-12-27",
+    "commit": "6daac22",
     "fuente": "git"
    }
   ],
