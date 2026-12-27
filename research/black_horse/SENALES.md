@@ -68,7 +68,7 @@
 - **Efecto en Mu:** actualiza una cifra o fecha que Mu tiene. Mu solo tiene primas al primer semestre (primas de seguros +1,1%). Esto da primas netas a octubre con +8,6%, en la medida neta que ya crecía 8%. Falta confirmarlo en la tabla de la SBS antes de citarlo como dato.
 - **Mu decía** (nodo seguros-comportamiento-mundo-peru): «No apareció ninguna cifra de primas del sistema a setiembre de 2026.»
 - **La fuente dice:** «El mercado asegurador peruano registró S/ 21.390 millones en primas netas entre enero y octubre de 2026 … frente a los S/ 19.694 millones del mismo periodo del año anterior … lo que representa un crecimiento de 8,6%, según cifras de la Superintendencia de Banca, Seguros y AFP (SBS).»
-- **Estado:** encontrada el 2026-12-27 · verificada en la página el 2026-12-27 · vigente: cuenta para Mu 50 días más
+- **Estado:** encontrada el 2026-12-27 · verificada en la página el 2026-12-27 · vigente: cuenta para Mu 50 días más · registro N-6
 
 ## Estado actual de la IA y la conducta humana
 
@@ -182,7 +182,7 @@
 - **Efecto en Mu:** agrega algo que Mu no tenía. Muestra que RIMAC empuja microseguros por bancaseguros fuera de Lima; es un dato de una sola alianza, no del canal en general.
 - **Nodo:** seguros-comportamiento-mundo-peru
 - **La fuente dice:** «ampliaron el alcance de una alianza de más de 15 años … A través del banco se comercializan actualmente cerca de 30.000 seguros al mes. … RIMAC viene reforzando su operación comercial en ciudades como Arequipa, Trujillo y Cusco»
-- **Estado:** encontrada el 2026-12-27 · verificada en la página el 2026-12-27 · vigente: cuenta para Mu 9 días más
+- **Estado:** encontrada el 2026-12-27 · verificada en la página el 2026-12-27 · vigente: cuenta para Mu 9 días más · registro N-5
 
 ## IA que da la razón al usuario (sycophancy)
 
