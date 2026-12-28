@@ -3506,11 +3506,11 @@
    "preprint": true,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-243": {
    "lectura": "resumen",
@@ -4865,11 +4865,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-335": {
    "lectura": "completa",
@@ -4884,11 +4884,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-336": {
    "lectura": "completa",
@@ -4903,11 +4903,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-337": {
    "lectura": "resumen",
@@ -5044,11 +5044,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-346": {
    "lectura": "completa",
@@ -5062,11 +5062,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-347": {
    "lectura": "fragmento",
@@ -11455,11 +11455,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-781": {
    "lectura": "fragmento",
@@ -13238,11 +13238,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-911": {
    "lectura": "resumen",
@@ -15658,11 +15658,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28. solo el resumen; el texto completo pide suscripción",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28. solo el resumen; el texto completo pide suscripción"
+   ]
   },
   "F-1077": {
    "lectura": "resumen",
@@ -22351,6 +22351,277 @@
    "coyuntura": false,
    "revisar_antes": null,
    "revisado": []
+  },
+  "F-1639": {
+   "lectura": "completa",
+   "contexto": "global",
+   "temas": [
+    "salud",
+    "diseno",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+  },
+  "F-1640": {
+   "lectura": "completa",
+   "contexto": "global",
+   "temas": [
+    "diseno",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+  },
+  "F-1641": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "diseno",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1642": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "diseno",
+    "conducta",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1643": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "diseno",
+    "conducta",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1644": {
+   "lectura": "completa",
+   "contexto": "global",
+   "temas": [
+    "diseno",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1645": {
+   "lectura": "completa",
+   "contexto": "latam",
+   "temas": [
+    "salud",
+    "diseno",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1646": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "diseno",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+  },
+  "F-1647": {
+   "lectura": "sin_dato",
+   "contexto": "global",
+   "temas": [
+    "salud",
+    "diseno",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1648": {
+   "lectura": "completa",
+   "contexto": "global",
+   "temas": [
+    "diseno",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1649": {
+   "lectura": "completa",
+   "contexto": "global",
+   "temas": [
+    "diseno",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1650": {
+   "lectura": "completa",
+   "contexto": "global",
+   "temas": [
+    "diseno",
+    "conducta",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1651": {
+   "lectura": "completa",
+   "contexto": "peru",
+   "temas": [
+    "diseno",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1652": {
+   "lectura": "completa",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "ia",
+    "diseno",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+  },
+  "F-1653": {
+   "lectura": "completa",
+   "contexto": "global",
+   "temas": [
+    "ia",
+    "diseno",
+    "conducta",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1654": {
+   "lectura": "resumen",
+   "contexto": "latam",
+   "temas": [
+    "salud",
+    "diseno",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   }
  }
 }
