@@ -59,6 +59,15 @@
    ]
   },
   {
+   "id": "absorcion_flujo_juego",
+   "nombre": "Absorción (flujo) en el juego de la app",
+   "tipo": "constructo",
+   "grado": 1,
+   "fuentes": [
+    "F-1559"
+   ]
+  },
+  {
    "id": "absorcion_unidades_innovacion",
    "nombre": "Absorción de unidades de innovación de consultoras en sus matrices (BCG X, McKinsey Business Building, Doblin by Deloitte)",
    "tipo": "concepto",
@@ -190,6 +199,15 @@
    "grado": 1,
    "fuentes": [
     "F-465"
+   ]
+  },
+  {
+   "id": "actividad_valor_negocio",
+   "nombre": "Actividad que genera valor para el negocio dentro de la app",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1559"
    ]
   },
   {
@@ -998,6 +1016,15 @@
    "grado": 2,
    "fuentes": [
     "F-297"
+   ]
+  },
+  {
+   "id": "anuncio_narrativo_pagina_experiencia",
+   "nombre": "Anuncio narrativo combinado con página de producto que muestra la experiencia de un cliente (seguro de salud)",
+   "tipo": "intervencion",
+   "grado": 2,
+   "fuentes": [
+    "F-1556"
    ]
   },
   {
@@ -5000,6 +5027,15 @@
    ]
   },
   {
+   "id": "canje_cupon_movil",
+   "nombre": "Canje de cupones móviles",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1561"
+   ]
+  },
+  {
    "id": "canje_recompensas_lealtad",
    "nombre": "Canje efectivo de recompensas en programas de lealtad",
    "tipo": "resultado",
@@ -6064,6 +6100,24 @@
    ]
   },
   {
+   "id": "compra_seguro_100_digital",
+   "nombre": "Compra de seguro hecha entera en canal digital",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1566"
+   ]
+  },
+  {
+   "id": "compra_seguro_complementario",
+   "nombre": "Compra de seguros complementarios (add-on)",
+   "tipo": "resultado",
+   "grado": 2,
+   "fuentes": [
+    "F-1565"
+   ]
+  },
+  {
    "id": "compra_sin_receta_ensusalud_2015",
    "nombre": "Compra de medicamentos sin receta en Perú (54,8%, ENSUSALUD 2015)",
    "tipo": "resultado",
@@ -6079,6 +6133,15 @@
    "grado": 1,
    "fuentes": [
     "F-1005"
+   ]
+  },
+  {
+   "id": "comprension_oferta_seguro",
+   "nombre": "Comprensión de la oferta de seguro",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1564"
    ]
   },
   {
@@ -6663,6 +6726,15 @@
    ]
   },
   {
+   "id": "consumidor_sofisticado_inercia",
+   "nombre": "Consumidor que anticipa su propia inercia y evita la renovación automática",
+   "tipo": "constructo",
+   "grado": 1,
+   "fuentes": [
+    "F-1557"
+   ]
+  },
+  {
    "id": "consumidores_seguros_peru",
    "nombre": "Consumidores y usuarios de seguros en Perú",
    "tipo": "poblacion",
@@ -6784,6 +6856,15 @@
    ]
   },
   {
+   "id": "contratacion_inicial_suscripcion",
+   "nombre": "Contratación de la promoción de suscripción",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1557"
+   ]
+  },
+  {
    "id": "contratos_evicore_pago_por_ahorro",
    "nombre": "Contratos en que EviCore gana más cuanto más recorta el gasto en salud",
    "tipo": "concepto",
@@ -6839,6 +6920,15 @@
     "F-311",
     "F-632",
     "F-913"
+   ]
+  },
+  {
+   "id": "conversion_compra_seguro_digital",
+   "nombre": "Conversión de compra de un seguro en canal digital",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1556"
    ]
   },
   {
@@ -7001,6 +7091,15 @@
    "grado": 1,
    "fuentes": [
     "F-326"
+   ]
+  },
+  {
+   "id": "cotizacion_seguro_estandarizada",
+   "nombre": "Cotización de seguro de auto en formato estandarizado",
+   "tipo": "intervencion",
+   "grado": 1,
+   "fuentes": [
+    "F-1564"
    ]
   },
   {
@@ -7302,6 +7401,15 @@
    ]
   },
   {
+   "id": "cumplimiento_meta_ahorro",
+   "nombre": "Cumplimiento de la meta de ahorro",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1562"
+   ]
+  },
+  {
    "id": "cumplimiento_tributario",
    "nombre": "Cumplimiento tributario (pago de impuestos)",
    "tipo": "resultado",
@@ -7320,6 +7428,15 @@
     "F-1069",
     "F-1093",
     "F-1109"
+   ]
+  },
+  {
+   "id": "cupon_push_vs_pull",
+   "nombre": "Cupón enviado por notificación push frente a dejarlo en la app",
+   "tipo": "intervencion",
+   "grado": 1,
+   "fuentes": [
+    "F-1561"
    ]
   },
   {
@@ -8797,6 +8914,15 @@
    "grado": 1,
    "fuentes": [
     "F-12"
+   ]
+  },
+  {
+   "id": "educacion_financiera_sms",
+   "nombre": "Mensajes de educación financiera por SMS",
+   "tipo": "intervencion",
+   "grado": 1,
+   "fuentes": [
+    "F-1563"
    ]
   },
   {
@@ -11248,6 +11374,15 @@
    ]
   },
   {
+   "id": "hoja_informacion_seguro_complementario",
+   "nombre": "Hoja de información en la venta de seguros complementarios",
+   "tipo": "intervencion",
+   "grado": 2,
+   "fuentes": [
+    "F-1565"
+   ]
+  },
+  {
    "id": "hoja_ruta_circular_peru_2030",
    "nombre": "Segunda Hoja de Ruta de Economía Circular de la industria y comercio del Perú al 2030 (Produce)",
    "tipo": "intervencion",
@@ -13093,6 +13228,15 @@
    ]
   },
   {
+   "id": "lim_compra_simulada",
+   "nombre": "Compra simulada: no mide conducta real",
+   "tipo": "limitacion",
+   "grado": 1,
+   "fuentes": [
+    "F-1565"
+   ]
+  },
+  {
    "id": "lim_dato_propietario_no_auditable",
    "nombre": "Dato sobre base o estudio propietario no auditable",
    "tipo": "limitacion",
@@ -13167,6 +13311,15 @@
    "grado": 1,
    "fuentes": [
     "F-415"
+   ]
+  },
+  {
+   "id": "lim_muestra_parcial_aprendizaje",
+   "nombre": "El efecto en aprendizaje solo se midió en 1.500 de 60.000 estudiantes",
+   "tipo": "limitacion",
+   "grado": 1,
+   "fuentes": [
+    "F-1558"
    ]
   },
   {
@@ -13333,6 +13486,15 @@
    "grado": 1,
    "fuentes": [
     "F-265"
+   ]
+  },
+  {
+   "id": "lim_un_solo_proveedor",
+   "nombre": "Un solo proveedor o mercado: validez externa incierta",
+   "tipo": "limitacion",
+   "grado": 1,
+   "fuentes": [
+    "F-1557"
    ]
   },
   {
@@ -14029,9 +14191,10 @@
    "id": "mensajes_push_repetidos",
    "nombre": "Envío repetido de notificaciones push (fatiga de mensajes)",
    "tipo": "intervencion",
-   "grado": 1,
+   "grado": 2,
    "fuentes": [
-    "F-1072"
+    "F-1072",
+    "F-1560"
    ]
   },
   {
@@ -15125,6 +15288,15 @@
    "grado": 1,
    "fuentes": [
     "F-421"
+   ]
+  },
+  {
+   "id": "notificaciones_push_campana",
+   "nombre": "Campañas de notificaciones push",
+   "tipo": "intervencion",
+   "grado": 1,
+   "fuentes": [
+    "F-1560"
    ]
   },
   {
@@ -17530,6 +17702,15 @@
    ]
   },
   {
+   "id": "rachas_destacadas",
+   "nombre": "Mensajes que destacan las rachas de uso",
+   "tipo": "intervencion",
+   "grado": 2,
+   "fuentes": [
+    "F-1558"
+   ]
+  },
+  {
    "id": "rachas_duolingo",
    "nombre": "Rachas (streaks) de Duolingo",
    "tipo": "intervencion",
@@ -17643,6 +17824,15 @@
    ]
   },
   {
+   "id": "ratio_siniestros_divulgado",
+   "nombre": "Divulgar cuánto se paga en siniestros por cada 100",
+   "tipo": "intervencion",
+   "grado": 1,
+   "fuentes": [
+    "F-1565"
+   ]
+  },
+  {
    "id": "re_aim",
    "nombre": "Marco RE-AIM",
    "tipo": "concepto",
@@ -17750,12 +17940,48 @@
    ]
   },
   {
+   "id": "recompensas_juego_app",
+   "nombre": "Recompensas de juego en una app (puntos, niveles)",
+   "tipo": "intervencion",
+   "grado": 3,
+   "fuentes": [
+    "F-1559"
+   ]
+  },
+  {
+   "id": "recordatorio_ahorro_meta",
+   "nombre": "Recordatorio de ahorro que nombra la meta o el incentivo",
+   "tipo": "intervencion",
+   "grado": 2,
+   "fuentes": [
+    "F-1562"
+   ]
+  },
+  {
    "id": "recordatorio_generico",
    "nombre": "Recordatorio genérico",
    "tipo": "intervencion",
    "grado": 1,
    "fuentes": [
     "F-947"
+   ]
+  },
+  {
+   "id": "recordatorio_sms_ahorro_juvenil",
+   "nombre": "Recordatorios de ahorro por SMS a jóvenes",
+   "tipo": "intervencion",
+   "grado": 1,
+   "fuentes": [
+    "F-1563"
+   ]
+  },
+  {
+   "id": "recordatorios_personalizados",
+   "nombre": "Recordatorios personalizados con refuerzo positivo",
+   "tipo": "intervencion",
+   "grado": 1,
+   "fuentes": [
+    "F-1558"
    ]
   },
   {
@@ -18125,6 +18351,15 @@
    "grado": 1,
    "fuentes": [
     "F-1038"
+   ]
+  },
+  {
+   "id": "renovacion_automatica_suscripcion",
+   "nombre": "Contrato que se renueva solo (frente a uno que se cancela solo)",
+   "tipo": "intervencion",
+   "grado": 4,
+   "fuentes": [
+    "F-1557"
    ]
   },
   {
@@ -18889,6 +19124,16 @@
    "grado": 1,
    "fuentes": [
     "F-595"
+   ]
+  },
+  {
+   "id": "saldo_ahorro",
+   "nombre": "Saldo de ahorro",
+   "tipo": "resultado",
+   "grado": 3,
+   "fuentes": [
+    "F-1562",
+    "F-1563"
    ]
   },
   {
@@ -20196,6 +20441,15 @@
    ]
   },
   {
+   "id": "suscriptores_totales_largo_plazo",
+   "nombre": "Suscriptores totales a 20 meses",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1557"
+   ]
+  },
+  {
    "id": "swiss_re_institute",
    "nombre": "Swiss Re Institute (sigma)",
    "tipo": "organizacion",
@@ -20694,6 +20948,15 @@
    ]
   },
   {
+   "id": "tiempo_atencion_pagina_producto",
+   "nombre": "Tiempo de atención sostenida en la página de producto",
+   "tipo": "constructo",
+   "grado": 1,
+   "fuentes": [
+    "F-1556"
+   ]
+  },
+  {
    "id": "tiempo_decoherencia",
    "nombre": "Tiempo de decoherencia de un estado cuántico neuronal",
    "tipo": "metrica",
@@ -21135,6 +21398,17 @@
    "fuentes": [
     "F-282",
     "F-595"
+   ]
+  },
+  {
+   "id": "uso_plataforma_digital",
+   "nombre": "Uso de una plataforma o app digital",
+   "tipo": "resultado",
+   "grado": 5,
+   "fuentes": [
+    "F-1558",
+    "F-1559",
+    "F-1560"
    ]
   },
   {
@@ -21951,6 +22225,15 @@
    "fuentes": [
     "F-270",
     "F-396"
+   ]
+  },
+  {
+   "id": "aseguradoras_europeas_venta_digital",
+   "nombre": "Clientes de más de 70 aseguradoras de 13 mercados europeos",
+   "tipo": "poblacion",
+   "grado": 1,
+   "fuentes": [
+    "F-1566"
    ]
   }
  ],
@@ -50586,11 +50869,299 @@
    "fuerza": "descriptiva",
    "fecha": "2026-11-30",
    "clase": "efecto"
+  },
+  {
+   "id": "T-2387",
+   "s": "anuncio_narrativo_pagina_experiencia",
+   "p": "aumenta",
+   "o": "conversion_compra_seguro_digital",
+   "f": "F-1556",
+   "apoyo": "Con 777.412 clics de una aseguradora china en Douyin asignados al azar a dos páginas, la compra subió de 1,51% a 2,05% solo con anuncio narrativo y página con experiencia de cliente; ninguna pieza funcionó sola.",
+   "lectura": "abstract",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2388",
+   "s": "tiempo_atencion_pagina_producto",
+   "p": "media",
+   "o": "anuncio_narrativo_pagina_experiencia",
+   "f": "F-1556",
+   "apoyo": "El compromiso sostenido en la página de producto explica más del 80% del efecto total sobre la compra.",
+   "lectura": "abstract",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2389",
+   "s": "renovacion_automatica_suscripcion",
+   "p": "reduce",
+   "o": "contratacion_inicial_suscripcion",
+   "f": "F-1557",
+   "apoyo": "Con 1,39 millones de lectores de un diario europeo (2018), la renovación automática bajó cerca de 35% la proporción que se suscribía en la promoción.",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2390",
+   "s": "renovacion_automatica_suscripcion",
+   "p": "reduce",
+   "o": "suscriptores_totales_largo_plazo",
+   "f": "F-1557",
+   "apoyo": "En los primeros meses hubo 20-38% más suscritos con renovación automática, pero la diferencia se invirtió hacia el mes 12; en 20 meses los suscriptores totales fueron ~23% menos y el ingreso acumulado no difería de forma significativa al mes 16.",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2391",
+   "s": "consumidor_sofisticado_inercia",
+   "p": "media",
+   "o": "renovacion_automatica_suscripcion",
+   "f": "F-1557",
+   "apoyo": "El modelo estima que 83-92% de los consumidores inertes anticipa su inercia y evita la renovación automática salvo que la promoción compense el riesgo de pagar de más.",
+   "lectura": "completa",
+   "fuerza": "teorica",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2392",
+   "s": "renovacion_automatica_suscripcion",
+   "p": "tiene_limite",
+   "o": "lim_un_solo_proveedor",
+   "f": "F-1557",
+   "apoyo": "Un solo diario en un mercado; seguimiento por cookies imperfecto; el modelo estructural asume tipos binarios de consumidor.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "metodo"
+  },
+  {
+   "id": "T-2393",
+   "s": "rachas_destacadas",
+   "p": "aumenta",
+   "o": "uso_plataforma_digital",
+   "f": "F-1558",
+   "apoyo": "Con 60.000 escolares de 4.º a 6.º en Perú, destacar rachas subió sobre todo cuánto usaban la plataforma de matemáticas quienes ya entraban, frente a recordatorios genéricos y control.",
+   "lectura": "abstract",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2394",
+   "s": "recordatorios_personalizados",
+   "p": "aumenta",
+   "o": "uso_plataforma_digital",
+   "f": "F-1558",
+   "apoyo": "Los recordatorios personalizados con refuerzo positivo subieron sobre todo cuántos estudiantes usaban la plataforma.",
+   "lectura": "abstract",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2395",
+   "s": "rachas_destacadas",
+   "p": "tiene_limite",
+   "o": "lim_muestra_parcial_aprendizaje",
+   "f": "F-1558",
+   "apoyo": "La mejora en matemáticas frente al control solo se midió en los 1.500 estudiantes que dieron la prueba final, y no difiere de los otros brazos.",
+   "lectura": "abstract",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "metodo"
+  },
+  {
+   "id": "T-2396",
+   "s": "recompensas_juego_app",
+   "p": "aumenta",
+   "o": "uso_plataforma_digital",
+   "f": "F-1559",
+   "apoyo": "Con 18.952 usuarios de una app de encuestas (702.329 días-usuario), lograr recompensas de juego elevó con fuerza la probabilidad y el tiempo de juego (coeficientes 1,43 y 2,15).",
+   "lectura": "completa",
+   "fuerza": "observacional",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2397",
+   "s": "recompensas_juego_app",
+   "p": "reduce",
+   "o": "actividad_valor_negocio",
+   "f": "F-1559",
+   "apoyo": "Lograr una recompensa de juego bajó la probabilidad de responder encuestas (coeficiente -0,68): el éxito en el juego distrae de la actividad que genera valor.",
+   "lectura": "completa",
+   "fuerza": "observacional",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2398",
+   "s": "absorcion_flujo_juego",
+   "p": "modera",
+   "o": "recompensas_juego_app",
+   "f": "F-1559",
+   "apoyo": "Con más flujo en el juego, el tiempo de juego se traduce menos en respuestas a encuestas (interacción -0,40).",
+   "lectura": "completa",
+   "fuerza": "observacional",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2399",
+   "s": "notificaciones_push_campana",
+   "p": "aumenta",
+   "o": "uso_plataforma_digital",
+   "f": "F-1560",
+   "apoyo": "En más de 200 campañas (60 millones de observaciones) y experimentos controlados, las notificaciones push suben los clics del mismo día al comercio anunciado y derraman uso a otros comercios.",
+   "lectura": "abstract",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2400",
+   "s": "mensajes_push_repetidos",
+   "p": "reduce",
+   "o": "uso_plataforma_digital",
+   "f": "F-1560",
+   "apoyo": "La exposición repetida rinde cada vez menos y, con mucha frecuencia, puede bajar el uso (saturación de atención).",
+   "lectura": "abstract",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2401",
+   "s": "cupon_push_vs_pull",
+   "p": "aumenta",
+   "o": "canje_cupon_movil",
+   "f": "F-1561",
+   "apoyo": "En un experimento de campo aleatorio de captación cerca de tiendas de la competencia, enviar el cupón por push subió el canje 6,0%; el efecto es menor en usuarios con experiencia en la app y mayor donde hay más tiendas.",
+   "lectura": "abstract",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2402",
+   "s": "recordatorio_ahorro_meta",
+   "p": "aumenta",
+   "o": "cumplimiento_meta_ahorro",
+   "f": "F-1562",
+   "apoyo": "En Perú, Bolivia y Filipinas (14.167 clientes), cualquier recordatorio subió 3 puntos la probabilidad de cumplir la meta frente a 55% del control.",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2403",
+   "s": "recordatorio_ahorro_meta",
+   "p": "aumenta",
+   "o": "saldo_ahorro",
+   "f": "F-1562",
+   "apoyo": "En la Caja de Ica, las cartas que nombraban la meta subieron el saldo ~16%; las genéricas no tuvieron efecto. En Bolivia funcionaron las que mencionaban el incentivo. Encuadre en ganancia o pérdida: sin diferencia.",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2404",
+   "s": "recordatorio_sms_ahorro_juvenil",
+   "p": "aumenta",
+   "o": "saldo_ahorro",
+   "f": "F-1563",
+   "apoyo": "Con 10.053 cuentas juveniles en Colombia, los SMS mensuales subieron el saldo promedio 28% y los quincenales 43% en 12 meses, sobre todo por retirar menos; los quincenales seguían arriba ocho meses después.",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2405",
+   "s": "educacion_financiera_sms",
+   "p": "asocia_con",
+   "o": "saldo_ahorro",
+   "f": "F-1563",
+   "apoyo": "Los mensajes de educación financiera no tuvieron efecto significativo sobre los saldos ni durante ni después.",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2406",
+   "s": "cotizacion_seguro_estandarizada",
+   "p": "aumenta",
+   "o": "comprension_oferta_seguro",
+   "f": "F-1564",
+   "apoyo": "Según la ficha, en un experimento en línea del SERNAC con asesoría del BIT, la cotización simplificada subió la comprensión hasta 36 puntos (la página oficial no abrió desde aquí).",
+   "lectura": "ficha",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2407",
+   "s": "hoja_informacion_seguro_complementario",
+   "p": "reduce",
+   "o": "compra_seguro_complementario",
+   "f": "F-1565",
+   "apoyo": "Con 6.243 adultos australianos en compras simuladas, mostrar la hoja de información bajó la compra del seguro complementario de 38% a 29% (p<0,001).",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2408",
+   "s": "ratio_siniestros_divulgado",
+   "p": "asocia_con",
+   "o": "compra_seguro_complementario",
+   "f": "F-1565",
+   "apoyo": "Mostrar el ratio de siniestros no cambió la compra (28% vs 30%) y solo 44% respondió bien las dos preguntas sobre ese dato; el informe recomienda sacarlo.",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2409",
+   "s": "hoja_informacion_seguro_complementario",
+   "p": "tiene_limite",
+   "o": "lim_compra_simulada",
+   "f": "F-1565",
+   "apoyo": "Las compras fueron simuladas; los efectos sobre ventas reales no se midieron.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "metodo"
+  },
+  {
+   "id": "T-2410",
+   "s": "compra_seguro_100_digital",
+   "p": "aplica_a",
+   "o": "aseguradoras_europeas_venta_digital",
+   "f": "F-1566",
+   "apoyo": "BCG evaluó más de 70 aseguradoras en 13 mercados europeos: solo ~10% de los clientes hace todo el recorrido de compra en digital; no publica efectos sobre conversión y su puntaje es propietario.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "estructura"
   }
  ],
  "generado": "2026-12-28",
  "cobertura": {
-  "procesadas": 1114,
-  "total": 1519
+  "procesadas": 1125,
+  "total": 1535
  }
 }

@@ -8,24 +8,24 @@
 
 | | |
 |---|---|
-| Fuentes procesadas | **1114 de 1519** (73.3%) |
-| …del cerebro de diseño (citadas en el node) | 455 de 534 |
-| …por rigor | A 366/482 · B 198/289 · C 240/371 · D 249/308 · E 46/51 |
-| Barridos | 132 |
-| Entidades | 2279 |
-| Relaciones | 2386 |
-| Nivel de lectura | abstract 1429 · ficha 946 · completa 11 |
-| Fuerza de las afirmaciones | descriptiva 1375 · observacional 369 · causal 324 · teorica 318 |
+| Fuentes procesadas | **1125 de 1535** (73.3%) |
+| …del cerebro de diseño (citadas en el node) | 466 de 534 |
+| …por rigor | A 370/485 · B 204/296 · C 241/377 · D 249/308 · E 46/51 |
+| Barridos | 134 |
+| Entidades | 2310 |
+| Relaciones | 2410 |
+| Nivel de lectura | abstract 1437 · ficha 947 · completa 26 |
+| Fuerza de las afirmaciones | descriptiva 1379 · observacional 372 · causal 340 · teorica 319 |
 
 ## 2. Relaciones por tipo
 
 | Relación | Clase | n |
 |---|---|---|
-| `tiene_limite` | metodo | 506 |
-| `aumenta` | efecto | 316 |
-| `aplica_a` | estructura | 262 |
-| `asocia_con` | efecto | 243 |
-| `reduce` | efecto | 192 |
+| `tiene_limite` | metodo | 509 |
+| `aumenta` | efecto | 326 |
+| `aplica_a` | estructura | 263 |
+| `asocia_con` | efecto | 245 |
+| `reduce` | efecto | 197 |
 | `respalda` | evidencia | 155 |
 | `es_tipo_de` | estructura | 129 |
 | `parte_de` | estructura | 108 |
@@ -33,8 +33,8 @@
 | `refuta` | evidencia | 103 |
 | `origina_en` | metodo | 102 |
 | `contradice` | evidencia | 74 |
-| `modera` | efecto | 67 |
-| `media` | efecto | 24 |
+| `modera` | efecto | 68 |
+| `media` | efecto | 26 |
 
 ## 3. Convergencias: entidades sostenidas por ≥2 fuentes
 
@@ -344,6 +344,7 @@
 | Programa de membresía o suscripción de pago en retail | F-1080, F-1081, F-1098 |
 | Las mecánicas de gamificación e insignias elevan las ventas de retail de forma consistente | F-1082, F-1084, F-1108 |
 | Devaluación de puntos o endurecimiento de umbrales de canje | F-1087, F-1089, F-1091 |
+| Uso de una plataforma o app digital | F-1558, F-1559, F-1560 |
 | Efectividad de diseño industrial | F-237, F-997 |
 | Firmas públicas de EE.UU. (n=1.659, 1980-2015) | F-237, F-238 |
 | Susceptibilidad a dark patterns | F-241, F-251 |
@@ -723,10 +724,12 @@
 | Confianza de los peruanos en las aseguradoras | F-1115, F-1128 |
 | Efecto de progreso dotado (avance inicial artificial hacia la meta) | F-1066, F-1067 |
 | Retención de clientes en programas de retail | F-1067, F-1092 |
+| Envío repetido de notificaciones push (fatiga de mensajes) | F-1072, F-1560 |
 | Bajar de nivel a un cliente en un programa jerárquico (customer demotion) | F-1077, F-1078 |
 | Compra no planificada o por impulso en comercio electrónico | F-1081, F-1085 |
 | Mecánicas de colaboración y reto en compra grupal en línea | F-1086, F-1106 |
 | Precios diferenciados para miembros en supermercados del Reino Unido (Clubcard/Nectar) | F-1093, F-1094 |
+| Saldo de ahorro | F-1562, F-1563 |
 
 ## 4. Tensiones declaradas (`contradice` / `refuta`)
 
@@ -1633,6 +1636,13 @@
   - *Resolución:* 2026-11-30: autores y título completados.
 - ✅ **F-1086** (2026-11-30, cerrada): Autores (Ye, Feng, Yang, Yang, Yang) y título exacto en AMCIS 2019 no figuraban.
   - *Resolución:* 2026-11-30: autores y título completados.
+- ✅ **F-1558** (2026-12-28, cerrada): El nodo dice que las rachas mejoraron el puntaje en matemáticas; el resumen aclara que solo se midió en 1.500 de 60.000 y no difiere de los otros brazos. Se matiza en el nodo.
+  - *Resolución:* Matiz agregado al nodo diseno-producto-digital §18.1 (2026-12-28).
+- ✅ **F-1561** (2026-12-28, cerrada): La ficha decía 2024; RePEc da Information Systems Research 36(1):184-201, 2025.
+  - *Resolución:* Corregido en la ficha (autorización permanente para datos bibliográficos).
+- ✅ **F-1565** (2026-12-28, cerrada): La ficha decía 2025 y autoría de BETA y ASIC; el informe dice marzo de 2021 y lo firma el equipo de BETA, con aportes de ASIC.
+  - *Resolución:* Corregido en la ficha (autorización permanente para datos bibliográficos).
+- ⚠️ **F-1563** (2026-12-28, abierta): El propio documento dice 'más de 30%' en la introducción y 28%/43% en resultados; y 36% o 27% para la persistencia según la sección. Se usan las cifras de resultados.
 
 ## 7. Registro de barridos
 
@@ -1770,6 +1780,8 @@
 | 2026-11-30 | F-1095, F-1096, F-1097, F-1098, F-1099, F-1100, F-1101, F-1102 | 8 | – | Barrido semántico de lealtad y gamificación en retail (4/5): pista de negocio y casos LatAm F-1095..F-1102. |
 | 2026-11-30 | F-1103, F-1104, F-1105, F-1106, F-1107, F-1108, F-1109, F-1110 | 8 | – | Barrido semántico de lealtad y gamificación en retail (5/5): contexto regional y proveedores F-1103..F-1110. Cobertura 100% alcanzada. |
 | 2026-11-30 | F-1111, F-1112, F-1113, F-1114, F-1115 | 5 | – | Resolución de contradicciones abiertas del grafo (2026-11-30): F-1111 a F-1115. |
+| 2026-12-28 | F-1556, F-1557, F-1558, F-1559, F-1560 | 14 | – | Lectura a fondo de las fichas de Trinidad del 2026-12-28 (pedido de Alejandro). Texto completo: F-1557 (versión de enero de 2026) y F-1559 (acceso abierto, sin la discusión final). F-1556, F-1558 y F- |
+| 2026-12-28 | F-1561, F-1562, F-1563, F-1564, F-1565, F-1566 | 10 | – | Lectura a fondo (2026-12-28). Completas: F-1562 (versión CEPR 2010), F-1563 (documento de trabajo 2016), F-1565, F-1566 (artículo; gráficos no leídos). Solo resumen: F-1561 (texto tras pago). Ficha: F |
 
 ---
 *Visor: `relaciones.html` · datos: `relaciones.json` · siguiente lote: `python research/grafo/relaciones/relaciones.py next`*

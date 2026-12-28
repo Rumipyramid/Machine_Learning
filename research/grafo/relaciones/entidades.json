@@ -29,6 +29,11 @@
   "nombre": "Absorción de Accenture Song en Reinvention Services (de 8 divisiones a 4 prácticas)",
   "tipo": "concepto"
  },
+ "absorcion_flujo_juego": {
+  "id": "absorcion_flujo_juego",
+  "nombre": "Absorción (flujo) en el juego de la app",
+  "tipo": "constructo"
+ },
  "absorcion_unidades_innovacion": {
   "id": "absorcion_unidades_innovacion",
   "nombre": "Absorción de unidades de innovación de consultoras en sus matrices (BCG X, McKinsey Business Building, Doblin by Deloitte)",
@@ -97,6 +102,11 @@
  "actividad_cvc_global": {
   "id": "actividad_cvc_global",
   "nombre": "Actividad global de corporate venture capital (corporaciones que invierten en startups)",
+  "tipo": "resultado"
+ },
+ "actividad_valor_negocio": {
+  "id": "actividad_valor_negocio",
+  "nombre": "Actividad que genera valor para el negocio dentro de la app",
   "tipo": "resultado"
  },
  "actualizacion_modelo_agente": {
@@ -522,6 +532,11 @@
  "anti_diseno_caotico": {
   "id": "anti_diseno_caotico",
   "nombre": "Estética anti-diseño caótica (sin grilla clara)",
+  "tipo": "intervencion"
+ },
+ "anuncio_narrativo_pagina_experiencia": {
+  "id": "anuncio_narrativo_pagina_experiencia",
+  "nombre": "Anuncio narrativo combinado con página de producto que muestra la experiencia de un cliente (seguro de salud)",
   "tipo": "intervencion"
  },
  "anuncio_sanacion_cuantica_iquique": {
@@ -2594,6 +2609,11 @@
   "nombre": "Cancelación de proyectos de IA agéntica (predicción >40% a 2027)",
   "tipo": "resultado"
  },
+ "canje_cupon_movil": {
+  "id": "canje_cupon_movil",
+  "nombre": "Canje de cupones móviles",
+  "tipo": "resultado"
+ },
  "canje_recompensas_lealtad": {
   "id": "canje_recompensas_lealtad",
   "nombre": "Canje efectivo de recompensas en programas de lealtad",
@@ -3139,6 +3159,16 @@
   "nombre": "Compra no planificada o por impulso en comercio electrónico",
   "tipo": "resultado"
  },
+ "compra_seguro_100_digital": {
+  "id": "compra_seguro_100_digital",
+  "nombre": "Compra de seguro hecha entera en canal digital",
+  "tipo": "resultado"
+ },
+ "compra_seguro_complementario": {
+  "id": "compra_seguro_complementario",
+  "nombre": "Compra de seguros complementarios (add-on)",
+  "tipo": "resultado"
+ },
  "compra_sin_receta_ensusalud_2015": {
   "id": "compra_sin_receta_ensusalud_2015",
   "nombre": "Compra de medicamentos sin receta en Perú (54,8%, ENSUSALUD 2015)",
@@ -3147,6 +3177,11 @@
  "compras_bebidas_azucaradas": {
   "id": "compras_bebidas_azucaradas",
   "nombre": "Compras de bebidas azucaradas de los hogares",
+  "tipo": "resultado"
+ },
+ "comprension_oferta_seguro": {
+  "id": "comprension_oferta_seguro",
+  "nombre": "Comprensión de la oferta de seguro",
   "tipo": "resultado"
  },
  "comprension_plan_salud": {
@@ -3434,6 +3469,11 @@
   "nombre": "Consistencia de la interfaz entre ejecuciones",
   "tipo": "resultado"
  },
+ "consumidor_sofisticado_inercia": {
+  "id": "consumidor_sofisticado_inercia",
+  "nombre": "Consumidor que anticipa su propia inercia y evita la renovación automática",
+  "tipo": "constructo"
+ },
  "consumidores_seguros_peru": {
   "id": "consumidores_seguros_peru",
   "nombre": "Consumidores y usuarios de seguros en Perú",
@@ -3494,6 +3534,11 @@
   "nombre": "Cobertura del proveedor habitual (continuidad de atención)",
   "tipo": "constructo"
  },
+ "contratacion_inicial_suscripcion": {
+  "id": "contratacion_inicial_suscripcion",
+  "nombre": "Contratación de la promoción de suscripción",
+  "tipo": "resultado"
+ },
  "contratos_evicore_pago_por_ahorro": {
   "id": "contratos_evicore_pago_por_ahorro",
   "nombre": "Contratos en que EviCore gana más cuanto más recorta el gasto en salud",
@@ -3522,6 +3567,11 @@
  "conversion_checkout": {
   "id": "conversion_checkout",
   "nombre": "Conversión del checkout",
+  "tipo": "resultado"
+ },
+ "conversion_compra_seguro_digital": {
+  "id": "conversion_compra_seguro_digital",
+  "nombre": "Conversión de compra de un seguro en canal digital",
   "tipo": "resultado"
  },
  "conversion_pagina_precios": {
@@ -3608,6 +3658,11 @@
   "id": "cotizacion_no_verificada",
   "nombre": "Cotización no verificada en fuente de mercado (prensa financiera secundaria)",
   "tipo": "limitacion"
+ },
+ "cotizacion_seguro_estandarizada": {
+  "id": "cotizacion_seguro_estandarizada",
+  "nombre": "Cotización de seguro de auto en formato estandarizado",
+  "tipo": "intervencion"
  },
  "cotizacion_sin_datos_personales": {
   "id": "cotizacion_sin_datos_personales",
@@ -3769,6 +3824,11 @@
   "nombre": "Cumplimiento del design system en UI generada por IA",
   "tipo": "resultado"
  },
+ "cumplimiento_meta_ahorro": {
+  "id": "cumplimiento_meta_ahorro",
+  "nombre": "Cumplimiento de la meta de ahorro",
+  "tipo": "resultado"
+ },
  "cumplimiento_tributario": {
   "id": "cumplimiento_tributario",
   "nombre": "Cumplimiento tributario (pago de impuestos)",
@@ -3778,6 +3838,11 @@
   "id": "cuota_billetera_supermercado",
   "nombre": "Cuota de gasto (share of wallet) en cadenas de supermercado",
   "tipo": "metrica"
+ },
+ "cupon_push_vs_pull": {
+  "id": "cupon_push_vs_pull",
+  "nombre": "Cupón enviado por notificación push frente a dejarlo en la app",
+  "tipo": "intervencion"
  },
  "cuq": {
   "id": "cuq",
@@ -4537,6 +4602,11 @@
  "educacion_financiera_seguros": {
   "id": "educacion_financiera_seguros",
   "nombre": "Educación financiera sobre seguros",
+  "tipo": "intervencion"
+ },
+ "educacion_financiera_sms": {
+  "id": "educacion_financiera_sms",
+  "nombre": "Mensajes de educación financiera por SMS",
   "tipo": "intervencion"
  },
  "efectividad_politica_publica": {
@@ -5804,6 +5874,11 @@
   "nombre": "Hogares pobres / de menores ingresos",
   "tipo": "poblacion"
  },
+ "hoja_informacion_seguro_complementario": {
+  "id": "hoja_informacion_seguro_complementario",
+  "nombre": "Hoja de información en la venta de seguros complementarios",
+  "tipo": "intervencion"
+ },
  "hoja_ruta_circular_peru_2030": {
   "id": "hoja_ruta_circular_peru_2030",
   "nombre": "Segunda Hoja de Ruta de Economía Circular de la industria y comercio del Perú al 2030 (Produce)",
@@ -6774,6 +6849,11 @@
   "nombre": "Cifra sin origen primario rastreable",
   "tipo": "limitacion"
  },
+ "lim_compra_simulada": {
+  "id": "lim_compra_simulada",
+  "nombre": "Compra simulada: no mide conducta real",
+  "tipo": "limitacion"
+ },
  "lim_dato_propietario_no_auditable": {
   "id": "lim_dato_propietario_no_auditable",
   "nombre": "Dato sobre base o estudio propietario no auditable",
@@ -6807,6 +6887,11 @@
  "lim_muestra_conveniencia": {
   "id": "lim_muestra_conveniencia",
   "nombre": "Muestra de conveniencia recogida por búsqueda, no censo",
+  "tipo": "limitacion"
+ },
+ "lim_muestra_parcial_aprendizaje": {
+  "id": "lim_muestra_parcial_aprendizaje",
+  "nombre": "El efecto en aprendizaje solo se midió en 1.500 de 60.000 estudiantes",
   "tipo": "limitacion"
  },
  "lim_ndr_oculta_churn": {
@@ -6892,6 +6977,11 @@
  "lim_transicion_productos_eaa_2030": {
   "id": "lim_transicion_productos_eaa_2030",
   "nombre": "Periodo de transicion hasta 2030 para productos ya comercializados antes del 28-jun-2025",
+  "tipo": "limitacion"
+ },
+ "lim_un_solo_proveedor": {
+  "id": "lim_un_solo_proveedor",
+  "nombre": "Un solo proveedor o mercado: validez externa incierta",
   "tipo": "limitacion"
  },
  "lim_valor_diseno_no_demostrado": {
@@ -7813,6 +7903,11 @@
   "id": "notas_analistas_figma_2026",
   "nombre": "Notas de analistas sobre Figma, julio 2026 (BofA, RBC, Citi)",
   "tipo": "estudio"
+ },
+ "notificaciones_push_campana": {
+  "id": "notificaciones_push_campana",
+  "nombre": "Campañas de notificaciones push",
+  "tipo": "intervencion"
  },
  "novedad_percibida_diseno": {
   "id": "novedad_percibida_diseno",
@@ -9059,6 +9154,11 @@
   "nombre": "QuSpin (fabricante de magnetómetros cuánticos, Colorado)",
   "tipo": "organizacion"
  },
+ "rachas_destacadas": {
+  "id": "rachas_destacadas",
+  "nombre": "Mensajes que destacan las rachas de uso",
+  "tipo": "intervencion"
+ },
  "rachas_duolingo": {
   "id": "rachas_duolingo",
   "nombre": "Rachas (streaks) de Duolingo",
@@ -9119,6 +9219,11 @@
   "nombre": "Ratio investigador:diseñador:desarrollador",
   "tipo": "metrica"
  },
+ "ratio_siniestros_divulgado": {
+  "id": "ratio_siniestros_divulgado",
+  "nombre": "Divulgar cuánto se paga en siniestros por cada 100",
+  "tipo": "intervencion"
+ },
  "re_aim": {
   "id": "re_aim",
   "nombre": "Marco RE-AIM",
@@ -9174,9 +9279,29 @@
   "nombre": "Recomendaciones personalizadas de Netflix",
   "tipo": "intervencion"
  },
+ "recompensas_juego_app": {
+  "id": "recompensas_juego_app",
+  "nombre": "Recompensas de juego en una app (puntos, niveles)",
+  "tipo": "intervencion"
+ },
+ "recordatorio_ahorro_meta": {
+  "id": "recordatorio_ahorro_meta",
+  "nombre": "Recordatorio de ahorro que nombra la meta o el incentivo",
+  "tipo": "intervencion"
+ },
  "recordatorio_generico": {
   "id": "recordatorio_generico",
   "nombre": "Recordatorio genérico",
+  "tipo": "intervencion"
+ },
+ "recordatorio_sms_ahorro_juvenil": {
+  "id": "recordatorio_sms_ahorro_juvenil",
+  "nombre": "Recordatorios de ahorro por SMS a jóvenes",
+  "tipo": "intervencion"
+ },
+ "recordatorios_personalizados": {
+  "id": "recordatorios_personalizados",
+  "nombre": "Recordatorios personalizados con refuerzo positivo",
   "tipo": "intervencion"
  },
  "recorrido_compra_orbital": {
@@ -9373,6 +9498,11 @@
   "id": "renewcell",
   "nombre": "Renewcell (recicladora textil sueca, hoy Circulose)",
   "tipo": "organizacion"
+ },
+ "renovacion_automatica_suscripcion": {
+  "id": "renovacion_automatica_suscripcion",
+  "nombre": "Contrato que se renueva solo (frente a uno que se cancela solo)",
+  "tipo": "intervencion"
  },
  "rentabilidad_cliente": {
   "id": "rentabilidad_cliente",
@@ -9787,6 +9917,11 @@
  "salarios_horas": {
   "id": "salarios_horas",
   "nombre": "Salarios y horas trabajadas",
+  "tipo": "resultado"
+ },
+ "saldo_ahorro": {
+  "id": "saldo_ahorro",
+  "nombre": "Saldo de ahorro",
   "tipo": "resultado"
  },
  "salida_cpo_anthropic": {
@@ -10469,6 +10604,11 @@
   "nombre": "Tecnología de suscripción digital distribuida vía corredores (>9.000 socios)",
   "tipo": "intervencion"
  },
+ "suscriptores_totales_largo_plazo": {
+  "id": "suscriptores_totales_largo_plazo",
+  "nombre": "Suscriptores totales a 20 meses",
+  "tipo": "resultado"
+ },
  "swiss_re_institute": {
   "id": "swiss_re_institute",
   "nombre": "Swiss Re Institute (sigma)",
@@ -10729,6 +10869,11 @@
   "nombre": "Tiempo de aprendizaje del design system incluido en la medición",
   "tipo": "limitacion"
  },
+ "tiempo_atencion_pagina_producto": {
+  "id": "tiempo_atencion_pagina_producto",
+  "nombre": "Tiempo de atención sostenida en la página de producto",
+  "tipo": "constructo"
+ },
  "tiempo_decoherencia": {
   "id": "tiempo_decoherencia",
   "nombre": "Tiempo de decoherencia de un estado cuántico neuronal",
@@ -10963,6 +11108,11 @@
   "id": "uso_ia_trabajador",
   "nombre": "Uso de IA por el trabajador",
   "tipo": "constructo"
+ },
+ "uso_plataforma_digital": {
+  "id": "uso_plataforma_digital",
+  "nombre": "Uso de una plataforma o app digital",
+  "tipo": "resultado"
  },
  "usr_metrica": {
   "id": "usr_metrica",
@@ -11393,5 +11543,10 @@
   "id": "zeroheight_report",
   "nombre": "Design Systems Report de zeroheight (2025-2026, N=294)",
   "tipo": "estudio"
+ },
+ "aseguradoras_europeas_venta_digital": {
+  "id": "aseguradoras_europeas_venta_digital",
+  "nombre": "Clientes de más de 70 aseguradoras de 13 mercados europeos",
+  "tipo": "poblacion"
  }
 }

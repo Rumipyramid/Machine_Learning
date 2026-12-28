@@ -1,0 +1,204 @@
+{
+ "fecha": "2026-12-28",
+ "f_ids": [
+  "F-1561",
+  "F-1562",
+  "F-1563",
+  "F-1564",
+  "F-1565",
+  "F-1566"
+ ],
+ "entidades": [
+  {
+   "id": "cupon_push_vs_pull",
+   "nombre": "Cupón enviado por notificación push frente a dejarlo en la app",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "canje_cupon_movil",
+   "nombre": "Canje de cupones móviles",
+   "tipo": "resultado"
+  },
+  {
+   "id": "recordatorio_ahorro_meta",
+   "nombre": "Recordatorio de ahorro que nombra la meta o el incentivo",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "cumplimiento_meta_ahorro",
+   "nombre": "Cumplimiento de la meta de ahorro",
+   "tipo": "resultado"
+  },
+  {
+   "id": "saldo_ahorro",
+   "nombre": "Saldo de ahorro",
+   "tipo": "resultado"
+  },
+  {
+   "id": "recordatorio_sms_ahorro_juvenil",
+   "nombre": "Recordatorios de ahorro por SMS a jóvenes",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "educacion_financiera_sms",
+   "nombre": "Mensajes de educación financiera por SMS",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "cotizacion_seguro_estandarizada",
+   "nombre": "Cotización de seguro de auto en formato estandarizado",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "comprension_oferta_seguro",
+   "nombre": "Comprensión de la oferta de seguro",
+   "tipo": "resultado"
+  },
+  {
+   "id": "hoja_informacion_seguro_complementario",
+   "nombre": "Hoja de información en la venta de seguros complementarios",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "compra_seguro_complementario",
+   "nombre": "Compra de seguros complementarios (add-on)",
+   "tipo": "resultado"
+  },
+  {
+   "id": "ratio_siniestros_divulgado",
+   "nombre": "Divulgar cuánto se paga en siniestros por cada 100",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "compra_seguro_100_digital",
+   "nombre": "Compra de seguro hecha entera en canal digital",
+   "tipo": "resultado"
+  },
+  {
+   "id": "lim_compra_simulada",
+   "nombre": "Compra simulada: no mide conducta real",
+   "tipo": "limitacion"
+  },
+  {
+   "id": "aseguradoras_europeas_venta_digital",
+   "nombre": "Clientes de más de 70 aseguradoras de 13 mercados europeos",
+   "tipo": "poblacion"
+  }
+ ],
+ "triples": [
+  {
+   "s": "cupon_push_vs_pull",
+   "p": "aumenta",
+   "o": "canje_cupon_movil",
+   "f": "F-1561",
+   "apoyo": "En un experimento de campo aleatorio de captación cerca de tiendas de la competencia, enviar el cupón por push subió el canje 6,0%; el efecto es menor en usuarios con experiencia en la app y mayor donde hay más tiendas.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "recordatorio_ahorro_meta",
+   "p": "aumenta",
+   "o": "cumplimiento_meta_ahorro",
+   "f": "F-1562",
+   "apoyo": "En Perú, Bolivia y Filipinas (14.167 clientes), cualquier recordatorio subió 3 puntos la probabilidad de cumplir la meta frente a 55% del control.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "recordatorio_ahorro_meta",
+   "p": "aumenta",
+   "o": "saldo_ahorro",
+   "f": "F-1562",
+   "apoyo": "En la Caja de Ica, las cartas que nombraban la meta subieron el saldo ~16%; las genéricas no tuvieron efecto. En Bolivia funcionaron las que mencionaban el incentivo. Encuadre en ganancia o pérdida: sin diferencia.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "recordatorio_sms_ahorro_juvenil",
+   "p": "aumenta",
+   "o": "saldo_ahorro",
+   "f": "F-1563",
+   "apoyo": "Con 10.053 cuentas juveniles en Colombia, los SMS mensuales subieron el saldo promedio 28% y los quincenales 43% en 12 meses, sobre todo por retirar menos; los quincenales seguían arriba ocho meses después.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "educacion_financiera_sms",
+   "p": "asocia_con",
+   "o": "saldo_ahorro",
+   "f": "F-1563",
+   "apoyo": "Los mensajes de educación financiera no tuvieron efecto significativo sobre los saldos ni durante ni después.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "cotizacion_seguro_estandarizada",
+   "p": "aumenta",
+   "o": "comprension_oferta_seguro",
+   "f": "F-1564",
+   "apoyo": "Según la ficha, en un experimento en línea del SERNAC con asesoría del BIT, la cotización simplificada subió la comprensión hasta 36 puntos (la página oficial no abrió desde aquí).",
+   "lectura": "ficha",
+   "fuerza": "causal"
+  },
+  {
+   "s": "hoja_informacion_seguro_complementario",
+   "p": "reduce",
+   "o": "compra_seguro_complementario",
+   "f": "F-1565",
+   "apoyo": "Con 6.243 adultos australianos en compras simuladas, mostrar la hoja de información bajó la compra del seguro complementario de 38% a 29% (p<0,001).",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "ratio_siniestros_divulgado",
+   "p": "asocia_con",
+   "o": "compra_seguro_complementario",
+   "f": "F-1565",
+   "apoyo": "Mostrar el ratio de siniestros no cambió la compra (28% vs 30%) y solo 44% respondió bien las dos preguntas sobre ese dato; el informe recomienda sacarlo.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "hoja_informacion_seguro_complementario",
+   "p": "tiene_limite",
+   "o": "lim_compra_simulada",
+   "f": "F-1565",
+   "apoyo": "Las compras fueron simuladas; los efectos sobre ventas reales no se midieron.",
+   "lectura": "completa",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "compra_seguro_100_digital",
+   "p": "aplica_a",
+   "o": "aseguradoras_europeas_venta_digital",
+   "f": "F-1566",
+   "apoyo": "BCG evaluó más de 70 aseguradoras en 13 mercados europeos: solo ~10% de los clientes hace todo el recorrido de compra en digital; no publica efectos sobre conversión y su puntaje es propietario.",
+   "lectura": "completa",
+   "fuerza": "descriptiva"
+  }
+ ],
+ "discrepancias": [
+  {
+   "f": "F-1561",
+   "campo": "año",
+   "detalle": "La ficha decía 2024; RePEc da Information Systems Research 36(1):184-201, 2025.",
+   "estado": "cerrada",
+   "resolucion": "Corregido en la ficha (autorización permanente para datos bibliográficos)."
+  },
+  {
+   "f": "F-1565",
+   "campo": "año y autoría",
+   "detalle": "La ficha decía 2025 y autoría de BETA y ASIC; el informe dice marzo de 2021 y lo firma el equipo de BETA, con aportes de ASIC.",
+   "estado": "cerrada",
+   "resolucion": "Corregido en la ficha (autorización permanente para datos bibliográficos)."
+  },
+  {
+   "f": "F-1563",
+   "campo": "cifra",
+   "detalle": "El propio documento dice 'más de 30%' en la introducción y 28%/43% en resultados; y 36% o 27% para la persistencia según la sección. Se usan las cifras de resultados.",
+   "estado": "abierta",
+   "resolucion": ""
+  }
+ ],
+ "notas": "Lectura a fondo (2026-12-28). Completas: F-1562 (versión CEPR 2010), F-1563 (documento de trabajo 2016), F-1565, F-1566 (artículo; gráficos no leídos). Solo resumen: F-1561 (texto tras pago). Ficha: F-1564 (la página del SERNAC no abrió)."
+}

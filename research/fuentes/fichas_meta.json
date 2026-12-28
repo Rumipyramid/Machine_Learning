@@ -21690,7 +21690,7 @@
    "revisado": []
   },
   "F-1557": {
-   "lectura": "sin_dato",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "diseno"
@@ -21701,7 +21701,11 @@
    "preprint": true,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28. versión de enero de 2026"
   },
   "F-1558": {
    "lectura": "resumen",
@@ -21718,7 +21722,7 @@
    "revisado": []
   },
   "F-1559": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "diseno"
@@ -21729,7 +21733,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28. acceso abierto, sin la discusión final"
   },
   "F-1560": {
    "lectura": "resumen",
@@ -21760,7 +21768,7 @@
    "revisado": []
   },
   "F-1562": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "peru",
    "temas": [
     "diseno",
@@ -21772,10 +21780,14 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1563": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "latam",
    "temas": [
     "diseno",
@@ -21787,7 +21799,11 @@
    "preprint": true,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1564": {
    "lectura": "fragmento",
@@ -21805,7 +21821,7 @@
    "revisado": []
   },
   "F-1565": {
-   "lectura": "fragmento",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "seguros",
@@ -21817,10 +21833,14 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1566": {
-   "lectura": "sin_dato",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "seguros",
@@ -21832,7 +21852,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1590": {
    "lectura": "resumen",

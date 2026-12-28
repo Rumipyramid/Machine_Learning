@@ -1,0 +1,230 @@
+{
+ "fecha": "2026-12-28",
+ "f_ids": [
+  "F-1556",
+  "F-1557",
+  "F-1558",
+  "F-1559",
+  "F-1560"
+ ],
+ "entidades": [
+  {
+   "id": "anuncio_narrativo_pagina_experiencia",
+   "nombre": "Anuncio narrativo combinado con página de producto que muestra la experiencia de un cliente (seguro de salud)",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "conversion_compra_seguro_digital",
+   "nombre": "Conversión de compra de un seguro en canal digital",
+   "tipo": "resultado"
+  },
+  {
+   "id": "tiempo_atencion_pagina_producto",
+   "nombre": "Tiempo de atención sostenida en la página de producto",
+   "tipo": "constructo"
+  },
+  {
+   "id": "renovacion_automatica_suscripcion",
+   "nombre": "Contrato que se renueva solo (frente a uno que se cancela solo)",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "suscriptores_totales_largo_plazo",
+   "nombre": "Suscriptores totales a 20 meses",
+   "tipo": "resultado"
+  },
+  {
+   "id": "contratacion_inicial_suscripcion",
+   "nombre": "Contratación de la promoción de suscripción",
+   "tipo": "resultado"
+  },
+  {
+   "id": "consumidor_sofisticado_inercia",
+   "nombre": "Consumidor que anticipa su propia inercia y evita la renovación automática",
+   "tipo": "constructo"
+  },
+  {
+   "id": "rachas_destacadas",
+   "nombre": "Mensajes que destacan las rachas de uso",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "recordatorios_personalizados",
+   "nombre": "Recordatorios personalizados con refuerzo positivo",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "uso_plataforma_digital",
+   "nombre": "Uso de una plataforma o app digital",
+   "tipo": "resultado"
+  },
+  {
+   "id": "recompensas_juego_app",
+   "nombre": "Recompensas de juego en una app (puntos, niveles)",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "actividad_valor_negocio",
+   "nombre": "Actividad que genera valor para el negocio dentro de la app",
+   "tipo": "resultado"
+  },
+  {
+   "id": "absorcion_flujo_juego",
+   "nombre": "Absorción (flujo) en el juego de la app",
+   "tipo": "constructo"
+  },
+  {
+   "id": "notificaciones_push_campana",
+   "nombre": "Campañas de notificaciones push",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "lim_muestra_parcial_aprendizaje",
+   "nombre": "El efecto en aprendizaje solo se midió en 1.500 de 60.000 estudiantes",
+   "tipo": "limitacion"
+  },
+  {
+   "id": "lim_un_solo_proveedor",
+   "nombre": "Un solo proveedor o mercado: validez externa incierta",
+   "tipo": "limitacion"
+  }
+ ],
+ "triples": [
+  {
+   "s": "anuncio_narrativo_pagina_experiencia",
+   "p": "aumenta",
+   "o": "conversion_compra_seguro_digital",
+   "f": "F-1556",
+   "apoyo": "Con 777.412 clics de una aseguradora china en Douyin asignados al azar a dos páginas, la compra subió de 1,51% a 2,05% solo con anuncio narrativo y página con experiencia de cliente; ninguna pieza funcionó sola.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "tiempo_atencion_pagina_producto",
+   "p": "media",
+   "o": "anuncio_narrativo_pagina_experiencia",
+   "f": "F-1556",
+   "apoyo": "El compromiso sostenido en la página de producto explica más del 80% del efecto total sobre la compra.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "renovacion_automatica_suscripcion",
+   "p": "reduce",
+   "o": "contratacion_inicial_suscripcion",
+   "f": "F-1557",
+   "apoyo": "Con 1,39 millones de lectores de un diario europeo (2018), la renovación automática bajó cerca de 35% la proporción que se suscribía en la promoción.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "renovacion_automatica_suscripcion",
+   "p": "reduce",
+   "o": "suscriptores_totales_largo_plazo",
+   "f": "F-1557",
+   "apoyo": "En los primeros meses hubo 20-38% más suscritos con renovación automática, pero la diferencia se invirtió hacia el mes 12; en 20 meses los suscriptores totales fueron ~23% menos y el ingreso acumulado no difería de forma significativa al mes 16.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "consumidor_sofisticado_inercia",
+   "p": "media",
+   "o": "renovacion_automatica_suscripcion",
+   "f": "F-1557",
+   "apoyo": "El modelo estima que 83-92% de los consumidores inertes anticipa su inercia y evita la renovación automática salvo que la promoción compense el riesgo de pagar de más.",
+   "lectura": "completa",
+   "fuerza": "teorica"
+  },
+  {
+   "s": "renovacion_automatica_suscripcion",
+   "p": "tiene_limite",
+   "o": "lim_un_solo_proveedor",
+   "f": "F-1557",
+   "apoyo": "Un solo diario en un mercado; seguimiento por cookies imperfecto; el modelo estructural asume tipos binarios de consumidor.",
+   "lectura": "completa",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "rachas_destacadas",
+   "p": "aumenta",
+   "o": "uso_plataforma_digital",
+   "f": "F-1558",
+   "apoyo": "Con 60.000 escolares de 4.º a 6.º en Perú, destacar rachas subió sobre todo cuánto usaban la plataforma de matemáticas quienes ya entraban, frente a recordatorios genéricos y control.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "recordatorios_personalizados",
+   "p": "aumenta",
+   "o": "uso_plataforma_digital",
+   "f": "F-1558",
+   "apoyo": "Los recordatorios personalizados con refuerzo positivo subieron sobre todo cuántos estudiantes usaban la plataforma.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "rachas_destacadas",
+   "p": "tiene_limite",
+   "o": "lim_muestra_parcial_aprendizaje",
+   "f": "F-1558",
+   "apoyo": "La mejora en matemáticas frente al control solo se midió en los 1.500 estudiantes que dieron la prueba final, y no difiere de los otros brazos.",
+   "lectura": "abstract",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "recompensas_juego_app",
+   "p": "aumenta",
+   "o": "uso_plataforma_digital",
+   "f": "F-1559",
+   "apoyo": "Con 18.952 usuarios de una app de encuestas (702.329 días-usuario), lograr recompensas de juego elevó con fuerza la probabilidad y el tiempo de juego (coeficientes 1,43 y 2,15).",
+   "lectura": "completa",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "recompensas_juego_app",
+   "p": "reduce",
+   "o": "actividad_valor_negocio",
+   "f": "F-1559",
+   "apoyo": "Lograr una recompensa de juego bajó la probabilidad de responder encuestas (coeficiente -0,68): el éxito en el juego distrae de la actividad que genera valor.",
+   "lectura": "completa",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "absorcion_flujo_juego",
+   "p": "modera",
+   "o": "recompensas_juego_app",
+   "f": "F-1559",
+   "apoyo": "Con más flujo en el juego, el tiempo de juego se traduce menos en respuestas a encuestas (interacción -0,40).",
+   "lectura": "completa",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "notificaciones_push_campana",
+   "p": "aumenta",
+   "o": "uso_plataforma_digital",
+   "f": "F-1560",
+   "apoyo": "En más de 200 campañas (60 millones de observaciones) y experimentos controlados, las notificaciones push suben los clics del mismo día al comercio anunciado y derraman uso a otros comercios.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "mensajes_push_repetidos",
+   "p": "reduce",
+   "o": "uso_plataforma_digital",
+   "f": "F-1560",
+   "apoyo": "La exposición repetida rinde cada vez menos y, con mucha frecuencia, puede bajar el uso (saturación de atención).",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  }
+ ],
+ "discrepancias": [
+  {
+   "f": "F-1558",
+   "campo": "hallazgo en el nodo",
+   "detalle": "El nodo dice que las rachas mejoraron el puntaje en matemáticas; el resumen aclara que solo se midió en 1.500 de 60.000 y no difiere de los otros brazos. Se matiza en el nodo.",
+   "estado": "cerrada",
+   "resolucion": "Matiz agregado al nodo diseno-producto-digital §18.1 (2026-12-28)."
+  }
+ ],
+ "notas": "Lectura a fondo de las fichas de Trinidad del 2026-12-28 (pedido de Alejandro). Texto completo: F-1557 (versión de enero de 2026) y F-1559 (acceso abierto, sin la discusión final). F-1556, F-1558 y F-1560: solo resumen; los textos están tras pago."
+}
