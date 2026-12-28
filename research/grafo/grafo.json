@@ -24,8 +24,8 @@
   {
    "id": "conducta-humano-ia",
    "type": "node",
-   "lines": 325,
-   "cites": 91,
+   "lines": 366,
+   "cites": 111,
    "design": false
   },
   {
@@ -52,8 +52,8 @@
   {
    "id": "diseno-producto-digital",
    "type": "node",
-   "lines": 789,
-   "cites": 151,
+   "lines": 829,
+   "cites": 163,
    "design": false
   },
   {
@@ -94,8 +94,8 @@
   {
    "id": "fenomeno-el-nino-impacto-personas",
    "type": "node",
-   "lines": 427,
-   "cites": 64,
+   "lines": 495,
+   "cites": 80,
    "design": false
   },
   {
@@ -13538,6 +13538,420 @@
    "autor": "Korinek, A.",
    "anio": "2024",
    "huerfana": true
+  },
+  {
+   "id": "F-1556",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Digital Journey of Health Insurance Marketing: Narrative Ads and Product Page Design (*Marketing Science*, en prensa; DOI 10.1287/mksc.2",
+   "autor": "Bai, Y.; Wang, R.; Ren, X.; Grewal, R.",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1557",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Sophisticated Consumers with Inertia: Long-Term Implications from a Large-Scale Field Experiment (SSRN 4065098; registro AEA RCT 11311; dato",
+   "autor": "Miller, K. M.; Sahni, N. S.; Strulov-Shlain, A.",
+   "anio": "2022-2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1558",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Streaks to Success? The Effects of Highlighting Streaks on Student Effort and Learning (NBER Working Paper 34173; versión BID DOI 10.18235/0",
+   "autor": "Aulagnon, R.; Cristia, J. P.; Cueto, S.; Malamud, O.",
+   "anio": "2024-2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1559",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Driving Mobile App User Engagement Through Gamification (*Journal of Marketing Research* 62(2):249-273; DOI 10.1177/00222437241275927)",
+   "autor": "Paschmann, J. W.; Bruno, H. A.; van Heerde, H. J.; Völckner, F.; Klein, K.",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1560",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Campaigns That Click: Unleashing the Power of Push Notifications on Mobile Apps (*Information Systems Research* 37(4):2170-2185; DOI 10.1287",
+   "autor": "Liu, Z.; Yang, B.; Kumar, S.",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1561",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Mobile Push vs. Pull Targeting and Geo-Conquesting (*Information Systems Research* 36(1):184-201; DOI 10.1287/isre.2021.0206)",
+   "autor": "Molitor, D.; Spann, M.; Ghose, A.; Reichhart, P.",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1562",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Getting to the Top of Mind: How Reminders Increase Saving (*Management Science* 62(12):3393-3411; DOI 10.1287/mnsc.2015.2296)",
+   "autor": "Karlan, D.; McConnell, M.; Mullainathan, S.; Zinman, J.",
+   "anio": "2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1563",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Nudging Youth to Develop Savings Habits: Experimental Evidence Using SMS Messages (documento de trabajo, SSRN 2650188; repositorio de la Was",
+   "autor": "Rodríguez, C.; Saavedra, J. E.",
+   "anio": "2015-2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1564",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Informe técnico y propuesta de formato estandarizado de cotización de seguros automotrices",
+   "autor": "SERNAC (Servicio Nacional del Consumidor, Chile), con asesoría del Behavioural Insights Team",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1565",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Slowing down to add it up: informe de un experimento sobre la venta de seguros complementarios (add-on insurance)",
+   "autor": "BETA (Behavioural Economics Team of the Australian Government) y ASIC",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1566",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Transforming the Digital Sales Journey in Insurance",
+   "autor": "Candreia, A.; Hofer, T.; Touska, K.; Kumar, S. (BCG)",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1590",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "How Much Skill Was There in Forecasting the Very Strong 1997–98 El Niño? (Bulletin of the American Meteorological Society 81(9): 2107; DOI 1",
+   "autor": "Landsea, C. W.; Knaff, J. A.",
+   "anio": "2000",
+   "huerfana": false
+  },
+  {
+   "id": "F-1591",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Predictive Skill of Statistical and Dynamical Climate Models in SST Forecasts during the 1997–98 El Niño Episode and the 1998 La Niña Onset ",
+   "autor": "Barnston, A. G.; He, Y.; Glantz, M. H.",
+   "anio": "1999",
+   "huerfana": false
+  },
+  {
+   "id": "F-1592",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Understanding the El Niño Costero of 2017: The Definition Problem and Challenges of Climate Forecasting and Disaster Responses (Internationa",
+   "autor": "Ramírez, I. J.; Briones, F.",
+   "anio": "2017",
+   "huerfana": false
+  },
+  {
+   "id": "F-1593",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "On the Divergent Evolution of ENSO After the Coastal El Niños in 2017 and 2023 (Geophysical Research Letters 51: e2024GL108198; DOI 10.1029/",
+   "autor": "Tan, W. L.; Hu, Z.-Z.; McPhaden, M. J.; Zhu, C.; Li, X.; Liu, Y.",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1594",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "ENSO Prediction (capítulo 10 de El Niño Southern Oscillation in a Changing Climate, AGU Geophysical Monograph 253; DOI 10.1002/9781119548164",
+   "autor": "L'Heureux, M. L.; Levine, A. F. Z.; Newman, M.; Ganter, C.; Luo, J.-J.; Tippett, M. K.",
+   "anio": "2020",
+   "huerfana": false
+  },
+  {
+   "id": "F-1595",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Deterministic skill of ENSO predictions from the North American Multimodel Ensemble (Climate Dynamics 53: 7215; DOI 10.1007/s00382-017-3603-",
+   "autor": "Barnston, A. G.; Tippett, M. K.; Ranganathan, M.; L'Heureux, M. L.",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1596",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Projections of faster onset and slower decay of El Niño in the 21st century (Nature Communications 13: 1915; DOI 10.1038/s41467-022-29519-7)",
+   "autor": "Lopez, H.; Lee, S.-K.; Kim, D.; Wittenberg, A. T.; Yeh, S.-W.",
+   "anio": "2022",
+   "huerfana": false
+  },
+  {
+   "id": "F-1597",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Evaluation of Early Action Mechanisms in Peru Regarding Preparedness for El Niño (International Journal of Disaster Risk Science 10: 493; DO",
+   "autor": "Aguirre, J. C.; De La Torre Ugarte, D.; Bazo, J.; Quequezana, P.; Collado, M.",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1598",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "ENSO Diagnostic Discussion, 10 de diciembre de 2026 (El Niño Advisory)",
+   "autor": "NOAA Climate Prediction Center",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1599",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "El Niño/La Niña Update (noviembre de 2026), publicada el 3 de diciembre de 2026",
+   "autor": "Organización Meteorológica Mundial (OMM/WMO)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1600",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Climate outlook (3-dic-2026) y Long-range forecast first look (17-dic-2026)",
+   "autor": "Bureau of Meteorology (Australia)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1601",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Pronóstico de caudales de 26 ríos de la vertiente del Pacífico, diciembre 2026 a abril 2027 (nota de Andina del 21-dic-2026)",
+   "autor": "SENAMHI (vía Andina)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1602",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Escenario probabilístico de lluvias para el verano 2027 (Informe Técnico N.° 09-2026/SENAMHI-DMCA-SVC, ficha en SINIA; CENEPRED lo cita como",
+   "autor": "SENAMHI",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1603",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Reporte de Inflación de diciembre de 2026 (notas de Forbes Perú del 18-dic-2026, Caretas, Rumbo Minero, Perú Retail)",
+   "autor": "Banco Central de Reserva del Perú (vía prensa)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1604",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Comunicados Oficiales ENFEN N.° 02-2024 (enero) y N.° 06-2024 (abril): cierre del Niño costero 2023-24",
+   "autor": "Comisión Multisectorial ENFEN",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1605",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Situación Perú, diciembre 2026 (infografía)",
+   "autor": "BBVA Research",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1620",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Google users are less likely to click on links when an AI summary appears in the results (22-jul-2025)",
+   "autor": "Pew Research Center (Chapekis, A.; Lieb, A.)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1621",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Americans and AI 2026: chatbots, smart devices and views on impact (17-jun-2026)",
+   "autor": "Pew Research Center",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1622",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Form 10-K 2025 y resultados del cuarto trimestre de 2025 (llamada a inversionistas, 4-feb-2026)",
+   "autor": "Alphabet Inc.",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1623",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Form 8-K, resultados del tercer trimestre de 2026 (anexo 99.1, 28-oct-2026)",
+   "autor": "Alphabet Inc.",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1624",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "State of Search, cuarto trimestre de 2025",
+   "autor": "Datos (Semrush) y SparkToro (Fishkin, R.)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1625",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Search vs Social vs AI Chatbot Market Share",
+   "autor": "Statcounter Global Stats",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1626",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "AI Chatbot Market Share Peru",
+   "autor": "Statcounter Global Stats",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1627",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "2026 Generative AI Landscape",
+   "autor": "Similarweb",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1628",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Update: AI Overviews Reduce Clicks by 58%",
+   "autor": "Ahrefs (Law, R.)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1629",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "AI Overviews CTR study, actualización a septiembre de 2025",
+   "autor": "Seer Interactive",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1630",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The Impact of LLM Adoption on Online User Behavior (presentado en la reunión anual de la AEA, enero 2026)",
+   "autor": "Padilla, N.; Lam, H. T.; Lambrecht, A.; Hollenbeck, B.",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1631",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Beyond Search (borrador preliminar, feb-2026, Georgetown KGI)",
+   "autor": "Gholami, S.; Firullo, C.; Cheyre, C.; Acquisti, A.",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1632",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "ChatGPT vs. Google: A Comparative Study of Search Performance and User Experience (arXiv 2307.01135; SSRN 4498671)",
+   "autor": "Xu, R.; Feng, Y.; Chen, H.",
+   "anio": "2023",
+   "huerfana": false
+  },
+  {
+   "id": "F-1633",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "U.S. AI Insurance Experience Study (2026)",
+   "autor": "J.D. Power",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1634",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Insurance Buyer Experience Report 2026 (EE. UU.)",
+   "autor": "Invoca",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1635",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "AI and the insurance customer journey (resumen, nov-2025; informe completo jun-2026)",
+   "autor": "The Geneva Association",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1636",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Encuesta Residencial de Servicios de Telecomunicaciones (ERESTEL) 2025, presentada en mayo de 2026",
+   "autor": "Osiptel",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1637",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The AI answer is the new digital shelf: does your brand appear when the consumer asks?",
+   "autor": "L.E.K. Consulting",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1638",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Uso de herramientas de IA y buscadores en México (agosto 2026)",
+   "autor": "Statista Consumer Insights (vía Merca2.0)",
+   "anio": "2026",
+   "huerfana": false
   }
  ],
  "edges": [
@@ -16890,6 +17304,11 @@
    "k": "cita"
   },
   {
+   "s": "diseno-producto-digital",
+   "t": "F-241",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-241",
    "k": "cita"
@@ -19757,6 +20176,11 @@
   {
    "s": "convergencia-psicologia-economia-ia",
    "t": "F-633",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-634",
    "k": "cita"
   },
   {
@@ -23903,6 +24327,236 @@
    "s": "fenomeno-el-nino-impacto-personas",
    "t": "F-1553",
    "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-1556",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-1557",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-1558",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-1559",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-1560",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-1561",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-1562",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-1563",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-1564",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-1565",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-1566",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1590",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1591",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1592",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1593",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1594",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1595",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1596",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1597",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1598",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1599",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1600",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1601",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1602",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1603",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1604",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1605",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1620",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1621",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1622",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1623",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1624",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1625",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1626",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1627",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1628",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1629",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1630",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1631",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1632",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1633",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1634",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1635",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1636",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1637",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1638",
+   "k": "cita"
   }
  ],
  "meta": {
@@ -24487,12 +25141,13 @@
    },
    {
     "fecha": "2026-12-28",
-    "nuevas": 5,
-    "acumuladas": 1473,
-    "AB": 3,
+    "nuevas": 51,
+    "acumuladas": 1519,
+    "AB": 33,
     "rigor": {
-     "A": 3,
-     "C": 2
+     "A": 13,
+     "C": 18,
+     "B": 20
     }
    }
   ],
@@ -30537,11 +31192,11 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1473,
+    "fuentes": 1519,
     "rigor": {
-     "B": 269,
-     "A": 472,
-     "C": 355,
+     "B": 289,
+     "A": 482,
+     "C": 371,
      "D": 308,
      "?": 18,
      "E": 51
@@ -30550,7 +31205,7 @@
     "outputs": 5,
     "wikilinks": 278,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1372,
+    "fuentes_citadas_en_nodes": 1418,
     "diseno": {
      "hyp": {
       "parcial": 18,
@@ -30569,10 +31224,10 @@
      },
      "iterations": 10,
      "lines": 1135,
-     "cites": 523
+     "cites": 534
     },
     "fecha": "2026-12-28",
-    "commit": "b0f36b7",
+    "commit": "9dd8005",
     "fuente": "git"
    }
   ],

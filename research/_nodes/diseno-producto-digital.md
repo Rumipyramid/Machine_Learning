@@ -1,8 +1,8 @@
 # Diseño de producto digital: confrontaciones de hipótesis y evidencia de conversión
 
 > Nodo de dominio del diseño, separado de [[tendencias-diseno-innovacion]] el 2026-10-25 sin cambiar su contenido.
-> Fecha de elaboración: 2026-07-29 (como secciones del nodo principal) · Última actualización: 2026-12-28 (lectura completa de F-910) · Versión: **v1.0 (separación)**
-> Contiene las secciones §10, §11, §13, §14 y §15 del nodo principal, con su numeración original para que las referencias como "§11.3" sigan valiendo. Dominio: producto digital e interfaces (iteraciones 2, 3, 5, 6 y 7).
+> Fecha de elaboración: 2026-07-29 (como secciones del nodo principal) · Última actualización: 2026-12-28 (§18: experimentos de conversión y retención; lectura completa de F-910) · Versión: **v1.0 (separación)**
+> Contiene las secciones §10, §11, §13, §14 y §15 del nodo principal (y desde el 2026-12-28 la §18, propia de este nodo), con su numeración original para que las referencias como "§11.3" sigan valiendo. Dominio: producto digital e interfaces (iteraciones 2, 3, 5, 6 y 7).
 > La escala de madurez (§5), el tablero de hipótesis (§6), las reglas (§7) y la bitácora (§8) siguen en el nodo principal.
 
 ## 10. 🔁 Iteración 2 (2026-07-29) — confrontación de las hipótesis heredadas
@@ -770,6 +770,46 @@ Un análisis de 25 millones de comentarios de Hacker News y Reddit (2023-2026) e
 uso de IA crecieron más de diez veces, mientras insultos de control como "troll" no subieron; "slop" es 94% de esas
 menciones [F-1059] (preprint, B). Los autores las leen como forma de marcar quién pertenece, no como detección de IA: no
 verifican si el contenido acusado era de IA. Para producto: que te acusen de "slop" no prueba que tu contenido sea de IA.
+
+## 18. 🔁 Actualización 2026-12-28 — qué cambios de diseño digital subieron la conversión o la retención en experimentos
+*Origen: una pregunta a Mu ("¿qué cambios de diseño digital han demostrado subir la conversión o la retención?") quedó con respaldo parcial porque ninguna fuente citada lo estudiaba de forma directa. Corrida de `/trinidad` en modo Mu, autorizada en la cola. Foco: experimentos controlados con efecto medido en conversión o retención, en seguros, finanzas o servicios, y algo de Perú o Latinoamérica. Completa los vacíos de la iteración 7 (§15). Todo se leyó por resúmenes oficiales; varios sitios (INFORMS, SERNAC, el gobierno australiano) no abrieron desde este entorno. Fuentes F-1556 a F-1566.*
+
+**En pocas palabras.** Ya hay experimentos de campo que miden compras y permanencia reales, no solo intención. Tres sirven directo para seguros y finanzas. En una aseguradora, alinear el anuncio con la página de producto subió la compra de 1,51% a 2,05% (F-1556). Los recordatorios bien diseñados sostienen el ahorro en Colombia y en bancos de Perú y Bolivia (F-1562, F-1563). Y en Perú, destacar las rachas subió el uso de una plataforma digital en un ensayo con 60.000 escolares (F-1558). La advertencia más fuerte es de retención: la renovación automática, que parece retener, hizo perder suscriptores (F-1557).
+
+### 18.1 🔬 Pista empírica — experimentos con conducta real
+1. **Seguros: el anuncio y la página de producto deben contar la misma historia.** Una aseguradora de salud china probó al azar, con 777.412 clics desde Douyin, dos páginas de producto: una con datos y otra con la experiencia de un cliente. La compra subió de 1,51% a 2,05% solo cuando el anuncio era narrativo y la página mostraba esa experiencia; ninguna pieza funcionó sola. Más del 80% del efecto pasa por más tiempo de atención en la página (F-1556, A). Es el experimento más cercano a la pregunta: seguro, conversión real, venta digital regulada.
+2. **Retención: la renovación automática espanta clientes que la anticipan.** Un diario europeo ofreció al azar, a más de un millón de lectores, contratos que se renuevan solos o que se cancelan solos. La renovación automática bajó la contratación 35% y los suscriptores totales 23% en 20 meses (F-1557, B; la versión de 2023 decía 24% y 10% en dos años). La gente sabe que olvidará cancelar y prefiere no entrar. Coincide con el experimento sobre patrones oscuros que ya estaba en el cerebro (F-241): lo que sube la aceptación en el momento puede costar clientes después.
+3. **Recordatorios: suben el ahorro y el efecto dura, también en Latinoamérica.** En Colombia, los recordatorios por SMS subieron los saldos de jóvenes 28% (mensuales) y 43% (quincenales); los mensajes de educación financiera no los movieron, y el efecto seguía ocho meses después (F-1563, B). En tres bancos, entre ellos de Perú y Bolivia, los recordatorios ayudaron a cumplir metas de ahorro; funcionaron mejor los que nombraban la meta y el incentivo, y enmarcar en ganancia o pérdida no cambió nada (F-1562, A).
+4. **Rachas: el primer ensayo grande es peruano.** Con 60.000 escolares de 4.º a 6.º de primaria, destacar las rachas y enviar recordatorios personalizados subieron el uso de una plataforma de matemáticas frente a recordatorios genéricos y al control. Las rachas aumentaron cuánto usaban la plataforma quienes ya entraban; los recordatorios personalizados, cuántos entraban. Las rachas también mejoraron el puntaje en matemáticas (F-1558, B). Cubre el vacío sobre rachas que dejó §15, aunque en educación, no en un producto pagado.
+5. **Notificaciones: funcionan, con techo.** Enviar un cupón por notificación en vez de dejarlo en la app subió su canje 6,0% en un experimento de campo grande (F-1561, A). Con más de 200 campañas y dos experimentos, las notificaciones suben el uso del día y derraman hacia otros comercios, pero la exposición repetida rinde menos y puede bajar el uso (F-1560, A).
+6. **Gamificación: suma, pero puede distraer.** En una app con 18.952 usuarios, puntos y niveles subieron el uso por encima de los descuentos; cuando el usuario se absorbe en el juego, ese uso se traduce menos en actividad que genera valor (F-1559, B; observacional).
+
+**Lo que mide intención, no conducta (en seguros).**
+- En Chile, una cotización de seguro de auto simplificada subió la comprensión hasta 36 puntos y la intención de cotizar otras ofertas en 4,13 puntos (F-1564, B; experimento en línea del regulador).
+- En Australia, mostrar una hoja de información bajó la compra de seguros complementarios de 38% a 29% en una compra simulada (F-1565, B). Mejor información puede bajar la conversión de lo que la gente no necesitaba: para un regulador eso es un éxito.
+
+**Vacío que sigue.** Tampoco esta vez apareció un experimento revisado por pares sobre simplificar formularios o el checkout. Lo que hay son casos de agencias (ver pista social).
+
+### 18.2 📱 Pista social — qué se repite (archivo social, no respaldo)
+- 🔥 **"Menos campos, más conversión."** Agencias y proveedores repiten casos como pasar de 20 a 4 campos o quitar ofertas del modal de confirmación, con alzas de dos dígitos. No publican diseño ni muestra. El mismo proveedor que los difunde reporta un caso en que simplificar bajó los registros.
+- 🌡️ **La racha que agota.** En Reddit, Hacker News y blogs de UX circula que la racha de Duolingo genera ansiedad y que perderla es la salida de usuarios leales. Son relatos y entrevistas pequeñas. Tensión con el ensayo peruano: destacar rachas sube el uso, pero nadie midió qué pasa cuando se rompen.
+- 💬 **Promesas de insurtech.** Proveedores hablan de alzas de 5% a 30% en conversión de cotización a póliza y de aseguradoras digitales que convierten seis veces más. Sin método ni grupo de control.
+
+### 18.3 📈 Pista de negocio — qué publican las aseguradoras
+- La pista es débil. BCG evaluó la venta digital de más de 70 aseguradoras europeas: solo cerca de 10% de los clientes compra todo el proceso en línea (F-1566, C). No publica efectos sobre conversión.
+- El único resultado con método y cifra de una aseguradora es el experimento chino de §18.1 (F-1556), que estima unas 8.400 pólizas más al mes a escala de campaña. No apareció ninguna aseguradora latinoamericana que publique un experimento de diseño con su resultado.
+
+### 18.4 ⚖️ Síntesis
+- **Convergencia.** Las tres pistas coinciden en que se habla mucho de simplificar y poco se mide. Lo medido en conducta real que sí transfiere a seguros y finanzas: coherencia entre anuncio y página de producto, recordatorios con la meta del cliente, notificaciones dosificadas y señales de progreso como las rachas.
+- **Divergencia.** Lo que el negocio cree que retiene (renovación automática, insistencia) puede bajar la retención cuando el cliente lo anticipa (F-1557). Y una mejor divulgación baja la venta de productos que no se necesitaban (F-1565): conversión no es siempre la métrica correcta.
+- **Respuesta prudente.** Para subir la conversión en seguros: alinear el mensaje del anuncio con la página, con historias de clientes y no solo datos, y probarlo con grupo de control. Para la retención: recordatorios que nombren la meta, sin abusar de la frecuencia, y cancelación sin trampas, porque la inercia forzada se paga en la entrada.
+- **Para Perú.** Hay dos piezas locales: el ensayo de rachas (escolares, no clientes) y los recordatorios de ahorro en bancos de la región. Ninguna es de seguros.
+
+### 18.5 Límites
+- Todo se leyó por resúmenes oficiales o extractos; ningún texto completo. Las cifras de Chile y Australia vienen de comunicados o extractos, no del informe abierto.
+- Tres fuentes clave son documentos de trabajo (F-1557, F-1558, F-1563). Para F-1562, el registro de autores en OpenAlex no coincide con el de la revista.
+- El experimento de seguros es de China y de salud; su transferencia a Perú es una hipótesis.
+- Los efectos son de un solo experimento cada uno; ninguno está replicado.
 
 ## 🐺 Aportes de El Lobo
 

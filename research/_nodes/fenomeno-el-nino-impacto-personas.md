@@ -7,7 +7,8 @@
 > *"la documentación y evidencia más sólida, cuanti y cualitativa, que retrate el impacto del fenómeno
 > del Niño en la vida de las personas"*.
 > Fuentes en `research/fuentes/codice.md`: **F-742 a F-783** (iter. 1; todas nuevas, el ledger no tenía
-> nada sobre ENSO) · **F-784 a F-801** (iter. 2, foco de negocio y oportunidades para RIMAC).
+> nada sobre ENSO) · **F-784 a F-801** (iter. 2, foco de negocio y oportunidades para RIMAC) · **F-1590 a F-1605**
+> (2026-12-28, duración del Niño 2026-27 y confiabilidad de los pronósticos).
 > Output derivado: `research/_outputs/informe-el-nino-oportunidades-rimac-2026-10-07.md`.
 > Pregunta permanente: **¿qué le pasa concretamente a una persona (su cuerpo, su casa, su ingreso,
 > sus hijos, su ánimo) cuando llega un Niño fuerte, cuánto dura, y a quién le pega más?**
@@ -402,6 +403,73 @@ por pronóstico público y endurecimiento del reaseguro en 2027.
 La cifra alta que circula (US$9.200 M) se parece más a una base de reconstrucción que a una de pérdidas. El plan oficial
 de reconstrucción sumaba S/25.655 M, casi 4% del PBI: es inversión planificada, no daño medido [F-1055]. La cifra de
 INDECI/OPS (~US$3.100 M, 1,6% del PBI) mide pérdidas. No se vio la fuente primaria de APESEG: citar cada cifra con su base.
+
+## Actualización 2026-12-28: hasta cuándo dura El Niño 2026-27 y cuánto fiarse del pronóstico
+
+Pedido de Mu (Trinidad, modo Mu): una persona preguntó «hasta cuándo durará el Niño» y ninguna fuente del nodo lo
+estudiaba de frente. Las páginas oficiales no se pudieron abrir desde el entorno: lo de 2026 se leyó por el resumen del
+buscador y por prensa, y así lo dice cada ficha.
+
+**Respuesta directa.** Lo más probable es que El Niño costero termine entre julio y agosto de 2027. La fase más dura
+(extraordinaria) iría hasta marzo de 2027, bajaría a fuerte entre abril y mayo y se apagaría después [F-1537]. Las
+agencias internacionales miden El Niño en el Pacífico central y dicen lo mismo con otra escala de tiempo: pico entre
+diciembre y enero, debilitamiento en el otoño peruano y condiciones neutras como lo más probable entre abril y junio
+de 2027 [F-1598, F-1599, F-1600]. La fecha de inicio del fin es sólida; la del fin exacto, no: un pronóstico hecho en
+diciembre cruza la «barrera de primavera», el tramo del año en que todos los modelos aciertan menos [F-1594].
+
+### Pista empírica: el pronóstico vigente y su historial
+
+- **ENFEN (Perú, mide la costa):** el comunicado 22-2026 (14-dic) alargó la fase extraordinaria de febrero a marzo y fija
+  el fin entre julio y agosto de 2027; el siguiente sale el 30 de diciembre [F-1537]. Cada comunicado desde setiembre ha
+  alargado el evento: en setiembre, extraordinario hasta enero; en noviembre, hasta febrero; en diciembre, hasta marzo
+  [F-780, F-1532, F-1537].
+- **NOAA (EE. UU., mide el Pacífico central), 10-dic:** probabilidad de evento muy fuerte de 96% en noviembre-enero,
+  32% en enero-marzo y 2% en febrero-abril; neutral pasa a ser lo más probable en abril-junio (58%). La probabilidad
+  de un Niño «histórico» bajó de cerca de 60% a 25% [F-1598].
+- **OMM:** El Niño casi seguro hasta marzo, 90% en febrero-abril y 80% en marzo-mayo de 2027 [F-1599]. **BoM
+  (Australia):** pico en diciembre o enero y persistencia en 2027, sin fecha de fin en lo leído [F-1600].
+- **Efectos hasta el fin:** lluvias sobre lo normal entre enero y marzo en la costa y la sierra noroccidental
+  [F-1602]; ríos del norte muy crecidos desde diciembre y los de Lima (Rímac, Chillón, Lurín) sobre lo normal entre
+  enero y marzo [F-1601]. El BCRP calcula que El Niño restará 1,2 puntos del PBI en 2027; la pesca caería 35,7% en 2026
+  y rebotaría 14,9% en 2027 [F-1603]. BBVA Research espera inflación sobre 7% en buena parte del primer trimestre
+  [F-1605]. En salud, lo publicado sobre el pico de dengue es prensa (ver pista social).
+- **¿Qué tan confiables han sido?**
+  - *1997-98:* ningún modelo previó la fuerza del evento antes de que ya fuera muy fuerte [F-1591], y ninguno acertó a
+    la vez inicio y fin con 6 a 8 meses [F-1590]. Pero con el evento ya formado, más modelos acertaron el pico y su
+    disipación a mediados de 1998 [F-1591]. **El fin de un Niño ya formado se pronostica mejor que su llegada.**
+  - *2017:* el Niño costero llegó sin aviso, y los pronósticos de EE. UU. y del Perú chocaron porque miden en zonas
+    distintas; eso frenó decisiones [F-1592].
+  - *2023-24:* en enero de 2024 el ENFEN preveía que siguiera hasta fines del verano y en abril pasó la alerta a «No
+    activo»: el cierre llegó en la ventana pronosticada [F-1604]. El de 2017 terminó en una Niña y el de 2023 se volvió
+    un Niño de toda la cuenca; lo decidió el calor bajo la superficie, y eso cambia qué tan predecible es el final
+    [F-1593].
+  - Los modelos aciertan más en los Niños grandes del Pacífico oriental, como este, y menos en primavera boreal
+    [F-1594, F-1595]. A largo plazo, los modelos climáticos proyectan Niños que se apagan más lento [F-1596]: es
+    tendencia de clima, no pronóstico de este evento.
+
+### Pista social (prensa; nada de esto es respaldo)
+
+La prensa repite los comunicados con desfase y mezcla fechas: El Peruano tituló «hasta febrero» días después de que el
+comunicado de diciembre dijera «hasta marzo». También circulan la baja de NOAA del escenario «histórico», el pronóstico
+de crecidas del SENAMHI y el recorte del BCRP. El ministro de Salud ubicó el pico de dengue en Lima entre mediados de
+enero y mediados de febrero de 2027 (nota sin fecha verificada, no registrada). Entradas propuestas para el archivo
+social: cinco notas de prensa, pendientes de guardarse.
+
+### Pista de negocio
+
+Lo que importa para decidir no es la fecha exacta del fin sino que el **riesgo alto se concentra de enero a abril de
+2027** (lluvias, crecidas en Lima, pico de dengue) y que el costo económico sigue en 2027 [F-1601, F-1602, F-1603].
+Actuar sobre el pronóstico rinde aunque el pronóstico no sea exacto: en Lambayeque, kits entregados por un pronóstico de
+2016 redujeron cerca de 63% el daño a viviendas en 2017 [F-1597].
+
+### Límites
+
+- Las cifras oficiales de 2026 se leyeron por resúmenes del buscador o por prensa, no en el documento: hay que
+  confirmarlas en el comunicado del 30 de diciembre y en las páginas de NOAA, OMM y BCRP.
+- ENFEN y NOAA miden regiones distintas (costa vs. Pacífico central); sus fechas no deben mezclarse como si fueran la
+  misma medida [F-1592].
+- No se encontró una evaluación publicada del acierto de los pronósticos del ENFEN para la costa; lo de 1997-98 y la
+  barrera de primavera viene de evaluaciones del Pacífico central.
 
 ## 🐺 Aportes de El Lobo
 
