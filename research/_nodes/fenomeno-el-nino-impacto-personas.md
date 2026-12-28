@@ -36,17 +36,6 @@
   lluvias muy por encima de lo normal en la costa norte durante el verano, caudales muy altos en la costa norte hasta
   marzo y en Lima e Ica desde enero, calor récord, los embalses de Tinajones y Gallito Ciego cerca de su capacidad y
   oleajes fuertes en enero (F-1537; reemplaza al N.° 21-2026 del 30-nov, F-1532). No da probabilidades ni anomalías en cifras.
-- **¿Hasta cuándo dura? (Trinidad, 2026-12-28).** Las tres fuentes oficiales coinciden en el orden de los hechos:
-  - El Niño del Pacífico central llega a su pico en diciembre-enero. La OMM da casi 100% de probabilidad de El Niño hasta
-    marzo, 90% en febrero-abril y 80% en marzo-mayo de 2027; lo dice el evento más fuerte desde 1950 (F-1556). Según la
-    prensa que cubrió el aviso de NOAA del 10-dic, la condición neutra pasa a ser la más probable en abril-junio (58%) y
-    la probabilidad de un evento histórico bajó a 25% [N-8].
-  - El Niño Costero, el que más golpea al Perú, dura más: el ENFEN lo ve extraordinario hasta el verano, fuerte entre
-    abril y mayo y terminado entre julio y agosto de 2027 (F-1537).
-  - Los efectos duran más que el fenómeno. Las lluvias e inundaciones pesan en el verano de 2027; los daños en salud,
-    ingresos y nutrición pueden seguir meses o años después (ver §3 y §4).
-  - Lo que falta: el ENFEN no publica probabilidades, así que la fecha de fin del Costero no tiene un grado de certeza
-    dicho en cifras.
 - La **NOAA** emitió un *El Niño Advisory*: según la cobertura secundaria, hay >90% de probabilidad de
   un evento muy fuerte en el otoño-invierno boreal y ~75% de que sea **histórico** (≥+2,5 °C)
   (F-781; ⚠️ no se pudo abrir la página de NOAA, leída solo por resumen).
