@@ -94,8 +94,8 @@
   {
    "id": "fenomeno-el-nino-impacto-personas",
    "type": "node",
-   "lines": 421,
-   "cites": 62,
+   "lines": 427,
+   "cites": 64,
    "design": false
   },
   {
@@ -13330,7 +13330,7 @@
    "titulo": "Comunicado Oficial ENFEN N° 21-2026",
    "autor": "Comisión Multisectorial ENFEN, comunicado oficial N° 21-2026",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1533",
@@ -13375,7 +13375,7 @@
    "titulo": "Comunicado Oficial ENFEN N° 22-2026",
    "autor": "Comisión Multisectorial ENFEN, comunicado oficial N° 22-2026",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1538",
@@ -23855,6 +23855,16 @@
    "k": "cita"
   },
   {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1532",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1537",
+   "k": "cita"
+  },
+  {
    "s": "glosario-seguro-vida-peru",
    "t": "F-1541",
    "k": "cita"
@@ -30540,7 +30550,7 @@
     "outputs": 5,
     "wikilinks": 278,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1370,
+    "fuentes_citadas_en_nodes": 1372,
     "diseno": {
      "hyp": {
       "parcial": 18,
@@ -30562,7 +30572,7 @@
      "cites": 523
     },
     "fecha": "2026-12-28",
-    "commit": "e10ce75",
+    "commit": "01d5baf",
     "fuente": "git"
    }
   ],
