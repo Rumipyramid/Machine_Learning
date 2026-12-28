@@ -8,13 +8,13 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 36 | 11,511 líneas |
+| Nodes (`_nodes/`) | 36 | 11,579 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1519 | 🟢A 482 · 🔵B 289 · 🟡C 371 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
+| Fuentes en el ledger | 1535 | 🟢A 485 · 🔵B 296 · 🟡C 377 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
 | Aristas wikilink (node→node) | 278 | recíprocas: 278 de 278 (100%) |
-| Fuentes citadas por ≥1 node | 1418 de 1519 | 93% del ledger; **101 viven solo en el ledger** |
+| Fuentes citadas por ≥1 node | 1433 de 1535 | 93% del ledger; **102 viven solo en el ledger** |
 | Fuentes citadas por ≥2 nodes (transversales) | 268 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1519 fuentes (73%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| **Grafo semántico** (relaciones extraídas) | 1175 de 1535 fuentes (77%) | 2465 relaciones · 137 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -42,7 +42,7 @@
 | `proyecto-back-to-basics-ffvv-vida` | 19 | 0.035 | ✅ |
 | `convergencia-psicologia-economia-ia` | 12 | 0.019 | ✅ |
 | `fenomenos-psicologicos` | 10 | 0.016 | ✅ |
-| `behavioral-design-estado-disciplina` | 9 | 0.017 | ✅ |
+| `behavioral-design-estado-disciplina` | 9 | 0.016 | ✅ |
 | `evaluacion-calidad-agentes-conversacionales-ia` | 8 | 0.015 | ✅ |
 | `material-visual-venta-consultiva` | 8 | 0.015 | ✅ |
 | `mecanismos-seguros-salud` | 7 | 0.012 | ✅ |
@@ -124,7 +124,7 @@
 | 2026-12-25 | 69 | 1458 | 37 | █████████████████ |
 | 2026-12-26 | 4 | 1462 | 3 | █ |
 | 2026-12-27 | 6 | 1468 | 2 | ██ |
-| 2026-12-28 | 51 | 1519 | 33 | █████████████ |
+| 2026-12-28 | 67 | 1535 | 43 | █████████████████ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -172,7 +172,7 @@
 | 2026-12-25 | `4e8df00` | 1458 | 36 | 5 | 278 | 1362 | 1135 | 7 | 29 | 22 |
 | 2026-12-26 | `4e0be08` | 1462 | 36 | 5 | 278 | 1364 | 1135 | 7 | 29 | 22 |
 | 2026-12-27 | `721ce4d` | 1468 | 36 | 5 | 278 | 1367 | 1135 | 7 | 29 | 22 |
-| 2026-12-28 | `7a61779` | 1519 | 36 | 5 | 278 | 1418 | 1135 | 7 | 29 | 22 |
+| 2026-12-28 | `afb2ea3` | 1535 | 36 | 5 | 278 | 1433 | 1135 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -207,9 +207,9 @@
 | `diseno-producto-digital` | 829 | 163 | 73 | 6/6 | 2026-12-28 | 2026-12-28 v1.0 |
 | `convergencia-psicologia-economia-ia` | 269 | 125 | 53 | 14/14 | 2026-12-27 | 2026-12-27 v1.0 |
 | `fenomenos-psicologicos` | 568 | 116 | 113 | 11/11 | 2026-12-27 | 2026-12-27 v1.0 |
-| `conducta-humano-ia` | 366 | 111 | 56 | 12/12 | 2026-12-28 | 2026-12-28 v1.1 |
+| `conducta-humano-ia` | 380 | 111 | 56 | 12/12 | 2026-12-28 | 2026-12-28 v1.1 |
 | `diseno-estrategico-organizacional` | 238 | 81 | 35 | 3/3 | 2026-12-25 | 2026-12-25 v1.0 |
-| `fenomeno-el-nino-impacto-personas` | 495 | 80 | 52 | 6/6 | 2026-12-28 | 2026-12-28 v1.1 |
+| `fenomeno-el-nino-impacto-personas` | 506 | 80 | 52 | 6/6 | 2026-12-28 | 2026-12-28 v1.1 |
 | `conciencia-cuantica` | 352 | 72 | 36 | 3/3 | 2026-10-10 | 2026-10-10 v1.0 |
 | `mecanismos-seguros-salud` | 387 | 65 | 37 | 16/16 | 2026-12-25 | 2026-12-25 v1.2 |
 | `innovacion-evidencia` | 329 | 55 | 22 | 2/2 | 2026-10-25 | 2026-10-25 v1.0 |
@@ -223,6 +223,7 @@
 | `salud-colectiva-que-funciona` | 191 | 34 | 22 | 5/5 | 2026-12-25 | 2026-12-25 v1.0 |
 | `carga-administrativa-seguros-salud` | 202 | 31 | 24 | 5/5 | 2026-12-26 | 2026-12-26 v1.0 |
 | `transicion-venta-fria-a-opt-in` | 418 | 31 | 12 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
+| `behavioral-design-estado-disciplina` | 374 | 28 | 22 | 14/14 | 2026-12-28 | 2026-12-28 v1.1 |
 | `futuro-asesores-seguros-venta-digital` | 401 | 26 | 5 | 10/10 | 2026-12-25 | 2026-12-25 v1.0 |
 | `diseno-sostenibilidad-circularidad` | 67 | 23 | 13 | 4/4 | 2026-12-09 | 2026-12-09 v1.0 |
 | `rentabilidad-modelos-seguros` | 86 | 19 | 4 | 9/9 | 2026-10-25 | 2026-10-25 v1.0 |
@@ -232,7 +233,6 @@
 | `diseno-producto-fisico-industrial` | 58 | 16 | 11 | 4/4 | 2026-12-23 | 2026-12-23 v1.0 |
 | `diseno-espacios-ciudad` | 87 | 15 | 10 | 4/4 | 2026-10-25 | 2026-10-25 v1.0 |
 | `diseno-social-participativo` | 59 | 14 | 9 | 3/3 | 2026-10-25 | 2026-10-25 v1.0 |
-| `behavioral-design-estado-disciplina` | 331 | 13 | 12 | 14/14 | 2026-12-09 | 2026-12-09 v1.1 |
 | `recomendaciones-acciones-2026` | 72 | 11 | 2 | 3/3 | 2026-11-30 | 2026-11-30 v1.0 |
 | `glosario-seguro-vida-peru` | 228 | 10 | 6 | 5/5 | 2026-12-26 | 2026-12-26 v1.0 |
 | `venta-vida-digital-hibrida-latam` | 239 | 8 | 4 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |

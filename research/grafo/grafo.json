@@ -3,8 +3,8 @@
   {
    "id": "behavioral-design-estado-disciplina",
    "type": "node",
-   "lines": 331,
-   "cites": 13,
+   "lines": 374,
+   "cites": 28,
    "design": false
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "conducta-humano-ia",
    "type": "node",
-   "lines": 366,
+   "lines": 380,
    "cites": 111,
    "design": false
   },
@@ -94,7 +94,7 @@
   {
    "id": "fenomeno-el-nino-impacto-personas",
    "type": "node",
-   "lines": 495,
+   "lines": 506,
    "cites": 80,
    "design": false
   },
@@ -13588,9 +13588,9 @@
    "id": "F-1561",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "Mobile Push vs. Pull Targeting and Geo-Conquesting (*Information Systems Research* 36(1):184-201; DOI 10.1287/isre.2021.0206)",
+   "titulo": "Mobile Push vs. Pull Targeting and Geo-Conquesting (*Information Systems Research* 36(1):184-201; DOI 10.1287/isre.2021.0206) — ⚠️ corregido",
    "autor": "Molitor, D.; Spann, M.; Ghose, A.; Reichhart, P.",
-   "anio": "2024",
+   "anio": "2025",
    "huerfana": false
   },
   {
@@ -13624,9 +13624,9 @@
    "id": "F-1565",
    "type": "fuente",
    "rigor": "B",
-   "titulo": "Slowing down to add it up: informe de un experimento sobre la venta de seguros complementarios (add-on insurance)",
-   "autor": "BETA (Behavioural Economics Team of the Australian Government) y ASIC",
-   "anio": "2025",
+   "titulo": "Slowing down to add it up: informe de un experimento sobre la venta de seguros complementarios (add-on insurance) — ⚠️ corregido 2026-12-28:",
+   "autor": "BETA (Behavioural Economics Team of the Australian Government: Watkins, H. M.; Breckenridge, A.; McCormick, V.; Willis, A.; Copley, S.), con aportes de ASIC — ⚠️ corregido 2026-12-28: ASIC no figura como autor",
+   "anio": "2021",
    "huerfana": false
   },
   {
@@ -13951,6 +13951,150 @@
    "titulo": "Uso de herramientas de IA y buscadores en México (agosto 2026)",
    "autor": "Statista Consumer Insights (vía Merca2.0)",
    "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1639",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The behaviour change wheel: A new method for characterising and designing behaviour change interventions (*Implementation Science* 6:42; DOI",
+   "autor": "Michie, S.; van Stralen, M. M.; West, R.",
+   "anio": "2011",
+   "huerfana": false
+  },
+  {
+   "id": "F-1640",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "EAST: Four simple ways to apply behavioural insights (se leyó la edición revisada, supervisada por Hallsworth, sin año declarado)",
+   "autor": "Behavioural Insights Team (Service, O.; Hallsworth, M.; Halpern, D.; Algate, F.; Gallagher, R.; Nguyen, S.; Ruda, S.; Sanders, M.)",
+   "anio": "2014",
+   "huerfana": false
+  },
+  {
+   "id": "F-1641",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "A behavior model for persuasive design (*Persuasive '09*, ACM; DOI 10.1145/1541948.1541999)",
+   "autor": "Fogg, B. J.",
+   "anio": "2009",
+   "huerfana": false
+  },
+  {
+   "id": "F-1642",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior (*Quarterly Journal of Economics* 116(4):1149-1187; NBER WP 76",
+   "autor": "Madrian, B. C.; Shea, D. F.",
+   "anio": "2001",
+   "huerfana": false
+  },
+  {
+   "id": "F-1643",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Save More Tomorrow: Using Behavioral Economics to Increase Employee Saving (*Journal of Political Economy* 112(S1):S164-S187)",
+   "autor": "Thaler, R. H.; Benartzi, S.",
+   "anio": "2004",
+   "huerfana": false
+  },
+  {
+   "id": "F-1644",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "A manifesto for applying behavioural science (*Nature Human Behaviour* 7(3):310-322; DOI 10.1038/s41562-023-01555-3)",
+   "autor": "Hallsworth, M.",
+   "anio": "2023",
+   "huerfana": false
+  },
+  {
+   "id": "F-1645",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Does changing defaults save lives? Effects of presumed consent organ donation policies (*Behavioral Science & Policy* 5(1))",
+   "autor": "Steffel, M.; Williams, E. F.; Tannenbaum, D.",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1646",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Tools and Ethics for Applied Behavioural Insights: The BASIC Toolkit (17-jun-2019; DOI 10.1787/9ea76a8f-en)",
+   "autor": "OCDE (OECD Publishing)",
+   "anio": "2019",
+   "huerfana": false
+  },
+  {
+   "id": "F-1647",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Nudge: Improving Decisions About Health, Wealth, and Happiness (Yale University Press)",
+   "autor": "Thaler, R. H.; Sunstein, C. R.",
+   "anio": "2008",
+   "huerfana": true
+  },
+  {
+   "id": "F-1648",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "A model for choice infrastructure: looking beyond choice architecture in Behavioral Public Policy (*Behavioural Public Policy* 8:415-440; en",
+   "autor": "Schmidt, R.",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1649",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Preregistration as a Tool for Strengthening Federal Evaluation; y página Methods",
+   "autor": "Office of Evaluation Sciences (GSA, gobierno de EE. UU.)",
+   "anio": "s.f.",
+   "huerfana": false
+  },
+  {
+   "id": "F-1650",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Behavioral Design Teams: A Model for Integrating Behavioral Design in City Government",
+   "autor": "Barrows, A.; Dabney, N.; Hayes, J.; Rosenberg, R. (ideas42)",
+   "anio": "2018",
+   "huerfana": false
+  },
+  {
+   "id": "F-1651",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Un laboratorio de innovación gubernamental para mejorar la educación (MineduLAB, Perú); página actualizada en febrero de 2020",
+   "autor": "J-PAL (con Minedu e IPA)",
+   "anio": "2020",
+   "huerfana": false
+  },
+  {
+   "id": "F-1652",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Behavioral Science and Life Insurance: The value of improved comprehension in the customer journey (informe de la SOA de agosto de 2024)",
+   "autor": "Cruz, R. (RGA, con la Society of Actuaries)",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1653",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Banking on Behavioural Science: Commonwealth Bank of Australia (estudio de caso, 19-oct-2023)",
+   "autor": "Yu, J.; Merchant, S.; Feng, B.; Soman, D. (BEAR, Universidad de Toronto)",
+   "anio": "2023",
+   "huerfana": false
+  },
+  {
+   "id": "F-1654",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Grupo de Economía del Comportamiento del BID: proyectos destacados 2024 (dic-2024; DOI 10.18235/0013306)",
+   "autor": "Banco Interamericano de Desarrollo (BID)",
+   "anio": "2024",
    "huerfana": false
   }
  ],
@@ -24557,6 +24701,81 @@
    "s": "conducta-humano-ia",
    "t": "F-1638",
    "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1639",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1640",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1641",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1642",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1643",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1644",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1645",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1646",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1648",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1649",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1650",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1651",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1652",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1653",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1654",
+   "k": "cita"
   }
  ],
  "meta": {
@@ -25141,13 +25360,13 @@
    },
    {
     "fecha": "2026-12-28",
-    "nuevas": 51,
-    "acumuladas": 1519,
-    "AB": 33,
+    "nuevas": 67,
+    "acumuladas": 1535,
+    "AB": 43,
     "rigor": {
-     "A": 13,
-     "C": 18,
-     "B": 20
+     "A": 16,
+     "C": 24,
+     "B": 27
     }
    }
   ],
@@ -31192,11 +31411,11 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1519,
+    "fuentes": 1535,
     "rigor": {
-     "B": 289,
-     "A": 482,
-     "C": 371,
+     "B": 296,
+     "A": 485,
+     "C": 377,
      "D": 308,
      "?": 18,
      "E": 51
@@ -31205,7 +31424,7 @@
     "outputs": 5,
     "wikilinks": 278,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1418,
+    "fuentes_citadas_en_nodes": 1433,
     "diseno": {
      "hyp": {
       "parcial": 18,
@@ -31227,7 +31446,7 @@
      "cites": 534
     },
     "fecha": "2026-12-28",
-    "commit": "7a61779",
+    "commit": "afb2ea3",
     "fuente": "git"
    }
   ],
