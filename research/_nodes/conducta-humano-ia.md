@@ -1,9 +1,9 @@
 # Conducta humano-IA: cómo la IA cambia lo que la gente decide, cree y deja de pensar
 
 > Documento de investigación **acumulativo**. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-02 · Última actualización: 2026-12-25 (resumen ejecutivo rehecho con la iteración 3) · Versión: **v1.1 (iteración 2; lectura a fondo de persuasión 2026-10-03)**
+> Fecha de elaboración: 2026-10-02 · Última actualización: 2026-12-28 (§2.14: ¿la IA reemplaza al buscador?, F-1620 a F-1638) · Versión: **v1.1 (iteración 2; lectura a fondo de persuasión 2026-10-03)**
 > Origen: auditoría del Chacal (2026-10-02, apunte: *"la evidencia humano-IA está repartida entre el node conductual y el de diseño"*) + `/trinidad` empírica. **Iteración 2 añade las pistas social y de negocio/legal (§2.8-2.9) y la primera búsqueda adversarial sobre las reglas (§2.10); ambas siguen siendo delgadas (ver §7).**
-> Fuentes en `research/fuentes/codice.md`: ya existentes F-16 a F-27, F-242 a F-246, F-254, F-257, F-401, F-442, F-474 · nuevas: iteración 1 F-488 a F-494 · iteración 2 F-495 a F-503 · iteración 3 (2026-12-08) F-1156 a F-1194 · lectura a fondo 2026-10-03: F-542 · integración 2026-10-11 (informe de viajes de McKinsey y Skift): F-876 a F-879.
+> Fuentes en `research/fuentes/codice.md`: ya existentes F-16 a F-27, F-242 a F-246, F-254, F-257, F-401, F-442, F-474 · nuevas: iteración 1 F-488 a F-494 · iteración 2 F-495 a F-503 · iteración 3 (2026-12-08) F-1156 a F-1194 · lectura a fondo 2026-10-03: F-542 · integración 2026-10-11 (informe de viajes de McKinsey y Skift): F-876 a F-879 · IA y buscadores (2026-12-28): F-1620 a F-1638.
 > Pregunta permanente: **¿qué evidencia hay de que la IA cambia la conducta y el juicio de las personas, y cómo debe diseñarse (y auditarse) con eso en mente?**
 
 ---
@@ -240,6 +240,47 @@ La OCDE ve la IA como una nueva puerta de entrada a la información financiera d
 - **Pista social delgada.** Prensa, no lectura sistemática de foros; la prevalencia de daños graves no está medida.
 - **Pista de negocio sin cifras propias.** Las empresas declaran medir la adulación pero no se vieron sus porcentajes por modelo; no hay datos de ingresos ni retención ligados a la adulación.
 - **No resuelto.** No se halló el estudio de mayo de 2026 sobre "no demanda de más adulación" que el nodo cita sin atribuir (§7); la causalidad sobre "pensamiento crítico" general sigue sin experimento limpio; el estudio de seguimiento de pérdida de habilidad en endoscopía (Noruega, 2026) no se verificó.
+
+### 2.14 ¿La IA está reemplazando al buscador? Lo que miden los datos (2026-12-28)
+
+*Origen: Trinidad en modo Mu, a partir de la pregunta "con la aparición de la IA los buscadores se están dejando de usar". Mu tenía respaldo parcial: ninguna fuente citada lo medía directamente. Esta sección junta solo datos medidos; la prensa y las redes quedaron en el archivo social. Ninguna fuente se leyó en texto completo: el entorno no abrió las páginas y todo se leyó por resultados de búsqueda.*
+
+**Respuesta directa.** No en el agregado, sí en una parte del recorrido. El buscador no se está dejando de usar: las consultas a Google crecen al ritmo más alto en cinco años según la empresa (F-1623), los buscadores siguen originando cerca de 91% de las visitas que llegan a los sitios y los chatbots 0,3% (F-1625), y casi todos los usuarios de ChatGPT siguen usando Google (95%, F-1627). Lo que sí cambia es **qué se busca y qué pasa después**: quien adopta un chatbot hace menos búsquedas en forma de pregunta (más de 20% menos, F-1630), y cuando Google responde con un resumen de IA la gente hace muchos menos clics hacia los sitios (8% frente a 15% de las visitas, F-1620; −58% de clics al primer resultado, F-1628). El buscador sobrevive; el clic hacia el sitio que informa es lo que se pierde.
+
+#### 2.14.1 🔬 Pista empírica
+
+- **Clics tras los resúmenes de IA (el efecto más sólido).** Pew siguió la navegación real de 900 adultos de EE. UU. durante marzo de 2025 (F-1620, panel probabilístico). Con resumen de IA, el clic a un enlace tradicional bajó a 8% de las visitas, frente a 15% sin resumen; los enlaces dentro del resumen casi no reciben clic (1%). Dos estudios de la industria, con otros métodos, van en la misma dirección: −58% de clics al primer resultado entre 2023 y 2025 (F-1628) y una tasa de clic orgánica que cae de 1,76% a 0,61% en consultas informativas (F-1629). Son asociaciones, no experimentos.
+- **Lo que pasa con quien adopta un chatbot.** Dos documentos de trabajo con el mismo panel de navegación (Comscore) llegan a conclusiones distintas. Uno encuentra que los adoptantes buscan más de 20% menos tras unas 20 semanas, sobre todo preguntas, no búsquedas de marca, y que los sitios chicos pierden visitas mientras los grandes no (F-1630). El otro encuentra que el chatbot se usa casi siempre junto con el buscador, que la gente visita más sitios distintos y que el modelo "aún no es principalmente un sustituto" (F-1631). Ambos usan datos de 2022 a 2024, antes de que los chatbots buscaran en la web.
+- **Por qué atrae preguntar a la IA.** En un experimento con 95 personas, resolver tareas con una herramienta tipo ChatGPT tomó 11 minutos frente a 19 con un buscador, con desempeño parecido y mejor calidad percibida; pero verificar una noticia salió mucho peor (F-1632). Calza con el patrón del nodo: lo que la gente prefiere no coincide con lo que acierta (§2.13).
+- **Adopción, no reemplazo.** El 44% de los adultos de EE. UU. dice haber usado ChatGPT (F-1621), y casi la mitad de los mensajes a ChatGPT son pedidos de información o consejo (F-1193). Es uso nuevo que convive con el buscador.
+
+#### 2.14.2 📱 Pista social (archivo social, no respaldo)
+
+La idea de que "Google está muriendo" está muy instalada en prensa tecnológica y blogs de marketing, alimentada sobre todo por el testimonio de un ejecutivo de Apple de que las búsquedas desde Safari cayeron en abril de 2025 por primera vez en 22 años; Google respondió que sus consultas totales crecen. En Perú circulan titulares como "9 de cada 10 internautas usan IA para sus compras" sin método visible. Los datos de tráfico desmienten la versión fuerte y confirman la débil (menos clics). Detalle en `research/fuentes/archivo_social.md` (entradas de esta corrida).
+
+#### 2.14.3 📈 Pista de negocio
+
+- **Google.** Los ingresos de búsqueda crecieron 13% en 2025 (F-1622) y 12% en el tercer trimestre de 2026, por debajo de lo esperado; la empresa dice que las consultas crecen más que nunca en cinco años, pero que su Modo IA rinde menos por consulta (F-1623). La amenaza para Google hoy es de monetización, no de volumen.
+- **Tráfico.** Las visitas a herramientas de IA generativa crecieron 70% en un año y suman cerca de una quinta parte de la búsqueda (F-1627). Medido por visitas que llegan a sitios, los chatbots son menos de 1% (F-1624, F-1625). La IA es un canal chico que convierte bien: el tráfico desde la IA a retail creció 693% en la Navidad de 2025 y convirtió 31% más que otras fuentes, desde una base modesta (F-634).
+- **Seguros.** 29% de los clientes de seguros de auto y hogar en EE. UU. usó IA para informarse, gestionar o cotizar (F-1633, 8.352 evaluaciones); una encuesta chica y de un proveedor da 63% de uso para investigar la compra (F-1634). En los seis mayores mercados, los clientes aceptan la IA para informarse pero no para que decida sola en temas complejos (F-1635). Coincide con "investigar sí, comprar no" (§2.11).
+- **Perú y América Latina.** El único dato oficial peruano es que 16,3% de las personas usa herramientas de IA (F-1636, Osiptel). Entre quienes llegan a un sitio desde un chatbot en Perú, ChatGPT domina con cerca de 76-80% (F-1626), pero no hay medición del peso de la IA frente al buscador en Perú. En Brasil, los chatbots originaron 0,06% de las visitas desde móviles y los buscadores 90% (F-1625), aunque 53% usó IA en su última compra en línea (F-1637). En México, 79% usa Google y 61% ChatGPT (F-1638): uso en paralelo.
+
+#### 2.14.4 ⚖️ Síntesis
+
+1. **"Los buscadores se están dejando de usar" es falso como dato agregado** (🔵 respaldo oficial y de varios paneles independientes: F-1623, F-1625, F-1627, F-1624).
+2. **Lo que sí está medido es la pérdida de clics hacia los sitios** cuando el buscador responde con IA (🔵 un estudio sólido, F-1620, y dos de la industria que coinciden). Es el cambio que importa para una marca: se la puede encontrar sin que la visiten.
+3. **Quien adopta un chatbot quizá hace menos preguntas al buscador** (🟡 un solo documento de trabajo lo mide y otro lo matiza, F-1630 frente a F-1631).
+4. **En seguros, la IA entra en la etapa de informarse**, no en la de contratar (🟡 encuestas de consultora, F-1633 a F-1635).
+
+**Para seguros y para Perú (inferencia, no evidencia).** Si la persona se informa con un resumen de IA y no hace clic, la página de la aseguradora deja de ser la primera explicación que lee: la primera la escribe la IA. Eso pesa más en preguntas ("¿qué cubre un seguro oncológico?") que en búsquedas de marca, que no caen (F-1630). En Perú el uso de IA es aún bajo (16%), así que el efecto debería ser menor y más lento que en EE. UU.
+
+#### 2.14.5 Límites
+
+- **Lectura.** Ninguna fuente se abrió en texto completo; las cifras vienen de resultados de búsqueda y resúmenes. Las de F-1630 vienen de una nota de UCLA, no del artículo.
+- **Medición.** Statcounter y Similarweb miden visitas que llegan a sitios, no preguntas hechas dentro del chatbot: subestiman el uso de la IA que no termina en un clic. Las páginas de Statcounter para Perú no coinciden entre sí.
+- **Fechas.** Los dos estudios de panel usan datos de 2022 a 2024, antes de los resúmenes de IA de Google y de los chatbots que buscan en la web.
+- **Sin causalidad limpia** sobre el reemplazo del buscador: no se halló experimento natural publicado con arbitraje.
+- **Perú.** Falta un dato peruano de búsquedas o de uso de IA para comprar o para seguros; los titulares peruanos que circulan no muestran método.
 
 ## 3. ⚖️ Escala de madurez de evidencia
 
