@@ -24,8 +24,8 @@
   {
    "id": "conducta-humano-ia",
    "type": "node",
-   "lines": 325,
-   "cites": 91,
+   "lines": 350,
+   "cites": 94,
    "design": false
   },
   {
@@ -52,8 +52,8 @@
   {
    "id": "diseno-producto-digital",
    "type": "node",
-   "lines": 789,
-   "cites": 151,
+   "lines": 816,
+   "cites": 154,
    "design": false
   },
   {
@@ -94,8 +94,8 @@
   {
    "id": "fenomeno-el-nino-impacto-personas",
    "type": "node",
-   "lines": 427,
-   "cites": 64,
+   "lines": 438,
+   "cites": 65,
    "design": false
   },
   {
@@ -13538,6 +13538,69 @@
    "autor": "Korinek, A.",
    "anio": "2024",
    "huerfana": true
+  },
+  {
+   "id": "F-1556",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "El Niño/La Niña Update (noviembre de 2026), publicado el 3-dic-2026",
+   "autor": "Organización Meteorológica Mundial (OMM/WMO)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1557",
+   "type": "fuente",
+   "rigor": "B",
+   "titulo": "Google users are less likely to click on links when an AI summary appears in the results (22-jul-2025)",
+   "autor": "Pew Research Center",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1558",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "The impact of LLM adoption on online user behavior (documento de trabajo, SSRN; AEA 2026)",
+   "autor": "Padilla, N.; Lam, H. T.; Lambrecht, A.; Hollenbeck, B.",
+   "anio": "2025",
+   "huerfana": false
+  },
+  {
+   "id": "F-1559",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Q4 2025 State of Search: búsquedas por usuario en Google (EE. UU. y Europa)",
+   "autor": "Datos y SparkToro (informe Q4 State of Search)",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1560",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "What works in e-commerce: a meta-analysis of 6700 online experiments (documento técnico, método auditado por PwC)",
+   "autor": "Browne, W. & Swarbrick Jones, M. (Qubit)",
+   "anio": "2017",
+   "huerfana": false
+  },
+  {
+   "id": "F-1561",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "An Empirical Meta-analysis of E-commerce A/B Testing Strategies (documento de trabajo)",
+   "autor": "Miller, A. & Hosanagar, K. (Wharton)",
+   "anio": "2020",
+   "huerfana": false
+  },
+  {
+   "id": "F-1562",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Overall Evaluation Criteria for A/B Tests: A Meta-Analytic Approach (*Marketing Science*, en línea 5-nov-2026; DOI 10.1287/mksc.2025.0164)",
+   "autor": "Huch, E.; Nail, S. A.; Melconian, T.; Vongsathorn, X.; Feinberg, F.",
+   "anio": "2026",
+   "huerfana": false
   }
  ],
  "edges": [
@@ -23903,6 +23966,41 @@
    "s": "fenomeno-el-nino-impacto-personas",
    "t": "F-1553",
    "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1556",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1557",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1558",
+   "k": "cita"
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "F-1559",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-1560",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-1561",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "F-1562",
+   "k": "cita"
   }
  ],
  "meta": {
@@ -24487,12 +24585,13 @@
    },
    {
     "fecha": "2026-12-28",
-    "nuevas": 5,
-    "acumuladas": 1473,
-    "AB": 3,
+    "nuevas": 12,
+    "acumuladas": 1480,
+    "AB": 6,
     "rigor": {
-     "A": 3,
-     "C": 2
+     "A": 4,
+     "C": 6,
+     "B": 2
     }
    }
   ],
@@ -30537,11 +30636,11 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1473,
+    "fuentes": 1480,
     "rigor": {
-     "B": 269,
-     "A": 472,
-     "C": 355,
+     "B": 271,
+     "A": 473,
+     "C": 359,
      "D": 308,
      "?": 18,
      "E": 51
@@ -30550,7 +30649,7 @@
     "outputs": 5,
     "wikilinks": 278,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1372,
+    "fuentes_citadas_en_nodes": 1379,
     "diseno": {
      "hyp": {
       "parcial": 18,
@@ -30569,10 +30668,10 @@
      },
      "iterations": 10,
      "lines": 1135,
-     "cites": 523
+     "cites": 526
     },
     "fecha": "2026-12-28",
-    "commit": "01d5baf",
+    "commit": "8d12528",
     "fuente": "git"
    }
   ],
