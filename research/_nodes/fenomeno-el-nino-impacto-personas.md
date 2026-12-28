@@ -31,6 +31,12 @@
 - El **ENFEN** mantiene la **Alerta de El Niño Costero**; su Comunicado Oficial N.° 16-2026
   (14-set-2026) dice que lo más probable es una **magnitud extraordinaria entre setiembre de 2026 y enero de 2027**, con
   persistencia hasta mediados del otoño de 2027 (F-780). Es la categoría de 1982-83 y 1997-98.
+  *Actualización por lectura completa (2026-12-28):* en su Comunicado Oficial N.° 22-2026 (14-dic-2026), el ENFEN dice
+  que el mar sigue superando los registros históricos y que El Niño Costero alcanzaría una intensidad superior a otros
+  eventos extraordinarios; bajaría a fuerte entre abril y mayo de 2027 y terminaría entre julio y agosto de 2027. Prevé
+  lluvias muy por encima de lo normal en la costa norte durante el verano, caudales muy altos en la costa norte hasta
+  marzo y en Lima e Ica desde enero, calor récord, los embalses de Tinajones y Gallito Ciego cerca de su capacidad y
+  oleajes fuertes en enero (F-1537; reemplaza al N.° 21-2026 del 30-nov, F-1532). No da probabilidades ni anomalías en cifras.
 - La **NOAA** emitió un *El Niño Advisory*: según la cobertura secundaria, hay >90% de probabilidad de
   un evento muy fuerte en el otoño-invierno boreal y ~75% de que sea **histórico** (≥+2,5 °C)
   (F-781; ⚠️ no se pudo abrir la página de NOAA, leída solo por resumen).

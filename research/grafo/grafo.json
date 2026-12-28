@@ -94,7 +94,7 @@
   {
    "id": "fenomeno-el-nino-impacto-personas",
    "type": "node",
-   "lines": 489,
+   "lines": 495,
    "cites": 80,
    "design": false
   },
@@ -31192,11 +31192,11 @@
     "fuente": "git"
    },
    {
-    "fuentes": 1473,
+    "fuentes": 1519,
     "rigor": {
-     "B": 269,
-     "A": 472,
-     "C": 355,
+     "B": 289,
+     "A": 482,
+     "C": 371,
      "D": 308,
      "?": 18,
      "E": 51
@@ -31205,7 +31205,7 @@
     "outputs": 5,
     "wikilinks": 278,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1370,
+    "fuentes_citadas_en_nodes": 1418,
     "diseno": {
      "hyp": {
       "parcial": 18,
@@ -31224,10 +31224,10 @@
      },
      "iterations": 10,
      "lines": 1135,
-     "cites": 523
+     "cites": 534
     },
     "fecha": "2026-12-28",
-    "commit": "704b998",
+    "commit": "9dd8005",
     "fuente": "git"
    }
   ],

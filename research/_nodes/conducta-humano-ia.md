@@ -1,7 +1,7 @@
 # Conducta humano-IA: cómo la IA cambia lo que la gente decide, cree y deja de pensar
 
 > Documento de investigación **acumulativo**. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-02 · Última actualización: 2026-12-28 (§2.14: ¿la IA reemplaza al buscador?, F-1620 a F-1638) · Versión: **v1.1 (iteración 2; lectura a fondo de persuasión 2026-10-03)**
+> Fecha de elaboración: 2026-10-02 · Última actualización: 2026-12-28 (§2.14: ¿la IA reemplaza al buscador?, F-1620 a F-1638; lectura completa de F-242; 2026-12-25: resumen ejecutivo rehecho con la iteración 3) · Versión: **v1.1 (iteración 2; lectura a fondo de persuasión 2026-10-03)**
 > Origen: auditoría del Chacal (2026-10-02, apunte: *"la evidencia humano-IA está repartida entre el node conductual y el de diseño"*) + `/trinidad` empírica. **Iteración 2 añade las pistas social y de negocio/legal (§2.8-2.9) y la primera búsqueda adversarial sobre las reglas (§2.10); ambas siguen siendo delgadas (ver §7).**
 > Fuentes en `research/fuentes/codice.md`: ya existentes F-16 a F-27, F-242 a F-246, F-254, F-257, F-401, F-442, F-474 · nuevas: iteración 1 F-488 a F-494 · iteración 2 F-495 a F-503 · iteración 3 (2026-12-08) F-1156 a F-1194 · lectura a fondo 2026-10-03: F-542 · integración 2026-10-11 (informe de viajes de McKinsey y Skift): F-876 a F-879 · IA y buscadores (2026-12-28): F-1620 a F-1638.
 > Pregunta permanente: **¿qué evidencia hay de que la IA cambia la conducta y el juicio de las personas, y cómo debe diseñarse (y auditarse) con eso en mente?**
@@ -48,7 +48,7 @@ Dos mitades que antes vivían separadas:
   académico (g=0,867) habría sido retractado (F-1185), y muchos estudios del área no controlan el método de enseñanza
   (F-1184).
 - 🔍 **Explicaciones y persuasión: efectos reales pero chicos.** Las explicaciones se asocian con la confianza solo de
-  forma moderada (F-242), rara vez mejoran la decisión conjunta (F-243) y reducen la sobreconfianza sobre todo en tareas
+  forma débil, r de 0,19 (F-242), rara vez mejoran la decisión conjunta (F-243) y reducen la sobreconfianza sobre todo en tareas
   difíciles (F-246); una síntesis de estudios de 2026 halla un efecto pequeño (F-498), y al lego le amplifican tanto el acierto
   como el error (F-1182). La persuasión conversacional es real pero pequeña por conversación y se concentra en personas
   susceptibles (F-489, F-491; lo segundo sale de un preprint).
@@ -70,7 +70,7 @@ Dos mitades que antes vivían separadas:
 ## 2. 🔬 Evidencia por eje
 
 ### 2.1 Confianza y explicabilidad
-- La explicabilidad se asocia con la confianza de forma **significativa pero moderada**; no es el factor único ni predominante (meta-análisis de 90 estudios, F-242).
+- La explicabilidad se asocia con la confianza de forma **significativa pero débil**; no es el factor único ni predominante (meta-análisis de 90 estudios, F-242). El resumen la llama moderada, pero el texto da una correlación de 0,19 (IC 95% 0,17 a 0,22, efectos aleatorios), que los propios autores clasifican como baja. Los estudios son de 2017 a 2024, varían mucho entre sí (I² 78%), miden la confianza casi solo como encuesta de fiabilidad y no incluyen IA generativa; el sesgo de publicación solo se miró con un gráfico de embudo. *Lectura completa del 2026-12-28.*
 - Las explicaciones rara vez habilitan **desempeño complementario** humano-IA y solo sirven en la medida en que permiten **verificar** la predicción (F-243); en los experimentos de Bansal et al. no superaron a mostrar solo la confianza de la IA (F-244).
 - Reducen la sobre-confianza **solo en tareas difíciles**, donde revisar la explicación ahorra esfuerzo; la sobre-confianza es estratégica (costo-beneficio), no inevitable (F-246).
 - La **fricción cognitiva deliberada** reduce la sobre-confianza, con costo en satisfacción y carga percibida (F-245).
@@ -287,7 +287,7 @@ La idea de que "Google está muriendo" está muy instalada en prensa tecnológic
 | Afirmación | Estado | Base |
 |---|---|---|
 | Las explicaciones aportan una ganancia pequeña sobre la sola predicción de la IA | 🟢 Documentado (meta-análisis); su beneficio *solo* en tareas difíciles queda en 🟡 | F-498, F-244, F-246 |
-| Explicabilidad ↔ confianza | 🟡 Moderada, sobrevendida por el discurso | F-242 |
+| Explicabilidad ↔ confianza | 🟡 Débil (r 0,19), sobrevendida por el discurso | F-242 |
 | La adulación degrada el juicio y aumenta la dependencia | 🟢 Respaldada en laboratorio: preregistrado y publicado en *Science* (mar-2026); falta evidencia de largo plazo y de campo | F-488 |
 | La adulación fue un fallo de producto reconocido y retirado | 🟢 Documentado (hecho público, varias coberturas) | F-495 |
 | La adulación ya es riesgo legal y de consumidor | 🟡 Alegaciones y acuerdos, no fallos | F-496 |
