@@ -354,6 +354,11 @@
   "nombre": "Agrupamiento perceptual (ver elementos sueltos como un todo)",
   "tipo": "resultado"
  },
+ "ahorra_mas_manana": {
+  "id": "ahorra_mas_manana",
+  "nombre": "Ahorra más mañana (compromiso con aumentos futuros)",
+  "tipo": "intervencion"
+ },
  "ahorro_compromiso": {
   "id": "ahorro_compromiso",
   "nombre": "Productos de ahorro con compromiso",
@@ -1362,6 +1367,11 @@
  "c_ciclo_muerte_diseno_recurrente": {
   "id": "c_ciclo_muerte_diseno_recurrente",
   "nombre": "El ciclo 'el diseño ha muerto' es recurrente y estacional: el UX evoluciona, no muere",
+  "tipo": "afirmacion"
+ },
+ "c_ciencia_conducta_como_lente": {
+  "id": "c_ciencia_conducta_como_lente",
+  "nombre": "La ciencia del comportamiento debe usarse como lente de toda la organización, no como herramienta de especialistas",
   "tipo": "afirmacion"
  },
  "c_cifra_verificacion_4_3": {
@@ -2984,6 +2994,11 @@
   "nombre": "Clics desde el buscador hacia los sitios",
   "tipo": "resultado"
  },
+ "clientes_seguros_eeuu": {
+  "id": "clientes_seguros_eeuu",
+  "nombre": "Clientes de seguros de auto y hogar en EE. UU.",
+  "tipo": "poblacion"
+ },
  "cnseg": {
   "id": "cnseg",
   "nombre": "CNseg (Confederação Nacional das Seguradoras, Brasil)",
@@ -3503,6 +3518,11 @@
   "id": "consentimiento_cookies",
   "nombre": "Consentimiento de cookies",
   "tipo": "resultado"
+ },
+ "consentimiento_presunto_organos": {
+  "id": "consentimiento_presunto_organos",
+  "nombre": "Consentimiento presunto para donar órganos",
+  "tipo": "intervencion"
  },
  "consentimiento_previo_expreso_datos": {
   "id": "consentimiento_previo_expreso_datos",
@@ -4554,6 +4574,11 @@
   "nombre": "Donaciones y ayuda informal (comida, ropa)",
   "tipo": "intervencion"
  },
+ "donaciones_organos_reales": {
+  "id": "donaciones_organos_reales",
+  "nombre": "Donaciones de órganos efectivas",
+  "tipo": "resultado"
+ },
  "doonamis_tendencias_2026": {
   "id": "doonamis_tendencias_2026",
   "nombre": "Doonamis 2026: Tendencias UX/UI 2026",
@@ -4949,6 +4974,16 @@
   "nombre": "Equilibrio separador: alto riesgo con cobertura completa, bajo riesgo con cobertura parcial como señal",
   "tipo": "concepto"
  },
+ "equipo_conductual_empresa": {
+  "id": "equipo_conductual_empresa",
+  "nombre": "Equipo de ciencias del comportamiento dentro de una empresa",
+  "tipo": "organizacion"
+ },
+ "equipo_conductual_gobierno": {
+  "id": "equipo_conductual_gobierno",
+  "nombre": "Equipo de ciencias del comportamiento dentro de un gobierno",
+  "tipo": "organizacion"
+ },
  "equipo_dedicado_design_system": {
   "id": "equipo_dedicado_design_system",
   "nombre": "Equipo dedicado a design systems (83% en 2026, 78% en 2025)",
@@ -4993,6 +5028,11 @@
   "id": "escala_modelo_llm",
   "nombre": "Tamaño y competencia lingüística de los modelos de lenguaje",
   "tipo": "concepto"
+ },
+ "escalamiento_intervencion": {
+  "id": "escalamiento_intervencion",
+  "nombre": "Escalar una intervención probada",
+  "tipo": "resultado"
  },
  "escalamiento_prematuro": {
   "id": "escalamiento_prematuro",
@@ -5884,6 +5924,11 @@
   "nombre": "Guía anual de ingresos 2026 de Figma (US$1,463-1,467B)",
   "tipo": "resultado"
  },
+ "guia_etica_ciencias_conducta": {
+  "id": "guia_etica_ciencias_conducta",
+  "nombre": "Guía ética para intervenciones conductuales",
+  "tipo": "concepto"
+ },
  "guia_q3_figma": {
   "id": "guia_q3_figma",
   "nombre": "Guía de ingresos Q3 2026 de Figma (US$373-375M)",
@@ -6259,6 +6304,11 @@
   "nombre": "Prácticas idénticas no reciben pago equitativo entre países del Reino Unido (Gales ~9% menos)",
   "tipo": "limitacion"
  },
+ "inercia": {
+  "id": "inercia",
+  "nombre": "Inercia: quedarse con lo que viene dado",
+  "tipo": "constructo"
+ },
  "inferencia_bayesiana_tiempo": {
   "id": "inferencia_bayesiana_tiempo",
   "nombre": "Estimación bayesiana del tiempo (combina la medición sensorial con lo que se espera por experiencia previa)",
@@ -6308,6 +6358,11 @@
   "id": "informe_mckinsey_cx_seguros",
   "nombre": "Informe de McKinsey sobre experiencia de cliente en seguros (no visto)",
   "tipo": "estudio"
+ },
+ "infraestructura_eleccion": {
+  "id": "infraestructura_eleccion",
+  "nombre": "Infraestructura de la elección (condiciones del sistema que hacen funcionar un empujón)",
+  "tipo": "concepto"
  },
  "infraestructura_mercado_seguro": {
   "id": "infraestructura_mercado_seguro",
@@ -6769,6 +6824,11 @@
   "nombre": "KFF: Health Insurer Financial Performance in 2024",
   "tipo": "estudio"
  },
+ "kit_basic_ocde": {
+  "id": "kit_basic_ocde",
+  "nombre": "Kit BASIC de la OCDE para aplicar ciencias del comportamiento",
+  "tipo": "concepto"
+ },
  "kits_vivienda_accion_temprana": {
   "id": "kits_vivienda_accion_temprana",
   "nombre": "Kits para reforzar techos entregados por pronóstico (acción temprana)",
@@ -6869,6 +6929,11 @@
   "nombre": "Lenguaje claro (plain language): sin jerga, voz activa, lectura ≤ grado 8, definir en contexto",
   "tipo": "intervencion"
  },
+ "lenguaje_simple": {
+  "id": "lenguaje_simple",
+  "nombre": "Lenguaje simple",
+  "tipo": "intervencion"
+ },
  "leviathan_2026_genui": {
   "id": "leviathan_2026_genui",
   "nombre": "Leviathan, Valevski et al. (Google) 2026: Generative UI, LLMs are Effective UI Generators",
@@ -6954,9 +7019,14 @@
   "nombre": "Cifra sin origen primario rastreable",
   "tipo": "limitacion"
  },
+ "lim_cifras_reportadas_empresa": {
+  "id": "lim_cifras_reportadas_empresa",
+  "nombre": "Cifras reportadas por la propia empresa",
+  "tipo": "limitacion"
+ },
  "lim_compra_simulada": {
   "id": "lim_compra_simulada",
-  "nombre": "Compra simulada: no mide conducta real",
+  "nombre": "Compra simulada, no real",
   "tipo": "limitacion"
  },
  "lim_correlacion_no_causa": {
@@ -7067,6 +7137,11 @@
  "lim_sin_comparacion_ui_estatica": {
   "id": "lim_sin_comparacion_ui_estatica",
   "nombre": "No compara generative UI contra UI estática en tiempo de tarea ni aprendibilidad",
+  "tipo": "limitacion"
+ },
+ "lim_sin_grupo_aleatorio": {
+  "id": "lim_sin_grupo_aleatorio",
+  "nombre": "Sin grupo de control aleatorio",
   "tipo": "limitacion"
  },
  "lim_sin_grupo_control": {
@@ -7248,6 +7323,16 @@
   "id": "marca_matriz_cuota_pequena",
   "nombre": "Marca matriz de menor cuota de mercado",
   "tipo": "constructo"
+ },
+ "marco_com_b": {
+  "id": "marco_com_b",
+  "nombre": "Modelo COM-B y rueda del cambio de conducta",
+  "tipo": "concepto"
+ },
+ "marco_east": {
+  "id": "marco_east",
+  "nombre": "Marco EAST: fácil, atractivo, social y oportuno",
+  "tipo": "concepto"
  },
  "marco_implementacion": {
   "id": "marco_implementacion",
@@ -7659,6 +7744,11 @@
   "nombre": "Mind Gym plc (consultora de cambio conductual organizacional)",
   "tipo": "organizacion"
  },
+ "minedulab": {
+  "id": "minedulab",
+  "nombre": "MineduLAB, laboratorio del Ministerio de Educación del Perú",
+  "tipo": "organizacion"
+ },
  "minsa": {
   "id": "minsa",
   "nombre": "MINSA (Ministerio de Salud del Perú)",
@@ -7718,6 +7808,11 @@
   "id": "modelo_farmacias_triage",
   "nombre": "Modelo de triage con IA y farmacias (Perú)",
   "tipo": "intervencion"
+ },
+ "modelo_fogg": {
+  "id": "modelo_fogg",
+  "nombre": "Modelo de conducta de Fogg (motivación, capacidad, disparador)",
+  "tipo": "concepto"
  },
  "modelo_gobernanza_especificaciones": {
   "id": "modelo_gobernanza_especificaciones",
@@ -8304,6 +8399,11 @@
   "nombre": "Progressive supera a State Farm en seguro de auto personal de EE.UU.",
   "tipo": "resultado"
  },
+ "participacion_plan_jubilacion": {
+  "id": "participacion_plan_jubilacion",
+  "nombre": "Participación en el plan de jubilación",
+  "tipo": "resultado"
+ },
  "participacion_superficial": {
   "id": "participacion_superficial",
   "nombre": "Participación superficial o de fachada",
@@ -8873,6 +8973,11 @@
   "id": "preprint_sin_revision",
   "nombre": "Preprint o working paper sin revisión por pares",
   "tipo": "limitacion"
+ },
+ "preregistro_analisis": {
+  "id": "preregistro_analisis",
+  "nombre": "Preregistro del diseño y el análisis antes de ver los datos",
+  "tipo": "intervencion"
  },
  "presencia_otros_testigos": {
   "id": "presencia_otros_testigos",
@@ -10839,6 +10944,11 @@
   "nombre": "Tarificación por experiencia (experience rating)",
   "tipo": "intervencion"
  },
+ "tasa_ahorro_jubilacion": {
+  "id": "tasa_ahorro_jubilacion",
+  "nombre": "Tasa de ahorro para la jubilación",
+  "tipo": "resultado"
+ },
  "tasa_circularidad_global": {
   "id": "tasa_circularidad_global",
   "nombre": "Tasa global de circularidad (material de fuentes recicladas: 6,9%)",
@@ -11239,6 +11349,11 @@
   "nombre": "Uso de especialistas y hospitalizaciones",
   "tipo": "resultado"
  },
+ "uso_ia_compra_en_linea": {
+  "id": "uso_ia_compra_en_linea",
+  "nombre": "Uso de IA en la última compra en línea",
+  "tipo": "resultado"
+ },
  "uso_ia_compra_seguro": {
   "id": "uso_ia_compra_seguro",
   "nombre": "Uso de IA para informarse o comprar un seguro",
@@ -11629,6 +11744,11 @@
   "nombre": "Vista a la naturaleza (árboles) desde la ventana del paciente",
   "tipo": "intervencion"
  },
+ "visuales_faq_calculadora_seguro": {
+  "id": "visuales_faq_calculadora_seguro",
+  "nombre": "Preguntas frecuentes, visuales y calculadoras en la compra de seguro",
+  "tipo": "intervencion"
+ },
  "visualizaciones_quantumjumping_tiktok": {
   "id": "visualizaciones_quantumjumping_tiktok",
   "nombre": "Visualizaciones del hashtag #quantumjumping en TikTok (105 M)",
@@ -11703,15 +11823,5 @@
   "id": "zeroheight_report",
   "nombre": "Design Systems Report de zeroheight (2025-2026, N=294)",
   "tipo": "estudio"
- },
- "clientes_seguros_eeuu": {
-  "id": "clientes_seguros_eeuu",
-  "nombre": "Clientes de seguros de auto y hogar en EE. UU.",
-  "tipo": "poblacion"
- },
- "uso_ia_compra_en_linea": {
-  "id": "uso_ia_compra_en_linea",
-  "nombre": "Uso de IA en la última compra en línea",
-  "tipo": "resultado"
  }
 }

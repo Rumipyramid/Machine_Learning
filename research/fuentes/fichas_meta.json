@@ -22539,7 +22539,7 @@
    "revisado": []
   },
   "F-1642": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "diseno",
@@ -22552,7 +22552,11 @@
    "preprint": true,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1643": {
    "lectura": "resumen",
@@ -22602,7 +22606,7 @@
    "revisado": []
   },
   "F-1646": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "diseno",
@@ -22618,7 +22622,7 @@
     "lectura",
     "nota"
    ],
-   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28. Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1647": {
    "lectura": "sin_dato",

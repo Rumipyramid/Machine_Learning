@@ -2368,6 +2368,29 @@
    "triples": 19,
    "sin_aporte": [],
    "notas": "Lectura a fondo de las fichas de IA y buscadores (2026-12-28). No abrieron: F-1622 (cifra del 10-K), F-1633 (J.D. Power). Solo resumen: F-1630 (nota de UCLA), F-1632 (arXiv)."
+  },
+  {
+   "fecha": "2026-12-28",
+   "f_ids": [
+    "F-1639",
+    "F-1640",
+    "F-1641",
+    "F-1642",
+    "F-1643",
+    "F-1644",
+    "F-1645",
+    "F-1646",
+    "F-1648",
+    "F-1649",
+    "F-1650",
+    "F-1651",
+    "F-1652",
+    "F-1653",
+    "F-1654"
+   ],
+   "triples": 19,
+   "sin_aporte": [],
+   "notas": "Fuentes de la Ficha y el Manifiesto de Behavioral Design (2026-12-28). F-1647 (Nudge, libro de 2008) no tiene texto abierto: no entra al grafo."
   }
  ],
  "discrepancias": [
@@ -3872,6 +3895,14 @@
    "detalle": "El nodo dice que la empresa reconoce que el Modo IA rinde menos por consulta; el anexo 99.1 no lo dice (puede venir de la llamada con analistas).",
    "estado": "abierta",
    "resolucion": ""
+  },
+  {
+   "fecha": "2026-12-28",
+   "f": "F-1643",
+   "campo": "cifra",
+   "detalle": "El documento de trabajo de 2001 llega a 11,6% en tres aumentos; el 13,6% de la ficha es de la versión publicada (2004) con cuatro aumentos.",
+   "estado": "cerrada",
+   "resolucion": "Se citan ambas con su versión en el nodo."
   }
  ],
  "resoluciones": [

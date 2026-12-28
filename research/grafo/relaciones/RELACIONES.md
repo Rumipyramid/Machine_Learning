@@ -8,33 +8,33 @@
 
 | | |
 |---|---|
-| Fuentes procesadas | **1160 de 1535** (75.6%) |
+| Fuentes procesadas | **1175 de 1535** (76.5%) |
 | …del cerebro de diseño (citadas en el node) | 466 de 534 |
-| …por rigor | A 376/485 · B 218/296 · C 256/377 · D 249/308 · E 46/51 |
-| Barridos | 136 |
-| Entidades | 2343 |
-| Relaciones | 2446 |
-| Nivel de lectura | abstract 1441 · ficha 954 · completa 51 |
-| Fuerza de las afirmaciones | descriptiva 1405 · observacional 379 · causal 342 · teorica 320 |
+| …por rigor | A 379/485 · B 225/296 · C 261/377 · D 249/308 · E 46/51 |
+| Barridos | 137 |
+| Entidades | 2365 |
+| Relaciones | 2465 |
+| Nivel de lectura | abstract 1445 · ficha 954 · completa 66 |
+| Fuerza de las afirmaciones | descriptiva 1410 · observacional 384 · causal 345 · teorica 326 |
 
 ## 2. Relaciones por tipo
 
 | Relación | Clase | n |
 |---|---|---|
-| `tiene_limite` | metodo | 513 |
-| `aumenta` | efecto | 328 |
-| `aplica_a` | estructura | 270 |
-| `asocia_con` | efecto | 251 |
+| `tiene_limite` | metodo | 518 |
+| `aumenta` | efecto | 332 |
+| `aplica_a` | estructura | 272 |
+| `asocia_con` | efecto | 253 |
 | `reduce` | efecto | 205 |
-| `respalda` | evidencia | 159 |
-| `es_tipo_de` | estructura | 129 |
-| `parte_de` | estructura | 108 |
+| `respalda` | evidencia | 160 |
+| `es_tipo_de` | estructura | 130 |
+| `parte_de` | estructura | 110 |
 | `refuta` | evidencia | 107 |
 | `mide` | metodo | 105 |
 | `origina_en` | metodo | 102 |
 | `contradice` | evidencia | 74 |
-| `modera` | efecto | 69 |
-| `media` | efecto | 26 |
+| `modera` | efecto | 70 |
+| `media` | efecto | 27 |
 
 ## 3. Convergencias: entidades sostenidas por ≥2 fuentes
 
@@ -148,6 +148,7 @@
 | Conductas de salud (dejar de fumar, actividad física, adherencia) | F-99, F-100, F-638, F-1042 |
 | Carga cognitiva sobre la memoria de trabajo | F-228, F-513, F-668, F-682 |
 | Confianza del consumidor en la aseguradora | F-334, F-335, F-336, F-356 |
+| Opción por defecto (default) | F-21, F-337, F-910, F-1642 |
 | ML + interpretación humana para generar hipótesis conductuales | F-566, F-567, F-569, F-570 |
 | Experiencia y habilidad previa del trabajador | F-580, F-582, F-584, F-936 |
 | Loss ratio bruto de Lemonade (60% en el 2T 2026; 67% un año antes) | F-189, F-509, F-510, F-636 |
@@ -211,6 +212,7 @@
 | La causa #1 de desconfianza en seguros es la falta de información | F-177, F-486, F-799 |
 | Calificación de calidad y confianza de la IA | F-488, F-500, F-501 |
 | Alfabetización en IA (intervención ligera) | F-401, F-494, F-500 |
+| Efecto de nudges a escala (~1,4 pp) | F-21, F-968, F-1648 |
 | Determinantes de la automedicación | F-36, F-37, F-38 |
 | Marcos de evaluación de efectividad e implementación | F-53, F-54, F-64 |
 | IA clínica | F-56, F-57, F-62 |
@@ -224,7 +226,6 @@
 | Número ancla visible antes de juzgar un precio | F-175, F-220, F-713 |
 | Disposición a comprar | F-176, F-253, F-518 |
 | Efecto dotación (se pide más por vender que lo que se paga por comprar) | F-223, F-573, F-721 |
-| Opción por defecto (default) | F-21, F-337, F-910 |
 | Sobreajuste: el modelo responde a la forma de la tarea, no a su significado | F-564, F-576, F-1112 |
 | Sensibilidad a la redacción del prompt e inestabilidad en el tiempo | F-551, F-552, F-554 |
 | Retrato erróneo y aplanamiento de grupos demográficos por el LLM | F-549, F-553, F-604 |
@@ -233,6 +234,7 @@
 | Asistente conversacional de IA generativa para agentes de soporte | F-580, F-888, F-889 |
 | Crecimiento de ventas | F-178, F-376, F-514 |
 | Publicidad personalizada (frente a genérica) | F-253, F-518, F-519 |
+| Comprensión del seguro de vida temporal | F-22, F-231, F-1652 |
 | Proyecciones de empleo del BLS 2024-2034 | F-308, F-309, F-310 |
 | Un exit mide la transacción, no la rentabilidad operativa | F-114, F-451, F-452 |
 | Diseño escalonado aleatorizado por clusters (stepped-wedge) | F-58, F-59, F-646 |
@@ -320,6 +322,7 @@
 | Nota de prensa de Wellesley College (2024) sobre microtúbulos y anestesia | F-838, F-839, F-842 |
 | No hay medición ni evidencia de cómputo cuántico en microtúbulos (el encuadre cuántico es interpretación) | F-838, F-843, F-846 |
 | Eco de una sola nota de prensa replicada en muchos medios (churnalism), no cobertura independiente | F-839, F-840, F-850 |
+| Hallazgo sin replicación independiente | F-843, F-1640, F-1641 |
 | Salida de la disputa entre teorías de la conciencia a la prensa generalista | F-847, F-848, F-851 |
 | Colaboración adversarial Cogitate (Nature, 30-04-2025) | F-849, F-850, F-851 |
 | Cobertura en prensa del estudio Cogitate (2025) | F-849, F-850, F-851 |
@@ -355,6 +358,8 @@
 | Búsquedas por usuario en el buscador | F-1624, F-1630, F-1638 |
 | Parte de las visitas a sitios que llega desde chatbots | F-1625, F-1626, F-1627 |
 | Uso de IA para informarse o comprar un seguro | F-1633, F-1634, F-1635 |
+| Equipo de ciencias del comportamiento dentro de un gobierno | F-1649, F-1650, F-1654 |
+| Escalar una intervención probada | F-1650, F-1651, F-1654 |
 | Efectividad de diseño industrial | F-237, F-997 |
 | Firmas públicas de EE.UU. (n=1.659, 1980-2015) | F-237, F-238 |
 | Susceptibilidad a dark patterns | F-241, F-251 |
@@ -399,7 +404,6 @@
 | Comprensión del plan de salud | F-6, F-7 |
 | Divulgación clara y saliente de un producto financiero | F-9, F-10 |
 | Los mandatos de 'explicar mejor' fracasan sistemáticamente | F-9, F-10 |
-| Efecto de nudges a escala (~1,4 pp) | F-21, F-968 |
 | Diseño híbrido efectividad-implementación tipo 2 | F-54, F-55 |
 | Silent trial / modo sombra | F-56, F-57 |
 | Primas netas del sistema peruano en el 1S 2026 (+1,1%) | F-506, F-1054 |
@@ -438,7 +442,6 @@
 | Resultados individuales y organizacionales de un proyecto de design thinking | F-524, F-989 |
 | Tamaño de la firma | F-446, F-525 |
 | Edad del consumidor | F-7, F-35 |
-| Comprensión del seguro de vida temporal | F-22, F-231 |
 | Medición de la economía del diseño del Reino Unido (GVA y empleo) | F-263, F-998 |
 | Tamaño de la economía del diseño del Reino Unido | F-263, F-998 |
 | Homogeneización de las salidas de los LLMs (pérdida de diversidad) | F-285, F-894 |
@@ -741,12 +744,15 @@
 | Mecánicas de colaboración y reto en compra grupal en línea | F-1086, F-1106 |
 | Precios diferenciados para miembros en supermercados del Reino Unido (Clubcard/Nectar) | F-1093, F-1094 |
 | Saldo de ahorro | F-1562, F-1563 |
+| Compra simulada, no real | F-1565, F-1652 |
 | Barrera de primavera boreal en la predicción de ENSO | F-1594, F-1595 |
 | Lluvias y crecidas sobre lo normal en la costa en el verano de 2027 | F-1601, F-1602 |
 | Impacto de El Niño en el PBI e inflación del Perú en 2027 | F-1603, F-1605 |
 | Clics desde el buscador hacia los sitios | F-1620, F-1628 |
 | Las consultas a Google crecen al ritmo más alto en cinco años | F-1622, F-1623 |
 | Personas en Perú que usan herramientas de IA (16,3%) | F-1626, F-1636 |
+| Kit BASIC de la OCDE para aplicar ciencias del comportamiento | F-1639, F-1646 |
+| Equipo de ciencias del comportamiento dentro de una empresa | F-1644, F-1653 |
 
 ## 4. Tensiones declaradas (`contradice` / `refuta`)
 
@@ -1678,6 +1684,8 @@
   - *Resolución:* Cambiar título o enlace de la ficha requiere autorización.
 - ⚠️ **F-1621** (2026-12-28, abierta): El nodo cita 44% que usó ChatGPT; lo leído de Pew 2026 da 49% que usa chatbots y 42% para buscar información.
 - ⚠️ **F-1623** (2026-12-28, abierta): El nodo dice que la empresa reconoce que el Modo IA rinde menos por consulta; el anexo 99.1 no lo dice (puede venir de la llamada con analistas).
+- ✅ **F-1643** (2026-12-28, cerrada): El documento de trabajo de 2001 llega a 11,6% en tres aumentos; el 13,6% de la ficha es de la versión publicada (2004) con cuatro aumentos.
+  - *Resolución:* Se citan ambas con su versión en el nodo.
 
 ## 7. Registro de barridos
 
@@ -1819,6 +1827,7 @@
 | 2026-12-28 | F-1561, F-1562, F-1563, F-1564, F-1565, F-1566 | 10 | – | Lectura a fondo (2026-12-28). Completas: F-1562 (versión CEPR 2010), F-1563 (documento de trabajo 2016), F-1565, F-1566 (artículo; gráficos no leídos). Solo resumen: F-1561 (texto tras pago). Ficha: F |
 | 2026-12-28 | F-1590, F-1591, F-1592, F-1593, F-1594, F-1595, F-1596, F-1597, F-1598, F-1599, F-1600, F-1601, F-1602, F-1603, F-1604, F-1605 | 17 | – | Lectura a fondo de las fichas de El Niño (2026-12-28). Completas: F-1590, F-1592, F-1595, F-1596, F-1597, F-1599, F-1600, F-1604 (comunicado de enero), F-1605. Resumen: F-1593, F-1602. Solo ficha (no  |
 | 2026-12-28 | F-1620, F-1621, F-1622, F-1623, F-1624, F-1625, F-1626, F-1627, F-1628, F-1629, F-1630, F-1631, F-1632, F-1633, F-1634, F-1635, F-1636, F-1637, F-1638 | 19 | – | Lectura a fondo de las fichas de IA y buscadores (2026-12-28). No abrieron: F-1622 (cifra del 10-K), F-1633 (J.D. Power). Solo resumen: F-1630 (nota de UCLA), F-1632 (arXiv). |
+| 2026-12-28 | F-1639, F-1640, F-1641, F-1642, F-1643, F-1644, F-1645, F-1646, F-1648, F-1649, F-1650, F-1651, F-1652, F-1653, F-1654 | 19 | – | Fuentes de la Ficha y el Manifiesto de Behavioral Design (2026-12-28). F-1647 (Nudge, libro de 2008) no tiene texto abierto: no entra al grafo. |
 
 ---
 *Visor: `relaciones.html` · datos: `relaciones.json` · siguiente lote: `python research/grafo/relaciones/relaciones.py next`*

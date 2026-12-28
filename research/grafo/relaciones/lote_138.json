@@ -1,0 +1,320 @@
+{
+ "fecha": "2026-12-28",
+ "f_ids": [
+  "F-1639",
+  "F-1640",
+  "F-1641",
+  "F-1642",
+  "F-1643",
+  "F-1644",
+  "F-1645",
+  "F-1646",
+  "F-1648",
+  "F-1649",
+  "F-1650",
+  "F-1651",
+  "F-1652",
+  "F-1653",
+  "F-1654"
+ ],
+ "entidades": [
+  {
+   "id": "marco_com_b",
+   "nombre": "Modelo COM-B y rueda del cambio de conducta",
+   "tipo": "concepto"
+  },
+  {
+   "id": "marco_east",
+   "nombre": "Marco EAST: fácil, atractivo, social y oportuno",
+   "tipo": "concepto"
+  },
+  {
+   "id": "modelo_fogg",
+   "nombre": "Modelo de conducta de Fogg (motivación, capacidad, disparador)",
+   "tipo": "concepto"
+  },
+  {
+   "id": "kit_basic_ocde",
+   "nombre": "Kit BASIC de la OCDE para aplicar ciencias del comportamiento",
+   "tipo": "concepto"
+  },
+  {
+   "id": "guia_etica_ciencias_conducta",
+   "nombre": "Guía ética para intervenciones conductuales",
+   "tipo": "concepto"
+  },
+  {
+   "id": "participacion_plan_jubilacion",
+   "nombre": "Participación en el plan de jubilación",
+   "tipo": "resultado"
+  },
+  {
+   "id": "inercia",
+   "nombre": "Inercia: quedarse con lo que viene dado",
+   "tipo": "constructo"
+  },
+  {
+   "id": "ahorra_mas_manana",
+   "nombre": "Ahorra más mañana (compromiso con aumentos futuros)",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "tasa_ahorro_jubilacion",
+   "nombre": "Tasa de ahorro para la jubilación",
+   "tipo": "resultado"
+  },
+  {
+   "id": "consentimiento_presunto_organos",
+   "nombre": "Consentimiento presunto para donar órganos",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "donaciones_organos_reales",
+   "nombre": "Donaciones de órganos efectivas",
+   "tipo": "resultado"
+  },
+  {
+   "id": "lim_sin_grupo_aleatorio",
+   "nombre": "Sin grupo de control aleatorio",
+   "tipo": "limitacion"
+  },
+  {
+   "id": "lim_compra_simulada",
+   "nombre": "Compra simulada, no real",
+   "tipo": "limitacion"
+  },
+  {
+   "id": "lim_cifras_reportadas_empresa",
+   "nombre": "Cifras reportadas por la propia empresa",
+   "tipo": "limitacion"
+  },
+  {
+   "id": "c_ciencia_conducta_como_lente",
+   "nombre": "La ciencia del comportamiento debe usarse como lente de toda la organización, no como herramienta de especialistas",
+   "tipo": "afirmacion"
+  },
+  {
+   "id": "infraestructura_eleccion",
+   "nombre": "Infraestructura de la elección (condiciones del sistema que hacen funcionar un empujón)",
+   "tipo": "concepto"
+  },
+  {
+   "id": "preregistro_analisis",
+   "nombre": "Preregistro del diseño y el análisis antes de ver los datos",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "equipo_conductual_gobierno",
+   "nombre": "Equipo de ciencias del comportamiento dentro de un gobierno",
+   "tipo": "organizacion"
+  },
+  {
+   "id": "equipo_conductual_empresa",
+   "nombre": "Equipo de ciencias del comportamiento dentro de una empresa",
+   "tipo": "organizacion"
+  },
+  {
+   "id": "minedulab",
+   "nombre": "MineduLAB, laboratorio del Ministerio de Educación del Perú",
+   "tipo": "organizacion"
+  },
+  {
+   "id": "escalamiento_intervencion",
+   "nombre": "Escalar una intervención probada",
+   "tipo": "resultado"
+  },
+  {
+   "id": "visuales_faq_calculadora_seguro",
+   "nombre": "Preguntas frecuentes, visuales y calculadoras en la compra de seguro",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "lenguaje_simple",
+   "nombre": "Lenguaje simple",
+   "tipo": "intervencion"
+  }
+ ],
+ "triples": [
+  {
+   "s": "marco_com_b",
+   "p": "es_tipo_de",
+   "o": "kit_basic_ocde",
+   "f": "F-1639",
+   "apoyo": "COM-B: capacidad, oportunidad y motivación; la rueda suma nueve tipos de intervención y siete de política, a partir de 19 marcos. Dos evaluadores coincidieron en 79% y 88% al codificar estrategias.",
+   "lectura": "completa",
+   "fuerza": "teorica"
+  },
+  {
+   "s": "marco_east",
+   "p": "tiene_limite",
+   "o": "sin_replicacion",
+   "f": "F-1640",
+   "apoyo": "EAST resume cómo empujar una conducta (fácil, atractiva, social, oportuna); la guía dice que no reemplaza entender el contexto ni medir.",
+   "lectura": "completa",
+   "fuerza": "teorica"
+  },
+  {
+   "s": "modelo_fogg",
+   "p": "tiene_limite",
+   "o": "sin_replicacion",
+   "f": "F-1641",
+   "apoyo": "Motivación, capacidad y disparador en el mismo momento; el artículo de 2009 lo presenta como modelo para diseñar tecnología persuasiva, sin prueba empírica.",
+   "lectura": "abstract",
+   "fuerza": "teorica"
+  },
+  {
+   "s": "default_nudge",
+   "p": "aumenta",
+   "o": "participacion_plan_jubilacion",
+   "f": "F-1642",
+   "apoyo": "Con inscripción automática, la participación de los nuevos fue 86% frente a 37% con antigüedad similar antes del cambio.",
+   "lectura": "completa",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "inercia",
+   "p": "media",
+   "o": "default_nudge",
+   "f": "F-1642",
+   "apoyo": "61% de los nuevos quedó en la tasa (3%) y el fondo por defecto, combinación que antes elegía 1%; los autores lo atribuyen a la inercia y a leer el defecto como consejo.",
+   "lectura": "completa",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "ahorra_mas_manana",
+   "p": "aumenta",
+   "o": "tasa_ahorro_jubilacion",
+   "f": "F-1643",
+   "apoyo": "Quienes se sumaron pasaron de 3,5% a 11,6% de ahorro en tres aumentos (13,6% con cuatro, versión publicada); 78% aceptó y ~80% siguió.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "ahorra_mas_manana",
+   "p": "tiene_limite",
+   "o": "lim_sin_grupo_aleatorio",
+   "f": "F-1643",
+   "apoyo": "No fue un experimento aleatorio: los empleados eligieron su grupo.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "c_ciencia_conducta_como_lente",
+   "p": "respalda",
+   "o": "equipo_conductual_empresa",
+   "f": "F-1644",
+   "apoyo": "Hallsworth propone diez cambios: lente y no herramienta, integrar en la organización, ver el sistema, replicar y predecir antes de medir.",
+   "lectura": "completa",
+   "fuerza": "teorica"
+  },
+  {
+   "s": "consentimiento_presunto_organos",
+   "p": "aumenta",
+   "o": "donaciones_organos_reales",
+   "f": "F-1645",
+   "apoyo": "El consentimiento presunto sube mucho el consentimiento declarado, pero las donaciones efectivas suben ~30% en promedio, con mucha variación; Chile bajó tras el cambio.",
+   "lectura": "completa",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "kit_basic_ocde",
+   "p": "parte_de",
+   "o": "guia_etica_ciencias_conducta",
+   "f": "F-1646",
+   "apoyo": "BASIC: conducta, análisis, estrategias, intervención y cambio; cada etapa trae guía ética (transparencia, salida, consentimiento, preregistro, reportar lo que no funcionó).",
+   "lectura": "completa",
+   "fuerza": "teorica"
+  },
+  {
+   "s": "infraestructura_eleccion",
+   "p": "modera",
+   "o": "efecto_nudge_escala",
+   "f": "F-1648",
+   "apoyo": "Schmidt propone diseñar las condiciones del sistema que hacen funcionar o fallar un empujón, con un modelo de cinco piezas (SPACE).",
+   "lectura": "completa",
+   "fuerza": "teorica"
+  },
+  {
+   "s": "preregistro_analisis",
+   "p": "parte_de",
+   "o": "equipo_conductual_gobierno",
+   "f": "F-1649",
+   "apoyo": "La Oficina de Ciencias de la Evaluación de EE. UU. preregistra diseño y análisis antes de ver los datos.",
+   "lectura": "completa",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "equipo_conductual_gobierno",
+   "p": "asocia_con",
+   "o": "escalamiento_intervencion",
+   "f": "F-1650",
+   "apoyo": "ideas42 trabajó con Nueva York y Chicago en cinco etapas (definir, diagnosticar, diseñar, probar, escalar); reporta casi 50 proyectos, varios sin efecto.",
+   "lectura": "completa",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "minedulab",
+   "p": "aplica_a",
+   "o": "escalamiento_intervencion",
+   "f": "F-1651",
+   "apoyo": "MineduLAB, dentro del Ministerio de Educación desde 2014, prueba al azar mejoras de bajo costo con datos administrativos; escaló 'Decidiendo para un Futuro Mejor' a más de 2.000 colegios.",
+   "lectura": "completa",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "visuales_faq_calculadora_seguro",
+   "p": "aumenta",
+   "o": "comprension_seguro_vida",
+   "f": "F-1652",
+   "apoyo": "RGA (4.006 personas, al azar): preguntas frecuentes y visuales subieron la comprensión 21% y calculadoras 28%; el lenguaje simple solo no la mejoró.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "lenguaje_simple",
+   "p": "asocia_con",
+   "o": "comprension_seguro_vida",
+   "f": "F-1652",
+   "apoyo": "El lenguaje simple solo no mejoró la comprensión en recorridos simulados de compra de seguro de vida.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "visuales_faq_calculadora_seguro",
+   "p": "tiene_limite",
+   "o": "lim_compra_simulada",
+   "f": "F-1652",
+   "apoyo": "Recorridos simulados; la autora advierte que comprender no es comprar.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "equipo_conductual_empresa",
+   "p": "tiene_limite",
+   "o": "lim_cifras_reportadas_empresa",
+   "f": "F-1653",
+   "apoyo": "El equipo del Commonwealth Bank (~25 personas, 35 investigadores de 8 universidades) está en ciencia de decisiones junto a IA y datos; sus cifras de impacto las reporta el banco.",
+   "lectura": "completa",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "equipo_conductual_gobierno",
+   "p": "aplica_a",
+   "o": "escalamiento_intervencion",
+   "f": "F-1654",
+   "apoyo": "El grupo del BID trabaja con gobiernos de más de 20 países de la región.",
+   "lectura": "abstract",
+   "fuerza": "descriptiva"
+  }
+ ],
+ "discrepancias": [
+  {
+   "f": "F-1643",
+   "campo": "cifra",
+   "detalle": "El documento de trabajo de 2001 llega a 11,6% en tres aumentos; el 13,6% de la ficha es de la versión publicada (2004) con cuatro aumentos.",
+   "estado": "cerrada",
+   "resolucion": "Se citan ambas con su versión en el nodo."
+  }
+ ],
+ "notas": "Fuentes de la Ficha y el Manifiesto de Behavioral Design (2026-12-28). F-1647 (Nudge, libro de 2008) no tiene texto abierto: no entra al grafo."
+}

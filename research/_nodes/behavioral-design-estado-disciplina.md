@@ -4,7 +4,7 @@
 
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-07-12 · Última actualización: 2026-10-12 · Versión: v1.1
+> Fecha de elaboración: 2026-07-12 · Última actualización: 2026-12-28 (marcos clásicos y equipos de referencia, F-1639 a F-1654); 2026-10-12 · Versión: v1.1
 > (migrado desde `research/behavioral_design_360.md` a Many Brains, sin cambios de fondo)
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio)
 > Pregunta: **¿cómo le va al behavioral design como disciplina y mercado, y qué se
@@ -175,6 +175,49 @@ siga vendiendo "el nudge universal" está una década atrás.
 
 ### Actualización 2026-10-12: simplificar trámites en el sector público
 Nueva evidencia sobre intervenciones públicas (detalle en el nodo de diseño e innovación, §17). Simplificar una carta subió 11% la inscripción en un seguro de salud subsidiado en EE.UU., más que cualquier recordatorio (F-947). En cambio, seis experimentos con cartas para cobrar un crédito tributario no tuvieron efecto (F-949). En Lima, un experimento con cartas de impuesto predial encontró que el recordatorio simple y la norma social aumentaron el pago (F-955). La lección para seguros: simplificar la comunicación es lo más probado, pero no vence el freno del precio.
+
+### Actualización 2026-12-28: marcos clásicos y cómo trabajan otros equipos
+
+*Origen: fuentes de la Ficha y el Manifiesto de Behavioral Design (pedido de Alejandro), verificadas contra su original y
+leídas a fondo. Fuentes F-1639 a F-1654; el caso de iptiQ quedó en el archivo social (N-16) porque sus cifras son de la
+propia empresa.*
+
+**Los marcos de trabajo.** COM-B dice que una conducta necesita capacidad, oportunidad y motivación; alrededor, la rueda
+del cambio de conducta ofrece nueve tipos de intervención y siete de política. Salió de revisar 19 marcos, y al usarlo
+para codificar dos estrategias de salud dos evaluadores coincidieron en 79% y 88% [F-1639]. EAST resume cómo empujar una
+conducta: hacerla fácil, atractiva, social y oportuna; la propia guía dice que no basta sin entender el contexto y medir
+[F-1640]. El modelo de Fogg (motivación, capacidad y un disparador en el mismo momento) es una propuesta sin prueba
+empírica en el artículo original [F-1641]. El kit BASIC de la OCDE ordena el proceso en cinco etapas (conducta, análisis,
+estrategias, intervención y cambio) y trae una guía ética por etapa: transparencia, salida para quien no quiera
+participar, consentimiento, preregistro y reportar también lo que no funcionó [F-1646].
+
+**La evidencia de origen de la opción por defecto.** Al pasar de inscribirse por decisión propia a quedar inscrito, la
+participación en el plan de jubilación subió de 37% a 86% en empleados con poca antigüedad, y 61% de los nuevos quedó
+en la tasa y el fondo por defecto, que antes elegía 1% [F-1642]. Ahorra más mañana, que compromete de antemano parte de
+los aumentos de sueldo, subió el ahorro de 3,5% a 11,6% en tres aumentos (13,6% en la versión publicada, con cuatro),
+pero sin grupo de control aleatorio [F-1643]. Y la corrección necesaria: el consentimiento presunto en donación de
+órganos sube mucho el consentimiento declarado, pero las donaciones reales suben ~30% en promedio, con mucha variación,
+y Chile bajó tras cambiar la regla; la opción por defecto es un factor entre varios [F-1645].
+
+**Hacia dónde va la disciplina.** Hallsworth propone diez cambios: usar la ciencia del comportamiento como lente y no
+como herramienta de especialistas, integrarla en la organización, ver el sistema, replicar y predecir antes de medir
+[F-1644]. Schmidt pide diseñar la «infraestructura de la elección», las condiciones del sistema que hacen que un empujón
+funcione o no, con un modelo de cinco piezas (SPACE) [F-1648]. Ambos son propuestas, no efectos medidos.
+
+**Cómo trabajan otros equipos.**
+- **Gobierno:** la Oficina de Ciencias de la Evaluación de EE. UU. preregistra el diseño y el análisis antes de ver los
+  datos [F-1649]. Los equipos de diseño conductual de ideas42 en Nueva York y Chicago siguen cinco etapas (definir,
+  diagnosticar, diseñar, probar y escalar) y reportan casi 50 proyectos, varios sin efecto [F-1650]. MineduLAB, dentro
+  del Ministerio de Educación del Perú desde 2014, prueba al azar mejoras de bajo costo con datos administrativos y
+  escaló «Decidiendo para un Futuro Mejor» a más de 2.000 colegios [F-1651]. El grupo del BID trabaja con gobiernos de
+  más de 20 países de la región [F-1654].
+- **Empresas:** el equipo del Commonwealth Bank (unas 25 personas, con 35 investigadores de 8 universidades) está en el
+  área de ciencia de decisiones, junto a IA y datos, y prioriza problemas de negocio claros [F-1653]. En seguros, RGA
+  probó al azar con 4.006 personas recorridos simulados de compra de seguro de vida: el lenguaje simple solo no mejoró
+  la comprensión; preguntas frecuentes y visuales la subieron 21% y calculadoras 28% [F-1652]. Es compra simulada y la
+  autora advierte que comprender no es comprar.
+- **Lo que no se sostiene:** las cifras del estudio de caso de iptiQ no se pueden atribuir: el documento trae seis
+  números sin decir cuál va con cuál resultado, ni muestra ni periodo [N-16].
 
 ## 📱 Pista social/mediática (gossiper)
 
