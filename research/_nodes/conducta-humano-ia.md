@@ -1,7 +1,7 @@
 # Conducta humano-IA: cómo la IA cambia lo que la gente decide, cree y deja de pensar
 
 > Documento de investigación **acumulativo**. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-02 · Última actualización: 2026-12-28 (lectura completa de F-242; 2026-12-25: resumen ejecutivo rehecho con la iteración 3) · Versión: **v1.1 (iteración 2; lectura a fondo de persuasión 2026-10-03)**
+> Fecha de elaboración: 2026-10-02 · Última actualización: 2026-12-28 (§2.11.1 IA y buscadores por Trinidad, F-1557 a F-1559; lectura completa de F-242; 2026-12-25: resumen ejecutivo rehecho con la iteración 3) · Versión: **v1.1 (iteración 2; lectura a fondo de persuasión 2026-10-03)**
 > Origen: auditoría del Chacal (2026-10-02, apunte: *"la evidencia humano-IA está repartida entre el node conductual y el de diseño"*) + `/trinidad` empírica. **Iteración 2 añade las pistas social y de negocio/legal (§2.8-2.9) y la primera búsqueda adversarial sobre las reglas (§2.10); ambas siguen siendo delgadas (ver §7).**
 > Fuentes en `research/fuentes/codice.md`: ya existentes F-16 a F-27, F-242 a F-246, F-254, F-257, F-401, F-442, F-474 · nuevas: iteración 1 F-488 a F-494 · iteración 2 F-495 a F-503 · iteración 3 (2026-12-08) F-1156 a F-1194 · lectura a fondo 2026-10-03: F-542 · integración 2026-10-11 (informe de viajes de McKinsey y Skift): F-876 a F-879.
 > Pregunta permanente: **¿qué evidencia hay de que la IA cambia la conducta y el juicio de las personas, y cómo debe diseñarse (y auditarse) con eso en mente?**
@@ -119,6 +119,31 @@ El mismo informe deja dos lecciones de diseño:
 - **El "impuesto de reinicio".** Cuando un sistema no recuerda al cliente entre canales, o dentro del mismo canal, lo obliga a empezar de nuevo justo al comprar (F-876; presentado en el Skift Global Forum, F-877). El recorrido ya no es un embudo sino una "órbita": unos 65 puntos de contacto antes de reservar, y el 78% sigue investigando después. El gráfico del recorrido en órbitas y lo que cambia para el diseño están en [[tendencias-diseno-innovacion]] §13.10 (F-880).
 
 **Para seguros (inferencia, no evidencia).** En viajes, una compra frecuente y fácil de deshacer, solo la mitad dejaría que la IA cierre. En seguros, una compra rara, compleja y de largo plazo, la delegación debería ser igual o menor. La IA serviría para informar y comparar, y el cierre seguiría pidiendo una persona o una confirmación explícita. Queda como idea en prueba (HC11).
+
+#### 2.11.1 ¿La IA está reemplazando al buscador? (Trinidad, 2026-12-28)
+
+*Origen: pedido aprobado desde Pregúntale a Mu. Fuentes F-1557 a F-1559; prensa y redes en N-9, N-10 y S-23.*
+
+**La gente no deja el buscador: le hace menos preguntas.** En EE. UU., quienes empezaron a usar un chatbot en 2022-2023
+buscaron igual durante cinco meses y después cerca de 22% menos. Cayeron las búsquedas con preguntas; las que sirven para
+llegar a un sitio conocido se mantuvieron [F-1558]. Con datos de navegación de 2025, las búsquedas por usuario en Google
+cayeron cerca de 20% en un año en EE. UU., pero solo 2% a 3% en Europa, y la búsqueda sigue siendo ~10% de la actividad
+de escritorio [F-1559].
+
+**El resumen con IA dentro del buscador quita más clics que el chatbot.** Con la navegación real de 900 adultos de
+EE. UU. (marzo de 2025), cuando Google mostró un resumen hecho con IA la gente hizo clic en un resultado en 8% de las
+visitas, frente a 15% sin resumen, y cerró la sesión más a menudo (26% frente a 16%) [F-1557]. Las visitas a sitios
+pequeños son las que más caen (41,8% en el estudio de adopción) [F-1558].
+
+**Lo que dicen las empresas va en el otro sentido.** Alphabet dice que sus búsquedas crecen al ritmo más alto en cinco
+años [N-10], y Similarweb, que vende datos de tráfico, dice que 95% de quienes usan ChatGPT siguen usando Google [N-9].
+Son mediciones distintas: más búsquedas totales con menos clics hacia afuera. En redes circula el "dejé Google por la
+IA", sobre todo entre gente de tecnología [S-23].
+
+**Qué cambia para Mu.** La frase "los buscadores se están dejando de usar" exagera: el buscador sigue siendo la puerta de
+entrada, pero responde más y deriva menos. Para una aseguradora, la consecuencia práctica es que menos personas llegan a
+su página desde una pregunta, y que importa más aparecer citado en la respuesta. No hay datos de Perú ni de seguros: todo
+es de EE. UU. y Europa.
 
 ### 2.12 La IA en las finanzas personales: lo que dicen los reguladores (OCDE, 2023-2026)
 La OCDE ve la IA como una nueva puerta de entrada a la información financiera del consumidor, con más riesgos de los que hoy se supervisan bien. Un informe de 2026 encontró que la gente ya usa la IA para informarse, educarse y pedir consejo sobre su dinero. Eso amplía el acceso, pero trae sesgo, respuestas inventadas, influencia comercial, riesgos de privacidad y exclusión. Su efecto sobre el bienestar financiero de largo plazo todavía no se conoce (F-941).

@@ -1,7 +1,7 @@
 # Diseño de producto digital: confrontaciones de hipótesis y evidencia de conversión
 
 > Nodo de dominio del diseño, separado de [[tendencias-diseno-innovacion]] el 2026-10-25 sin cambiar su contenido.
-> Fecha de elaboración: 2026-07-29 (como secciones del nodo principal) · Última actualización: 2026-12-28 (lectura completa de F-910) · Versión: **v1.0 (separación)**
+> Fecha de elaboración: 2026-07-29 (como secciones del nodo principal) · Última actualización: 2026-12-28 (lectura completa de F-910; §15.6 por Trinidad, F-1560 a F-1562) · Versión: **v1.0 (separación)**
 > Contiene las secciones §10, §11, §13, §14 y §15 del nodo principal, con su numeración original para que las referencias como "§11.3" sigan valiendo. Dominio: producto digital e interfaces (iteraciones 2, 3, 5, 6 y 7).
 > La escala de madurez (§5), el tablero de hipótesis (§6), las reglas (§7) y la bitácora (§8) siguen en el nodo principal.
 
@@ -763,6 +763,33 @@ Dos datos del mismo informe le dan escala: unos 65 puntos de contacto antes de r
 - La pista social no pudo medir Reddit ni LinkedIn.
 - Las cifras de Duolingo y Netflix las reporta la propia empresa.
 - Ninguna fuente estudia seguros ni Perú.
+
+### 15.6 🔁 Ampliación (Trinidad, 2026-12-28): metaanálisis de miles de pruebas A/B
+
+*Origen: pedido aprobado desde Pregúntale a Mu porque ninguna fuente citada estudiaba directamente qué cambio de diseño
+sube la conversión o la retención. Fuentes F-1560 a F-1562.*
+
+**Lo que funciona tiene base conductual; lo cosmético casi no mueve nada.** El mayor metaanálisis de pruebas A/B en
+comercio en línea (unas 6.700 pruebas, 2014-2017) midió el ingreso por visitante. Ganaron la escasez, como avisar que
+quedan pocas unidades (+2,9%), la prueba social, como mostrar cuántos compraron (+2,3%), la urgencia con cuenta regresiva
+(+1,5%) y recuperar carritos abandonados (+1,1%). Cambiar colores, botones, llamadas a la acción o rediseñar la página
+dio cerca de cero o algo negativo. Nueve de cada diez pruebas movieron el ingreso menos de 1,2%, para bien o para mal. Las
+pruebas dirigidas a un segmento rindieron unas tres veces más [F-1560]. Es un estudio de la empresa que vende esas pruebas,
+auditado por PwC pero sin arbitraje, y de retail y viajes, no de seguros.
+
+**El lugar del embudo importa.** En 2.732 pruebas de 252 empresas, las promociones de precio rindieron más al inicio del
+recorrido (listados y categorías) y las de envío, al final (producto y pago) [F-1561]. Es un documento de trabajo, leído
+por su resumen.
+
+**Medir bien pesa tanto como el cambio.** Un estudio con 190 pruebas de Zillow (*Marketing Science*, 2026) muestra que las
+métricas de corto plazo predicen el ingreso de largo plazo solo a medias, y que juntar lo aprendido en pruebas anteriores
+acierta más que leer cada prueba sola (91% frente a 81% de decisiones correctas en simulación) [F-1562]. No dice qué
+cambio funciona: dice cómo no engañarse.
+
+**Qué cambia para Mu.** La evidencia directa existe, pero mide efectos chicos (de 1% a 3% del ingreso), en tiendas en
+línea y no en seguros. Lo que más rinde son señales conductuales (escasez, prueba social, urgencia) que también son las
+que más rozan las prácticas engañosas cuando no son ciertas. Retención sigue sin evidencia directa: ninguna de estas
+fuentes la mide.
 
 ## Actualización 2026-10-25: las acusaciones de "AI slop" ya son vigilancia de pertenencia
 
