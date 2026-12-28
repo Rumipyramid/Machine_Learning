@@ -245,7 +245,7 @@ La OCDE ve la IA como una nueva puerta de entrada a la información financiera d
 
 *Origen: Trinidad en modo Mu, a partir de la pregunta "con la aparición de la IA los buscadores se están dejando de usar". Mu tenía respaldo parcial: ninguna fuente citada lo medía directamente. Esta sección junta solo datos medidos; la prensa y las redes quedaron en el archivo social. Ninguna fuente se leyó en texto completo: el entorno no abrió las páginas y todo se leyó por resultados de búsqueda.*
 
-**Respuesta directa.** No en el agregado, sí en una parte del recorrido. El buscador no se está dejando de usar: las consultas a Google crecen al ritmo más alto en cinco años según la empresa (F-1623), los buscadores siguen originando cerca de 91% de las visitas que llegan a los sitios y los chatbots 0,3% (F-1625), y casi todos los usuarios de ChatGPT siguen usando Google (95%, F-1627). Lo que sí cambia es **qué se busca y qué pasa después**: quien adopta un chatbot hace menos búsquedas en forma de pregunta (más de 20% menos, F-1630), y cuando Google responde con un resumen de IA la gente hace muchos menos clics hacia los sitios (8% frente a 15% de las visitas, F-1620; −58% de clics al primer resultado, F-1628). El buscador sobrevive; el clic hacia el sitio que informa es lo que se pierde.
+**Respuesta directa.** No en el agregado, sí en una parte del recorrido. El buscador no se está dejando de usar: las consultas a Google crecen al ritmo más alto en cinco años según la empresa (F-1623), los buscadores siguen originando cerca de 91% de las visitas que llegan a los sitios y los chatbots 0,06% en noviembre de 2026 (F-1625; la versión anterior decía 0,3%), y casi todos los usuarios de ChatGPT siguen usando Google (95%, F-1627). Lo que sí cambia es **qué se busca y qué pasa después**: quien adopta un chatbot hace menos búsquedas en forma de pregunta (más de 20% menos, F-1630), y cuando Google responde con un resumen de IA la gente hace muchos menos clics hacia los sitios (8% frente a 15% de las visitas, F-1620; −58% de clics al primer resultado, F-1628). El buscador sobrevive; el clic hacia el sitio que informa es lo que se pierde.
 
 #### 2.14.1 🔬 Pista empírica
 
@@ -274,7 +274,21 @@ La idea de que "Google está muriendo" está muy instalada en prensa tecnológic
 
 **Para seguros y para Perú (inferencia, no evidencia).** Si la persona se informa con un resumen de IA y no hace clic, la página de la aseguradora deja de ser la primera explicación que lee: la primera la escribe la IA. Eso pesa más en preguntas ("¿qué cubre un seguro oncológico?") que en búsquedas de marca, que no caen (F-1630). En Perú el uso de IA es aún bajo (16%), así que el efecto debería ser menor y más lento que en EE. UU.
 
-#### 2.14.5 Límites
+#### 2.14.5 Lectura a fondo (2026-12-28)
+
+Se abrió cada fuente; estas lecturas corrigen o matizan lo de arriba.
+
+- **Búsquedas por persona: sí bajan en EE. UU.** El enlace de la ficha de SparkToro (F-1624) lleva al informe de agosto de 2025, que mostraba la búsqueda estable (95% la usa cada mes). El informe del cuarto trimestre de 2025, según Search Engine Land (enero de 2026), encontró que las búsquedas en Google por usuario de escritorio cayeron cerca de 20% en un año en EE. UU. y solo 2% a 3% en Europa [N-17]. Google no pierde usuarios: pierde búsquedas repetidas. El punto 1 de la síntesis sigue en pie para el número de personas, no para el número de búsquedas por persona.
+- **Los clics caen también sin resumen de IA.** En el estudio de Seer, la tasa de clic orgánica bajó 41% en consultas sin resumen y cerca de 65% con resumen (F-1629). Ahrefs advierte que su −58% es correlación y depende de un supuesto de base (F-1628).
+- **Uso de chatbots en EE. UU.:** Pew (febrero de 2026, 5.119 adultos) da 49% que usa chatbots y 42% que los usa para buscar información (F-1621). El 44% de ChatGPT que cita el nodo no apareció en lo leído.
+- **Google:** el anexo del tercer trimestre de 2026 confirma +12% en ingresos de búsqueda y la frase sobre el mayor crecimiento de consultas en cinco años; no habla del Modo IA ni de cuánto rinde por consulta (F-1623). El 10-K no dejó leer la cifra de 2025 (F-1622).
+- **El estudio de Georgetown** usa 4.394 adoptantes del panel de Comscore (2023-2024) y concluye que los modelos de lenguaje «todavía no son principalmente sustitutos» de la búsqueda; es un borrador y no establece causa (F-1631).
+- **Seguros:** el 63% de Invoca viene de solo 129 compradores de seguros de EE. UU. (mayo de 2026; 49% en 2025) (F-1634). La Geneva Association encuestó a 6.000 clientes en seis mercados: más de 80% está a favor o neutral con la IA y 68% usó un asistente de IA al comprar, pero no aceptan que decida sola en reclamos graves (F-1635). La nota de J.D. Power no abrió (F-1633).
+- **Perú:** el 16,3% de Osiptel sube a 23% en Lima y baja a 6% en zona rural; 87% de quienes usan IA usan ChatGPT (F-1636). En la medición de Statcounter de septiembre de 2026, ChatGPT tiene 79,4% de las visitas que vienen de chatbots (F-1626).
+- **Brasil y México:** el 53% de L.E.K. viene de una encuesta de PYMNTS sin muestra declarada (F-1637); el 79% de Google y 61% de ChatGPT en México son de Statista, de agosto de 2026 (F-1638).
+- **No se pudo confirmar** el experimento con 95 personas y los tiempos de 11 frente a 19 minutos: solo abrió el resumen, que dice que con ChatGPT tardaron menos, rindieron igual y fallaron en verificar datos (F-1632).
+
+#### 2.14.6 Límites
 
 - **Lectura.** Ninguna fuente se abrió en texto completo; las cifras vienen de resultados de búsqueda y resúmenes. Las de F-1630 vienen de una nota de UCLA, no del artículo.
 - **Medición.** Statcounter y Similarweb miden visitas que llegan a sitios, no preguntas hechas dentro del chatbot: subestiman el uso de la IA que no termina en un clic. Las páginas de Statcounter para Perú no coinciden entre sí.

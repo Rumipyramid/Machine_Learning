@@ -69,6 +69,11 @@
   "nombre": "Acciones de gran capitalización (large-caps) de EE.UU.",
   "tipo": "poblacion"
  },
+ "aceptacion_ia_decisiones_seguro": {
+  "id": "aceptacion_ia_decisiones_seguro",
+  "nombre": "Aceptación de que la IA decida sola en seguros",
+  "tipo": "resultado"
+ },
  "aceptacion_pedido": {
   "id": "aceptacion_pedido",
   "nombre": "Aceptación de un pedido mayor",
@@ -173,6 +178,11 @@
   "id": "adopcion_apps_mhealth",
   "nombre": "Adopción de apps de salud móvil (mHealth)",
   "tipo": "resultado"
+ },
+ "adopcion_chatbot_ia": {
+  "id": "adopcion_chatbot_ia",
+  "nombre": "Empezar a usar un chatbot de IA",
+  "tipo": "intervencion"
  },
  "adopcion_compania_ia": {
   "id": "adopcion_compania_ia",
@@ -1099,6 +1109,11 @@
   "nombre": "Búsquedas de estéticas lo-fi y DIY en Canva",
   "tipo": "resultado"
  },
+ "busquedas_por_usuario": {
+  "id": "busquedas_por_usuario",
+  "nombre": "Búsquedas por usuario en el buscador",
+  "tipo": "resultado"
+ },
  "bvl_acciones": {
   "id": "bvl_acciones",
   "nombre": "Acciones de la Bolsa de Valores de Lima (BVL)",
@@ -1287,6 +1302,11 @@
  "c_burbuja_acciones_ia": {
   "id": "c_burbuja_acciones_ia",
   "nombre": "Las acciones de IA están sobrevaluadas, con riesgo de burbuja",
+  "tipo": "afirmacion"
+ },
+ "c_buscador_se_deja_de_usar": {
+  "id": "c_buscador_se_deja_de_usar",
+  "nombre": "Los buscadores se están dejando de usar por la IA",
   "tipo": "afirmacion"
  },
  "c_caducidad_puntos_sube_compras": {
@@ -2959,6 +2979,11 @@
   "nombre": "Cleo: asistente financiero con IA para la generación Z",
   "tipo": "intervencion"
  },
+ "clics_hacia_sitios": {
+  "id": "clics_hacia_sitios",
+  "nombre": "Clics desde el buscador hacia los sitios",
+  "tipo": "resultado"
+ },
  "cnseg": {
   "id": "cnseg",
   "nombre": "CNseg (Confederação Nacional das Seguradoras, Brasil)",
@@ -3494,6 +3519,11 @@
   "nombre": "Consistencia de la interfaz entre ejecuciones",
   "tipo": "resultado"
  },
+ "consultas_google_crecen": {
+  "id": "consultas_google_crecen",
+  "nombre": "Las consultas a Google crecen al ritmo más alto en cinco años",
+  "tipo": "afirmacion"
+ },
  "consumidor_sofisticado_inercia": {
   "id": "consumidor_sofisticado_inercia",
   "nombre": "Consumidor que anticipa su propia inercia y evita la renovación automática",
@@ -3862,6 +3892,11 @@
  "cuota_billetera_supermercado": {
   "id": "cuota_billetera_supermercado",
   "nombre": "Cuota de gasto (share of wallet) en cadenas de supermercado",
+  "tipo": "metrica"
+ },
+ "cuota_trafico_chatbots": {
+  "id": "cuota_trafico_chatbots",
+  "nombre": "Parte de las visitas a sitios que llega desde chatbots",
   "tipo": "metrica"
  },
  "cupon_push_vs_pull": {
@@ -4468,6 +4503,11 @@
   "id": "distribucion_seguros_latam",
   "nombre": "Distribución de seguros en América Latina (canales)",
   "tipo": "concepto"
+ },
+ "diversidad_sitios_visitados": {
+  "id": "diversidad_sitios_visitados",
+  "nombre": "Cantidad de sitios distintos visitados",
+  "tipo": "resultado"
  },
  "divulgacion_audiovisual_orch_or": {
   "id": "divulgacion_audiovisual_orch_or",
@@ -6919,6 +6959,11 @@
   "nombre": "Compra simulada: no mide conducta real",
   "tipo": "limitacion"
  },
+ "lim_correlacion_no_causa": {
+  "id": "lim_correlacion_no_causa",
+  "nombre": "Asociación, no efecto causal",
+  "tipo": "limitacion"
+ },
  "lim_dato_propietario_no_auditable": {
   "id": "lim_dato_propietario_no_auditable",
   "nombre": "Dato sobre base o estudio propietario no auditable",
@@ -6947,6 +6992,11 @@
  "lim_literatura_fragmentada_genui_nocode": {
   "id": "lim_literatura_fragmentada_genui_nocode",
   "nombre": "Literatura fragmentada: usabilidad y accesibilidad se estudian por separado, sin coherencia estetica ni estabilidad prompt-salida",
+  "tipo": "limitacion"
+ },
+ "lim_muestra_chica_proveedor": {
+  "id": "lim_muestra_chica_proveedor",
+  "nombre": "Muestra chica de una empresa que vende el servicio",
   "tipo": "limitacion"
  },
  "lim_muestra_conveniencia": {
@@ -9079,6 +9129,11 @@
   "nombre": "Pronósticos de El Niño con modelos estadísticos y dinámicos",
   "tipo": "intervencion"
  },
+ "pronostico_oficial_enso_dic_2026": {
+  "id": "pronostico_oficial_enso_dic_2026",
+  "nombre": "Pronósticos oficiales de ENSO de noviembre-diciembre de 2026 (NOAA, OMM, BoM)",
+  "tipo": "resultado"
+ },
  "pronostico_triple_i_milliman_2025": {
   "id": "pronostico_triple_i_milliman_2025",
   "nombre": "Pronóstico Triple-I/Milliman del mercado P/C (ene-2025)",
@@ -9728,6 +9783,11 @@
   "id": "resultados_negocio_percibidos",
   "nombre": "Resultados de negocio atribuidos a la madurez de diseño (ahorro, ingresos, marca)",
   "tipo": "resultado"
+ },
+ "resumen_ia_buscador": {
+  "id": "resumen_ia_buscador",
+  "nombre": "Resumen hecho con IA en la página de resultados del buscador",
+  "tipo": "intervencion"
  },
  "resumen_motor_busqueda": {
   "id": "resumen_motor_busqueda",
@@ -10984,6 +11044,11 @@
   "nombre": "Tiempo sentado durante la jornada laboral",
   "tipo": "resultado"
  },
+ "tiempo_tarea_busqueda": {
+  "id": "tiempo_tarea_busqueda",
+  "nombre": "Tiempo para resolver tareas de búsqueda",
+  "tipo": "resultado"
+ },
  "tiempo_vida_entrelazamiento": {
   "id": "tiempo_vida_entrelazamiento",
   "nombre": "Tiempo de vida del entrelazamiento de espines nucleares",
@@ -11154,6 +11219,11 @@
   "nombre": "Uso del celular en la mano al conducir",
   "tipo": "resultado"
  },
+ "uso_chatbot_adultos_eeuu": {
+  "id": "uso_chatbot_adultos_eeuu",
+  "nombre": "Adultos de EE. UU. que usan chatbots (49%, 2026)",
+  "tipo": "resultado"
+ },
  "uso_diario_chatbot": {
   "id": "uso_diario_chatbot",
   "nombre": "Intensidad de uso diario de un chatbot",
@@ -11169,6 +11239,11 @@
   "nombre": "Uso de especialistas y hospitalizaciones",
   "tipo": "resultado"
  },
+ "uso_ia_compra_seguro": {
+  "id": "uso_ia_compra_seguro",
+  "nombre": "Uso de IA para informarse o comprar un seguro",
+  "tipo": "resultado"
+ },
  "uso_ia_en_design_systems": {
   "id": "uso_ia_en_design_systems",
   "nombre": "Uso de IA en el trabajo de design systems (56%; 15% dice cumplir la promesa)",
@@ -11182,6 +11257,11 @@
  "uso_ia_ideas_viaje": {
   "id": "uso_ia_ideas_viaje",
   "nombre": "Uso de la IA para buscar ideas y comparar opciones de viaje",
+  "tipo": "resultado"
+ },
+ "uso_ia_peru": {
+  "id": "uso_ia_peru",
+  "nombre": "Personas en Perú que usan herramientas de IA (16,3%)",
   "tipo": "resultado"
  },
  "uso_ia_trabajador": {
@@ -11624,9 +11704,14 @@
   "nombre": "Design Systems Report de zeroheight (2025-2026, N=294)",
   "tipo": "estudio"
  },
- "pronostico_oficial_enso_dic_2026": {
-  "id": "pronostico_oficial_enso_dic_2026",
-  "nombre": "Pronósticos oficiales de ENSO de noviembre-diciembre de 2026 (NOAA, OMM, BoM)",
+ "clientes_seguros_eeuu": {
+  "id": "clientes_seguros_eeuu",
+  "nombre": "Clientes de seguros de auto y hogar en EE. UU.",
+  "tipo": "poblacion"
+ },
+ "uso_ia_compra_en_linea": {
+  "id": "uso_ia_compra_en_linea",
+  "nombre": "Uso de IA en la última compra en línea",
   "tipo": "resultado"
  }
 }

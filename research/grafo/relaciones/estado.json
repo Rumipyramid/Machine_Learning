@@ -2341,6 +2341,33 @@
    "triples": 17,
    "sin_aporte": [],
    "notas": "Lectura a fondo de las fichas de El Niño (2026-12-28). Completas: F-1590, F-1592, F-1595, F-1596, F-1597, F-1599, F-1600, F-1604 (comunicado de enero), F-1605. Resumen: F-1593, F-1602. Solo ficha (no abrieron): F-1591, F-1594, F-1598 (copia de octubre), F-1601, F-1603."
+  },
+  {
+   "fecha": "2026-12-28",
+   "f_ids": [
+    "F-1620",
+    "F-1621",
+    "F-1622",
+    "F-1623",
+    "F-1624",
+    "F-1625",
+    "F-1626",
+    "F-1627",
+    "F-1628",
+    "F-1629",
+    "F-1630",
+    "F-1631",
+    "F-1632",
+    "F-1633",
+    "F-1634",
+    "F-1635",
+    "F-1636",
+    "F-1637",
+    "F-1638"
+   ],
+   "triples": 19,
+   "sin_aporte": [],
+   "notas": "Lectura a fondo de las fichas de IA y buscadores (2026-12-28). No abrieron: F-1622 (cifra del 10-K), F-1633 (J.D. Power). Solo resumen: F-1630 (nota de UCLA), F-1632 (arXiv)."
   }
  ],
  "discrepancias": [
@@ -3813,6 +3840,38 @@
    "detalle": "El 63% sale de un emparejamiento no aleatorio con 113 viviendas; el nodo lo daba sin esa advertencia.",
    "estado": "cerrada",
    "resolucion": "Advertencia agregada al nodo (2026-12-28)."
+  },
+  {
+   "fecha": "2026-12-28",
+   "f": "F-1625",
+   "campo": "cifra en el nodo",
+   "detalle": "El nodo decía chatbots 0,3% de las visitas; la página da 0,06% en noviembre de 2026 (mundo).",
+   "estado": "cerrada",
+   "resolucion": "Corregido en el nodo (2026-12-28)."
+  },
+  {
+   "fecha": "2026-12-28",
+   "f": "F-1624",
+   "campo": "título y enlace",
+   "detalle": "La ficha dice 'State of Search, cuarto trimestre de 2025' pero el enlace es el artículo de agosto de 2025. El informe del cuarto trimestre (vía Search Engine Land, N-17) muestra -20% de búsquedas por usuario en EE. UU.",
+   "estado": "abierta",
+   "resolucion": "Cambiar título o enlace de la ficha requiere autorización."
+  },
+  {
+   "fecha": "2026-12-28",
+   "f": "F-1621",
+   "campo": "cifra en el nodo",
+   "detalle": "El nodo cita 44% que usó ChatGPT; lo leído de Pew 2026 da 49% que usa chatbots y 42% para buscar información.",
+   "estado": "abierta",
+   "resolucion": ""
+  },
+  {
+   "fecha": "2026-12-28",
+   "f": "F-1623",
+   "campo": "hallazgo en el nodo",
+   "detalle": "El nodo dice que la empresa reconoce que el Modo IA rinde menos por consulta; el anexo 99.1 no lo dice (puede venir de la llamada con analistas).",
+   "estado": "abierta",
+   "resolucion": ""
   }
  ],
  "resoluciones": [

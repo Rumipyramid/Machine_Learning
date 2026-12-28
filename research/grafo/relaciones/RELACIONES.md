@@ -8,29 +8,29 @@
 
 | | |
 |---|---|
-| Fuentes procesadas | **1141 de 1535** (74.3%) |
+| Fuentes procesadas | **1160 de 1535** (75.6%) |
 | …del cerebro de diseño (citadas en el node) | 466 de 534 |
-| …por rigor | A 376/485 · B 213/296 · C 242/377 · D 249/308 · E 46/51 |
-| Barridos | 135 |
-| Entidades | 2326 |
-| Relaciones | 2427 |
-| Nivel de lectura | abstract 1439 · ficha 952 · completa 36 |
-| Fuerza de las afirmaciones | descriptiva 1392 · observacional 375 · causal 340 · teorica 320 |
+| …por rigor | A 376/485 · B 218/296 · C 256/377 · D 249/308 · E 46/51 |
+| Barridos | 136 |
+| Entidades | 2343 |
+| Relaciones | 2446 |
+| Nivel de lectura | abstract 1441 · ficha 954 · completa 51 |
+| Fuerza de las afirmaciones | descriptiva 1405 · observacional 379 · causal 342 · teorica 320 |
 
 ## 2. Relaciones por tipo
 
 | Relación | Clase | n |
 |---|---|---|
-| `tiene_limite` | metodo | 511 |
-| `aumenta` | efecto | 327 |
-| `aplica_a` | estructura | 267 |
-| `asocia_con` | efecto | 247 |
-| `reduce` | efecto | 201 |
-| `respalda` | evidencia | 158 |
+| `tiene_limite` | metodo | 513 |
+| `aumenta` | efecto | 328 |
+| `aplica_a` | estructura | 270 |
+| `asocia_con` | efecto | 251 |
+| `reduce` | efecto | 205 |
+| `respalda` | evidencia | 159 |
 | `es_tipo_de` | estructura | 129 |
 | `parte_de` | estructura | 108 |
+| `refuta` | evidencia | 107 |
 | `mide` | metodo | 105 |
-| `refuta` | evidencia | 103 |
 | `origina_en` | metodo | 102 |
 | `contradice` | evidencia | 74 |
 | `modera` | efecto | 69 |
@@ -103,6 +103,7 @@
 | Ventas e ingresos por cliente en retail | F-1071, F-1072, F-1075, F-1079, F-1080, F-1096 |
 | Programa Starbucks Rewards (rediseños 2016 y 2026) | F-1088, F-1089, F-1090, F-1095, F-1096, F-1097 |
 | Programas de puntos de retail en Latinoamérica (CMR/Fpuntos, Puntos Cencosud, Monedero) | F-1099, F-1100, F-1101, F-1102, F-1103, F-1110 |
+| Empezar a usar un chatbot de IA | F-1624, F-1630, F-1631, F-1636, F-1637, F-1638 |
 | El estándar de reporting se degrada donde hay presión de IA (H16) | F-306, F-322, F-428, F-456, F-527 |
 | Adulación de la IA (sycophancy) | F-488, F-495, F-496, F-501, F-604 |
 | Aversión a la pérdida (la función de valor es más empinada para pérdidas) | F-221, F-578, F-724, F-727, F-1077 |
@@ -134,6 +135,7 @@
 | Frecuencia de compra del cliente en retail | F-1067, F-1070, F-1073, F-1074, F-1083 |
 | Rechazo y quejas públicas de clientes ante cambios del programa (backlash) | F-1087, F-1088, F-1090, F-1091, F-1092 |
 | Acierto del pronóstico de El Niño (inicio, fuerza o fin) | F-1590, F-1591, F-1594, F-1595, F-1604 |
+| Los buscadores se están dejando de usar por la IA | F-1621, F-1622, F-1623, F-1625, F-1627 |
 | Explicabilidad de la IA (explicaciones) | F-242, F-243, F-244, F-246 |
 | Ingresos de Figma Q2 2026 (+48%) | F-303, F-420, F-469, F-527 |
 | ARR de Lovable | F-426, F-427, F-471, F-472 |
@@ -349,6 +351,10 @@
 | Pronósticos de El Niño con modelos estadísticos y dinámicos | F-1590, F-1591, F-1604 |
 | Pronósticos oficiales de ENSO de noviembre-diciembre de 2026 (NOAA, OMM, BoM) | F-1598, F-1599, F-1600 |
 | Fin previsto de El Niño 2026-27 | F-1598, F-1599, F-1600 |
+| Resumen hecho con IA en la página de resultados del buscador | F-1620, F-1628, F-1629 |
+| Búsquedas por usuario en el buscador | F-1624, F-1630, F-1638 |
+| Parte de las visitas a sitios que llega desde chatbots | F-1625, F-1626, F-1627 |
+| Uso de IA para informarse o comprar un seguro | F-1633, F-1634, F-1635 |
 | Efectividad de diseño industrial | F-237, F-997 |
 | Firmas públicas de EE.UU. (n=1.659, 1980-2015) | F-237, F-238 |
 | Susceptibilidad a dark patterns | F-241, F-251 |
@@ -427,6 +433,7 @@
 | Información insuficiente para juzgar a la aseguradora | F-334, F-336 |
 | Predicción de la conducta de participantes no vistos en experimentos | F-563, F-566 |
 | Hipótesis nuevas e interpretables sobre decisiones humanas | F-569, F-570 |
+| Interfaz de chatbot (frente a una GUI clásica) | F-250, F-1632 |
 | Combinación humano-IA frente al mejor de los dos por separado | F-516, F-936 |
 | Resultados individuales y organizacionales de un proyecto de design thinking | F-524, F-989 |
 | Tamaño de la firma | F-446, F-525 |
@@ -737,6 +744,9 @@
 | Barrera de primavera boreal en la predicción de ENSO | F-1594, F-1595 |
 | Lluvias y crecidas sobre lo normal en la costa en el verano de 2027 | F-1601, F-1602 |
 | Impacto de El Niño en el PBI e inflación del Perú en 2027 | F-1603, F-1605 |
+| Clics desde el buscador hacia los sitios | F-1620, F-1628 |
+| Las consultas a Google crecen al ritmo más alto en cinco años | F-1622, F-1623 |
+| Personas en Perú que usan herramientas de IA (16,3%) | F-1626, F-1636 |
 
 ## 4. Tensiones declaradas (`contradice` / `refuta`)
 
@@ -1271,6 +1281,14 @@
 - **Insignias digitales (badges) en programas de retail** —contradice→ **Las mecánicas de gamificación e insignias elevan las ventas de retail de forma consistente** (F-1084, observacional) · **estado: alcance_distinto**
   - Farace et al. (IJM 2025, N=4.896 con PSM): usuarios con y sin insignias no difieren en gasto ni frecuencia; lista de deseos se asoció con menor gasto.
   - *Resolución (2026-11-30):* En retail no hay efecto universal de la gamificación: funciona con estatus competitivo en un centro comercial asiático (F-1071), pero da nulo en publicidad gamificada en supermercado (F-1082) y en insignias simples de un e-tailer europeo (F-1084). Depende de la mecánica y del contexto.
+- **Las consultas a Google crecen al ritmo más alto en cinco años** —refuta→ **Los buscadores se están dejando de usar por la IA** (F-1622, descriptiva) · **estado: abierta**
+  - Según la ficha, los ingresos de búsqueda de Google crecieron 13% en 2025; el 10-K no dejó leer la cifra.
+- **Las consultas a Google crecen al ritmo más alto en cinco años** —refuta→ **Los buscadores se están dejando de usar por la IA** (F-1623, descriptiva) · **estado: abierta**
+  - Anexo 99.1 del 3T 2026: ingresos de búsqueda +12% (US$63.350 millones) y el crecimiento anual de consultas más alto en cinco años, según Pichai.
+- **Parte de las visitas a sitios que llega desde chatbots** —refuta→ **Los buscadores se están dejando de usar por la IA** (F-1625, descriptiva) · **estado: abierta**
+  - Statcounter (noviembre 2026, mundo): buscadores 90,57% de las visitas que llegan a sitios, redes 9,37% y chatbots 0,06%.
+- **Parte de las visitas a sitios que llega desde chatbots** —refuta→ **Los buscadores se están dejando de usar por la IA** (F-1627, descriptiva) · **estado: abierta**
+  - Similarweb: 95% de los usuarios de ChatGPT también usa Google, igual en sep-2025 que en may-2026; las visitas a sitios de IA crecieron 70% en un año.
 
 ## 5. Hubs (entidades más conectadas)
 
@@ -1654,6 +1672,12 @@
   - *Resolución:* Corregido en el nodo (2026-12-28).
 - ✅ **F-1597** (2026-12-28, cerrada): El 63% sale de un emparejamiento no aleatorio con 113 viviendas; el nodo lo daba sin esa advertencia.
   - *Resolución:* Advertencia agregada al nodo (2026-12-28).
+- ✅ **F-1625** (2026-12-28, cerrada): El nodo decía chatbots 0,3% de las visitas; la página da 0,06% en noviembre de 2026 (mundo).
+  - *Resolución:* Corregido en el nodo (2026-12-28).
+- ⚠️ **F-1624** (2026-12-28, abierta): La ficha dice 'State of Search, cuarto trimestre de 2025' pero el enlace es el artículo de agosto de 2025. El informe del cuarto trimestre (vía Search Engine Land, N-17) muestra -20% de búsquedas por usuario en EE. UU.
+  - *Resolución:* Cambiar título o enlace de la ficha requiere autorización.
+- ⚠️ **F-1621** (2026-12-28, abierta): El nodo cita 44% que usó ChatGPT; lo leído de Pew 2026 da 49% que usa chatbots y 42% para buscar información.
+- ⚠️ **F-1623** (2026-12-28, abierta): El nodo dice que la empresa reconoce que el Modo IA rinde menos por consulta; el anexo 99.1 no lo dice (puede venir de la llamada con analistas).
 
 ## 7. Registro de barridos
 
@@ -1794,6 +1818,7 @@
 | 2026-12-28 | F-1556, F-1557, F-1558, F-1559, F-1560 | 14 | – | Lectura a fondo de las fichas de Trinidad del 2026-12-28 (pedido de Alejandro). Texto completo: F-1557 (versión de enero de 2026) y F-1559 (acceso abierto, sin la discusión final). F-1556, F-1558 y F- |
 | 2026-12-28 | F-1561, F-1562, F-1563, F-1564, F-1565, F-1566 | 10 | – | Lectura a fondo (2026-12-28). Completas: F-1562 (versión CEPR 2010), F-1563 (documento de trabajo 2016), F-1565, F-1566 (artículo; gráficos no leídos). Solo resumen: F-1561 (texto tras pago). Ficha: F |
 | 2026-12-28 | F-1590, F-1591, F-1592, F-1593, F-1594, F-1595, F-1596, F-1597, F-1598, F-1599, F-1600, F-1601, F-1602, F-1603, F-1604, F-1605 | 17 | – | Lectura a fondo de las fichas de El Niño (2026-12-28). Completas: F-1590, F-1592, F-1595, F-1596, F-1597, F-1599, F-1600, F-1604 (comunicado de enero), F-1605. Resumen: F-1593, F-1602. Solo ficha (no  |
+| 2026-12-28 | F-1620, F-1621, F-1622, F-1623, F-1624, F-1625, F-1626, F-1627, F-1628, F-1629, F-1630, F-1631, F-1632, F-1633, F-1634, F-1635, F-1636, F-1637, F-1638 | 19 | – | Lectura a fondo de las fichas de IA y buscadores (2026-12-28). No abrieron: F-1622 (cifra del 10-K), F-1633 (J.D. Power). Solo resumen: F-1630 (nota de UCLA), F-1632 (arXiv). |
 
 ---
 *Visor: `relaciones.html` · datos: `relaciones.json` · siguiente lote: `python research/grafo/relaciones/relaciones.py next`*

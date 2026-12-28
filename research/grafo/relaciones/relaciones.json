@@ -139,6 +139,15 @@
    ]
   },
   {
+   "id": "aceptacion_ia_decisiones_seguro",
+   "nombre": "Aceptación de que la IA decida sola en seguros",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1635"
+   ]
+  },
+  {
    "id": "aceptacion_pedido",
    "nombre": "Aceptación de un pedido mayor",
    "tipo": "resultado",
@@ -329,6 +338,20 @@
    "grado": 2,
    "fuentes": [
     "F-65"
+   ]
+  },
+  {
+   "id": "adopcion_chatbot_ia",
+   "nombre": "Empezar a usar un chatbot de IA",
+   "tipo": "intervencion",
+   "grado": 6,
+   "fuentes": [
+    "F-1624",
+    "F-1630",
+    "F-1631",
+    "F-1636",
+    "F-1637",
+    "F-1638"
    ]
   },
   {
@@ -2089,6 +2112,17 @@
    ]
   },
   {
+   "id": "busquedas_por_usuario",
+   "nombre": "Búsquedas por usuario en el buscador",
+   "tipo": "resultado",
+   "grado": 3,
+   "fuentes": [
+    "F-1624",
+    "F-1630",
+    "F-1638"
+   ]
+  },
+  {
    "id": "bvl_acciones",
    "nombre": "Acciones de la Bolsa de Valores de Lima (BVL)",
    "tipo": "poblacion",
@@ -2445,6 +2479,19 @@
    "grado": 3,
    "fuentes": [
     "F-212"
+   ]
+  },
+  {
+   "id": "c_buscador_se_deja_de_usar",
+   "nombre": "Los buscadores se están dejando de usar por la IA",
+   "tipo": "afirmacion",
+   "grado": 5,
+   "fuentes": [
+    "F-1621",
+    "F-1622",
+    "F-1623",
+    "F-1625",
+    "F-1627"
    ]
   },
   {
@@ -5708,6 +5755,16 @@
    ]
   },
   {
+   "id": "clics_hacia_sitios",
+   "nombre": "Clics desde el buscador hacia los sitios",
+   "tipo": "resultado",
+   "grado": 2,
+   "fuentes": [
+    "F-1620",
+    "F-1628"
+   ]
+  },
+  {
    "id": "cnseg",
    "nombre": "CNseg (Confederação Nacional das Seguradoras, Brasil)",
    "tipo": "organizacion",
@@ -6776,6 +6833,16 @@
    ]
   },
   {
+   "id": "consultas_google_crecen",
+   "nombre": "Las consultas a Google crecen al ritmo más alto en cinco años",
+   "tipo": "afirmacion",
+   "grado": 2,
+   "fuentes": [
+    "F-1622",
+    "F-1623"
+   ]
+  },
+  {
    "id": "consumidor_sofisticado_inercia",
    "nombre": "Consumidor que anticipa su propia inercia y evita la renovación automática",
    "tipo": "constructo",
@@ -7478,6 +7545,17 @@
     "F-1069",
     "F-1093",
     "F-1109"
+   ]
+  },
+  {
+   "id": "cuota_trafico_chatbots",
+   "nombre": "Parte de las visitas a sitios que llega desde chatbots",
+   "tipo": "metrica",
+   "grado": 3,
+   "fuentes": [
+    "F-1625",
+    "F-1626",
+    "F-1627"
    ]
   },
   {
@@ -8653,6 +8731,15 @@
    "fuentes": [
     "F-375",
     "F-379"
+   ]
+  },
+  {
+   "id": "diversidad_sitios_visitados",
+   "nombre": "Cantidad de sitios distintos visitados",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1631"
    ]
   },
   {
@@ -12561,8 +12648,9 @@
    "id": "interfaz_chatbot",
    "nombre": "Interfaz de chatbot (frente a una GUI clásica)",
    "tipo": "intervencion",
-   "grado": 1,
+   "grado": 2,
    "fuentes": [
+    "F-1632",
     "F-250"
    ]
   },
@@ -13366,6 +13454,15 @@
    ]
   },
   {
+   "id": "lim_correlacion_no_causa",
+   "nombre": "Asociación, no efecto causal",
+   "tipo": "limitacion",
+   "grado": 1,
+   "fuentes": [
+    "F-1629"
+   ]
+  },
+  {
    "id": "lim_dato_propietario_no_auditable",
    "nombre": "Dato sobre base o estudio propietario no auditable",
    "tipo": "limitacion",
@@ -13431,6 +13528,15 @@
    "grado": 1,
    "fuentes": [
     "F-384"
+   ]
+  },
+  {
+   "id": "lim_muestra_chica_proveedor",
+   "nombre": "Muestra chica de una empresa que vende el servicio",
+   "tipo": "limitacion",
+   "grado": 1,
+   "fuentes": [
+    "F-1634"
    ]
   },
   {
@@ -17545,6 +17651,17 @@
    ]
   },
   {
+   "id": "pronostico_oficial_enso_dic_2026",
+   "nombre": "Pronósticos oficiales de ENSO de noviembre-diciembre de 2026 (NOAA, OMM, BoM)",
+   "tipo": "resultado",
+   "grado": 3,
+   "fuentes": [
+    "F-1598",
+    "F-1599",
+    "F-1600"
+   ]
+  },
+  {
    "id": "pronostico_triple_i_milliman_2025",
    "nombre": "Pronóstico Triple-I/Milliman del mercado P/C (ene-2025)",
    "tipo": "estudio",
@@ -18785,6 +18902,17 @@
    "grado": 1,
    "fuentes": [
     "F-271"
+   ]
+  },
+  {
+   "id": "resumen_ia_buscador",
+   "nombre": "Resumen hecho con IA en la página de resultados del buscador",
+   "tipo": "intervencion",
+   "grado": 3,
+   "fuentes": [
+    "F-1620",
+    "F-1628",
+    "F-1629"
    ]
   },
   {
@@ -21172,6 +21300,15 @@
    ]
   },
   {
+   "id": "tiempo_tarea_busqueda",
+   "nombre": "Tiempo para resolver tareas de búsqueda",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1632"
+   ]
+  },
+  {
    "id": "tiempo_vida_entrelazamiento",
    "nombre": "Tiempo de vida del entrelazamiento de espines nucleares",
    "tipo": "metrica",
@@ -21495,6 +21632,15 @@
    ]
   },
   {
+   "id": "uso_chatbot_adultos_eeuu",
+   "nombre": "Adultos de EE. UU. que usan chatbots (49%, 2026)",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1621"
+   ]
+  },
+  {
    "id": "uso_diario_chatbot",
    "nombre": "Intensidad de uso diario de un chatbot",
    "tipo": "intervencion",
@@ -21519,6 +21665,17 @@
    "grado": 1,
    "fuentes": [
     "F-110"
+   ]
+  },
+  {
+   "id": "uso_ia_compra_seguro",
+   "nombre": "Uso de IA para informarse o comprar un seguro",
+   "tipo": "resultado",
+   "grado": 3,
+   "fuentes": [
+    "F-1633",
+    "F-1634",
+    "F-1635"
    ]
   },
   {
@@ -21547,6 +21704,16 @@
    "fuentes": [
     "F-876",
     "F-877"
+   ]
+  },
+  {
+   "id": "uso_ia_peru",
+   "nombre": "Personas en Perú que usan herramientas de IA (16,3%)",
+   "tipo": "resultado",
+   "grado": 2,
+   "fuentes": [
+    "F-1626",
+    "F-1636"
    ]
   },
   {
@@ -22387,14 +22554,21 @@
    ]
   },
   {
-   "id": "pronostico_oficial_enso_dic_2026",
-   "nombre": "Pronósticos oficiales de ENSO de noviembre-diciembre de 2026 (NOAA, OMM, BoM)",
-   "tipo": "resultado",
-   "grado": 3,
+   "id": "clientes_seguros_eeuu",
+   "nombre": "Clientes de seguros de auto y hogar en EE. UU.",
+   "tipo": "poblacion",
+   "grado": 1,
    "fuentes": [
-    "F-1598",
-    "F-1599",
-    "F-1600"
+    "F-1633"
+   ]
+  },
+  {
+   "id": "uso_ia_compra_en_linea",
+   "nombre": "Uso de IA en la última compra en línea",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1637"
    ]
   }
  ],
@@ -51522,11 +51696,239 @@
    "fuerza": "descriptiva",
    "fecha": "2026-12-28",
    "clase": "estructura"
+  },
+  {
+   "id": "T-2428",
+   "s": "resumen_ia_buscador",
+   "p": "reduce",
+   "o": "clics_hacia_sitios",
+   "f": "F-1620",
+   "apoyo": "Con la navegación real de 900 adultos de EE. UU. (marzo 2025, 68.879 búsquedas), con resumen de IA se hizo clic en un resultado en 8% de las visitas frente a 15% sin resumen; en el resumen, 1%.",
+   "lectura": "completa",
+   "fuerza": "observacional",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2429",
+   "s": "uso_chatbot_adultos_eeuu",
+   "p": "respalda",
+   "o": "c_buscador_se_deja_de_usar",
+   "f": "F-1621",
+   "apoyo": "Pew (feb-2026, 5.119 adultos): 49% usa chatbots y 42% los usa para buscar información; muestra adopción, no que se deje el buscador.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "evidencia"
+  },
+  {
+   "id": "T-2430",
+   "s": "consultas_google_crecen",
+   "p": "refuta",
+   "o": "c_buscador_se_deja_de_usar",
+   "f": "F-1622",
+   "apoyo": "Según la ficha, los ingresos de búsqueda de Google crecieron 13% en 2025; el 10-K no dejó leer la cifra.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "evidencia"
+  },
+  {
+   "id": "T-2431",
+   "s": "consultas_google_crecen",
+   "p": "refuta",
+   "o": "c_buscador_se_deja_de_usar",
+   "f": "F-1623",
+   "apoyo": "Anexo 99.1 del 3T 2026: ingresos de búsqueda +12% (US$63.350 millones) y el crecimiento anual de consultas más alto en cinco años, según Pichai.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "evidencia"
+  },
+  {
+   "id": "T-2432",
+   "s": "busquedas_por_usuario",
+   "p": "asocia_con",
+   "o": "adopcion_chatbot_ia",
+   "f": "F-1624",
+   "apoyo": "SparkToro (ago-2025): 95% de los estadounidenses usa un buscador cada mes y más de 20% usa IA 10 veces o más; la búsqueda por persona no bajaba en ese corte.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2433",
+   "s": "cuota_trafico_chatbots",
+   "p": "refuta",
+   "o": "c_buscador_se_deja_de_usar",
+   "f": "F-1625",
+   "apoyo": "Statcounter (noviembre 2026, mundo): buscadores 90,57% de las visitas que llegan a sitios, redes 9,37% y chatbots 0,06%.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "evidencia"
+  },
+  {
+   "id": "T-2434",
+   "s": "cuota_trafico_chatbots",
+   "p": "aplica_a",
+   "o": "uso_ia_peru",
+   "f": "F-1626",
+   "apoyo": "Statcounter (septiembre 2026, Perú): entre las visitas que vienen de chatbots, ChatGPT 79,4%, Gemini 14,2%, Perplexity 4,9%.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "estructura"
+  },
+  {
+   "id": "T-2435",
+   "s": "cuota_trafico_chatbots",
+   "p": "refuta",
+   "o": "c_buscador_se_deja_de_usar",
+   "f": "F-1627",
+   "apoyo": "Similarweb: 95% de los usuarios de ChatGPT también usa Google, igual en sep-2025 que en may-2026; las visitas a sitios de IA crecieron 70% en un año.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "evidencia"
+  },
+  {
+   "id": "T-2436",
+   "s": "resumen_ia_buscador",
+   "p": "reduce",
+   "o": "clics_hacia_sitios",
+   "f": "F-1628",
+   "apoyo": "Ahrefs (300.000 palabras clave, dic-2023 a dic-2025): con resumen de IA, el clic al primer resultado es ~58% menor que lo esperado; correlación, escritorio.",
+   "lectura": "completa",
+   "fuerza": "observacional",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2437",
+   "s": "resumen_ia_buscador",
+   "p": "tiene_limite",
+   "o": "lim_correlacion_no_causa",
+   "f": "F-1629",
+   "apoyo": "Seer (3.119 consultas, 42 clientes): el clic orgánico cayó de 1,76% a 0,61% con resumen, pero también 41% en consultas sin resumen.",
+   "lectura": "completa",
+   "fuerza": "observacional",
+   "fecha": "2026-12-28",
+   "clase": "metodo"
+  },
+  {
+   "id": "T-2438",
+   "s": "adopcion_chatbot_ia",
+   "p": "reduce",
+   "o": "busquedas_por_usuario",
+   "f": "F-1630",
+   "apoyo": "Con 2.041 adoptantes del panel de Comscore (2022-2023), la búsqueda tradicional cayó ~21,7% desde la semana 20, sobre todo preguntas; las búsquedas de navegación se mantuvieron.",
+   "lectura": "abstract",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2439",
+   "s": "adopcion_chatbot_ia",
+   "p": "aumenta",
+   "o": "diversidad_sitios_visitados",
+   "f": "F-1631",
+   "apoyo": "Con 4.394 adoptantes de Comscore (2023-2024), tras adoptar suben los sitios distintos visitados; los autores dicen que los modelos 'todavía no son principalmente sustitutos' del buscador.",
+   "lectura": "completa",
+   "fuerza": "observacional",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2440",
+   "s": "interfaz_chatbot",
+   "p": "reduce",
+   "o": "tiempo_tarea_busqueda",
+   "f": "F-1632",
+   "apoyo": "En un experimento aleatorio, con una herramienta tipo ChatGPT se tardó menos que con un buscador, con desempeño parecido, pero peor en verificar datos.",
+   "lectura": "abstract",
+   "fuerza": "causal",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2441",
+   "s": "uso_ia_compra_seguro",
+   "p": "aplica_a",
+   "o": "clientes_seguros_eeuu",
+   "f": "F-1633",
+   "apoyo": "Según la ficha, 29% de clientes de seguros de auto y hogar en EE. UU. usó IA para informarse, gestionar o cotizar; la nota no abrió.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "estructura"
+  },
+  {
+   "id": "T-2442",
+   "s": "uso_ia_compra_seguro",
+   "p": "tiene_limite",
+   "o": "lim_muestra_chica_proveedor",
+   "f": "F-1634",
+   "apoyo": "Invoca: 63% de 129 compradores de seguros de EE. UU. usó IA para investigar (49% en 2025); muestra chica de un proveedor.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "metodo"
+  },
+  {
+   "id": "T-2443",
+   "s": "aceptacion_ia_decisiones_seguro",
+   "p": "asocia_con",
+   "o": "uso_ia_compra_seguro",
+   "f": "F-1635",
+   "apoyo": "Geneva Association (6.000 clientes, seis mercados): más de 80% a favor o neutral con la IA y 68% la usó al comprar, pero no aceptan que decida sola en reclamos graves.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2444",
+   "s": "uso_ia_peru",
+   "p": "aplica_a",
+   "o": "adopcion_chatbot_ia",
+   "f": "F-1636",
+   "apoyo": "Osiptel (ERESTEL 2025): 16,3% de los peruanos usa IA; 23% en Lima y 6% rural; 87% de los usuarios usa ChatGPT.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "estructura"
+  },
+  {
+   "id": "T-2445",
+   "s": "uso_ia_compra_en_linea",
+   "p": "asocia_con",
+   "o": "adopcion_chatbot_ia",
+   "f": "F-1637",
+   "apoyo": "L.E.K. cita a PYMNTS: 53% de los brasileños usó IA en su última compra en línea (47% global); sin muestra declarada.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2446",
+   "s": "busquedas_por_usuario",
+   "p": "asocia_con",
+   "o": "adopcion_chatbot_ia",
+   "f": "F-1638",
+   "apoyo": "Statista (agosto 2026): en México 79% usa Google, 61% ChatGPT y 68% alguna IA en las últimas cuatro semanas: uso en paralelo.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
   }
  ],
  "generado": "2026-12-28",
  "cobertura": {
-  "procesadas": 1141,
+  "procesadas": 1160,
   "total": 1535
  }
 }
