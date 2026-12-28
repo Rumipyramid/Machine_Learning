@@ -94,8 +94,8 @@
   {
    "id": "fenomeno-el-nino-impacto-personas",
    "type": "node",
-   "lines": 413,
-   "cites": 59,
+   "lines": 421,
+   "cites": 62,
    "design": false
   },
   {
@@ -13493,6 +13493,51 @@
    "autor": "Klusowski, J.; Small, D. A.; Simmons, J. P.",
    "anio": "2021",
    "huerfana": false
+  },
+  {
+   "id": "F-1551",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Time versus State in Insurance: Experimental Evidence from Contract Farming in Kenya (*American Economic Review* 108(12):3778-3813; DOI 10.1",
+   "autor": "Casaburi, L.; Willis, J.",
+   "anio": "2018",
+   "huerfana": false
+  },
+  {
+   "id": "F-1552",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Insurance, credit, and technology adoption: Field experimental evidence from Malawi (*Journal of Development Economics* 89(1):1-11; DOI 10.1",
+   "autor": "Giné, X.; Yang, D.",
+   "anio": "2009",
+   "huerfana": false
+  },
+  {
+   "id": "F-1553",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Insured Loans and Credit Access: Evidence from a Randomized Field Experiment in Northern Ghana (*American Journal of Agricultural Economics*",
+   "autor": "Mishra, K.; Gallenstein, R. A.; Miranda, M. J.; Sam, A. G.; Toledo, P.; Mulangu, F.",
+   "anio": "2021",
+   "huerfana": false
+  },
+  {
+   "id": "F-1554",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Responsible microfinance bundling: Experimental evidence on separating insurance and credit offers (tesis, Purdue University)",
+   "autor": "Larsen, V.",
+   "anio": "2016",
+   "huerfana": true
+  },
+  {
+   "id": "F-1555",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Generative AI for Economic Research: LLMs Learn to Collaborate and Reason (NBER Working Paper 33198; DOI 10.3386/w33198)",
+   "autor": "Korinek, A.",
+   "anio": "2024",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -23833,10 +23878,25 @@
    "s": "fenomenos-psicologicos",
    "t": "F-1550",
    "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1551",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1552",
+   "k": "cita"
+  },
+  {
+   "s": "fenomeno-el-nino-impacto-personas",
+   "t": "F-1553",
+   "k": "cita"
   }
  ],
  "meta": {
-  "generado": "2026-12-27",
+  "generado": "2026-12-28",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -24413,6 +24473,16 @@
     "rigor": {
      "A": 2,
      "C": 4
+    }
+   },
+   {
+    "fecha": "2026-12-28",
+    "nuevas": 5,
+    "acumuladas": 1473,
+    "AB": 3,
+    "rigor": {
+     "A": 3,
+     "C": 2
     }
    }
   ],
@@ -30453,7 +30523,46 @@
      "cites": 523
     },
     "fecha": "2026-12-27",
-    "commit": "6daac22",
+    "commit": "721ce4d",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1473,
+    "rigor": {
+     "B": 269,
+     "A": 472,
+     "C": 355,
+     "D": 308,
+     "?": 18,
+     "E": 51
+    },
+    "nodes": 36,
+    "outputs": 5,
+    "wikilinks": 278,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1370,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1135,
+     "cites": 523
+    },
+    "fecha": "2026-12-28",
+    "commit": "e10ce75",
     "fuente": "git"
    }
   ],

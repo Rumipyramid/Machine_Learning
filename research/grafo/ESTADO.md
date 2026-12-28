@@ -1,6 +1,6 @@
 # 🕸️ Grafo del segundo cerebro — ESTADO
 
-*Generado: 2026-12-27 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
+*Generado: 2026-12-28 por `research/grafo/build_grafo.py` (determinista, sin LLM). No editar a mano: se regenera. Definiciones: `METRICAS.md`.*
 
 > **Transparencia:** cada cifra de este reporte sale de contar archivos del repo. Lo que no se puede medir está listado en §7. Un número alto aquí significa *más material y mejor enlazado*, **no** que el conocimiento sea *verdadero* ni que haya tenido impacto fuera del repo.
 
@@ -8,13 +8,13 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 36 | 11,348 líneas |
+| Nodes (`_nodes/`) | 36 | 11,356 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
-| Fuentes en el ledger | 1468 | 🟢A 469 · 🔵B 269 · 🟡C 353 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
+| Fuentes en el ledger | 1473 | 🟢A 472 · 🔵B 269 · 🟡C 355 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
 | Aristas wikilink (node→node) | 278 | recíprocas: 278 de 278 (100%) |
-| Fuentes citadas por ≥1 node | 1367 de 1468 | 93% del ledger; **101 viven solo en el ledger** |
+| Fuentes citadas por ≥1 node | 1370 de 1473 | 93% del ledger; **103 viven solo en el ledger** |
 | Fuentes citadas por ≥2 nodes (transversales) | 268 | evidencia reutilizada entre temas |
-| **Grafo semántico** (relaciones extraídas) | 1114 de 1468 fuentes (76%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
+| **Grafo semántico** (relaciones extraídas) | 1114 de 1473 fuentes (76%) | 2386 relaciones · 132 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
 ## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
@@ -124,6 +124,7 @@
 | 2026-12-25 | 69 | 1458 | 37 | █████████████████ |
 | 2026-12-26 | 4 | 1462 | 3 | █ |
 | 2026-12-27 | 6 | 1468 | 2 | ██ |
+| 2026-12-28 | 5 | 1473 | 3 | █ |
 
 ### 3.2 Instantáneas por git (estado completo del grafo en cada día con commits)
 
@@ -170,7 +171,8 @@
 | 2026-12-24 | `523a563` | 1391 | 34 | 5 | 262 | 1293 | 1129 | 7 | 29 | 22 |
 | 2026-12-25 | `4e8df00` | 1458 | 36 | 5 | 278 | 1362 | 1135 | 7 | 29 | 22 |
 | 2026-12-26 | `4e0be08` | 1462 | 36 | 5 | 278 | 1364 | 1135 | 7 | 29 | 22 |
-| 2026-12-27 | `6daac22` | 1468 | 36 | 5 | 278 | 1367 | 1135 | 7 | 29 | 22 |
+| 2026-12-27 | `721ce4d` | 1468 | 36 | 5 | 278 | 1367 | 1135 | 7 | 29 | 22 |
+| 2026-12-28 | `e10ce75` | 1473 | 36 | 5 | 278 | 1370 | 1135 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -184,7 +186,7 @@
 | M4 Falsabilidad ejercida (diseño) | 75% | el node confronta, no solo acumula | que las pruebas fueran rigurosas |
 | M5 Trazabilidad de reglas (diseño) | 100% | las reglas se apoyan en fuentes | que la fuente sea la correcta |
 | M6 Integración (diseño↔resto) | 17/27 nodes enlazados; 18 comparten evidencia | el diseño informa a los demás temas | uso real por personas |
-| M7 Lectura profunda (Lobo) | 428 fuentes leídas = 29% del ledger (2 con texto completo); 427 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
+| M7 Lectura profunda (Lobo) | 431 fuentes leídas = 29% del ledger (2 con texto completo); 430 casos en 24 heurísticas madre | el cerebro se relee, no solo crece | que las intuiciones sean correctas |
 | M8 Uso externo (`impacto.json`) | 79 preguntas · 2 personas · 8 valoradas (88% útiles) · 2 decisiones | Mu se usa fuera del repo | que las decisiones fueran buenas (son autodeclaradas) |
 
 ## 5. Auditoría de integridad (fallas reales, sin maquillar)
@@ -209,7 +211,7 @@
 | `diseno-estrategico-organizacional` | 238 | 81 | 35 | 3/3 | 2026-12-25 | 2026-12-25 v1.0 |
 | `conciencia-cuantica` | 352 | 72 | 36 | 3/3 | 2026-10-10 | 2026-10-10 v1.0 |
 | `mecanismos-seguros-salud` | 387 | 65 | 37 | 16/16 | 2026-12-25 | 2026-12-25 v1.2 |
-| `fenomeno-el-nino-impacto-personas` | 413 | 59 | 32 | 6/6 | 2026-10-25 | 2026-10-25 v1.1 |
+| `fenomeno-el-nino-impacto-personas` | 421 | 62 | 35 | 6/6 | 2026-12-28 | 2026-12-28 v1.1 |
 | `innovacion-evidencia` | 329 | 55 | 22 | 2/2 | 2026-10-25 | 2026-10-25 v1.0 |
 | `modelo-salud-ia-farmacias-peru` | 708 | 55 | 36 | 8/8 | 2026-12-25 | 2026-12-25 v1.0 |
 | `seguros-comportamiento-mundo-peru` | 491 | 49 | 20 | 21/21 | 2026-12-25 | 2026-12-25 v1.1 |
