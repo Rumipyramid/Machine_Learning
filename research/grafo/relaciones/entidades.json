@@ -79,6 +79,11 @@
   "nombre": "Permanencia/aceptación de un plan dudoso",
   "tipo": "metrica"
  },
+ "acierto_pronostico_enso": {
+  "id": "acierto_pronostico_enso",
+  "nombre": "Acierto del pronóstico de El Niño (inicio, fuerza o fin)",
+  "tipo": "resultado"
+ },
  "aclaracion_minsal_sanacion_cuantica": {
   "id": "aclaracion_minsal_sanacion_cuantica",
   "nombre": "Aclaración del Minsal de Chile sobre la 'sanación cuántica' (2024)",
@@ -654,6 +659,11 @@
   "nombre": "Artificial Societies (startup de simulación social con IA)",
   "tipo": "organizacion"
  },
+ "aseguradoras_europeas_venta_digital": {
+  "id": "aseguradoras_europeas_venta_digital",
+  "nombre": "Clientes de más de 70 aseguradoras de 13 mercados europeos",
+  "tipo": "poblacion"
+ },
  "asistencia_ia_razonamiento": {
   "id": "asistencia_ia_razonamiento",
   "nombre": "Asistencia de IA en razonamiento lógico",
@@ -918,6 +928,11 @@
   "id": "barra_progreso_animada",
   "nombre": "Barra de progreso con animación visual (estrías o pulsos)",
   "tipo": "intervencion"
+ },
+ "barrera_primavera_enso": {
+  "id": "barrera_primavera_enso",
+  "nombre": "Barrera de primavera boreal en la predicción de ENSO",
+  "tipo": "limitacion"
  },
  "barreras_telemedicina_peru": {
   "id": "barreras_telemedicina_peru",
@@ -2494,6 +2509,11 @@
   "nombre": "Smashing Magazine 2022: calculadora del ROI de un design system",
   "tipo": "estudio"
  },
+ "calentamiento_global_escenario_alto": {
+  "id": "calentamiento_global_escenario_alto",
+  "nombre": "Calentamiento global con escenario de emisiones altas",
+  "tipo": "concepto"
+ },
  "calidad_aire_interior": {
   "id": "calidad_aire_interior",
   "nombre": "Calidad del aire interior (menos compuestos orgánicos volátiles, más ventilación)",
@@ -2558,6 +2578,11 @@
   "id": "calificacion_calidad_ia",
   "nombre": "Calificación de calidad y confianza de la IA",
   "tipo": "resultado"
+ },
+ "calor_subsuperficial_pacifico": {
+  "id": "calor_subsuperficial_pacifico",
+  "nombre": "Contenido de calor bajo la superficie del Pacífico ecuatorial",
+  "tipo": "constructo"
  },
  "cambio_actitud": {
   "id": "cambio_actitud",
@@ -3854,6 +3879,11 @@
   "nombre": "Curva de costo de cambio de Boehm (~100x por corregir un error tarde)",
   "tipo": "concepto"
  },
+ "dano_vivienda_inundacion": {
+  "id": "dano_vivienda_inundacion",
+  "nombre": "Daño a viviendas por lluvias e inundaciones",
+  "tipo": "resultado"
+ },
  "danos_nino_1998": {
   "id": "danos_nino_1998",
   "nombre": "Daños humanos y económicos del Niño 1997-98 (Perú)",
@@ -3909,6 +3939,11 @@
   "nombre": "Decisión de compra en el hogar/pareja",
   "tipo": "concepto"
  },
+ "decisiones_preparacion_desastre": {
+  "id": "decisiones_preparacion_desastre",
+  "nombre": "Decisiones de preparación ante desastres",
+  "tipo": "resultado"
+ },
  "declaracion_salud_seguro_vida": {
   "id": "declaracion_salud_seguro_vida",
   "nombre": "Declaración de salud en el seguro de vida",
@@ -3938,6 +3973,11 @@
   "id": "definicion_automedicacion_heterogenea",
   "nombre": "Definiciones distintas de automedicación entre estudios (clase de fármaco vs. automedicación general)",
   "tipo": "limitacion"
+ },
+ "definicion_nino_costero_vs_central": {
+  "id": "definicion_nino_costero_vs_central",
+  "nombre": "Desacuerdo entre medir El Niño en la costa (Niño 1+2) y en el Pacífico central (Niño 3.4)",
+  "tipo": "concepto"
  },
  "defuturing": {
   "id": "defuturing",
@@ -4507,6 +4547,11 @@
  "duracion_decision_compra": {
   "id": "duracion_decision_compra",
   "nombre": "Duración de la decisión de compra",
+  "tipo": "resultado"
+ },
+ "duracion_el_nino": {
+  "id": "duracion_el_nino",
+  "nombre": "Duración de El Niño (persistencia del pico)",
   "tipo": "resultado"
  },
  "duracion_percibida": {
@@ -5109,6 +5154,11 @@
   "nombre": "Sustento solo en ensayo u opinión, sin metodología",
   "tipo": "limitacion"
  },
+ "evolucion_enso_post_costero": {
+  "id": "evolucion_enso_post_costero",
+  "nombre": "Evolución de ENSO después de un Niño costero",
+  "tipo": "resultado"
+ },
  "exactitud_fuera_frontera": {
   "id": "exactitud_fuera_frontera",
   "nombre": "Exactitud en tareas fuera de la frontera de capacidad de la IA",
@@ -5383,6 +5433,11 @@
   "id": "figr_ds_roi_2026",
   "nombre": "figr.design 2026: How to Measure Design System ROI",
   "tipo": "estudio"
+ },
+ "fin_nino_2026_27": {
+  "id": "fin_nino_2026_27",
+  "nombre": "Fin previsto de El Niño 2026-27",
+  "tipo": "afirmacion"
  },
  "final_menos_aversivo": {
   "id": "final_menos_aversivo",
@@ -6044,6 +6099,11 @@
   "nombre": "Impacto declarado de los octógonos en las compras (Lima)",
   "tipo": "resultado"
  },
+ "impacto_nino_pbi_peru_2027": {
+  "id": "impacto_nino_pbi_peru_2027",
+  "nombre": "Impacto de El Niño en el PBI e inflación del Perú en 2027",
+  "tipo": "resultado"
+ },
  "impacto_pyg_genai": {
   "id": "impacto_pyg_genai",
   "nombre": "Impacto medible en el estado de resultados de la IA generativa",
@@ -6669,6 +6729,11 @@
   "nombre": "KFF: Health Insurer Financial Performance in 2024",
   "tipo": "estudio"
  },
+ "kits_vivienda_accion_temprana": {
+  "id": "kits_vivienda_accion_temprana",
+  "nombre": "Kits para reforzar techos entregados por pronóstico (acción temprana)",
+  "tipo": "intervencion"
+ },
  "kpi_innovacion_ventas_productos_nuevos": {
   "id": "kpi_innovacion_ventas_productos_nuevos",
   "nombre": "KPI de innovación: % de ventas de productos nuevos",
@@ -6902,6 +6967,11 @@
  "lim_ndr_solo_clientes_mayores_10k": {
   "id": "lim_ndr_solo_clientes_mayores_10k",
   "nombre": "El NDR solo mide clientes de pago con más de US$10.000 de ARR",
+  "tipo": "limitacion"
+ },
+ "lim_no_aleatorio_muestra_chica": {
+  "id": "lim_no_aleatorio_muestra_chica",
+  "nombre": "Sin asignación al azar y con muestra chica",
   "tipo": "limitacion"
  },
  "lim_no_longitudinal": {
@@ -9004,6 +9074,11 @@
   "nombre": "Promedio de todos los momentos de una experiencia",
   "tipo": "constructo"
  },
+ "pronostico_enso_modelos": {
+  "id": "pronostico_enso_modelos",
+  "nombre": "Pronósticos de El Niño con modelos estadísticos y dinámicos",
+  "tipo": "intervencion"
+ },
  "pronostico_triple_i_milliman_2025": {
   "id": "pronostico_triple_i_milliman_2025",
   "nombre": "Pronóstico Triple-I/Milliman del mercado P/C (ene-2025)",
@@ -9818,6 +9893,11 @@
   "id": "riesgo_despido",
   "nombre": "Riesgo de despido",
   "tipo": "resultado"
+ },
+ "riesgo_lluvias_crecidas_verano_2027": {
+  "id": "riesgo_lluvias_crecidas_verano_2027",
+  "nombre": "Lluvias y crecidas sobre lo normal en la costa en el verano de 2027",
+  "tipo": "afirmacion"
  },
  "riesgo_moral": {
   "id": "riesgo_moral",
@@ -11544,9 +11624,9 @@
   "nombre": "Design Systems Report de zeroheight (2025-2026, N=294)",
   "tipo": "estudio"
  },
- "aseguradoras_europeas_venta_digital": {
-  "id": "aseguradoras_europeas_venta_digital",
-  "nombre": "Clientes de más de 70 aseguradoras de 13 mercados europeos",
-  "tipo": "poblacion"
+ "pronostico_oficial_enso_dic_2026": {
+  "id": "pronostico_oficial_enso_dic_2026",
+  "nombre": "Pronósticos oficiales de ENSO de noviembre-diciembre de 2026 (NOAA, OMM, BoM)",
+  "tipo": "resultado"
  }
 }

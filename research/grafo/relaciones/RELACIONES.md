@@ -8,41 +8,41 @@
 
 | | |
 |---|---|
-| Fuentes procesadas | **1125 de 1535** (73.3%) |
+| Fuentes procesadas | **1141 de 1535** (74.3%) |
 | …del cerebro de diseño (citadas en el node) | 466 de 534 |
-| …por rigor | A 370/485 · B 204/296 · C 241/377 · D 249/308 · E 46/51 |
-| Barridos | 134 |
-| Entidades | 2310 |
-| Relaciones | 2410 |
-| Nivel de lectura | abstract 1437 · ficha 947 · completa 26 |
-| Fuerza de las afirmaciones | descriptiva 1379 · observacional 372 · causal 340 · teorica 319 |
+| …por rigor | A 376/485 · B 213/296 · C 242/377 · D 249/308 · E 46/51 |
+| Barridos | 135 |
+| Entidades | 2326 |
+| Relaciones | 2427 |
+| Nivel de lectura | abstract 1439 · ficha 952 · completa 36 |
+| Fuerza de las afirmaciones | descriptiva 1392 · observacional 375 · causal 340 · teorica 320 |
 
 ## 2. Relaciones por tipo
 
 | Relación | Clase | n |
 |---|---|---|
-| `tiene_limite` | metodo | 509 |
-| `aumenta` | efecto | 326 |
-| `aplica_a` | estructura | 263 |
-| `asocia_con` | efecto | 245 |
-| `reduce` | efecto | 197 |
-| `respalda` | evidencia | 155 |
+| `tiene_limite` | metodo | 511 |
+| `aumenta` | efecto | 327 |
+| `aplica_a` | estructura | 267 |
+| `asocia_con` | efecto | 247 |
+| `reduce` | efecto | 201 |
+| `respalda` | evidencia | 158 |
 | `es_tipo_de` | estructura | 129 |
 | `parte_de` | estructura | 108 |
 | `mide` | metodo | 105 |
 | `refuta` | evidencia | 103 |
 | `origina_en` | metodo | 102 |
 | `contradice` | evidencia | 74 |
-| `modera` | efecto | 68 |
+| `modera` | efecto | 69 |
 | `media` | efecto | 26 |
 
 ## 3. Convergencias: entidades sostenidas por ≥2 fuentes
 
 | Entidad | Fuentes |
 |---|---|
+| El Niño / ENSO (fase cálida) | F-742, F-743, F-744, F-745, F-746, F-747, F-748, F-749, F-750, F-756, F-759, F-761, F-762, F-764, F-771, F-776, F-777, F-782, F-1601, F-1602, F-1603, F-1605 |
 | Muestras sintéticas con LLM (personas simuladas que responden encuestas) | F-544, F-545, F-546, F-547, F-548, F-549, F-552, F-553, F-554, F-556, F-558, F-560, F-561, F-562, F-574, F-597, F-602, F-604, F-606, F-624, F-625 |
 | Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística | F-547, F-552, F-554, F-556, F-557, F-558, F-559, F-561, F-590, F-601, F-603, F-604, F-605, F-606, F-618, F-626, F-627, F-628, F-1061 |
-| El Niño / ENSO (fase cálida) | F-742, F-743, F-744, F-745, F-746, F-747, F-748, F-749, F-750, F-756, F-759, F-761, F-762, F-764, F-771, F-776, F-777, F-782 |
 | Generative UI (interfaces generadas por LLM) | F-247, F-256, F-258, F-260, F-298, F-381, F-382, F-383, F-384, F-385, F-386, F-399, F-475, F-476, F-513 |
 | Es una proyección, no una medición | F-52, F-135, F-190, F-206, F-209, F-214, F-216, F-310, F-397, F-459, F-526, F-630, F-875, F-1034, F-1040 |
 | Niño Costero peruano (1997-98, 2017, 2023) | F-751, F-752, F-753, F-760, F-763, F-765, F-766, F-767, F-768, F-770, F-773, F-780, F-783 |
@@ -133,6 +133,7 @@
 | Canje efectivo de recompensas en programas de lealtad | F-1066, F-1072, F-1073, F-1079, F-1107 |
 | Frecuencia de compra del cliente en retail | F-1067, F-1070, F-1073, F-1074, F-1083 |
 | Rechazo y quejas públicas de clientes ante cambios del programa (backlash) | F-1087, F-1088, F-1090, F-1091, F-1092 |
+| Acierto del pronóstico de El Niño (inicio, fuerza o fin) | F-1590, F-1591, F-1594, F-1595, F-1604 |
 | Explicabilidad de la IA (explicaciones) | F-242, F-243, F-244, F-246 |
 | Ingresos de Figma Q2 2026 (+48%) | F-303, F-420, F-469, F-527 |
 | ARR de Lovable | F-426, F-427, F-471, F-472 |
@@ -345,6 +346,9 @@
 | Las mecánicas de gamificación e insignias elevan las ventas de retail de forma consistente | F-1082, F-1084, F-1108 |
 | Devaluación de puntos o endurecimiento de umbrales de canje | F-1087, F-1089, F-1091 |
 | Uso de una plataforma o app digital | F-1558, F-1559, F-1560 |
+| Pronósticos de El Niño con modelos estadísticos y dinámicos | F-1590, F-1591, F-1604 |
+| Pronósticos oficiales de ENSO de noviembre-diciembre de 2026 (NOAA, OMM, BoM) | F-1598, F-1599, F-1600 |
+| Fin previsto de El Niño 2026-27 | F-1598, F-1599, F-1600 |
 | Efectividad de diseño industrial | F-237, F-997 |
 | Firmas públicas de EE.UU. (n=1.659, 1980-2015) | F-237, F-238 |
 | Susceptibilidad a dark patterns | F-241, F-251 |
@@ -730,6 +734,9 @@
 | Mecánicas de colaboración y reto en compra grupal en línea | F-1086, F-1106 |
 | Precios diferenciados para miembros en supermercados del Reino Unido (Clubcard/Nectar) | F-1093, F-1094 |
 | Saldo de ahorro | F-1562, F-1563 |
+| Barrera de primavera boreal en la predicción de ENSO | F-1594, F-1595 |
+| Lluvias y crecidas sobre lo normal en la costa en el verano de 2027 | F-1601, F-1602 |
+| Impacto de El Niño en el PBI e inflación del Perú en 2027 | F-1603, F-1605 |
 
 ## 4. Tensiones declaradas (`contradice` / `refuta`)
 
@@ -1269,9 +1276,9 @@
 
 | Entidad | Tipo | Grado | Fuentes |
 |---|---|---|---|
+| El Niño / ENSO (fase cálida) | concepto | 25 | 22 |
 | Generative UI (interfaces generadas por LLM) | intervencion | 22 | 15 |
 | Muestras sintéticas con LLM (personas simuladas que responden encuestas) | intervencion | 22 | 21 |
-| El Niño / ENSO (fase cálida) | concepto | 21 | 18 |
 | Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística | afirmacion | 20 | 19 |
 | Es una proyección, no una medición | limitacion | 15 | 15 |
 | Niño Costero peruano (1997-98, 2017, 2023) | concepto | 15 | 13 |
@@ -1643,6 +1650,10 @@
 - ✅ **F-1565** (2026-12-28, cerrada): La ficha decía 2025 y autoría de BETA y ASIC; el informe dice marzo de 2021 y lo firma el equipo de BETA, con aportes de ASIC.
   - *Resolución:* Corregido en la ficha (autorización permanente para datos bibliográficos).
 - ⚠️ **F-1563** (2026-12-28, abierta): El propio documento dice 'más de 30%' en la introducción y 28%/43% en resultados; y 36% o 27% para la persistencia según la sección. Se usan las cifras de resultados.
+- ✅ **F-1595** (2026-12-28, cerrada): El nodo atribuía también a F-1595 que los modelos aciertan más en los Niños grandes del Pacífico oriental; el artículo no compara así: dice que los Niños fuertes se previeron bien a pocos meses y se subestimaron a muchos.
+  - *Resolución:* Corregido en el nodo (2026-12-28).
+- ✅ **F-1597** (2026-12-28, cerrada): El 63% sale de un emparejamiento no aleatorio con 113 viviendas; el nodo lo daba sin esa advertencia.
+  - *Resolución:* Advertencia agregada al nodo (2026-12-28).
 
 ## 7. Registro de barridos
 
@@ -1782,6 +1793,7 @@
 | 2026-11-30 | F-1111, F-1112, F-1113, F-1114, F-1115 | 5 | – | Resolución de contradicciones abiertas del grafo (2026-11-30): F-1111 a F-1115. |
 | 2026-12-28 | F-1556, F-1557, F-1558, F-1559, F-1560 | 14 | – | Lectura a fondo de las fichas de Trinidad del 2026-12-28 (pedido de Alejandro). Texto completo: F-1557 (versión de enero de 2026) y F-1559 (acceso abierto, sin la discusión final). F-1556, F-1558 y F- |
 | 2026-12-28 | F-1561, F-1562, F-1563, F-1564, F-1565, F-1566 | 10 | – | Lectura a fondo (2026-12-28). Completas: F-1562 (versión CEPR 2010), F-1563 (documento de trabajo 2016), F-1565, F-1566 (artículo; gráficos no leídos). Solo resumen: F-1561 (texto tras pago). Ficha: F |
+| 2026-12-28 | F-1590, F-1591, F-1592, F-1593, F-1594, F-1595, F-1596, F-1597, F-1598, F-1599, F-1600, F-1601, F-1602, F-1603, F-1604, F-1605 | 17 | – | Lectura a fondo de las fichas de El Niño (2026-12-28). Completas: F-1590, F-1592, F-1595, F-1596, F-1597, F-1599, F-1600, F-1604 (comunicado de enero), F-1605. Resumen: F-1593, F-1602. Solo ficha (no  |
 
 ---
 *Visor: `relaciones.html` · datos: `relaciones.json` · siguiente lote: `python research/grafo/relaciones/relaciones.py next`*

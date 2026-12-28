@@ -2317,6 +2317,30 @@
    "triples": 10,
    "sin_aporte": [],
    "notas": "Lectura a fondo (2026-12-28). Completas: F-1562 (versión CEPR 2010), F-1563 (documento de trabajo 2016), F-1565, F-1566 (artículo; gráficos no leídos). Solo resumen: F-1561 (texto tras pago). Ficha: F-1564 (la página del SERNAC no abrió)."
+  },
+  {
+   "fecha": "2026-12-28",
+   "f_ids": [
+    "F-1590",
+    "F-1591",
+    "F-1592",
+    "F-1593",
+    "F-1594",
+    "F-1595",
+    "F-1596",
+    "F-1597",
+    "F-1598",
+    "F-1599",
+    "F-1600",
+    "F-1601",
+    "F-1602",
+    "F-1603",
+    "F-1604",
+    "F-1605"
+   ],
+   "triples": 17,
+   "sin_aporte": [],
+   "notas": "Lectura a fondo de las fichas de El Niño (2026-12-28). Completas: F-1590, F-1592, F-1595, F-1596, F-1597, F-1599, F-1600, F-1604 (comunicado de enero), F-1605. Resumen: F-1593, F-1602. Solo ficha (no abrieron): F-1591, F-1594, F-1598 (copia de octubre), F-1601, F-1603."
   }
  ],
  "discrepancias": [
@@ -3773,6 +3797,22 @@
    "detalle": "El propio documento dice 'más de 30%' en la introducción y 28%/43% en resultados; y 36% o 27% para la persistencia según la sección. Se usan las cifras de resultados.",
    "estado": "abierta",
    "resolucion": ""
+  },
+  {
+   "fecha": "2026-12-28",
+   "f": "F-1595",
+   "campo": "hallazgo en el nodo",
+   "detalle": "El nodo atribuía también a F-1595 que los modelos aciertan más en los Niños grandes del Pacífico oriental; el artículo no compara así: dice que los Niños fuertes se previeron bien a pocos meses y se subestimaron a muchos.",
+   "estado": "cerrada",
+   "resolucion": "Corregido en el nodo (2026-12-28)."
+  },
+  {
+   "fecha": "2026-12-28",
+   "f": "F-1597",
+   "campo": "alcance",
+   "detalle": "El 63% sale de un emparejamiento no aleatorio con 113 viviendas; el nodo lo daba sin esa advertencia.",
+   "estado": "cerrada",
+   "resolucion": "Advertencia agregada al nodo (2026-12-28)."
   }
  ],
  "resoluciones": [

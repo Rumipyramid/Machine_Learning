@@ -21859,7 +21859,7 @@
    "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1590": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "clima"
@@ -21870,7 +21870,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1591": {
    "lectura": "resumen",
@@ -21887,7 +21891,7 @@
    "revisado": []
   },
   "F-1592": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "peru",
    "temas": [
     "conducta",
@@ -21899,7 +21903,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1593": {
    "lectura": "resumen",
@@ -21930,7 +21938,7 @@
    "revisado": []
   },
   "F-1595": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "clima"
@@ -21941,10 +21949,14 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1596": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "clima"
@@ -21955,10 +21967,14 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-12-28",
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1597": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "peru",
    "temas": [
     "seguros",
@@ -21970,7 +21986,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1598": {
    "lectura": "fragmento",
@@ -21987,7 +22007,7 @@
    "revisado": []
   },
   "F-1599": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "clima"
@@ -21998,10 +22018,14 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-12-28",
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1600": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "clima"
@@ -22012,7 +22036,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1601": {
    "lectura": "resumen",
@@ -22029,7 +22057,7 @@
    "revisado": []
   },
   "F-1602": {
-   "lectura": "sin_dato",
+   "lectura": "resumen",
    "contexto": "global",
    "temas": [
     "clima"
@@ -22040,7 +22068,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1603": {
    "lectura": "sin_dato",
@@ -22057,7 +22089,7 @@
    "revisado": []
   },
   "F-1604": {
-   "lectura": "sin_dato",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "clima"
@@ -22068,10 +22100,14 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1605": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "peru",
    "temas": [
     "finanzas",
@@ -22083,7 +22119,11 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-12-28",
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-1620": {
    "lectura": "fragmento",

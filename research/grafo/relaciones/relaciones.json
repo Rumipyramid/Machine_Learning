@@ -157,6 +157,19 @@
    ]
   },
   {
+   "id": "acierto_pronostico_enso",
+   "nombre": "Acierto del pronóstico de El Niño (inicio, fuerza o fin)",
+   "tipo": "resultado",
+   "grado": 5,
+   "fuentes": [
+    "F-1590",
+    "F-1591",
+    "F-1594",
+    "F-1595",
+    "F-1604"
+   ]
+  },
+  {
    "id": "aclaracion_minsal_sanacion_cuantica",
    "nombre": "Aclaración del Minsal de Chile sobre la 'sanación cuántica' (2024)",
    "tipo": "concepto",
@@ -1241,6 +1254,15 @@
    ]
   },
   {
+   "id": "aseguradoras_europeas_venta_digital",
+   "nombre": "Clientes de más de 70 aseguradoras de 13 mercados europeos",
+   "tipo": "poblacion",
+   "grado": 1,
+   "fuentes": [
+    "F-1566"
+   ]
+  },
+  {
    "id": "asistencia_ia_razonamiento",
    "nombre": "Asistencia de IA en razonamiento lógico",
    "tipo": "intervencion",
@@ -1745,6 +1767,16 @@
    "grado": 1,
    "fuentes": [
     "F-674"
+   ]
+  },
+  {
+   "id": "barrera_primavera_enso",
+   "nombre": "Barrera de primavera boreal en la predicción de ENSO",
+   "tipo": "limitacion",
+   "grado": 2,
+   "fuentes": [
+    "F-1594",
+    "F-1595"
    ]
   },
   {
@@ -4805,6 +4837,15 @@
    ]
   },
   {
+   "id": "calentamiento_global_escenario_alto",
+   "nombre": "Calentamiento global con escenario de emisiones altas",
+   "tipo": "concepto",
+   "grado": 1,
+   "fuentes": [
+    "F-1596"
+   ]
+  },
+  {
    "id": "calidad_aire_interior",
    "nombre": "Calidad del aire interior (menos compuestos orgánicos volátiles, más ventilación)",
    "tipo": "intervencion",
@@ -4921,6 +4962,15 @@
     "F-488",
     "F-500",
     "F-501"
+   ]
+  },
+  {
+   "id": "calor_subsuperficial_pacifico",
+   "nombre": "Contenido de calor bajo la superficie del Pacífico ecuatorial",
+   "tipo": "constructo",
+   "grado": 1,
+   "fuentes": [
+    "F-1593"
    ]
   },
   {
@@ -7458,6 +7508,15 @@
    ]
   },
   {
+   "id": "dano_vivienda_inundacion",
+   "nombre": "Daño a viviendas por lluvias e inundaciones",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1597"
+   ]
+  },
+  {
    "id": "danos_nino_1998",
    "nombre": "Daños humanos y económicos del Niño 1997-98 (Perú)",
    "tipo": "resultado",
@@ -7571,6 +7630,15 @@
    ]
   },
   {
+   "id": "decisiones_preparacion_desastre",
+   "nombre": "Decisiones de preparación ante desastres",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1592"
+   ]
+  },
+  {
    "id": "declaracion_salud_seguro_vida",
    "nombre": "Declaración de salud en el seguro de vida",
    "tipo": "concepto",
@@ -7630,6 +7698,15 @@
    "grado": 1,
    "fuentes": [
     "F-35"
+   ]
+  },
+  {
+   "id": "definicion_nino_costero_vs_central",
+   "nombre": "Desacuerdo entre medir El Niño en la costa (Niño 1+2) y en el Pacífico central (Niño 3.4)",
+   "tipo": "concepto",
+   "grado": 1,
+   "fuentes": [
+    "F-1592"
    ]
   },
   {
@@ -8727,6 +8804,15 @@
    ]
   },
   {
+   "id": "duracion_el_nino",
+   "nombre": "Duración de El Niño (persistencia del pico)",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1596"
+   ]
+  },
+  {
    "id": "duracion_percibida",
    "nombre": "Duración subjetiva percibida de un evento",
    "tipo": "resultado",
@@ -9072,8 +9158,12 @@
    "id": "el_nino_enso",
    "nombre": "El Niño / ENSO (fase cálida)",
    "tipo": "concepto",
-   "grado": 21,
+   "grado": 25,
    "fuentes": [
+    "F-1601",
+    "F-1602",
+    "F-1603",
+    "F-1605",
     "F-742",
     "F-743",
     "F-744",
@@ -9885,6 +9975,15 @@
    ]
   },
   {
+   "id": "evolucion_enso_post_costero",
+   "nombre": "Evolución de ENSO después de un Niño costero",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1593"
+   ]
+  },
+  {
    "id": "exactitud_fuera_frontera",
    "nombre": "Exactitud en tareas fuera de la frontera de capacidad de la IA",
    "tipo": "resultado",
@@ -10409,6 +10508,17 @@
    "grado": 2,
    "fuentes": [
     "F-425"
+   ]
+  },
+  {
+   "id": "fin_nino_2026_27",
+   "nombre": "Fin previsto de El Niño 2026-27",
+   "tipo": "afirmacion",
+   "grado": 3,
+   "fuentes": [
+    "F-1598",
+    "F-1599",
+    "F-1600"
    ]
   },
   {
@@ -11697,6 +11807,16 @@
    ]
   },
   {
+   "id": "impacto_nino_pbi_peru_2027",
+   "nombre": "Impacto de El Niño en el PBI e inflación del Perú en 2027",
+   "tipo": "resultado",
+   "grado": 2,
+   "fuentes": [
+    "F-1603",
+    "F-1605"
+   ]
+  },
+  {
    "id": "impacto_pyg_genai",
    "nombre": "Impacto medible en el estado de resultados de la IA generativa",
    "tipo": "resultado",
@@ -12871,6 +12991,15 @@
    ]
   },
   {
+   "id": "kits_vivienda_accion_temprana",
+   "nombre": "Kits para reforzar techos entregados por pronóstico (acción temprana)",
+   "tipo": "intervencion",
+   "grado": 2,
+   "fuentes": [
+    "F-1597"
+   ]
+  },
+  {
    "id": "kpi_innovacion_ventas_productos_nuevos",
    "nombre": "KPI de innovación: % de ventas de productos nuevos",
    "tipo": "metrica",
@@ -13338,6 +13467,15 @@
    "grado": 1,
    "fuentes": [
     "F-469"
+   ]
+  },
+  {
+   "id": "lim_no_aleatorio_muestra_chica",
+   "nombre": "Sin asignación al azar y con muestra chica",
+   "tipo": "limitacion",
+   "grado": 1,
+   "fuentes": [
+    "F-1597"
    ]
   },
   {
@@ -17396,6 +17534,17 @@
    ]
   },
   {
+   "id": "pronostico_enso_modelos",
+   "nombre": "Pronósticos de El Niño con modelos estadísticos y dinámicos",
+   "tipo": "intervencion",
+   "grado": 3,
+   "fuentes": [
+    "F-1590",
+    "F-1591",
+    "F-1604"
+   ]
+  },
+  {
    "id": "pronostico_triple_i_milliman_2025",
    "nombre": "Pronóstico Triple-I/Milliman del mercado P/C (ene-2025)",
    "tipo": "estudio",
@@ -18940,6 +19089,16 @@
    "grado": 1,
    "fuentes": [
     "F-282"
+   ]
+  },
+  {
+   "id": "riesgo_lluvias_crecidas_verano_2027",
+   "nombre": "Lluvias y crecidas sobre lo normal en la costa en el verano de 2027",
+   "tipo": "afirmacion",
+   "grado": 2,
+   "fuentes": [
+    "F-1601",
+    "F-1602"
    ]
   },
   {
@@ -22228,12 +22387,14 @@
    ]
   },
   {
-   "id": "aseguradoras_europeas_venta_digital",
-   "nombre": "Clientes de más de 70 aseguradoras de 13 mercados europeos",
-   "tipo": "poblacion",
-   "grado": 1,
+   "id": "pronostico_oficial_enso_dic_2026",
+   "nombre": "Pronósticos oficiales de ENSO de noviembre-diciembre de 2026 (NOAA, OMM, BoM)",
+   "tipo": "resultado",
+   "grado": 3,
    "fuentes": [
-    "F-1566"
+    "F-1598",
+    "F-1599",
+    "F-1600"
    ]
   }
  ],
@@ -51157,11 +51318,215 @@
    "fuerza": "descriptiva",
    "fecha": "2026-12-28",
    "clase": "estructura"
+  },
+  {
+   "id": "T-2411",
+   "s": "pronostico_enso_modelos",
+   "p": "tiene_limite",
+   "o": "acierto_pronostico_enso",
+   "f": "F-1590",
+   "apoyo": "Con 12 modelos evaluados frente a una base simple de persistencia, no hubo prácticamente acierto para el Niño muy fuerte de 1997-98 con 0 a 8 meses de anticipación; para el fin, el mejor modelo mejoró 22% a dos estaciones.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "metodo"
+  },
+  {
+   "id": "T-2412",
+   "s": "pronostico_enso_modelos",
+   "p": "asocia_con",
+   "o": "acierto_pronostico_enso",
+   "f": "F-1591",
+   "apoyo": "Según la ficha, con el evento ya formado más modelos acertaron el pico y su disipación a mediados de 1998; el artículo no se pudo abrir.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2413",
+   "s": "definicion_nino_costero_vs_central",
+   "p": "reduce",
+   "o": "decisiones_preparacion_desastre",
+   "f": "F-1592",
+   "apoyo": "En 2017 el índice costero del ENFEN calificó el evento débil y tarde y NOAA veía neutralidad; las señales mixtas frenaron decisiones. Pérdidas de ~US$3.100 millones y 1,1 millones de afectados.",
+   "lectura": "completa",
+   "fuerza": "observacional",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2414",
+   "s": "calor_subsuperficial_pacifico",
+   "p": "modera",
+   "o": "evolucion_enso_post_costero",
+   "f": "F-1593",
+   "apoyo": "Agua fría bajo la superficie en 2017 llevó a otra Niña; agua cálida en 2023 llevó a un Niño de toda la cuenca, lo que cambia qué tan predecible es lo que sigue.",
+   "lectura": "abstract",
+   "fuerza": "observacional",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2415",
+   "s": "barrera_primavera_enso",
+   "p": "reduce",
+   "o": "acierto_pronostico_enso",
+   "f": "F-1594",
+   "apoyo": "Según la ficha, el capítulo de predicción de ENSO describe menor acierto en primavera boreal y mayor en Niños grandes del Pacífico oriental; no se pudo abrir.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2416",
+   "s": "barrera_primavera_enso",
+   "p": "reduce",
+   "o": "acierto_pronostico_enso",
+   "f": "F-1595",
+   "apoyo": "En el conjunto de modelos de Norteamérica (1982-2015) la correlación baja de 0,98 a medio mes a 0,58 a 11,5 meses; los pronósticos que cruzan abril-junio son los peores.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2417",
+   "s": "calentamiento_global_escenario_alto",
+   "p": "aumenta",
+   "o": "duracion_el_nino",
+   "f": "F-1596",
+   "apoyo": "Con escenarios de emisiones altas (CESM-LENS y 16 modelos CMIP6), el pico se alarga 2-3 meses y hay 47% más Niños que persisten en primavera boreal en 2051-2100.",
+   "lectura": "completa",
+   "fuerza": "teorica",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2418",
+   "s": "kits_vivienda_accion_temprana",
+   "p": "reduce",
+   "o": "dano_vivienda_inundacion",
+   "f": "F-1597",
+   "apoyo": "La Cruz Roja Peruana entregó kits de techo en Picsi (Lambayeque); con emparejamiento estadístico en 113 viviendas, el daño en 2017 fue ~63% menor en las que recibieron kit.",
+   "lectura": "completa",
+   "fuerza": "observacional",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2419",
+   "s": "kits_vivienda_accion_temprana",
+   "p": "tiene_limite",
+   "o": "lim_no_aleatorio_muestra_chica",
+   "f": "F-1597",
+   "apoyo": "Sin asignación al azar (los kits fueron a casas en peor estado), 113 viviendas de un distrito y un solo resultado medido.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "metodo"
+  },
+  {
+   "id": "T-2420",
+   "s": "pronostico_oficial_enso_dic_2026",
+   "p": "respalda",
+   "o": "fin_nino_2026_27",
+   "f": "F-1598",
+   "apoyo": "Según la ficha y la prensa que cubrió el aviso del 10-dic, NOAA ve el pico en uno o dos meses y la neutralidad como lo más probable en abril-junio de 2027 (58%); la página oficial solo dio la copia de octubre.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "evidencia"
+  },
+  {
+   "id": "T-2421",
+   "s": "pronostico_oficial_enso_dic_2026",
+   "p": "respalda",
+   "o": "fin_nino_2026_27",
+   "f": "F-1599",
+   "apoyo": "La OMM (3-dic-2026) da casi 100% de El Niño hasta marzo, 90% en febrero-abril y 80% en marzo-mayo de 2027; el evento más fuerte desde 1950.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "evidencia"
+  },
+  {
+   "id": "T-2422",
+   "s": "pronostico_oficial_enso_dic_2026",
+   "p": "respalda",
+   "o": "fin_nino_2026_27",
+   "f": "F-1600",
+   "apoyo": "La Oficina de Meteorología de Australia (3-dic-2026) espera el pico en diciembre o enero como evento muy fuerte; no da fecha de fin.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "evidencia"
+  },
+  {
+   "id": "T-2423",
+   "s": "riesgo_lluvias_crecidas_verano_2027",
+   "p": "aplica_a",
+   "o": "el_nino_enso",
+   "f": "F-1601",
+   "apoyo": "Según la ficha, el SENAMHI prevé caudales sobre lo normal en ríos del norte desde diciembre y en los de Lima entre enero y marzo; la nota de Andina no abrió.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "estructura"
+  },
+  {
+   "id": "T-2424",
+   "s": "riesgo_lluvias_crecidas_verano_2027",
+   "p": "aplica_a",
+   "o": "el_nino_enso",
+   "f": "F-1602",
+   "apoyo": "Escenario del SENAMHI (14-ago-2026): lluvias superiores a lo normal de enero a marzo en la costa y la sierra noroccidental.",
+   "lectura": "abstract",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "estructura"
+  },
+  {
+   "id": "T-2425",
+   "s": "impacto_nino_pbi_peru_2027",
+   "p": "aplica_a",
+   "o": "el_nino_enso",
+   "f": "F-1603",
+   "apoyo": "Según la ficha (prensa sobre el Reporte de Inflación de diciembre), el BCRP calcula -1,2 puntos de PBI en 2027 por El Niño; la nota de Forbes no abrió.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "estructura"
+  },
+  {
+   "id": "T-2426",
+   "s": "pronostico_enso_modelos",
+   "p": "asocia_con",
+   "o": "acierto_pronostico_enso",
+   "f": "F-1604",
+   "apoyo": "En enero de 2024 el ENFEN preveía que el Niño costero siguiera hasta fines del verano, con transición a neutro en marzo-abril; según la ficha, en abril pasó a 'No activo'.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2427",
+   "s": "impacto_nino_pbi_peru_2027",
+   "p": "aplica_a",
+   "o": "el_nino_enso",
+   "f": "F-1605",
+   "apoyo": "BBVA Research (dic-2026): inflación sobre 7% en buena parte del primer trimestre de 2027; PBI de 1% a 1,5% en el primer semestre y 4% a 4,5% en el segundo.",
+   "lectura": "completa",
+   "fuerza": "descriptiva",
+   "fecha": "2026-12-28",
+   "clase": "estructura"
   }
  ],
  "generado": "2026-12-28",
  "cobertura": {
-  "procesadas": 1125,
+  "procesadas": 1141,
   "total": 1535
  }
 }

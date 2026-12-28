@@ -429,28 +429,37 @@ diciembre cruza la «barrera de primavera», el tramo del año en que todos los 
 - **OMM:** El Niño casi seguro hasta marzo, 90% en febrero-abril y 80% en marzo-mayo de 2027 [F-1599]. **BoM
   (Australia):** pico en diciembre o enero y persistencia en 2027, sin fecha de fin en lo leído [F-1600].
 - **Efectos hasta el fin:** lluvias sobre lo normal entre enero y marzo en la costa y la sierra noroccidental
-  [F-1602]; ríos del norte muy crecidos desde diciembre y los de Lima (Rímac, Chillón, Lurín) sobre lo normal entre
+  [F-1602; escenario del SENAMHI del 14 de agosto de 2026, sin probabilidades en la ficha pública]; ríos del norte muy crecidos desde diciembre y los de Lima (Rímac, Chillón, Lurín) sobre lo normal entre
   enero y marzo [F-1601]. El BCRP calcula que El Niño restará 1,2 puntos del PBI en 2027; la pesca caería 35,7% en 2026
   y rebotaría 14,9% en 2027 [F-1603]. BBVA Research espera inflación sobre 7% en buena parte del primer trimestre
-  [F-1605]. En salud, lo publicado sobre el pico de dengue es prensa (ver pista social).
+  [F-1605]: el PBI crecería 1% a 1,5% en el primer semestre de 2027 y 4% a 4,5% en el segundo, cuando el clima se
+  normalice; El Niño mantendría alta intensidad hasta fines del segundo trimestre. En salud, lo publicado sobre el pico de dengue es prensa (ver pista social).
 - **¿Qué tan confiables han sido?**
   - *1997-98:* ningún modelo previó la fuerza del evento antes de que ya fuera muy fuerte [F-1591], y ninguno acertó a
     la vez inicio y fin con 6 a 8 meses [F-1590]. Pero con el evento ya formado, más modelos acertaron el pico y su
     disipación a mediados de 1998 [F-1591]. **El fin de un Niño ya formado se pronostica mejor que su llegada.**
   - *2017:* el Niño costero llegó sin aviso, y los pronósticos de EE. UU. y del Perú chocaron porque miden en zonas
-    distintas; eso frenó decisiones [F-1592].
+    distintas; eso frenó decisiones [F-1592]. *Lectura completa:* en enero de 2017 el ENFEN daba 66% a condiciones
+    neutras y su índice costero lo calificó débil y tarde; NOAA siguió viendo neutralidad en el Pacífico central. Las
+    pérdidas llegaron a unos US$3.100 millones y 1,1 millones de afectados. Los autores concluyen que un buen
+    pronóstico no basta: pesaron la sequía previa, que el Niño de 2015-16 fue menor de lo anunciado y un gobierno nuevo.
   - *2023-24:* en enero de 2024 el ENFEN preveía que siguiera hasta fines del verano y en abril pasó la alerta a «No
     activo»: el cierre llegó en la ventana pronosticada [F-1604]. El de 2017 terminó en una Niña y el de 2023 se volvió
     un Niño de toda la cuenca; lo decidió el calor bajo la superficie, y eso cambia qué tan predecible es el final
     [F-1593].
-  - Los modelos aciertan más en los Niños grandes del Pacífico oriental, como este, y menos en primavera boreal
-    [F-1594, F-1595]. A largo plazo, los modelos climáticos proyectan Niños que se apagan más lento [F-1596]: es
-    tendencia de clima, no pronóstico de este evento.
+  - Los modelos aciertan menos en la primavera boreal: en el conjunto de modelos de Norteamérica la correlación baja
+    de 0,98 a medio mes a 0,58 a casi un año, y los pronósticos que cruzan abril-junio son los peores [F-1595]. Los
+    Niños fuertes (1982-83, 1997-98, 2015-16) se previeron bien a pocos meses, pero los pronósticos lejanos subestimaron
+    su fuerza [F-1595]. Que acierten más en los Niños grandes del Pacífico oriental lo dice el capítulo de predicción
+    [F-1594], que no se pudo abrir. A largo plazo, los modelos climáticos proyectan Niños que se apagan más lento [F-1596]: es
+    tendencia de clima, no pronóstico de este evento. *Lectura completa:* con escenarios de emisiones altas, el pico se
+    alarga dos a tres meses y hay 47% más Niños que siguen en la primavera boreal, entre 2051 y 2100 frente a 1951-2000.
 
 ### Pista social (prensa; nada de esto es respaldo)
 
-La prensa repite los comunicados con desfase y mezcla fechas: El Peruano tituló «hasta febrero» días después de que el
-comunicado de diciembre dijera «hasta marzo». También circulan la baja de NOAA del escenario «histórico», el pronóstico
+La prensa repite los comunicados con desfase y mezcla fechas. *Corrección 2026-12-28:* la nota de El Peruano del 1 de diciembre
+(«hasta julio», con la fase extraordinaria hasta febrero) repite bien el comunicado del 30 de noviembre; no se encontró
+que saliera después del comunicado del 14 de diciembre, como decía esta sección. También circulan la baja de NOAA del escenario «histórico», el pronóstico
 de crecidas del SENAMHI y el recorte del BCRP. El ministro de Salud ubicó el pico de dengue en Lima entre mediados de
 enero y mediados de febrero de 2027 (nota sin fecha verificada, no registrada). Entradas propuestas para el archivo
 social: cinco notas de prensa, pendientes de guardarse.
@@ -460,7 +469,9 @@ social: cinco notas de prensa, pendientes de guardarse.
 Lo que importa para decidir no es la fecha exacta del fin sino que el **riesgo alto se concentra de enero a abril de
 2027** (lluvias, crecidas en Lima, pico de dengue) y que el costo económico sigue en 2027 [F-1601, F-1602, F-1603].
 Actuar sobre el pronóstico rinde aunque el pronóstico no sea exacto: en Lambayeque, kits entregados por un pronóstico de
-2016 redujeron cerca de 63% el daño a viviendas en 2017 [F-1597].
+2016 redujeron cerca de 63% el daño a viviendas en 2017 [F-1597]. *Lectura completa:* lo entregó la Cruz Roja
+Peruana en ocho comunidades de Picsi; se comparó con emparejamiento estadístico, no al azar, en 113 viviendas (51 con
+kit). Los kits fueron a las casas en peor estado, así que el 63% es una estimación con muestra chica y de un distrito.
 
 ### Límites
 
