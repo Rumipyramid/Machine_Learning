@@ -172,7 +172,7 @@
 | 2026-12-25 | `4e8df00` | 1458 | 36 | 5 | 278 | 1362 | 1135 | 7 | 29 | 22 |
 | 2026-12-26 | `4e0be08` | 1462 | 36 | 5 | 278 | 1364 | 1135 | 7 | 29 | 22 |
 | 2026-12-27 | `721ce4d` | 1468 | 36 | 5 | 278 | 1367 | 1135 | 7 | 29 | 22 |
-| 2026-12-28 | `9dd8005` | 1519 | 36 | 5 | 278 | 1418 | 1135 | 7 | 29 | 22 |
+| 2026-12-28 | `7a61779` | 1519 | 36 | 5 | 278 | 1418 | 1135 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -203,7 +203,7 @@
 
 | Node | Líneas | F-n citadas | A/B | Enlaces ent./sal. | Última modif. visible (git) | alma |
 |---|---|---|---|---|---|---|
-| `tendencias-diseno-innovacion` | 1135 | 290 | 146 | 25/25 | 2026-12-25 | 2026-12-28 v4.1 |
+| `tendencias-diseno-innovacion` | 1135 | 290 | 146 | 25/25 | 2026-12-28 | 2026-12-28 v4.1 |
 | `diseno-producto-digital` | 829 | 163 | 73 | 6/6 | 2026-12-28 | 2026-12-28 v1.0 |
 | `convergencia-psicologia-economia-ia` | 269 | 125 | 53 | 14/14 | 2026-12-27 | 2026-12-27 v1.0 |
 | `fenomenos-psicologicos` | 568 | 116 | 113 | 11/11 | 2026-12-27 | 2026-12-27 v1.0 |
@@ -213,7 +213,7 @@
 | `conciencia-cuantica` | 352 | 72 | 36 | 3/3 | 2026-10-10 | 2026-10-10 v1.0 |
 | `mecanismos-seguros-salud` | 387 | 65 | 37 | 16/16 | 2026-12-25 | 2026-12-25 v1.2 |
 | `innovacion-evidencia` | 329 | 55 | 22 | 2/2 | 2026-10-25 | 2026-10-25 v1.0 |
-| `modelo-salud-ia-farmacias-peru` | 708 | 55 | 36 | 8/8 | 2026-12-25 | 2026-12-28 v1.0 |
+| `modelo-salud-ia-farmacias-peru` | 708 | 55 | 36 | 8/8 | 2026-12-28 | 2026-12-28 v1.0 |
 | `seguros-comportamiento-mundo-peru` | 491 | 49 | 20 | 21/21 | 2026-12-25 | 2026-12-25 v1.1 |
 | `lealtad-gamificacion-recompensas-retail` | 223 | 44 | 17 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
 | `diseno-servicios-politicas-salud` | 58 | 41 | 22 | 6/6 | 2026-12-25 | 2026-12-25 v1.0 |
