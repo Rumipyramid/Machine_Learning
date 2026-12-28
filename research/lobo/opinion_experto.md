@@ -1243,7 +1243,7 @@ quien la lea como éxito del negocio asegurador lee mal.
   2026 (F-1230, 🟠D), con Interseguro como ejemplo: ingresos por inversiones de S/278 M con rendimiento de 6,6%
   (F-1232, 🟡C). Confirma la lectura de la tesis 11; no cambia esta.
 
-### 26. Ante El Niño 2026-27 el hueco de RIMAC no está en los activos corporativos sino en la liquidez del hogar — y solo se cubre por B2B2C, no vendiendo índice al hogar directo
+### 26. Ante El Niño, quien compra el paramétrico es la caja para cuidar su cartera; la liquidez del hogar sigue sin cubrir, y el canal solo no la resuelve (reformulada el 2026-12-28: el contrato debe decir qué recibe el cliente y cuándo paga la prima)
 El node `fenomeno-el-nino-impacto-personas.md` (F-742 a F-801) deja una lectura de negocio con dos patas de calidad distinta. **Pata sólida (🟢A):**
 el seguro índice vendido directo al hogar no se masifica por desconfianza, falta de liquidez y baja saliencia aun con buen precio (F-799, experimentos
 de campo aleatorizados en India: transferibilidad a Perú no probada); la contratación mejora cuando el diseño se combina con crédito y apoyo de
@@ -1256,7 +1256,7 @@ la evidencia de demanda respalda ese canal y no el B2C directo. **Instinto (no d
 reaseguro endurezca no están medidos en el ledger; el riesgo de base y la antiselección por pronóstico público son reales y sin cuantificar.
 - **Evidencia:** F-791, F-799, F-800 (🟢A); F-786, F-774, F-784 (🔵B); F-797, F-785, F-801 (🟠D/🔵B de competencia)
 - **Confianza:** Media-alta en que el índice B2C directo no escala (A, aunque de otro país); Media en que B2B2C sea la vía correcta (inferida de la evidencia de demanda, no
-  probada en Perú); Baja en el dimensionamiento.
+  probada en Perú); Baja en el dimensionamiento. *(Confianza anterior al reto del 2026-12-28; la vigente está al final de la tesis.)*
 - **[Ledger 2026-12-11]** Los grupos financieros ya provisionan El Niño: Credicorp (con Pacífico) e IFS (con
   Interbank e Interseguro) restaron provisiones anticipadas a su 3T 2026; IFS habría ganado S/544 M sin ellas, frente
   a ~S/455 M (F-1231, F-1232, 🟡C). El banco teme la cartera de crédito del hogar; eso es justo el comprador de la
@@ -1266,7 +1266,22 @@ reaseguro endurezca no están medidos en el ledger; el riesgo de base y la antis
   terminaría entre julio y agosto, con caudales altos hacia la costa central y sur desde enero (F-1537, 🔵B). Lectura mía: para esta temporada ya
   es tarde para lanzar cobertura nueva, porque el riesgo es público; lo que se gana ahora es pagar rápido y preparar el
   acuerdo con cajas y empleadores para la siguiente. Confianza sin cambio.
-- **Actualizado:** 2026-12-26
+- **[Reto 2026-12-28: cae en parte]** Junté dos negocios distintos: proteger la cartera de la caja y darle plata al hogar.
+  **El primero ya existe.** Caja Piura contrató en agosto un paramétrico de hasta S/35 M contra lluvia y sequía, que le costó S/4 M, y su
+  presidente dice que ya cobró más de lo que pagó (N-7, prensa). Cobra la caja; la nota no dice que algo llegue al cliente. **El
+  segundo no se resuelve con el canal.** En Malaui, exigir el seguro junto con el préstamo bajó 13 puntos la toma del préstamo
+  (F-1552, 🟢A). En Ghana, el préstamo asegurado llegó a más gente porque la entidad aprobó más, no porque la gente pidiera más
+  (F-1553, 🟢A). En Colombia dio igual ofrecerlo con el préstamo o semanas después (F-1554, 🟡C). Lo que sí movió la compra fue
+  cuándo se paga: 72% con la prima descontada en la cosecha, 5% por adelantado (F-1551, 🟢A, Kenia).
+  **Jugada corregida:** vender la protección de cartera por lo que es, y en ese mismo contrato pactar qué recibe el deudor (cuotas
+  condonadas o plata) y cobrar la prima cuando le entra el ingreso, no al inicio. **Instinto:** una póliza comprada en agosto, con El
+  Niño ya anunciado, que se paga sola en meses, huele a prima corta para el asegurador; crecer ahí sin cerrar la venta antes del
+  pronóstico es comprar pérdida.
+- **Confianza vigente (2026-12-28):** Media-alta en que el índice vendido directo y cobrado por adelantado no escala; Media-alta en que las cajas
+  compran protección de cartera; **Media → Baja** en que ese canal, por sí solo, le lleve liquidez al hogar; Media en que cobrar la prima al
+  momento del ingreso suba la compra (un experimento fuerte, rural, de otro país); Baja en el tamaño.
+- **Evidencia del reto:** F-1551, F-1552, F-1553 (🟢A), F-1554 (🟡C); N-7 (prensa, no es respaldo)
+- **Actualizado:** 2026-12-28
 
 ### 27. Las muestras sintéticas generadas por LLM sirven para ordenar hipótesis, no para estimar efectos ni elegir segmentos — y calibrar con dato humano de la categoría es lo que funciona (matizada el 2026-12-27: ordenar ya tiene prueba en *Nature*; el tamaño empieza a poder pronosticarse, pero no simulando personas)
 El node `convergencia-psicologia-economia-ia.md` (F-543 a F-645) reúne un patrón consistente: varianza comprimida frente a encuestas reales (F-552, 🟢A, comparación con ANES),
@@ -1681,11 +1696,11 @@ cuenta. Es barato, le da a recursos humanos con qué defender la compra y prepar
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 427 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 430 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 422 débiles,
+> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 425 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1716,18 +1731,18 @@ Los resúmenes de una línea, incluido el propio ledger, a veces invierten el ve
 ### 4. Toda cifra tiene ventana, base y fecha de caducidad
 Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen medir periodos distintos. Las proyecciones oficiales se revisan y los conteos cambian de definición. Una tendencia histórica no se extrapola sin mirar si se está desacelerando.
 **Cómo se usa:** Decir de qué periodo es la cifra, contra qué base y cuál es su revisión más reciente. No mezclar ventanas.
-- **Casos (19):** 38, 86, 126, 138, 144, 146, 149, 175, 350, 356, 357, 359, 360, 386, 388, 398, 409, 423, 427
+- **Casos (20):** 38, 86, 126, 138, 144, 146, 149, 175, 350, 356, 357, 359, 360, 386, 388, 398, 409, 423, 427, 428
 - **Fuentes más sólidas:** F-87 (A), F-352 (A), F-433 (A), F-521 (A), F-1314 (A), F-1511 (A)
-- **Solidez:** provisional — 0 de 19 casos con lectura completa
-- **Último caso:** 427 (2026-12-27)
+- **Solidez:** provisional — 0 de 20 casos con lectura completa
+- **Último caso:** 428 (2026-12-28)
 
 ### 5. Asociación no es efecto: buscar la selección y el contrafactual
 Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalonados que no controlan la tendencia del tiempo y paneles que comparan estímulos distintos: muchas cifras de impacto son selección o diseño, no efecto. Cuando dos análisis serios del mismo dato discrepan, lo honesto es decir «en disputa».
 **Cómo se usa:** ¿Con quién se compara y quién no recibió la intervención? Sin contrafactual creíble, la cifra es un techo, no un efecto.
-- **Casos (19):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393, 399, 403, 411, 414, 415, 421
+- **Casos (20):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393, 399, 403, 411, 414, 415, 421, 430
 - **Fuentes más sólidas:** F-59 (A), F-237 (A), F-420 (A), F-434 (A), F-514 (A), F-646 (A)
-- **Solidez:** provisional — 0 de 19 casos con lectura completa
-- **Último caso:** 421 (2026-12-25)
+- **Solidez:** provisional — 0 de 20 casos con lectura completa
+- **Último caso:** 430 (2026-12-28)
 
 ### 6. Laboratorio, campo y negocio son tres pruebas distintas
 Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua fría, milisegundos) puede desaparecer cuando el cliente vive el producto o cuando la decisión tiene consecuencia real. La disposición simulada sobreestima la real, y un estudio en una sola empresa puede ser riguroso por dentro y no viajar.
@@ -1844,10 +1859,10 @@ Un combined ratio sano, un salto de utilidad o el crecimiento de un segmento pue
 ### 20. El ahorro depende del incentivo del proveedor, no del canal
 Mover volumen a un canal barato puede ser fricción disfrazada de éxito. El intermediario financia funciones de mercado, la decisión de seguros grandes la toma el hogar, y la infraestructura no sirve sin el personal que la opera.
 **Cómo se usa:** Antes de proyectar ahorro, preguntar quién cobra qué en el canal nuevo y quién decide de verdad.
-- **Casos (12):** 3, 13, 24, 32, 60, 61, 62, 78, 93, 121, 147, 155
+- **Casos (13):** 3, 13, 24, 32, 60, 61, 62, 78, 93, 121, 147, 155, 429
 - **Fuentes más sólidas:** F-40 (A), F-41 (A), F-44 (A), F-108 (A), F-109 (A), F-154 (A)
-- **Solidez:** provisional — 0 de 12 casos con lectura completa
-- **Último caso:** 155 (2026-09-28)
+- **Solidez:** provisional — 0 de 13 casos con lectura completa
+- **Último caso:** 429 (2026-12-28)
 
 ### 21. Un desastre es un choque del hogar que dura años, y su cifra depende de quién la mide
 El Niño y otros choques golpean la liquidez, la salud y la educación de los hijos por más de cinco años, y no golpean igual a todos los países. El seguro compite contra defensas informales ya instaladas, y el seguro indexado vende poco sin subsidio, crédito o ahorro. El daño cambia según la fecha de corte y quién lo calcula.
@@ -1988,3 +2003,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-27** — Ledger sin cambios al empezar. Reto a la tesis 27 (muestras sintéticas): **cae en parte**; ordenar hipótesis sube a Alta (ya está en *Nature*) y «no estiman efectos» baja a Media: un modelo que
   pronostica se acerca, una persona simulada no (entran F-1545 a F-1549); P31. Casos 425-427 (F-1316, F-1489, F-1511), débiles. A Mu: 3 aportes (dos al nodo de psicología, economía e IA; uno al de fenómenos
   psicológicos, con F-1550), F-550 marcada como reemplazada por F-1545 (por confirmar) y citas de F-737 y F-1511. Avisos: F-737 y F-702 cerrados; 5 nuevos.
+- **2026-12-28** — Ledger sin cambios al empezar. Reto a la tesis 26 (El Niño y la liquidez del hogar): **cae en parte**; la caja compra para su cartera y atar el seguro al crédito no garantiza demanda; manda
+  cuándo se paga la prima (entran F-1551 a F-1554 y N-7); Media → Baja en que el canal solo le lleve liquidez al hogar; P32. Casos 428-430 (F-38, F-1494, F-1516), débiles. A Mu: F-1494 y F-1516
+  leídas por resumen, 3 aportes al nodo de El Niño (guardia en orden). Avisos: F-674 descartado (el DOI estaba bien) y F-591 aplicado (entra F-1555); 3 nuevos.

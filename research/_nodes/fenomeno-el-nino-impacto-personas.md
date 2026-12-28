@@ -1,7 +1,7 @@
 # Fenómeno El Niño: qué le hace a la vida de las personas (evidencia cuanti y cualitativa)
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-07 · Última actualización: 2026-10-25 · Versión: **v1.1** (iter. 2: el alcance
+> Fecha de elaboración: 2026-10-07 · Última actualización: 2026-12-28 · Versión: **v1.1** (iter. 2: el alcance
 > se amplía a la aplicación de negocio para RIMAC, §8)
 > Origen: `/trinidad` (pista empírica/teórica + social/mediática + negocio), a pedido del usuario:
 > *"la documentación y evidencia más sólida, cuanti y cualitativa, que retrate el impacto del fenómeno
@@ -396,6 +396,14 @@ por pronóstico público y endurecimiento del reaseguro en 2027.
 La cifra alta que circula (US$9.200 M) se parece más a una base de reconstrucción que a una de pérdidas. El plan oficial
 de reconstrucción sumaba S/25.655 M, casi 4% del PBI: es inversión planificada, no daño medido [F-1055]. La cifra de
 INDECI/OPS (~US$3.100 M, 1,6% del PBI) mide pérdidas. No se vio la fuente primaria de APESEG: citar cada cifra con su base.
+
+## 🐺 Aportes de El Lobo
+
+> Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.
+
+- **2026-12-28 · F-1551 (A) · leído en resumen oficial:** En un experimento en Kenia, 72% de los agricultores tomó un seguro cuya prima se descontaba en la cosecha, frente a 5% cuando había que pagarla por adelantado, y la diferencia fue mayor entre los más pobres: cobrar por adelantado frena la compra por sí solo.
+- **2026-12-28 · F-1552 (A) · leído en resumen oficial:** Vender el seguro atado a un préstamo puede espantar al cliente: con unos 800 agricultores de Malaui, exigir un seguro de clima a precio justo bajó 13 puntos la toma del préstamo, que era de 33% sin seguro.
+- **2026-12-28 · F-1553 (A) · leído en resumen oficial:** En Ghana, asegurar el préstamo agrícola contra la sequía subió entre 15 y 21 puntos la probabilidad de recibir crédito porque la entidad aprobó más, no porque más gente lo pidiera: el seguro convence primero al que presta.
 
 ## Conexiones
 

@@ -451,3 +451,6 @@
 | F-1316 | 🟠 D | 2026-12-27 | Intuición 425 — farmacias: el gremio objetó dos veces la falta de mecanismo (búsqueda; lectura débil) |
 | F-1489 | 🔵 B | 2026-12-27 | Intuición 426 — reclamos por EPS: la peor tasa es de Mapfre, el mayor volumen de Rímac (ficha; lectura débil) |
 | F-1511 | 🟢 A | 2026-12-27 | Intuición 427 — empleadores: miden el costo y no la experiencia (resumen en OpenAlex; lectura débil) |
+| F-38 | 🟠 D | 2026-12-28 | Intuición 428 — automedicación: manda la falta de tiempo, no la desconfianza; el tamaño cambia con la base (ficha y búsqueda; lectura débil) |
+| F-1494 | 🟢 A | 2026-12-28 | Intuición 429 — autorización previa: ahorra US$96 por persona y deja a la mitad sin remedio (resumen en OpenAlex; lectura débil) |
+| F-1516 | 🟢 A | 2026-12-28 | Intuición 430 — banca en línea: sube el costo por cliente y también la retención (resumen en OpenAlex; lectura débil) |

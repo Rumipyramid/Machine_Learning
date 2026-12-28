@@ -7044,3 +7044,30 @@ F-1511 (Pfeffer, Olsen y Singer, *JAMA Health Forum*, 2025). Encuesta a empresas
 - **Conexión razonada, no forzada:** da mecanismo a la tesis 29. Respondió 22% de las empresas contactadas y los porcentajes salen sobre unas 170, no 221. Es de EE. UU.; en Perú el papel de la consultora lo tendría el corredor (instinto). No cambia confianzas.
 - **Heurística madre:** 4 (Toda cifra tiene ventana, base y fecha de caducidad)
 - **Lectura:** débil
+
+### 428. El que se automedica no desconfía del médico: no tiene tiempo para él
+F-38 (Infobae, abril de 2026, sobre una encuesta cuyo método no detalla). Uno de cada cinco peruanos se automedica. Culpan a la ineficiencia del servicio (59%) y a la falta de tiempo (51%); la desconfianza en el médico queda última, con 7%. Al buscar el origen, el número cambia con la pregunta: una tesis que usa la ENAHO 2024 da 25% entre adultos que se enfermaron, y un análisis de una encuesta de 2016, 82% en la macrorregión oriente.
+**Heurística:** cuando el tamaño baila entre 20% y 82%, no lo uses para dimensionar. El orden de las razones guía más: aquí se vende rapidez, no confianza.
+- **Fuente:** F-38 (🟠D según el ledger; prensa sin método)
+- **Leído a fondo:** 2026-12-28 (ficha y búsqueda; la nota no abre desde el entorno y no se halló el estudio de origen; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la parte de la tesis 9 que habla de demanda, no la de apoyo del Estado. Las razones suman más de 100%: se podía marcar varias. No cambia confianzas.
+- **Heurística madre:** 4 (Toda cifra tiene ventana, base y fecha de caducidad)
+- **Lectura:** débil
+
+### 429. El trámite que se paga solo también deja gente sin remedio
+F-1494 (Brot-Goldberg, Burn, Layton y Vabson, NBER, 2023). En Medicare, con personas asignadas al azar a un plan, pedir autorización previa bajó 26,8% el uso del medicamento. Ahorró US$96 por persona al año (3,6% del gasto en medicinas) y costó unos US$10 en papeleo. La mitad de los que dejaron el medicamento pasó a otro; la otra mitad, a ninguno.
+**Heurística:** la fricción es rentable en la cuenta de medicinas, y por eso nadie la va a sacar pidiendo empatía. Se discute con la otra cuenta: qué le pasó a la mitad que se quedó sin nada.
+- **Fuente:** F-1494 (🟢A en diseño según el ledger; documento de trabajo sin arbitraje)
+- **Leído a fondo:** 2026-12-28 (resumen oficial completo en OpenAlex; el documento no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** choca con la idea cómoda de que todo trámite sobra, y va con el matiz de la tesis 7: un trámite filtra. Los autores creen que el ahorro supera lo que los pacientes pagarían por esos remedios; el resumen no da resultados de salud. Es de EE. UU. No cambia confianzas.
+- **Heurística madre:** 20 (El ahorro depende del incentivo del proveedor, no del canal)
+- **Lectura:** débil
+
+### 430. El canal barato salió caro, y aun así convino
+F-1516 (Campbell y Frei, *Management Science*, 2010). En un banco de EE. UU. seguido por 30 meses, quienes entraron a la banca en línea dejaron el cajero automático pero usaron más la sucursal y el teléfono. Subió el costo de atenderlos y bajó la ganancia de corto plazo. También se quedaron más, a uno, dos y tres años.
+**Heurística:** no pidas presupuesto para el autoservicio prometiendo menos llamadas. Pídelo por retención, y mide las dos cosas: si solo mides el costo, vas a apagar algo que funciona.
+- **Fuente:** F-1516 (🟢A según el ledger; panel con control de autoselección)
+- **Leído a fondo:** 2026-12-28 (resumen oficial completo en OpenAlex; el artículo no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** va con la tesis 16: lo digital no reemplaza a la persona, le suma contactos. Es banca de hace más de 15 años y una asociación, no un experimento. No cambia confianzas.
+- **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
+- **Lectura:** débil

@@ -54,3 +54,8 @@
 | 2026-12-27 | nodo | F-1546 | convergencia-psicologia-economia-ia: Pedirle a un modelo de lenguaje que pronostique el efecto de un estudio a partir de su plan registrado se acercó al tama | aplicado |
 | 2026-12-27 | nodo | F-1547 | convergencia-psicologia-economia-ia: Que las respuestas simuladas se parezcan a las humanas no prueba que acierten el efecto de una intervención: con 59.508  | aplicado |
 | 2026-12-27 | nodo | F-1550 | fenomenos-psicologicos: Poder elegir casi nunca crea ilusión de control: en 17 experimentos con 10.825 personas, la gente no se sintió más capaz | aplicado |
+| 2026-12-28 | lectura | F-1494 | sin_dato → resumen | aplicado |
+| 2026-12-28 | lectura | F-1516 | sin_dato → resumen | aplicado |
+| 2026-12-28 | nodo | F-1551 | fenomeno-el-nino-impacto-personas: En un experimento en Kenia, 72% de los agricultores tomó un seguro cuya prima se descontaba en la cosecha, frente a 5% c | aplicado |
+| 2026-12-28 | nodo | F-1552 | fenomeno-el-nino-impacto-personas: Vender el seguro atado a un préstamo puede espantar al cliente: con unos 800 agricultores de Malaui, exigir un seguro de | aplicado |
+| 2026-12-28 | nodo | F-1553 | fenomeno-el-nino-impacto-personas: En Ghana, asegurar el préstamo agrícola contra la sequía subió entre 15 y 21 puntos la probabilidad de recibir crédito p | aplicado |
