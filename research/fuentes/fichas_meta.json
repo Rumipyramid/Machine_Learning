@@ -3494,7 +3494,7 @@
    "revisado": []
   },
   "F-242": {
-   "lectura": "fragmento",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "ia",
@@ -3506,7 +3506,11 @@
    "preprint": true,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-243": {
    "lectura": "resumen",
@@ -4848,7 +4852,7 @@
    "revisado": []
   },
   "F-334": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "seguros",
@@ -4861,10 +4865,14 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-335": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "seguros",
@@ -4876,10 +4884,14 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-336": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "seguros",
@@ -4891,7 +4903,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-337": {
    "lectura": "resumen",
@@ -5017,7 +5033,7 @@
    "revisado": []
   },
   "F-345": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "seguros"
@@ -5028,10 +5044,14 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-346": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "salud"
@@ -5042,7 +5062,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-347": {
    "lectura": "fragmento",
@@ -11420,7 +11444,7 @@
    "revisado": []
   },
   "F-780": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "peru",
    "temas": [
     "clima"
@@ -11431,7 +11455,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-781": {
    "lectura": "fragmento",
@@ -13198,7 +13226,7 @@
    "revisado": []
   },
   "F-910": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "diseno",
@@ -13210,7 +13238,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
   },
   "F-911": {
    "lectura": "resumen",
@@ -15615,7 +15647,7 @@
    "revisado": []
   },
   "F-1076": {
-   "lectura": "fragmento",
+   "lectura": "resumen",
    "contexto": "global",
    "temas": [
     "conducta"
@@ -15626,7 +15658,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28. solo el resumen; el texto completo pide suscripción"
   },
   "F-1077": {
    "lectura": "resumen",
@@ -21233,7 +21269,7 @@
    "revisado": []
   },
   "F-1532": {
-   "lectura": "fragmento",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "clima"
@@ -21244,7 +21280,7 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "nota": "Señal B-1 de Black Horse integrada el 2026-12-25: se leyó la página para confirmar la cita, no el documento completo. La dejó vieja la señal B-6; cuando esa se integre, esta ficha pasa a reemplazada por ella.",
+   "nota": "Señal B-1 de Black Horse integrada el 2026-12-25: se leyó la página para confirmar la cita, no el documento completo. La dejó vieja la señal B-6; cuando esa se integre, esta ficha pasa a reemplazada por ella. Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "estado",
     "lectura",
@@ -21333,7 +21369,7 @@
    ]
   },
   "F-1537": {
-   "lectura": "fragmento",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "clima"
@@ -21344,7 +21380,7 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-12-25",
-   "nota": "Señal B-6 de Black Horse enviada al registro en la revisión semanal el 2026-12-25: se leyó la página para confirmar la cita, no el documento completo.",
+   "nota": "Señal B-6 de Black Horse enviada al registro en la revisión semanal el 2026-12-25: se leyó la página para confirmar la cita, no el documento completo. Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota",
