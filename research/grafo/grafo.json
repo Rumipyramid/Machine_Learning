@@ -13822,9 +13822,9 @@
    "id": "F-1624",
    "type": "fuente",
    "rigor": "C",
-   "titulo": "State of Search, cuarto trimestre de 2025",
+   "titulo": "New research: 20% of Americans use AI tools 10x/month, but growth is slowing and traditional search hasn't dipped (agosto de 2025)",
    "autor": "Datos (Semrush) y SparkToro (Fishkin, R.)",
-   "anio": "2026",
+   "anio": "2025",
    "huerfana": false
   },
   {
@@ -24779,7 +24779,7 @@
   }
  ],
  "meta": {
-  "generado": "2026-12-28",
+  "generado": "2026-12-29",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -31446,7 +31446,46 @@
      "cites": 534
     },
     "fecha": "2026-12-28",
-    "commit": "afb2ea3",
+    "commit": "89dcebe",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1535,
+    "rigor": {
+     "B": 296,
+     "A": 485,
+     "C": 377,
+     "D": 308,
+     "?": 18,
+     "E": 51
+    },
+    "nodes": 36,
+    "outputs": 5,
+    "wikilinks": 278,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1433,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1135,
+     "cites": 534
+    },
+    "fecha": "2026-12-29",
+    "commit": "2b34141",
     "fuente": "git"
    }
   ],
