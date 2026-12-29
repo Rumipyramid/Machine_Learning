@@ -325,6 +325,14 @@
       "por": "revisión semanal",
       "destino": "archivo",
       "archivo": "N-3"
+    },
+    "integrada": {
+      "fecha": "2026-12-29",
+      "salida": "vencida",
+      "ficha": null,
+      "nodo": false,
+      "archivo": "N-3",
+      "nota": "prensa: queda en el archivo social como N-3; no va al registro de fuentes ni al nodo"
     }
   },
   {
@@ -430,5 +438,49 @@
       "destino": "archivo",
       "archivo": "N-6"
     }
+  },
+  {
+    "id": "B-17",
+    "tema_id": "relevancia_actual_diseno_estrategico",
+    "nodo": "tendencias-diseno-innovacion",
+    "que": "En la encuesta anual de Design Better (604 respuestas, octubre-noviembre de 2026, muestra autoseleccionada), solo 16% de los diseñadores dice que el diseño es un par al fijar la dirección y 34% que interviene mientras se define la estrategia; 28% vio encogerse su equipo y 23% crecer.",
+    "quien": "Design Better, The Design Report 2026",
+    "fecha_publicacion": "2026-11-30",
+    "enlace": "https://designbetter.com/design-report",
+    "solidez": "metodo",
+    "que_cambia": "El diseño estratégico sigue siendo minoría: la mayoría de equipos entra después de definida la estrategia. Es un punto de comparación para un equipo que quiere entrar antes, con la cautela de una muestra autoseleccionada.",
+    "efecto": "amplia",
+    "nodo_dice": "",
+    "cita": "The survey ran from October 21 to November 16, 2026, and 604 people completed it. … But only 16% say design is a peer in setting direction, … and only 34% say design gets involved while strategy is set or the problem is defined. … Across the industry, 28% of designers saw their design team shrink this year and 23% saw it grow.",
+    "preprint": false,
+    "reemplaza": "",
+    "registro": "",
+    "titulo": "",
+    "rigor": "",
+    "al_codice": false,
+    "encontrada": "2026-12-29",
+    "verificada": "2026-12-29"
+  },
+  {
+    "id": "B-18",
+    "tema_id": "efectividad_nudges_comportamiento",
+    "nodo": "behavioral-design-estado-disciplina",
+    "que": "En un experimento aleatorizado en EE. UU., un correo del Departamento de Educación subió 0,98 puntos la renovación de la ayuda FAFSA, pero solo 0,31 puntos la reinscripción real (unos 30.000 estudiantes); en quienes no estaban inscritos antes, el efecto fue casi cero.",
+    "quien": "Ari Anisfeld (Universidad de Arkansas), Salman Khan (Harvard) y Dennis Kramer (Departamento de Educación de EE. UU.), documento de trabajo",
+    "fecha_publicacion": "2026-12-22",
+    "enlace": "https://www.arianisfeld.com/static/pdf/fafsa_renewal.pdf",
+    "solidez": "metodo",
+    "que_cambia": "Un nudge a escala puede mover el trámite intermedio (renovar) mucho más que la conducta final, y depende del estado previo de la persona: en seguros, medir renovación efectiva y permanencia, no solo la respuesta al mensaje.",
+    "efecto": "amplia",
+    "nodo_dice": "",
+    "cita": "a U.S. Department of Education FAFSA email raised renewal by 0.98 percentage points … college re-enrollment by 0.31 points (roughly 30,000 students) … enrollment effects are 77% of renewal effects for students previously full-time … 28% for the previously non-full-time … approximately zero for the previously unenrolled",
+    "preprint": true,
+    "reemplaza": "",
+    "registro": "",
+    "titulo": "",
+    "rigor": "",
+    "al_codice": false,
+    "encontrada": "2026-12-29",
+    "verificada": "2026-12-29"
   }
 ]

@@ -43,10 +43,12 @@
       },
       "nombre_revisado_con": [
         "B-1",
-        "B-6"
+        "B-6",
+        "N-10",
+        "N-9"
       ],
-      "nombre_revisado_fecha": "2026-12-25",
-      "nombre_mantenido_motivo": "Sus señales de hoy dicen exactamente lo que dice el nombre."
+      "nombre_revisado_fecha": "2026-12-29",
+      "nombre_mantenido_motivo": "B-6 (comunicado 22) alarga la fase extraordinaria de febrero a marzo de 2027; las notas de prensa repiten lo mismo"
     },
     {
       "id": "adulacion-agrada-pero-no-mueve-conducta",
@@ -205,7 +207,7 @@
     {
       "id": "diseno-pierde-lugar-en-la-direccion",
       "nodo": "diseno-estrategico-organizacional",
-      "nombre": "El diseño pierde lugar en la cúpula de las empresas y en sus proyectos de IA",
+      "nombre": "El diseño pierde lugar donde se decide la estrategia, también en la IA",
       "afirma": "Si se sostiene, el diseño estaría perdiendo voz en las decisiones de las empresas justo cuando estas despliegan IA de cara al cliente.",
       "frase_nodo": "",
       "palabras": [
@@ -225,6 +227,10 @@
         "B-13": {
           "sentido": "refuerza",
           "por": "sesión"
+        },
+        "B-17": {
+          "sentido": "refuerza",
+          "por": "sesión"
         }
       },
       "nombres_anteriores": [
@@ -234,13 +240,24 @@
           "hasta": "2026-12-25",
           "con": [],
           "motivo": "Una señal mide líderes de diseño en el equipo directivo (HBR) y la otra, despliegues de agentes de IA sin líder de diseño a cargo (Fortune): el nombre solo decía lo primero."
+        },
+        {
+          "nombre": "El diseño pierde lugar en la cúpula de las empresas y en sus proyectos de IA",
+          "afirma": "Si se sostiene, el diseño estaría perdiendo voz en las decisiones de las empresas justo cuando estas despliegan IA de cara al cliente.",
+          "hasta": "2026-12-29",
+          "con": [
+            "B-13",
+            "B-8"
+          ],
+          "motivo": "Con la encuesta de Design Better (B-17), el patrón ya no habla solo de la cúpula y de la IA: solo 16% de los diseñadores dice ser par al fijar la dirección y más equipos se achican que crecen"
         }
       ],
       "nombre_revisado_con": [
         "B-13",
+        "B-17",
         "B-8"
       ],
-      "nombre_revisado_fecha": "2026-12-25"
+      "nombre_revisado_fecha": "2026-12-29"
     },
     {
       "id": "valor-del-diseno-se-sostiene",
@@ -402,6 +419,35 @@
       ],
       "nombre_revisado_fecha": "2026-12-27",
       "nombre_mantenido_motivo": "Tiene una sola señal y el nombre sale de ella."
+    },
+    {
+      "id": "nudge-mueve-tramite-no-conducta",
+      "nodo": "behavioral-design-estado-disciplina",
+      "nombre": "Los empujones a escala mueven el trámite más que la conducta final",
+      "afirma": "Si se confirma, un empujón masivo sube la respuesta inmediata (renovar, abrir, inscribirse) bastante más que la conducta que de verdad importa, y el efecto depende de cómo estaba la persona antes.",
+      "frase_nodo": "",
+      "palabras": [
+        "renovación",
+        "reinscrip",
+        "trámite",
+        "conducta final",
+        "a escala",
+        "correo",
+        "recordatorio",
+        "nudge"
+      ],
+      "creado": "2026-12-29",
+      "senales": {
+        "B-18": {
+          "sentido": "refuerza",
+          "por": "sesión"
+        }
+      },
+      "nombre_revisado_con": [
+        "B-18"
+      ],
+      "nombre_revisado_fecha": "2026-12-29",
+      "nombre_mantenido_motivo": "Eje nuevo con una sola señal (B-18); el nombre dice lo que ella muestra"
     }
   ]
 }

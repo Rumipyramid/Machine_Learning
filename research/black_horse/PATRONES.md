@@ -1,10 +1,30 @@
 # Patrones del banco de señales
 
-*Generado por `research/black_horse/patrones.py calcular` el 2026-12-27. No editar a mano.*
+*Generado por `research/black_horse/patrones.py calcular` el 2026-12-29. No editar a mano.*
 
 Un patrón se forma cuando **3 señales o más** sobre la misma afirmación (eje), de **2 fuentes independientes** (o una sola fuente oficial que se repite), con **al menos 1 oficial o con método**, se separan **14 días o más**, dentro de **180 días**. Un patrón no es respaldo: el Criterio no lo cuenta y solo entra a las respuestas de Mu cuando Alejandro lo revisa.
 
-## Formados (1)
+## Formados (3)
+
+### P-2 · El ENFEN alarga la fase extraordinaria de El Niño
+
+- **Tipo:** Fuentes independientes llegan a lo mismo por caminos distintos
+- **Muestran:** 4 señales de 3 fuentes independientes, entre el 30 de noviembre de 2026 y el 18 de diciembre de 2026 (2 oficiales o con método): B-1, B-6, N-9, N-10.
+- **Inferimos:** Si un tercer comunicado vuelve a alargarla, El Niño 2026-27 duraría más de lo que Mu prevé, con más meses de riesgo para las personas y de siniestros en la costa.
+- **Mu dice hoy:** «dice que lo más probable es una magnitud extraordinaria entre setiembre de 2026 y enero de 2027»
+- **Fuentes:** ENFEN (B-1, B-6); elperuano.pe (N-10); americatv.com.pe (N-9)
+- **Agrupadas por reglas de palabras, sin revisar:** N-9, N-10
+- **Revisado por Alejandro:** todavía no (no entra a las respuestas de Mu)
+
+### P-3 · El diseño pierde lugar donde se decide la estrategia, también en la IA
+
+- **Tipo:** Fuentes independientes llegan a lo mismo por caminos distintos
+- **Muestran:** 3 señales de 2 fuentes independientes, entre el 30 de noviembre de 2026 y el 17 de diciembre de 2026 (1 oficial o con método): B-17, B-8, B-13.
+- **Inferimos:** Si se sostiene, el diseño estaría perdiendo voz en las decisiones de las empresas justo cuando estas despliegan IA de cara al cliente.
+- **Antes se llamaba:** «El diseño pierde lugar en la dirección de las empresas» (hasta el 2026-12-25). Una señal mide líderes de diseño en el equipo directivo (HBR) y la otra, despliegues de agentes de IA sin líder de diseño a cargo (Fortune): el nombre solo decía lo primero.
+- **Antes se llamaba:** «El diseño pierde lugar en la cúpula de las empresas y en sus proyectos de IA» (hasta el 2026-12-29). Con la encuesta de Design Better (B-17), el patrón ya no habla solo de la cúpula y de la IA: solo 16% de los diseñadores dice ser par al fijar la dirección y más equipos se achican que crecen
+- **Fuentes:** designbetter.com (B-17); Benedict Sheppard (B-8, B-13)
+- **Revisado por Alejandro:** todavía no (no entra a las respuestas de Mu)
 
 ### P-1 · Las leyes de chatbots para menores empiezan a cubrir la adulación
 
@@ -16,25 +36,7 @@ Un patrón se forma cuando **3 señales o más** sobre la misma afirmación (eje
 - **Agrupadas por reglas de palabras, sin revisar:** F-1194
 - **Revisado por Alejandro:** sí, 2026-12-25
 
-## En formación (5)
-
-### El ENFEN alarga la fase extraordinaria de El Niño
-
-- **Tipo:** Una sola fuente oficial repite la misma dirección en mediciones sucesivas
-- **Muestran:** 2 señales de 1 fuente independiente, entre el 30 de noviembre de 2026 y el 14 de diciembre de 2026 (2 oficiales o con método): B-1, B-6.
-- **Si se forma o se sostiene:** Si un tercer comunicado vuelve a alargarla, El Niño 2026-27 duraría más de lo que Mu prevé, con más meses de riesgo para las personas y de siniestros en la costa.
-- **Le falta:** 1 señal más sobre lo mismo.
-- **Mu dice hoy:** «dice que lo más probable es una magnitud extraordinaria entre setiembre de 2026 y enero de 2027»
-- **Fuentes:** ENFEN (B-1, B-6)
-
-### El diseño pierde lugar en la cúpula de las empresas y en sus proyectos de IA
-
-- **Tipo:** Fuentes independientes llegan a lo mismo por caminos distintos
-- **Muestran:** 2 señales de 1 fuente independiente, entre el 2 de diciembre de 2026 y el 17 de diciembre de 2026 (ninguna oficial ni con método): B-8, B-13.
-- **Si se forma o se sostiene:** Si se sostiene, el diseño estaría perdiendo voz en las decisiones de las empresas justo cuando estas despliegan IA de cara al cliente.
-- **Le falta:** 1 señal más sobre lo mismo; 1 fuente independiente más; una señal oficial o con método (la prensa sola no forma patrón).
-- **Antes se llamaba:** «El diseño pierde lugar en la dirección de las empresas» (hasta el 2026-12-25). Una señal mide líderes de diseño en el equipo directivo (HBR) y la otra, despliegues de agentes de IA sin líder de diseño a cargo (Fortune): el nombre solo decía lo primero.
-- **Fuentes:** Benedict Sheppard (B-8, B-13)
+## En formación (3)
 
 ### El trabajo creativo y sus herramientas siguen creciendo, pero despacio
 
@@ -73,7 +75,7 @@ Ninguno.
 
 Ninguno.
 
-## Semillas (6)
+## Semillas (7)
 
 Ejes con una sola señal: todavía no comparan nada.
 
@@ -81,6 +83,7 @@ Ejes con una sola señal: todavía no comparan nada.
 - Cómo se usa la IA pesa más que cuánto se usa para el bienestar (B-4)
 - La IA cede ante la insistencia aunque el daño sea claro (B-14)
 - Las empresas líderes en diseño siguen rindiendo más (B-10)
+- Los empujones a escala mueven el trámite más que la conducta final (B-18)
 - RIMAC lleva microseguros por bancaseguros fuera de Lima (B-15)
 - Usar la IA no es pagarla (B-5)
 

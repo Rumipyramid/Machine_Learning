@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-27",
+  "fecha": "2026-12-29",
   "origen": "base del artefacto Pregúntale a Mu",
   "temas": [
     {
@@ -111,7 +111,7 @@
       "core": "fuera",
       "core_por": "",
       "core_estado": "observacion",
-      "core_evidencia": "4 consultas (2 en los últimos 60 días); respuestas con fuentes: 2 completas, 2 parciales, 0 sin fuentes; Mu tiene el nodo fenomeno-el-nino-impacto-personas con 59 fuentes. Para cubrirlo: ampliar ese nodo en lo que más se pregunta.",
+      "core_evidencia": "4 consultas (2 en los últimos 60 días); respuestas con fuentes: 2 completas, 2 parciales, 0 sin fuentes; Mu tiene el nodo fenomeno-el-nino-impacto-personas con 80 fuentes. Para cubrirlo: ampliar ese nodo en lo que más se pregunta.",
       "etiqueta": "El Niño y su impacto en las personas"
     },
     {
