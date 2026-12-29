@@ -3845,8 +3845,8 @@
    "f": "F-1563",
    "campo": "cifra",
    "detalle": "El propio documento dice 'más de 30%' en la introducción y 28%/43% en resultados; y 36% o 27% para la persistencia según la sección. Se usan las cifras de resultados.",
-   "estado": "abierta",
-   "resolucion": ""
+   "estado": "cerrada",
+   "resolucion": "Anotado en la ficha el 2026-12-29 con autorización; Mu usa las cifras de resultados."
   },
   {
    "fecha": "2026-12-28",
@@ -3877,24 +3877,24 @@
    "f": "F-1624",
    "campo": "título y enlace",
    "detalle": "La ficha dice 'State of Search, cuarto trimestre de 2025' pero el enlace es el artículo de agosto de 2025. El informe del cuarto trimestre (vía Search Engine Land, N-17) muestra -20% de búsquedas por usuario en EE. UU.",
-   "estado": "abierta",
-   "resolucion": "Cambiar título o enlace de la ficha requiere autorización."
+   "estado": "cerrada",
+   "resolucion": "Corregido en la ficha el 2026-12-29 con autorización: queda como el artículo de agosto de 2025."
   },
   {
    "fecha": "2026-12-28",
    "f": "F-1621",
    "campo": "cifra en el nodo",
    "detalle": "El nodo cita 44% que usó ChatGPT; lo leído de Pew 2026 da 49% que usa chatbots y 42% para buscar información.",
-   "estado": "abierta",
-   "resolucion": ""
+   "estado": "cerrada",
+   "resolucion": "Corregido en la ficha y el nodo el 2026-12-29 con autorización: 49% usa chatbots y 42% para buscar información."
   },
   {
    "fecha": "2026-12-28",
    "f": "F-1623",
    "campo": "hallazgo en el nodo",
    "detalle": "El nodo dice que la empresa reconoce que el Modo IA rinde menos por consulta; el anexo 99.1 no lo dice (puede venir de la llamada con analistas).",
-   "estado": "abierta",
-   "resolucion": ""
+   "estado": "cerrada",
+   "resolucion": "Corregido en la ficha y el nodo el 2026-12-29 con autorización: se quitó la frase del Modo IA."
   },
   {
    "fecha": "2026-12-28",

@@ -1,6 +1,6 @@
 # 🧬 Grafo semántico del códice — RELACIONES
 
-*Generado 2026-12-28 por `relaciones.py render`. No editar a mano. Cada relación vive en `triples.jsonl` con fuente F-n, apoyo, nivel de lectura y fuerza.*
+*Generado 2026-12-29 por `relaciones.py render`. No editar a mano. Cada relación vive en `triples.jsonl` con fuente F-n, apoyo, nivel de lectura y fuerza.*
 
 > **Transparencia:** una relación aquí es lo que *una fuente dice*, no un hecho. `lectura=ficha` significa que solo se leyó el resumen del ledger; `abstract` que se leyó el resumen real de la fuente; `completa`, el texto íntegro. Un cruce entre fuentes es una *coincidencia de entidades*, no una prueba de que las fuentes sean compatibles.
 
@@ -1673,17 +1673,20 @@
   - *Resolución:* Corregido en la ficha (autorización permanente para datos bibliográficos).
 - ✅ **F-1565** (2026-12-28, cerrada): La ficha decía 2025 y autoría de BETA y ASIC; el informe dice marzo de 2021 y lo firma el equipo de BETA, con aportes de ASIC.
   - *Resolución:* Corregido en la ficha (autorización permanente para datos bibliográficos).
-- ⚠️ **F-1563** (2026-12-28, abierta): El propio documento dice 'más de 30%' en la introducción y 28%/43% en resultados; y 36% o 27% para la persistencia según la sección. Se usan las cifras de resultados.
+- ✅ **F-1563** (2026-12-28, cerrada): El propio documento dice 'más de 30%' en la introducción y 28%/43% en resultados; y 36% o 27% para la persistencia según la sección. Se usan las cifras de resultados.
+  - *Resolución:* Anotado en la ficha el 2026-12-29 con autorización; Mu usa las cifras de resultados.
 - ✅ **F-1595** (2026-12-28, cerrada): El nodo atribuía también a F-1595 que los modelos aciertan más en los Niños grandes del Pacífico oriental; el artículo no compara así: dice que los Niños fuertes se previeron bien a pocos meses y se subestimaron a muchos.
   - *Resolución:* Corregido en el nodo (2026-12-28).
 - ✅ **F-1597** (2026-12-28, cerrada): El 63% sale de un emparejamiento no aleatorio con 113 viviendas; el nodo lo daba sin esa advertencia.
   - *Resolución:* Advertencia agregada al nodo (2026-12-28).
 - ✅ **F-1625** (2026-12-28, cerrada): El nodo decía chatbots 0,3% de las visitas; la página da 0,06% en noviembre de 2026 (mundo).
   - *Resolución:* Corregido en el nodo (2026-12-28).
-- ⚠️ **F-1624** (2026-12-28, abierta): La ficha dice 'State of Search, cuarto trimestre de 2025' pero el enlace es el artículo de agosto de 2025. El informe del cuarto trimestre (vía Search Engine Land, N-17) muestra -20% de búsquedas por usuario en EE. UU.
-  - *Resolución:* Cambiar título o enlace de la ficha requiere autorización.
-- ⚠️ **F-1621** (2026-12-28, abierta): El nodo cita 44% que usó ChatGPT; lo leído de Pew 2026 da 49% que usa chatbots y 42% para buscar información.
-- ⚠️ **F-1623** (2026-12-28, abierta): El nodo dice que la empresa reconoce que el Modo IA rinde menos por consulta; el anexo 99.1 no lo dice (puede venir de la llamada con analistas).
+- ✅ **F-1624** (2026-12-28, cerrada): La ficha dice 'State of Search, cuarto trimestre de 2025' pero el enlace es el artículo de agosto de 2025. El informe del cuarto trimestre (vía Search Engine Land, N-17) muestra -20% de búsquedas por usuario en EE. UU.
+  - *Resolución:* Corregido en la ficha el 2026-12-29 con autorización: queda como el artículo de agosto de 2025.
+- ✅ **F-1621** (2026-12-28, cerrada): El nodo cita 44% que usó ChatGPT; lo leído de Pew 2026 da 49% que usa chatbots y 42% para buscar información.
+  - *Resolución:* Corregido en la ficha y el nodo el 2026-12-29 con autorización: 49% usa chatbots y 42% para buscar información.
+- ✅ **F-1623** (2026-12-28, cerrada): El nodo dice que la empresa reconoce que el Modo IA rinde menos por consulta; el anexo 99.1 no lo dice (puede venir de la llamada con analistas).
+  - *Resolución:* Corregido en la ficha y el nodo el 2026-12-29 con autorización: se quitó la frase del Modo IA.
 - ✅ **F-1643** (2026-12-28, cerrada): El documento de trabajo de 2001 llega a 11,6% en tres aumentos; el 13,6% de la ficha es de la versión publicada (2004) con cuatro aumentos.
   - *Resolución:* Se citan ambas con su versión en el nodo.
 
