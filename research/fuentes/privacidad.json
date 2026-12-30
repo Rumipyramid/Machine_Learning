@@ -344,6 +344,60 @@
       "riesgo": "alto",
       "alcance": "completo",
       "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC con nombres de brokers, clientes y clínicas, juicios sobre áreas y gerencias, permisos comerciales entre brokers, desfase de la data de siniestralidad y factores de renovación."
+    },
+    {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-10_entrevista_implant-cuenta-ferreycorp_UXR.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC, hecha por el UX researcher, con nombres de clientes, brokers y clínicas, circuitos internos de operación y servicio, accesos a sistemas y casos de asegurados."
+    },
+    {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-11_entrevista_ejecutiva-comercial-segmento-estado_UXR.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC, hecha por el UX researcher, con nombres de clientes, brokers y clínicas, circuitos internos de operación y servicio, accesos a sistemas y casos de asegurados."
+    },
+    {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-14_entrevista_coordinadora-de-implants_UXR.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC, hecha por el UX researcher, con nombres de clientes, brokers y clínicas, circuitos internos de operación y servicio, accesos a sistemas y casos de asegurados."
+    },
+    {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-14_entrevista_ejecutiva-posventa-corredores-claves_UXR.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC, hecha por el UX researcher, con nombres de clientes, brokers y clínicas, circuitos internos de operación y servicio, accesos a sistemas y casos de asegurados."
+    },
+    {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-15_entrevista_ejecutiva-comercial-e3-venta-cruzada_UXR.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC, hecha por el UX researcher, con nombres de clientes, brokers y clínicas, circuitos internos de operación y servicio, accesos a sistemas y casos de asegurados."
+    },
+    {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-15_entrevista_ejecutiva-comercial-eps-provincia-norte-2_UXR.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC, hecha por el UX researcher, con nombres de clientes, brokers y clínicas, circuitos internos de operación y servicio, accesos a sistemas y casos de asegurados."
+    },
+    {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-18_entrevista_ejecutiva-comercial-e3-mantenimiento_UXR.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC, hecha por el UX researcher, con nombres de clientes, brokers y clínicas, circuitos internos de operación y servicio, accesos a sistemas y casos de asegurados."
+    },
+    {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-18_entrevista_jefa-comercial-provincia-norte-1_UXR.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC, hecha por el UX researcher, con nombres de clientes, brokers y clínicas, circuitos internos de operación y servicio, accesos a sistemas y casos de asegurados."
+    },
+    {
+      "ruta": "research/_fuentes_internas/rimac-salud-colectiva/entrevistas/2026-12-21_entrevista_ejecutiva-comercial-laborales-sur_UXR.md",
+      "riesgo": "alto",
+      "alcance": "completo",
+      "motivo": "Transcripción interna del proyecto de salud colectiva de RIMAC, hecha por el UX researcher, con nombres de clientes, brokers y clínicas, circuitos internos de operación y servicio, accesos a sistemas y casos de asegurados."
     }
   ],
   "revisados_sin_riesgo_alto": [
