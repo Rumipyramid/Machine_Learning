@@ -1,7 +1,7 @@
 {
  "_nota": "Metadatos de calidad de cada ficha de research/fuentes/codice.md. Los genera research/grafo/fichas_meta.py: todo campo que no esté en 'revisado' lo calculó una regla por palabras clave y puede estar mal. Para fijar un valor a mano, edítalo y agrega el nombre del campo a 'revisado'; prellenar no lo vuelve a tocar.",
  "version": 1,
- "generado": "2026-12-28",
+ "generado": "2026-12-30",
  "fichas": {
   "F-1": {
    "lectura": "completa",
@@ -20719,7 +20719,7 @@
    "revisado": []
   },
   "F-1497": {
-   "lectura": "sin_dato",
+   "lectura": "resumen",
    "contexto": "global",
    "temas": [
     "seguros",
@@ -20732,7 +20732,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'resumen' registrada por El Lobo el 2026-12-30."
   },
   "F-1498": {
    "lectura": "sin_dato",
@@ -21701,11 +21705,11 @@
    "preprint": true,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28. versión de enero de 2026",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28. versión de enero de 2026"
+   ]
   },
   "F-1558": {
    "lectura": "resumen",
@@ -21733,11 +21737,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28. acceso abierto, sin la discusión final",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28. acceso abierto, sin la discusión final"
+   ]
   },
   "F-1560": {
    "lectura": "resumen",
@@ -21780,11 +21784,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1563": {
    "lectura": "completa",
@@ -21799,11 +21803,11 @@
    "preprint": true,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1564": {
    "lectura": "fragmento",
@@ -21833,11 +21837,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1566": {
    "lectura": "completa",
@@ -21852,11 +21856,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1590": {
    "lectura": "completa",
@@ -21870,11 +21874,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1591": {
    "lectura": "resumen",
@@ -21903,11 +21907,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1593": {
    "lectura": "resumen",
@@ -21949,11 +21953,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1596": {
    "lectura": "completa",
@@ -21967,11 +21971,11 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-12-28",
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1597": {
    "lectura": "completa",
@@ -21986,11 +21990,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1598": {
    "lectura": "fragmento",
@@ -22018,11 +22022,11 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-12-28",
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1600": {
    "lectura": "completa",
@@ -22036,11 +22040,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1601": {
    "lectura": "resumen",
@@ -22068,14 +22072,14 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1603": {
-   "lectura": "sin_dato",
+   "lectura": "ficha",
    "contexto": "peru",
    "temas": [
     "clima"
@@ -22100,11 +22104,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1605": {
    "lectura": "completa",
@@ -22119,11 +22123,11 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-12-28",
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1620": {
    "lectura": "completa",
@@ -22138,11 +22142,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1621": {
    "lectura": "completa",
@@ -22157,11 +22161,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1622": {
    "lectura": "resumen",
@@ -22192,17 +22196,16 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-12-28",
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1624": {
    "lectura": "completa",
    "contexto": "global",
    "temas": [
-    "salud",
     "ia",
     "conducta"
    ],
@@ -22212,11 +22215,11 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-12-28",
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1625": {
    "lectura": "completa",
@@ -22231,11 +22234,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1626": {
    "lectura": "completa",
@@ -22250,11 +22253,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1627": {
    "lectura": "completa",
@@ -22269,11 +22272,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1628": {
    "lectura": "completa",
@@ -22288,11 +22291,11 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-12-28",
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1629": {
    "lectura": "completa",
@@ -22308,11 +22311,11 @@
    "preprint": false,
    "coyuntura": true,
    "revisar_antes": "2027-12-28",
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1630": {
    "lectura": "resumen",
@@ -22327,11 +22330,11 @@
    "preprint": true,
    "coyuntura": true,
    "revisar_antes": "2027-12-28",
+   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1631": {
    "lectura": "completa",
@@ -22346,11 +22349,11 @@
    "preprint": true,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1632": {
    "lectura": "resumen",
@@ -22365,11 +22368,11 @@
    "preprint": true,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1633": {
    "lectura": "fragmento",
@@ -22401,11 +22404,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1635": {
    "lectura": "completa",
@@ -22421,11 +22424,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1636": {
    "lectura": "completa",
@@ -22440,11 +22443,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1637": {
    "lectura": "completa",
@@ -22459,11 +22462,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1638": {
    "lectura": "completa",
@@ -22478,11 +22481,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1639": {
    "lectura": "completa",
@@ -22498,11 +22501,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1640": {
    "lectura": "completa",
@@ -22517,11 +22520,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1641": {
    "lectura": "resumen",
@@ -22552,11 +22555,11 @@
    "preprint": true,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1643": {
    "lectura": "resumen",
@@ -22618,11 +22621,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28. Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28. Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1647": {
    "lectura": "sin_dato",
@@ -22716,11 +22719,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   ]
   },
   "F-1653": {
    "lectura": "completa",
@@ -22753,11 +22756,89 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28.",
    "revisado": [
     "lectura",
     "nota"
+   ]
+  },
+  "F-1655": {
+   "lectura": "resumen",
+   "contexto": "peru",
+   "temas": [
+    "seguros",
+    "finanzas"
    ],
-   "nota": "Lectura 'resumen' por pedido de lectura de Pregúntale a Mu el 2026-12-28."
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1656": {
+   "lectura": "resumen",
+   "contexto": "peru",
+   "temas": [
+    "seguros",
+    "conducta",
+    "clima"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1657": {
+   "lectura": "resumen",
+   "contexto": "peru",
+   "temas": [
+    "seguros",
+    "salud",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1658": {
+   "lectura": "resumen",
+   "contexto": "peru",
+   "temas": [
+    "seguros",
+    "salud",
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1659": {
+   "lectura": "resumen",
+   "contexto": "peru",
+   "temas": [
+    "seguros",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
   }
  }
 }

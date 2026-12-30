@@ -64,7 +64,11 @@ Fnac Darty) confirman la versión genérica: mostrar el índice no cambió lo qu
 **[Ledger 2026-12-25]** Otra excepción con experimento de campo (35.050 contribuyentes, F-1480, 🟢A): poner el beneficio en el titular
 del aviso subió la respuesta de 23% a 31%; complicarlo la bajó a 14%, y sumar un folleto explicativo también la bajó. Es la misma
 regla: quitar texto y mostrar la plata mueve; agregar explicación, no. Vale para reclamar un beneficio propio, no para comprar.
-- **Actualizado:** 2026-12-25
+**[Ledger 2026-12-30]** Informar mejor puede vender menos, y a veces eso es lo correcto. En Australia, una hoja informativa antes de un
+seguro complementario bajó la compra de 38% a 29% en un escenario simulado (F-1565, 🔵B). En Chile, una cotización estandarizada subió la
+comprensión hasta 36 puntos y la intención de cotizar en otro lado 4 (F-1564, 🔵B). Claridad no es conversión: el que tiene buen producto
+gana con el formato claro, y el que vive del cliente distraído pierde. La confianza no cambia.
+- **Actualizado:** 2026-12-30
 
 ### 2. El coaseguro variable es el cuello de botella de comprensión #1 en seguros de salud
 Dos estudios (uno con dos encuestas representativas EE.UU., otro con encuesta
@@ -305,7 +309,12 @@ renovación por defecto con un aviso claro de qué cambió (tesis 8).
 automáticamente bajó la inscripción 33%, y se fue sobre todo la gente joven y sana (F-1476, 🟢A). Un trámite no filtra a los
 menos interesados: filtra a los más baratos de asegurar. Refuerza la confianza en el diseño del producto; no toca la persistencia
 de la telemática.
-- **Actualizado:** 2026-12-25
+**[Ledger 2026-12-30]** El defecto tiene un costo de entrada que yo no contaba. Un diario europeo probó contratos que se renuevan solos: la
+contratación cayó 35% y el total de suscriptores 23% en 20 meses (F-1557, 🔵B). La gente conoce su inercia y no entra. En ahorro para la
+jubilación el defecto sí funciona (F-1642, 🟢A), y comprometer aumentos futuros también (F-1643, 🟢A). Lectura mía: el defecto
+rinde cuando el cliente siente que trabaja para él. En seguros, renovar solo pide aviso previo y salida fácil. Baja a Media que
+la renovación automática sume cartera neta; no toca el resto de la tesis.
+- **Actualizado:** 2026-12-30
 
 ### 8. El riesgo regulatorio por contacto comercial no consentido en seguros peruanos ya no es teórico — es expediente activo, y ya tocó a Rimac directamente (matizada el 2026-12-17: el criterio se endurece, pero la sanción firme tarda más de un año y la multa real queda lejos del techo)
 INDECOPI fiscaliza con IA más de 7 millones de audios de llamadas comerciales al
@@ -616,7 +625,7 @@ llenado.
   si se abusa, no es carta libre para maximizar divulgación sin límite.
 - **Actualizado:** 2026-12-07
 
-### 14. La subaseguración tiene dos mecanismos conductuales específicos y accionables — miopía y narrow framing — que la educación financiera genérica no ataca
+### 14. La subaseguración tiene dos mecanismos conductuales específicos y accionables — miopía y narrow framing — que se atacan cambiando el contrato y el momento de pago; enseñar sesgos nunca se probó (reformulada el 2026-12-30)
 Un survey académico de 2021 (revisado a fondo el 2026-07-21) descompone
 "sesgos" —la palabra genérica que usan `CLAUDE.md` y `lapuerta`— en mecanismos
 concretos: **miopía** (cortoplacismo que subestima riesgos futuros) y **narrow
@@ -633,7 +642,23 @@ financiera genérica que ya intenta la SBS.
   "alfabetización en sesgos" cambia la tenencia real de seguros en Perú; el
   mecanismo es plausible y coherente con tesis 1 (educar no basta si no ataca
   la creencia/marco correcto), pero falta el dato de intervención.
-- **Actualizado:** 2026-07-21
+- **[Reto 2026-12-30: cae en parte]** El diagnóstico aguanta y la receta no. **Lo que aguanta:** quien mira cada riesgo por separado compra
+  bastante menos seguro de cuidados de largo plazo, y eso pesa más que su aversión al riesgo (F-1657, 🟢A, asociación, EE. UU.). El peso del
+  presente también es real: cobrar la prima en la cosecha llevó la toma de 5% a 72% en Kenia (F-1551, 🟢A) y pagar después la triplicó en
+  China (F-1659, 🟢A). **Lo que cae:** escribí que educar no sirve si no enseña sobre sesgos. En India, un módulo de educación financiera y de
+  seguros hecho a la medida duplicó la compra, de 8% a 16% (F-1655, 🟢A). En China, decir qué tan probable es cobrar subió la contratación, y
+  jugar un simulacro de desastre la subió 46% (F-1656, 🟢A). No encontré ningún ensayo que enseñe sesgos y mida pólizas: esa era una
+  recomendación de una revisión, y yo la traté como prueba.
+  **En Lima hay una pista:** informar la probabilidad de cáncer subió 18 puntos la elección de un seguro oncológico completo, pero en un
+  escenario hipotético y, según el modelo de los autores, solo entre quienes pesan poco el presente (F-1658, 🟡C).
+  **Jugada corregida:** contra la miopía, mover el cobro al día en que entra la plata. Contra el encuadre estrecho, mostrar en una sola
+  pantalla todos los riesgos del hogar y cuáles están descubiertos (instinto: nadie lo ha medido). La información va corta, a la medida y
+  con la probabilidad de cobrar. Aun con educación, 84% no compró en India: ayuda, no carga sola el negocio.
+- **Confianza vigente (2026-12-30):** Media-alta en que los dos mecanismos frenan la compra; Media-alta en que cambiar el momento de pago
+  mueve más que enseñar (estudios distintos, rurales, nunca comparados entre sí); **Media → Baja** en que enseñar sesgos venda; Baja
+  para Perú. Predicción: P33.
+- **Evidencia del reto:** F-1551, F-1655, F-1656, F-1657, F-1659 (🟢A), F-1658 (🟡C)
+- **Actualizado:** 2026-12-30
 
 ### 15. Una cifra headline de retorno en % no es solo una elección de diseño — es un ancla persuasiva y un patrón ya fiscalizado en Perú al mismo tiempo
 Un número inicial grande y prominente ("170% de devolución") sesga el juicio de valor
@@ -787,7 +812,10 @@ cuasiexperimento de 1990, conectar al agente al sistema de la aseguradora subió
 eficiencia (F-1515, 🟢A). En encuestas de proveedores, los agentes dicen que recortan negocio por fricción (F-1519, 🟡C, declarado).
 Jugada: el portal del corredor se justifica por colocación, no por ahorro, y se mide contra corredores comparables sin portal.
 Confianza sin cambio: es de EE. UU. y lo causal es viejo o preliminar.
-- **Actualizado:** 2026-12-25
+**[Ledger 2026-12-30]** Vender seguro en digital sí se puede, si el anuncio y la página cuentan lo mismo. En Douyin, una aseguradora china
+subió la compra de 1,51% a 2,05% solo cuando el anuncio narrativo llevaba a una página con la experiencia de un cliente; por separado,
+ninguno funcionó (F-1556, 🟢A). Aun así, BCG calcula que cerca de 10% compra todo en digital en Europa (F-1566, 🟡C). Sin cambio de confianza.
+- **Actualizado:** 2026-12-30
 
 ### 17. La rentabilidad real del seguro de salud no viene de suscribir riesgo — viene de integrarse verticalmente con farmacia/PBM, y el costo especializado (GLP-1) es hoy el driver más agudo (matizada el 2026-12-21: la farmacia integrada amortigua la utilidad, no reemplaza a la suscripción, y su renta se está regulando hacia tarifa fija)
 Datos oficiales de EE.UU. (mercado que concentra ~80% de las primas de salud privadas
@@ -953,7 +981,10 @@ emitidas, no comprensión. Antes, preguntar en Perú cuánto cree la gente que c
   F-1544 (🟢A), F-1543 (🟡C); a favor del costo personalizado, en otro seguro: F-1125 (🟢A)
 - **Confianza:** Media-Alta → **Media** en que el precio percibido esté inflado (EE. UU.; en Perú no está medido); **Baja** en que
   corregirlo venda más pólizas. Predicción: P30.
-- **Actualizado:** 2026-12-26
+**[Ledger 2026-12-30]** Leído completo, el informe de RGA trae el detalle: el lenguaje simple solo no mejoró la comprensión; con preguntas
+frecuentes y visuales subió 21%, y con calculadora y preguntas por necesidad, 28%. Un avatar de IA rindió 5,5% menos que una persona (F-1652, 🟡C). La propia
+autora advierte que comprender no es comprar, que es justo lo que este reto ya decía.
+- **Actualizado:** 2026-12-30
 
 ### 21. El "valor del diseño" que sostiene cualquier caso de negocio interno debe argumentarse por mecanismo, no por multiplicador — las cuatro cifras más citadas de la industria no resisten escrutinio de fuente primaria
 Investigación 360° sobre tendencias de diseño (node nuevo `_nodes/tendencias-diseno-innovacion.md`) rastrea las
@@ -1281,7 +1312,12 @@ reaseguro endurezca no están medidos en el ledger; el riesgo de base y la antis
   compran protección de cartera; **Media → Baja** en que ese canal, por sí solo, le lleve liquidez al hogar; Media en que cobrar la prima al
   momento del ingreso suba la compra (un experimento fuerte, rural, de otro país); Baja en el tamaño.
 - **Evidencia del reto:** F-1551, F-1552, F-1553 (🟢A), F-1554 (🟡C); N-7 (prensa, no es respaldo)
-- **Actualizado:** 2026-12-28
+- **[Ledger 2026-12-30]** Hay una jugada que no necesita póliza nueva: prevenir. En Picsi (Chiclayo), kits para proteger la vivienda, entregados
+  por un pronóstico, redujeron cerca de 63% la escala de daño cuando llegó El Niño costero de 2017 (F-1597, 🟢A). Para quien ya aseguró casas
+  en el norte, repartirlos puede ser siniestro evitado (instinto: falta el costo por kit). El calendario apura: caudales sobre lo normal
+  en la costa central entre enero y marzo (F-1601, 🔵B). Ojo con leer el pronóstico equivocado: NOAA ve lo neutral como lo más probable en abril-junio (F-1598, 🔵B),
+  pero mide el Pacífico central, y en 2017 esa confusión ya frenó decisiones en Perú (F-1592, 🔵B). Confianza sin cambio.
+- **Actualizado:** 2026-12-30
 
 ### 27. Las muestras sintéticas generadas por LLM sirven para ordenar hipótesis, no para estimar efectos ni elegir segmentos — y calibrar con dato humano de la categoría es lo que funciona (matizada el 2026-12-27: ordenar ya tiene prueba en *Nature*; el tamaño empieza a poder pronosticarse, pero no simulando personas)
 El node `convergencia-psicologia-economia-ia.md` (F-543 a F-645) reúne un patrón consistente: varianza comprimida frente a encuestas reales (F-552, 🟢A, comparación con ANES),
@@ -1309,7 +1345,11 @@ funciona: cambiar la forma de preguntar llevó a consumidores sintéticos a 90% 
 El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un cuadro corto. El meta-análisis de 429 efectos (F-1068, 🟢A) confirma que los programas de lealtad mueven la compra más que la actitud. Pero al corregir la autoselección de los miembros, el efecto sobre la cuota de gasto es unas 7 veces menor que el ingenuo (F-1069, clásico de 2007). Un programa de umbral subió ventas de tienda ~6% durante 8 semanas (F-1075, leído solo por secundaria). El único experimento fuerte de gamificación (F-1071, centro comercial de Asia) dio +21-23% con insignias y tablas, y el efecto sobrevivió al retiro; el cupón subió más pero se apagó. En supermercado, el único campo aleatorizado dio nulo (F-1082). Los rediseños que quitan valor al cliente generan rechazo (Starbucks 2016 y 2026, F-1087 a F-1091) y las cifras de éxito de las empresas son correlaciones (F-1097, F-1098, 🔴E/🟡C). En Perú y LatAm solo hay prensa e intenciones declaradas (Mifarma, Cencosud, Falabella; F-1099 a F-1101, 🟠D). **Jugada:** si RIMAC o un aliado de farmacia/retail va a premiar conductas (renovar, chequeos, uso de beneficios), tratarlo como hipótesis a testear con grupo control propio y medir margen y retiro del premio; no importar el +21% de Asia como proyección. Nunca citar el 6% ni los porcentajes de F-1075 hacia fuera sin abrir el original. **Instinto (sin fuente en el ledger):** en seguros el premio por conducta choca con la selección adversa y con el riesgo de debilitar la motivación de quien ya cumplía; la entrada 6 de Intuición apunta a lo mismo.
 - **Evidencia:** F-1068, F-1069, F-1071, F-1082 (🟢A, arbitrados); F-1075 (🟢A, solo secundaria); F-1084 (🟡C); F-1087 a F-1091, F-1099 a F-1101 (🟠D/🔴E)
 - **Confianza:** Media-baja (la dirección la sostienen cuatro fuentes A, pero casi todas se leyeron por resumen y la mejor prueba de gamificación es un solo experimento; sin dato de Perú).
-- **Actualizado:** 2026-10-16
+**[Ledger 2026-12-30]** Aparece la primera prueba causal peruana de una mecánica de juego, aunque en escuelas y no en retail: con 60.000
+alumnos, mostrar rachas y mandar recordatorios personalizados subió el uso de una plataforma de matemáticas (F-1558, 🔵B). Las rachas mueven
+al que ya entraba; el recordatorio trae al que no. En una app de encuestas, el juego subió uso y valor, pero quien se queda pegado al
+juego rinde menos (F-1559, 🔵B, observacional). El titular sigue en pie para la compra en retail.
+- **Actualizado:** 2026-12-30
 
 ### 29. En salud empresarial la cuenta se queda por inercia, no por satisfacción — y esa inercia es una renta que el regulador peruano ya empezó a mirar
 Cambiar de aseguradora de grupo es raro y caro. En Massachusetts, el empleador casi no reacciona al precio de su aseguradora
@@ -1459,6 +1499,12 @@ cuenta. Es barato, le da a recursos humanos con qué defender la compra y prepar
 
 ## ⚠️ Riesgos
 
+- **Que el cliente pregunte por seguros y la respuesta no pase por tu página (2026-12-30).** Cuando Google muestra un resumen de IA, la gente
+  hace clic en un enlace en 8% de las visitas, frente a 15% sin él (F-1620, 🔵B, asociación, EE. UU.); dos proveedores ven caídas mayores con otros métodos (F-1628,
+  F-1629, 🟡C). Pero el buscador no se muere: las consultas crecen (F-1623, 🔵B) y si la IA lo reemplaza sigue en disputa (F-1630 contra
+  F-1631, 🟡C). En Perú solo 16,3% usa herramientas de IA (F-1636, 🔵B). **Jugada:** no mover el presupuesto de búsqueda por miedo;
+  separar las consultas informativas de las de marca y medir cotizaciones, no visitas. **Instinto:** el que publique la respuesta más clara
+  y verificable sobre coberturas será el que la IA cite.
 - **Confundir cuenta retenida con cuenta contenta (2026-12-25).** Con 2,7% de cambio anual entre EPS y el precio como lo peor
   calificado (F-1513, 🟠D), una retención alta dice poco del servicio. Si el regulador hace pública la comparación, la
   insatisfacción guardada puede salir de golpe. Señal temprana: empresas que piden cotización aunque renueven (instinto).
@@ -1696,11 +1742,11 @@ cuenta. Es barato, le da a recursos humanos con qué defender la compra y prepar
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 430 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 433 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 425 débiles,
+> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 428 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1715,10 +1761,10 @@ Muchos clásicos de la psicología se encogen o desaparecen cuando varios labora
 ### 2. El promedio esconde: pedir el desglose antes de creer la cifra
 Un efecto promedio puede mezclar segmentos que se mueven en direcciones opuestas, un resultado malo con varios neutros o dimensiones que no se mueven juntas. Si la heterogeneidad es muy alta, no hay un efecto común que promediar: el contexto pesa más que la cifra.
 **Cómo se usa:** Pedir el desglose por segmento, por resultado y por dimensión antes de usar el número.
-- **Casos (28):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369, 385, 389, 407, 412, 417, 424, 426
+- **Casos (29):** 21, 56, 59, 64, 66, 80, 84, 95, 99, 103, 107, 109, 110, 124, 131, 139, 188, 292, 298, 363, 369, 385, 389, 407, 412, 417, 424, 426, 431
 - **Fuentes más sólidas:** F-18 (A), F-23 (A), F-42 (A), F-43 (A), F-178 (A), F-219 (A)
-- **Solidez:** provisional — 1 de 28 casos con lectura completa
-- **Último caso:** 426 (2026-12-27)
+- **Solidez:** provisional — 1 de 29 casos con lectura completa
+- **Último caso:** 431 (2026-12-30)
 
 ### 3. Seguir el número hasta la página donde vive
 Los resúmenes de una línea, incluido el propio ledger, a veces invierten el veredicto, juntan dos estudios bajo una URL, atribuyen mal al autor o repiten cifras que no están en la fuente, como el «70% de los cambios fracasa» o el «duplica la retención». Un mito puede sobrevivir décadas a su refutación si a alguien le conviene.
@@ -1779,10 +1825,10 @@ Explicar mejor sube la comprensión, no la compra, y el fracaso de la divulgaci�
 ### 10. Los sesgos existen, pero su tamaño depende del menú, del cliente y de la moneda
 El ancla, el efecto certeza, el encuadre, la aversión a la pérdida, el sesgo del presente y la comparación por proporción operan, pero sin magnitud fija. Cambian con el tiempo para decidir, con lo que sabe el cliente, con el rango de opciones mostrado y con si se mide en dinero o en esfuerzo. Un aviso de que la cifra es «referencial» no neutraliza el ancla.
 **Cómo se usa:** Usar el sesgo como dirección y medir su tamaño en la población propia.
-- **Casos (17):** 7, 34, 45, 46, 51, 70, 82, 196, 202, 274, 284, 304, 326, 331, 342, 345, 390
+- **Casos (18):** 7, 34, 45, 46, 51, 70, 82, 196, 202, 274, 284, 304, 326, 331, 342, 345, 390, 433
 - **Fuentes más sólidas:** F-121 (A), F-141 (A), F-175 (A), F-220 (A), F-221 (A), F-222 (A)
-- **Solidez:** provisional — 0 de 17 casos con lectura completa
-- **Último caso:** 390 (2026-12-15)
+- **Solidez:** provisional — 0 de 18 casos con lectura completa
+- **Último caso:** 433 (2026-12-30)
 
 ### 11. La experiencia se recuerda por el pico, el final y la comparación
 El cliente juzga una espera contra las que ya vivió y recuerda el pico y el cierre más que la duración. La forma de preguntar moldea lo que dice haber visto, y la repetición construye agrado, no comprensión.
@@ -1827,10 +1873,10 @@ La IA generativa sube mucho al novato y poco al experto, acelera tareas cerradas
 ### 16. Validar el algoritmo no es validar el servicio
 La exactitud técnica, el juicio de otra IA, un benchmark con pocos humanos o la satisfacción del usuario no prueban el resultado clínico ni el comercial. Un triaje puede fallar por exceso de cautela o por exceso de confianza, y la métrica principal del canal automático no iguala el valor completo del humano que reemplaza.
 **Cómo se usa:** Exigir varias métricas que no se mueven juntas, casos raros inyectados a propósito y evidencia de uso real.
-- **Casos (15):** 8, 20, 36, 40, 48, 58, 76, 83, 85, 90, 91, 125, 140, 169, 416
+- **Casos (16):** 8, 20, 36, 40, 48, 58, 76, 83, 85, 90, 91, 125, 140, 169, 416, 432
 - **Fuentes más sólidas:** F-50 (A), F-63 (A), F-147 (A), F-148 (A), F-150 (A), F-151 (A)
-- **Solidez:** provisional — 0 de 15 casos con lectura completa
-- **Último caso:** 416 (2026-12-24)
+- **Solidez:** provisional — 0 de 16 casos con lectura completa
+- **Último caso:** 432 (2026-12-30)
 
 ### 17. Una muestra sintética ordena hipótesis; no reemplaza a la persona
 Los modelos de lenguaje imitan el promedio, fallan con ciertos grupos, aplanan la dispersión, son más racionales que la gente, cambian con la versión y pueden estar recordando el examen. Además ya contaminan los paneles online: un agente aprueba casi todos los controles de atención.
@@ -2006,3 +2052,6 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-28** — Ledger sin cambios al empezar. Reto a la tesis 26 (El Niño y la liquidez del hogar): **cae en parte**; la caja compra para su cartera y atar el seguro al crédito no garantiza demanda; manda
   cuándo se paga la prima (entran F-1551 a F-1554 y N-7); Media → Baja en que el canal solo le lleve liquidez al hogar; P32. Casos 428-430 (F-38, F-1494, F-1516), débiles. A Mu: F-1494 y F-1516
   leídas por resumen, 3 aportes al nodo de El Niño (guardia en orden). Avisos: F-674 descartado (el DOI estaba bien) y F-591 aplicado (entra F-1555); 3 nuevos.
+- **2026-12-30** — Entran 62 fuentes: notas en las tesis 1, 7, 16, 20, 26 y 28, y un riesgo nuevo (resúmenes de IA en buscadores). Reto a la tesis 14 (subaseguración): **cae en parte**; los dos sesgos aguantan, pero educar a la medida
+  sí vendió y enseñar sesgos nunca se probó (entran F-1655 a F-1659); Media → Baja en esa receta; P33. Casos 431-433 (F-49, F-1497, F-1551), débiles. A Mu: F-1497 leída por resumen, 3 aportes al nodo de
+  seguros (guardia en orden) y citas de F-564 y F-1497. Avisos: F-564 aplicado en parte y F-685 a autorización; 2 nuevos.

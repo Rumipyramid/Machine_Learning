@@ -59,3 +59,9 @@
 | 2026-12-28 | nodo | F-1551 | fenomeno-el-nino-impacto-personas: En un experimento en Kenia, 72% de los agricultores tomó un seguro cuya prima se descontaba en la cosecha, frente a 5% c | aplicado |
 | 2026-12-28 | nodo | F-1552 | fenomeno-el-nino-impacto-personas: Vender el seguro atado a un préstamo puede espantar al cliente: con unos 800 agricultores de Malaui, exigir un seguro de | aplicado |
 | 2026-12-28 | nodo | F-1553 | fenomeno-el-nino-impacto-personas: En Ghana, asegurar el préstamo agrícola contra la sequía subió entre 15 y 21 puntos la probabilidad de recibir crédito p | aplicado |
+| 2026-12-30 | lectura | F-1497 | sin_dato → resumen | aplicado |
+| 2026-12-30 | nodo | F-1655 | seguros-comportamiento-mundo-peru: Educar sí puede vender seguros cuando el módulo es a la medida: entre 600 agricultores de India, la compra de un seguro  | aplicado |
+| 2026-12-30 | nodo | F-1656 | seguros-comportamiento-mundo-peru: Vivir el desastre en un juego subió 46% la contratación real de un seguro agrícola en China, e informar la probabilidad  | aplicado |
+| 2026-12-30 | nodo | F-1658 | seguros-comportamiento-mundo-peru: En Lima, informar a adultos de 40 a 68 años la probabilidad de tener cáncer subió 18 puntos la elección de un seguro onc | aplicado |
+| 2026-12-30 | cita | F-564 | autores y volumen, verificados contra el resumen oficial en OpenAlex | aplicado |
+| 2026-12-30 | cita | F-1497 | DOI 10.1056/NEJMp2214620, verificado contra el resumen oficial en OpenAlex | aplicado |

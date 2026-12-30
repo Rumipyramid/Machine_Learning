@@ -7071,3 +7071,30 @@ F-1516 (Campbell y Frei, *Management Science*, 2010). En un banco de EE. UU. seg
 - **Conexión razonada, no forzada:** va con la tesis 16: lo digital no reemplaza a la persona, le suma contactos. Es banca de hace más de 15 años y una asociación, no un experimento. No cambia confianzas.
 - **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
 - **Lectura:** débil
+
+### 431. La red creció; el poder ya estaba
+F-49 (Gestión y Peru Retail, 2024, con datos de InRetail). Inkafarma y Mifarma sumaban 2.245 locales, 18% de las boticas del país. Un boletín de Digemid, visto por búsqueda, les da 57,3% de los 4.238 locales de cadena, unos 2.430. La misma red es una quinta parte del total y más de la mitad de las cadenas.
+**Heurística:** antes de decir quién manda, preguntar contra qué se divide. El 18% tranquiliza al regulador; el 57% es el que siente quien negocia con ellos.
+- **Fuente:** F-49 (🟠D según el ledger; prensa con cifras de la empresa)
+- **Leído a fondo:** 2026-12-30 (ficha y búsqueda; ni la nota ni el boletín se abrieron; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza el matiz de la tesis 9: hay infraestructura, y el canal es de un solo grupo. Los 2.430 son cálculo mío. No cambia confianzas.
+- **Heurística madre:** 2 (El promedio esconde: pedir el desglose antes de creer la cifra)
+- **Lectura:** débil
+
+### 432. Digitalizar el trámite no lo quita
+F-1497 (Luo y Gellad, *New England Journal of Medicine*, 2023). La autorización previa carga a los médicos y tiene consecuencias para los pacientes; los autores proponen un sistema electrónico único. Según la ficha, los primeros sistemas casi no movieron la adherencia, muchas herramientas exigen otra clave y nadie está obligado a usarlas.
+**Heurística:** un trámite malo en pantalla sigue siendo un trámite malo, ahora con contraseña. Primero se decide qué autorizaciones sobran; después se digitaliza lo que queda, y dentro del sistema que el médico ya usa.
+- **Fuente:** F-1497 (🟢A según el ledger; artículo de perspectiva, no estudio)
+- **Leído a fondo:** 2026-12-30 (resumen oficial en OpenAlex, dos frases; el detalle sale de la ficha; lectura débil, declarada)
+- **Conexión razonada, no forzada:** va con el caso 429: el trámite ahorra, y por eso sobrevive a su versión digital. Es de EE. UU. No cambia confianzas.
+- **Heurística madre:** 16 (Validar el algoritmo no es validar el servicio)
+- **Lectura:** débil
+
+### 433. La prima no era cara: llegaba el día equivocado
+F-1551 (Casaburi y Willis, *American Economic Review*, 2018). En Kenia, el comprador de la cosecha descontó la prima al momento de cosechar: aceptó 72%, frente a 5% con pago por adelantado. La diferencia fue mayor entre los más pobres. Solo comprometerse a pagar un mes después subió la demanda 21 puntos.
+**Heurística:** antes de bajar el precio, mover la fecha. Un descuento se paga con margen; un cobro el día del ingreso se paga con coordinación.
+- **Fuente:** F-1551 (🟢A según el ledger; experimento aleatorizado)
+- **Leído a fondo:** 2026-12-30 (resumen oficial completo en OpenAlex; el artículo no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene la jugada corregida de las tesis 14 y 26, y un ensayo en China va en la misma dirección (F-1659). Funciona porque el comprador puede descontar; en Perú ese lugar lo tendría la planilla o la caja (instinto). No cambia confianzas.
+- **Heurística madre:** 10 (Los sesgos existen, pero su tamaño depende del menú, del cliente y de la moneda)
+- **Lectura:** débil

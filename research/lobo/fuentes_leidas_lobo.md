@@ -454,3 +454,6 @@
 | F-38 | 🟠 D | 2026-12-28 | Intuición 428 — automedicación: manda la falta de tiempo, no la desconfianza; el tamaño cambia con la base (ficha y búsqueda; lectura débil) |
 | F-1494 | 🟢 A | 2026-12-28 | Intuición 429 — autorización previa: ahorra US$96 por persona y deja a la mitad sin remedio (resumen en OpenAlex; lectura débil) |
 | F-1516 | 🟢 A | 2026-12-28 | Intuición 430 — banca en línea: sube el costo por cliente y también la retención (resumen en OpenAlex; lectura débil) |
+| F-49 | 🟠 D | 2026-12-30 | Intuición 431 — farmacias: 18% de las boticas y más de la mitad de las cadenas (ficha y búsqueda; lectura débil) |
+| F-1497 | 🟢 A | 2026-12-30 | Intuición 432 — autorización electrónica: digitalizar el trámite no lo quita (resumen en OpenAlex; lectura débil) |
+| F-1551 | 🟢 A | 2026-12-30 | Intuición 433 — seguro en Kenia: el momento de cobro pesa más que el precio (resumen en OpenAlex; lectura débil) |
