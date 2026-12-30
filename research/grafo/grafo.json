@@ -227,8 +227,8 @@
   {
    "id": "seguros-comportamiento-mundo-peru",
    "type": "node",
-   "lines": 491,
-   "cites": 49,
+   "lines": 494,
+   "cites": 52,
    "design": false
   },
   {
@@ -5353,8 +5353,8 @@
    "id": "F-564",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "Crítica de Centaur por sobreajuste (National Science Open, DOI 10.1360/nso/20250053)",
-   "autor": "Liu, W.; Ding, N. et al. (Zhejiang; título exacto no capturado)",
+   "titulo": "Crítica de Centaur por sobreajuste (National Science Open 5(1):20250053; DOI 10.1360/nso/20250053)",
+   "autor": "Liu, W.; Ding, N. (título exacto por corregir, con autorización)",
    "anio": "2026",
    "huerfana": false
   },
@@ -13012,7 +13012,7 @@
    "id": "F-1497",
    "type": "fuente",
    "rigor": "A",
-   "titulo": "Electronic Prior Authorization for Prescription Drugs — Challenges and Opportunities for Reform",
+   "titulo": "Electronic Prior Authorization for Prescription Drugs — Challenges and Opportunities for Reform (DOI 10.1056/NEJMp2214620)",
    "autor": "Luo J, Gellad WF. N Engl J Med 388(10):867-870",
    "anio": "2023",
    "huerfana": false
@@ -14096,6 +14096,51 @@
    "autor": "Banco Interamericano de Desarrollo (BID)",
    "anio": "2024",
    "huerfana": false
+  },
+  {
+   "id": "F-1655",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Marketing Complex Financial Products in Emerging Markets: Evidence from Rainfall Insurance in India (*Journal of Marketing Research* 48(SPL)",
+   "autor": "Gaurav, S.; Cole, S.; Tobacman, J.",
+   "anio": "2011",
+   "huerfana": false
+  },
+  {
+   "id": "F-1656",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Do Disaster Experience and Knowledge Affect Insurance Take-up Decisions? (*Journal of Development Economics* 124:83-94; DOI 10.1016/j.jdevec",
+   "autor": "Cai, J.; Song, C.",
+   "anio": "2016",
+   "huerfana": false
+  },
+  {
+   "id": "F-1657",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Narrow Framing and Long-Term Care Insurance (*Journal of Risk and Insurance* 87(4):861-893; DOI 10.1111/jori.12290)",
+   "autor": "Gottlieb, D.; Mitchell, O. S.",
+   "anio": "2019",
+   "huerfana": true
+  },
+  {
+   "id": "F-1658",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Information on Cancer Prevalence and Oncologic Insurance Take-up (documento de trabajo, MPRA 120274; OpenAlex también lo ubica en *Economics",
+   "autor": "Cáceres, D.; Valdivia, M.; Barrón, M.",
+   "anio": "2024",
+   "huerfana": false
+  },
+  {
+   "id": "F-1659",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Delayed Premium Payment, Insurance Adoption, and Household Investment in Rural China (*American Journal of Agricultural Economics* 102(4):11",
+   "autor": "Liu, Y.; Chen, K. M.; Hill, R. V.",
+   "anio": "2020",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -24776,10 +24821,25 @@
    "s": "behavioral-design-estado-disciplina",
    "t": "F-1654",
    "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1655",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1656",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1658",
+   "k": "cita"
   }
  ],
  "meta": {
-  "generado": "2026-12-29",
+  "generado": "2026-12-30",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -25367,6 +25427,16 @@
      "A": 16,
      "C": 24,
      "B": 27
+    }
+   },
+   {
+    "fecha": "2026-12-30",
+    "nuevas": 5,
+    "acumuladas": 1540,
+    "AB": 4,
+    "rigor": {
+     "A": 4,
+     "C": 1
     }
    }
   ],
@@ -31485,7 +31555,46 @@
      "cites": 534
     },
     "fecha": "2026-12-29",
-    "commit": "2b34141",
+    "commit": "d89183b",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1540,
+    "rigor": {
+     "B": 296,
+     "A": 489,
+     "C": 378,
+     "D": 308,
+     "?": 18,
+     "E": 51
+    },
+    "nodes": 36,
+    "outputs": 5,
+    "wikilinks": 278,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1436,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1135,
+     "cites": 534
+    },
+    "fecha": "2026-12-30",
+    "commit": "0285f3f",
     "fuente": "git"
    }
   ],
