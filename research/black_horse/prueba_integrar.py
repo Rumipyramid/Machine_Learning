@@ -41,8 +41,15 @@ try:
     import black_horse as B
     importlib.reload(B)
     todas = B.senales()
+    # Las señales reales que aún esperan destino (p. ej. una rigurosa recién guardada antes de la revisión semanal)
+    # entrarían al códice de la copia junto con las de prueba y correrían los números F-n. Se aíslan en la copia.
+    for s in todas:
+        if not s.get("registro") and not s.get("integrada") and s.get("estado") not in ("retirada", "descartada"):
+            s.update(estado="descartada", estado_fecha="2026-01-01", estado_motivo="aislada para la prueba")
+    B.guardar_json(B.SENALES, todas)
+    todas = B.senales()
     base = max(int(s["id"][2:]) for s in todas)
-    nodo = "conducta-humano-ia"
+    nodo ="conducta-humano-ia"
     frase = next(l for l in (B.NODES / f"{nodo}.md").read_text(encoding="utf-8").splitlines() if len(l) > 80)[2:62]
     def nueva(i, **k):
         return {"id": f"B-{base + i}", "tema_id": "prueba", "nodo": nodo, "que": f"Hecho de prueba número {i} con texto",
