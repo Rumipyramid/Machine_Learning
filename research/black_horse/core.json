@@ -2,7 +2,7 @@
   "nota": "Identidad de Mu (pedido de Alejandro, 2026-12-26): diseño, conducta y seguros. Un tema del backlog es del core si su nodo es de uno de esos dominios (y el nodo salió de las consultas, no de palabras) o si su nombre trae una palabra del dominio. Un tema de fuera que se vuelve recurrente queda como candidato al core; sumarlo es decisión de Alejandro, caso por caso (decisiones). La decisión no cambia la rotación de Black Horse.",
   "dominios": {
     "diseño": {
-      "nodos": ["tendencias-diseno-innovacion", "innovacion-evidencia", "material-visual-venta-consultiva"],
+      "nodos": ["tendencias-diseno-innovacion", "valor-diseno-innovacion-negocio", "ia-trabajo-diseno", "interfaces-decision-usuario", "mercado-diseno-innovacion", "innovacion-evidencia", "material-visual-venta-consultiva"],
       "prefijos": ["diseno-"],
       "palabras": ["diseño", "diseno", "innovacion", "innovación", "ux", "interfaz", "experiencia"]
     },

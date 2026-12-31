@@ -427,4 +427,4 @@ Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada l
   este node documenta (ninguna transición evita contracción de volumen; migrar la táctica en
   vez de cambiar el modelo de fondo es un riesgo, no una solución).
 - [[futuro-asesores-seguros-venta-digital|¿Desaparecerán los asesores de seguros?]] — retoma de este node la lógica de reducir la carga de «pedir antes de dar valor» como argumento a favor de potenciar al asesor con tecnología, no de reemplazarlo.
-- [[tendencias-diseno-innovacion|Tendencias en diseño e innovación: qué tiene impacto real y qué es propuesta]] — comparten la evidencia sobre pedir datos de a poco y la paradoja de la privacidad (F-141 a F-144); ese nodo la confronta con lo que de verdad funciona en diseño e innovación.
+- [[interfaces-decision-usuario|Interfaces e IA: qué ayuda al usuario a decidir mejor y qué solo le gusta]] — comparten la evidencia sobre pedir datos de a poco y la paradoja de la privacidad (F-141 a F-144); ese nodo la confronta con lo que de verdad funciona en diseño e innovación.

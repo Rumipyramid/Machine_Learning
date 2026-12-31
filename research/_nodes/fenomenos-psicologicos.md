@@ -516,7 +516,7 @@ Lo que sigue es **inferencia** a partir de los 44 fenómenos; cada patrón cita 
 - **Con [[convergencia-psicologia-economia-ia]]:** los LLM se usan para "replicar" estudios clásicos. Aher et al. 2023 (F-545) reprodujeron con modelos de lenguaje el experimento de Milgram, el juego del ultimátum y las oraciones de "camino del jardín" (garden path), y encontraron una distorsión de hiperprecisión en la "sabiduría de las multitudes". La pregunta abierta PF4 es si un LLM también "replica" los efectos que en humanos **no** replicaron.
 - **Con [[conducta-humano-ia]]:** obediencia a la autoridad (§2.2) y fluidez (§5.7) son la base psicológica de la sobre-confianza en respuestas de IA con tono experto y redacción fluida.
 - **Con [[material-visual-venta-consultiva]]:** Gestalt (§3.10), señuelo (§5.5) y anclaje (§5.9) son los mecanismos que explican por qué funcionan —o manipulan— las tablas de planes.
-- **Con [[tendencias-diseno-innovacion]]:** la psicología del color (§3.8-3.9) y las "leyes" de UX que circulan en el gremio deberían confrontarse con esta capa antes de aceptarse.
+- **Con [[interfaces-decision-usuario]]:** la psicología del color (§3.8-3.9) y las "leyes" de UX que circulan en el gremio deberían confrontarse con esta capa antes de aceptarse.
 - **Con [[seguros-comportamiento-mundo-peru]]:** aversión a la pérdida (§5.4) y sesgo del presente (§5.11) son las barreras conductuales que ese node lista para la compra de seguros; aquí está su estado real.
 - **Con [[modelo-personas-sinteticas]]:** RF6 y PF6 afectan cómo `lapuerta` parametriza el sesgo del presente.
 
@@ -580,7 +580,7 @@ Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada l
 - [[convergencia-psicologia-economia-ia|Convergencia psicología + economía + IA]] — los LLM como sujetos que "replican" estudios clásicos (F-545, Milgram); PF4 prueba si imitan la literatura.
 - [[conducta-humano-ia|Conducta humano-IA]] — obediencia a la autoridad y fluidez como base de la sobre-confianza en la IA.
 - [[material-visual-venta-consultiva|Material visual en la venta consultiva]] — Gestalt, señuelo y anclaje en tablas de planes.
-- [[tendencias-diseno-innovacion|Tendencias en diseño e innovación]] — psicología del color y "leyes" de UX a confrontar con esta capa.
+- [[interfaces-decision-usuario|Interfaces e IA: qué ayuda al usuario a decidir mejor y qué solo le gusta]] — psicología del color y "leyes" de UX a confrontar con esta capa.
 - [[seguros-comportamiento-mundo-peru|Comportamiento, percepción y valoración frente a seguros]] — estado real de las barreras conductuales (aversión a la pérdida, sesgo del presente).
 - [[modelo-personas-sinteticas|Modelo de personas sintéticas (lapuerta)]] — RF6 y PF6: sesgos como rangos.
 - [[conciencia-cuantica|Conciencia cuántica]] — caso aplicado de la regla RF1/RF2: un hallazgo de un solo laboratorio (F-814) amplificado por prensa como si estuviera establecido; mismo patrón que los efectos 🔴 de esta capa.

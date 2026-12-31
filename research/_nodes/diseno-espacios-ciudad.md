@@ -5,7 +5,7 @@
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio), pedida al revisar Mu como experto.
 > Pregunta: ¿qué impacto tangible y medido tiene hoy el diseño de espacios, arquitectura y ciudad para las personas y los negocios, y qué se afirma sin respaldo?
 > Fuentes: F-1011 a F-1025. Lectura por resumen oficial vía búsqueda; ningún texto completo leído.
-> Índice y criterio comunes del diseño: [[tendencias-diseno-innovacion]] (escala de madurez, hipótesis y reglas).
+> Índice y criterio comunes del diseño: [[tendencias-diseno-innovacion]] (alcance y mapa de dominios; desde el 2026-12-31 la escala de madurez, las hipótesis y las reglas están repartidas en los cuatro nodos que lo heredaron).
 
 **Veredicto.** El impacto mejor probado de este dominio está en la calle, no en la oficina.
 Arreglar terrenos baldíos redujo balaceras y depresión en ensayos aleatorios [F-1014][F-1015][F-1016], y una obra de transporte con equipamiento urbano en Medellín coincidió con menos homicidios [F-1017].
@@ -80,7 +80,7 @@ No encontramos evidencia sobre diseño de sucursales de seguros ni estudios peru
 
 ## Conexiones
 
-- [[tendencias-diseno-innovacion|Tendencias en diseño e innovación: qué tiene impacto real y qué es propuesta]] — índice y criterio común.
+- [[tendencias-diseno-innovacion|Diseño: mapa de dominios y dónde quedó cada sección]] — índice y criterio común.
 - [[fenomeno-el-nino-impacto-personas|Fenómeno El Niño: qué le hace a la vida de las personas (evidencia cuanti y cualitativa)]] — ciudad, vivienda y riesgo físico.
 - [[venta-vida-digital-hibrida-latam|Venta de seguros de vida en LATAM: modelo digital vs. híbrido vs. tradicional, y cómo performa cada uno]] — qué pasa cuando se cierran sucursales físicas.
 - [[diseno-sostenibilidad-circularidad|Diseño para la sostenibilidad y la circularidad: qué impacto está medido]] — espacio público verde y diseño sistémico.

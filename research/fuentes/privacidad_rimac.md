@@ -37,7 +37,8 @@ Documentos del repositorio que contienen información interna de RIMAC: proyecto
 |---|---|---|
 | `research/_nodes/transicion-venta-fria-a-opt-in.md` | secciones | Investigación externa, pero varias secciones describen estrategias internas de contacto de RIMAC y su documento maestro. |
 | `research/_nodes/glosario-seguro-vida-peru.md` | secciones | Glosario público, con secciones que describen cómo se insertó en el manual interno del asesor. |
-| `research/_nodes/tendencias-diseno-innovacion.md` | secciones | Índice de diseño con algunas aplicaciones al proyecto interno de RIMAC. |
+| `research/_nodes/valor-diseno-innovacion-negocio.md` | secciones | Evidencia externa de diseño e innovación con algunas aplicaciones al proyecto interno de RIMAC (heredado del nodo de tendencias, 2026-12-31). |
+| `research/_nodes/mercado-diseno-innovacion.md` | secciones | Evidencia externa de mercado con una advertencia al proyecto interno de RIMAC (heredado del nodo de tendencias, 2026-12-31). |
 | `research/_nodes/material-visual-venta-consultiva.md` | secciones | Investigación externa con referencias al manual interno del asesor. |
 | `research/_nodes/behavioral-design-estado-disciplina.md` | secciones | Investigación externa con referencias al manual interno del asesor. |
 | `research/_nodes/venta-vida-digital-hibrida-latam.md` | secciones | Investigación de mercado con referencias al proyecto interno. |

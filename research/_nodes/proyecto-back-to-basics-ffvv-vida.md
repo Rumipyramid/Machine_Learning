@@ -973,10 +973,10 @@ Marketing).
   estructurado, Espejo/Transformación-AMI, entregables del equipo). Más reciente y más completo
   que el output de 2026-07-23 citado arriba — ver también sus dos láminas explícitamente nuevas
   (04 y 17, "añadidas a pedido, no están en el reporte original" según su propio endnote).
-- [[tendencias-diseno-innovacion|Tendencias en diseño e innovación: qué tiene impacto real y qué es propuesta]] — sus
+- [[valor-diseno-innovacion-negocio|Diseño e innovación en el negocio: qué efecto está medido y qué cifras no se sostienen]] — sus
   reglas C1 y C2 (argumentar por **mecanismo**, no por multiplicador; prometer **acumulación**, no
   transformación) aplican directamente a cómo se sustenta ante el VP el valor del rediseño de la
-  experiencia de venta.
+  experiencia de venta. La advertencia sobre metas de innovación que se anuncian sin decir cómo se reportarán (H30) está en [[mercado-diseno-innovacion|Empresas de diseño e innovación]].
 - [[fenomenos-psicologicos|Fenómenos psicológicos clásicos: qué sobrevive a la replicación]] — los efectos psicológicos en que se apoya el playbook del asesor (encuadre, aversión a la pérdida, prueba social; F-220 a F-226) tienen en ese nodo su estado de replicación: revisar cuáles se sostienen antes de entrenar con ellos.
 - [[conducta-humano-ia|Conducta humano-IA: cómo la IA cambia lo que la gente decide, cree y deja de pensar]] — comparten la evidencia sobre el tamaño real de los nudges (F-16, F-21); ese nodo agrega cómo la gente confía (o confía de más) en recomendaciones automáticas, clave si el asesor trabaja con IA.
 - [[glosario-seguro-salud-peru|Glosario de seguro de salud en Perú]] — comparten la advertencia sobre los límites de explicar mejor un seguro (F-6, F-9, F-10); ese nodo la aplica a un glosario de salud en lenguaje claro.

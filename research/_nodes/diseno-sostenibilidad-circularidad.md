@@ -5,7 +5,7 @@
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio), pedida al revisar Mu como experto.
 > Pregunta: ¿qué impacto tangible y medido tiene hoy el diseño de sostenibilidad, circularidad y sistemas para las personas y los negocios, y qué se afirma sin respaldo?
 > Fuentes: F-1026 a F-1040; ampliación del 2026-12-09 (diseño de la elección): F-1195 a F-1201. Lectura por resumen oficial vía búsqueda; ningún texto completo leído.
-> Índice y criterio comunes del diseño: [[tendencias-diseno-innovacion]] (escala de madurez, hipótesis y reglas).
+> Índice y criterio comunes del diseño: [[tendencias-diseno-innovacion]] (alcance y mapa de dominios; desde el 2026-12-31 la escala de madurez, las hipótesis y las reglas están repartidas en los cuatro nodos que lo heredaron).
 
 **Veredicto.** El impacto mejor medido de este dominio no viene del diseño "circular" voluntario, sino de la regulación de ecodiseño en energía: en Europa recortó cerca de una décima parte del consumo de energía primaria y ahorra unos 210 euros al año por hogar, según la propia Comisión [F-1032]. La circularidad de la economía mundial, en cambio, retrocede: solo 7 de cada 100 toneladas de material vienen de fuentes recicladas [F-1031]. Reparar, reusar y alargar la vida útil tiene beneficios reales por producto, pero el efecto rebote se come entre un tercio y la totalidad de esos beneficios cuando se mira el sistema [F-1028][F-1029]. Y la mitad de las afirmaciones ambientales de las empresas no se sostienen [F-1033]. En conducta, lo que más mueve es dejar la opción sostenible preseleccionada: multiplica casi por diez su elección y dura años [F-1195][F-1196]; informar o etiquetar mueve poco y no siempre llega a la caja [F-1197][F-1200][F-1201].
 
@@ -60,7 +60,7 @@
 
 ## Conexiones
 
-- [[tendencias-diseno-innovacion|Tendencias en diseño e innovación: qué tiene impacto real y qué es propuesta]] — índice y criterio común.
+- [[tendencias-diseno-innovacion|Diseño: mapa de dominios y dónde quedó cada sección]] — índice y criterio común.
 - [[fenomeno-el-nino-impacto-personas|Fenómeno El Niño: qué le hace a la vida de las personas (evidencia cuanti y cualitativa)]] — riesgo climático y reparación.
 - [[diseno-espacios-ciudad|Diseño de espacios, arquitectura y ciudad: qué impacto está medido]] — ciudad y espacio verde.
 - [[diseno-producto-fisico-industrial|Diseño de producto físico e industrial: qué impacto está medido]] — ecodiseño de productos.

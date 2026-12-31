@@ -225,5 +225,5 @@ Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada l
 - [[behavioral-design-estado-disciplina|Behavioral design: estado de la disciplina y del mercado]] — marco general (crisis del nudge, megaestudios); este node baja a un dominio concreto donde casi no hay experimentos aleatorizados.
 - [[fenomenos-psicologicos|Fenómenos psicológicos clásicos]] — estado de replicación de la aversión a la pérdida (§5.4) y del sesgo del presente (§5.11), que sustentan caducidad, niveles y recompensas.
 - [[mecanismos-seguros-salud|Mecanismos de seguros de salud]] — Discovery Vitality es el caso de gamificación + recompensa en seguros; aquí se contrasta con lo que se sabe en retail.
-- [[tendencias-diseno-innovacion|Tendencias en diseño e innovación]] — la regla de confrontar el impacto declarado con el demostrado se aplica a las cifras de las empresas (F-1097, F-1098).
+- [[valor-diseno-innovacion-negocio|Diseño e innovación en el negocio: qué efecto está medido y qué cifras no se sostienen]] — la regla de confrontar el impacto declarado con el demostrado se aplica a las cifras de las empresas (F-1097, F-1098).
 - [[palancas-captura-valor-seguros|Palancas de captura de valor en una aseguradora]] — ese nodo usa esta evidencia para estimar cuánto valor mueve cada palanca y cómo medirlo

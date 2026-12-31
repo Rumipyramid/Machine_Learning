@@ -5,7 +5,7 @@
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio), pedida al revisar Mu como experto.
 > Pregunta: ¿qué impacto tangible y medido tiene hoy el diseño de producto físico e industrial para las personas y los negocios, y qué se afirma sin respaldo?
 > Fuentes: F-997 a F-1010 + ya registradas: F-266. Lectura por resumen oficial vía búsqueda; ningún texto completo leído.
-> Índice y criterio comunes del diseño: [[tendencias-diseno-innovacion]] (escala de madurez, hipótesis y reglas).
+> Índice y criterio comunes del diseño: [[tendencias-diseno-innovacion]] (alcance y mapa de dominios; desde el 2026-12-31 la escala de madurez, las hipótesis y las reglas están repartidas en los cuatro nodos que lo heredaron).
 
 **Veredicto.** El impacto mejor medido de este dominio no está en la estética ni en la "innovación", sino en el empaque y en la seguridad de los objetos. Un envase que el niño no puede abrir, una cajetilla sin marca o un sello de advertencia en la etiqueta tienen efectos medidos en muertes, compras o reformulación de productos [F-999][F-1000][F-1004][F-1005][F-1006]. La ergonomía de oficina, en cambio, tiene evidencia débil: cambia conductas (se sienta menos), pero no está probado que prevenga lesiones [F-1001][F-1002]. El valor financiero del diseño se apoya sobre todo en correlaciones de consultora [F-266][F-997].
 
@@ -51,7 +51,7 @@
 
 ## Conexiones
 
-- [[tendencias-diseno-innovacion|Tendencias en diseño e innovación: qué tiene impacto real y qué es propuesta]] — índice y criterio común.
+- [[tendencias-diseno-innovacion|Diseño: mapa de dominios y dónde quedó cada sección]] — índice y criterio común.
 - [[behavioral-design-estado-disciplina|Behavioral design: estado de la disciplina y del mercado]] — los octógonos de advertencia son una intervención conductual con efecto medido.
 - [[seguros-comportamiento-mundo-peru|Comportamiento, percepción y valoración de las personas frente a los seguros]] — sensores que previenen siniestros y etiquetas claras para pólizas (inferencia).
 - [[diseno-sostenibilidad-circularidad|Diseño para la sostenibilidad y la circularidad: qué impacto está medido]] — ecodiseño, reparación y durabilidad de los productos.

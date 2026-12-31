@@ -81,10 +81,9 @@ Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada l
   frente a seguros (Mundo vs. Perú)]] (SBS, APESEG, marginales)
 - Posicionado por → [[behavioral-design-estado-disciplina|Behavioral design: estado de la
   disciplina y del mercado]] en la frontera de IA + usuarios sintéticos
-- Patrón compartido con → [[tendencias-diseno-innovacion|Tendencias en diseño e innovación: qué tiene impacto
-  real y qué es propuesta]]: su hipótesis H9 (los diseñadores declaran rechazo a la IA mientras la adoptan
+- Patrón compartido con → [[ia-trabajo-diseno|La IA y el trabajo del diseño: qué pasa con el empleo, la productividad y el gremio]]: su hipótesis H9 (los diseñadores declaran rechazo a la IA mientras la adoptan
   masivamente) es estructuralmente el mismo fenómeno que modela la variable
-  `disposicion_compartir_datos_pricing` — desconfianza abstracta declarada ≠ conducta real.
+  `disposicion_compartir_datos_pricing` — desconfianza abstracta declarada ≠ conducta real. Las reglas para admitir cifras de terceros (autoridad prestada y huérfano de cita, C19 y C22) están en [[valor-diseno-innovacion-negocio|Diseño e innovación en el negocio]].
 - Evaluado por → [[convergencia-psicologia-economia-ia|Convergencia psicología + economía + IA]] §6: qué fallas
   documentadas de las muestras sintéticas con LLM (varianza comprimida, segmentos exagerados 2-4x, peor ajuste en
   NSE bajo) afectan al generador y a la app de preguntas libres, con las pruebas PE1-PE3.

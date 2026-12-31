@@ -14,7 +14,7 @@ Dos mitades que antes vivían separadas:
 - **A. Qué le hace la IA a la conducta humana:** confianza, sobre-confianza, adulación (*sycophancy*), persuasión conversacional, descarga cognitiva.
 - **B. Cómo entra la IA al oficio del diseño conductual:** nudges, personalización, "AI behavioral science".
 
-**Excluye:** calidad y medición de agentes conversacionales (→ [[evaluacion-calidad-agentes-conversacionales-ia]]), tendencias del oficio de diseño (→ [[tendencias-diseno-innovacion]]) y mercado/disciplina del behavioral design (→ [[behavioral-design-estado-disciplina]]). Este node **consolida** la evidencia humano-IA que estaba dispersa; no la duplica: allí se queda el contexto, aquí el criterio.
+**Excluye:** calidad y medición de agentes conversacionales (→ [[evaluacion-calidad-agentes-conversacionales-ia]]), tendencias del oficio de diseño (→ [[ia-trabajo-diseno]]) y mercado/disciplina del behavioral design (→ [[behavioral-design-estado-disciplina]]). Este node **consolida** la evidencia humano-IA que estaba dispersa; no la duplica: allí se queda el contexto, aquí el criterio.
 
 ## 1. Resumen ejecutivo
 
@@ -116,7 +116,7 @@ La gente usa la IA para informarse, pero todavía no la deja cerrar la compra. E
 
 El mismo informe deja dos lecciones de diseño:
 - **Más opciones no aceleran la decisión.** El 60% dice que la IA le muestra opciones más rápido, pero esas opciones extra alargan la elección (F-876). No conviene leerlo como "sobrecarga de opciones": ese efecto casi desaparece en promedio (F-119).
-- **El "impuesto de reinicio".** Cuando un sistema no recuerda al cliente entre canales, o dentro del mismo canal, lo obliga a empezar de nuevo justo al comprar (F-876; presentado en el Skift Global Forum, F-877). El recorrido ya no es un embudo sino una "órbita": unos 65 puntos de contacto antes de reservar, y el 78% sigue investigando después. El gráfico del recorrido en órbitas y lo que cambia para el diseño están en [[tendencias-diseno-innovacion]] §13.10 (F-880).
+- **El "impuesto de reinicio".** Cuando un sistema no recuerda al cliente entre canales, o dentro del mismo canal, lo obliga a empezar de nuevo justo al comprar (F-876; presentado en el Skift Global Forum, F-877). El recorrido ya no es un embudo sino una "órbita": unos 65 puntos de contacto antes de reservar, y el 78% sigue investigando después. El gráfico del recorrido en órbitas y lo que cambia para el diseño están en [[diseno-producto-digital]] §13.10 (F-880).
 
 **Para seguros (inferencia, no evidencia).** En viajes, una compra frecuente y fácil de deshacer, solo la mitad dejaría que la IA cierre. En seguros, una compra rara, compleja y de largo plazo, la delegación debería ser igual o menor. La IA serviría para informar y comparar, y el cierre seguiría pidiendo una persona o una confirmación explícita. Queda como idea en prueba (HC11).
 
@@ -368,7 +368,7 @@ Estados: `abierta` · `parcial` · `respaldada` · `refutada`.
 - [[rentabilidad-modelos-seguros|Modelos de seguros rentables: qué está medido]] — qué modelos de seguros son rentables y con qué evidencia (telemática, paramétricos, reaseguro), rescatado del registro de fuentes el 2026-10-25.
 - [[diseno-producto-digital|Diseño de producto digital: confrontaciones de hipótesis y evidencia de conversión]] — nodo de dominio del diseño (2026-10-25): la iteración 5 cruza sus hallazgos de confianza y adulación de la IA.
 - [[behavioral-design-estado-disciplina|Behavioral design: estado de la disciplina y del mercado]] — fuente del contexto (crisis del nudge, megastudies, *s-frame*, "AI Behavioral Science"); este node asume esa base y reúne la evidencia humano-IA que allí estaba solo esbozada.
-- [[tendencias-diseno-innovacion|Tendencias en diseño e innovación]] — su §2.2 (explicabilidad, sobre-confianza) y las reglas C8/C11 son el antecedente directo de §2.1-2.2; la evidencia de generative UI (preferencia vs. soporte funcional) ilustra RP3.
+- [[interfaces-decision-usuario|Interfaces e IA: qué ayuda al usuario a decidir mejor y qué solo le gusta]] — su §2.2 (explicabilidad, sobre-confianza) y las reglas C8/C11 son el antecedente directo de §2.1-2.2; la evidencia de generative UI (preferencia vs. soporte funcional) ilustra RP3.
 - [[evaluacion-calidad-agentes-conversacionales-ia|Evaluación de calidad de agentes conversacionales de IA]] — la adulación (F-488) es un problema de calidad que ese node debería medir: satisfacción alta con juicio degradado.
 - [[mecanismos-seguros-salud|Mecanismos de seguros de salud]] — el UBI/telemática (F-442) como caso causal de cambio de conducta en seguros, con el matiz del programa simulado.
 - [[seguros-comportamiento-mundo-peru|Comportamiento, percepción y valoración frente a seguros (Mundo vs. Perú)]] — la presión regulatoria sobre explicación previa y reclamos (§3.9) es el contexto donde HC1/HC6 tendrían que probarse.

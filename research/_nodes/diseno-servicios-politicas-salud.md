@@ -1,9 +1,9 @@
 # Diseño de servicios, políticas públicas y salud: qué impacto está medido
 
 > Nodo de dominio del diseño, separado de [[tendencias-diseno-innovacion]] el 2026-10-25 sin cambiar su contenido.
-> Fecha de elaboración: 2026-07-29 (como secciones del nodo principal) · Última actualización: 2026-10-25 · Versión: **v1.0 (separación)**
-> Contiene las secciones §17 del nodo principal, con su numeración original para que las referencias como "§11.3" sigan valiendo. Dominio: servicios, políticas públicas y salud (iteración 9).
-> La escala de madurez (§5), el tablero de hipótesis (§6), las reglas (§7) y la bitácora (§8) siguen en el nodo principal.
+> Fecha de elaboración: 2026-07-29 (como secciones del nodo principal) · Última actualización: 2026-12-31 (recibe §10.2 desde el nodo de producto digital) · Versión: **v1.0 (separación)**
+> Contiene las secciones §17 y §10.2 del nodo principal, con su numeración original para que las referencias como "§11.3" sigan valiendo. Dominio: servicios, políticas públicas y salud (iteración 9).
+> La bitácora (§8) sigue en el índice; desde el 2026-12-31 la escala de madurez (§5), el tablero de hipótesis (§6) y las reglas (§7) están repartidos en los cuatro nodos que lo heredaron.
 
 ## 17. 🔁 Iteración 9 (2026-10-12) — dominios del diseño más allá del producto digital: servicios, políticas públicas y salud
 *Origen: pedido del usuario de investigar con `/trinidad` otros dominios del diseño con impacto actual para personas y negocios. Tres pistas en paralelo, leídas por resúmenes y resultados de búsqueda: el entorno no abre páginas web. Fuentes F-947 a F-977.*
@@ -47,10 +47,54 @@
 
 ---
 
+## 10.2 🔬📱 Service design: no está en silencio, está en otra tribuna — y en crisis según los suyos
+
+*Pasó aquí desde [[diseno-producto-digital]] el 2026-12-31, con su numeración original (iteración 2 del nodo de tendencias de diseño). Confronta la hipótesis H18, que vive en [[ia-trabajo-diseno]].*
+
+La iteración 1 registró un hallazgo negativo (🧊: el service design no aparece en la conversación
+social) y lo dejó como H18 con una lectura optimista: *silencio = madurez*. La pasada propia
+encuentra las dos mitades, y la optimista **no gana**.
+
+**A favor de "existe y está institucionalizado":**
+
+- El gobierno británico comisionó y publicó una **revisión de evidencia sobre diseño público**
+  (PDER, F-387): tres revisiones de literatura por un equipo académico interdisciplinario más un
+  banco de casos, con evidencia sobre outcomes (efectividad, innovación, eficiencia) y sobre
+  barreras institucionales (liderazgo, capacidad, financiamiento, oportunidad de iterar). ⚠️ Con un
+  detalle que la vuelve menos útil de lo que parece: **se redactó entre sept-2023 y mar-2024 y se
+  publicó en jul-2025** — su corpus es **anterior a la IA generativa**.
+
+- La infraestructura sigue viva: SDN (2004), conferencia global 2026, y una edición de *Touchpoint*
+  titulada precisamente "From AI to Synthetic Services" (F-395).
+
+- **Y hay tribuna local**: existe una comunidad de service design en **Lima desde junio de 2017**,
+  activa en 2026 con su Jam de 48 horas (dentro del Global Service Jam simultáneo en 85 ciudades) y
+  sesiones periódicas (F-394). Directamente relevante para el proyecto: **el service design en Perú
+  no hay que fundarlo, hay que encontrarlo.**
+
+**En contra de "es madurez":**
+
+- Búsqueda adversarial explícita: una figura reconocida *dentro* de la disciplina describe el campo
+  en "una verdadera **crisis de la práctica**" (F-393), atribuida a que las organizaciones
+  invirtieron en diseño durante el crecimiento **sin posicionar los equipos ni demostrar valor**, y
+  a que el design thinking no cumplió su promesa. Es el mismo diagnóstico que la pista de negocio de
+  la iteración 1 encontró en las consultoras (IDEO −67%, Veryday cerrada, R/GA a PE).
+
+- **No existen métricas públicas de membresía de SDN** ni de presupuesto de service design en
+  organizaciones. Se buscaron y no aparecieron: H18 **no se puede cerrar con dato duro en ninguna
+  dirección**.
+
+⭐ **Veredicto honesto:** *silencio social ≠ irrelevancia* queda **respaldado**. *Silencio social =
+madurez* queda **sin respaldo, y con contraevidencia interna**. La lectura que sobrevive es la
+tercera: el service design tiene instituciones, evidencia y comunidad, pero **no tiene un relato con
+el que participar de la conversación identitaria del gremio** — y por eso es invisible justo en el
+momento en que el gremio decide quién es. H18 → `parcial`.
+
 ## Conexiones
 
+- [[ia-trabajo-diseno|La IA y el trabajo del diseño: qué pasa con el empleo, la productividad y el gremio]] — allí vive la hipótesis H18 (el silencio social del service design) que confronta §10.2.
 - [[carga-administrativa-seguros-salud|Carga administrativa en seguros de salud]] — lleva la evidencia de simplificar cartas y trámites (§17.1) al seguro de salud: inscripción y renovación automáticas, plazos, autorizaciones y auditorías de sludge (2026-12-25).
-- [[tendencias-diseno-innovacion|Tendencias en diseño e innovación: qué tiene impacto real y qué es propuesta]] — índice y criterio común.
+- [[tendencias-diseno-innovacion|Diseño: mapa de dominios y dónde quedó cada sección]] — índice y criterio común.
 - [[diseno-producto-digital|Diseño de producto digital: confrontaciones de hipótesis y evidencia de conversión]] — de donde viene el recorrido del cliente (§13.10).
 - [[behavioral-design-estado-disciplina|Behavioral design: estado de la disciplina y del mercado]] — simplificación de trámites y ciencias conductuales en el sector público.
 - [[modelo-salud-ia-farmacias-peru|Modelo de cobertura de salud: triage con IA + farmacias + atención humana (Perú)]] — diseño de servicios de salud aplicado al modelo de farmacias.

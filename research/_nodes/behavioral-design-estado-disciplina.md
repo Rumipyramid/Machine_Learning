@@ -377,7 +377,7 @@ Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada l
   casi enteramente i-frame (guiones, manejo de objeciones), mientras los nodos rojos del mapa
   sistémico del proyecto (perfilamiento, monitoreo de calidad) — el rediseño s-frame pendiente —
   siguen sin resolverse.
-- [[tendencias-diseno-innovacion|Tendencias en diseño e innovación: qué tiene impacto real y qué es propuesta]] — node
+- [[valor-diseno-innovacion-negocio|Diseño e innovación en el negocio: qué efecto está medido y qué cifras no se sostienen]] — node
   hermano: el mismo patrón que este node documenta en behavioral design (efecto promedio
   sobrevendido, corregido por sesgo de publicación) aparece allí en el diseño (ROI sobrevendido,
   desarmado por eco de cita). Ambos concluyen lo mismo: la disciplina se defiende mejor por

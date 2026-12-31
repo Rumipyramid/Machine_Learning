@@ -5,7 +5,7 @@
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio), pedida al revisar Mu como experto.
 > Pregunta: ¿qué impacto tangible y medido tiene hoy el diseño de diseño estratégico y organizacional para las personas y los negocios, y qué se afirma sin respaldo?
 > Fuentes: F-986 a F-996 · iteración 2 (2026-12-08): F-1132 a F-1155 + ya registradas: F-266, F-267, F-271, F-524 · iteración 3 (2026-12-14): F-1320 a F-1341, señales sociales S-7 a S-11. Lectura por resumen oficial vía búsqueda; ningún texto completo leído.
-> Índice y criterio comunes del diseño: [[tendencias-diseno-innovacion]] (escala de madurez, hipótesis y reglas).
+> Índice y criterio comunes del diseño: [[tendencias-diseno-innovacion]] (alcance y mapa de dominios; desde el 2026-12-31 la escala de madurez, las hipótesis y las reglas están repartidas en los cuatro nodos que lo heredaron).
 
 **Veredicto.** La idea de que el diseño "paga" a nivel de empresa descansa casi entera en estudios correlacionales de consultoras y gremios, no en pruebas causales [F-266][F-267][F-271][F-986].
 La evidencia académica más sólida es más modesta: el diseño se asocia con más innovación, y el retorno en ventas aparece solo cuando el diseño ocupa un lugar central y la inversión es intensa [F-987].
@@ -232,6 +232,7 @@ efecto depende de lo que acompaña al diseño: marketing, operaciones y una marc
 
 ## Conexiones
 
-- [[tendencias-diseno-innovacion|Tendencias en diseño e innovación: qué tiene impacto real y qué es propuesta]] — índice y criterio común; contrasta el "ROI del diseño" que ese nodo ya discute.
-- [[innovacion-evidencia|Innovación: qué gestión de la innovación tiene impacto medido]] — gestión de la innovación y experimentación.
+- [[valor-diseno-innovacion-negocio|Diseño e innovación en el negocio: qué efecto está medido y qué cifras no se sostienen]] — contrasta el "ROI del diseño" que ese nodo ya discute.
+- [[mercado-diseno-innovacion|Empresas de diseño e innovación: quién crece, quién cierra y qué publica]] — gestión de la innovación corporativa y experimentación.
+- [[tendencias-diseno-innovacion|Diseño: mapa de dominios y dónde quedó cada sección]] — índice y criterio común del diseño.
 - [[behavioral-design-estado-disciplina|Behavioral design: estado de la disciplina y del mercado]] — madurez de una disciplina vecina que también sobrevendió su efecto.

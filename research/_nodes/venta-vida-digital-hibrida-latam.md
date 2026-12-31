@@ -234,5 +234,5 @@ proyecto Back to Basics más allá de Perú, si eso llegara a plantearse.
 - `proyecto-back-to-basics-ffvv-vida.md` — caso real de RIMAC (Perú) donde la apuesta es
   potenciar al asesor con tecnología, no reemplazarlo — el patrón que este node confirma a nivel
   regional es la misma apuesta que ya está validando el proyecto.
-- [[tendencias-diseno-innovacion|Tendencias en diseño e innovación: qué tiene impacto real y qué es propuesta]] — ese nodo evalúa con qué evidencia se sostienen las innovaciones de insurtech de la región que aquí se usan como ejemplo.
+- [[mercado-diseno-innovacion|Empresas de diseño e innovación: quién crece, quién cierra y qué publica]] — ese nodo evalúa con qué evidencia se sostienen las innovaciones de insurtech de la región que aquí se usan como ejemplo.
 - [[proyecto-back-to-basics-ffvv-vida|Proyecto Back to Basics]] — ese nodo aplica la misma conclusión (lo digital potencia al asesor) al rediseño de la fuerza de ventas de vida individual de RIMAC.

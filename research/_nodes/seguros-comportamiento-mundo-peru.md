@@ -514,10 +514,10 @@ Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada l
   el hallazgo de este node sobre el broker elevando la confianza (§3.3) como evidencia
   local peruana consistente con el marco causal de por qué la intermediación persiste
   incluso en mercados mucho más digitalizados.
-- [[tendencias-diseno-innovacion|Tendencias en diseño e innovación: qué tiene impacto real y qué es propuesta]] — su
+- [[interfaces-decision-usuario|Interfaces e IA: qué ayuda al usuario a decidir mejor y qué solo le gusta]] — su
   hipótesis H8 conecta la evidencia causal sobre *dark patterns* (que casi cuadruplican la
   aceptación de un plan dudoso) con una causa de desconfianza en seguros en Perú que documenta
-  este node: la falta de información (pesa sobre todo entre los indecisos).
+  este node: la falta de información (pesa sobre todo entre los indecisos). El ensayo de seguro basado en uso (F-442) y el contraste Root–Lemonade están en [[mercado-diseno-innovacion|Empresas de diseño e innovación]].
 - [[venta-vida-digital-hibrida-latam|Venta de seguros de vida en LATAM (Brasil y región)]] — cubre el panorama regional que aquí se trata solo para Perú; juntos dan el cuadro completo de percepción y canal en la región.
 - [[conducta-humano-ia|Conducta humano-IA]] — las hipótesis HC1/HC6 (explicación de la IA al cliente) son las que habría que probar en el contexto regulatorio y de reclamos de §3.9.
 - [[convergencia-psicologia-economia-ia|Convergencia psicología + economía + IA]] — Lemonade (F-636) y Vitality (F-637, F-638) como únicos casos de conducta + IA en seguros con métricas publicadas; ninguno peruano.

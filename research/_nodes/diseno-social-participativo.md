@@ -5,7 +5,7 @@
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio), pedida al revisar Mu como experto.
 > Pregunta: ¿qué impacto tangible y medido tiene hoy el diseño de social, participativo y especulativo para las personas y los negocios, y qué se afirma sin respaldo?
 > Fuentes: F-1041 a F-1053 + ya registradas: F-276. Lectura por resumen oficial vía búsqueda; ningún texto completo leído.
-> Índice y criterio comunes del diseño: [[tendencias-diseno-innovacion]] (escala de madurez, hipótesis y reglas).
+> Índice y criterio comunes del diseño: [[tendencias-diseno-innovacion]] (alcance y mapa de dominios; desde el 2026-12-31 la escala de madurez, las hipótesis y las reglas están repartidas en los cuatro nodos que lo heredaron).
 
 **Veredicto.** Involucrar a las comunidades sí tiene un efecto medido, pero es pequeño y aparece sobre todo en conducta, no en resultados finales de salud [F-1042] [F-1041].
 La evidencia más dura no viene del "co-diseño" como método de estudio de diseño. Viene de la participación ciudadana en decisiones públicas, como el presupuesto participativo en Brasil [F-1043] [F-1044].
@@ -53,6 +53,6 @@ La crítica más sólida es la de la "participación de fachada": se consulta a 
 
 ## Conexiones
 
-- [[tendencias-diseno-innovacion|Tendencias en diseño e innovación: qué tiene impacto real y qué es propuesta]] — índice y criterio común.
+- [[tendencias-diseno-innovacion|Diseño: mapa de dominios y dónde quedó cada sección]] — índice y criterio común.
 - [[diseno-servicios-politicas-salud|Diseño de servicios, políticas públicas y salud: qué impacto está medido]] — co-diseño de servicios de salud y públicos.
 - [[modelo-salud-ia-farmacias-peru|Modelo de cobertura de salud: triage con IA + farmacias + atención humana (Perú)]] — participación de comunidades en salud (inferencia).
