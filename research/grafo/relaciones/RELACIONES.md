@@ -8,24 +8,24 @@
 
 | | |
 |---|---|
-| Fuentes procesadas | **1175 de 1543** (76.2%) |
+| Fuentes procesadas | **1183 de 1543** (76.7%) |
 | …del cerebro de diseño (citadas en el node) | 466 de 534 |
-| …por rigor | A 379/492 · B 225/296 · C 261/378 · D 249/308 · E 46/51 |
-| Barridos | 137 |
-| Entidades | 2365 |
-| Relaciones | 2465 |
-| Nivel de lectura | abstract 1445 · ficha 954 · completa 66 |
-| Fuerza de las afirmaciones | descriptiva 1410 · observacional 384 · causal 345 · teorica 326 |
+| …por rigor | A 386/492 · B 225/296 · C 262/378 · D 249/308 · E 46/51 |
+| Barridos | 138 |
+| Entidades | 2381 |
+| Relaciones | 2481 |
+| Nivel de lectura | abstract 1445 · ficha 954 · completa 82 |
+| Fuerza de las afirmaciones | descriptiva 1410 · observacional 387 · causal 356 · teorica 328 |
 
 ## 2. Relaciones por tipo
 
 | Relación | Clase | n |
 |---|---|---|
-| `tiene_limite` | metodo | 518 |
-| `aumenta` | efecto | 332 |
+| `tiene_limite` | metodo | 520 |
+| `aumenta` | efecto | 338 |
 | `aplica_a` | estructura | 272 |
-| `asocia_con` | efecto | 253 |
-| `reduce` | efecto | 205 |
+| `asocia_con` | efecto | 255 |
+| `reduce` | efecto | 208 |
 | `respalda` | evidencia | 160 |
 | `es_tipo_de` | estructura | 130 |
 | `parte_de` | estructura | 110 |
@@ -33,7 +33,7 @@
 | `mide` | metodo | 105 |
 | `origina_en` | metodo | 102 |
 | `contradice` | evidencia | 74 |
-| `modera` | efecto | 70 |
+| `modera` | efecto | 73 |
 | `media` | efecto | 27 |
 
 ## 3. Convergencias: entidades sostenidas por ≥2 fuentes
@@ -48,10 +48,11 @@
 | Niño Costero peruano (1997-98, 2017, 2023) | F-751, F-752, F-753, F-760, F-763, F-765, F-766, F-767, F-768, F-770, F-773, F-780, F-783 |
 | Interés comercial del emisor en el resultado (vende la herramienta, el servicio o el framework) | F-380, F-389, F-396, F-400, F-406, F-408, F-409, F-410, F-412, F-419, F-423, F-425, F-438 |
 | Orch-OR: reducción objetiva orquestada en microtúbulos (Penrose-Hameroff) | F-803, F-805, F-806, F-807, F-809, F-812, F-813, F-817, F-844, F-845, F-846, F-859 |
+| Seguro paramétrico (pago según índice observable) | F-163, F-164, F-165, F-775, F-786, F-787, F-789, F-790, F-792, F-800, F-1661 |
 | Conflicto de interés: quien publica vende la herramienta, servicio o curso | F-269, F-273, F-279, F-286, F-294, F-445, F-455, F-458, F-459, F-460, F-462 |
 | Backlash del consumidor | F-168, F-187, F-188, F-241, F-289, F-290, F-343, F-344, F-345, F-346 |
 | Herramientas de IA generativa | F-255, F-308, F-402, F-406, F-517, F-521, F-522, F-581, F-582, F-591 |
-| Seguro paramétrico (pago según índice observable) | F-163, F-164, F-165, F-775, F-786, F-787, F-789, F-790, F-792, F-800 |
+| Demanda de seguros | F-3, F-85, F-164, F-221, F-791, F-799, F-1655, F-1656, F-1659, F-1661 |
 | Conciencia (experiencia subjetiva) | F-802, F-804, F-805, F-806, F-819, F-820, F-825, F-828, F-833, F-835 |
 | El diseño devuelve multiplicadores de retorno (p. ej. 100:1) | F-262, F-268, F-277, F-327, F-328, F-397, F-409, F-424, F-536 |
 | Modelos ChatGPT-3.5 y 4 | F-545, F-550, F-556, F-571, F-572, F-573, F-575, F-577, F-616 |
@@ -89,7 +90,6 @@
 | UBI / seguro basado en telemática | F-19, F-23, F-162, F-167, F-442, F-449 |
 | Crisis estructural del modelo de consultora de diseño | F-307, F-316, F-317, F-325, F-422, F-992 |
 | Persuasión conversacional por IA | F-489, F-490, F-585, F-586, F-589, F-607 |
-| Demanda de seguros | F-3, F-85, F-164, F-221, F-791, F-799 |
 | Los LLMs reproducen los sesgos y heurísticas de decisión humanos | F-543, F-554, F-573, F-574, F-578, F-616 |
 | Distribución multicanal liderada por humanos y habilitada por tecnología | F-184, F-360, F-368, F-369, F-377, F-379 |
 | Contacto comercial (llamadas, SMS, correos, mensajes electrónicos) sin consentimiento previo del consumidor | F-69, F-70, F-73, F-117, F-118, F-133 |
@@ -266,6 +266,7 @@
 | Órdenes de una figura de autoridad (experimentador) de continuar | F-650, F-651, F-652 |
 | Sensación subjetiva de poder (autorreporte) | F-695, F-696, F-698 |
 | Las poses de poder suben la testosterona, bajan el cortisol y aumentan la tolerancia al riesgo (Carney et al. 2010) | F-695, F-696, F-697 |
+| Manipulación de la expresión facial (lápiz en la boca, imitar fotos, mover músculos por instrucción) | F-699, F-702, F-1662 |
 | Experiencia emocional autorreportada (felicidad, humor percibido) | F-699, F-701, F-702 |
 | Ejercer autocontrol agota un recurso común y reduce el autocontrol posterior (Baumeister et al. 1998) | F-707, F-708, F-709 |
 | Tasa de replicación de hallazgos de psicología | F-712, F-713, F-714 |
@@ -523,7 +524,6 @@
 | Efecto Stroop (tardar más en nombrar el color de la tinta cuando la palabra escrita es otro color) | F-687, F-688 |
 | Sentir calor físico aumenta la calidez interpersonal y la conducta prosocial (Williams y Bargh 2008) | F-693, F-694 |
 | Poses de poder (posturas expansivas breves) | F-695, F-696 |
-| Manipulación de la expresión facial (lápiz en la boca, imitar fotos, mover músculos por instrucción) | F-699, F-702 |
 | El lápiz en la boca no cambia el humor percibido (17 laboratorios, 0,03 puntos) | F-700, F-702 |
 | Priming conductual: activar un concepto sin que la persona lo note cambia su conducta | F-705, F-713 |
 | El agotamiento del ego no aparece en réplicas preregistradas (d ≈ 0,04-0,06) | F-708, F-709 |
@@ -557,6 +557,7 @@
 | Reaseguro internacional | F-34, F-773 |
 | Plan de Prevención de Riesgos Naturales 2025-26 de Rímac (empresas) | F-774, F-784 |
 | Seguro de índice de pronóstico ENSO (Perú, 2010) | F-775, F-798 |
+| Riesgo de base (el índice no refleja la pérdida real) | F-800, F-1661 |
 | El daño físico del Niño Costero 2017 fue de US$9.200 M (APESEG) | F-773, F-1055 |
 | El daño del Niño Costero 2017 fue de ~US$3.100 M, 1,6% del PBI (INDECI/OPS) | F-763, F-773 |
 | BCRP: El Niño resta 0,9 pp al PBI 2026 (Reporte de Inflación de setiembre) | F-782, F-787 |
@@ -572,6 +573,7 @@
 | Isótopos de litio (6Li espín 1; 7Li espín 3/2) | F-823, F-824 |
 | Teorías cuánticas de la conciencia (Orch-OR, Stapp, Beck-Eccles, Fisher) | F-833, F-836 |
 | La gente no asegura riesgos de baja probabilidad y alta consecuencia (catástrofes): rompecabezas del subaseguramiento | F-5, F-84 |
+| Educación financiera sobre seguros | F-12, F-1655 |
 | Fuente primaria (autor, revista o documento) no identificada ni verificable | F-15, F-98 |
 | Cifras autorreportadas por la empresa evaluada, sin auditoría externa (conflicto de interés) | F-25, F-99 |
 | Insurtech (aseguradora nativa digital) | F-30, F-31 |
@@ -753,6 +755,7 @@
 | Personas en Perú que usan herramientas de IA (16,3%) | F-1626, F-1636 |
 | Kit BASIC de la OCDE para aplicar ciencias del comportamiento | F-1639, F-1646 |
 | Equipo de ciencias del comportamiento dentro de una empresa | F-1644, F-1653 |
+| Informar la probabilidad real del riesgo | F-1656, F-1658 |
 
 ## 4. Tensiones declaradas (`contradice` / `refuta`)
 
@@ -1689,6 +1692,12 @@
   - *Resolución:* Corregido en la ficha y el nodo el 2026-12-29 con autorización: se quitó la frase del Modo IA.
 - ✅ **F-1643** (2026-12-28, cerrada): El documento de trabajo de 2001 llega a 11,6% en tres aumentos; el 13,6% de la ficha es de la versión publicada (2004) con cuatro aumentos.
   - *Resolución:* Se citan ambas con su versión en el nodo.
+- ⚠️ **F-1655** (2026-12-31, abierta): La ficha da 8% a 16% sin decir que es el efecto entre quienes asistieron (estimado por la invitación; el efecto de invitar fue 5,3 puntos), y el 'equivale a bajar el precio 40%' no aparece calculado en el cuerpo.
+  - *Resolución:* Matizado en el nodo; cambiar la ficha requiere autorización.
+- ⚠️ **F-1659** (2026-12-31, abierta): La ficha dice que la inversión subió sobre todo en actividades de más riesgo; las tablas la muestran en cerdos de riesgo medio, no en los de riesgo alto. El artículo dice 'tres veces' y 'dos veces' para la contratación (15,7% frente a 4,7%).
+  - *Resolución:* Matizado en el nodo; cambiar la ficha requiere autorización.
+- ✅ **F-1656** (2026-12-31, cerrada): La ficha dice 2016; el volumen 124 del Journal of Development Economics es de 2017 (RePEc).
+  - *Resolución:* Corregido en la ficha (autorización permanente para datos bibliográficos).
 
 ## 7. Registro de barridos
 
@@ -1831,6 +1840,7 @@
 | 2026-12-28 | F-1590, F-1591, F-1592, F-1593, F-1594, F-1595, F-1596, F-1597, F-1598, F-1599, F-1600, F-1601, F-1602, F-1603, F-1604, F-1605 | 17 | – | Lectura a fondo de las fichas de El Niño (2026-12-28). Completas: F-1590, F-1592, F-1595, F-1596, F-1597, F-1599, F-1600, F-1604 (comunicado de enero), F-1605. Resumen: F-1593, F-1602. Solo ficha (no  |
 | 2026-12-28 | F-1620, F-1621, F-1622, F-1623, F-1624, F-1625, F-1626, F-1627, F-1628, F-1629, F-1630, F-1631, F-1632, F-1633, F-1634, F-1635, F-1636, F-1637, F-1638 | 19 | – | Lectura a fondo de las fichas de IA y buscadores (2026-12-28). No abrieron: F-1622 (cifra del 10-K), F-1633 (J.D. Power). Solo resumen: F-1630 (nota de UCLA), F-1632 (arXiv). |
 | 2026-12-28 | F-1639, F-1640, F-1641, F-1642, F-1643, F-1644, F-1645, F-1646, F-1648, F-1649, F-1650, F-1651, F-1652, F-1653, F-1654 | 19 | – | Fuentes de la Ficha y el Manifiesto de Behavioral Design (2026-12-28). F-1647 (Nudge, libro de 2008) no tiene texto abierto: no entra al grafo. |
+| 2026-12-31 | F-1655, F-1656, F-1657, F-1658, F-1659, F-1660, F-1661, F-1662 | 16 | – | Lectura a fondo de las 8 fuentes que El Lobo sumó el 30 y 31 de diciembre. Versiones leídas: F-1655 (versión en línea de la revista), F-1656 (NBER 22403), F-1657 (NBER 21048), F-1658 (MPRA), F-1659 (C |
 
 ---
 *Visor: `relaciones.html` · datos: `relaciones.json` · siguiente lote: `python research/grafo/relaciones/relaciones.py next`*

@@ -4,7 +4,7 @@
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
 > Fecha de elaboración: 2026-06-21
-> Última actualización: 2026-12-31 (resumen ejecutivo rehecho con §3.9, §3.10 y la actualización del 2026-10-25; lectura completa de F-484, F-1065, F-1115, F-1128 y F-1238) · Versión: v1.1 (amplía alcance: mercado global por ramo)
+> Última actualización: 2026-12-31 (lectura a fondo de F-1655 a F-1660; resumen ejecutivo rehecho con §3.9, §3.10 y la actualización del 2026-10-25; lectura completa de F-484, F-1065, F-1115, F-1128 y F-1238) · Versión: v1.1 (amplía alcance: mercado global por ramo)
 
 ---
 
@@ -446,6 +446,18 @@ tabla oficial de la SBS.*
 - **2026-12-30 · F-1656 (A) · leído en resumen oficial:** Vivir el desastre en un juego subió 46% la contratación real de un seguro agrícola en China, e informar la probabilidad de cobrar pesó aún más cuando se dieron ambos.
 - **2026-12-30 · F-1658 (C) · leído en resumen oficial:** En Lima, informar a adultos de 40 a 68 años la probabilidad de tener cáncer subió 18 puntos la elección de un seguro oncológico completo, en un escenario hipotético y sin efecto en el seguro parcial.
 - **2026-12-31 · F-1660 (A) · leído en resumen oficial:** En California, la mayoría de los dueños de vivienda no tiene seguro contra terremotos y el freno principal sería el precio, no la percepción del riesgo: según un modelo, la prima media tendría que bajar de US$980 a US$160 al año para que todos se aseguren. No hay un cálculo así para Perú.
+
+
+### Lectura a fondo de los aportes de El Lobo (2026-12-31)
+
+Se abrió el texto completo de cada estudio. Lo que cambia o precisa frente a las líneas de arriba:
+
+- **Educación a la medida en India (F-1655):** el paso de 8% a 16% es el efecto entre quienes asistieron, estimado a partir de la invitación; el efecto directo de invitar fue de 5,3 puntos. La garantía de devolución sumó cerca de 7 puntos, pero el cálculo de que equivale a bajar el precio 40% no aparece en el cuerpo del artículo. Fueron 597 agricultores de 15 aldeas de Gujarat en una sola campaña (2009), y vender así cuesta más de lo que deja la comisión.
+- **Juego de desastres en China (F-1656):** 885 hogares arroceros de Jiangxi. El juego subió la contratación 9,1 puntos sobre una base de 19,8% (el 46%). Cuando además se informó la probabilidad real, el efecto del juego casi desapareció: la gente le creyó más al dato que al juego. El juego no subió el conocimiento del seguro; pesaron los desastres de las últimas rondas.
+- **Encuadre estrecho en EE. UU. (F-1657):** con 1.589 adultos mayores del Health and Retirement Study (2012), quienes evalúan cada riesgo por separado (25% de la muestra) tienen entre 3 y 4 puntos menos de seguro de cuidados de largo plazo sobre una base de 11,8%: entre 25% y 35% menos. La aversión al riesgo no se asoció con la compra. Es una asociación medida con dos preguntas hipotéticas, no un efecto causal.
+- **Cáncer en Lima (F-1658):** 314 adultos reclutados por redes sociales entre padres de universitarios, con 75% de educación superior. El efecto de 18 puntos solo aparece en quienes no tienen un paciente con cáncer en casa y en quienes tienen poco sesgo del presente (53% de la muestra). Es una elección hipotética y la muestra no representa a la población.
+- **Pagar la prima después en China (F-1659):** 1.684 hogares porcinos de Sichuan (2010-2011), al azar por grupos. La contratación fue 15,7% con la opción de pagar al final frente a 4,7% sin ella (el artículo dice "tres veces" en un lugar y "dos veces" en otro). Más de 95% de los que no tuvieron pérdida pagó a tiempo, según la introducción. La inversión subió en cerdos de riesgo medio, no en los de más riesgo como dice el resumen, y un tercio de los hogares no respondió el seguimiento.
+- **Sismos en California (F-1660):** desde 2002 no más de 16% de los dueños de vivienda con seguro contra incendio tiene también cobertura de terremoto. Con una prima de US$310 se aseguraría la mitad; con US$160, todos. La percepción del riesgo se infiere de las compras, no se mide, y los autores proponen seguros paramétricos o exigir la cobertura en los créditos hipotecarios.
 
 ## Conexiones
 

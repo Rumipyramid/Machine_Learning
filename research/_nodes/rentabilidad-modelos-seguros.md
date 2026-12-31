@@ -78,6 +78,11 @@ Las tres fuentes son de nivel D y de mercados anglosajones. Por eso la calibraci
 
 - **2026-12-31 · F-1661 (A) · leído en resumen oficial:** La baja demanda de seguros que pagan por un índice puede ser racional: como a veces no pagan aunque haya daño, el modelo muestra que a la persona más temerosa del riesgo le conviene no comprarlos. Es teoría aplicada, no un experimento de venta.
 
+
+### Lectura a fondo (2026-12-31)
+
+- **Demanda racional del seguro por índice (F-1661):** se leyó la versión de documento de trabajo (2011). Con riesgo de base, la demanda sube y luego baja con la aversión al riesgo, y no se mueve de forma pareja con la riqueza ni con el precio. En la calibración con maíz en 31 subdistritos de India, la demanda máxima fue 2,7% con una prima 25% sobre el costo justo; con primas de 1,75 veces o más, a nadie le conviene comprar. Los productos sin subsidio de India costaban entre 1,75 y 5,26 veces el costo justo. El autor propone seguros de brecha, mezclar índice con fondos locales y subsidios focalizados.
+
 ## Conexiones
 
 - [[seguros-comportamiento-mundo-peru|Comportamiento, percepción y valoración de las personas frente a los seguros]] — ese nodo describe el mercado y la desconfianza del asegurado en Perú y el mundo; este explica qué modelos ganan dinero, y la desconfianza a compartir datos es el puente entre ambos.

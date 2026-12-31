@@ -2391,6 +2391,22 @@
    "triples": 19,
    "sin_aporte": [],
    "notas": "Fuentes de la Ficha y el Manifiesto de Behavioral Design (2026-12-28). F-1647 (Nudge, libro de 2008) no tiene texto abierto: no entra al grafo."
+  },
+  {
+   "fecha": "2026-12-31",
+   "f_ids": [
+    "F-1655",
+    "F-1656",
+    "F-1657",
+    "F-1658",
+    "F-1659",
+    "F-1660",
+    "F-1661",
+    "F-1662"
+   ],
+   "triples": 16,
+   "sin_aporte": [],
+   "notas": "Lectura a fondo de las 8 fuentes que El Lobo sumó el 30 y 31 de diciembre. Versiones leídas: F-1655 (versión en línea de la revista), F-1656 (NBER 22403), F-1657 (NBER 21048), F-1658 (MPRA), F-1659 (CGSpace), F-1660 (artículo abierto), F-1661 (documento de trabajo de Oxford, 2011), F-1662 (artículo)."
   }
  ],
  "discrepancias": [
@@ -3903,6 +3919,30 @@
    "detalle": "El documento de trabajo de 2001 llega a 11,6% en tres aumentos; el 13,6% de la ficha es de la versión publicada (2004) con cuatro aumentos.",
    "estado": "cerrada",
    "resolucion": "Se citan ambas con su versión en el nodo."
+  },
+  {
+   "fecha": "2026-12-31",
+   "f": "F-1655",
+   "campo": "cifra",
+   "detalle": "La ficha da 8% a 16% sin decir que es el efecto entre quienes asistieron (estimado por la invitación; el efecto de invitar fue 5,3 puntos), y el 'equivale a bajar el precio 40%' no aparece calculado en el cuerpo.",
+   "estado": "abierta",
+   "resolucion": "Matizado en el nodo; cambiar la ficha requiere autorización."
+  },
+  {
+   "fecha": "2026-12-31",
+   "f": "F-1659",
+   "campo": "hallazgo",
+   "detalle": "La ficha dice que la inversión subió sobre todo en actividades de más riesgo; las tablas la muestran en cerdos de riesgo medio, no en los de riesgo alto. El artículo dice 'tres veces' y 'dos veces' para la contratación (15,7% frente a 4,7%).",
+   "estado": "abierta",
+   "resolucion": "Matizado en el nodo; cambiar la ficha requiere autorización."
+  },
+  {
+   "fecha": "2026-12-31",
+   "f": "F-1656",
+   "campo": "año",
+   "detalle": "La ficha dice 2016; el volumen 124 del Journal of Development Economics es de 2017 (RePEc).",
+   "estado": "cerrada",
+   "resolucion": "Corregido en la ficha (autorización permanente para datos bibliográficos)."
   }
  ],
  "resoluciones": [

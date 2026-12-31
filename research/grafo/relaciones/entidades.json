@@ -849,6 +849,11 @@
   "nombre": "Autoselección de participantes (quienes eligen participar difieren de quienes no)",
   "tipo": "limitacion"
  },
+ "aversion_al_riesgo": {
+  "id": "aversion_al_riesgo",
+  "nombre": "Aversión al riesgo",
+  "tipo": "constructo"
+ },
  "aversion_algoritmica": {
   "id": "aversion_algoritmica",
   "nombre": "Aversión algorítmica (evitar algoritmos tras verlos errar)",
@@ -3614,6 +3619,11 @@
   "nombre": "Contratación de la promoción de suscripción",
   "tipo": "resultado"
  },
+ "contratacion_seguro_sismo": {
+  "id": "contratacion_seguro_sismo",
+  "nombre": "Contratación de seguro contra sismos",
+  "tipo": "resultado"
+ },
  "contratos_evicore_pago_por_ahorro": {
   "id": "contratos_evicore_pago_por_ahorro",
   "nombre": "Contratos en que EviCore gana más cuanto más recorta el gasto en salud",
@@ -4804,6 +4814,11 @@
   "nombre": "Elección de la opción objetivo (la que domina al señuelo)",
   "tipo": "resultado"
  },
+ "eleccion_seguro_oncologico": {
+  "id": "eleccion_seguro_oncologico",
+  "nombre": "Elección de un seguro oncológico completo",
+  "tipo": "resultado"
+ },
  "electric_twin": {
   "id": "electric_twin",
   "nombre": "Electric Twin (startup de simulación sintética)",
@@ -4873,6 +4888,11 @@
   "id": "encuadre_decision",
   "nombre": "Encuadre de la decisión (ganancia vs. pérdida)",
   "tipo": "intervencion"
+ },
+ "encuadre_estrecho": {
+  "id": "encuadre_estrecho",
+  "nombre": "Encuadre estrecho: evaluar cada riesgo por separado",
+  "tipo": "constructo"
  },
  "encuesta_ama_autorizacion_previa": {
   "id": "encuesta_ama_autorizacion_previa",
@@ -5764,6 +5784,11 @@
   "nombre": "Ganancias y pérdidas predecibles por asegurado (incentivo a seleccionar)",
   "tipo": "resultado"
  },
+ "garantia_devolucion_prima": {
+  "id": "garantia_devolucion_prima",
+  "nombre": "Garantía de devolución de la prima si el seguro no paga",
+  "tipo": "intervencion"
+ },
  "gartner": {
   "id": "gartner",
   "nombre": "Gartner (consultora de análisis tecnológico)",
@@ -6354,6 +6379,11 @@
   "nombre": "Informar al cliente el tiempo esperado de espera",
   "tipo": "intervencion"
  },
+ "informar_probabilidad_riesgo": {
+  "id": "informar_probabilidad_riesgo",
+  "nombre": "Informar la probabilidad real del riesgo",
+  "tipo": "intervencion"
+ },
  "informe_mckinsey_cx_seguros": {
   "id": "informe_mckinsey_cx_seguros",
   "nombre": "Informe de McKinsey sobre experiencia de cliente en seguros (no visto)",
@@ -6674,6 +6704,11 @@
   "nombre": "Inversión de preferencias ante problemas equivalentes",
   "tipo": "resultado"
  },
+ "inversion_productiva_hogar": {
+  "id": "inversion_productiva_hogar",
+  "nombre": "Inversión productiva del hogar",
+  "tipo": "resultado"
+ },
  "investigacion_comunitaria": {
   "id": "investigacion_comunitaria",
   "nombre": "Investigación con comunidades",
@@ -6753,6 +6788,11 @@
   "id": "juego_11_20",
   "nombre": "Juego 11-20 (profundidad de razonamiento estratégico)",
   "tipo": "concepto"
+ },
+ "juego_simulacion_desastres": {
+  "id": "juego_simulacion_desastres",
+  "nombre": "Juego que simula desastres y la compra de seguro",
+  "tipo": "intervencion"
  },
  "juegos_simulacion_entrenamiento": {
   "id": "juegos_simulacion_entrenamiento",
@@ -7044,6 +7084,11 @@
   "nombre": "Dominio de programación, no de diseño",
   "tipo": "limitacion"
  },
+ "lim_eleccion_hipotetica": {
+  "id": "lim_eleccion_hipotetica",
+  "nombre": "Elección hipotética, no compra real",
+  "tipo": "limitacion"
+ },
  "lim_exencion_microempresas_eaa_servicios": {
   "id": "lim_exencion_microempresas_eaa_servicios",
   "nombre": "Exencion de microempresas en servicios (no en productos) bajo el EAA",
@@ -7112,6 +7157,11 @@
  "lim_pbi_1998_inconsistente": {
   "id": "lim_pbi_1998_inconsistente",
   "nombre": "Costo de 1997-98 reportado como 4,5% o 6,2% del PBI según la fuente secundaria",
+  "tipo": "limitacion"
+ },
+ "lim_poder_estadistico_bajo": {
+  "id": "lim_poder_estadistico_bajo",
+  "nombre": "Poco poder estadístico",
   "tipo": "limitacion"
  },
  "lim_promesa_dt_incumplida": {
@@ -8329,6 +8379,11 @@
   "nombre": "Pagos públicos con tarjeta biométrica",
   "tipo": "intervencion"
  },
+ "pago_diferido_prima": {
+  "id": "pago_diferido_prima",
+  "nombre": "Pagar la prima al final del periodo asegurado",
+  "tipo": "intervencion"
+ },
  "pagos_seguros_2017": {
   "id": "pagos_seguros_2017",
   "nombre": "Pagos de seguros por el Niño Costero 2017 (US$428 M)",
@@ -8513,6 +8568,11 @@
   "id": "percepcion_riesgo_precisa",
   "nombre": "Percepción precisa del riesgo",
   "tipo": "resultado"
+ },
+ "percepcion_riesgo_sismo": {
+  "id": "percepcion_riesgo_sismo",
+  "nombre": "Percepción del riesgo de sismo",
+  "tipo": "constructo"
  },
  "perdida_neta_figma_fy25": {
   "id": "perdida_neta_figma_fy25",
@@ -8823,6 +8883,11 @@
   "id": "precio_marginal_atencion",
   "nombre": "Precio marginal de la atención que enfrenta el paciente",
   "tipo": "concepto"
+ },
+ "precio_prima_sismo": {
+  "id": "precio_prima_sismo",
+  "nombre": "Precio de la prima del seguro contra sismos",
+  "tipo": "intervencion"
  },
  "precio_reaseguro_cat": {
   "id": "precio_reaseguro_cat",
@@ -10314,6 +10379,11 @@
   "nombre": "Seguridad del paciente en el triage automatizado",
   "tipo": "resultado"
  },
+ "seguro_cuidados_largo_plazo": {
+  "id": "seguro_cuidados_largo_plazo",
+  "nombre": "Seguro de cuidados de largo plazo",
+  "tipo": "resultado"
+ },
  "seguro_desastres_hogares_peru": {
   "id": "seguro_desastres_hogares_peru",
   "nombre": "Hogares peruanos con seguro ante sismos y desastres (~3,3%)",
@@ -10404,6 +10474,11 @@
   "nombre": "Sensor doméstico de fugas de agua conectado (LeakBot)",
   "tipo": "intervencion"
  },
+ "sentirse_observado": {
+  "id": "sentirse_observado",
+  "nombre": "Sentirse observado (cámara presente)",
+  "tipo": "constructo"
+ },
  "sequia": {
   "id": "sequia",
   "nombre": "Sequía severa",
@@ -10443,6 +10518,11 @@
   "id": "sesgo_conjunto_datos",
   "nombre": "Sesgo del conjunto de datos de entrenamiento (más ruido de decisión, equipreferencia)",
   "tipo": "limitacion"
+ },
+ "sesgo_del_presente": {
+  "id": "sesgo_del_presente",
+  "nombre": "Sesgo del presente",
+  "tipo": "constructo"
  },
  "sesgo_estilistico_herramientas": {
   "id": "sesgo_estilistico_herramientas",

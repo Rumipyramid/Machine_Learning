@@ -553,6 +553,11 @@ Lo que sigue es **inferencia** a partir de los 44 fenómenos; cada patrón cita 
 - **2026-12-27 · F-1550 (A) · leído en resumen oficial:** Poder elegir casi nunca crea ilusión de control: en 17 experimentos con 10.825 personas, la gente no se sintió más capaz de lograr el resultado, salvo cuando elegir de verdad lo hacía más probable. Contradice la parte de la elección en el estudio clásico de Langer (F-737).
 - **2026-12-31 · F-1662 (A) · leído en resumen oficial:** La idea de que la cámara apagó el efecto de la sonrisa en las 17 réplicas de 2016 ya se probó: en un experimento, el efecto apareció sin cámara y desapareció con ella. Es un solo laboratorio, así que no zanja la disputa.
 
+
+### Lectura a fondo (2026-12-31)
+
+- **La cámara y el efecto de la sonrisa (F-1662):** 166 personas analizadas, cerca de 40 por grupo, con plan preregistrado. Sin cámara, sostener el lápiz con los dientes subió la gracia de las caricaturas (5,75 frente a 4,92); con cámara no hubo diferencia (5,21 frente a 5,15). La diferencia entre ambas condiciones fue solo marginal (p = 0,051 a una cola) y los autores dicen que la prueba tenía poco poder. Es un estudio con caricaturas en hebreo, así que apoya la explicación de la cámara pero no la confirma.
+
 ## Conexiones
 
 - [[recomendaciones-acciones-2026|Recomendaciones de acciones (julio 2026): qué sostiene cada señal]] — foto fechada (julio 2026) de recomendaciones de acciones, separadas por tipo de evidencia; rescatada del registro de fuentes el 2026-10-25.

@@ -1618,6 +1618,15 @@
    ]
   },
   {
+   "id": "aversion_al_riesgo",
+   "nombre": "Aversión al riesgo",
+   "tipo": "constructo",
+   "grado": 1,
+   "fuentes": [
+    "F-1661"
+   ]
+  },
+  {
    "id": "aversion_algoritmica",
    "nombre": "Aversión algorítmica (evitar algoritmos tras verlos errar)",
    "tipo": "constructo",
@@ -7019,6 +7028,15 @@
    ]
   },
   {
+   "id": "contratacion_seguro_sismo",
+   "nombre": "Contratación de seguro contra sismos",
+   "tipo": "resultado",
+   "grado": 2,
+   "fuentes": [
+    "F-1660"
+   ]
+  },
+  {
    "id": "contratos_evicore_pago_por_ahorro",
    "nombre": "Contratos en que EviCore gana más cuanto más recorta el gasto en salud",
    "tipo": "concepto",
@@ -7931,9 +7949,13 @@
    "id": "demanda_seguros",
    "nombre": "Demanda de seguros",
    "tipo": "resultado",
-   "grado": 6,
+   "grado": 11,
    "fuentes": [
     "F-164",
+    "F-1655",
+    "F-1656",
+    "F-1659",
+    "F-1661",
     "F-221",
     "F-3",
     "F-791",
@@ -9131,9 +9153,10 @@
    "id": "educacion_financiera_seguros",
    "nombre": "Educación financiera sobre seguros",
    "tipo": "intervencion",
-   "grado": 1,
+   "grado": 2,
    "fuentes": [
-    "F-12"
+    "F-12",
+    "F-1655"
    ]
   },
   {
@@ -9329,6 +9352,15 @@
    ]
   },
   {
+   "id": "eleccion_seguro_oncologico",
+   "nombre": "Elección de un seguro oncológico completo",
+   "tipo": "resultado",
+   "grado": 3,
+   "fuentes": [
+    "F-1658"
+   ]
+  },
+  {
    "id": "electric_twin",
    "nombre": "Electric Twin (startup de simulación sintética)",
    "tipo": "organizacion",
@@ -9457,6 +9489,15 @@
    "fuentes": [
     "F-222",
     "F-713"
+   ]
+  },
+  {
+   "id": "encuadre_estrecho",
+   "nombre": "Encuadre estrecho: evaluar cada riesgo por separado",
+   "tipo": "constructo",
+   "grado": 1,
+   "fuentes": [
+    "F-1657"
    ]
   },
   {
@@ -10623,8 +10664,9 @@
    "id": "feedback_facial_manipulado",
    "nombre": "Manipulación de la expresión facial (lápiz en la boca, imitar fotos, mover músculos por instrucción)",
    "tipo": "intervencion",
-   "grado": 2,
+   "grado": 3,
    "fuentes": [
+    "F-1662",
     "F-699",
     "F-702"
    ]
@@ -11165,6 +11207,15 @@
    "grado": 1,
    "fuentes": [
     "F-97"
+   ]
+  },
+  {
+   "id": "garantia_devolucion_prima",
+   "nombre": "Garantía de devolución de la prima si el seguro no paga",
+   "tipo": "intervencion",
+   "grado": 1,
+   "fuentes": [
+    "F-1655"
    ]
   },
   {
@@ -12299,6 +12350,16 @@
    ]
   },
   {
+   "id": "informar_probabilidad_riesgo",
+   "nombre": "Informar la probabilidad real del riesgo",
+   "tipo": "intervencion",
+   "grado": 2,
+   "fuentes": [
+    "F-1656",
+    "F-1658"
+   ]
+  },
+  {
    "id": "informe_mckinsey_cx_seguros",
    "nombre": "Informe de McKinsey sobre experiencia de cliente en seguros (no visto)",
    "tipo": "estudio",
@@ -12911,6 +12972,15 @@
    ]
   },
   {
+   "id": "inversion_productiva_hogar",
+   "nombre": "Inversión productiva del hogar",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1659"
+   ]
+  },
+  {
    "id": "investigacion_comunitaria",
    "nombre": "Investigación con comunidades",
    "tipo": "intervencion",
@@ -13054,6 +13124,15 @@
    "grado": 2,
    "fuentes": [
     "F-554"
+   ]
+  },
+  {
+   "id": "juego_simulacion_desastres",
+   "nombre": "Juego que simula desastres y la compra de seguro",
+   "tipo": "intervencion",
+   "grado": 2,
+   "fuentes": [
+    "F-1656"
    ]
   },
   {
@@ -13619,6 +13698,15 @@
    ]
   },
   {
+   "id": "lim_eleccion_hipotetica",
+   "nombre": "Elección hipotética, no compra real",
+   "tipo": "limitacion",
+   "grado": 1,
+   "fuentes": [
+    "F-1658"
+   ]
+  },
+  {
    "id": "lim_exencion_microempresas_eaa_servicios",
    "nombre": "Exencion de microempresas en servicios (no en productos) bajo el EAA",
    "tipo": "limitacion",
@@ -13758,6 +13846,15 @@
    "grado": 1,
    "fuentes": [
     "F-764"
+   ]
+  },
+  {
+   "id": "lim_poder_estadistico_bajo",
+   "nombre": "Poco poder estadístico",
+   "tipo": "limitacion",
+   "grado": 1,
+   "fuentes": [
+    "F-1662"
    ]
   },
   {
@@ -16128,6 +16225,15 @@
    ]
   },
   {
+   "id": "pago_diferido_prima",
+   "nombre": "Pagar la prima al final del periodo asegurado",
+   "tipo": "intervencion",
+   "grado": 2,
+   "fuentes": [
+    "F-1659"
+   ]
+  },
+  {
    "id": "pagos_seguros_2017",
    "nombre": "Pagos de seguros por el Niño Costero 2017 (US$428 M)",
    "tipo": "resultado",
@@ -16477,6 +16583,15 @@
    "fuentes": [
     "F-122",
     "F-123"
+   ]
+  },
+  {
+   "id": "percepcion_riesgo_sismo",
+   "nombre": "Percepción del riesgo de sismo",
+   "tipo": "constructo",
+   "grado": 1,
+   "fuentes": [
+    "F-1660"
    ]
   },
   {
@@ -17064,6 +17179,15 @@
    "grado": 1,
    "fuentes": [
     "F-89"
+   ]
+  },
+  {
+   "id": "precio_prima_sismo",
+   "nombre": "Precio de la prima del seguro contra sismos",
+   "tipo": "intervencion",
+   "grado": 1,
+   "fuentes": [
+    "F-1660"
    ]
   },
   {
@@ -19386,8 +19510,9 @@
    "id": "riesgo_base",
    "nombre": "Riesgo de base (el índice no refleja la pérdida real)",
    "tipo": "limitacion",
-   "grado": 1,
+   "grado": 2,
    "fuentes": [
+    "F-1661",
     "F-800"
    ]
   },
@@ -19894,6 +20019,15 @@
    ]
   },
   {
+   "id": "seguro_cuidados_largo_plazo",
+   "nombre": "Seguro de cuidados de largo plazo",
+   "tipo": "resultado",
+   "grado": 1,
+   "fuentes": [
+    "F-1657"
+   ]
+  },
+  {
    "id": "seguro_desastres_hogares_peru",
    "nombre": "Hogares peruanos con seguro ante sismos y desastres (~3,3%)",
    "tipo": "resultado",
@@ -19935,11 +20069,12 @@
    "id": "seguro_parametrico",
    "nombre": "Seguro paramétrico (pago según índice observable)",
    "tipo": "intervencion",
-   "grado": 11,
+   "grado": 12,
    "fuentes": [
     "F-163",
     "F-164",
     "F-165",
+    "F-1661",
     "F-775",
     "F-786",
     "F-787",
@@ -20079,6 +20214,15 @@
    ]
   },
   {
+   "id": "sentirse_observado",
+   "nombre": "Sentirse observado (cámara presente)",
+   "tipo": "constructo",
+   "grado": 2,
+   "fuentes": [
+    "F-1662"
+   ]
+  },
+  {
    "id": "sequia",
    "nombre": "Sequía severa",
    "tipo": "concepto",
@@ -20152,6 +20296,15 @@
    "grado": 2,
    "fuentes": [
     "F-567"
+   ]
+  },
+  {
+   "id": "sesgo_del_presente",
+   "nombre": "Sesgo del presente",
+   "tipo": "constructo",
+   "grado": 1,
+   "fuentes": [
+    "F-1658"
    ]
   },
   {
@@ -52362,11 +52515,203 @@
    "fuerza": "descriptiva",
    "fecha": "2026-12-28",
    "clase": "estructura"
+  },
+  {
+   "id": "T-2466",
+   "s": "educacion_financiera_seguros",
+   "p": "aumenta",
+   "o": "demanda_seguros",
+   "f": "F-1655",
+   "apoyo": "597 agricultores de Gujarat (2009): invitar a la educación subió la compra del seguro de lluvia 5,3 puntos; entre quienes asistieron, de 8% a 16%.",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-31",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2467",
+   "s": "garantia_devolucion_prima",
+   "p": "aumenta",
+   "o": "demanda_seguros",
+   "f": "F-1655",
+   "apoyo": "Devolver la prima si el seguro no pagaba sumó cerca de 7 puntos a la compra; pronóstico del clima y demostración no tuvieron efecto.",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-31",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2468",
+   "s": "juego_simulacion_desastres",
+   "p": "aumenta",
+   "o": "demanda_seguros",
+   "f": "F-1656",
+   "apoyo": "885 hogares de Jiangxi: el juego subió la contratación real 9,1 puntos sobre 19,8% (46%), por los desastres de las últimas rondas, no por conocimiento.",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-31",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2469",
+   "s": "informar_probabilidad_riesgo",
+   "p": "modera",
+   "o": "juego_simulacion_desastres",
+   "f": "F-1656",
+   "apoyo": "Cuando además se informó la probabilidad real, el efecto del juego casi desapareció (interacción negativa, no significativa).",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-31",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2470",
+   "s": "encuadre_estrecho",
+   "p": "reduce",
+   "o": "seguro_cuidados_largo_plazo",
+   "f": "F-1657",
+   "apoyo": "1.589 adultos mayores (HRS 2012): quienes evalúan cada riesgo por separado tienen 3 a 4 puntos menos de seguro sobre 11,8% (25-35% menos); la aversión al riesgo no se asoció.",
+   "lectura": "completa",
+   "fuerza": "observacional",
+   "fecha": "2026-12-31",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2471",
+   "s": "informar_probabilidad_riesgo",
+   "p": "aumenta",
+   "o": "eleccion_seguro_oncologico",
+   "f": "F-1658",
+   "apoyo": "314 adultos de Lima de 40 a 68 años: informar que 19% tendrá cáncer antes de los 75 subió 18 puntos la elección del seguro completo; no movió el parcial.",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-31",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2472",
+   "s": "sesgo_del_presente",
+   "p": "modera",
+   "o": "eleccion_seguro_oncologico",
+   "f": "F-1658",
+   "apoyo": "El efecto solo fue significativo en quienes tienen poco sesgo del presente (53% de la muestra).",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-31",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2473",
+   "s": "eleccion_seguro_oncologico",
+   "p": "tiene_limite",
+   "o": "lim_eleccion_hipotetica",
+   "f": "F-1658",
+   "apoyo": "Elección en un escenario en línea, con muestra de padres de universitarios de nivel medio a alto.",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-31",
+   "clase": "metodo"
+  },
+  {
+   "id": "T-2474",
+   "s": "pago_diferido_prima",
+   "p": "aumenta",
+   "o": "demanda_seguros",
+   "f": "F-1659",
+   "apoyo": "1.684 hogares de Sichuan, al azar por grupos: 15,7% contrató con pago al final frente a 4,7% sin esa opción.",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-31",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2475",
+   "s": "pago_diferido_prima",
+   "p": "aumenta",
+   "o": "inversion_productiva_hogar",
+   "f": "F-1659",
+   "apoyo": "Subió la compra de cerdos de riesgo medio (unos 8 más); no la de los de riesgo alto; un tercio no respondió el seguimiento.",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-31",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2476",
+   "s": "precio_prima_sismo",
+   "p": "reduce",
+   "o": "contratacion_seguro_sismo",
+   "f": "F-1660",
+   "apoyo": "California: no más de 16% asegurado desde 2002 con prima media de US$980; con US$310 se aseguraría la mitad y con US$160 todos (modelo de utilidad esperada).",
+   "lectura": "completa",
+   "fuerza": "observacional",
+   "fecha": "2026-12-31",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2477",
+   "s": "percepcion_riesgo_sismo",
+   "p": "asocia_con",
+   "o": "contratacion_seguro_sismo",
+   "f": "F-1660",
+   "apoyo": "Para asegurarse todos al precio actual, la gente tendría que creer el sismo destructivo inminente (más de 64% al año); los autores lo ven improbable.",
+   "lectura": "completa",
+   "fuerza": "observacional",
+   "fecha": "2026-12-31",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2478",
+   "s": "riesgo_base",
+   "p": "reduce",
+   "o": "demanda_seguros",
+   "f": "F-1661",
+   "apoyo": "Con riesgo de base, a la persona más aversa al riesgo le conviene no comprar el seguro por índice; en la calibración de India la demanda máxima fue 2,7%.",
+   "lectura": "completa",
+   "fuerza": "teorica",
+   "fecha": "2026-12-31",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2479",
+   "s": "aversion_al_riesgo",
+   "p": "asocia_con",
+   "o": "seguro_parametrico",
+   "f": "F-1661",
+   "apoyo": "La demanda del seguro por índice sube y luego baja con la aversión al riesgo, y no varía de forma pareja con riqueza ni precio.",
+   "lectura": "completa",
+   "fuerza": "teorica",
+   "fecha": "2026-12-31",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2480",
+   "s": "sentirse_observado",
+   "p": "modera",
+   "o": "feedback_facial_manipulado",
+   "f": "F-1662",
+   "apoyo": "166 personas: sin cámara el lápiz con los dientes subió la gracia (5,75 frente a 4,92); con cámara no (5,21 frente a 5,15).",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-31",
+   "clase": "efecto"
+  },
+  {
+   "id": "T-2481",
+   "s": "sentirse_observado",
+   "p": "tiene_limite",
+   "o": "lim_poder_estadistico_bajo",
+   "f": "F-1662",
+   "apoyo": "La interacción fue marginal (p = 0,051 a una cola) y los autores dicen que la prueba tenía poco poder.",
+   "lectura": "completa",
+   "fuerza": "causal",
+   "fecha": "2026-12-31",
+   "clase": "metodo"
   }
  ],
  "generado": "2026-12-31",
  "cobertura": {
-  "procesadas": 1175,
+  "procesadas": 1183,
   "total": 1543
  }
 }

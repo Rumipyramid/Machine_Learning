@@ -22763,7 +22763,7 @@
    ]
   },
   "F-1655": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "peru",
    "temas": [
     "seguros",
@@ -22775,10 +22775,14 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31."
   },
   "F-1656": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "peru",
    "temas": [
     "seguros",
@@ -22791,10 +22795,14 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31."
   },
   "F-1657": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "peru",
    "temas": [
     "seguros",
@@ -22807,10 +22815,14 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31."
   },
   "F-1658": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "peru",
    "temas": [
     "seguros",
@@ -22823,10 +22835,14 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31."
   },
   "F-1659": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "peru",
    "temas": [
     "seguros",
@@ -22838,10 +22854,14 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31."
   },
   "F-1660": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "seguros",
@@ -22854,11 +22874,14 @@
    "coyuntura": false,
    "revisar_antes": null,
    "revisado": [
-    "contexto"
-   ]
+    "contexto",
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31."
   },
   "F-1661": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "seguros"
@@ -22869,10 +22892,14 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31."
   },
   "F-1662": {
-   "lectura": "resumen",
+   "lectura": "completa",
    "contexto": "global",
    "temas": [
     "conducta"
@@ -22883,7 +22910,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31."
   }
  }
 }

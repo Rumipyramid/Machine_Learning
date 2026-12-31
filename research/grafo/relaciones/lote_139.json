@@ -1,0 +1,265 @@
+{
+ "fecha": "2026-12-31",
+ "f_ids": [
+  "F-1655",
+  "F-1656",
+  "F-1657",
+  "F-1658",
+  "F-1659",
+  "F-1660",
+  "F-1661",
+  "F-1662"
+ ],
+ "entidades": [
+  {
+   "id": "garantia_devolucion_prima",
+   "nombre": "Garantía de devolución de la prima si el seguro no paga",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "juego_simulacion_desastres",
+   "nombre": "Juego que simula desastres y la compra de seguro",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "informar_probabilidad_riesgo",
+   "nombre": "Informar la probabilidad real del riesgo",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "encuadre_estrecho",
+   "nombre": "Encuadre estrecho: evaluar cada riesgo por separado",
+   "tipo": "constructo"
+  },
+  {
+   "id": "seguro_cuidados_largo_plazo",
+   "nombre": "Seguro de cuidados de largo plazo",
+   "tipo": "resultado"
+  },
+  {
+   "id": "eleccion_seguro_oncologico",
+   "nombre": "Elección de un seguro oncológico completo",
+   "tipo": "resultado"
+  },
+  {
+   "id": "sesgo_del_presente",
+   "nombre": "Sesgo del presente",
+   "tipo": "constructo"
+  },
+  {
+   "id": "pago_diferido_prima",
+   "nombre": "Pagar la prima al final del periodo asegurado",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "inversion_productiva_hogar",
+   "nombre": "Inversión productiva del hogar",
+   "tipo": "resultado"
+  },
+  {
+   "id": "precio_prima_sismo",
+   "nombre": "Precio de la prima del seguro contra sismos",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "contratacion_seguro_sismo",
+   "nombre": "Contratación de seguro contra sismos",
+   "tipo": "resultado"
+  },
+  {
+   "id": "percepcion_riesgo_sismo",
+   "nombre": "Percepción del riesgo de sismo",
+   "tipo": "constructo"
+  },
+  {
+   "id": "aversion_al_riesgo",
+   "nombre": "Aversión al riesgo",
+   "tipo": "constructo"
+  },
+  {
+   "id": "sentirse_observado",
+   "nombre": "Sentirse observado (cámara presente)",
+   "tipo": "constructo"
+  },
+  {
+   "id": "lim_eleccion_hipotetica",
+   "nombre": "Elección hipotética, no compra real",
+   "tipo": "limitacion"
+  },
+  {
+   "id": "lim_poder_estadistico_bajo",
+   "nombre": "Poco poder estadístico",
+   "tipo": "limitacion"
+  }
+ ],
+ "triples": [
+  {
+   "s": "educacion_financiera_seguros",
+   "p": "aumenta",
+   "o": "demanda_seguros",
+   "f": "F-1655",
+   "apoyo": "597 agricultores de Gujarat (2009): invitar a la educación subió la compra del seguro de lluvia 5,3 puntos; entre quienes asistieron, de 8% a 16%.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "garantia_devolucion_prima",
+   "p": "aumenta",
+   "o": "demanda_seguros",
+   "f": "F-1655",
+   "apoyo": "Devolver la prima si el seguro no pagaba sumó cerca de 7 puntos a la compra; pronóstico del clima y demostración no tuvieron efecto.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "juego_simulacion_desastres",
+   "p": "aumenta",
+   "o": "demanda_seguros",
+   "f": "F-1656",
+   "apoyo": "885 hogares de Jiangxi: el juego subió la contratación real 9,1 puntos sobre 19,8% (46%), por los desastres de las últimas rondas, no por conocimiento.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "informar_probabilidad_riesgo",
+   "p": "modera",
+   "o": "juego_simulacion_desastres",
+   "f": "F-1656",
+   "apoyo": "Cuando además se informó la probabilidad real, el efecto del juego casi desapareció (interacción negativa, no significativa).",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "encuadre_estrecho",
+   "p": "reduce",
+   "o": "seguro_cuidados_largo_plazo",
+   "f": "F-1657",
+   "apoyo": "1.589 adultos mayores (HRS 2012): quienes evalúan cada riesgo por separado tienen 3 a 4 puntos menos de seguro sobre 11,8% (25-35% menos); la aversión al riesgo no se asoció.",
+   "lectura": "completa",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "informar_probabilidad_riesgo",
+   "p": "aumenta",
+   "o": "eleccion_seguro_oncologico",
+   "f": "F-1658",
+   "apoyo": "314 adultos de Lima de 40 a 68 años: informar que 19% tendrá cáncer antes de los 75 subió 18 puntos la elección del seguro completo; no movió el parcial.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "sesgo_del_presente",
+   "p": "modera",
+   "o": "eleccion_seguro_oncologico",
+   "f": "F-1658",
+   "apoyo": "El efecto solo fue significativo en quienes tienen poco sesgo del presente (53% de la muestra).",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "eleccion_seguro_oncologico",
+   "p": "tiene_limite",
+   "o": "lim_eleccion_hipotetica",
+   "f": "F-1658",
+   "apoyo": "Elección en un escenario en línea, con muestra de padres de universitarios de nivel medio a alto.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "pago_diferido_prima",
+   "p": "aumenta",
+   "o": "demanda_seguros",
+   "f": "F-1659",
+   "apoyo": "1.684 hogares de Sichuan, al azar por grupos: 15,7% contrató con pago al final frente a 4,7% sin esa opción.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "pago_diferido_prima",
+   "p": "aumenta",
+   "o": "inversion_productiva_hogar",
+   "f": "F-1659",
+   "apoyo": "Subió la compra de cerdos de riesgo medio (unos 8 más); no la de los de riesgo alto; un tercio no respondió el seguimiento.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "precio_prima_sismo",
+   "p": "reduce",
+   "o": "contratacion_seguro_sismo",
+   "f": "F-1660",
+   "apoyo": "California: no más de 16% asegurado desde 2002 con prima media de US$980; con US$310 se aseguraría la mitad y con US$160 todos (modelo de utilidad esperada).",
+   "lectura": "completa",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "percepcion_riesgo_sismo",
+   "p": "asocia_con",
+   "o": "contratacion_seguro_sismo",
+   "f": "F-1660",
+   "apoyo": "Para asegurarse todos al precio actual, la gente tendría que creer el sismo destructivo inminente (más de 64% al año); los autores lo ven improbable.",
+   "lectura": "completa",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "riesgo_base",
+   "p": "reduce",
+   "o": "demanda_seguros",
+   "f": "F-1661",
+   "apoyo": "Con riesgo de base, a la persona más aversa al riesgo le conviene no comprar el seguro por índice; en la calibración de India la demanda máxima fue 2,7%.",
+   "lectura": "completa",
+   "fuerza": "teorica"
+  },
+  {
+   "s": "aversion_al_riesgo",
+   "p": "asocia_con",
+   "o": "seguro_parametrico",
+   "f": "F-1661",
+   "apoyo": "La demanda del seguro por índice sube y luego baja con la aversión al riesgo, y no varía de forma pareja con riqueza ni precio.",
+   "lectura": "completa",
+   "fuerza": "teorica"
+  },
+  {
+   "s": "sentirse_observado",
+   "p": "modera",
+   "o": "feedback_facial_manipulado",
+   "f": "F-1662",
+   "apoyo": "166 personas: sin cámara el lápiz con los dientes subió la gracia (5,75 frente a 4,92); con cámara no (5,21 frente a 5,15).",
+   "lectura": "completa",
+   "fuerza": "causal"
+  },
+  {
+   "s": "sentirse_observado",
+   "p": "tiene_limite",
+   "o": "lim_poder_estadistico_bajo",
+   "f": "F-1662",
+   "apoyo": "La interacción fue marginal (p = 0,051 a una cola) y los autores dicen que la prueba tenía poco poder.",
+   "lectura": "completa",
+   "fuerza": "causal"
+  }
+ ],
+ "discrepancias": [
+  {
+   "f": "F-1655",
+   "campo": "cifra",
+   "detalle": "La ficha da 8% a 16% sin decir que es el efecto entre quienes asistieron (estimado por la invitación; el efecto de invitar fue 5,3 puntos), y el 'equivale a bajar el precio 40%' no aparece calculado en el cuerpo.",
+   "estado": "abierta",
+   "resolucion": "Matizado en el nodo; cambiar la ficha requiere autorización."
+  },
+  {
+   "f": "F-1659",
+   "campo": "hallazgo",
+   "detalle": "La ficha dice que la inversión subió sobre todo en actividades de más riesgo; las tablas la muestran en cerdos de riesgo medio, no en los de riesgo alto. El artículo dice 'tres veces' y 'dos veces' para la contratación (15,7% frente a 4,7%).",
+   "estado": "abierta",
+   "resolucion": "Matizado en el nodo; cambiar la ficha requiere autorización."
+  },
+  {
+   "f": "F-1656",
+   "campo": "año",
+   "detalle": "La ficha dice 2016; el volumen 124 del Journal of Development Economics es de 2017 (RePEc).",
+   "estado": "cerrada",
+   "resolucion": "Corregido en la ficha (autorización permanente para datos bibliográficos)."
+  }
+ ],
+ "notas": "Lectura a fondo de las 8 fuentes que El Lobo sumó el 30 y 31 de diciembre. Versiones leídas: F-1655 (versión en línea de la revista), F-1656 (NBER 22403), F-1657 (NBER 21048), F-1658 (MPRA), F-1659 (CGSpace), F-1660 (artículo abierto), F-1661 (documento de trabajo de Oxford, 2011), F-1662 (artículo)."
+}
