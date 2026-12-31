@@ -7,7 +7,7 @@
 > `matriz_usuarios_sinteticos.md`. El código, el esquema y los datos **no se mueven** de
 > `research/personas/` — decenas de referencias por ruta fija (skills, GitHub Action, scripts)
 > dependen de que sigan ahí. Este node cuenta la historia y cita dónde vive cada pieza activa.
-> Última actualización: 2026-12-09.
+> Última actualización: 2026-12-31.
 
 ## Qué es
 
@@ -63,6 +63,14 @@ propuestas Media/Baja quedan pendientes de revisión manual.
 Es el activo diferencial que [[behavioral-design-estado-disciplina|behavioral design: estado de
 la disciplina]] identifica en la frontera de "AI Behavioral Science": pocos equipos en la región
 tienen simulación de consumidores calibrada con microdato nacional, no solo supuestos.
+
+
+### Fuentes del registro enlazadas (2026-12-31)
+
+Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada línea dice qué sostiene la ficha, su rigor y cómo se leyó; ninguna se volvió a leer para esto.
+
+- **F-1312:** Al segmentar preferencias de marca, las variables demográficas combinadas rinden más o menos igual que las psicográficas (Lin, 2002; 🔵 B; resumen).
+- **F-1313:** Las marcas que compiten atraen bases de clientes casi iguales: la segmentación por marca es leve o no existe (Hammond, Ehrenberg y Goodhardt, 1996; 🟢 A; resumen). Es un límite para usar segmentos como explicación de por qué se elige una marca.
 
 ## Conexiones
 - [[rentabilidad-modelos-seguros|Modelos de seguros rentables: qué está medido]] — qué modelos de seguros son rentables y con qué evidencia (telemática, paramétricos, reaseguro), rescatado del registro de fuentes el 2026-10-25.

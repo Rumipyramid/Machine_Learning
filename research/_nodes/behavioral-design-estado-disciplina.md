@@ -4,7 +4,7 @@
 
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-07-12 · Última actualización: 2026-12-28 (marcos clásicos y equipos de referencia, F-1639 a F-1654); 2026-10-12 · Versión: v1.1
+> Fecha de elaboración: 2026-07-12 · Última actualización: 2026-12-31 (marcos clásicos y equipos de referencia, F-1639 a F-1654); 2026-10-12 · Versión: v1.1
 > (migrado desde `research/behavioral_design_360.md` a Many Brains, sin cambios de fondo)
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio)
 > Pregunta: **¿cómo le va al behavioral design como disciplina y mercado, y qué se
@@ -339,6 +339,21 @@ chicos, ROI alto por costo marginal ~0) — útil para fijar expectativas con st
   boutiques conductuales.
 
 ---
+
+
+### Fuentes del registro enlazadas (2026-12-31)
+
+Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada línea dice qué sostiene la ficha, su rigor y cómo se leyó; ninguna se volvió a leer para esto.
+
+- **F-1306:** Corregido por sesgo de publicación, el efecto promedio de los empujones baja de d = 0,43 a 0,31 con sesgo moderado y a 0,08 con sesgo severo, y aun así varía mucho entre estudios (Mertens y colegas, 2022; 🟢 A; fragmento).
+- **F-1307:** Los empujones funcionan menos en personas con poca motivación de partida, y las medidas amplias, que captan cuando la conducta solo se mueve de un lado a otro, dan efectos más chicos que las estrechas (Saccardo, Dai y colegas, 2025; 🔵 B, documento de trabajo; resumen). Explica en parte por qué los efectos a escala son menores.
+- **F-1647:** El libro que popularizó la arquitectura de decisiones: cómo se presenta una elección cambia lo que se elige, y se puede diseñar para ayudar sin prohibir opciones (Thaler y Sunstein, 2008; 🟡 C; solo la ficha). Es la referencia del término, no evidencia de efectos.
+- **F-1126:** Mostrar el costo de un préstamo de día de pago en dólares acumulados, comparado con una tarjeta, redujo lo prestado 23%; mostrarlo en tasa anual, 16% (Bertrand y Morse, 2011; 🟢 A; resumen). Lo que funciona es traducir el costo a algo comparable.
+- **F-1127:** En tarjetas de crédito en México, destacar la tasa de interés como pide la regulación no cambió el endeudamiento; los mensajes de comparación social y contra sesgos tuvieron efectos modestos (Seira y colegas, 2017; 🟢 A; resumen).
+- **F-1121:** El pie en la puerta, pedir algo pequeño antes de lo grande, tiene un efecto pequeño (r entre 0,09 y 0,17) y muchos estudios no lo encuentran; depende de las condiciones (Burger, 1999; 🟢 A; resumen).
+- **F-1309:** Expresar un pago grande como monto diario pequeño («centavos al día») mejora cómo se evalúa la compra, porque se compara con gastos triviales (Gourville, 1998; 🟢 A; resumen).
+- **F-1310:** El encuadre diario tiene límite: US$1 al día gana a US$365 al año, pero US$4.200 al año gana a US$11,50 al día. Si el monto diario deja de ser trivial, se invierte (Gourville, 2003; 🟢 A; resumen).
+- **F-1311:** Un modelo formal del pensamiento relativo: el rango de valores en juego cambia cuánto pesa una diferencia de precio, con experimentos que apoyan sus predicciones básicas y sin réplica independiente (Bushong, Rabin y Schwartzstein, 2021; 🟢 A; resumen).
 
 ## Conexiones
 

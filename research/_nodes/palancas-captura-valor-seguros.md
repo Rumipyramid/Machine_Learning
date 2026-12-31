@@ -1,6 +1,6 @@
 # Palancas de captura de valor en una aseguradora: qué evidencia hay para cada una
 
-*Node · v1.1 · creado 2026-12-09 · actualizado 2026-12-10 (F-357 corregido) (`/trinidad`: empírica + social + negocio) · fuentes F-1206 a F-1224 y señales S-1 a S-3, más fuentes ya registradas en otros nodos.*
+*Node · v1.1 · creado 2026-12-09 · actualizado 2026-12-31 (fuente F-1215 enlazada; antes 2026-12-10, F-357 corregido) (`/trinidad`: empírica + social + negocio) · fuentes F-1206 a F-1224 y señales S-1 a S-3, más fuentes ya registradas en otros nodos.*
 *v1.1 (2026-12-25): nueva §6 sobre servicio y portales para el corredor, con F-1485, F-1486 y F-1515 a F-1526 (exploración de salud colectiva B2B de diciembre de 2026).*
 
 > **Para qué sirve.** Reúne la evidencia pública sobre cuánto valor mueven las palancas típicas de un equipo de diseño
@@ -142,6 +142,13 @@ asegurado.
 - **Vacíos:** ninguna fuente es de corredores de Perú ni de Latinoamérica, ni de salud colectiva fuera de EE. UU.
   Todas las cifras de 6.2 son encuestas de proveedores de conectividad o de medios del sector, con muestreo no
   auditable. Casi todo se leyó por prensa o nota de resumen.
+
+
+### Fuentes del registro enlazadas (2026-12-31)
+
+Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada línea dice qué sostiene la ficha, su rigor y cómo se leyó; ninguna se volvió a leer para esto.
+
+- **F-1215:** Una guía del gobierno de EE. UU. recomienda verificar que el personal tenga lo necesario para explicar un cambio al cliente, en vez de asumir que la información fluye sola (DigitalGov, 2014; 🟠 D, guía sin estudio; solo la ficha).
 
 ## Conexiones
 

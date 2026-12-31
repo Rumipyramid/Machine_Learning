@@ -4,7 +4,7 @@
 > originalmente solo vivían en el chat (2026-07-10). Fuentes indexadas en
 > `fuentes/codice.md` (F-86 a F-116, F-193 a F-207; actualización 2026-10-02: F-477 a F-478, F-480, F-481 (y F-198), F-487).
 >
-> Fecha de elaboración: 2026-07-10 · Última actualización: 2026-12-25 (§2.7: PBM integradas y GLP-1, F-1407 a F-1412) · Versión: v1.2
+> Fecha de elaboración: 2026-07-10 · Última actualización: 2026-12-31 (§2.7: PBM integradas y GLP-1, F-1407 a F-1412) · Versión: v1.2
 > (v1.1 amplía con §2: balance financiero global/rentabilidad de la categoría; v1.2 amplía
 > con §2.6: contraste regional Europa/Asia/Perú-Latam — corrida adicional de `/trinidad`)
 
@@ -357,6 +357,18 @@ Resultados del 2T de Lemonade, actualidad del PL 08488 y de los modelos de farma
   Rx, actores individuales (o un país, en el caso de China) en un trimestre/año dado — no
   se puede generalizar a "toda Europa/Asia es rentable en salud" sin más muestra, se
   reportan como evidencia direccional consistente, no como promedio regional verificado.
+
+
+### Fuentes del registro enlazadas (2026-12-31)
+
+Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada línea dice qué sostiene la ficha, su rigor y cómo se leyó; ninguna se volvió a leer para esto.
+
+- **F-82:** Con selección adversa, un mercado de seguros competitivo puede no tener equilibrio; cuando lo tiene, los de alto riesgo reciben cobertura completa y los de bajo riesgo una parcial para distinguirse (Rothschild y Stiglitz, 1976; 🟢 A; solo la ficha).
+- **F-83:** La incertidumbre sobre la salud y sobre el efecto del tratamiento explica la economía de la salud; la confianza es central en la relación desigual entre médico, paciente y asegurador (Arrow, 1963; 🟢 A; resumen).
+- **F-93:** Un grupo de asegurados combina costos para fijar primas: los sanos compensan a los menos sanos. Un grupo grande da primas más estables, no necesariamente más bajas (American Academy of Actuaries, 2017; 🟡 C; resumen).
+- **F-95:** Compara el ajuste de riesgo con los subsidios como formas de sostener mercados regulados de seguros de salud (Tebaldi, 2024; 🔴 documento de trabajo sin arbitraje; solo la ficha).
+- **F-101:** Describe el sistema de tres cuentas de Singapur (Medisave, MediShield, Medifund) como modelo de gestión del costo de salud (AEI, s.f.; 🟡 C, centro de estudios con postura ideológica; solo la ficha).
+- **F-1402:** La inercia al elegir plan de salud es grande. Reducirla mejora cada elección, pero con precios que se ajustan al nuevo grupo de riesgo agrava la selección adversa y duplica la pérdida de bienestar (Handel, 2013; 🟢 A; resumen). Un empujón puede empeorar el mercado.
 
 ## Conexiones
 

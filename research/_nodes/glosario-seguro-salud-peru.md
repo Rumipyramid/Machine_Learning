@@ -179,6 +179,15 @@ Por eso este glosario funciona mejor como parte de un sistema:
 
 ---
 
+
+### Fuentes del registro enlazadas (2026-12-31)
+
+Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada línea dice qué sostiene la ficha, su rigor y cómo se leyó; ninguna se volvió a leer para esto.
+
+- **F-8:** Solo 1 de cada 4 adultos de la Generación Z en EE. UU. sabe definir deducible y copago, según la asociación de reguladores de seguros (NAIC, 2024; 🟡 C; resumen). Es un dato generacional de EE. UU., no de Perú.
+- **F-13:** Las guías de lenguaje claro de los gobiernos de EE. UU. y el Reino Unido piden evitar la jerga, usar voz activa, escribir para un nivel de lectura de octavo grado y definir cada término en contexto (2011-2024; 🟡 C; resumen). Son la base de las reglas de redacción del glosario.
+- **F-14:** «Riesgos nombrados» es un término contraintuitivo: la gente cree que cubre todo cuando solo cubre lo que nombra (Insurance Training Center, s.f.; 🟠 D; solo la ficha). Sirve como ejemplo, no como evidencia.
+
 ## Conexiones
 
 - [[seguros-comportamiento-mundo-peru|Comportamiento y mercado global de seguros]] — la falta de

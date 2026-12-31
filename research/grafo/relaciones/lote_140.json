@@ -1,0 +1,684 @@
+{
+ "fecha": "2026-12-31",
+ "f_ids": [
+  "F-1119",
+  "F-1120",
+  "F-1121",
+  "F-1122",
+  "F-1123",
+  "F-1124",
+  "F-1125",
+  "F-1126",
+  "F-1127",
+  "F-1202",
+  "F-1203",
+  "F-1215",
+  "F-1225",
+  "F-1226",
+  "F-1306",
+  "F-1307",
+  "F-1309",
+  "F-1310",
+  "F-1311",
+  "F-1312",
+  "F-1313",
+  "F-1314",
+  "F-1389",
+  "F-1390",
+  "F-1391",
+  "F-1392",
+  "F-1393",
+  "F-1394",
+  "F-1395",
+  "F-1399",
+  "F-1400",
+  "F-1401",
+  "F-1402",
+  "F-1403",
+  "F-1404",
+  "F-1405",
+  "F-1406",
+  "F-1424",
+  "F-1429",
+  "F-1430",
+  "F-1543",
+  "F-1544",
+  "F-1554",
+  "F-1647"
+ ],
+ "entidades": [
+  {
+   "id": "comprension_seguro_salud",
+   "nombre": "Comprensión del seguro de salud (deducible, coaseguro, prima)",
+   "tipo": "resultado"
+  },
+  {
+   "id": "eleccion_plan_dominado",
+   "nombre": "Elegir un plan de salud que cuesta más sin dar nada a cambio",
+   "tipo": "resultado"
+  },
+  {
+   "id": "numero_de_planes",
+   "nombre": "Número de planes en el menú",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "costo_personalizado_carta",
+   "nombre": "Carta con el costo personalizado de cada plan",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "cambio_de_plan",
+   "nombre": "Cambio a un plan más conveniente",
+   "tipo": "resultado"
+  },
+  {
+   "id": "deducible_bajo",
+   "nombre": "Elección de un deducible bajo",
+   "tipo": "resultado"
+  },
+  {
+   "id": "ingreso_por_persona_pais",
+   "nombre": "Ingreso por persona del país",
+   "tipo": "constructo"
+  },
+  {
+   "id": "consumo_seguro_vida_pais",
+   "nombre": "Consumo de seguro de vida por país",
+   "tipo": "resultado"
+  },
+  {
+   "id": "conducta_financiera",
+   "nombre": "Conducta financiera (ahorro, deuda, planificación)",
+   "tipo": "resultado"
+  },
+  {
+   "id": "ayuda_decision_plan_salud",
+   "nombre": "Herramienta de apoyo para elegir plan de salud",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "pago_automatico_prima",
+   "nombre": "Pago automático de la prima",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "caducidad_poliza",
+   "nombre": "Caducidad de la póliza",
+   "tipo": "resultado"
+  },
+  {
+   "id": "subsidio_prima",
+   "nombre": "Subsidio a la prima",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "mensaje_emocional_vs_financiero",
+   "nombre": "Mensaje emocional frente a financiero",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "reglas_evaluar_seguro_ahorro",
+   "nombre": "Reglas prácticas para evaluar un seguro de vida con ahorro",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "seguro_atado_credito",
+   "nombre": "Ofrecer el seguro junto con el préstamo",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "sesgo_publicacion",
+   "nombre": "Sesgo de publicación",
+   "tipo": "limitacion"
+  },
+  {
+   "id": "motivacion_de_partida",
+   "nombre": "Motivación de partida de la persona",
+   "tipo": "constructo"
+  },
+  {
+   "id": "arquitectura_decisiones",
+   "nombre": "Arquitectura de decisiones",
+   "tipo": "concepto"
+  },
+  {
+   "id": "costo_en_dolares_comparado",
+   "nombre": "Costo mostrado en dinero acumulado y comparado",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "monto_prestado",
+   "nombre": "Monto prestado",
+   "tipo": "resultado"
+  },
+  {
+   "id": "tasa_destacada_obligatoria",
+   "nombre": "Tasa de interés destacada como pide la regulación",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "endeudamiento",
+   "nombre": "Endeudamiento",
+   "tipo": "resultado"
+  },
+  {
+   "id": "precio_centavos_al_dia",
+   "nombre": "Precio expresado como monto diario pequeño",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "evaluacion_de_compra",
+   "nombre": "Evaluación de la compra",
+   "tipo": "resultado"
+  },
+  {
+   "id": "pensamiento_relativo",
+   "nombre": "Pensamiento relativo: el rango de valores cambia el peso de una diferencia",
+   "tipo": "concepto"
+  },
+  {
+   "id": "anclaje",
+   "nombre": "Anclaje en la disposición a pagar",
+   "tipo": "constructo"
+  },
+  {
+   "id": "disposicion_a_pagar",
+   "nombre": "Disposición a pagar",
+   "tipo": "resultado"
+  },
+  {
+   "id": "poses_de_poder",
+   "nombre": "Poses de poder",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "autopercepcion",
+   "nombre": "Autopercepción (cómo se siente y se evalúa la persona)",
+   "tipo": "resultado"
+  },
+  {
+   "id": "hipotesis_tiempo_lento_accidente",
+   "nombre": "El tiempo se vive más lento durante un accidente",
+   "tipo": "afirmacion"
+  },
+  {
+   "id": "punto_de_referencia",
+   "nombre": "Punto de referencia",
+   "tipo": "constructo"
+  },
+  {
+   "id": "preocupacion_privacidad",
+   "nombre": "Preocupación por la privacidad",
+   "tipo": "constructo"
+  },
+  {
+   "id": "falsear_datos_formulario",
+   "nombre": "Falsear u omitir datos en formularios",
+   "tipo": "resultado"
+  },
+  {
+   "id": "pedido_datos_sensibles",
+   "nombre": "Pedido de datos sensibles o excesivos",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "persuasion",
+   "nombre": "Persuasión",
+   "tipo": "resultado"
+  },
+  {
+   "id": "segmentacion_psicografica",
+   "nombre": "Segmentación psicográfica",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "segmentacion_por_marca",
+   "nombre": "Diferencias entre las bases de clientes de marcas que compiten",
+   "tipo": "resultado"
+  },
+  {
+   "id": "guia_personal_explica_cambios",
+   "nombre": "Asegurar que el personal pueda explicar un cambio al cliente",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "monitoreo_conduccion",
+   "nombre": "Monitoreo de la conducción",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "conduccion_segura",
+   "nombre": "Conducción más segura",
+   "tipo": "resultado"
+  },
+  {
+   "id": "reducir_inercia_plan",
+   "nombre": "Reducir la inercia al elegir plan",
+   "tipo": "intervencion"
+  },
+  {
+   "id": "lim_correlacion",
+   "nombre": "Correlación, no causa",
+   "tipo": "limitacion"
+  }
+ ],
+ "triples": [
+  {
+   "s": "comprension_seguro_salud",
+   "p": "reduce",
+   "o": "eleccion_plan_dominado",
+   "f": "F-1119",
+   "apoyo": "La mayoría eligió planes dominados (24% más de prima); la causa principal fue no entender el seguro, no el tamaño del menú.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "numero_de_planes",
+   "p": "asocia_con",
+   "o": "demanda_seguros",
+   "f": "F-1120",
+   "apoyo": "La inscripción en Medicare Advantage subía hasta unos 15 planes, se estancaba entre 15 y 30 y caía con más de 30.",
+   "lectura": "ficha",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "costo_personalizado_carta",
+   "p": "aumenta",
+   "o": "cambio_de_plan",
+   "f": "F-1125",
+   "apoyo": "Con la carta, 28% cambió de plan frente a 17% con solo la dirección del sitio; ahorro de unos US$100 al año.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "comprension_seguro_salud",
+   "p": "aplica_a",
+   "o": "coaseguro",
+   "f": "F-1202",
+   "apoyo": "Solo 22% definió bien el coaseguro, frente a 50% el deducible y 52% el copago (encuesta comercial de EE. UU.).",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "deducible_bajo",
+   "p": "tiene_limite",
+   "o": "sin_replicacion",
+   "f": "F-1203",
+   "apoyo": "No hubo sesgo fuerte hacia deducibles bajos: algo más de la mitad los elige aun cuando le convienen.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "ingreso_por_persona_pais",
+   "p": "aumenta",
+   "o": "consumo_seguro_vida_pais",
+   "f": "F-1314",
+   "apoyo": "Ingreso, inflación y desarrollo bancario predicen el seguro de vida entre países; educación y esperanza de vida no.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "educacion_financiera_seguros",
+   "p": "aumenta",
+   "o": "conducta_financiera",
+   "f": "F-1389",
+   "apoyo": "Metaanálisis: +0,20 desviaciones estándar en conocimiento y +0,10 en conducta.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "educacion_financiera_seguros",
+   "p": "asocia_con",
+   "o": "conducta_financiera",
+   "f": "F-1390",
+   "apoyo": "Explica cerca de 0,1% de la conducta financiera; casi nulo a los 20 meses y más débil en bajos ingresos.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "ayuda_decision_plan_salud",
+   "p": "aumenta",
+   "o": "comprension_seguro_salud",
+   "f": "F-1391",
+   "apoyo": "La herramienta mejoró la comprensión frente al portal oficial (OR 2,52) y llevó a elegir más planes plata u oro.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "pago_automatico_prima",
+   "p": "reduce",
+   "o": "caducidad_poliza",
+   "f": "F-1424",
+   "apoyo": "Al terminar la prima nivelada, las pólizas con pago automático caducan menos que las facturadas.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "subsidio_prima",
+   "p": "aumenta",
+   "o": "demanda_seguros",
+   "f": "F-1543",
+   "apoyo": "Quitar el subsidio al microseguro de vida en México bajó la cobertura; el tipo de mensaje no la movió.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "reglas_evaluar_seguro_ahorro",
+   "p": "reduce",
+   "o": "demanda_seguros",
+   "f": "F-1544",
+   "apoyo": "2.838 hogares de Delhi: el video bajó 2,9 puntos la intención de comprar el seguro con ahorro.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "seguro_atado_credito",
+   "p": "asocia_con",
+   "o": "demanda_seguros",
+   "f": "F-1554",
+   "apoyo": "Ofrecerlo con el préstamo o semanas después no cambió contratación ni comprensión en Colombia.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "c_nudge_efectivo_general",
+   "p": "tiene_limite",
+   "o": "sesgo_publicacion",
+   "f": "F-1306",
+   "apoyo": "Corregido por sesgo de publicación, el efecto baja a d = 0,31 (moderado) o 0,08 (severo).",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "motivacion_de_partida",
+   "p": "modera",
+   "o": "efecto_nudge_escala",
+   "f": "F-1307",
+   "apoyo": "El efecto es menor en personas con poca motivación de partida; las medidas amplias captan la sustitución.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "arquitectura_decisiones",
+   "p": "es_tipo_de",
+   "o": "default_nudge",
+   "f": "F-1647",
+   "apoyo": "Libro que popularizó la arquitectura de decisiones; referencia del término, no evidencia de efectos.",
+   "lectura": "ficha",
+   "fuerza": "teorica"
+  },
+  {
+   "s": "costo_en_dolares_comparado",
+   "p": "reduce",
+   "o": "monto_prestado",
+   "f": "F-1126",
+   "apoyo": "Mostrar el costo en dólares acumulados comparado con una tarjeta redujo lo prestado 23%.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "tasa_destacada_obligatoria",
+   "p": "asocia_con",
+   "o": "endeudamiento",
+   "f": "F-1127",
+   "apoyo": "77.175 tarjetahabientes en México: la tasa destacada no cambió el endeudamiento.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "pie_en_la_puerta",
+   "p": "tiene_limite",
+   "o": "sin_replicacion",
+   "f": "F-1121",
+   "apoyo": "Efecto pequeño (r 0,09 a 0,17) y muchos estudios no lo hallan.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "precio_centavos_al_dia",
+   "p": "aumenta",
+   "o": "evaluacion_de_compra",
+   "f": "F-1309",
+   "apoyo": "Expresar un pago grande como monto diario pequeño mejora la evaluación de la compra.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "precio_centavos_al_dia",
+   "p": "tiene_limite",
+   "o": "evaluacion_de_compra",
+   "f": "F-1310",
+   "apoyo": "Si el monto diario deja de ser trivial (US$11,50 al día), el encuadre se invierte.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "pensamiento_relativo",
+   "p": "modera",
+   "o": "disposicion_a_pagar",
+   "f": "F-1311",
+   "apoyo": "El rango de valores en juego cambia el peso de una diferencia de precio; sin réplica independiente.",
+   "lectura": "abstract",
+   "fuerza": "teorica"
+  },
+  {
+   "s": "anclaje",
+   "p": "aumenta",
+   "o": "disposicion_a_pagar",
+   "f": "F-1225",
+   "apoyo": "Metaanálisis: efecto moderado, menor que en los primeros estudios; mayor fuera del laboratorio.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "anclaje",
+   "p": "aumenta",
+   "o": "disposicion_a_pagar",
+   "f": "F-1226",
+   "apoyo": "El anclaje resiste cambios de procedimiento, población y entorno pese a réplicas mixtas.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "poses_de_poder",
+   "p": "tiene_limite",
+   "o": "sesgo_publicacion",
+   "f": "F-1399",
+   "apoyo": "Con p-curve, la literatura de poses de poder no tiene valor evidencial.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "poses_de_poder",
+   "p": "aumenta",
+   "o": "autopercepcion",
+   "f": "F-1400",
+   "apoyo": "Metaanálisis preregistrado: las posturas cambian la autopercepción, no las hormonas.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "opcion_senuelo",
+   "p": "tiene_limite",
+   "o": "sin_replicacion",
+   "f": "F-1404",
+   "apoyo": "Los autores aceptan los límites que mostraron las réplicas pero defienden el valor del efecto.",
+   "lectura": "abstract",
+   "fuerza": "teorica"
+  },
+  {
+   "s": "experimento_prision_stanford",
+   "p": "tiene_limite",
+   "o": "sin_replicacion",
+   "f": "F-1405",
+   "apoyo": "Le Texier sostiene que el experimento sigue sin probar que el rol produce crueldad.",
+   "lectura": "abstract",
+   "fuerza": "teorica"
+  },
+  {
+   "s": "hipotesis_tiempo_lento_accidente",
+   "p": "respalda",
+   "o": "inferencia_bayesiana_tiempo",
+   "f": "F-1406",
+   "apoyo": "Hipótesis de que el tiempo se vive más lento por aceleración de procesos internos; no es un experimento.",
+   "lectura": "abstract",
+   "fuerza": "teorica"
+  },
+  {
+   "s": "aversion_perdida",
+   "p": "tiene_limite",
+   "o": "punto_de_referencia",
+   "f": "F-1429",
+   "apoyo": "La aversión a la pérdida es menos firme y universal de lo que se asume; depende de condiciones.",
+   "lectura": "abstract",
+   "fuerza": "teorica"
+  },
+  {
+   "s": "punto_de_referencia",
+   "p": "modera",
+   "o": "aversion_perdida",
+   "f": "F-1430",
+   "apoyo": "Lo firme es la mayor sensibilidad a los cambios cerca de un punto de referencia; según la meta pesa la pérdida o la ganancia.",
+   "lectura": "abstract",
+   "fuerza": "teorica"
+  },
+  {
+   "s": "preocupacion_privacidad",
+   "p": "reduce",
+   "o": "divulgacion_datos",
+   "f": "F-1122",
+   "apoyo": "Metaanálisis: r ≈ −0,13 entre preocupación y divulgación en línea.",
+   "lectura": "ficha",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "c_paradoja_privacidad",
+   "p": "tiene_limite",
+   "o": "sin_replicacion",
+   "f": "F-1123",
+   "apoyo": "El metaanálisis que sostenía la paradoja descansa en decisiones de análisis discutibles.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "pedido_datos_sensibles",
+   "p": "aumenta",
+   "o": "falsear_datos_formulario",
+   "f": "F-1124",
+   "apoyo": "Ante pedidos sensibles o excesivos, la gente miente u omite datos, no solo se niega.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "llamadas_comerciales_sin_consentimiento",
+   "p": "aplica_a",
+   "o": "indecopi_sanciones_2026",
+   "f": "F-1392",
+   "apoyo": "Multa firme de 21,49 UIT a Pacífico Seguros por llamadas a 1.395 personas; tercerizar no exime.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "contacto_comercial_sin_consentimiento",
+   "p": "aplica_a",
+   "o": "indecopi_sanciones_2026",
+   "f": "F-1393",
+   "apoyo": "Multa de primera instancia de 74,88 UIT a Interbank; apelable.",
+   "lectura": "abstract",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "personalizacion_publicidad",
+   "p": "aumenta",
+   "o": "persuasion",
+   "f": "F-1394",
+   "apoyo": "Metaanálisis de 53 estudios: efecto modesto por relevancia percibida, no por intrusión.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "personalizacion_publicidad",
+   "p": "aumenta",
+   "o": "persuasion",
+   "f": "F-1395",
+   "apoyo": "Metaanálisis: la persuasión sube con el grado de personalización (curva en J, no U invertida).",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "segmentacion_psicografica",
+   "p": "asocia_con",
+   "o": "segmentacion_demografica",
+   "f": "F-1312",
+   "apoyo": "Segmentar por demografía combinada rinde más o menos igual que por psicografía.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "segmentacion_por_marca",
+   "p": "tiene_limite",
+   "o": "segmentacion_demografica",
+   "f": "F-1313",
+   "apoyo": "Las marcas que compiten tienen bases de clientes casi iguales sea cual sea la variable.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "guia_personal_explica_cambios",
+   "p": "aplica_a",
+   "o": "comprension_seguro_salud",
+   "f": "F-1215",
+   "apoyo": "Guía práctica: verificar que el personal pueda explicar el cambio al cliente; sin estudio.",
+   "lectura": "ficha",
+   "fuerza": "descriptiva"
+  },
+  {
+   "s": "monitoreo_conduccion",
+   "p": "aumenta",
+   "o": "conduccion_segura",
+   "f": "F-1401",
+   "apoyo": "Quienes entran manejan 30% más seguro mientras se los monitorea; se autoseleccionan los más seguros.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "monitoreo_conduccion",
+   "p": "aumenta",
+   "o": "conduccion_segura",
+   "f": "F-1403",
+   "apoyo": "Tras adoptar el seguro por uso bajan las frenadas bruscas; medido durante el monitoreo.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  },
+  {
+   "s": "reducir_inercia_plan",
+   "p": "aumenta",
+   "o": "espiral_muerte_seleccion_adversa",
+   "f": "F-1402",
+   "apoyo": "Reducir la inercia mejora cada elección, pero con precios ajustables agrava la selección adversa y duplica la pérdida de bienestar.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "mensaje_emocional_vs_financiero",
+   "p": "asocia_con",
+   "o": "demanda_seguros",
+   "f": "F-1543",
+   "apoyo": "Cambiar el mensaje de financiero a emocional no movió la cobertura contratada en promedio; las diferencias por edad son de subgrupo.",
+   "lectura": "abstract",
+   "fuerza": "causal"
+  },
+  {
+   "s": "pago_automatico_prima",
+   "p": "tiene_limite",
+   "o": "lim_correlacion",
+   "f": "F-1424",
+   "apoyo": "Es una comparación entre pólizas según su forma de pago, no un experimento.",
+   "lectura": "abstract",
+   "fuerza": "observacional"
+  }
+ ],
+ "discrepancias": [],
+ "notas": "Fuentes del registro que ningún nodo citaba, enlazadas a sus nodos con lo que dice la ficha (2026-12-31). No se volvieron a leer: la lectura de cada triple es la de la ficha. F-8, F-13, F-14, F-1102, F-82, F-83, F-84, F-93, F-95 y F-101 ya estaban en el grafo."
+}

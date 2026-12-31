@@ -459,6 +459,26 @@ Se abrió el texto completo de cada estudio. Lo que cambia o precisa frente a la
 - **Pagar la prima después en China (F-1659):** 1.684 hogares porcinos de Sichuan (2010-2011), al azar por grupos. La contratación fue 15,7% con la opción de pagar al final frente a 4,7% sin ella (el artículo dice "tres veces" en un lugar y "dos veces" en otro). Más de 95% de los que no tuvieron pérdida pagó a tiempo, según la introducción. La inversión subió en cerdos de riesgo medio, no en los de más riesgo como dice el resumen, y un tercio de los hogares no respondió el seguimiento.
 - **Sismos en California (F-1660):** desde 2002 no más de 16% de los dueños de vivienda con seguro contra incendio tiene también cobertura de terremoto. Con una prima de US$310 se aseguraría la mitad; con US$160, todos. La percepción del riesgo se infiere de las compras, no se mide, y los autores proponen seguros paramétricos o exigir la cobertura en los créditos hipotecarios.
 
+
+### Fuentes del registro enlazadas (2026-12-31)
+
+Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada línea dice qué sostiene la ficha, su rigor y cómo se leyó; ninguna se volvió a leer para esto.
+
+- **F-1119:** Con un menú de planes de salud que solo diferían en deducible, coaseguro y prima, la mayoría eligió planes que le costaban más sin darle nada a cambio, con un gasto extra de 24% de la prima; los de menor ingreso se equivocaron más y casi nadie cambió al año siguiente. La causa principal fue no entender el seguro, no el tamaño del menú (Bhargava, Loewenstein y Sydnor, 2017; 🟢 A; resumen).
+- **F-1120:** En Medicare Advantage, la inscripción subía con el número de planes hasta unos 15, se estancaba entre 15 y 30 y caía con más de 30, sobre todo en personas con deterioro cognitivo (McWilliams y colegas, 2011; 🟢 A; solo la ficha).
+- **F-1125:** Jubilados que recibieron por carta el costo personalizado de su plan de medicamentos cambiaron de plan 28% de las veces frente a 17% de quienes solo recibieron la dirección del sitio web, y ahorraron unos US$100 al año: comparar cuesta aunque la información esté disponible (Kling y colegas, 2012; 🟢 A; resumen).
+- **F-1202:** En una encuesta comercial de EE. UU., solo 22% definió bien el coaseguro, frente a 42% el tope de gasto de bolsillo, 50% el deducible y 52% el copago (Policygenius, 2016; 🟡 C; solo la ficha).
+- **F-1203:** Un experimento no encontró un sesgo fuerte hacia los deducibles bajos: algo más de la mitad los elige aun cuando le convienen. Los errores de elección no vienen de un solo término mal entendido (Kunreuther y Pauly, 2022; 🟢 A; resumen).
+- **F-1314:** Entre países, el ingreso por persona, la inflación y el desarrollo bancario predicen cuánto seguro de vida se compra; la educación, la esperanza de vida y la seguridad social no muestran una relación firme. Es un análisis por país, no por hogar (Beck y Webb, 2003; 🟢 A; resumen).
+- **F-1389:** En promedio, la educación financiera sube el conocimiento (0,20 desviaciones estándar) y la conducta financiera (0,10), según un metaanálisis de experimentos (Kaiser y colegas, 2022; 🟢 A; fragmento).
+- **F-1390:** Un metaanálisis anterior halló que la educación financiera explica cerca de 0,1% de la conducta financiera, con efectos aún más débiles en personas de bajos ingresos y casi nulos a los 20 meses (Fernandes, Lynch y Netemeyer, 2014; 🟢 A; fragmento). Choca con F-1389: la diferencia está en qué estudios y qué medidas entran.
+- **F-1391:** Una herramienta de apoyo para elegir plan de salud, usada en el momento de decidir, mejoró la comprensión del seguro frente al portal oficial y sus usuarios eligieron mucho más a menudo planes de nivel plata u oro (Politi y colegas, 2016; 🟢 A; fragmento).
+- **F-1424:** En seguros de vida temporales de EE. UU., cuando termina la prima nivelada, las pólizas con pago automático caducan menos que las que reciben factura; la caducidad más alta aparece al pasar de pago automático a factura (Covington y Bradfield, 2021; 🔵 B; fragmento). Es una correlación.
+- **F-1543:** En México, quitar el subsidio al microseguro de vida bajó la cobertura contratada; cambiar el mensaje de financiero a emocional no la movió en promedio (Bauchet, 2012; 🟡 C; fragmento).
+- **F-1544:** En 2.838 hogares de Delhi, un video con reglas para evaluar un seguro de vida con ahorro bajó cerca de 2,9 puntos la intención de comprarlo, y mostrar alternativas más baratas no subió el interés por el seguro temporal (Balakina y colegas, 2026; 🟢 A; fragmento). Educar puede alejar de un mal producto sin acercar al bueno.
+- **F-1554:** Con una microfinanciera en Colombia, ofrecer el seguro agrícola junto con el préstamo o semanas después no cambió la contratación ni la comprensión, que fue baja en ambos casos (Larsen, 2016; 🟡 C; resumen).
+- **F-84:** El «rompecabezas del subaseguramiento»: la gente no asegura riesgos de baja probabilidad y alto costo, como las catástrofes, aunque estén subsidiados, y sí se sobreasegura contra eventos frecuentes y baratos (Kunreuther y colegas, 1984-2013; 🟡 C; solo la ficha).
+
 ## Conexiones
 
 - [[salud-colectiva-latam-mercado|Seguros de salud colectiva y empresariales en Latinoamérica]] — el canal de salud de grupo y EPS en Perú y la región: costo médico, margen técnico y competencia (2026-12-24).

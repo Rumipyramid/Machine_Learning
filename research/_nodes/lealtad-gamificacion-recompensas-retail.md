@@ -1,7 +1,7 @@
 # Gamificación, recompensas y lealtad en retail: qué intervenciones existen y qué efecto demostrado tuvieron
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-15 · Última actualización: 2026-10-15 · Versión: **v1.0**
+> Fecha de elaboración: 2026-10-15 · Última actualización: 2026-12-31 · Versión: **v1.0**
 > Origen: `/trinidad` (pista empírica + social + negocio), rol *behavioral designer researcher*.
 > Fuentes en `research/fuentes/codice.md`: **F-1066 a F-1110** (empírica F-1066 a F-1086 · social F-1087 a F-1094 y F-1106 · negocio F-1095 a F-1105 y F-1107 a F-1110).
 > Pregunta permanente: **¿qué intervenciones de juego, recompensa y lealtad cambian de verdad lo que compra la gente, frente a un control creíble, y cuáles solo parecen funcionar?**
@@ -212,6 +212,13 @@
 - La búsqueda solo ve resultados de EE.UU.; en idioma español devolvió prensa, no estudios.
 - La mayoría de las fuentes es de EE.UU., Europa y Asia; LatAm, África y Medio Oriente son anecdóticos.
 - La decisión que se quiere alimentar no estaba definida.
+
+
+### Fuentes del registro enlazadas (2026-12-31)
+
+Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada línea dice qué sostiene la ficha, su rigor y cómo se leyó; ninguna se volvió a leer para esto.
+
+- **F-1102:** Falabella, Cencosud y Ripley sumaban más de US$60 millones de pasivo por puntos sin canjear en Chile: mide el costo contable del programa, no su efecto en la conducta (Diario Financiero, 2011; 🟠 D, prensa; solo la ficha).
 
 ## Conexiones
 

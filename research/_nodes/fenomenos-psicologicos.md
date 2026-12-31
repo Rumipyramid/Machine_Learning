@@ -558,6 +558,21 @@ Lo que sigue es **inferencia** a partir de los 44 fenómenos; cada patrón cita 
 
 - **La cámara y el efecto de la sonrisa (F-1662):** 166 personas analizadas, cerca de 40 por grupo, con plan preregistrado. Sin cámara, sostener el lápiz con los dientes subió la gracia de las caricaturas (5,75 frente a 4,92); con cámara no hubo diferencia (5,21 frente a 5,15). La diferencia entre ambas condiciones fue solo marginal (p = 0,051 a una cola) y los autores dicen que la prueba tenía poco poder. Es un estudio con caricaturas en hebreo, así que apoya la explicación de la cámara pero no la confirma.
 
+
+### Fuentes del registro enlazadas (2026-12-31)
+
+Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada línea dice qué sostiene la ficha, su rigor y cómo se leyó; ninguna se volvió a leer para esto.
+
+- **F-1225:** Anclaje (§5.9): en disposición a pagar o aceptar, el efecto es moderado y menor que en los primeros estudios; pesa más fuera del laboratorio y con anclas no aleatorias, y menos en tareas de venta (Li, Maniadis y Sedikides, 2021; 🟢 A; resumen).
+- **F-1226:** Anclaje (§5.9): las réplicas en disposición a pagar dan resultados mixtos, pero el efecto resiste cambios de procedimiento, población y entorno (Yoon, Fong y Dimoka, 2019; 🟢 A; resumen).
+- **F-1399:** Poses de poder (§4.3): tras tomar en cuenta el reporte selectivo, los estudios no tienen valor como evidencia del efecto (Simmons y Simonsohn, 2017; 🟢 A; fragmento).
+- **F-1400:** Poses de poder (§4.3): las posturas inducidas sí cambian cómo se siente y se evalúa la persona, con efectos menos claros en la conducta y ninguno fiable en hormonas (Körner y colegas, 2022; 🟢 A; fragmento).
+- **F-1404:** Efecto señuelo (§5.5): sus autores aceptan los límites que mostraron las réplicas, pero sostienen que el efecto sigue sirviendo para entender cómo se forman las preferencias (Huber, Payne y Puto, 2014; 🟢 A−; fragmento).
+- **F-1405:** Prisión de Stanford (§2.3): Le Texier responde a la defensa de Zimbardo y Haney y sostiene que el experimento sigue sin probar que el rol produce crueldad por sí solo (2020; 🟡 C, sin arbitraje; fragmento).
+- **F-1406:** Tiempo en un accidente (§3.3): propone que el tiempo sí puede vivirse más lento, no solo recordarse así. Es una hipótesis, no un experimento (Arstila, 2012; 🟡 C; fragmento).
+- **F-1429:** Aversión a la pérdida (§5.4): la crítica de Gal y Rucker es exagerada, pero la aversión es menos firme y universal de lo que se asume y conviene tratarla como un efecto que depende de condiciones (Simonson y Kivetz, 2018; 🟢 A−; resumen).
+- **F-1430:** Aversión a la pérdida (§5.4): lo firme es que un punto de referencia vuelve a la gente más sensible a los cambios; según la meta y la situación pesa más la pérdida o la ganancia (Higgins y Liberman, 2018; 🟢 A−; resumen).
+
 ## Conexiones
 
 - [[recomendaciones-acciones-2026|Recomendaciones de acciones (julio 2026): qué sostiene cada señal]] — foto fechada (julio 2026) de recomendaciones de acciones, separadas por tipo de evidencia; rescatada del registro de fuentes el 2026-10-25.

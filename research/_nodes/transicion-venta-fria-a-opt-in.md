@@ -4,7 +4,7 @@
 
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-07-14 · Última actualización: 2026-10-25 · Versión: v1.0
+> Fecha de elaboración: 2026-07-14 · Última actualización: 2026-12-31 · Versión: v1.0
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio)
 
 ---
@@ -397,6 +397,19 @@ tienen fuente primaria verificable. Solo confirman la dirección que §6.2 ya so
 mejor evidencia; no deben citarse como dato duro.
 
 ---
+
+
+### Fuentes del registro enlazadas (2026-12-31)
+
+Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada línea dice qué sostiene la ficha, su rigor y cómo se leyó; ninguna se volvió a leer para esto.
+
+- **F-1122:** Quien se preocupa más por su privacidad comparte un poco menos en línea (r ≈ −0,13): la versión fuerte de la «paradoja de la privacidad» no se sostiene (Baruh y colegas, 2017; 🟢 A; solo la ficha).
+- **F-1123:** El metaanálisis que concluía que la preocupación no cambia lo que se comparte descansa en decisiones de análisis discutibles: la paradoja sigue en disputa (Dienlin y Sun, 2021; 🟢 A; resumen).
+- **F-1124:** Ante pedidos de datos sensibles o excesivos en formularios web, la gente no solo se niega: también miente u omite, según el tipo de dato (Lancelot Miltgen y Smith, 2019; 🟢 A; resumen). Pedir menos da datos más confiables.
+- **F-1392:** Indecopi confirmó en última instancia una multa de 21,49 UIT a Pacífico Seguros por llamadas comerciales sin consentimiento a 1.395 personas, y fijó que tercerizar el centro de llamadas no exime a la empresa (2026; 🔵 B; solo la ficha).
+- **F-1393:** Indecopi multó en primera instancia a Interbank con 74,88 UIT por comunicaciones comerciales sin consentimiento; es apelable (2026; 🟡 C; fragmento). Junto con la de BBVA, las multas reales quedan muy por debajo del tope de 450 UIT.
+- **F-1394:** La publicidad personalizada persuade algo más que la genérica, por la relevancia percibida y no por la intrusión; funciona mejor con datos reales de la persona (Yeo, Chu y Li, 2025; 🟢 A; fragmento).
+- **F-1395:** Un metaanálisis no encuentra que personalizar demasiado hunda la persuasión: la persuasión sube con el grado de personalización (2026; 🔵 B; fragmento). Autores y moderadores sin confirmar.
 
 ## Conexiones
 

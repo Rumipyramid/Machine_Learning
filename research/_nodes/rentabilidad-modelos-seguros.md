@@ -83,6 +83,14 @@ Las tres fuentes son de nivel D y de mercados anglosajones. Por eso la calibraci
 
 - **Demanda racional del seguro por índice (F-1661):** se leyó la versión de documento de trabajo (2011). Con riesgo de base, la demanda sube y luego baja con la aversión al riesgo, y no se mueve de forma pareja con la riqueza ni con el precio. En la calibración con maíz en 31 subdistritos de India, la demanda máxima fue 2,7% con una prima 25% sobre el costo justo; con primas de 1,75 veces o más, a nadie le conviene comprar. Los productos sin subsidio de India costaban entre 1,75 y 5,26 veces el costo justo. El autor propone seguros de brecha, mezclar índice con fondos locales y subsidios focalizados.
 
+
+### Fuentes del registro enlazadas (2026-12-31)
+
+Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada línea dice qué sostiene la ficha, su rigor y cómo se leyó; ninguna se volvió a leer para esto.
+
+- **F-1401:** En seguro de auto de EE. UU., los conductores más seguros se inscriben en el monitoreo y manejan 30% más seguro mientras los miden; la adopción es baja por rechazo a ser vigilado (Jin y Vasserman, 2021; 🔵 B, documento de trabajo; fragmento).
+- **F-1403:** Tras adoptar el seguro por uso, los conductores frenan bruscamente menos y el descuento puede compensar la privacidad cedida. Se mide durante el monitoreo, no después (Soleymanian, Weinberg y Zhu, 2019; 🟢 A; fragmento).
+
 ## Conexiones
 
 - [[seguros-comportamiento-mundo-peru|Comportamiento, percepción y valoración de las personas frente a los seguros]] — ese nodo describe el mercado y la desconfianza del asegurado en Perú y el mundo; este explica qué modelos ganan dinero, y la desconfianza a compartir datos es el puente entre ambos.

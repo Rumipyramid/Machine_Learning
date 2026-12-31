@@ -8,32 +8,32 @@
 
 | | |
 |---|---|
-| Fuentes procesadas | **1183 de 1543** (76.7%) |
+| Fuentes procesadas | **1227 de 1543** (79.5%) |
 | …del cerebro de diseño (citadas en el node) | 466 de 534 |
-| …por rigor | A 386/492 · B 225/296 · C 262/378 · D 249/308 · E 46/51 |
-| Barridos | 138 |
-| Entidades | 2381 |
-| Relaciones | 2481 |
-| Nivel de lectura | abstract 1445 · ficha 954 · completa 82 |
-| Fuerza de las afirmaciones | descriptiva 1410 · observacional 387 · causal 356 · teorica 328 |
+| …por rigor | A 416/492 · B 231/296 · C 269/378 · D 250/308 · E 46/51 |
+| Barridos | 139 |
+| Entidades | 2422 |
+| Relaciones | 2527 |
+| Nivel de lectura | abstract 1485 · ficha 960 · completa 82 |
+| Fuerza de las afirmaciones | descriptiva 1414 · observacional 403 · causal 375 · teorica 335 |
 
 ## 2. Relaciones por tipo
 
 | Relación | Clase | n |
 |---|---|---|
-| `tiene_limite` | metodo | 520 |
-| `aumenta` | efecto | 338 |
-| `aplica_a` | estructura | 272 |
-| `asocia_con` | efecto | 255 |
-| `reduce` | efecto | 208 |
-| `respalda` | evidencia | 160 |
-| `es_tipo_de` | estructura | 130 |
+| `tiene_limite` | metodo | 531 |
+| `aumenta` | efecto | 353 |
+| `aplica_a` | estructura | 276 |
+| `asocia_con` | efecto | 261 |
+| `reduce` | efecto | 213 |
+| `respalda` | evidencia | 161 |
+| `es_tipo_de` | estructura | 131 |
 | `parte_de` | estructura | 110 |
 | `refuta` | evidencia | 107 |
 | `mide` | metodo | 105 |
 | `origina_en` | metodo | 102 |
+| `modera` | efecto | 76 |
 | `contradice` | evidencia | 74 |
-| `modera` | efecto | 73 |
 | `media` | efecto | 27 |
 
 ## 3. Convergencias: entidades sostenidas por ≥2 fuentes
@@ -45,6 +45,7 @@
 | Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística | F-547, F-552, F-554, F-556, F-557, F-558, F-559, F-561, F-590, F-601, F-603, F-604, F-605, F-606, F-618, F-626, F-627, F-628, F-1061 |
 | Generative UI (interfaces generadas por LLM) | F-247, F-256, F-258, F-260, F-298, F-381, F-382, F-383, F-384, F-385, F-386, F-399, F-475, F-476, F-513 |
 | Es una proyección, no una medición | F-52, F-135, F-190, F-206, F-209, F-214, F-216, F-310, F-397, F-459, F-526, F-630, F-875, F-1034, F-1040 |
+| Demanda de seguros | F-3, F-85, F-164, F-221, F-791, F-799, F-1120, F-1543, F-1544, F-1554, F-1655, F-1656, F-1659, F-1661 |
 | Niño Costero peruano (1997-98, 2017, 2023) | F-751, F-752, F-753, F-760, F-763, F-765, F-766, F-767, F-768, F-770, F-773, F-780, F-783 |
 | Interés comercial del emisor en el resultado (vende la herramienta, el servicio o el framework) | F-380, F-389, F-396, F-400, F-406, F-408, F-409, F-410, F-412, F-419, F-423, F-425, F-438 |
 | Orch-OR: reducción objetiva orquestada en microtúbulos (Penrose-Hameroff) | F-803, F-805, F-806, F-807, F-809, F-812, F-813, F-817, F-844, F-845, F-846, F-859 |
@@ -52,7 +53,7 @@
 | Conflicto de interés: quien publica vende la herramienta, servicio o curso | F-269, F-273, F-279, F-286, F-294, F-445, F-455, F-458, F-459, F-460, F-462 |
 | Backlash del consumidor | F-168, F-187, F-188, F-241, F-289, F-290, F-343, F-344, F-345, F-346 |
 | Herramientas de IA generativa | F-255, F-308, F-402, F-406, F-517, F-521, F-522, F-581, F-582, F-591 |
-| Demanda de seguros | F-3, F-85, F-164, F-221, F-791, F-799, F-1655, F-1656, F-1659, F-1661 |
+| Sesgo de publicación | F-16, F-17, F-21, F-435, F-680, F-701, F-712, F-736, F-1306, F-1399 |
 | Conciencia (experiencia subjetiva) | F-802, F-804, F-805, F-806, F-819, F-820, F-825, F-828, F-833, F-835 |
 | El diseño devuelve multiplicadores de retorno (p. ej. 100:1) | F-262, F-268, F-277, F-327, F-328, F-397, F-409, F-424, F-536 |
 | Modelos ChatGPT-3.5 y 4 | F-545, F-550, F-556, F-571, F-572, F-573, F-575, F-577, F-616 |
@@ -62,20 +63,22 @@
 | Precio de la acción de Figma (FIG) | F-318, F-326, F-398, F-420, F-421, F-429, F-470, F-527 |
 | El mercado descuenta disrupción de IA sobre la demanda (H13) | F-305, F-318, F-326, F-398, F-421, F-429, F-470, F-527 |
 | Modelo de triage con IA y farmacias (Perú) | F-47, F-48, F-49, F-53, F-55, F-62, F-75, F-358 |
-| Sesgo de publicación | F-16, F-17, F-21, F-435, F-680, F-701, F-712, F-736 |
 | Regulación de consentimiento previo para el contacto comercial (no llamar / opt-in) | F-68, F-70, F-72, F-73, F-117, F-131, F-132, F-140 |
 | Lemonade Inc. (insurtech cotizada) | F-29, F-31, F-168, F-233, F-361, F-450, F-510, F-970 |
 | Cifra vista solo en fuentes secundarias, sin acceso al documento original | F-129, F-130, F-133, F-186, F-189, F-196, F-1023, F-1025 |
 | Cifra autorreportada por la empresa o su proveedor, no auditada independientemente | F-332, F-350, F-351, F-354, F-371, F-373, F-905, F-907 |
+| Hallazgo sin replicación independiente | F-843, F-1121, F-1123, F-1203, F-1404, F-1405, F-1640, F-1641 |
 | Prototipado con IA ('vibe coding') | F-892, F-894, F-895, F-897, F-898, F-899, F-904, F-906 |
 | Programa de lealtad en comercio minorista (retail) | F-1068, F-1069, F-1070, F-1095, F-1100, F-1104, F-1105, F-1107 |
 | Confianza en la IA | F-187, F-242, F-492, F-583, F-614, F-876, F-878 |
 | Sobre-confianza en la IA | F-60, F-244, F-245, F-246, F-502, F-520, F-886 |
 | La IA cobra un impuesto de margen a las herramientas de diseño (H32) | F-323, F-421, F-470, F-526, F-902, F-903, F-1111 |
 | Cambio de actitud de las personas | F-489, F-490, F-494, F-499, F-542, F-662, F-663 |
+| Aversión a la pérdida (la función de valor es más empinada para pérdidas) | F-221, F-578, F-724, F-727, F-1077, F-1429, F-1430 |
 | Selección adversa (selección de riesgos) | F-82, F-91, F-92, F-96, F-103, F-162, F-207 |
 | Intermediarios de seguros independientes (brokers y agentes) | F-137, F-180, F-190, F-359, F-364, F-370, F-375 |
 | Consumidores y usuarios de seguros en Perú | F-1, F-5, F-11, F-12, F-117, F-173, F-235 |
+| Contacto comercial (llamadas, SMS, correos, mensajes electrónicos) sin consentimiento previo del consumidor | F-69, F-70, F-73, F-117, F-118, F-133, F-1393 |
 | Conformidad con la respuesta de la mayoría (tasa de errores conformes) | F-647, F-648, F-649, F-981, F-982, F-983, F-984 |
 | Obediencia a órdenes dañinas (llegar a la descarga máxima) | F-650, F-651, F-652, F-653, F-654, F-655, F-656 |
 | Decoherencia cuántica en el cerebro caliente y húmedo | F-808, F-809, F-816, F-826, F-834, F-844, F-846 |
@@ -92,7 +95,6 @@
 | Persuasión conversacional por IA | F-489, F-490, F-585, F-586, F-589, F-607 |
 | Los LLMs reproducen los sesgos y heurísticas de decisión humanos | F-543, F-554, F-573, F-574, F-578, F-616 |
 | Distribución multicanal liderada por humanos y habilitada por tecnología | F-184, F-360, F-368, F-369, F-377, F-379 |
-| Contacto comercial (llamadas, SMS, correos, mensajes electrónicos) sin consentimiento previo del consumidor | F-69, F-70, F-73, F-117, F-118, F-133 |
 | Cognición encarnada/fundamentada (grounded cognition): el pensamiento usa el cuerpo y los sistemas sensoriomotores | F-689, F-690, F-691, F-692, F-693, F-695 |
 | Daños humanos y económicos del Niño Costero 2017 | F-755, F-763, F-769, F-783, F-784, F-801 |
 | Crecimiento económico (PBI) | F-207, F-217, F-742, F-743, F-782, F-787 |
@@ -106,10 +108,11 @@
 | Empezar a usar un chatbot de IA | F-1624, F-1630, F-1631, F-1636, F-1637, F-1638 |
 | El estándar de reporting se degrada donde hay presión de IA (H16) | F-306, F-322, F-428, F-456, F-527 |
 | Adulación de la IA (sycophancy) | F-488, F-495, F-496, F-501, F-604 |
-| Aversión a la pérdida (la función de valor es más empinada para pérdidas) | F-221, F-578, F-724, F-727, F-1077 |
+| Opción por defecto (default) | F-21, F-337, F-910, F-1642, F-1647 |
 | Centaur: LLM afinado con Psych-101 (160 experimentos, >60 mil participantes, >10 M de elecciones) | F-557, F-563, F-565, F-599, F-600 |
 | Centaur generaliza a historias, estructuras y dominios nuevos (captura la cognición, no la forma de la tarea) | F-557, F-563, F-564, F-565, F-1113 |
 | Las respuestas sintéticas con LLM tienen menos varianza que las humanas | F-552, F-553, F-559, F-560, F-571 |
+| Publicidad personalizada (frente a genérica) | F-253, F-518, F-519, F-1394, F-1395 |
 | Verificador de síntomas electrónico (symptom checker, p. ej. Omaolo) | F-42, F-50, F-51, F-62, F-63 |
 | Ajuste / igualación de riesgo entre aseguradoras | F-92, F-95, F-96, F-97, F-103 |
 | Herramientas de IA en la investigación científica | F-27, F-555, F-562, F-590, F-591 |
@@ -143,26 +146,32 @@
 | Usabilidad funcional (heurísticas de soporte: ayuda, recuperación de errores) | F-255, F-256, F-272, F-382 |
 | La consistencia y la predictibilidad son valores centrales de HCI y generative UI los rompe | F-260, F-383, F-384, F-385 |
 | Margen de suscripción de la industria de salud de EE.UU. | F-193, F-195, F-197, F-480 |
+| Sanciones de Indecopi a aseguradoras (2026) | F-485, F-486, F-1392, F-1393 |
 | Nudges a escala (nudge units) | F-21, F-26, F-968, F-976 |
+| Efecto de nudges a escala (~1,4 pp) | F-21, F-968, F-1307, F-1648 |
 | Adopción de la telemedicina en Perú | F-40, F-41, F-48, F-52 |
+| Los nudges cambian la conducta con efecto pequeño-mediano en general (d≈0,43-0,45) | F-16, F-17, F-18, F-1306 |
 | Conductas de salud (dejar de fumar, actividad física, adherencia) | F-99, F-100, F-638, F-1042 |
+| Pie en la puerta (pedido pequeño antes del grande) | F-141, F-142, F-143, F-1121 |
 | Carga cognitiva sobre la memoria de trabajo | F-228, F-513, F-668, F-682 |
 | Confianza del consumidor en la aseguradora | F-334, F-335, F-336, F-356 |
-| Opción por defecto (default) | F-21, F-337, F-910, F-1642 |
 | ML + interpretación humana para generar hipótesis conductuales | F-566, F-567, F-569, F-570 |
 | Experiencia y habilidad previa del trabajador | F-580, F-582, F-584, F-936 |
 | Loss ratio bruto de Lemonade (60% en el 2T 2026; 67% un año antes) | F-189, F-509, F-510, F-636 |
 | KPI de innovación: % de ventas de productos nuevos | F-454, F-529, F-531, F-532 |
 | Programa Vitality de Discovery (incentivos por conducta saludable) | F-25, F-99, F-637, F-638 |
+| Llamadas publicitarias sin consentimiento vigente (spam) | F-70, F-134, F-138, F-1392 |
 | Mejoras de accesibilidad web/digital | F-264, F-512, F-523, F-896 |
 | Rediseño Liquid Glass de iOS 26 | F-272, F-289, F-290, F-292 |
 | Percepción del estado del campo del diseño | F-280, F-281, F-296, F-301 |
+| Poses de poder | F-695, F-696, F-1399, F-1400 |
 | Ingreso y consumo del hogar | F-746, F-752, F-753, F-778 |
 | Inseguridad alimentaria del hogar | F-751, F-752, F-792, F-793 |
 | Hogares del norte costero (Tumbes, Piura, Lambayeque) | F-755, F-772, F-779, F-794 |
 | Oferta de competidores ante El Niño (Pacífico, La Positiva, Mapfre) | F-785, F-788, F-789, F-801 |
 | Argumento gödeliano de Lucas-Penrose (la comprensión humana no es algorítmica) | F-802, F-803, F-804, F-846 |
 | Qubits de espín nuclear de fósforo en moléculas de Posner (hipótesis de Fisher) | F-821, F-822, F-823, F-824 |
+| Educación financiera sobre seguros | F-12, F-1389, F-1390, F-1655 |
 | Contenido sin metodología propia publicada (PR, blogs o agencias) | F-15, F-51, F-74, F-75 |
 | Prensa reporta la cifra sin acceso al método completo del estudio | F-35, F-38, F-39, F-46 |
 | Llamada única para solicitar consentimiento (art. 26 del reglamento LPDP) | F-68, F-71, F-72, F-77 |
@@ -192,6 +201,7 @@
 | Etiquetado frontal de advertencia en alimentos (sellos u octógonos) | F-1005, F-1006, F-1007, F-1008 |
 | Los programas de lealtad de retail aumentan de forma sustancial la compra incremental | F-1068, F-1069, F-1070, F-1076 |
 | Participación y preferencia autorreportada en programas de fidelización | F-1103, F-1104, F-1105, F-1109 |
+| Comprensión del seguro de salud (deducible, coaseguro, prima) | F-1119, F-1202, F-1215, F-1391 |
 | Relación innovación → desempeño | F-238, F-439, F-525 |
 | Éxito de proyectos de innovación | F-239, F-441, F-461 |
 | Desempeño complementario humano-IA | F-243, F-244, F-516 |
@@ -212,20 +222,20 @@
 | La causa #1 de desconfianza en seguros es la falta de información | F-177, F-486, F-799 |
 | Calificación de calidad y confianza de la IA | F-488, F-500, F-501 |
 | Alfabetización en IA (intervención ligera) | F-401, F-494, F-500 |
-| Efecto de nudges a escala (~1,4 pp) | F-21, F-968, F-1648 |
 | Determinantes de la automedicación | F-36, F-37, F-38 |
 | Marcos de evaluación de efectividad e implementación | F-53, F-54, F-64 |
 | IA clínica | F-56, F-57, F-62 |
 | Rentabilidad técnica del negocio asegurador peruano | F-504, F-505, F-506 |
-| Los nudges cambian la conducta con efecto pequeño-mediano en general (d≈0,43-0,45) | F-16, F-17, F-18 |
 | Persistencia del efecto tras terminar la intervención | F-20, F-442, F-661 |
 | Tamaño del surtido (cuántas opciones se ofrecen) | F-119, F-126, F-592 |
 | Incentivos financieros para conductas de salud | F-99, F-100, F-373 |
-| Pie en la puerta (pedido pequeño antes del grande) | F-141, F-142, F-143 |
+| Divulgación de datos personales | F-142, F-143, F-1122 |
+| La gente comparte más datos de los que su preocupación por la privacidad predeciría (paradoja de la privacidad) | F-143, F-144, F-1123 |
 | Éxito de la tarea en un agente conversacional | F-147, F-152, F-155 |
 | Número ancla visible antes de juzgar un precio | F-175, F-220, F-713 |
 | Disposición a comprar | F-176, F-253, F-518 |
 | Efecto dotación (se pide más por vender que lo que se paga por comprar) | F-223, F-573, F-721 |
+| Segmentación demográfica en servicios financieros | F-229, F-1312, F-1313 |
 | Sobreajuste: el modelo responde a la forma de la tarea, no a su significado | F-564, F-576, F-1112 |
 | Sensibilidad a la redacción del prompt e inestabilidad en el tiempo | F-551, F-552, F-554 |
 | Retrato erróneo y aplanamiento de grupos demográficos por el LLM | F-549, F-553, F-604 |
@@ -233,7 +243,6 @@
 | Agentes de máquina (incluidos LLMs) que reciben instrucciones delegadas | F-579, F-592, F-594 |
 | Asistente conversacional de IA generativa para agentes de soporte | F-580, F-888, F-889 |
 | Crecimiento de ventas | F-178, F-376, F-514 |
-| Publicidad personalizada (frente a genérica) | F-253, F-518, F-519 |
 | Comprensión del seguro de vida temporal | F-22, F-231, F-1652 |
 | Proyecciones de empleo del BLS 2024-2034 | F-308, F-309, F-310 |
 | Un exit mide la transacción, no la rentabilidad operativa | F-114, F-451, F-452 |
@@ -252,7 +261,6 @@
 | Preocupación por la privacidad activada por la situación | F-166, F-253, F-518 |
 | NAIC (Asociación Nacional de Comisionados de Seguros de EE.UU.) | F-80, F-172, F-193 |
 | Consentimiento previo, informado, expreso e inequívoco para tratar datos personales | F-67, F-76, F-77 |
-| Llamadas publicitarias sin consentimiento vigente (spam) | F-70, F-134, F-138 |
 | Experiencia del cliente (CX) en aseguradoras | F-81, F-359, F-995 |
 | Cancelación difícil de suscripciones (cobros tras pedir la baja) | F-511, F-641, F-926 |
 | Percepción de que la aseguradora de salud prioriza lucro y costos sobre necesidades individuales | F-187, F-336, F-344 |
@@ -323,7 +331,6 @@
 | Nota de prensa de Wellesley College (2024) sobre microtúbulos y anestesia | F-838, F-839, F-842 |
 | No hay medición ni evidencia de cómputo cuántico en microtúbulos (el encuadre cuántico es interpretación) | F-838, F-843, F-846 |
 | Eco de una sola nota de prensa replicada en muchos medios (churnalism), no cobertura independiente | F-839, F-840, F-850 |
-| Hallazgo sin replicación independiente | F-843, F-1640, F-1641 |
 | Salida de la disputa entre teorías de la conciencia a la prensa generalista | F-847, F-848, F-851 |
 | Colaboración adversarial Cogitate (Nature, 30-04-2025) | F-849, F-850, F-851 |
 | Cobertura en prensa del estudio Cogitate (2025) | F-849, F-850, F-851 |
@@ -361,6 +368,7 @@
 | Uso de IA para informarse o comprar un seguro | F-1633, F-1634, F-1635 |
 | Equipo de ciencias del comportamiento dentro de un gobierno | F-1649, F-1650, F-1654 |
 | Escalar una intervención probada | F-1650, F-1651, F-1654 |
+| Disposición a pagar | F-1225, F-1226, F-1311 |
 | Efectividad de diseño industrial | F-237, F-997 |
 | Firmas públicas de EE.UU. (n=1.659, 1980-2015) | F-237, F-238 |
 | Susceptibilidad a dark patterns | F-241, F-251 |
@@ -394,7 +402,6 @@
 | Disciplina de precios y rediseño de beneficios | F-106, F-198 |
 | El margen fino de 2025 (1,8%) es una tendencia de compresión | F-193, F-480 |
 | Rechazo de cobertura sin fundamento o fuera de plazo | F-484, F-485 |
-| Sanciones de Indecopi a aseguradoras (2026) | F-485, F-486 |
 | Crecimiento real de primas globales (1,3% en 2026) | F-196, F-487 |
 | Personas psicológicamente susceptibles | F-491, F-610 |
 | La persuasión de la IA se concentra en personas susceptibles | F-491, F-499 |
@@ -402,6 +409,7 @@
 | Pensamiento crítico | F-492, F-493 |
 | Los usuarios prefieren la IA aduladora | F-495, F-609 |
 | Litigios y cartas de fiscales por adulación de chatbots | F-496, F-497 |
+| Coaseguro y tarifas variables | F-6, F-1202 |
 | Comprensión del plan de salud | F-6, F-7 |
 | Divulgación clara y saliente de un producto financiero | F-9, F-10 |
 | Los mandatos de 'explicar mejor' fracasan sistemáticamente | F-9, F-10 |
@@ -419,8 +427,6 @@
 | Sobrecarga de elección (menos compra, satisfacción o confianza al haber más opciones) | F-119, F-120 |
 | Diseño del incentivo con principios conductuales (aversión a la pérdida, inmediatez, puntos de referencia) | F-100, F-104 |
 | Percepción precisa del riesgo | F-122, F-123 |
-| Divulgación de datos personales | F-142, F-143 |
-| La gente comparte más datos de los que su preocupación por la privacidad predeciría (paradoja de la privacidad) | F-143, F-144 |
 | Satisfacción del usuario con un agente conversacional | F-147, F-152 |
 | Usabilidad percibida de un chatbot | F-149, F-150 |
 | Juicio del consumidor sobre precio o valor | F-175, F-627 |
@@ -450,6 +456,7 @@
 | Grandes corporaciones se retiran del venture capital corporativo directo | F-447, F-448 |
 | Nivel educativo | F-65, F-559 |
 | Utilización de servicios de salud | F-46, F-89 |
+| Espiral de la muerte por selección adversa | F-90, F-1402 |
 | Mercado de seguro de salud individual | F-91, F-93 |
 | Subsidios o penalidades para inducir la afiliación | F-92, F-95 |
 | Direct Primary Care (atención primaria por membresía) | F-107, F-108 |
@@ -508,9 +515,11 @@
 | Presión de una mayoría unánime que responde de forma equivocada | F-647, F-649 |
 | La conformidad de Asch es un rasgo universal y estable en el tiempo | F-648, F-984 |
 | Milgram demuestra obediencia ciega/pasiva a la autoridad | F-655, F-656 |
+| Experimento de la prisión de Stanford (Zimbardo, 1971) | F-657, F-1405 |
 | Asignar un rol de poder (guardia) basta por sí solo para producir crueldad | F-657, F-658 |
 | Mensaje de norma descriptiva ('la mayoría de personas como tú hace X') | F-664, F-665 |
 | Reutilización de toallas por huéspedes de hotel | F-664, F-665 |
+| Estimación bayesiana del tiempo (combina la medición sensorial con lo que se espera por experiencia previa) | F-666, F-1406 |
 | Ley de Vierordt / efecto de tendencia central en la estimación de duraciones | F-666, F-667 |
 | Duración juzgada por sorpresa, después (reconstruida desde la memoria) | F-668, F-670 |
 | Duración subjetiva percibida de un evento | F-669, F-671 |
@@ -523,7 +532,6 @@
 | Efecto McGurk (ver una boca decir 'ga' y oír 'ba' produce percibir un tercer sonido, 'da') | F-685, F-686 |
 | Efecto Stroop (tardar más en nombrar el color de la tinta cuando la palabra escrita es otro color) | F-687, F-688 |
 | Sentir calor físico aumenta la calidez interpersonal y la conducta prosocial (Williams y Bargh 2008) | F-693, F-694 |
-| Poses de poder (posturas expansivas breves) | F-695, F-696 |
 | El lápiz en la boca no cambia el humor percibido (17 laboratorios, 0,03 puntos) | F-700, F-702 |
 | Priming conductual: activar un concepto sin que la persona lo note cambia su conducta | F-705, F-713 |
 | El agotamiento del ego no aparece en réplicas preregistradas (d ≈ 0,04-0,06) | F-708, F-709 |
@@ -534,6 +542,7 @@
 | Agrado por un estímulo (actitud afectiva) | F-719, F-720 |
 | Las pérdidas pesan más que las ganancias equivalentes como principio general | F-723, F-725 |
 | La aversión a la pérdida desaparece o se invierte según el rango de montos vistos | F-725, F-726 |
+| Opción señuelo dominada asimétricamente agregada al menú | F-728, F-1404 |
 | Armar o crear uno mismo el producto | F-730, F-731 |
 | Valoración y disposición a pagar por un producto hecho por uno mismo | F-730, F-731 |
 | Construir uno mismo un producto aumenta cuánto se lo valora (efecto IKEA) | F-730, F-731 |
@@ -573,7 +582,6 @@
 | Isótopos de litio (6Li espín 1; 7Li espín 3/2) | F-823, F-824 |
 | Teorías cuánticas de la conciencia (Orch-OR, Stapp, Beck-Eccles, Fisher) | F-833, F-836 |
 | La gente no asegura riesgos de baja probabilidad y alta consecuencia (catástrofes): rompecabezas del subaseguramiento | F-5, F-84 |
-| Educación financiera sobre seguros | F-12, F-1655 |
 | Fuente primaria (autor, revista o documento) no identificada ni verificable | F-15, F-98 |
 | Cifras autorreportadas por la empresa evaluada, sin auditoría externa (conflicto de interés) | F-25, F-99 |
 | Insurtech (aseguradora nativa digital) | F-30, F-31 |
@@ -756,6 +764,14 @@
 | Kit BASIC de la OCDE para aplicar ciencias del comportamiento | F-1639, F-1646 |
 | Equipo de ciencias del comportamiento dentro de una empresa | F-1644, F-1653 |
 | Informar la probabilidad real del riesgo | F-1656, F-1658 |
+| Conducta financiera (ahorro, deuda, planificación) | F-1389, F-1390 |
+| Precio expresado como monto diario pequeño | F-1309, F-1310 |
+| Evaluación de la compra | F-1309, F-1310 |
+| Anclaje en la disposición a pagar | F-1225, F-1226 |
+| Punto de referencia | F-1429, F-1430 |
+| Persuasión | F-1394, F-1395 |
+| Monitoreo de la conducción | F-1401, F-1403 |
+| Conducción más segura | F-1401, F-1403 |
 
 ## 4. Tensiones declaradas (`contradice` / `refuta`)
 
@@ -1307,12 +1323,12 @@
 | Generative UI (interfaces generadas por LLM) | intervencion | 22 | 15 |
 | Muestras sintéticas con LLM (personas simuladas que responden encuestas) | intervencion | 22 | 21 |
 | Las muestras sintéticas con LLM pueden reemplazar encuestas humanas para inferencia estadística | afirmacion | 20 | 19 |
+| Demanda de seguros | resultado | 16 | 14 |
 | Es una proyección, no una medición | limitacion | 15 | 15 |
 | Niño Costero peruano (1997-98, 2017, 2023) | concepto | 15 | 13 |
 | Herramientas de IA generativa | intervencion | 14 | 10 |
 | Modelos ChatGPT-3.5 y 4 | intervencion | 14 | 9 |
 | Orch-OR: reducción objetiva orquestada en microtúbulos (Penrose-Hameroff) | concepto | 14 | 12 |
-| Backlash del consumidor | resultado | 13 | 10 |
 
 ## 6. Discrepancias halladas contra el ledger (para `cronista`; no se corrigen aquí)
 
@@ -1841,6 +1857,7 @@
 | 2026-12-28 | F-1620, F-1621, F-1622, F-1623, F-1624, F-1625, F-1626, F-1627, F-1628, F-1629, F-1630, F-1631, F-1632, F-1633, F-1634, F-1635, F-1636, F-1637, F-1638 | 19 | – | Lectura a fondo de las fichas de IA y buscadores (2026-12-28). No abrieron: F-1622 (cifra del 10-K), F-1633 (J.D. Power). Solo resumen: F-1630 (nota de UCLA), F-1632 (arXiv). |
 | 2026-12-28 | F-1639, F-1640, F-1641, F-1642, F-1643, F-1644, F-1645, F-1646, F-1648, F-1649, F-1650, F-1651, F-1652, F-1653, F-1654 | 19 | – | Fuentes de la Ficha y el Manifiesto de Behavioral Design (2026-12-28). F-1647 (Nudge, libro de 2008) no tiene texto abierto: no entra al grafo. |
 | 2026-12-31 | F-1655, F-1656, F-1657, F-1658, F-1659, F-1660, F-1661, F-1662 | 16 | – | Lectura a fondo de las 8 fuentes que El Lobo sumó el 30 y 31 de diciembre. Versiones leídas: F-1655 (versión en línea de la revista), F-1656 (NBER 22403), F-1657 (NBER 21048), F-1658 (MPRA), F-1659 (C |
+| 2026-12-31 | F-1119, F-1120, F-1121, F-1122, F-1123, F-1124, F-1125, F-1126, F-1127, F-1202, F-1203, F-1215, F-1225, F-1226, F-1306, F-1307, F-1309, F-1310, F-1311, F-1312, F-1313, F-1314, F-1389, F-1390, F-1391, F-1392, F-1393, F-1394, F-1395, F-1399, F-1400, F-1401, F-1402, F-1403, F-1404, F-1405, F-1406, F-1424, F-1429, F-1430, F-1543, F-1544, F-1554, F-1647 | 44 | – | Fuentes del registro que ningún nodo citaba, enlazadas a sus nodos con lo que dice la ficha (2026-12-31). No se volvieron a leer: la lectura de cada triple es la de la ficha. F-8, F-13, F-14, F-1102,  |
 
 ---
 *Visor: `relaciones.html` · datos: `relaciones.json` · siguiente lote: `python research/grafo/relaciones/relaciones.py next`*

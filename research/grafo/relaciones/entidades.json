@@ -509,6 +509,11 @@
   "nombre": "Número ancla visible antes de juzgar un precio",
   "tipo": "intervencion"
  },
+ "anclaje": {
+  "id": "anclaje",
+  "nombre": "Anclaje en la disposición a pagar",
+  "tipo": "constructo"
+ },
  "anestesia_general": {
   "id": "anestesia_general",
   "nombre": "Anestesia general (inhalatoria)",
@@ -643,6 +648,11 @@
   "id": "argumento_minimizacion_misterio",
   "nombre": "Crítica de la 'minimización del misterio': unir dos misterios no explica ninguno",
   "tipo": "afirmacion"
+ },
+ "arquitectura_decisiones": {
+  "id": "arquitectura_decisiones",
+  "nombre": "Arquitectura de decisiones",
+  "tipo": "concepto"
  },
  "arr_aaru": {
   "id": "arr_aaru",
@@ -829,6 +839,11 @@
   "nombre": "Automedicación en Perú (prevalencia)",
   "tipo": "resultado"
  },
+ "autopercepcion": {
+  "id": "autopercepcion",
+  "nombre": "Autopercepción (cómo se siente y se evalúa la persona)",
+  "tipo": "resultado"
+ },
  "autorizacion_previa": {
   "id": "autorizacion_previa",
   "nombre": "Autorización previa / utilization management en seguros de salud",
@@ -873,6 +888,11 @@
   "id": "aversion_redes_estrechas",
   "nombre": "Aversión a redes de proveedores estrechas",
   "tipo": "resultado"
+ },
+ "ayuda_decision_plan_salud": {
+  "id": "ayuda_decision_plan_salud",
+  "nombre": "Herramienta de apoyo para elegir plan de salud",
+  "tipo": "intervencion"
  },
  "ayudas_decision": {
   "id": "ayudas_decision",
@@ -2529,6 +2549,11 @@
   "nombre": "Todos los grupos de consumidores son susceptibles",
   "tipo": "afirmacion"
  },
+ "caducidad_poliza": {
+  "id": "caducidad_poliza",
+  "nombre": "Caducidad de la póliza",
+  "tipo": "resultado"
+ },
  "caducidad_puntos_lealtad": {
   "id": "caducidad_puntos_lealtad",
   "nombre": "Política de caducidad finita de puntos de lealtad",
@@ -2622,6 +2647,11 @@
  "cambio_actitud": {
   "id": "cambio_actitud",
   "nombre": "Cambio de actitud de las personas",
+  "tipo": "resultado"
+ },
+ "cambio_de_plan": {
+  "id": "cambio_de_plan",
+  "nombre": "Cambio a un plan más conveniente",
   "tipo": "resultado"
  },
  "cambio_politico": {
@@ -3259,6 +3289,11 @@
   "nombre": "Comprensión del plan de salud",
   "tipo": "resultado"
  },
+ "comprension_seguro_salud": {
+  "id": "comprension_seguro_salud",
+  "nombre": "Comprensión del seguro de salud (deducible, coaseguro, prima)",
+  "tipo": "resultado"
+ },
  "comprension_seguro_vida": {
   "id": "comprension_seguro_vida",
   "nombre": "Comprensión del seguro de vida temporal",
@@ -3324,6 +3359,11 @@
   "nombre": "Conciencia (experiencia subjetiva)",
   "tipo": "constructo"
  },
+ "conduccion_segura": {
+  "id": "conduccion_segura",
+  "nombre": "Conducción más segura",
+  "tipo": "resultado"
+ },
  "conducta_aprendizaje": {
   "id": "conducta_aprendizaje",
   "nombre": "Conducta de aprendizaje",
@@ -3343,6 +3383,11 @@
   "id": "conducta_declarada",
   "nombre": "Conducta declarada en encuesta, no observada",
   "tipo": "limitacion"
+ },
+ "conducta_financiera": {
+  "id": "conducta_financiera",
+  "nombre": "Conducta financiera (ahorro, deuda, planificación)",
+  "tipo": "resultado"
  },
  "conducta_maquinas": {
   "id": "conducta_maquinas",
@@ -3564,6 +3609,11 @@
   "nombre": "Consumo de energía primaria",
   "tipo": "resultado"
  },
+ "consumo_seguro_vida_pais": {
+  "id": "consumo_seguro_vida_pais",
+  "nombre": "Consumo de seguro de vida por país",
+  "tipo": "resultado"
+ },
  "contacto_bajo_costo": {
   "id": "contacto_bajo_costo",
   "nombre": "Contacto de bajo costo (cartas, mensajes)",
@@ -3699,6 +3749,11 @@
   "nombre": "Gasto de bolsillo por dengue fuera del SIS",
   "tipo": "resultado"
  },
+ "costo_en_dolares_comparado": {
+  "id": "costo_en_dolares_comparado",
+  "nombre": "Costo mostrado en dinero acumulado y comparado",
+  "tipo": "intervencion"
+ },
  "costo_gov_uk_polemica": {
   "id": "costo_gov_uk_polemica",
   "nombre": "Polémica por costos de GOV.UK (cambio de marca y app)",
@@ -3708,6 +3763,11 @@
   "id": "costo_ia_inferencia",
   "nombre": "Costo de IA / inferencia",
   "tipo": "concepto"
+ },
+ "costo_personalizado_carta": {
+  "id": "costo_personalizado_carta",
+  "nombre": "Carta con el costo personalizado de cada plan",
+  "tipo": "intervencion"
  },
  "costo_por_lead": {
   "id": "costo_por_lead",
@@ -4018,6 +4078,11 @@
   "id": "decoherencia_cuantica_cerebro",
   "nombre": "Decoherencia cuántica en el cerebro caliente y húmedo",
   "tipo": "limitacion"
+ },
+ "deducible_bajo": {
+  "id": "deducible_bajo",
+  "nombre": "Elección de un deducible bajo",
+  "tipo": "resultado"
  },
  "default_nudge": {
   "id": "default_nudge",
@@ -4499,6 +4564,11 @@
   "nombre": "Dispersión de ~75% entre vendors de informes de mercado para el mismo año",
   "tipo": "limitacion"
  },
+ "disposicion_a_pagar": {
+  "id": "disposicion_a_pagar",
+  "nombre": "Disposición a pagar",
+  "tipo": "resultado"
+ },
  "disposicion_compartir_datos_pricing": {
   "id": "disposicion_compartir_datos_pricing",
   "nombre": "Disposición conductual a compartir datos para pricing (UBI / IA)",
@@ -4814,6 +4884,11 @@
   "nombre": "Elección de la opción objetivo (la que domina al señuelo)",
   "tipo": "resultado"
  },
+ "eleccion_plan_dominado": {
+  "id": "eleccion_plan_dominado",
+  "nombre": "Elegir un plan de salud que cuesta más sin dar nada a cambio",
+  "tipo": "resultado"
+ },
  "eleccion_seguro_oncologico": {
   "id": "eleccion_seguro_oncologico",
   "nombre": "Elección de un seguro oncológico completo",
@@ -4933,6 +5008,11 @@
   "id": "encuestas_ia_espana_2026",
   "nombre": "Encuestas de confianza y adopción de IA en España (may-2026, reproducidas por blogs)",
   "tipo": "estudio"
+ },
+ "endeudamiento": {
+  "id": "endeudamiento",
+  "nombre": "Endeudamiento",
+  "tipo": "resultado"
  },
  "enfermedad_infrecuente": {
   "id": "enfermedad_infrecuente",
@@ -5199,6 +5279,11 @@
   "nombre": "European Accessibility Act (exigible 28-jun-2025)",
   "tipo": "intervencion"
  },
+ "evaluacion_de_compra": {
+  "id": "evaluacion_de_compra",
+  "nombre": "Evaluación de la compra",
+  "tipo": "resultado"
+ },
  "evaluacion_espera": {
   "id": "evaluacion_espera",
   "nombre": "Evaluación o satisfacción del cliente con la espera",
@@ -5463,6 +5548,11 @@
   "id": "fallo_digital_reclamo_complejo",
   "nombre": "Fallo de lo digital en reclamos complejos (el cliente debe pasar a ayuda humana)",
   "tipo": "limitacion"
+ },
+ "falsear_datos_formulario": {
+  "id": "falsear_datos_formulario",
+  "nombre": "Falsear u omitir datos en formularios",
+  "tipo": "resultado"
  },
  "falsos_positivos_llm": {
   "id": "falsos_positivos_llm",
@@ -5954,6 +6044,11 @@
   "nombre": "Guía ética para intervenciones conductuales",
   "tipo": "concepto"
  },
+ "guia_personal_explica_cambios": {
+  "id": "guia_personal_explica_cambios",
+  "nombre": "Asegurar que el personal pueda explicar un cambio al cliente",
+  "tipo": "intervencion"
+ },
  "guia_q3_figma": {
   "id": "guia_q3_figma",
   "nombre": "Guía de ingresos Q3 2026 de Figma (US$373-375M)",
@@ -6028,6 +6123,11 @@
   "id": "hipotesis_interpretables",
   "nombre": "Hipótesis nuevas e interpretables sobre decisiones humanas",
   "tipo": "resultado"
+ },
+ "hipotesis_tiempo_lento_accidente": {
+  "id": "hipotesis_tiempo_lento_accidente",
+  "nombre": "El tiempo se vive más lento durante un accidente",
+  "tipo": "afirmacion"
  },
  "hippo_insurance": {
   "id": "hippo_insurance",
@@ -6408,6 +6508,11 @@
   "id": "ingreso_consumo_hogar",
   "nombre": "Ingreso y consumo del hogar",
   "tipo": "resultado"
+ },
+ "ingreso_por_persona_pais": {
+  "id": "ingreso_por_persona_pais",
+  "nombre": "Ingreso por persona del país",
+  "tipo": "constructo"
  },
  "ingresos_adobe_q3_2026": {
   "id": "ingresos_adobe_q3_2026",
@@ -7069,6 +7174,11 @@
   "nombre": "Compra simulada, no real",
   "tipo": "limitacion"
  },
+ "lim_correlacion": {
+  "id": "lim_correlacion",
+  "nombre": "Correlación, no causa",
+  "tipo": "limitacion"
+ },
  "lim_correlacion_no_causa": {
   "id": "lim_correlacion_no_causa",
   "nombre": "Asociación, no efecto causal",
@@ -7579,6 +7689,11 @@
   "nombre": "Mensaje de disuasión (sanción)",
   "tipo": "intervencion"
  },
+ "mensaje_emocional_vs_financiero": {
+  "id": "mensaje_emocional_vs_financiero",
+  "nombre": "Mensaje emocional frente a financiero",
+  "tipo": "intervencion"
+ },
  "mensaje_moral_tributaria": {
   "id": "mensaje_moral_tributaria",
   "nombre": "Mensaje de moral tributaria",
@@ -7894,9 +8009,19 @@
   "nombre": "Complejidad del surtido, dificultad de la tarea, incertidumbre de preferencias y meta de ahorrar esfuerzo",
   "tipo": "concepto"
  },
+ "monitoreo_conduccion": {
+  "id": "monitoreo_conduccion",
+  "nombre": "Monitoreo de la conducción",
+  "tipo": "intervencion"
+ },
  "monocultivo_cientifico": {
   "id": "monocultivo_cientifico",
   "nombre": "Monocultivos científicos (dominan ciertos métodos, preguntas y puntos de vista)",
+  "tipo": "resultado"
+ },
+ "monto_prestado": {
+  "id": "monto_prestado",
+  "nombre": "Monto prestado",
   "tipo": "resultado"
  },
  "morgan_stanley": {
@@ -7923,6 +8048,11 @@
   "id": "mortalidad_temprana",
   "nombre": "Mortalidad fetal, infantil y de la niñez",
   "tipo": "resultado"
+ },
+ "motivacion_de_partida": {
+  "id": "motivacion_de_partida",
+  "nombre": "Motivación de partida de la persona",
+  "tipo": "constructo"
  },
  "movimiento_anti_slop": {
   "id": "movimiento_anti_slop",
@@ -8224,6 +8354,11 @@
   "nombre": "Nueva tecnología médica",
   "tipo": "concepto"
  },
+ "numero_de_planes": {
+  "id": "numero_de_planes",
+  "nombre": "Número de planes en el menú",
+  "tipo": "intervencion"
+ },
  "obediencia_destructiva": {
   "id": "obediencia_destructiva",
   "nombre": "Obediencia a órdenes dañinas (llegar a la descarga máxima)",
@@ -8369,6 +8504,11 @@
   "nombre": "Páginas densas de información",
   "tipo": "concepto"
  },
+ "pago_automatico_prima": {
+  "id": "pago_automatico_prima",
+  "nombre": "Pago automático de la prima",
+  "tipo": "intervencion"
+ },
  "pago_basado_valor_ap": {
   "id": "pago_basado_valor_ap",
   "nombre": "Pago basado en valor en atención primaria",
@@ -8499,6 +8639,11 @@
   "nombre": "Permitir pausar, reflexionar y modificar la elección durante la compra",
   "tipo": "intervencion"
  },
+ "pedido_datos_sensibles": {
+  "id": "pedido_datos_sensibles",
+  "nombre": "Pedido de datos sensibles o excesivos",
+  "tipo": "intervencion"
+ },
  "pedido_explicito_parar": {
   "id": "pedido_explicito_parar",
   "nombre": "Primer pedido explícito de la persona afectada de detenerse",
@@ -8538,6 +8683,11 @@
   "id": "pensamiento_critico",
   "nombre": "Pensamiento crítico",
   "tipo": "resultado"
+ },
+ "pensamiento_relativo": {
+  "id": "pensamiento_relativo",
+  "nombre": "Pensamiento relativo: el rango de valores cambia el peso de una diferencia",
+  "tipo": "concepto"
  },
  "percepcion_abandono_estatal": {
   "id": "percepcion_abandono_estatal",
@@ -8638,6 +8788,11 @@
   "id": "personas_susceptibles",
   "nombre": "Personas psicológicamente susceptibles",
   "tipo": "poblacion"
+ },
+ "persuasion": {
+  "id": "persuasion",
+  "nombre": "Persuasión",
+  "tipo": "resultado"
  },
  "persuasion_ia": {
   "id": "persuasion_ia",
@@ -8826,7 +8981,7 @@
  },
  "poses_de_poder": {
   "id": "poses_de_poder",
-  "nombre": "Poses de poder (posturas expansivas breves)",
+  "nombre": "Poses de poder",
   "tipo": "intervencion"
  },
  "post_viral_liquid_glass": {
@@ -8868,6 +9023,11 @@
   "id": "precio_alimentos",
   "nombre": "Precio de los alimentos (limón 2023)",
   "tipo": "resultado"
+ },
+ "precio_centavos_al_dia": {
+  "id": "precio_centavos_al_dia",
+  "nombre": "Precio expresado como monto diario pequeño",
+  "tipo": "intervencion"
  },
  "precio_cobre": {
   "id": "precio_cobre",
@@ -9023,6 +9183,11 @@
   "id": "prensa_sin_metodo",
   "nombre": "Prensa que cita a otro medio, sin método propio",
   "tipo": "limitacion"
+ },
+ "preocupacion_privacidad": {
+  "id": "preocupacion_privacidad",
+  "nombre": "Preocupación por la privacidad",
+  "tipo": "constructo"
  },
  "preocupacion_privacidad_situacional": {
   "id": "preocupacion_privacidad_situacional",
@@ -9434,6 +9599,11 @@
   "nombre": "Publicidad que expresa el retorno garantizado como % o promete éxito financiero",
   "tipo": "concepto"
  },
+ "punto_de_referencia": {
+  "id": "punto_de_referencia",
+  "nombre": "Punto de referencia",
+  "tipo": "constructo"
+ },
  "puntos_contacto_reserva_viaje": {
   "id": "puntos_contacto_reserva_viaje",
   "nombre": "Puntos de contacto antes de reservar un viaje (~65 en 2026 vs. ~45 en 2018)",
@@ -9684,6 +9854,11 @@
   "nombre": "Reducción objetiva: colapso de la función de onda inducido por la gravedad (Diósi-Penrose)",
   "tipo": "concepto"
  },
+ "reducir_inercia_plan": {
+  "id": "reducir_inercia_plan",
+  "nombre": "Reducir la inercia al elegir plan",
+  "tipo": "intervencion"
+ },
  "reformulacion_productos": {
   "id": "reformulacion_productos",
   "nombre": "Reformulación de productos procesados (menos azúcar, más edulcorantes no calóricos)",
@@ -9748,6 +9923,11 @@
   "id": "reglas_acceso_agentes_inestables",
   "nombre": "Reglas legales de acceso de los agentes a plataformas aún inestables",
   "tipo": "limitacion"
+ },
+ "reglas_evaluar_seguro_ahorro": {
+  "id": "reglas_evaluar_seguro_ahorro",
+  "nombre": "Reglas prácticas para evaluar un seguro de vida con ahorro",
+  "tipo": "intervencion"
  },
  "regulacion_consentimiento_contacto_comercial": {
   "id": "regulacion_consentimiento_contacto_comercial",
@@ -10359,6 +10539,16 @@
   "nombre": "Segmentación demográfica en servicios financieros",
   "tipo": "intervencion"
  },
+ "segmentacion_por_marca": {
+  "id": "segmentacion_por_marca",
+  "nombre": "Diferencias entre las bases de clientes de marcas que compiten",
+  "tipo": "resultado"
+ },
+ "segmentacion_psicografica": {
+  "id": "segmentacion_psicografica",
+  "nombre": "Segmentación psicográfica",
+  "tipo": "intervencion"
+ },
  "segmento_publico_salud_china": {
   "id": "segmento_publico_salud_china",
   "nombre": "Segmento público del seguro de salud en China (78,31% del mercado en 2025)",
@@ -10378,6 +10568,11 @@
   "id": "seguridad_triage_paciente",
   "nombre": "Seguridad del paciente en el triage automatizado",
   "tipo": "resultado"
+ },
+ "seguro_atado_credito": {
+  "id": "seguro_atado_credito",
+  "nombre": "Ofrecer el seguro junto con el préstamo",
+  "tipo": "intervencion"
  },
  "seguro_cuidados_largo_plazo": {
   "id": "seguro_cuidados_largo_plazo",
@@ -10859,6 +11054,11 @@
   "nombre": "Subsidio parcial de la aseguradora al bloque",
   "tipo": "intervencion"
  },
+ "subsidio_prima": {
+  "id": "subsidio_prima",
+  "nombre": "Subsidio a la prima",
+  "tipo": "intervencion"
+ },
  "subsidios_penalidades_afiliacion": {
   "id": "subsidios_penalidades_afiliacion",
   "nombre": "Subsidios o penalidades para inducir la afiliación",
@@ -11038,6 +11238,11 @@
   "id": "tasa_descuento_implicita",
   "nombre": "Tasa de descuento implícita en elecciones entre hoy y el futuro",
   "tipo": "metrica"
+ },
+ "tasa_destacada_obligatoria": {
+  "id": "tasa_destacada_obligatoria",
+  "nombre": "Tasa de interés destacada como pide la regulación",
+  "tipo": "intervencion"
  },
  "tasa_exito_ab": {
   "id": "tasa_exito_ab",
