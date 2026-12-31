@@ -482,5 +482,27 @@
     "al_codice": false,
     "encontrada": "2026-12-29",
     "verificada": "2026-12-29"
+  },
+  {
+    "id": "B-19",
+    "tema_id": "estado_actual_ia_conducta_humana",
+    "nodo": "conducta-humano-ia",
+    "que": "Un estudio de Ohio State en Computers in Human Behavior, con experimentos de 743 y 737 adultos de EE. UU., halló que saber que alguien se desahogó con un chatbot hace que los demás le ofrezcan menos apoyo emocional y empatía; las diferencias fueron pequeñas.",
+    "quien": "Madhulika Shastry y Kurt Gray (Ohio State University), reportado por PsyPost",
+    "fecha_publicacion": "2026-12-19",
+    "enlace": "https://www.psypost.org/confiding-in-an-ai-chatbot-during-a-tough-week-comes-with-a-hidden-social-cost-new-psychology-research-suggests/",
+    "solidez": "metodo",
+    "que_cambia": "Suma un costo social al uso emocional de la IA: quien cuenta que se apoyó en un chatbot puede recibir menos empatía de su entorno. Los efectos son chicos y se midieron con escenarios en línea.",
+    "efecto": "amplia",
+    "nodo_dice": "",
+    "cita": "In experiments with 743 and 737 U.S. adults, hearing someone turned to an AI chatbot lowered others' emotional support. … hearing someone confided in a chatbot leads people to offer them less empathy",
+    "preprint": false,
+    "reemplaza": "",
+    "registro": "",
+    "titulo": "",
+    "rigor": "",
+    "al_codice": false,
+    "encontrada": "2026-12-31",
+    "verificada": "2026-12-31"
   }
 ]
