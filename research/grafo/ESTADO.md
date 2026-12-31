@@ -176,7 +176,7 @@
 | 2026-12-27 | `721ce4d` | 1468 | 36 | 5 | 278 | 1367 | 1135 | 7 | 29 | 22 |
 | 2026-12-28 | `89dcebe` | 1535 | 36 | 5 | 278 | 1433 | 1135 | 7 | 29 | 22 |
 | 2026-12-30 | `c02e3f9` | 1540 | 36 | 5 | 278 | 1436 | 1135 | 7 | 29 | 22 |
-| 2026-12-31 | `cdc8810` | 1543 | 36 | 5 | 278 | 1441 | 1135 | 7 | 29 | 22 |
+| 2026-12-31 | `f27cedf` | 1543 | 36 | 5 | 278 | 1441 | 1135 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -200,7 +200,7 @@
 - ✅ Wikilinks **rotos** (destino inexistente): **0**
 - ✅ Nodes **aislados** (sin enlaces): **0**
 - ✅ Nodes **ausentes** de la tabla de `alma.md`: **0**
-- ⚠️ Nodes **más nuevos que su fecha en `alma.md`** (solo se juzga si el último commit es posterior al inicio del historial visible, 2023-04-26; antes es indeterminable): **1** — conducta-humano-ia (alma 2026-12-28 < git 2026-12-29)
+- ✅ Nodes **más nuevos que su fecha en `alma.md`** (solo se juzga si el último commit es posterior al inicio del historial visible, 2023-04-26; antes es indeterminable): **0**
 - ✅ Outputs que **no citan ningún node** (viola regla 4): **0**
 
 ## 6. Tabla por node
@@ -211,7 +211,7 @@
 | `diseno-producto-digital` | 829 | 163 | 73 | 6/6 | 2026-12-28 | 2026-12-28 v1.0 |
 | `convergencia-psicologia-economia-ia` | 269 | 125 | 53 | 14/14 | 2026-12-27 | 2026-12-27 v1.0 |
 | `fenomenos-psicologicos` | 574 | 117 | 114 | 11/11 | 2026-12-31 | 2026-12-31 v1.0 |
-| `conducta-humano-ia` | 380 | 111 | 56 | 12/12 | 2026-12-29 | 2026-12-28 v1.1 |
+| `conducta-humano-ia` | 380 | 111 | 56 | 12/12 | 2026-12-31 | 2026-12-31 v1.1 |
 | `diseno-estrategico-organizacional` | 238 | 81 | 35 | 3/3 | 2026-12-25 | 2026-12-25 v1.0 |
 | `fenomeno-el-nino-impacto-personas` | 506 | 80 | 52 | 6/6 | 2026-12-28 | 2026-12-28 v1.1 |
 | `conciencia-cuantica` | 352 | 72 | 36 | 3/3 | 2026-10-10 | 2026-10-10 v1.0 |
