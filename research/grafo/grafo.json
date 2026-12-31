@@ -101,7 +101,7 @@
   {
    "id": "fenomenos-psicologicos",
    "type": "node",
-   "lines": 569,
+   "lines": 574,
    "cites": 117,
    "design": false
   },
@@ -199,7 +199,7 @@
   {
    "id": "rentabilidad-modelos-seguros",
    "type": "node",
-   "lines": 92,
+   "lines": 97,
    "cites": 20,
    "design": false
   },
@@ -227,8 +227,8 @@
   {
    "id": "seguros-comportamiento-mundo-peru",
    "type": "node",
-   "lines": 495,
-   "cites": 53,
+   "lines": 507,
+   "cites": 55,
    "design": false
   },
   {
@@ -14112,7 +14112,7 @@
    "rigor": "A",
    "titulo": "Do Disaster Experience and Knowledge Affect Insurance Take-up Decisions? (*Journal of Development Economics* 124:83-94; DOI 10.1016/j.jdevec",
    "autor": "Cai, J.; Song, C.",
-   "anio": "2016",
+   "anio": "2017",
    "huerfana": false
   },
   {
@@ -14122,7 +14122,7 @@
    "titulo": "Narrow Framing and Long-Term Care Insurance (*Journal of Risk and Insurance* 87(4):861-893; DOI 10.1111/jori.12290)",
    "autor": "Gottlieb, D.; Mitchell, O. S.",
    "anio": "2019",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1658",
@@ -14140,7 +14140,7 @@
    "titulo": "Delayed Premium Payment, Insurance Adoption, and Household Investment in Rural China (*American Journal of Agricultural Economics* 102(4):11",
    "autor": "Liu, Y.; Chen, K. M.; Hill, R. V.",
    "anio": "2020",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1660",
@@ -24861,7 +24861,17 @@
   },
   {
    "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1657",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
    "t": "F-1658",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1659",
    "k": "cita"
   },
   {
@@ -31662,7 +31672,7 @@
     "outputs": 5,
     "wikilinks": 278,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1439,
+    "fuentes_citadas_en_nodes": 1441,
     "diseno": {
      "hyp": {
       "parcial": 18,
@@ -31684,7 +31694,7 @@
      "cites": 534
     },
     "fecha": "2026-12-31",
-    "commit": "bbd5503",
+    "commit": "cdc8810",
     "fuente": "git"
    }
   ],
