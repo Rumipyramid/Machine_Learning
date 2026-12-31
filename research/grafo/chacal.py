@@ -66,8 +66,10 @@ def perfil(q):
          "anio_max": max(known) if known else None, "semantica_pct": pct(len(sem), len(srcs)),
          "leidas_pct": pct(len(deep), len(sem)), "tensiones": len(tens), "tensiones_abiertas": len(tens_open),
          "discrepancias_abiertas": len(disc), "abiertas": len(tens_open) + len(disc)}
-    if "tendencias-diseno-innovacion" in ns:
-        h = bg.parse_design(nodes["tendencias-diseno-innovacion"])["hyp"]; P["hipotesis"] = h
+    if "tendencias-diseno-innovacion" in ns or any(n in ns for n in bg.DESIGN_HIJOS):
+        d = bg.parse_design_family(nodes)
+        if d:
+            P["hipotesis"] = d["hyp"]
     return P
 
 

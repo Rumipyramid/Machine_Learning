@@ -241,6 +241,12 @@ def desde_backlog():
 # Nodo fijado por Alejandro para un tema, por encima de lo que digan las consultas o las palabras del tema.
 # 2026-12-13 («Sí, cámbialo»): las novedades de RIMAC van al nodo público de seguros en Perú, no al nodo interno
 # marcado como privado al que llegaban por palabras.
+# Nodos partidos o retirados (2026-12-31): las consultas guardadas con un nombre viejo se traducen al leerlas.
+try:
+    EQUIVALENCIAS = json.loads((RAIZ / "research" / "grafo" / "equivalencias_nodos.json").read_text(encoding="utf-8"))["nodos"]
+except Exception:
+    EQUIVALENCIAS = {}
+
 NODO_FIJO = {"novedades_recientes_rimac_2026": "seguros-comportamiento-mundo-peru"}
 
 
@@ -254,6 +260,10 @@ def cmd_temas(a):
         nod = [n for n, _ in f["nodos"].most_common() if n in textos]
         f["nodo"] = nod[0] if nod else nodo_probable(f["tema_id"], textos, f.get("tema", ""))
         f["nodo_por"] = "consultas" if nod else "palabras del tema"
+        ahora = [n for n in EQUIVALENCIAS.get(f["nodo"], {}).get("ahora", []) if n in textos]
+        if ahora:  # el nodo de las consultas se partió: se elige entre sus herederos por las palabras del tema
+            f["nodo"] = nodo_probable(f["tema_id"], {n: textos[n] for n in ahora}, f.get("tema", "")) or ahora[0]
+            f["nodo_por"] = "consultas (nodo partido)"
         if NODO_FIJO.get(f["tema_id"]) in textos:
             f["nodo"], f["nodo_por"] = NODO_FIJO[f["tema_id"]], "fijado por Alejandro"
         del f["nodos"]

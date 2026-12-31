@@ -20,8 +20,13 @@ HERE = Path(__file__).resolve().parent
 RES = HERE.parent
 ROOT = RES.parent
 DESIGN = "tendencias-diseno-innovacion"
-# Familia del cerebro de diseño: el nodo índice y sus nodos de dominio (separados el 2026-10-25).
-design_family = lambda n: n == DESIGN or n.startswith("diseno-") or n == "innovacion-evidencia"
+# Nodos que heredaron el contenido del índice al partirlo (2026-12-31): llevan su parte del tablero de hipótesis,
+# de las reglas y de la escala de madurez. El índice conserva la bitácora.
+DESIGN_HIJOS = ("valor-diseno-innovacion-negocio", "ia-trabajo-diseno", "interfaces-decision-usuario",
+                "mercado-diseno-innovacion")
+# Familia del cerebro de diseño: el nodo índice y sus nodos de dominio (separados el 2026-10-25 y el 2026-12-31).
+design_family = lambda n: (n == DESIGN or n.startswith("diseno-") or n == "innovacion-evidencia"
+                           or n in DESIGN_HIJOS)
 # Rangos F-n que CLAUDE.md declara como cosecha de diseño/innovación (para medir huérfanos).
 DESIGN_RANGES = [(237, 328, "diseño"), (380, 429, "diseño"), (430, 468, "innovación")]
 RIGOR = {"🟢": "A", "🔵": "B", "🟡": "C", "🟠": "D", "🔴": "E"}
@@ -85,6 +90,24 @@ def parse_design(text):
     return {"hyp": dict(h), "hyp_by_id": hyp, "rules": len(rules), "rules_cited": rules_cited,
             "scale": dict(scale), "iterations": len(iters), "lines": text.count("\n") + 1,
             "iter_dates": [d for _, d in iters]}
+
+
+def parse_design_family(nodes):
+    """parse_design sobre el índice y los nodos que heredaron su tablero; suma hipótesis, reglas y escala.
+    Antes de la partición (2026-12-31) solo existe el índice y el resultado es el mismo que parse_design."""
+    if DESIGN not in nodes:
+        return None
+    base = parse_design(nodes[DESIGN])
+    for n in DESIGN_HIJOS:
+        if n not in nodes:
+            continue
+        d = parse_design(nodes[n])
+        for k in ("hyp", "scale"):
+            base[k] = dict(Counter(base[k]) + Counter(d[k]))
+        base["hyp_by_id"].update(d["hyp_by_id"])
+        for k in ("rules", "rules_cited", "lines"):
+            base[k] += d[k]
+    return base
 
 
 def graph_from(nodes_txt, outputs_txt):
@@ -165,7 +188,7 @@ def snapshot_at(commit):
     led_txt = next((t for t in (git("show", f"{commit}:{n}") for n in LEDGER_NAMES) if t), "")
     led = parse_ledger(led_txt)
     links, derive = graph_from(nodes, outs)
-    d = parse_design(nodes.get(DESIGN, "")) if DESIGN in nodes else None
+    d = parse_design_family(nodes)
     cited = set()
     for t in nodes.values():
         cited |= explicit_cites(t)
@@ -221,7 +244,7 @@ def compute(nodes, outs, ledger):
     cites = {n: explicit_cites(t) for n, t in nodes.items()}
     allc = set().union(*cites.values()) if cites else set()
     cnt = Counter(f for s in cites.values() for f in s)
-    des = parse_design(nodes[DESIGN]) if DESIGN in nodes else None
+    des = parse_design_family(nodes)
     dcit = set().union(*(c for n, c in cites.items() if design_family(n)))
     in_range = {f for a, b, _ in DESIGN_RANGES for f in range(a, b + 1) if f in ledger}
     jacc = []
@@ -231,7 +254,7 @@ def compute(nodes, outs, ledger):
         u = dcit | cites[n]
         j = len(dcit & cites[n]) / len(u) if u else 0
         jacc.append({"node": n, "compartidas": len(dcit & cites[n]), "jaccard": round(j, 3),
-                     "enlazado_dir": (DESIGN, n) in links or (n, DESIGN) in links})
+                     "enlazado_dir": any((d, n) in links or (n, d) in links for d in (DESIGN,) + DESIGN_HIJOS)})
     jacc.sort(key=lambda x: -x["compartidas"])
     ab = lambda S: sum(1 for f in S if ledger.get(f, {}).get("rigor") in "AB")
     return {
@@ -305,7 +328,7 @@ def report(nodes, outs, ledger, M, hist, tl, lobo, alma):
         w(f"| **Grafo semántico** (relaciones extraídas) | {nf} de {len(ledger)} fuentes ({pct(nf,len(ledger))}) | {nt} relaciones · {len(rj['barridos'])} barridos · detalle en `relaciones/RELACIONES.md` |")
     w(f"| Componentes conexas del grafo de nodes | {len(M['comps'])} | {'grafo conexo' if len(M['comps'])==1 else 'HAY islas: ' + '; '.join(sorted(','.join(sorted(c)) for c in M['comps'] if len(c)<len(nodes)))} |\n")
     # 2 diseño
-    w("## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)\n")
+    w("## 2. Segundo cerebro de DISEÑO (índice `tendencias-diseno-innovacion`, los cuatro nodos que lo heredaron y los nodos de dominio `diseno-*`)\n")
     if des:
         hy = des["hyp"]; tot = sum(hy.values()); res = tot - hy.get("abierta", 0) - hy.get("cerrada sin veredicto", 0)  # sin veredicto no cuenta como resuelta (2026-12-11)
         dab = M["ab"](dcit)
