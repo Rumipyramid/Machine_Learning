@@ -3925,16 +3925,16 @@
    "f": "F-1655",
    "campo": "cifra",
    "detalle": "La ficha da 8% a 16% sin decir que es el efecto entre quienes asistieron (estimado por la invitación; el efecto de invitar fue 5,3 puntos), y el 'equivale a bajar el precio 40%' no aparece calculado en el cuerpo.",
-   "estado": "abierta",
-   "resolucion": "Matizado en el nodo; cambiar la ficha requiere autorización."
+   "estado": "cerrada",
+   "resolucion": "Corregido en la ficha el 2026-12-31 con autorización del usuario."
   },
   {
    "fecha": "2026-12-31",
    "f": "F-1659",
    "campo": "hallazgo",
    "detalle": "La ficha dice que la inversión subió sobre todo en actividades de más riesgo; las tablas la muestran en cerdos de riesgo medio, no en los de riesgo alto. El artículo dice 'tres veces' y 'dos veces' para la contratación (15,7% frente a 4,7%).",
-   "estado": "abierta",
-   "resolucion": "Matizado en el nodo; cambiar la ficha requiere autorización."
+   "estado": "cerrada",
+   "resolucion": "Corregido en la ficha el 2026-12-31 con autorización del usuario."
   },
   {
    "fecha": "2026-12-31",

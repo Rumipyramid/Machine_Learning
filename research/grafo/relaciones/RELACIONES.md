@@ -1692,10 +1692,10 @@
   - *Resolución:* Corregido en la ficha y el nodo el 2026-12-29 con autorización: se quitó la frase del Modo IA.
 - ✅ **F-1643** (2026-12-28, cerrada): El documento de trabajo de 2001 llega a 11,6% en tres aumentos; el 13,6% de la ficha es de la versión publicada (2004) con cuatro aumentos.
   - *Resolución:* Se citan ambas con su versión en el nodo.
-- ⚠️ **F-1655** (2026-12-31, abierta): La ficha da 8% a 16% sin decir que es el efecto entre quienes asistieron (estimado por la invitación; el efecto de invitar fue 5,3 puntos), y el 'equivale a bajar el precio 40%' no aparece calculado en el cuerpo.
-  - *Resolución:* Matizado en el nodo; cambiar la ficha requiere autorización.
-- ⚠️ **F-1659** (2026-12-31, abierta): La ficha dice que la inversión subió sobre todo en actividades de más riesgo; las tablas la muestran en cerdos de riesgo medio, no en los de riesgo alto. El artículo dice 'tres veces' y 'dos veces' para la contratación (15,7% frente a 4,7%).
-  - *Resolución:* Matizado en el nodo; cambiar la ficha requiere autorización.
+- ✅ **F-1655** (2026-12-31, cerrada): La ficha da 8% a 16% sin decir que es el efecto entre quienes asistieron (estimado por la invitación; el efecto de invitar fue 5,3 puntos), y el 'equivale a bajar el precio 40%' no aparece calculado en el cuerpo.
+  - *Resolución:* Corregido en la ficha el 2026-12-31 con autorización del usuario.
+- ✅ **F-1659** (2026-12-31, cerrada): La ficha dice que la inversión subió sobre todo en actividades de más riesgo; las tablas la muestran en cerdos de riesgo medio, no en los de riesgo alto. El artículo dice 'tres veces' y 'dos veces' para la contratación (15,7% frente a 4,7%).
+  - *Resolución:* Corregido en la ficha el 2026-12-31 con autorización del usuario.
 - ✅ **F-1656** (2026-12-31, cerrada): La ficha dice 2016; el volumen 124 del Journal of Development Economics es de 2017 (RePEc).
   - *Resolución:* Corregido en la ficha (autorización permanente para datos bibliográficos).
 
