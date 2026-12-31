@@ -1,0 +1,16 @@
+{
+ "_nota": "Nodos que se partieron o se retiraron, y a qué nodos pasó su contenido. Lo leen el examen fijo (preguntas que esperan un nombre viejo), Black Horse (consultas guardadas con un nombre viejo) y la revisión de integridad. No se reescriben las preguntas ni las consultas: se traducen al leerlas. Agregar filas, no editar las que hay.",
+ "version": 1,
+ "nodos": {
+  "tendencias-diseno-innovacion": {
+   "fecha": "2026-12-31",
+   "motivo": "El nodo comodín de diseño e innovación se partió en cuatro nodos con pregunta propia; el archivo queda como índice sin fuentes.",
+   "ahora": ["valor-diseno-innovacion-negocio", "ia-trabajo-diseno", "interfaces-decision-usuario", "mercado-diseno-innovacion"]
+  },
+  "innovacion-evidencia": {
+   "fecha": "2026-12-31",
+   "motivo": "Su contenido (secciones 12 y 16) se repartió entre el nodo de valor, el de empresas y el de IA y trabajo.",
+   "ahora": ["valor-diseno-innovacion-negocio", "mercado-diseno-innovacion", "ia-trabajo-diseno"]
+  }
+ }
+}

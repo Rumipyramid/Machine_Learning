@@ -89,6 +89,20 @@ def correr_motor(motor, preguntas, out):
     return "node"
 
 
+def equivalentes(nodos):
+    """Nombres viejos de nodos partidos o retirados → también sus nodos nuevos (research/grafo/equivalencias_nodos.json)."""
+    try:
+        eq = json.loads((H.parent / "equivalencias_nodos.json").read_text(encoding="utf-8"))["nodos"]
+    except Exception:
+        eq = {}
+    out = []
+    for n in nodos:
+        for x in [n] + eq.get(n, {}).get("ahora", []):
+            if x not in out:
+                out.append(x)
+    return out
+
+
 def posicion(lista, buscados):
     """Puesto (desde 1) del primer elemento buscado en la lista, o None."""
     for i, x in enumerate(lista, 1):
@@ -123,7 +137,7 @@ def recuperar(a):
         if not reservado and motor == "navegador":
             (H / "prompts" / f"{q['id']}.txt").write_text(marcar_plan(r.get("prompt", "")), encoding="utf-8")
             (H / "prompts" / f"{q['id']}_plan.txt").write_text(r.get("plan_prompt", ""), encoding="utf-8")
-        aceptables = q["nodo"] if isinstance(q["nodo"], list) else [q["nodo"]]
+        aceptables = equivalentes(q["nodo"] if isinstance(q["nodo"], list) else [q["nodo"]])
         nodos, fuentes = r.get("nodos", []), r.get("fuentes", [])
         nodo_ok = q["nodo"] is None or any(n in nodos for n in aceptables)
         pn = None if q["nodo"] is None else posicion(nodos, set(aceptables))
@@ -188,7 +202,7 @@ def regresion(a):
         r = res.get(f"R{i:03d}", {})
         if c.get("node"):
             con_nodo += 1
-            mismo += c["node"] in r.get("nodos", [])[:3]
+            mismo += bool(set(equivalentes([c["node"]])) & set(r.get("nodos", [])[:3]))
         citadas = set(c.get("fuentes_citadas") or [])
         if citadas:
             con_f += 1
