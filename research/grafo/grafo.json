@@ -3,8 +3,8 @@
   {
    "id": "behavioral-design-estado-disciplina",
    "type": "node",
-   "lines": 374,
-   "cites": 28,
+   "lines": 389,
+   "cites": 37,
    "design": false
   },
   {
@@ -101,8 +101,8 @@
   {
    "id": "fenomenos-psicologicos",
    "type": "node",
-   "lines": 574,
-   "cites": 117,
+   "lines": 589,
+   "cites": 126,
    "design": false
   },
   {
@@ -115,8 +115,8 @@
   {
    "id": "glosario-seguro-salud-peru",
    "type": "node",
-   "lines": 198,
-   "cites": 6,
+   "lines": 207,
+   "cites": 9,
    "design": false
   },
   {
@@ -136,8 +136,8 @@
   {
    "id": "lealtad-gamificacion-recompensas-retail",
    "type": "node",
-   "lines": 223,
-   "cites": 44,
+   "lines": 230,
+   "cites": 45,
    "design": false
   },
   {
@@ -157,15 +157,15 @@
   {
    "id": "mecanismos-seguros-salud",
    "type": "node",
-   "lines": 387,
-   "cites": 65,
+   "lines": 399,
+   "cites": 71,
    "design": false
   },
   {
    "id": "modelo-personas-sinteticas",
    "type": "node",
-   "lines": 87,
-   "cites": 4,
+   "lines": 95,
+   "cites": 6,
    "design": false
   },
   {
@@ -178,8 +178,8 @@
   {
    "id": "palancas-captura-valor-seguros",
    "type": "node",
-   "lines": 158,
-   "cites": 40,
+   "lines": 165,
+   "cites": 41,
    "design": false
   },
   {
@@ -199,8 +199,8 @@
   {
    "id": "rentabilidad-modelos-seguros",
    "type": "node",
-   "lines": 97,
-   "cites": 20,
+   "lines": 105,
+   "cites": 22,
    "design": false
   },
   {
@@ -227,8 +227,8 @@
   {
    "id": "seguros-comportamiento-mundo-peru",
    "type": "node",
-   "lines": 507,
-   "cites": 55,
+   "lines": 527,
+   "cites": 69,
    "design": false
   },
   {
@@ -241,8 +241,8 @@
   {
    "id": "transicion-venta-fria-a-opt-in",
    "type": "node",
-   "lines": 418,
-   "cites": 31,
+   "lines": 431,
+   "cites": 38,
    "design": false
   },
   {
@@ -352,7 +352,7 @@
    "titulo": "Only About 1 in 4 Gen Z Adults Can Define 'Deductible' and 'Co-Pay'",
    "autor": "NAIC (National Association of Insurance Commissioners)",
    "anio": "2024",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-9",
@@ -397,7 +397,7 @@
    "titulo": "Estándares y guías de lenguaje claro (plain language)",
    "autor": "Digital.gov (EE.UU.), Office for National Statistics (UK), Style Manual (gov.au)",
    "anio": "2011–2024",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-14",
@@ -406,7 +406,7 @@
    "titulo": "Named Perils vs. All Risks Explained in Plain English",
    "autor": "Insurance Training Center",
    "anio": "s.f.",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-15",
@@ -1018,7 +1018,7 @@
    "titulo": "Equilibrium in Competitive Insurance Markets: An Essay on the Economics of Imperfect Information (Quarterly Journal of Economics)",
    "autor": "Rothschild, M. & Stiglitz, J.",
    "anio": "1976",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-83",
@@ -1027,7 +1027,7 @@
    "titulo": "Uncertainty and the Welfare Economics of Medical Care (The American Economic Review, 53, 941-973)",
    "autor": "Arrow KJ. Uncertainty and the Welfare Economics of Medical Care. American Economic Review 1963;53(5):941-973. Reimpreso en Bulletin of the World Health Organization 2004;82(2):141-149 (sección Public Health Classics). — ⚠️ datos bibliográficos verificados 2026-10-04 contra el resumen oficial (regla permanente); antes: 'Arrow, K.J.'",
    "anio": "1963",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-84",
@@ -1036,7 +1036,7 @@
    "titulo": "Insurance and Behavioral Economics: Improving Decisions in the Most Misunderstood Industry (Cambridge University Press) + artículos relacion",
    "autor": "Kunreuther, H. (con Pauly, McMorrow y coautores varios)",
    "anio": "1984-2013",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-85",
@@ -1117,7 +1117,7 @@
    "titulo": "Risk Pooling: How Health Insurance in the Individual Market Works",
    "autor": "American Academy of Actuaries, Health Practice Council (2017, 14-jul). Risk Pooling: How Health Insurance in the Individual Market Works (Issue Brief/FAQ). — ⚠️ datos bibliográficos verificados 2026-10-04 contra la fuente oficial (regla permanente); antes: 'American Academy of Actuaries (Actuary.org)'",
    "anio": "2017",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-94",
@@ -1135,7 +1135,7 @@
    "titulo": "Market Design in Regulated Health Insurance Markets: Risk Adjustment vs. Subsidies",
    "autor": "Tebaldi, P. (NBER Working Paper w32586)",
    "anio": "2024",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-96",
@@ -1189,7 +1189,7 @@
    "titulo": "The Singapore Model",
    "autor": "AEI (American Enterprise Institute)",
    "anio": "s.f.",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-102",
@@ -10189,7 +10189,7 @@
    "titulo": "Pasivos del retail por canje de puntos superan los US$ 60 millones",
    "autor": "Diario Financiero",
    "anio": "2011",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1103",
@@ -10342,7 +10342,7 @@
    "titulo": "Choose to Lose: Health Plan Choices from a Menu with Dominated Options (*Quarterly Journal of Economics*, 132(3):1319-1372; DOI 10.1093/qje/",
    "autor": "Bhargava, S.; Loewenstein, G.; Sydnor, J.",
    "anio": "2017",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1120",
@@ -10351,7 +10351,7 @@
    "titulo": "Complex Medicare Advantage Choices May Overwhelm Seniors — Especially Those with Impaired Decision Making (*Health Affairs*, 30(9))",
    "autor": "McWilliams, J. M.; Afendulis, C. C.; McGuire, T. G.; Landon, B. E. (autores según resúmenes; lista no verificada)",
    "anio": "2011",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1121",
@@ -10360,7 +10360,7 @@
    "titulo": "The Foot-in-the-Door Compliance Procedure: A Multiple-Process Analysis and Review (*Personality and Social Psychology Review*, 3(4):303-325)",
    "autor": "Burger, J. M.",
    "anio": "1999",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1122",
@@ -10369,7 +10369,7 @@
    "titulo": "Online Privacy Concerns and Privacy Management: A Meta-Analytical Review (*Journal of Communication*, 67(1):26-53)",
    "autor": "Baruh, L.; Secinti, E.; Cemalcilar, Z.",
    "anio": "2017",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1123",
@@ -10378,7 +10378,7 @@
    "titulo": "Does the Privacy Paradox Exist? Comment on Yu et al.'s (2020) Meta-Analysis (*Meta-Psychology*, 5)",
    "autor": "Dienlin, T.; Sun, Y.",
    "anio": "2021",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1124",
@@ -10387,7 +10387,7 @@
    "titulo": "Falsifying and withholding: exploring individuals' contextual privacy-related decision-making (*Information & Management*, 56(5):696-717)",
    "autor": "Lancelot Miltgen, C.; Smith, H. J.",
    "anio": "2019",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1125",
@@ -10396,7 +10396,7 @@
    "titulo": "Comparison Friction: Experimental Evidence from Medicare Drug Plans (*Quarterly Journal of Economics*, 127(1):199-235)",
    "autor": "Kling, J. R.; Mullainathan, S.; Shafir, E.; Vermeulen, L. C.; Wrobel, M. V.",
    "anio": "2012",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1126",
@@ -10405,7 +10405,7 @@
    "titulo": "Information Disclosure, Cognitive Biases, and Payday Borrowing (*Journal of Finance*, 66(6):1865-1893)",
    "autor": "Bertrand, M.; Morse, A.",
    "anio": "2011",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1127",
@@ -10414,7 +10414,7 @@
    "titulo": "Are Information Disclosures Effective? Evidence from the Credit Card Market (*American Economic Journal: Economic Policy*, 9(1):277-307) · D",
    "autor": "Seira, E.; Elizondo, A.; Laguna-Müggenburg, E.",
    "anio": "2017",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1128",
@@ -11089,7 +11089,7 @@
    "titulo": "Survey of Consumer Health Insurance Literacy (encuesta en línea, 30-sep a 6-oct de 2016, 2.022 personas en diez mercados de EE. UU.)",
    "autor": "Policygenius (con Radius Global Market Research)",
    "anio": "2016",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1203",
@@ -11098,7 +11098,7 @@
    "titulo": "Do people have a bias for low-deductible insurance? (*Journal of Risk and Uncertainty* 64(1):1-17; antes NBER WP 26994, 2020)",
    "autor": "Kunreuther, H.; Pauly, M. V.",
    "anio": "2022",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1204",
@@ -11206,7 +11206,7 @@
    "titulo": "3 Steps to Keep Customers Happy During Times of Change",
    "autor": "DigitalGov (Gobierno de EE. UU.)",
    "anio": "2014",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1216",
@@ -11296,7 +11296,7 @@
    "titulo": "Anchoring in Economics: A Meta-Analysis of Studies on Willingness-To-Pay and Willingness-To-Accept (Journal of Behavioral and Experimental E",
    "autor": "Li, L.; Maniadis, Z.; Sedikides, C.",
    "anio": "2021",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1226",
@@ -11305,7 +11305,7 @@
    "titulo": "The robustness of anchoring effects on preferential judgments (Judgment and Decision Making, 14(4):470-487)",
    "autor": "Yoon, S.; Fong, N. M.; Dimoka, A.",
    "anio": "2019",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1227",
@@ -11485,7 +11485,7 @@
    "titulo": "Reply to Maier et al., Szaszi et al., and Bakdash and Marusich: The present and future of choice architecture research (*PNAS* 119(31); DOI ",
    "autor": "Mertens, S.; Herberz, M.; Hahnel, U. J. J.; Brosch, T.",
    "anio": "2022",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1307",
@@ -11494,7 +11494,7 @@
    "titulo": "Scaling Nudges: The Roles of Baseline Motivation and Substitution Effects (documento de trabajo; versión SSRN «Scaling Nudges: Who Moves and",
    "autor": "Saccardo, S.; Dai, H. et al.",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1308",
@@ -11512,7 +11512,7 @@
    "titulo": "Pennies-a-Day: The Effect of Temporal Reframing on Transaction Evaluation (*Journal of Consumer Research* 24(4):395-408; DOI 10.1086/209517)",
    "autor": "Gourville, J. T.",
    "anio": "1998",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1310",
@@ -11521,7 +11521,7 @@
    "titulo": "The Effects of Monetary Magnitude and Level of Aggregation on the Temporal Framing of Price (*Marketing Letters* 14(2):125-135; DOI 10.1023/",
    "autor": "Gourville, J. T.",
    "anio": "2003",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1311",
@@ -11530,7 +11530,7 @@
    "titulo": "A Model of Relative Thinking (*Review of Economic Studies* 88(1):162-191)",
    "autor": "Bushong, B.; Rabin, M.; Schwartzstein, J.",
    "anio": "2021",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1312",
@@ -11539,7 +11539,7 @@
    "titulo": "Segmenting customer brand preference: demographic or psychographic (*Journal of Product & Brand Management* 11(4):249-268; DOI 10.1108/10610",
    "autor": "Lin, C.-F.",
    "anio": "2002",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1313",
@@ -11548,7 +11548,7 @@
    "titulo": "Market segmentation for competitive brands (*European Journal of Marketing* 30(12):39-49)",
    "autor": "Hammond, K.; Ehrenberg, A. S. C.; Goodhardt, G. J.",
    "anio": "1996",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1314",
@@ -11557,7 +11557,7 @@
    "titulo": "Economic, Demographic, and Institutional Determinants of Life Insurance Consumption across Countries (*World Bank Economic Review* 17(1):51-",
    "autor": "Beck, T.; Webb, I.",
    "anio": "2003",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1315",
@@ -12061,7 +12061,7 @@
    "titulo": "Financial education affects financial knowledge and downstream behaviors (*Journal of Financial Economics*, 145(2):255-272; DOI 10.1016/j.jf",
    "autor": "Kaiser, T.; Lusardi, A.; Menkhoff, L.; Urban, C.",
    "anio": "2022",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1390",
@@ -12070,7 +12070,7 @@
    "titulo": "Financial Literacy, Financial Education, and Downstream Financial Behaviors (*Management Science*, 60(8):1861-1883)",
    "autor": "Fernandes, D.; Lynch, J. G.; Netemeyer, R. G.",
    "anio": "2014",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1391",
@@ -12079,7 +12079,7 @@
    "titulo": "Show Me My Health Plans: Using a Decision Aid to Improve Decisions in the Federal Health Insurance Marketplace (*MDM Policy & Practice*, vol",
    "autor": "Politi, M. C. y colegas",
    "anio": "2016",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1392",
@@ -12088,7 +12088,7 @@
    "titulo": "Call centers y empresas responden por llamadas comerciales: Indecopi ratifica criterio sancionador (5 de agosto de 2026; caso Pacífico Segur",
    "autor": "Indecopi, Sala Especializada en Protección al Consumidor / El Peruano",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1393",
@@ -12097,7 +12097,7 @@
    "titulo": "Indecopi sanciona a Interbank con más de S/ 400.000 por llamadas comerciales sin consentimiento (agosto de 2026)",
    "autor": "Indecopi, Comisión de Protección al Consumidor N.° 3 / Andina, Gestión, Forbes Perú",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1394",
@@ -12106,7 +12106,7 @@
    "titulo": "How Persuasive Is Personalized Advertising? A Meta-Analytic Review of Experimental Evidence (*Journal of Advertising Research*, 65(4):616-63",
    "autor": "Yeo, S. L.; Chu, X.; Li, M. (Hong Kong Baptist University y colegas)",
    "anio": "2025",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1395",
@@ -12115,7 +12115,7 @@
    "titulo": "Metaanálisis de los efectos de la personalización en la comunicación de marketing y modelos rivales de la paradoja de la personalización (tí",
    "autor": "Autores no confirmados (DOI 10.1177/00222429261460888, prefijo de *Journal of Marketing*)",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1396",
@@ -12151,7 +12151,7 @@
    "titulo": "Power Posing: P-Curving the Evidence (*Psychological Science*, 28(5):687-693; DOI 10.1177/0956797616658563)",
    "autor": "Simmons, J. P.; Simonsohn, U.",
    "anio": "2017",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1400",
@@ -12160,7 +12160,7 @@
    "titulo": "Dominance and prestige: Meta-analytic review of experimentally induced body position effects on behavioral, self-report, and physiological d",
    "autor": "Körner, R.; Röseler, L.; Schütz, A.; Bushman, B. J.",
    "anio": "2022",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1401",
@@ -12169,7 +12169,7 @@
    "titulo": "Buying Data from Consumers: The Impact of Monitoring in U.S. Auto Insurance (NBER Working Paper 29096)",
    "autor": "Jin, Y.; Vasserman, S.",
    "anio": "2021",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1402",
@@ -12178,7 +12178,7 @@
    "titulo": "Adverse Selection and Inertia in Health Insurance Markets: When Nudging Hurts (*American Economic Review* 103(7):2643-2682; DOI 10.1257/aer.",
    "autor": "Handel, B. R.",
    "anio": "2013",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1403",
@@ -12187,7 +12187,7 @@
    "titulo": "Sensor Data and Behavioral Tracking: Does Usage-Based Auto Insurance Benefit Drivers? (*Marketing Science* 38(1):21-43; DOI 10.1287/mksc.201",
    "autor": "Soleymanian, M.; Weinberg, C. B.; Zhu, T.",
    "anio": "2019",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1404",
@@ -12196,7 +12196,7 @@
    "titulo": "Let's Be Honest About the Attraction Effect (*Journal of Marketing Research* 51(4):520-525; DOI 10.1509/jmr.14.0208)",
    "autor": "Huber, J.; Payne, J. W.; Puto, C.",
    "anio": "2014",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1405",
@@ -12205,7 +12205,7 @@
    "titulo": "The SPE Remains Debunked: A Reply to Zimbardo and Haney (2020) (preprint en PsyArXiv; revista no confirmada)",
    "autor": "Le Texier, T.",
    "anio": "2020",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1406",
@@ -12214,7 +12214,7 @@
    "titulo": "Time slows down during accidents (*Frontiers in Psychology* 3:196; DOI 10.3389/fpsyg.2012.00196)",
    "autor": "Arstila, V.",
    "anio": "2012",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1407",
@@ -12376,7 +12376,7 @@
    "titulo": "Artículo sobre caducidad y mortalidad tras el período de prima nivelada en seguros temporales (Society of Actuaries, *Reinsurance News*, ago",
    "autor": "Covington, C.; Bradfield, A.",
    "anio": "2021",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1425",
@@ -12421,7 +12421,7 @@
    "titulo": "Bringing (Contingent) Loss Aversion Down to Earth — A Comment on Gal & Rucker's Rejection of \"Losses Loom Larger Than Gains\" (*Journal of Co",
    "autor": "Simonson, I.; Kivetz, R.",
    "anio": "2018",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1430",
@@ -12430,7 +12430,7 @@
    "titulo": "The Loss of Loss Aversion: Paying Attention to Reference Points (*Journal of Consumer Psychology* 28(3):523-532; DOI 10.1002/jcpy.1045)",
    "autor": "Higgins, E. T.; Liberman, N.",
    "anio": "2018",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1431",
@@ -13429,7 +13429,7 @@
    "titulo": "Price and Information Type in Life Microinsurance Demand: Experimental Evidence from Mexico (documento de trabajo, Financial Access Initiati",
    "autor": "Bauchet, J.",
    "anio": "2012",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1544",
@@ -13438,7 +13438,7 @@
    "titulo": "Unshrouding Product-Specific Attributes Through Financial Education (*Journal of Development Economics* 178:103604; DOI 10.1016/j.jdeveco.20",
    "autor": "Balakina, O.; Balasubramaniam, V.; Dimri, A.; Sane, R.",
    "anio": "2026",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1545",
@@ -13528,7 +13528,7 @@
    "titulo": "Responsible microfinance bundling: Experimental evidence on separating insurance and credit offers (tesis, Purdue University)",
    "autor": "Larsen, V.",
    "anio": "2016",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1555",
@@ -14032,7 +14032,7 @@
    "titulo": "Nudge: Improving Decisions About Health, Wealth, and Happiness (Yale University Press)",
    "autor": "Thaler, R. H.; Sunstein, C. R.",
    "anio": "2008",
-   "huerfana": true
+   "huerfana": false
   },
   {
    "id": "F-1648",
@@ -15991,6 +15991,11 @@
   },
   {
    "s": "glosario-seguro-salud-peru",
+   "t": "F-8",
+   "k": "cita"
+  },
+  {
+   "s": "glosario-seguro-salud-peru",
    "t": "F-9",
    "k": "cita"
   },
@@ -16042,6 +16047,16 @@
   {
    "s": "glosario-seguro-salud-peru",
    "t": "F-12",
+   "k": "cita"
+  },
+  {
+   "s": "glosario-seguro-salud-peru",
+   "t": "F-13",
+   "k": "cita"
+  },
+  {
+   "s": "glosario-seguro-salud-peru",
+   "t": "F-14",
    "k": "cita"
   },
   {
@@ -16510,6 +16525,21 @@
    "k": "cita"
   },
   {
+   "s": "mecanismos-seguros-salud",
+   "t": "F-82",
+   "k": "cita"
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "F-83",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-84",
+   "k": "cita"
+  },
+  {
    "s": "seguros-comportamiento-mundo-peru",
    "t": "F-85",
    "k": "cita"
@@ -16551,7 +16581,17 @@
   },
   {
    "s": "mecanismos-seguros-salud",
+   "t": "F-93",
+   "k": "cita"
+  },
+  {
+   "s": "mecanismos-seguros-salud",
    "t": "F-94",
+   "k": "cita"
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "F-95",
    "k": "cita"
   },
   {
@@ -16592,6 +16632,11 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "F-100",
+   "k": "cita"
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "F-101",
    "k": "cita"
   },
   {
@@ -22916,6 +22961,11 @@
   },
   {
    "s": "lealtad-gamificacion-recompensas-retail",
+   "t": "F-1102",
+   "k": "cita"
+  },
+  {
+   "s": "lealtad-gamificacion-recompensas-retail",
    "t": "F-1103",
    "k": "cita"
   },
@@ -22987,6 +23037,51 @@
   {
    "s": "seguros-comportamiento-mundo-peru",
    "t": "F-1115",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1119",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1120",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1121",
+   "k": "cita"
+  },
+  {
+   "s": "transicion-venta-fria-a-opt-in",
+   "t": "F-1122",
+   "k": "cita"
+  },
+  {
+   "s": "transicion-venta-fria-a-opt-in",
+   "t": "F-1123",
+   "k": "cita"
+  },
+  {
+   "s": "transicion-venta-fria-a-opt-in",
+   "t": "F-1124",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1125",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1126",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1127",
    "k": "cita"
   },
   {
@@ -23400,6 +23495,16 @@
    "k": "cita"
   },
   {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1202",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1203",
+   "k": "cita"
+  },
+  {
    "s": "modelo-personas-sinteticas",
    "t": "F-1204",
    "k": "cita"
@@ -23481,6 +23586,11 @@
   },
   {
    "s": "palancas-captura-valor-seguros",
+   "t": "F-1215",
+   "k": "cita"
+  },
+  {
+   "s": "palancas-captura-valor-seguros",
    "t": "F-1216",
    "k": "cita"
   },
@@ -23527,6 +23637,16 @@
   {
    "s": "palancas-captura-valor-seguros",
    "t": "F-1224",
+   "k": "cita"
+  },
+  {
+   "s": "fenomenos-psicologicos",
+   "t": "F-1225",
+   "k": "cita"
+  },
+  {
+   "s": "fenomenos-psicologicos",
+   "t": "F-1226",
    "k": "cita"
   },
   {
@@ -23627,6 +23747,46 @@
   {
    "s": "tendencias-diseno-innovacion",
    "t": "F-1305",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1306",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1307",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1309",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1310",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1311",
+   "k": "cita"
+  },
+  {
+   "s": "modelo-personas-sinteticas",
+   "t": "F-1312",
+   "k": "cita"
+  },
+  {
+   "s": "modelo-personas-sinteticas",
+   "t": "F-1313",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1314",
    "k": "cita"
   },
   {
@@ -23910,6 +24070,81 @@
    "k": "cita"
   },
   {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1389",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1390",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1391",
+   "k": "cita"
+  },
+  {
+   "s": "transicion-venta-fria-a-opt-in",
+   "t": "F-1392",
+   "k": "cita"
+  },
+  {
+   "s": "transicion-venta-fria-a-opt-in",
+   "t": "F-1393",
+   "k": "cita"
+  },
+  {
+   "s": "transicion-venta-fria-a-opt-in",
+   "t": "F-1394",
+   "k": "cita"
+  },
+  {
+   "s": "transicion-venta-fria-a-opt-in",
+   "t": "F-1395",
+   "k": "cita"
+  },
+  {
+   "s": "fenomenos-psicologicos",
+   "t": "F-1399",
+   "k": "cita"
+  },
+  {
+   "s": "fenomenos-psicologicos",
+   "t": "F-1400",
+   "k": "cita"
+  },
+  {
+   "s": "rentabilidad-modelos-seguros",
+   "t": "F-1401",
+   "k": "cita"
+  },
+  {
+   "s": "mecanismos-seguros-salud",
+   "t": "F-1402",
+   "k": "cita"
+  },
+  {
+   "s": "rentabilidad-modelos-seguros",
+   "t": "F-1403",
+   "k": "cita"
+  },
+  {
+   "s": "fenomenos-psicologicos",
+   "t": "F-1404",
+   "k": "cita"
+  },
+  {
+   "s": "fenomenos-psicologicos",
+   "t": "F-1405",
+   "k": "cita"
+  },
+  {
+   "s": "fenomenos-psicologicos",
+   "t": "F-1406",
+   "k": "cita"
+  },
+  {
    "s": "mecanismos-seguros-salud",
    "t": "F-1407",
    "k": "cita"
@@ -23980,6 +24215,11 @@
    "k": "cita"
   },
   {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1424",
+   "k": "cita"
+  },
+  {
    "s": "modelo-salud-ia-farmacias-peru",
    "t": "F-1425",
    "k": "cita"
@@ -23997,6 +24237,16 @@
   {
    "s": "modelo-salud-ia-farmacias-peru",
    "t": "F-1428",
+   "k": "cita"
+  },
+  {
+   "s": "fenomenos-psicologicos",
+   "t": "F-1429",
+   "k": "cita"
+  },
+  {
+   "s": "fenomenos-psicologicos",
+   "t": "F-1430",
    "k": "cita"
   },
   {
@@ -24515,6 +24765,16 @@
    "k": "cita"
   },
   {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1543",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1544",
+   "k": "cita"
+  },
+  {
    "s": "convergencia-psicologia-economia-ia",
    "t": "F-1546",
    "k": "cita"
@@ -24542,6 +24802,11 @@
   {
    "s": "fenomeno-el-nino-impacto-personas",
    "t": "F-1553",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-1554",
    "k": "cita"
   },
   {
@@ -24812,6 +25077,11 @@
   {
    "s": "behavioral-design-estado-disciplina",
    "t": "F-1646",
+   "k": "cita"
+  },
+  {
+   "s": "behavioral-design-estado-disciplina",
+   "t": "F-1647",
    "k": "cita"
   },
   {
@@ -31672,7 +31942,7 @@
     "outputs": 5,
     "wikilinks": 278,
     "derivaciones": 14,
-    "fuentes_citadas_en_nodes": 1441,
+    "fuentes_citadas_en_nodes": 1495,
     "diseno": {
      "hyp": {
       "parcial": 18,
@@ -31694,7 +31964,7 @@
      "cites": 534
     },
     "fecha": "2026-12-31",
-    "commit": "f27cedf",
+    "commit": "1d19439",
     "fuente": "git"
    }
   ],
