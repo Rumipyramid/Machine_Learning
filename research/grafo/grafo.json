@@ -45,15 +45,15 @@
   {
    "id": "diseno-estrategico-organizacional",
    "type": "node",
-   "lines": 238,
+   "lines": 239,
    "cites": 81,
    "design": false
   },
   {
    "id": "diseno-producto-digital",
    "type": "node",
-   "lines": 829,
-   "cites": 163,
+   "lines": 194,
+   "cites": 80,
    "design": false
   },
   {
@@ -66,8 +66,8 @@
   {
    "id": "diseno-servicios-politicas-salud",
    "type": "node",
-   "lines": 58,
-   "cites": 41,
+   "lines": 102,
+   "cites": 45,
    "design": false
   },
   {
@@ -127,10 +127,24 @@
    "design": false
   },
   {
+   "id": "ia-trabajo-diseno",
+   "type": "node",
+   "lines": 703,
+   "cites": 90,
+   "design": false
+  },
+  {
    "id": "innovacion-evidencia",
    "type": "node",
-   "lines": 329,
-   "cites": 55,
+   "lines": 17,
+   "cites": 0,
+   "design": false
+  },
+  {
+   "id": "interfaces-decision-usuario",
+   "type": "node",
+   "lines": 404,
+   "cites": 100,
    "design": false
   },
   {
@@ -162,9 +176,16 @@
    "design": false
   },
   {
+   "id": "mercado-diseno-innovacion",
+   "type": "node",
+   "lines": 409,
+   "cites": 66,
+   "design": false
+  },
+  {
    "id": "modelo-personas-sinteticas",
    "type": "node",
-   "lines": 95,
+   "lines": 94,
    "cites": 6,
    "design": false
   },
@@ -228,14 +249,14 @@
    "id": "seguros-comportamiento-mundo-peru",
    "type": "node",
    "lines": 527,
-   "cites": 69,
+   "cites": 70,
    "design": false
   },
   {
    "id": "tendencias-diseno-innovacion",
    "type": "node",
-   "lines": 1135,
-   "cites": 290,
+   "lines": 226,
+   "cites": 58,
    "design": true
   },
   {
@@ -243,6 +264,13 @@
    "type": "node",
    "lines": 431,
    "cites": 38,
+   "design": false
+  },
+  {
+   "id": "valor-diseno-innovacion-negocio",
+   "type": "node",
+   "lines": 696,
+   "cites": 92,
    "design": false
   },
   {
@@ -14251,7 +14279,7 @@
   },
   {
    "s": "behavioral-design-estado-disciplina",
-   "t": "tendencias-diseno-innovacion",
+   "t": "valor-diseno-innovacion-negocio",
    "k": "wikilink",
    "recip": true
   },
@@ -14335,6 +14363,18 @@
   },
   {
    "s": "conducta-humano-ia",
+   "t": "ia-trabajo-diseno",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "conducta-humano-ia",
+   "t": "interfaces-decision-usuario",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "conducta-humano-ia",
    "t": "material-visual-venta-consultiva",
    "k": "wikilink",
    "recip": true
@@ -14366,12 +14406,6 @@
   {
    "s": "conducta-humano-ia",
    "t": "seguros-comportamiento-mundo-peru",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "conducta-humano-ia",
-   "t": "tendencias-diseno-innovacion",
    "k": "wikilink",
    "recip": true
   },
@@ -14408,6 +14442,12 @@
   {
    "s": "convergencia-psicologia-economia-ia",
    "t": "futuro-asesores-seguros-venta-digital",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "convergencia-psicologia-economia-ia",
+   "t": "interfaces-decision-usuario",
    "k": "wikilink",
    "recip": true
   },
@@ -14454,12 +14494,6 @@
    "recip": true
   },
   {
-   "s": "convergencia-psicologia-economia-ia",
-   "t": "tendencias-diseno-innovacion",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
    "s": "diseno-espacios-ciudad",
    "t": "diseno-sostenibilidad-circularidad",
    "k": "wikilink",
@@ -14491,13 +14525,19 @@
   },
   {
    "s": "diseno-estrategico-organizacional",
-   "t": "innovacion-evidencia",
+   "t": "mercado-diseno-innovacion",
    "k": "wikilink",
    "recip": true
   },
   {
    "s": "diseno-estrategico-organizacional",
    "t": "tendencias-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "diseno-estrategico-organizacional",
+   "t": "valor-diseno-innovacion-negocio",
    "k": "wikilink",
    "recip": true
   },
@@ -14510,6 +14550,24 @@
   {
    "s": "diseno-producto-digital",
    "t": "diseno-servicios-politicas-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "ia-trabajo-diseno",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "interfaces-decision-usuario",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "mercado-diseno-innovacion",
    "k": "wikilink",
    "recip": true
   },
@@ -14534,6 +14592,12 @@
   {
    "s": "diseno-producto-digital",
    "t": "tendencias-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "diseno-producto-digital",
+   "t": "valor-diseno-innovacion-negocio",
    "k": "wikilink",
    "recip": true
   },
@@ -14582,6 +14646,12 @@
   {
    "s": "diseno-servicios-politicas-salud",
    "t": "diseno-social-participativo",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "diseno-servicios-politicas-salud",
+   "t": "ia-trabajo-diseno",
    "k": "wikilink",
    "recip": true
   },
@@ -14653,13 +14723,13 @@
   },
   {
    "s": "evaluacion-calidad-agentes-conversacionales-ia",
-   "t": "seguros-comportamiento-mundo-peru",
+   "t": "interfaces-decision-usuario",
    "k": "wikilink",
    "recip": true
   },
   {
    "s": "evaluacion-calidad-agentes-conversacionales-ia",
-   "t": "tendencias-diseno-innovacion",
+   "t": "seguros-comportamiento-mundo-peru",
    "k": "wikilink",
    "recip": true
   },
@@ -14725,6 +14795,12 @@
   },
   {
    "s": "fenomenos-psicologicos",
+   "t": "interfaces-decision-usuario",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "fenomenos-psicologicos",
    "t": "lealtad-gamificacion-recompensas-retail",
    "k": "wikilink",
    "recip": true
@@ -14760,14 +14836,14 @@
    "recip": true
   },
   {
-   "s": "fenomenos-psicologicos",
-   "t": "tendencias-diseno-innovacion",
+   "s": "futuro-asesores-seguros-venta-digital",
+   "t": "convergencia-psicologia-economia-ia",
    "k": "wikilink",
    "recip": true
   },
   {
    "s": "futuro-asesores-seguros-venta-digital",
-   "t": "convergencia-psicologia-economia-ia",
+   "t": "interfaces-decision-usuario",
    "k": "wikilink",
    "recip": true
   },
@@ -14809,12 +14885,6 @@
   },
   {
    "s": "futuro-asesores-seguros-venta-digital",
-   "t": "tendencias-diseno-innovacion",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "futuro-asesores-seguros-venta-digital",
    "t": "transicion-venta-fria-a-opt-in",
    "k": "wikilink",
    "recip": true
@@ -14828,6 +14898,12 @@
   {
    "s": "glosario-seguro-salud-peru",
    "t": "glosario-seguro-vida-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "glosario-seguro-salud-peru",
+   "t": "interfaces-decision-usuario",
    "k": "wikilink",
    "recip": true
   },
@@ -14856,14 +14932,14 @@
    "recip": true
   },
   {
-   "s": "glosario-seguro-salud-peru",
-   "t": "tendencias-diseno-innovacion",
+   "s": "glosario-seguro-vida-peru",
+   "t": "glosario-seguro-salud-peru",
    "k": "wikilink",
    "recip": true
   },
   {
    "s": "glosario-seguro-vida-peru",
-   "t": "glosario-seguro-salud-peru",
+   "t": "interfaces-decision-usuario",
    "k": "wikilink",
    "recip": true
   },
@@ -14886,20 +14962,152 @@
    "recip": true
   },
   {
-   "s": "glosario-seguro-vida-peru",
+   "s": "ia-trabajo-diseno",
+   "t": "conducta-humano-ia",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "ia-trabajo-diseno",
+   "t": "diseno-producto-digital",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "ia-trabajo-diseno",
+   "t": "diseno-servicios-politicas-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "ia-trabajo-diseno",
+   "t": "interfaces-decision-usuario",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "ia-trabajo-diseno",
+   "t": "mercado-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "ia-trabajo-diseno",
+   "t": "modelo-personas-sinteticas",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "ia-trabajo-diseno",
    "t": "tendencias-diseno-innovacion",
    "k": "wikilink",
    "recip": true
   },
   {
-   "s": "innovacion-evidencia",
-   "t": "diseno-estrategico-organizacional",
+   "s": "ia-trabajo-diseno",
+   "t": "valor-diseno-innovacion-negocio",
    "k": "wikilink",
    "recip": true
   },
   {
    "s": "innovacion-evidencia",
    "t": "tendencias-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "interfaces-decision-usuario",
+   "t": "conducta-humano-ia",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "interfaces-decision-usuario",
+   "t": "convergencia-psicologia-economia-ia",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "interfaces-decision-usuario",
+   "t": "diseno-producto-digital",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "interfaces-decision-usuario",
+   "t": "evaluacion-calidad-agentes-conversacionales-ia",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "interfaces-decision-usuario",
+   "t": "fenomenos-psicologicos",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "interfaces-decision-usuario",
+   "t": "futuro-asesores-seguros-venta-digital",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "interfaces-decision-usuario",
+   "t": "glosario-seguro-salud-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "interfaces-decision-usuario",
+   "t": "glosario-seguro-vida-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "interfaces-decision-usuario",
+   "t": "ia-trabajo-diseno",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "interfaces-decision-usuario",
+   "t": "material-visual-venta-consultiva",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "interfaces-decision-usuario",
+   "t": "mercado-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "interfaces-decision-usuario",
+   "t": "modelo-salud-ia-farmacias-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "interfaces-decision-usuario",
+   "t": "seguros-comportamiento-mundo-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "interfaces-decision-usuario",
+   "t": "tendencias-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "interfaces-decision-usuario",
+   "t": "transicion-venta-fria-a-opt-in",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "interfaces-decision-usuario",
+   "t": "valor-diseno-innovacion-negocio",
    "k": "wikilink",
    "recip": true
   },
@@ -14929,7 +15137,7 @@
   },
   {
    "s": "lealtad-gamificacion-recompensas-retail",
-   "t": "tendencias-diseno-innovacion",
+   "t": "valor-diseno-innovacion-negocio",
    "k": "wikilink",
    "recip": true
   },
@@ -14965,6 +15173,12 @@
   },
   {
    "s": "material-visual-venta-consultiva",
+   "t": "interfaces-decision-usuario",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "material-visual-venta-consultiva",
    "t": "mecanismos-seguros-salud",
    "k": "wikilink",
    "recip": true
@@ -14978,12 +15192,6 @@
   {
    "s": "material-visual-venta-consultiva",
    "t": "seguros-comportamiento-mundo-peru",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "material-visual-venta-consultiva",
-   "t": "tendencias-diseno-innovacion",
    "k": "wikilink",
    "recip": true
   },
@@ -15055,6 +15263,12 @@
   },
   {
    "s": "mecanismos-seguros-salud",
+   "t": "mercado-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mecanismos-seguros-salud",
    "t": "modelo-salud-ia-farmacias-peru",
    "k": "wikilink",
    "recip": true
@@ -15096,8 +15310,62 @@
    "recip": true
   },
   {
-   "s": "mecanismos-seguros-salud",
+   "s": "mercado-diseno-innovacion",
+   "t": "diseno-estrategico-organizacional",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mercado-diseno-innovacion",
+   "t": "diseno-producto-digital",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mercado-diseno-innovacion",
+   "t": "ia-trabajo-diseno",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mercado-diseno-innovacion",
+   "t": "interfaces-decision-usuario",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mercado-diseno-innovacion",
+   "t": "mecanismos-seguros-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mercado-diseno-innovacion",
+   "t": "proyecto-back-to-basics-ffvv-vida",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mercado-diseno-innovacion",
+   "t": "seguros-comportamiento-mundo-peru",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mercado-diseno-innovacion",
    "t": "tendencias-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mercado-diseno-innovacion",
+   "t": "valor-diseno-innovacion-negocio",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "mercado-diseno-innovacion",
+   "t": "venta-vida-digital-hibrida-latam",
    "k": "wikilink",
    "recip": true
   },
@@ -15127,6 +15395,12 @@
   },
   {
    "s": "modelo-personas-sinteticas",
+   "t": "ia-trabajo-diseno",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "modelo-personas-sinteticas",
    "t": "rentabilidad-modelos-seguros",
    "k": "wikilink",
    "recip": true
@@ -15139,7 +15413,7 @@
   },
   {
    "s": "modelo-personas-sinteticas",
-   "t": "tendencias-diseno-innovacion",
+   "t": "valor-diseno-innovacion-negocio",
    "k": "wikilink",
    "recip": true
   },
@@ -15169,6 +15443,12 @@
   },
   {
    "s": "modelo-salud-ia-farmacias-peru",
+   "t": "interfaces-decision-usuario",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "modelo-salud-ia-farmacias-peru",
    "t": "mecanismos-seguros-salud",
    "k": "wikilink",
    "recip": true
@@ -15182,12 +15462,6 @@
   {
    "s": "modelo-salud-ia-farmacias-peru",
    "t": "seguros-comportamiento-mundo-peru",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "modelo-salud-ia-farmacias-peru",
-   "t": "tendencias-diseno-innovacion",
    "k": "wikilink",
    "recip": true
   },
@@ -15319,19 +15593,25 @@
   },
   {
    "s": "proyecto-back-to-basics-ffvv-vida",
+   "t": "mercado-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "proyecto-back-to-basics-ffvv-vida",
    "t": "seguros-comportamiento-mundo-peru",
    "k": "wikilink",
    "recip": true
   },
   {
    "s": "proyecto-back-to-basics-ffvv-vida",
-   "t": "tendencias-diseno-innovacion",
+   "t": "transicion-venta-fria-a-opt-in",
    "k": "wikilink",
    "recip": true
   },
   {
    "s": "proyecto-back-to-basics-ffvv-vida",
-   "t": "transicion-venta-fria-a-opt-in",
+   "t": "valor-diseno-innovacion-negocio",
    "k": "wikilink",
    "recip": true
   },
@@ -15565,6 +15845,12 @@
   },
   {
    "s": "seguros-comportamiento-mundo-peru",
+   "t": "interfaces-decision-usuario",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
    "t": "material-visual-venta-consultiva",
    "k": "wikilink",
    "recip": true
@@ -15572,6 +15858,12 @@
   {
    "s": "seguros-comportamiento-mundo-peru",
    "t": "mecanismos-seguros-salud",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "mercado-diseno-innovacion",
    "k": "wikilink",
    "recip": true
   },
@@ -15613,12 +15905,6 @@
   },
   {
    "s": "seguros-comportamiento-mundo-peru",
-   "t": "tendencias-diseno-innovacion",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "seguros-comportamiento-mundo-peru",
    "t": "transicion-venta-fria-a-opt-in",
    "k": "wikilink",
    "recip": true
@@ -15626,24 +15912,6 @@
   {
    "s": "seguros-comportamiento-mundo-peru",
    "t": "venta-vida-digital-hibrida-latam",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
-   "t": "behavioral-design-estado-disciplina",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
-   "t": "conducta-humano-ia",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
-   "t": "convergencia-psicologia-economia-ia",
    "k": "wikilink",
    "recip": true
   },
@@ -15691,31 +15959,7 @@
   },
   {
    "s": "tendencias-diseno-innovacion",
-   "t": "evaluacion-calidad-agentes-conversacionales-ia",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
-   "t": "fenomenos-psicologicos",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
-   "t": "futuro-asesores-seguros-venta-digital",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
-   "t": "glosario-seguro-salud-peru",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
-   "t": "glosario-seguro-vida-peru",
+   "t": "ia-trabajo-diseno",
    "k": "wikilink",
    "recip": true
   },
@@ -15727,55 +15971,19 @@
   },
   {
    "s": "tendencias-diseno-innovacion",
-   "t": "lealtad-gamificacion-recompensas-retail",
+   "t": "interfaces-decision-usuario",
    "k": "wikilink",
    "recip": true
   },
   {
    "s": "tendencias-diseno-innovacion",
-   "t": "material-visual-venta-consultiva",
+   "t": "mercado-diseno-innovacion",
    "k": "wikilink",
    "recip": true
   },
   {
    "s": "tendencias-diseno-innovacion",
-   "t": "mecanismos-seguros-salud",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
-   "t": "modelo-personas-sinteticas",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
-   "t": "modelo-salud-ia-farmacias-peru",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
-   "t": "proyecto-back-to-basics-ffvv-vida",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
-   "t": "seguros-comportamiento-mundo-peru",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
-   "t": "transicion-venta-fria-a-opt-in",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
-   "t": "venta-vida-digital-hibrida-latam",
+   "t": "valor-diseno-innovacion-negocio",
    "k": "wikilink",
    "recip": true
   },
@@ -15787,6 +15995,12 @@
   },
   {
    "s": "transicion-venta-fria-a-opt-in",
+   "t": "interfaces-decision-usuario",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "transicion-venta-fria-a-opt-in",
    "t": "material-visual-venta-consultiva",
    "k": "wikilink",
    "recip": true
@@ -15804,7 +16018,61 @@
    "recip": true
   },
   {
-   "s": "transicion-venta-fria-a-opt-in",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "behavioral-design-estado-disciplina",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "diseno-estrategico-organizacional",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "diseno-producto-digital",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "ia-trabajo-diseno",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "interfaces-decision-usuario",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "lealtad-gamificacion-recompensas-retail",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "mercado-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "modelo-personas-sinteticas",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "proyecto-back-to-basics-ffvv-vida",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
    "t": "tendencias-diseno-innovacion",
    "k": "wikilink",
    "recip": true
@@ -15823,6 +16091,12 @@
   },
   {
    "s": "venta-vida-digital-hibrida-latam",
+   "t": "mercado-diseno-innovacion",
+   "k": "wikilink",
+   "recip": true
+  },
+  {
+   "s": "venta-vida-digital-hibrida-latam",
    "t": "proyecto-back-to-basics-ffvv-vida",
    "k": "wikilink",
    "recip": true
@@ -15830,12 +16104,6 @@
   {
    "s": "venta-vida-digital-hibrida-latam",
    "t": "seguros-comportamiento-mundo-peru",
-   "k": "wikilink",
-   "recip": true
-  },
-  {
-   "s": "venta-vida-digital-hibrida-latam",
-   "t": "tendencias-diseno-innovacion",
    "k": "wikilink",
    "recip": true
   },
@@ -15910,6 +16178,11 @@
    "k": "deriva"
   },
   {
+   "s": "interfaces-decision-usuario",
+   "t": "F-1",
+   "k": "cita"
+  },
+  {
    "s": "modelo-personas-sinteticas",
    "t": "F-1",
    "k": "cita"
@@ -15920,13 +16193,13 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-1",
+   "s": "seguros-comportamiento-mundo-peru",
+   "t": "F-2",
    "k": "cita"
   },
   {
-   "s": "seguros-comportamiento-mundo-peru",
-   "t": "F-2",
+   "s": "interfaces-decision-usuario",
+   "t": "F-3",
    "k": "cita"
   },
   {
@@ -15936,11 +16209,6 @@
   },
   {
    "s": "seguros-comportamiento-mundo-peru",
-   "t": "F-3",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
    "t": "F-3",
    "k": "cita"
   },
@@ -15965,6 +16233,11 @@
    "k": "cita"
   },
   {
+   "s": "interfaces-decision-usuario",
+   "t": "F-6",
+   "k": "cita"
+  },
+  {
    "s": "proyecto-back-to-basics-ffvv-vida",
    "t": "F-6",
    "k": "cita"
@@ -15975,17 +16248,12 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-6",
-   "k": "cita"
-  },
-  {
-   "s": "proyecto-back-to-basics-ffvv-vida",
+   "s": "interfaces-decision-usuario",
    "t": "F-7",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "proyecto-back-to-basics-ffvv-vida",
    "t": "F-7",
    "k": "cita"
   },
@@ -16005,17 +16273,17 @@
    "k": "cita"
   },
   {
+   "s": "interfaces-decision-usuario",
+   "t": "F-9",
+   "k": "cita"
+  },
+  {
    "s": "proyecto-back-to-basics-ffvv-vida",
    "t": "F-9",
    "k": "cita"
   },
   {
    "s": "seguros-comportamiento-mundo-peru",
-   "t": "F-9",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
    "t": "F-9",
    "k": "cita"
   },
@@ -16030,12 +16298,12 @@
    "k": "cita"
   },
   {
-   "s": "proyecto-back-to-basics-ffvv-vida",
+   "s": "interfaces-decision-usuario",
    "t": "F-10",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "proyecto-back-to-basics-ffvv-vida",
    "t": "F-10",
    "k": "cita"
   },
@@ -16090,7 +16358,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-16",
    "k": "cita"
   },
@@ -16130,7 +16398,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-17",
    "k": "cita"
   },
@@ -16145,7 +16413,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-18",
    "k": "cita"
   },
@@ -16165,7 +16433,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-19",
    "k": "cita"
   },
@@ -16185,7 +16453,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-20",
    "k": "cita"
   },
@@ -16225,7 +16493,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-21",
    "k": "cita"
   },
@@ -16365,7 +16633,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-44",
    "k": "cita"
   },
@@ -16410,22 +16678,22 @@
    "k": "cita"
   },
   {
-   "s": "modelo-salud-ia-farmacias-peru",
-   "t": "F-60",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-60",
    "k": "cita"
   },
   {
    "s": "modelo-salud-ia-farmacias-peru",
+   "t": "F-60",
+   "k": "cita"
+  },
+  {
+   "s": "interfaces-decision-usuario",
    "t": "F-61",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "modelo-salud-ia-farmacias-peru",
    "t": "F-61",
    "k": "cita"
   },
@@ -16620,17 +16888,17 @@
    "k": "cita"
   },
   {
+   "s": "interfaces-decision-usuario",
+   "t": "F-100",
+   "k": "cita"
+  },
+  {
    "s": "mecanismos-seguros-salud",
    "t": "F-100",
    "k": "cita"
   },
   {
    "s": "salud-colectiva-que-funciona",
-   "t": "F-100",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
    "t": "F-100",
    "k": "cita"
   },
@@ -16740,13 +17008,18 @@
    "k": "cita"
   },
   {
+   "s": "interfaces-decision-usuario",
+   "t": "F-119",
+   "k": "cita"
+  },
+  {
    "s": "material-visual-venta-consultiva",
    "t": "F-119",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-119",
+   "s": "interfaces-decision-usuario",
+   "t": "F-120",
    "k": "cita"
   },
   {
@@ -16755,8 +17028,8 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-120",
+   "s": "interfaces-decision-usuario",
+   "t": "F-121",
    "k": "cita"
   },
   {
@@ -16765,8 +17038,8 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-121",
+   "s": "interfaces-decision-usuario",
+   "t": "F-122",
    "k": "cita"
   },
   {
@@ -16775,8 +17048,8 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-122",
+   "s": "interfaces-decision-usuario",
+   "t": "F-123",
    "k": "cita"
   },
   {
@@ -16785,8 +17058,8 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-123",
+   "s": "interfaces-decision-usuario",
+   "t": "F-124",
    "k": "cita"
   },
   {
@@ -16796,11 +17069,6 @@
   },
   {
    "s": "proyecto-back-to-basics-ffvv-vida",
-   "t": "F-124",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
    "t": "F-124",
    "k": "cita"
   },
@@ -16890,7 +17158,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-141",
    "k": "cita"
   },
@@ -16900,7 +17168,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-142",
    "k": "cita"
   },
@@ -16910,7 +17178,12 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
+   "t": "F-143",
+   "k": "cita"
+  },
+  {
+   "s": "interfaces-decision-usuario",
    "t": "F-143",
    "k": "cita"
   },
@@ -16920,7 +17193,12 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
+   "t": "F-144",
+   "k": "cita"
+  },
+  {
+   "s": "interfaces-decision-usuario",
    "t": "F-144",
    "k": "cita"
   },
@@ -16945,7 +17223,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-147",
    "k": "cita"
   },
@@ -16955,7 +17233,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-148",
    "k": "cita"
   },
@@ -16970,7 +17248,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-150",
    "k": "cita"
   },
@@ -16990,7 +17268,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-153",
    "k": "cita"
   },
@@ -17000,7 +17278,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-154",
    "k": "cita"
   },
@@ -17015,7 +17293,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-156",
    "k": "cita"
   },
@@ -17035,7 +17313,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-159",
    "k": "cita"
   },
@@ -17115,6 +17393,11 @@
    "k": "cita"
   },
   {
+   "s": "interfaces-decision-usuario",
+   "t": "F-175",
+   "k": "cita"
+  },
+  {
    "s": "material-visual-venta-consultiva",
    "t": "F-175",
    "k": "cita"
@@ -17125,17 +17408,12 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-175",
-   "k": "cita"
-  },
-  {
-   "s": "material-visual-venta-consultiva",
+   "s": "interfaces-decision-usuario",
    "t": "F-176",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "material-visual-venta-consultiva",
    "t": "F-176",
    "k": "cita"
   },
@@ -17365,12 +17643,12 @@
    "k": "cita"
   },
   {
-   "s": "proyecto-back-to-basics-ffvv-vida",
+   "s": "interfaces-decision-usuario",
    "t": "F-220",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "proyecto-back-to-basics-ffvv-vida",
    "t": "F-220",
    "k": "cita"
   },
@@ -17380,12 +17658,12 @@
    "k": "cita"
   },
   {
-   "s": "proyecto-back-to-basics-ffvv-vida",
+   "s": "interfaces-decision-usuario",
    "t": "F-221",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "proyecto-back-to-basics-ffvv-vida",
    "t": "F-221",
    "k": "cita"
   },
@@ -17395,12 +17673,12 @@
    "k": "cita"
   },
   {
-   "s": "proyecto-back-to-basics-ffvv-vida",
+   "s": "interfaces-decision-usuario",
    "t": "F-222",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "proyecto-back-to-basics-ffvv-vida",
    "t": "F-222",
    "k": "cita"
   },
@@ -17410,12 +17688,12 @@
    "k": "cita"
   },
   {
-   "s": "proyecto-back-to-basics-ffvv-vida",
+   "s": "interfaces-decision-usuario",
    "t": "F-223",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "proyecto-back-to-basics-ffvv-vida",
    "t": "F-223",
    "k": "cita"
   },
@@ -17425,12 +17703,12 @@
    "k": "cita"
   },
   {
-   "s": "proyecto-back-to-basics-ffvv-vida",
+   "s": "interfaces-decision-usuario",
    "t": "F-224",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "proyecto-back-to-basics-ffvv-vida",
    "t": "F-224",
    "k": "cita"
   },
@@ -17440,12 +17718,12 @@
    "k": "cita"
   },
   {
-   "s": "proyecto-back-to-basics-ffvv-vida",
+   "s": "interfaces-decision-usuario",
    "t": "F-225",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "proyecto-back-to-basics-ffvv-vida",
    "t": "F-225",
    "k": "cita"
   },
@@ -17465,13 +17743,18 @@
    "k": "cita"
   },
   {
+   "s": "interfaces-decision-usuario",
+   "t": "F-228",
+   "k": "cita"
+  },
+  {
    "s": "proyecto-back-to-basics-ffvv-vida",
    "t": "F-228",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-228",
+   "s": "interfaces-decision-usuario",
+   "t": "F-229",
    "k": "cita"
   },
   {
@@ -17480,17 +17763,12 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-229",
-   "k": "cita"
-  },
-  {
-   "s": "proyecto-back-to-basics-ffvv-vida",
+   "s": "interfaces-decision-usuario",
    "t": "F-230",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "proyecto-back-to-basics-ffvv-vida",
    "t": "F-230",
    "k": "cita"
   },
@@ -17500,7 +17778,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-231",
    "k": "cita"
   },
@@ -17535,8 +17813,8 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
-   "t": "F-238",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-237",
    "k": "cita"
   },
   {
@@ -17545,8 +17823,8 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
-   "t": "F-239",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-238",
    "k": "cita"
   },
   {
@@ -17555,7 +17833,12 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-239",
+   "k": "cita"
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-240",
    "k": "cita"
   },
@@ -17570,7 +17853,17 @@
    "k": "cita"
   },
   {
+   "s": "interfaces-decision-usuario",
+   "t": "F-241",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
+   "t": "F-241",
+   "k": "cita"
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-241",
    "k": "cita"
   },
@@ -17580,7 +17873,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-242",
    "k": "cita"
   },
@@ -17590,7 +17883,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-243",
    "k": "cita"
   },
@@ -17600,7 +17893,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-244",
    "k": "cita"
   },
@@ -17610,7 +17903,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-245",
    "k": "cita"
   },
@@ -17620,47 +17913,37 @@
    "k": "cita"
   },
   {
+   "s": "interfaces-decision-usuario",
+   "t": "F-246",
+   "k": "cita"
+  },
+  {
    "s": "palancas-captura-valor-seguros",
    "t": "F-246",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-246",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "interfaces-decision-usuario",
    "t": "F-247",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-247",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-248",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "interfaces-decision-usuario",
    "t": "F-249",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-249",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-250",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-251",
    "k": "cita"
   },
@@ -17675,12 +17958,12 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-252",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-253",
    "k": "cita"
   },
@@ -17690,17 +17973,17 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-254",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-255",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-256",
    "k": "cita"
   },
@@ -17715,52 +17998,52 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-257",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-258",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-259",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-259",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-260",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-261",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-262",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-263",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-264",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-265",
    "k": "cita"
   },
@@ -17775,12 +18058,7 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
-   "t": "F-266",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-266",
    "k": "cita"
   },
@@ -17790,37 +18068,22 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-267",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-267",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-268",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
-   "t": "F-268",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-268",
-   "k": "cita"
-  },
-  {
-   "s": "innovacion-evidencia",
+   "s": "ia-trabajo-diseno",
    "t": "F-269",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-269",
    "k": "cita"
   },
@@ -17830,7 +18093,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-270",
    "k": "cita"
   },
@@ -17840,42 +18103,32 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "ia-trabajo-diseno",
    "t": "F-271",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-271",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "interfaces-decision-usuario",
    "t": "F-272",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-272",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-273",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-274",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-274",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-275",
    "k": "cita"
   },
@@ -17885,37 +18138,37 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-276",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-277",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-277",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-278",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-279",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
-   "t": "F-280",
+   "s": "interfaces-decision-usuario",
+   "t": "F-279",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-279",
+   "k": "cita"
+  },
+  {
+   "s": "ia-trabajo-diseno",
    "t": "F-280",
    "k": "cita"
   },
@@ -17925,192 +18178,207 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-281",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-282",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-282",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-283",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-284",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-285",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-286",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-286",
+   "k": "cita"
+  },
+  {
+   "s": "ia-trabajo-diseno",
    "t": "F-287",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-288",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-289",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-290",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-291",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-292",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-293",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-294",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-295",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-295",
+   "k": "cita"
+  },
+  {
+   "s": "ia-trabajo-diseno",
    "t": "F-296",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-297",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
+   "t": "F-297",
+   "k": "cita"
+  },
+  {
+   "s": "ia-trabajo-diseno",
    "t": "F-298",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-299",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-300",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-301",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-301",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-302",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-303",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-304",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-305",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-306",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-307",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-308",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-308",
+   "k": "cita"
+  },
+  {
+   "s": "ia-trabajo-diseno",
    "t": "F-309",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-309",
+   "k": "cita"
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-310",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-311",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-312",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-313",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-314",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-315",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-316",
    "k": "cita"
   },
@@ -18120,67 +18388,67 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-317",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "mercado-diseno-innovacion",
    "t": "F-318",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-318",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-319",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-320",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-321",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-322",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-323",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-324",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-325",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-326",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-327",
    "k": "cita"
   },
   {
    "s": "tendencias-diseno-innovacion",
+   "t": "F-328",
+   "k": "cita"
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-328",
    "k": "cita"
   },
@@ -18210,12 +18478,12 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-334",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-335",
    "k": "cita"
   },
@@ -18225,12 +18493,12 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-337",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-338",
    "k": "cita"
   },
@@ -18335,12 +18603,12 @@
    "k": "cita"
   },
   {
-   "s": "palancas-captura-valor-seguros",
+   "s": "interfaces-decision-usuario",
    "t": "F-357",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "palancas-captura-valor-seguros",
    "t": "F-357",
    "k": "cita"
   },
@@ -18455,7 +18723,7 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "interfaces-decision-usuario",
    "t": "F-380",
    "k": "cita"
   },
@@ -18470,62 +18738,42 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-381",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-381",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "interfaces-decision-usuario",
    "t": "F-382",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-382",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "interfaces-decision-usuario",
    "t": "F-383",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-383",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "interfaces-decision-usuario",
    "t": "F-384",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-384",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "interfaces-decision-usuario",
    "t": "F-385",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-385",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-386",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-386",
    "k": "cita"
   },
@@ -18535,17 +18783,17 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "diseno-servicios-politicas-salud",
    "t": "F-387",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-387",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-388",
    "k": "cita"
   },
@@ -18555,82 +18803,72 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-388",
+   "k": "cita"
+  },
+  {
+   "s": "ia-trabajo-diseno",
    "t": "F-389",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-389",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-390",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-390",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-391",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-391",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-392",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "diseno-servicios-politicas-salud",
    "t": "F-393",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-393",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "diseno-servicios-politicas-salud",
    "t": "F-394",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-394",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-394",
+   "k": "cita"
+  },
+  {
+   "s": "diseno-servicios-politicas-salud",
    "t": "F-395",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-395",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-396",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-396",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-397",
    "k": "cita"
   },
@@ -18640,7 +18878,12 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-397",
+   "k": "cita"
+  },
+  {
+   "s": "mercado-diseno-innovacion",
    "t": "F-398",
    "k": "cita"
   },
@@ -18650,7 +18893,12 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
+   "t": "F-399",
+   "k": "cita"
+  },
+  {
+   "s": "interfaces-decision-usuario",
    "t": "F-399",
    "k": "cita"
   },
@@ -18660,12 +18908,12 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-400",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-400",
    "k": "cita"
   },
@@ -18675,7 +18923,7 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-401",
    "k": "cita"
   },
@@ -18685,17 +18933,12 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-402",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-402",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "interfaces-decision-usuario",
    "t": "F-403",
    "k": "cita"
   },
@@ -18705,7 +18948,7 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-404",
    "k": "cita"
   },
@@ -18715,27 +18958,32 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-404",
+   "k": "cita"
+  },
+  {
+   "s": "ia-trabajo-diseno",
    "t": "F-405",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-405",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-406",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-406",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
+   "t": "F-407",
+   "k": "cita"
+  },
+  {
+   "s": "interfaces-decision-usuario",
    "t": "F-407",
    "k": "cita"
   },
@@ -18745,12 +18993,17 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-407",
+   "k": "cita"
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-408",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-409",
    "k": "cita"
   },
@@ -18760,167 +19013,132 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-410",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-411",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-411",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-412",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-412",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-413",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-414",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-414",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-415",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-415",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-416",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-416",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-417",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-417",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-418",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-418",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-419",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-419",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-420",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-421",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "mercado-diseno-innovacion",
+   "t": "F-421",
+   "k": "cita"
+  },
+  {
+   "s": "mercado-diseno-innovacion",
    "t": "F-422",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-422",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-423",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-423",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-424",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-425",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-425",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-425",
+   "k": "cita"
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-426",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-427",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-428",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "mercado-diseno-innovacion",
    "t": "F-428",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-428",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "mercado-diseno-innovacion",
    "t": "F-429",
    "k": "cita"
   },
@@ -18930,18 +19148,13 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
-   "t": "F-430",
-   "k": "cita"
-  },
-  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-430",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
-   "t": "F-431",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-430",
    "k": "cita"
   },
   {
@@ -18950,8 +19163,8 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
-   "t": "F-432",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-431",
    "k": "cita"
   },
   {
@@ -18960,18 +19173,13 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
-   "t": "F-433",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-432",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-433",
-   "k": "cita"
-  },
-  {
-   "s": "innovacion-evidencia",
-   "t": "F-434",
    "k": "cita"
   },
   {
@@ -18980,18 +19188,13 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
-   "t": "F-435",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-434",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-435",
-   "k": "cita"
-  },
-  {
-   "s": "innovacion-evidencia",
-   "t": "F-436",
    "k": "cita"
   },
   {
@@ -19000,18 +19203,13 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
-   "t": "F-437",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-436",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-437",
-   "k": "cita"
-  },
-  {
-   "s": "innovacion-evidencia",
-   "t": "F-438",
    "k": "cita"
   },
   {
@@ -19020,8 +19218,8 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
-   "t": "F-439",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-438",
    "k": "cita"
   },
   {
@@ -19030,8 +19228,8 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
-   "t": "F-440",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-439",
    "k": "cita"
   },
   {
@@ -19040,7 +19238,12 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-440",
+   "k": "cita"
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-441",
    "k": "cita"
   },
@@ -19050,17 +19253,17 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
-   "t": "F-442",
-   "k": "cita"
-  },
-  {
-   "s": "innovacion-evidencia",
-   "t": "F-442",
-   "k": "cita"
-  },
-  {
    "s": "mecanismos-seguros-salud",
+   "t": "F-442",
+   "k": "cita"
+  },
+  {
+   "s": "mercado-diseno-innovacion",
+   "t": "F-442",
+   "k": "cita"
+  },
+  {
+   "s": "seguros-comportamiento-mundo-peru",
    "t": "F-442",
    "k": "cita"
   },
@@ -19070,28 +19273,23 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-442",
+   "k": "cita"
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-443",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
-   "t": "F-444",
-   "k": "cita"
-  },
-  {
-   "s": "innovacion-evidencia",
-   "t": "F-444",
-   "k": "cita"
-  },
-  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-444",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
-   "t": "F-445",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-444",
    "k": "cita"
   },
   {
@@ -19100,43 +19298,33 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-445",
+   "k": "cita"
+  },
+  {
+   "s": "mercado-diseno-innovacion",
    "t": "F-446",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-446",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-447",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-448",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
-   "t": "F-449",
-   "k": "cita"
-  },
-  {
    "s": "mecanismos-seguros-salud",
    "t": "F-449",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-449",
-   "k": "cita"
-  },
-  {
-   "s": "innovacion-evidencia",
-   "t": "F-450",
    "k": "cita"
   },
   {
@@ -19145,52 +19333,42 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-450",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "mercado-diseno-innovacion",
    "t": "F-451",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "mercado-diseno-innovacion",
    "t": "F-452",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-453",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-453",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "mercado-diseno-innovacion",
    "t": "F-454",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-454",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-454",
-   "k": "cita"
-  },
-  {
-   "s": "innovacion-evidencia",
+   "s": "mercado-diseno-innovacion",
    "t": "F-455",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "mercado-diseno-innovacion",
    "t": "F-456",
    "k": "cita"
   },
@@ -19200,32 +19378,22 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-457",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "mercado-diseno-innovacion",
    "t": "F-458",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "mercado-diseno-innovacion",
    "t": "F-459",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-459",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
-   "t": "F-460",
-   "k": "cita"
-  },
-  {
-   "s": "innovacion-evidencia",
+   "s": "mercado-diseno-innovacion",
    "t": "F-460",
    "k": "cita"
   },
@@ -19235,42 +19403,42 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-460",
+   "k": "cita"
+  },
+  {
+   "s": "mercado-diseno-innovacion",
    "t": "F-461",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "mercado-diseno-innovacion",
    "t": "F-462",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-462",
+   "k": "cita"
+  },
+  {
+   "s": "mercado-diseno-innovacion",
    "t": "F-463",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "mercado-diseno-innovacion",
    "t": "F-464",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-464",
-   "k": "cita"
-  },
-  {
-   "s": "innovacion-evidencia",
+   "s": "mercado-diseno-innovacion",
    "t": "F-465",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-465",
-   "k": "cita"
-  },
-  {
-   "s": "innovacion-evidencia",
+   "s": "mercado-diseno-innovacion",
    "t": "F-466",
    "k": "cita"
   },
@@ -19280,7 +19448,7 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "mercado-diseno-innovacion",
    "t": "F-467",
    "k": "cita"
   },
@@ -19290,7 +19458,7 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "mercado-diseno-innovacion",
    "t": "F-469",
    "k": "cita"
   },
@@ -19300,12 +19468,7 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
-   "t": "F-470",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-470",
    "k": "cita"
   },
@@ -19315,27 +19478,22 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "mercado-diseno-innovacion",
    "t": "F-471",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-471",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "mercado-diseno-innovacion",
    "t": "F-472",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-472",
+   "s": "ia-trabajo-diseno",
+   "t": "F-473",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "mercado-diseno-innovacion",
    "t": "F-473",
    "k": "cita"
   },
@@ -19345,27 +19503,17 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-474",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-474",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "interfaces-decision-usuario",
    "t": "F-475",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-475",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "interfaces-decision-usuario",
    "t": "F-476",
    "k": "cita"
   },
@@ -19390,17 +19538,12 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
-   "t": "F-481",
-   "k": "cita"
-  },
-  {
    "s": "mecanismos-seguros-salud",
    "t": "F-481",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-481",
    "k": "cita"
   },
@@ -19450,7 +19593,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-488",
    "k": "cita"
   },
@@ -19465,7 +19608,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-489",
    "k": "cita"
   },
@@ -19475,7 +19618,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-490",
    "k": "cita"
   },
@@ -19490,7 +19633,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-492",
    "k": "cita"
   },
@@ -19535,7 +19678,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-498",
    "k": "cita"
   },
@@ -19550,7 +19693,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-499",
    "k": "cita"
   },
@@ -19570,7 +19713,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-502",
    "k": "cita"
   },
@@ -19615,23 +19758,13 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
-   "t": "F-509",
-   "k": "cita"
-  },
-  {
    "s": "mecanismos-seguros-salud",
    "t": "F-509",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-509",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
-   "t": "F-510",
    "k": "cita"
   },
   {
@@ -19640,7 +19773,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-510",
    "k": "cita"
   },
@@ -19650,7 +19783,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-511",
    "k": "cita"
   },
@@ -19660,22 +19793,22 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-512",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-513",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-514",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-515",
    "k": "cita"
   },
@@ -19685,22 +19818,17 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "ia-trabajo-diseno",
    "t": "F-516",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-516",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-517",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-518",
    "k": "cita"
   },
@@ -19710,6 +19838,11 @@
    "k": "cita"
   },
   {
+   "s": "interfaces-decision-usuario",
+   "t": "F-519",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-519",
    "k": "cita"
@@ -19720,6 +19853,11 @@
    "k": "cita"
   },
   {
+   "s": "ia-trabajo-diseno",
+   "t": "F-520",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-520",
    "k": "cita"
@@ -19730,17 +19868,22 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-521",
    "k": "cita"
   },
   {
    "s": "tendencias-diseno-innovacion",
+   "t": "F-521",
+   "k": "cita"
+  },
+  {
+   "s": "ia-trabajo-diseno",
    "t": "F-522",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-523",
    "k": "cita"
   },
@@ -19750,13 +19893,23 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-524",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-525",
+   "k": "cita"
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-525",
+   "k": "cita"
+  },
+  {
+   "s": "mercado-diseno-innovacion",
+   "t": "F-526",
    "k": "cita"
   },
   {
@@ -19765,7 +19918,22 @@
    "k": "cita"
   },
   {
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-526",
+   "k": "cita"
+  },
+  {
+   "s": "mercado-diseno-innovacion",
+   "t": "F-527",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
+   "t": "F-527",
+   "k": "cita"
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-527",
    "k": "cita"
   },
@@ -19775,12 +19943,12 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
-   "t": "F-529",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-528",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "mercado-diseno-innovacion",
    "t": "F-529",
    "k": "cita"
   },
@@ -19790,117 +19958,87 @@
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-529",
+   "k": "cita"
+  },
+  {
+   "s": "mercado-diseno-innovacion",
    "t": "F-530",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-530",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "mercado-diseno-innovacion",
    "t": "F-531",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-531",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "mercado-diseno-innovacion",
    "t": "F-532",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-532",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-533",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-533",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-534",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-534",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-535",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-535",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-536",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-536",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-537",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-537",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-538",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
-   "t": "F-538",
-   "k": "cita"
-  },
-  {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-539",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-540",
    "k": "cita"
   },
   {
    "s": "tendencias-diseno-innovacion",
-   "t": "F-540",
-   "k": "cita"
-  },
-  {
-   "s": "diseno-producto-digital",
    "t": "F-541",
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-541",
    "k": "cita"
   },
@@ -20450,7 +20588,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-634",
    "k": "cita"
   },
@@ -20700,7 +20838,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "interfaces-decision-usuario",
    "t": "F-680",
    "k": "cita"
   },
@@ -21725,6 +21863,11 @@
    "k": "cita"
   },
   {
+   "s": "interfaces-decision-usuario",
+   "t": "F-876",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-876",
    "k": "cita"
@@ -21751,6 +21894,11 @@
   },
   {
    "s": "diseno-producto-digital",
+   "t": "F-880",
+   "k": "cita"
+  },
+  {
+   "s": "interfaces-decision-usuario",
    "t": "F-880",
    "k": "cita"
   },
@@ -21805,7 +21953,7 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "ia-trabajo-diseno",
    "t": "F-888",
    "k": "cita"
   },
@@ -22065,7 +22213,7 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "ia-trabajo-diseno",
    "t": "F-936",
    "k": "cita"
   },
@@ -22075,22 +22223,22 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "ia-trabajo-diseno",
    "t": "F-937",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "ia-trabajo-diseno",
    "t": "F-938",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "ia-trabajo-diseno",
    "t": "F-939",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "ia-trabajo-diseno",
    "t": "F-940",
    "k": "cita"
   },
@@ -22720,17 +22868,17 @@
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "mercado-diseno-innovacion",
    "t": "F-1057",
    "k": "cita"
   },
   {
-   "s": "innovacion-evidencia",
+   "s": "mercado-diseno-innovacion",
    "t": "F-1058",
    "k": "cita"
   },
   {
-   "s": "diseno-producto-digital",
+   "s": "ia-trabajo-diseno",
    "t": "F-1059",
    "k": "cita"
   },
@@ -23010,6 +23158,11 @@
    "k": "cita"
   },
   {
+   "s": "mercado-diseno-innovacion",
+   "t": "F-1111",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-1111",
    "k": "cita"
@@ -23140,7 +23293,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-1138",
    "k": "cita"
   },
@@ -23150,7 +23303,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-1139",
    "k": "cita"
   },
@@ -23160,7 +23313,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-1140",
    "k": "cita"
   },
@@ -23175,7 +23328,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-1142",
    "k": "cita"
   },
@@ -23215,7 +23368,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-1149",
    "k": "cita"
   },
@@ -23245,7 +23398,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "mercado-diseno-innovacion",
    "t": "F-1154",
    "k": "cita"
   },
@@ -23400,7 +23553,7 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "ia-trabajo-diseno",
    "t": "F-1183",
    "k": "cita"
   },
@@ -23720,6 +23873,11 @@
    "k": "cita"
   },
   {
+   "s": "mercado-diseno-innovacion",
+   "t": "F-1300",
+   "k": "cita"
+  },
+  {
    "s": "tendencias-diseno-innovacion",
    "t": "F-1300",
    "k": "cita"
@@ -23730,13 +23888,33 @@
    "k": "cita"
   },
   {
-   "s": "tendencias-diseno-innovacion",
+   "s": "valor-diseno-innovacion-negocio",
+   "t": "F-1301",
+   "k": "cita"
+  },
+  {
+   "s": "ia-trabajo-diseno",
    "t": "F-1302",
    "k": "cita"
   },
   {
    "s": "tendencias-diseno-innovacion",
+   "t": "F-1302",
+   "k": "cita"
+  },
+  {
+   "s": "ia-trabajo-diseno",
    "t": "F-1303",
+   "k": "cita"
+  },
+  {
+   "s": "tendencias-diseno-innovacion",
+   "t": "F-1303",
+   "k": "cita"
+  },
+  {
+   "s": "ia-trabajo-diseno",
+   "t": "F-1304",
    "k": "cita"
   },
   {
@@ -23746,6 +23924,11 @@
   },
   {
    "s": "tendencias-diseno-innovacion",
+   "t": "F-1305",
+   "k": "cita"
+  },
+  {
+   "s": "valor-diseno-innovacion-negocio",
    "t": "F-1305",
    "k": "cita"
   },
@@ -31938,33 +32121,33 @@
      "?": 18,
      "E": 51
     },
-    "nodes": 36,
+    "nodes": 40,
     "outputs": 5,
-    "wikilinks": 278,
+    "wikilinks": 318,
     "derivaciones": 14,
     "fuentes_citadas_en_nodes": 1495,
     "diseno": {
      "hyp": {
       "parcial": 18,
       "cerrada sin veredicto": 2,
-      "abierta": 7,
+      "respaldada": 3,
       "refutada": 6,
-      "respaldada": 3
+      "abierta": 7
      },
      "rules": 22,
      "rules_cited": 22,
      "scale": {
       "🟢": 16,
-      "🟡": 10,
       "🔴": 15,
+      "🟡": 10,
       "⚔️": 4
      },
      "iterations": 10,
-     "lines": 1135,
+     "lines": 2438,
      "cites": 534
     },
     "fecha": "2026-12-31",
-    "commit": "1d19439",
+    "commit": "d0017d1",
     "fuente": "git"
    }
   ],
@@ -31972,20 +32155,20 @@
    "hyp": {
     "parcial": 18,
     "cerrada sin veredicto": 2,
-    "abierta": 7,
+    "respaldada": 3,
     "refutada": 6,
-    "respaldada": 3
+    "abierta": 7
    },
    "rules": 22,
    "rules_cited": 22,
    "scale": {
     "🟢": 16,
-    "🟡": 10,
     "🔴": 15,
+    "🟡": 10,
     "⚔️": 4
    },
    "iterations": 10,
-   "lines": 1135,
+   "lines": 2438,
    "iter_dates": [
     "2026-07-26",
     "2026-07-29",

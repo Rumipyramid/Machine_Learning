@@ -8,21 +8,21 @@
 
 | Capa | Cantidad | Detalle |
 |---|---|---|
-| Nodes (`_nodes/`) | 36 | 11,726 líneas |
+| Nodes (`_nodes/`) | 40 | 12,126 líneas |
 | Outputs (`_outputs/`) | 5 | derivan de nodes: 5 de 5 citan algún node |
 | Fuentes en el ledger | 1543 | 🟢A 492 · 🔵B 296 · 🟡C 378 · 🟠D 308 · 🔴E 51 · otras/sin clasificar 18 |
-| Aristas wikilink (node→node) | 278 | recíprocas: 278 de 278 (100%) |
+| Aristas wikilink (node→node) | 318 | recíprocas: 318 de 318 (100%) |
 | Fuentes citadas por ≥1 node | 1495 de 1543 | 97% del ledger; **48 viven solo en el ledger** |
-| Fuentes citadas por ≥2 nodes (transversales) | 268 | evidencia reutilizada entre temas |
+| Fuentes citadas por ≥2 nodes (transversales) | 242 | evidencia reutilizada entre temas |
 | **Grafo semántico** (relaciones extraídas) | 1227 de 1543 fuentes (80%) | 2527 relaciones · 139 barridos · detalle en `relaciones/RELACIONES.md` |
 | Componentes conexas del grafo de nodes | 1 | grafo conexo |
 
-## 2. Segundo cerebro de DISEÑO (`tendencias-diseno-innovacion` y sus nodos de dominio `diseno-*`, `innovacion-evidencia`)
+## 2. Segundo cerebro de DISEÑO (índice `tendencias-diseno-innovacion`, los cuatro nodos que lo heredaron y los nodos de dominio `diseno-*`)
 
 | Indicador | Valor | Cómo leerlo |
 |---|---|---|
 | Iteraciones de bitácora | 10 (2026-07-26, 2026-07-29, 2026-08-02, 2026-10-02, 2026-10-12, 2026-12-11) | cuántas veces se confrontó el node |
-| Tamaño | 1,135 líneas | crecimiento ≠ calidad; ver trazabilidad |
+| Tamaño | 2,438 líneas | crecimiento ≠ calidad; ver trazabilidad |
 | Fuentes citadas explícitamente | 534 | F-n individuales dentro del node |
 | …de rigor A/B | 275 (51%) | solidez de la base |
 | Hipótesis vivas | 36: abierta 7 · parcial 18 · respaldada 3 · refutada 6 · cerrada sin veredicto 2 | tablero §6 |
@@ -46,7 +46,7 @@
 | `evaluacion-calidad-agentes-conversacionales-ia` | 8 | 0.015 | ✅ |
 | `material-visual-venta-consultiva` | 8 | 0.015 | ✅ |
 | `mecanismos-seguros-salud` | 7 | 0.012 | ✅ |
-| `seguros-comportamiento-mundo-peru` | 5 | 0.008 | ✅ |
+| `seguros-comportamiento-mundo-peru` | 6 | 0.01 | ✅ |
 | `glosario-seguro-vida-peru` | 4 | 0.007 | ✅ |
 | `transicion-venta-fria-a-opt-in` | 4 | 0.007 | ✅ |
 | `glosario-seguro-salud-peru` | 3 | 0.006 | ✅ |
@@ -176,7 +176,7 @@
 | 2026-12-27 | `721ce4d` | 1468 | 36 | 5 | 278 | 1367 | 1135 | 7 | 29 | 22 |
 | 2026-12-28 | `89dcebe` | 1535 | 36 | 5 | 278 | 1433 | 1135 | 7 | 29 | 22 |
 | 2026-12-30 | `c02e3f9` | 1540 | 36 | 5 | 278 | 1436 | 1135 | 7 | 29 | 22 |
-| 2026-12-31 | `1d19439` | 1543 | 36 | 5 | 278 | 1495 | 1135 | 7 | 29 | 22 |
+| 2026-12-31 | `d0017d1` | 1543 | 40 | 5 | 318 | 1495 | 2438 | 7 | 29 | 22 |
 
 *(Se omiten los días sin cambio en estas columnas.)*
 
@@ -207,41 +207,45 @@
 
 | Node | Líneas | F-n citadas | A/B | Enlaces ent./sal. | Última modif. visible (git) | alma |
 |---|---|---|---|---|---|---|
-| `tendencias-diseno-innovacion` | 1135 | 290 | 146 | 25/25 | 2026-12-28 | 2026-12-28 v4.1 |
-| `diseno-producto-digital` | 829 | 163 | 73 | 6/6 | 2026-12-28 | 2026-12-28 v1.0 |
 | `fenomenos-psicologicos` | 589 | 126 | 121 | 11/11 | 2026-12-31 | 2026-12-31 v1.0 |
-| `convergencia-psicologia-economia-ia` | 269 | 125 | 53 | 14/14 | 2026-12-27 | 2026-12-27 v1.0 |
-| `conducta-humano-ia` | 380 | 111 | 56 | 12/12 | 2026-12-31 | 2026-12-31 v1.1 |
-| `diseno-estrategico-organizacional` | 238 | 81 | 35 | 3/3 | 2026-12-25 | 2026-12-25 v1.0 |
+| `convergencia-psicologia-economia-ia` | 269 | 125 | 53 | 14/14 | 2026-12-31 | 2026-12-31 v1.0 |
+| `conducta-humano-ia` | 380 | 111 | 56 | 13/13 | 2026-12-31 | 2026-12-31 v1.1 |
+| `interfaces-decision-usuario` | 404 | 100 | 77 | 16/16 | 2026-12-31 | 2026-12-31 v1.0 |
+| `valor-diseno-innovacion-negocio` | 696 | 92 | 37 | 10/10 | 2026-12-31 | 2026-12-31 v1.0 |
+| `ia-trabajo-diseno` | 703 | 90 | 30 | 8/8 | 2026-12-31 | 2026-12-31 v1.0 |
+| `diseno-estrategico-organizacional` | 239 | 81 | 35 | 4/4 | 2026-12-31 | 2026-12-31 v1.0 |
+| `diseno-producto-digital` | 194 | 80 | 44 | 10/10 | 2026-12-31 | 2026-12-31 v2.0 |
 | `fenomeno-el-nino-impacto-personas` | 506 | 80 | 52 | 6/6 | 2026-12-28 | 2026-12-28 v1.1 |
 | `conciencia-cuantica` | 352 | 72 | 36 | 3/3 | 2026-10-10 | 2026-10-10 v1.0 |
 | `mecanismos-seguros-salud` | 399 | 71 | 40 | 16/16 | 2026-12-31 | 2026-12-31 v1.2 |
-| `seguros-comportamiento-mundo-peru` | 527 | 69 | 35 | 21/21 | 2026-12-31 | 2026-12-31 v1.1 |
-| `innovacion-evidencia` | 329 | 55 | 22 | 2/2 | 2026-10-25 | 2026-10-25 v1.0 |
-| `modelo-salud-ia-farmacias-peru` | 708 | 55 | 36 | 8/8 | 2026-12-28 | 2026-12-28 v1.0 |
+| `seguros-comportamiento-mundo-peru` | 527 | 70 | 36 | 22/22 | 2026-12-31 | 2026-12-31 v1.1 |
+| `mercado-diseno-innovacion` | 409 | 66 | 23 | 10/10 | 2026-12-31 | 2026-12-31 v1.0 |
+| `tendencias-diseno-innovacion` | 226 | 58 | 29 | 12/12 | 2026-12-31 | 2026-12-31 v6.0 |
+| `modelo-salud-ia-farmacias-peru` | 708 | 55 | 36 | 8/8 | 2026-12-31 | 2026-12-31 v1.0 |
+| `diseno-servicios-politicas-salud` | 102 | 45 | 23 | 7/7 | 2026-12-31 | 2026-12-31 v1.0 |
 | `lealtad-gamificacion-recompensas-retail` | 230 | 45 | 17 | 5/5 | 2026-12-31 | 2026-12-31 v1.0 |
-| `diseno-servicios-politicas-salud` | 58 | 41 | 22 | 6/6 | 2026-12-25 | 2026-12-25 v1.0 |
 | `palancas-captura-valor-seguros` | 165 | 41 | 16 | 10/10 | 2026-12-31 | 2026-12-31 v1.1 |
 | `salud-colectiva-latam-mercado` | 218 | 40 | 8 | 6/6 | 2026-12-25 | 2026-12-25 v1.0 |
 | `transicion-venta-fria-a-opt-in` | 431 | 38 | 18 | 5/5 | 2026-12-31 | 2026-12-31 v1.0 |
 | `behavioral-design-estado-disciplina` | 389 | 37 | 30 | 14/14 | 2026-12-31 | 2026-12-31 v1.1 |
-| `proyecto-back-to-basics-ffvv-vida` | 987 | 34 | 30 | 15/15 | 2026-12-09 | 2026-12-09 v1.4 |
+| `proyecto-back-to-basics-ffvv-vida` | 987 | 34 | 30 | 16/16 | 2026-12-31 | 2026-12-31 v1.4 |
 | `salud-colectiva-que-funciona` | 191 | 34 | 22 | 5/5 | 2026-12-25 | 2026-12-25 v1.0 |
 | `carga-administrativa-seguros-salud` | 202 | 31 | 24 | 5/5 | 2026-12-26 | 2026-12-26 v1.0 |
-| `futuro-asesores-seguros-venta-digital` | 401 | 26 | 5 | 10/10 | 2026-12-25 | 2026-12-25 v1.0 |
-| `diseno-sostenibilidad-circularidad` | 67 | 23 | 13 | 4/4 | 2026-12-09 | 2026-12-09 v1.0 |
+| `futuro-asesores-seguros-venta-digital` | 401 | 26 | 5 | 10/10 | 2026-12-31 | 2026-12-31 v1.0 |
+| `diseno-sostenibilidad-circularidad` | 67 | 23 | 13 | 4/4 | 2026-12-31 | 2026-12-31 v1.0 |
 | `rentabilidad-modelos-seguros` | 105 | 22 | 7 | 9/9 | 2026-12-31 | 2026-12-31 v1.0 |
-| `evaluacion-calidad-agentes-conversacionales-ia` | 259 | 17 | 11 | 4/4 | 2026-12-09 | 2026-12-09 v1.0 |
-| `material-visual-venta-consultiva` | 382 | 17 | 12 | 10/10 | 2026-12-09 | 2026-12-09 v1.1 |
+| `evaluacion-calidad-agentes-conversacionales-ia` | 259 | 17 | 11 | 4/4 | 2026-12-31 | 2026-12-31 v1.0 |
+| `material-visual-venta-consultiva` | 382 | 17 | 12 | 10/10 | 2026-12-31 | 2026-12-31 v1.1 |
 | `retencion-cuentas-corporativas-salud` | 148 | 17 | 6 | 4/4 | 2026-12-25 | 2026-12-25 v1.0 |
-| `diseno-producto-fisico-industrial` | 58 | 16 | 11 | 4/4 | 2026-12-23 | 2026-12-23 v1.0 |
-| `diseno-espacios-ciudad` | 87 | 15 | 10 | 4/4 | 2026-10-25 | 2026-10-25 v1.0 |
-| `diseno-social-participativo` | 59 | 14 | 9 | 3/3 | 2026-10-25 | 2026-10-25 v1.0 |
+| `diseno-producto-fisico-industrial` | 58 | 16 | 11 | 4/4 | 2026-12-31 | 2026-12-31 v1.0 |
+| `diseno-espacios-ciudad` | 87 | 15 | 10 | 4/4 | 2026-12-31 | 2026-12-31 v1.0 |
+| `diseno-social-participativo` | 59 | 14 | 9 | 3/3 | 2026-12-31 | 2026-12-31 v1.0 |
 | `recomendaciones-acciones-2026` | 72 | 11 | 2 | 3/3 | 2026-11-30 | 2026-11-30 v1.0 |
-| `glosario-seguro-vida-peru` | 228 | 10 | 6 | 5/5 | 2026-12-26 | 2026-12-26 v1.0 |
+| `glosario-seguro-vida-peru` | 228 | 10 | 6 | 5/5 | 2026-12-31 | 2026-12-31 v1.0 |
 | `glosario-seguro-salud-peru` | 207 | 9 | 5 | 6/6 | 2026-12-31 | 2026-12-31 v1.0 |
-| `venta-vida-digital-hibrida-latam` | 239 | 8 | 4 | 5/5 | 2026-12-09 | 2026-12-09 v1.0 |
-| `modelo-personas-sinteticas` | 95 | 6 | 6 | 7/7 | 2026-12-31 | 2026-12-31 v1.5 |
+| `venta-vida-digital-hibrida-latam` | 239 | 8 | 4 | 5/5 | 2026-12-31 | 2026-12-31 v1.0 |
+| `modelo-personas-sinteticas` | 94 | 6 | 6 | 8/8 | 2026-12-31 | 2026-12-31 v1.5 |
+| `innovacion-evidencia` | 17 | 0 | 0 | 1/1 | 2026-12-31 | 2026-12-31 v2.0 |
 | `matriz-productos-vida-rimac` | 187 | 0 | 0 | 2/2 | 2026-12-09 | 2026-12-09 v1.2 |
 
 ## 7. Límites declarados de esta medición
