@@ -1,7 +1,7 @@
 {
  "_nota": "Metadatos de calidad de cada ficha de research/fuentes/codice.md. Los genera research/grafo/fichas_meta.py: todo campo que no esté en 'revisado' lo calculó una regla por palabras clave y puede estar mal. Para fijar un valor a mano, edítalo y agrega el nombre del campo a 'revisado'; prellenar no lo vuelve a tocar.",
  "version": 1,
- "generado": "2026-12-30",
+ "generado": "2026-12-31",
  "fichas": {
   "F-1": {
    "lectura": "completa",
@@ -20732,11 +20732,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'resumen' registrada por El Lobo el 2026-12-30.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'resumen' registrada por El Lobo el 2026-12-30."
+   ]
   },
   "F-1498": {
    "lectura": "sin_dato",
@@ -22831,6 +22831,51 @@
    "temas": [
     "seguros",
     "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1660": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "clima"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": [
+    "contexto"
+   ]
+  },
+  "F-1661": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "seguros"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1662": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "conducta"
    ],
    "estado": "vigente",
    "reemplazada_por": null,

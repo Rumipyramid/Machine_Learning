@@ -1,7 +1,7 @@
 # Fenómenos psicológicos clásicos: qué sobrevive a la replicación
 
 > Documento de investigación **acumulativo** — capa transversal del segundo cerebro. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-04 · Última actualización: 2026-12-27 · Versión: **v1.0**
+> Fecha de elaboración: 2026-10-04 · Última actualización: 2026-12-31 · Versión: **v1.0**
 > Origen: pedido del usuario: *"busca fenómenos psicológicos como el registrado por Asch, el de Milgram o los estudios en percepción del tiempo, forma, color, cognición encarnada, etc. como una capa más de conocimiento"*.
 > Método: cuatro investigaciones en paralelo (registro empírico + teórico/crítico); cada fuente verificada contra su resumen o ficha oficial. Fuentes **F-647 a F-741** (nuevas) + F-220 a F-226 y F-545 (ya en el ledger).
 
@@ -551,6 +551,7 @@ Lo que sigue es **inferencia** a partir de los 44 fenómenos; cada patrón cita 
 > Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.
 
 - **2026-12-27 · F-1550 (A) · leído en resumen oficial:** Poder elegir casi nunca crea ilusión de control: en 17 experimentos con 10.825 personas, la gente no se sintió más capaz de lograr el resultado, salvo cuando elegir de verdad lo hacía más probable. Contradice la parte de la elección en el estudio clásico de Langer (F-737).
+- **2026-12-31 · F-1662 (A) · leído en resumen oficial:** La idea de que la cámara apagó el efecto de la sonrisa en las 17 réplicas de 2016 ya se probó: en un experimento, el efecto apareció sin cámara y desapareció con ella. Es un solo laboratorio, así que no zanja la disputa.
 
 ## Conexiones
 

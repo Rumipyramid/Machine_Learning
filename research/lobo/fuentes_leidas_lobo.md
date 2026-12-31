@@ -457,3 +457,6 @@
 | F-49 | 🟠 D | 2026-12-30 | Intuición 431 — farmacias: 18% de las boticas y más de la mitad de las cadenas (ficha y búsqueda; lectura débil) |
 | F-1497 | 🟢 A | 2026-12-30 | Intuición 432 — autorización electrónica: digitalizar el trámite no lo quita (resumen en OpenAlex; lectura débil) |
 | F-1551 | 🟢 A | 2026-12-30 | Intuición 433 — seguro en Kenia: el momento de cobro pesa más que el precio (resumen en OpenAlex; lectura débil) |
+| F-47 | 🟠 D | 2026-12-31 | Intuición 434 — PL 08488: sin voto del Pleno hallado, el plan debe cerrar sin la ley (ficha y búsqueda; lectura débil) |
+| F-1408 | 🟢 A | 2026-12-31 | Intuición 435 — CVS 2025: parte del salto de Aetna viene de reservas de años anteriores (ficha y búsqueda; lectura débil) |
+| F-1476 | 🟢 A | 2026-12-31 | Intuición 436 — inscripción automática: el formulario aleja a jóvenes, sanos y pobres (resumen en OpenAlex; lectura débil) |

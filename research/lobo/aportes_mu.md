@@ -65,3 +65,6 @@
 | 2026-12-30 | nodo | F-1658 | seguros-comportamiento-mundo-peru: En Lima, informar a adultos de 40 a 68 años la probabilidad de tener cáncer subió 18 puntos la elección de un seguro onc | aplicado |
 | 2026-12-30 | cita | F-564 | autores y volumen, verificados contra el resumen oficial en OpenAlex | aplicado |
 | 2026-12-30 | cita | F-1497 | DOI 10.1056/NEJMp2214620, verificado contra el resumen oficial en OpenAlex | aplicado |
+| 2026-12-31 | nodo | F-1660 | seguros-comportamiento-mundo-peru: En California, la mayoría de los dueños de vivienda no tiene seguro contra terremotos y el freno principal sería el prec | aplicado |
+| 2026-12-31 | nodo | F-1661 | rentabilidad-modelos-seguros: La baja demanda de seguros que pagan por un índice puede ser racional: como a veces no pagan aunque haya daño, el modelo | aplicado |
+| 2026-12-31 | nodo | F-1662 | fenomenos-psicologicos: La idea de que la cámara apagó el efecto de la sonrisa en las 17 réplicas de 2016 ya se probó: en un experimento, el efe | aplicado |

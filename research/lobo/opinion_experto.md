@@ -126,7 +126,7 @@ dentro del producto, en el momento de decidir, a toda la base.
   ayuda en el momento de elegir sí mueve comprensión y elección. Predicción asociada: P19.
 - **Actualizado:** 2026-12-16 (reto)
 
-### 4. La brecha de aseguramiento sísmico en Perú es una categoría de producto casi vacía — y hoy tiene ruta de producto concreta
+### 4. La brecha de aseguramiento sísmico en Perú es una categoría de producto casi vacía — y hoy tiene ruta de producto concreta (matizada el 2026-12-31: el freno es el precio y la ruta es colectiva, no la venta individual)
 Solo ~3.3% de los hogares peruanos tiene seguro contra sismos/desastres (dato aún
 vía prensa/APESEG, no primario). Lo nuevo: el mercado de seguros **paramétricos**
 —el vehículo natural para llenar este vacío— pasó de tesis abstracta a categoría
@@ -159,7 +159,17 @@ producto derivada, no verificada.
   hipoteca, y solo 12% mantiene la póliza al terminar de pagarla (F-1418, 🟠D, cifras de APESEG). Inferencia propia: el
   mercado voluntario ronda 0,3%-0,4% de las viviendas. La puerta más barata no es crear una categoría, es no perder al que
   termina su crédito. No cambia la confianza en el número; suma una jugada, retener al final de la hipoteca, sin probar.
-- **Actualizado:** 2026-12-22 (lectura). Antes: 2026-07-21
+- **[Reto 2026-12-31: cae en parte]** Una categoría poco comprada no es una categoría esperando producto. En California la mayoría
+  de los dueños de casa no tiene seguro contra terremotos, y el freno que halla un modelo es el precio, no la percepción del riesgo: la prima media tendría que caer de
+  US$980 a US$160 para que todos compren (F-1660, 🟢A). El paramétrico suma su propio freno: puede no pagar aunque haya daño,
+  y rechazarlo puede ser racional (F-1661, 🟢A). Tampoco sostenía la tesis lo que yo citaba: F-164 es teoría del contrato y
+  F-163 cuenta el mercado mundial, no hogares. Y la ruta ya tiene competidor: La Positiva participa en un piloto
+  paramétrico contra sismos para 5.000 asegurados de Lima, con microfinancieras y dinero de cooperación (N-18).
+- **Jugada corregida:** paramétrico colectivo, de suma chica para la emergencia, a través de quien ya cobra (microfinanciera, empleador,
+  hipoteca). No la póliza individual vendida por miedo al sismo. Retener al que termina su hipoteca sigue siendo la puerta más barata, sin probar.
+- **Confianza tras el reto:** Media en el tamaño de la brecha (sin cambio); **Alta → Media** en el paramétrico sísmico como
+  jugada, solo por vía colectiva; **Baja** en la venta individual voluntaria. Predicción asociada: P34.
+- **Actualizado:** 2026-12-31 (reto). Antes: 2026-12-22 (lectura)
 
 ### 5. ESG como diferenciador de marca: aplica al consumidor global premium, no está probado en Perú
 Bain reporta que ~80% de consumidores globales quiere criterios ESG integrados en
@@ -1742,11 +1752,11 @@ cuenta. Es barato, le da a recursos humanos con qué defender la compra y prepar
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 433 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 436 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 428 débiles,
+> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 431 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1777,18 +1787,18 @@ Los resúmenes de una línea, incluido el propio ledger, a veces invierten el ve
 ### 4. Toda cifra tiene ventana, base y fecha de caducidad
 Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen medir periodos distintos. Las proyecciones oficiales se revisan y los conteos cambian de definición. Una tendencia histórica no se extrapola sin mirar si se está desacelerando.
 **Cómo se usa:** Decir de qué periodo es la cifra, contra qué base y cuál es su revisión más reciente. No mezclar ventanas.
-- **Casos (20):** 38, 86, 126, 138, 144, 146, 149, 175, 350, 356, 357, 359, 360, 386, 388, 398, 409, 423, 427, 428
-- **Fuentes más sólidas:** F-87 (A), F-352 (A), F-433 (A), F-521 (A), F-1314 (A), F-1511 (A)
-- **Solidez:** provisional — 0 de 20 casos con lectura completa
-- **Último caso:** 428 (2026-12-28)
+- **Casos (21):** 38, 86, 126, 138, 144, 146, 149, 175, 350, 356, 357, 359, 360, 386, 388, 398, 409, 423, 427, 428, 435
+- **Fuentes más sólidas:** F-87 (A), F-352 (A), F-433 (A), F-521 (A), F-1314 (A), F-1408 (A)
+- **Solidez:** provisional — 0 de 21 casos con lectura completa
+- **Último caso:** 435 (2026-12-31)
 
 ### 5. Asociación no es efecto: buscar la selección y el contrafactual
 Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalonados que no controlan la tendencia del tiempo y paneles que comparan estímulos distintos: muchas cifras de impacto son selección o diseño, no efecto. Cuando dos análisis serios del mismo dato discrepan, lo honesto es decir «en disputa».
 **Cómo se usa:** ¿Con quién se compara y quién no recibió la intervención? Sin contrafactual creíble, la cifra es un techo, no un efecto.
-- **Casos (20):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393, 399, 403, 411, 414, 415, 421, 430
+- **Casos (21):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393, 399, 403, 411, 414, 415, 421, 430, 436
 - **Fuentes más sólidas:** F-59 (A), F-237 (A), F-420 (A), F-434 (A), F-514 (A), F-646 (A)
-- **Solidez:** provisional — 0 de 20 casos con lectura completa
-- **Último caso:** 430 (2026-12-28)
+- **Solidez:** provisional — 0 de 21 casos con lectura completa
+- **Último caso:** 436 (2026-12-31)
 
 ### 6. Laboratorio, campo y negocio son tres pruebas distintas
 Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua fría, milisegundos) puede desaparecer cuando el cliente vive el producto o cuando la decisión tiene consecuencia real. La disposición simulada sobreestima la real, y un estudio en una sola empresa puede ser riguroso por dentro y no viajar.
@@ -1921,10 +1931,10 @@ El Niño y otros choques golpean la liquidez, la salud y la educación de los hi
 ### 22. El riesgo regulatorio se mide por quién hace cumplir y por la multa real
 Un expediente tiene una multa amenazada y otra resuelta, y la brecha suele ser enorme. Un fallo que anula una regla no la deroga. La primera sanción de una ley nueva suele ser una orden de corregir pedida por un demandante organizado.
 **Cómo se usa:** Preguntar quién demandaría, por qué canal y qué resolvió el último precedente.
-- **Casos (13):** 142, 151, 154, 160, 167, 346, 355, 392, 410, 413, 419, 422, 425
+- **Casos (14):** 142, 151, 154, 160, 167, 346, 355, 392, 410, 413, 419, 422, 425, 434
 - **Fuentes más sólidas:** F-70 (B), F-117 (B), F-132 (B), F-138 (B), F-173 (B), F-197 (B)
-- **Solidez:** provisional — 0 de 13 casos con lectura completa
-- **Último caso:** 425 (2026-12-27)
+- **Solidez:** provisional — 0 de 14 casos con lectura completa
+- **Último caso:** 434 (2026-12-31)
 
 ### 23. El valor del diseño y la innovación se argumenta por mecanismo y por poder, no por multiplicador
 Las cifras de retorno del diseño que más circulan no tienen fuente primaria. La correlación entre diseño y desempeño es observacional, la tasa de fracaso de productos nuevos no es 90%, e innovar rinde según la apropiación y la escala. En el Perú, el primer problema del diseño estratégico es estar en la mesa donde se decide.
@@ -2055,3 +2065,5 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
 - **2026-12-30** — Entran 62 fuentes: notas en las tesis 1, 7, 16, 20, 26 y 28, y un riesgo nuevo (resúmenes de IA en buscadores). Reto a la tesis 14 (subaseguración): **cae en parte**; los dos sesgos aguantan, pero educar a la medida
   sí vendió y enseñar sesgos nunca se probó (entran F-1655 a F-1659); Media → Baja en esa receta; P33. Casos 431-433 (F-49, F-1497, F-1551), débiles. A Mu: F-1497 leída por resumen, 3 aportes al nodo de
   seguros (guardia en orden) y citas de F-564 y F-1497. Avisos: F-564 aplicado en parte y F-685 a autorización; 2 nuevos.
+- **2026-12-31** — Ledger sin cambios al empezar. Reto a la tesis 4 (seguro contra sismos): **cae en parte**; el freno es el precio, el paramétrico puede no pagar aunque haya daño y La Positiva ya está en un piloto (entran F-1660 a F-1662, N-18 y N-19); Alta → Media, solo vía colectiva; P34.
+  Casos 434-436 (F-47, F-1408, F-1476), débiles. A Mu: 3 aportes, guardia en orden (seguros en Perú, modelos de seguros, fenómenos psicológicos). Avisos: F-699 aplicado y F-573 descartado; 3 nuevos.

@@ -7098,3 +7098,30 @@ F-1551 (Casaburi y Willis, *American Economic Review*, 2018). En Kenia, el compr
 - **Conexión razonada, no forzada:** sostiene la jugada corregida de las tesis 14 y 26, y un ensayo en China va en la misma dirección (F-1659). Funciona porque el comprador puede descontar; en Perú ese lugar lo tendría la planilla o la caja (instinto). No cambia confianzas.
 - **Heurística madre:** 10 (Los sesgos existen, pero su tamaño depende del menú, del cliente y de la moneda)
 - **Lectura:** débil
+
+### 434. Un proyecto de ley no es una red de farmacias
+F-47 (Infobae, marzo de 2026). El Proyecto de Ley 08488 sumaría farmacias privadas a la atención primaria: adhesión voluntaria, unas 1.000 de más de 30.000 boticas al inicio. Nueve meses después, una búsqueda no halla votación en el Pleno. Entre medio cambió el Congreso, que ahora tiene dos cámaras.
+**Heurística:** un proyecto se cuenta por el paso que le falta, no por lo que promete. Mientras no haya voto, el plan de negocio debe cerrar sin la ley.
+- **Fuente:** F-47 (🟠D según el ledger; prensa sobre un proyecto de ley)
+- **Leído a fondo:** 2026-12-31 (ficha y búsqueda; la nota no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** va con la rebaja de la tesis 9 y su predicción P17. Que el proyecto siga vivo en el Congreso nuevo no está confirmado; no hallar el voto no prueba que no exista. No cambia confianzas.
+- **Heurística madre:** 22 (El riesgo regulatorio se mide por quién hace cumplir y por la multa real)
+- **Lectura:** débil
+
+### 435. Un año bueno trae reservas del año pasado
+F-1408 (CVS Health, resultados de 2025). La utilidad ajustada de Aetna pasó de US$307 M a US$2.939 M. La empresa lo explica por un mejor negocio de gobierno y también por desarrollo favorable de años anteriores: reservas que sobraron. El último trimestre perdió US$676 M.
+**Heurística:** antes de aplaudir el salto de una aseguradora, separar tres cosas: lo que suscribió mejor, lo que liberó de reservas y lo malo que era el año de base.
+- **Fuente:** F-1408 (🟢A según el ledger; comunicado de la empresa)
+- **Leído a fondo:** 2026-12-31 (ficha y búsqueda; el comunicado no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** pone un límite a la tesis 17: la suscripción movió el resultado, pero parte es contable y no sé cuánta. La pérdida del trimestre también tiene estacionalidad de Medicare. No cambia confianzas.
+- **Heurística madre:** 4 (Toda cifra tiene ventana, base y fecha de caducidad)
+- **Lectura:** débil
+
+### 436. El formulario espanta al cliente que más te conviene
+F-1476 (Shepard y Wagner, *American Economic Review*, 2025). Massachusetts dejó de inscribir automáticamente en el seguro de salud y agregó un paso. La inscripción cayó 33%. Se fueron sobre todo los jóvenes, los sanos y los más pobres.
+**Heurística:** en otros negocios la traba filtra al que no valora el producto. En seguros filtra al revés: el enfermo llena el formulario, el sano no. Cada paso de más encarece la cartera.
+- **Fuente:** F-1476 (🟢A según el ledger; cambio de política real, revista arbitrada)
+- **Leído a fondo:** 2026-12-31 (resumen oficial completo en OpenAlex; el artículo no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** precisa el matiz de la tesis 7: un trámite filtra, y aquí se ve a quién. Es un mercado subsidiado de EE. UU.; en seguros con prima según riesgo el efecto puede ser menor (instinto). No cambia confianzas.
+- **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
+- **Lectura:** débil

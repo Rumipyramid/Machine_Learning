@@ -1,6 +1,6 @@
 # Modelos de seguros rentables: qué está medido
 
-> Fecha de elaboración: 2026-07-06 (investigación) · Última actualización: 2026-10-25 · Versión: **v1.0 (rescate desde el registro de fuentes)**
+> Fecha de elaboración: 2026-07-06 (investigación) · Última actualización: 2026-12-31 · Versión: **v1.0 (rescate desde el registro de fuentes)**
 > **Origen:** investigación de 360° (académica, social y de negocio) del 2026-07-06 sobre qué modelos de seguros son rentables hoy. Sus hallazgos quedaron solo como fichas en el registro de fuentes y ningún nodo los citaba; este nodo los reúne sin agregar evidencia nueva.
 > **Pregunta:** ¿qué modelos de seguros ganan dinero hoy (ciclo de mercado, reaseguro, seguros por uso, paramétricos, seguros embebidos en otra compra, aseguradoras digitales) y qué tan sólida es la prueba de cada uno?
 > **Fuentes:** 19 fichas del registro (F-26, F-28, F-30 a F-34, F-160 a F-171). Rigor: 2 de nivel A, 2 de nivel B, 7 de nivel C, 8 de nivel D. Todo se escribió con lo que dicen las fichas; no hubo búsqueda nueva.
@@ -71,6 +71,12 @@ Las tres fuentes son de nivel D y de mercados anglosajones. Por eso la calibraci
 - **Fuentes de prensa.** Los datos de Hippo, Root y las reaseguradoras agregadas llegan por prensa especializada (nivel D), aunque citan resultados oficiales.
 
 ---
+
+## 🐺 Aportes de El Lobo
+
+> Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.
+
+- **2026-12-31 · F-1661 (A) · leído en resumen oficial:** La baja demanda de seguros que pagan por un índice puede ser racional: como a veces no pagan aunque haya daño, el modelo muestra que a la persona más temerosa del riesgo le conviene no comprarlos. Es teoría aplicada, no un experimento de venta.
 
 ## Conexiones
 
