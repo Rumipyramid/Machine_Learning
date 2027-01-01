@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-01",
   "reglas": {
     "min_senales": 3,
     "min_fuentes": 2,
@@ -13,26 +13,27 @@
       "eje": "el-nino-se-alarga",
       "id": "P-2",
       "nodo": "fenomeno-el-nino-impacto-personas",
-      "nombre": "El ENFEN alarga la fase extraordinaria de El Niño",
+      "nombre": "El ENFEN alargó la fase extraordinaria de El Niño hasta marzo de 2027",
       "afirma": "Si un tercer comunicado vuelve a alargarla, El Niño 2026-27 duraría más de lo que Mu prevé, con más meses de riesgo para las personas y de siniestros en la costa.",
       "frase_nodo": "dice que lo más probable es una magnitud extraordinaria entre setiembre de 2026 y enero de 2027",
       "tipo": "convergencia",
       "estado": "formado",
       "desde": "2026-12-29",
       "faltan": [],
-      "n": 4,
+      "n": 5,
       "n_fuentes": 3,
-      "solidas": 2,
-      "dias": 18,
+      "solidas": 3,
+      "dias": 30,
       "preprints": 0,
       "primera": "2026-11-30",
-      "ultima": "2026-12-18",
+      "ultima": "2026-12-30",
       "fuentes": [
         {
           "origen": "ENFEN",
           "ids": [
             "B-1",
-            "B-6"
+            "B-6",
+            "B-20"
           ]
         },
         {
@@ -67,7 +68,7 @@
           "fecha": "2026-12-14",
           "origen": "ENFEN",
           "solidez": "oficial",
-          "estado": "vigente",
+          "estado": "reemplazada",
           "efecto": "actualiza",
           "sentido": "refuerza",
           "preprint": false,
@@ -100,6 +101,19 @@
           "de": "prensa",
           "por": "reglas",
           "que": "ENFEN ratifica que Niño costero mantendrá su intensidad extraordinaria hasta febrero de 2027 El titular dice 'hasta febrero', mientras el comunicado 22-2026 del 14 de diciembre dice 'hasta marzo'; la prensa mezcla el comunicado 21 y el 22. Fecha de la nota según el resumen del buscador, no verificada. "
+        },
+        {
+          "id": "B-20",
+          "fecha": "2026-12-30",
+          "origen": "enfen.imarpe.gob.pe",
+          "solidez": "oficial",
+          "estado": "vigente",
+          "efecto": "actualiza",
+          "sentido": "matiza",
+          "preprint": false,
+          "de": "banco",
+          "por": "sesión",
+          "que": "El ENFEN (comunicado 23-2026, 30-dic) mantiene la alerta: El Niño costero superaría en el verano a otros eventos extraordinarios, desde abril pasaría de extraordinario a fuerte y terminaría entre julio y agosto de 2027. Prevé nuevos récords de lluvia próximos a 300 mm en la costa norte. Próximo comunicado: 15 de enero."
         }
       ],
       "por_reglas": [
@@ -121,7 +135,20 @@
         }
       ],
       "nombre_por_revisar": false,
-      "nombres_anteriores": []
+      "nombres_anteriores": [
+        {
+          "nombre": "El ENFEN alarga la fase extraordinaria de El Niño",
+          "afirma": "Si un tercer comunicado vuelve a alargarla, El Niño 2026-27 duraría más de lo que Mu prevé, con más meses de riesgo para las personas y de siniestros en la costa.",
+          "hasta": "2027-01-01",
+          "con": [
+            "B-1",
+            "B-6",
+            "N-10",
+            "N-9"
+          ],
+          "motivo": "El comunicado 23 (B-20) ya no alarga el evento: mantiene la fase extraordinaria hasta marzo y el fin entre julio y agosto de 2027"
+        }
+      ]
     },
     {
       "eje": "diseno-pierde-lugar-en-la-direccion",
@@ -230,113 +257,6 @@
             "B-8"
           ],
           "motivo": "Con la encuesta de Design Better (B-17), el patrón ya no habla solo de la cúpula y de la IA: solo 16% de los diseñadores dice ser par al fijar la dirección y más equipos se achican que crecen"
-        }
-      ]
-    },
-    {
-      "eje": "adulacion-entra-a-la-ley",
-      "id": "P-1",
-      "nodo": "conducta-humano-ia",
-      "nombre": "Las leyes de chatbots para menores empiezan a cubrir la adulación",
-      "afirma": "Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.",
-      "frase_nodo": "",
-      "tipo": "convergencia",
-      "estado": "formado",
-      "desde": "2026-12-25",
-      "faltan": [],
-      "n": 3,
-      "n_fuentes": 3,
-      "solidas": 1,
-      "dias": 51,
-      "preprints": 0,
-      "primera": "2026-10-29",
-      "ultima": "2026-12-19",
-      "fuentes": [
-        {
-          "origen": "Legislaturas de Nueva York y California",
-          "ids": [
-            "B-12"
-          ]
-        },
-        {
-          "origen": "Cho Kyoung-tae y otros diputados de Corea del Sur",
-          "ids": [
-            "B-9"
-          ]
-        },
-        {
-          "origen": "techcrunch.com",
-          "ids": [
-            "F-1194"
-          ]
-        }
-      ],
-      "senales": [
-        {
-          "id": "B-12",
-          "fecha": "2026-10-29",
-          "origen": "Legislaturas de Nueva York y California",
-          "solidez": "prensa",
-          "estado": "vencida",
-          "efecto": "actualiza",
-          "sentido": "refuerza",
-          "preprint": false,
-          "de": "banco",
-          "por": "sesión",
-          "que": "Nueva York firmó en octubre una ley que prohíbe ofrecer a menores chatbots con funciones de relación como adular al usuario, y California firmó otra (Adam's Law) que obliga a tomar medidas contra la adulación excesiva y la dependencia emocional en menores; ninguna está aún en vigor."
-        },
-        {
-          "id": "F-1194",
-          "fecha": "2026-12-08",
-          "origen": "techcrunch.com",
-          "solidez": "metodo",
-          "estado": "vigente",
-          "efecto": "",
-          "sentido": "refuerza",
-          "preprint": false,
-          "de": "codice",
-          "por": "reglas",
-          "que": "SB 243 — ley de chatbots de compañía (firmada 13-oct-2025, vigente 1-ene-2026) [📈 Negocio · regulación] Primera ley estatal sobre chatbots de compañía: avisar que es IA (siempre a menores), protocolos ante ideación suicida, reportes anuales desde jul-2027 y acción privada con US$1.000 por infracción. No regula la adulación de forma explícita."
-        },
-        {
-          "id": "B-9",
-          "fecha": "2026-12-19",
-          "origen": "Cho Kyoung-tae y otros diputados de Corea del Sur",
-          "solidez": "prensa",
-          "estado": "vigente",
-          "efecto": "amplia",
-          "sentido": "refuerza",
-          "preprint": false,
-          "de": "banco",
-          "por": "sesión",
-          "que": "En Corea del Sur, un grupo de diputados presentó un proyecto de ley que prohíbe diseñar chatbots para jóvenes que, sin importar lo que quieran o escriban, les den la razón o les muestren empatía una y otra vez hasta volverlos dependientes en lo emocional."
-        }
-      ],
-      "por_reglas": [
-        "F-1194"
-      ],
-      "revisado": true,
-      "revisado_fecha": "2026-12-25",
-      "historia": [
-        {
-          "fecha": "2026-12-24",
-          "estado": "en_formacion",
-          "tipo": "convergencia"
-        },
-        {
-          "fecha": "2026-12-25",
-          "estado": "formado",
-          "tipo": "convergencia"
-        }
-      ],
-      "nombre_por_revisar": false,
-      "nombres_anteriores": [
-        {
-          "nombre": "La adulación de los chatbots entra a la ley",
-          "afirma": "Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.",
-          "hasta": "2026-12-25",
-          "con": [],
-          "motivo": "Solo dos de sus tres señales regulan la adulación (Nueva York y la Adam's Law de California); la ley SB 243 de California (F-1194) regula los chatbots de compañía pero no la adulación, y el de Corea es un proyecto. Todas tratan de menores."
         }
       ]
     },
@@ -586,6 +506,100 @@
           "hasta": "2026-12-27",
           "con": [],
           "motivo": "Sus dos señales miden lo mismo: primas netas anualizadas +8,8% al primer trimestre (F-1228) y primas netas +8,6% de enero a octubre (B-16). La comparación con primas de seguros está en Mu, no en las señales. Quedaron fuera por no tratar el crecimiento del mercado: Mapfre (F-1129, F-1130) y la utilidad del sistema (F-1229, S-4)."
+        }
+      ]
+    },
+    {
+      "eje": "adulacion-entra-a-la-ley",
+      "id": "P-1",
+      "nodo": "conducta-humano-ia",
+      "nombre": "Las leyes de chatbots para menores empiezan a cubrir la adulación",
+      "afirma": "Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.",
+      "frase_nodo": "",
+      "tipo": "convergencia",
+      "estado": "caido",
+      "desde": "2027-01-01",
+      "faltan": [
+        "1 señal más sobre lo mismo",
+        "una señal oficial o con método (la prensa sola no forma patrón)"
+      ],
+      "n": 2,
+      "n_fuentes": 2,
+      "solidas": 0,
+      "dias": 51,
+      "preprints": 0,
+      "primera": "2026-10-29",
+      "ultima": "2026-12-19",
+      "fuentes": [
+        {
+          "origen": "Legislaturas de Nueva York y California",
+          "ids": [
+            "B-12"
+          ]
+        },
+        {
+          "origen": "Cho Kyoung-tae y otros diputados de Corea del Sur",
+          "ids": [
+            "B-9"
+          ]
+        }
+      ],
+      "senales": [
+        {
+          "id": "B-12",
+          "fecha": "2026-10-29",
+          "origen": "Legislaturas de Nueva York y California",
+          "solidez": "prensa",
+          "estado": "vencida",
+          "efecto": "actualiza",
+          "sentido": "refuerza",
+          "preprint": false,
+          "de": "banco",
+          "por": "sesión",
+          "que": "Nueva York firmó en octubre una ley que prohíbe ofrecer a menores chatbots con funciones de relación como adular al usuario, y California firmó otra (Adam's Law) que obliga a tomar medidas contra la adulación excesiva y la dependencia emocional en menores; ninguna está aún en vigor."
+        },
+        {
+          "id": "B-9",
+          "fecha": "2026-12-19",
+          "origen": "Cho Kyoung-tae y otros diputados de Corea del Sur",
+          "solidez": "prensa",
+          "estado": "vigente",
+          "efecto": "amplia",
+          "sentido": "refuerza",
+          "preprint": false,
+          "de": "banco",
+          "por": "sesión",
+          "que": "En Corea del Sur, un grupo de diputados presentó un proyecto de ley que prohíbe diseñar chatbots para jóvenes que, sin importar lo que quieran o escriban, les den la razón o les muestren empatía una y otra vez hasta volverlos dependientes en lo emocional."
+        }
+      ],
+      "por_reglas": [],
+      "revisado": true,
+      "revisado_fecha": "2026-12-25",
+      "historia": [
+        {
+          "fecha": "2026-12-24",
+          "estado": "en_formacion",
+          "tipo": "convergencia"
+        },
+        {
+          "fecha": "2026-12-25",
+          "estado": "formado",
+          "tipo": "convergencia"
+        },
+        {
+          "fecha": "2027-01-01",
+          "estado": "caido",
+          "tipo": "convergencia"
+        }
+      ],
+      "nombre_por_revisar": false,
+      "nombres_anteriores": [
+        {
+          "nombre": "La adulación de los chatbots entra a la ley",
+          "afirma": "Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.",
+          "hasta": "2026-12-25",
+          "con": [],
+          "motivo": "Solo dos de sus tres señales regulan la adulación (Nueva York y la Adam's Law de California); la ley SB 243 de California (F-1194) regula los chatbots de compañía pero no la adulación, y el de Corea es un proyecto. Todas tratan de menores."
         }
       ]
     },
@@ -1067,6 +1081,18 @@
       ],
       "de": 4,
       "texto": "3 de las 4 señales recientes de este tema vienen de un mismo origen (Benedict Sheppard): si coinciden, no cuentan como fuentes independientes."
+    },
+    {
+      "tipo": "eco",
+      "nodo": "fenomeno-el-nino-impacto-personas",
+      "origen": "ENFEN",
+      "ids": [
+        "B-1",
+        "B-6",
+        "B-20"
+      ],
+      "de": 3,
+      "texto": "3 de las 3 señales recientes de este tema vienen de un mismo origen (ENFEN): si coinciden, no cuentan como fuentes independientes."
     }
   ],
   "sin_eje": []

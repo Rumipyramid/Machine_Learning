@@ -19,7 +19,7 @@
     {
       "id": "el-nino-se-alarga",
       "nodo": "fenomeno-el-nino-impacto-personas",
-      "nombre": "El ENFEN alarga la fase extraordinaria de El Niño",
+      "nombre": "El ENFEN alargó la fase extraordinaria de El Niño hasta marzo de 2027",
       "afirma": "Si un tercer comunicado vuelve a alargarla, El Niño 2026-27 duraría más de lo que Mu prevé, con más meses de riesgo para las personas y de siniestros en la costa.",
       "frase_nodo": "dice que lo más probable es una magnitud extraordinaria entre setiembre de 2026 y enero de 2027",
       "palabras": [
@@ -39,16 +39,35 @@
         "B-6": {
           "sentido": "refuerza",
           "por": "sesión"
+        },
+        "B-20": {
+          "sentido": "matiza",
+          "por": "sesión"
         }
       },
       "nombre_revisado_con": [
         "B-1",
+        "B-20",
         "B-6",
         "N-10",
         "N-9"
       ],
-      "nombre_revisado_fecha": "2026-12-29",
-      "nombre_mantenido_motivo": "B-6 (comunicado 22) alarga la fase extraordinaria de febrero a marzo de 2027; las notas de prensa repiten lo mismo"
+      "nombre_revisado_fecha": "2027-01-01",
+      "nombre_mantenido_motivo": "B-6 (comunicado 22) alarga la fase extraordinaria de febrero a marzo de 2027; las notas de prensa repiten lo mismo",
+      "nombres_anteriores": [
+        {
+          "nombre": "El ENFEN alarga la fase extraordinaria de El Niño",
+          "afirma": "Si un tercer comunicado vuelve a alargarla, El Niño 2026-27 duraría más de lo que Mu prevé, con más meses de riesgo para las personas y de siniestros en la costa.",
+          "hasta": "2027-01-01",
+          "con": [
+            "B-1",
+            "B-6",
+            "N-10",
+            "N-9"
+          ],
+          "motivo": "El comunicado 23 (B-20) ya no alarga el evento: mantiene la fase extraordinaria hasta marzo y el fin entre julio y agosto de 2027"
+        }
+      ]
     },
     {
       "id": "adulacion-agrada-pero-no-mueve-conducta",
@@ -122,10 +141,10 @@
       ],
       "nombre_revisado_con": [
         "B-12",
-        "B-9",
-        "F-1194"
+        "B-9"
       ],
-      "nombre_revisado_fecha": "2026-12-25"
+      "nombre_revisado_fecha": "2027-01-01",
+      "nombre_mantenido_motivo": "Sin la ley de California (F-1194), que salió de la ventana del códice con el cambio de año, el nombre sigue describiendo las dos señales que quedan"
     },
     {
       "id": "persuasion-conversacional",

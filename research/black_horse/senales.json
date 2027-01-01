@@ -163,6 +163,16 @@
       "por": "revisión semanal",
       "destino": "codice",
       "ficha": "F-1537"
+    },
+    "estado": "reemplazada",
+    "estado_fecha": "2027-01-01",
+    "estado_motivo": "la dejó vieja B-20",
+    "reemplazada_por": "B-20",
+    "integrada": {
+      "fecha": "2027-01-01",
+      "salida": "reemplazada",
+      "ficha": "F-1537",
+      "nodo": false
     }
   },
   {
@@ -504,5 +514,27 @@
     "al_codice": false,
     "encontrada": "2026-12-31",
     "verificada": "2026-12-31"
+  },
+  {
+    "id": "B-20",
+    "tema_id": "fenomeno_el_nino_impacto_personas",
+    "nodo": "fenomeno-el-nino-impacto-personas",
+    "que": "El ENFEN (comunicado 23-2026, 30-dic) mantiene la alerta: El Niño costero superaría en el verano a otros eventos extraordinarios, desde abril pasaría de extraordinario a fuerte y terminaría entre julio y agosto de 2027. Prevé nuevos récords de lluvia próximos a 300 mm en la costa norte. Próximo comunicado: 15 de enero.",
+    "quien": "Comisión Multisectorial ENFEN, comunicado oficial N° 23-2026",
+    "fecha_publicacion": "2026-12-30",
+    "enlace": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-23-2026/",
+    "solidez": "oficial",
+    "que_cambia": "El comunicado del 30-dic ya salió y, por primera vez desde setiembre, no alarga el evento: el fin sigue entre julio y agosto de 2027. Suma el aviso de lluvias récord cerca de 300 mm en la costa norte este verano.",
+    "efecto": "actualiza",
+    "nodo_dice": "el siguiente sale el 30 de diciembre",
+    "cita": "EL NIÑO COSTERO CONTINÚA SUPERANDO RÉCORDS DE TEMPERATURA DEL MAR FRENTE A LA COSTA PERUANA … Se prevé que El Niño Costero (región Niño 1+2) alcance durante el verano una intensidad superior a la de otros eventos extraordinarios. … se espera que partir de abril su magnitud varíe de extraordinaria a fuerte … finalizando el evento entre julio y agosto de 2027 … Para el verano de 2027, lluvias muy superiores a lo normal en gran parte de la vertiente occidental, con episodios de fuerte intensidad, así como nuevos récords próximos a los 300 mm en la costa norte. … El próximo Comunicado Oficial se emitirá el viernes 15 de enero de 2027.",
+    "preprint": false,
+    "reemplaza": "B-6",
+    "registro": "",
+    "titulo": "",
+    "rigor": "",
+    "al_codice": false,
+    "encontrada": "2027-01-01",
+    "verificada": "2027-01-01"
   }
 ]

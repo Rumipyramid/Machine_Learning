@@ -1,18 +1,19 @@
 # Patrones del banco de señales
 
-*Generado por `research/black_horse/patrones.py calcular` el 2026-12-31. No editar a mano.*
+*Generado por `research/black_horse/patrones.py calcular` el 2027-01-01. No editar a mano.*
 
 Un patrón se forma cuando **3 señales o más** sobre la misma afirmación (eje), de **2 fuentes independientes** (o una sola fuente oficial que se repite), con **al menos 1 oficial o con método**, se separan **14 días o más**, dentro de **180 días**. Un patrón no es respaldo: el Criterio no lo cuenta y solo entra a las respuestas de Mu cuando Alejandro lo revisa.
 
-## Formados (3)
+## Formados (2)
 
-### P-2 · El ENFEN alarga la fase extraordinaria de El Niño
+### P-2 · El ENFEN alargó la fase extraordinaria de El Niño hasta marzo de 2027
 
 - **Tipo:** Fuentes independientes llegan a lo mismo por caminos distintos
-- **Muestran:** 4 señales de 3 fuentes independientes, entre el 30 de noviembre de 2026 y el 18 de diciembre de 2026 (2 oficiales o con método): B-1, B-6, N-9, N-10.
+- **Muestran:** 5 señales de 3 fuentes independientes, entre el 30 de noviembre de 2026 y el 30 de diciembre de 2026 (3 oficiales o con método): B-1, B-6, N-9, N-10, B-20.
 - **Inferimos:** Si un tercer comunicado vuelve a alargarla, El Niño 2026-27 duraría más de lo que Mu prevé, con más meses de riesgo para las personas y de siniestros en la costa.
+- **Antes se llamaba:** «El ENFEN alarga la fase extraordinaria de El Niño» (hasta el 2027-01-01). El comunicado 23 (B-20) ya no alarga el evento: mantiene la fase extraordinaria hasta marzo y el fin entre julio y agosto de 2027
 - **Mu dice hoy:** «dice que lo más probable es una magnitud extraordinaria entre setiembre de 2026 y enero de 2027»
-- **Fuentes:** ENFEN (B-1, B-6); elperuano.pe (N-10); americatv.com.pe (N-9)
+- **Fuentes:** ENFEN (B-1, B-6, B-20); elperuano.pe (N-10); americatv.com.pe (N-9)
 - **Agrupadas por reglas de palabras, sin revisar:** N-9, N-10
 - **Revisado por Alejandro:** todavía no (no entra a las respuestas de Mu)
 
@@ -25,16 +26,6 @@ Un patrón se forma cuando **3 señales o más** sobre la misma afirmación (eje
 - **Antes se llamaba:** «El diseño pierde lugar en la cúpula de las empresas y en sus proyectos de IA» (hasta el 2026-12-29). Con la encuesta de Design Better (B-17), el patrón ya no habla solo de la cúpula y de la IA: solo 16% de los diseñadores dice ser par al fijar la dirección y más equipos se achican que crecen
 - **Fuentes:** designbetter.com (B-17); Benedict Sheppard (B-8, B-13)
 - **Revisado por Alejandro:** todavía no (no entra a las respuestas de Mu)
-
-### P-1 · Las leyes de chatbots para menores empiezan a cubrir la adulación
-
-- **Tipo:** Fuentes independientes llegan a lo mismo por caminos distintos
-- **Muestran:** 3 señales de 3 fuentes independientes, entre el 29 de octubre de 2026 y el 19 de diciembre de 2026 (1 oficial o con método): B-12, F-1194, B-9.
-- **Inferimos:** Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.
-- **Antes se llamaba:** «La adulación de los chatbots entra a la ley» (hasta el 2026-12-25). Solo dos de sus tres señales regulan la adulación (Nueva York y la Adam's Law de California); la ley SB 243 de California (F-1194) regula los chatbots de compañía pero no la adulación, y el de Corea es un proyecto. Todas tratan de menores.
-- **Fuentes:** Legislaturas de Nueva York y California (B-12); Cho Kyoung-tae y otros diputados de Corea del Sur (B-9); techcrunch.com (F-1194)
-- **Agrupadas por reglas de palabras, sin revisar:** F-1194
-- **Revisado por Alejandro:** sí, 2026-12-25
 
 ## En formación (3)
 
@@ -67,9 +58,16 @@ Un patrón se forma cuando **3 señales o más** sobre la misma afirmación (eje
 - **Fuentes:** revistaeconomia.com (B-16); gestion.pe (F-1228)
 - **Agrupadas por reglas de palabras, sin revisar:** F-1228
 
-## Caídos (0)
+## Caídos (1)
 
-Ninguno.
+### P-1 · Las leyes de chatbots para menores empiezan a cubrir la adulación
+
+- **Tipo:** Fuentes independientes llegan a lo mismo por caminos distintos
+- **Muestran:** 2 señales de 2 fuentes independientes, entre el 29 de octubre de 2026 y el 19 de diciembre de 2026 (ninguna oficial ni con método): B-12, B-9.
+- **Si se forma o se sostiene:** Si se sostiene, la adulación dejaría de ser solo una decisión de diseño y pasaría a ser una obligación legal, empezando por los menores.
+- **Le falta:** 1 señal más sobre lo mismo; una señal oficial o con método (la prensa sola no forma patrón).
+- **Antes se llamaba:** «La adulación de los chatbots entra a la ley» (hasta el 2026-12-25). Solo dos de sus tres señales regulan la adulación (Nueva York y la Adam's Law de California); la ley SB 243 de California (F-1194) regula los chatbots de compañía pero no la adulación, y el de Corea es un proyecto. Todas tratan de menores.
+- **Fuentes:** Legislaturas de Nueva York y California (B-12); Cho Kyoung-tae y otros diputados de Corea del Sur (B-9)
 
 ## Históricos (0)
 
@@ -91,6 +89,7 @@ Ejes con una sola señal: todavía no comparan nada.
 ## Alertas
 
 - **Eco en diseno-estrategico-organizacional:** 3 de las 4 señales recientes de este tema vienen de un mismo origen (Benedict Sheppard): si coinciden, no cuentan como fuentes independientes. (B-8, B-10, B-13)
+- **Eco en fenomeno-el-nino-impacto-personas:** 3 de las 3 señales recientes de este tema vienen de un mismo origen (ENFEN): si coinciden, no cuentan como fuentes independientes. (B-1, B-6, B-20)
 
 ## Señales sin eje
 
