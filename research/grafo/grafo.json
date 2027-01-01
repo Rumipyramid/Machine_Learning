@@ -206,8 +206,8 @@
   {
    "id": "retencion-cuentas-corporativas-salud",
    "type": "node",
-   "lines": 148,
-   "cites": 17,
+   "lines": 155,
+   "cites": 19,
    "design": false
   },
   {
@@ -241,7 +241,7 @@
   {
    "id": "transicion-venta-fria-a-opt-in",
    "type": "node",
-   "lines": 431,
+   "lines": 437,
    "cites": 38,
    "design": false
   },
@@ -13075,9 +13075,9 @@
    "id": "F-1504",
    "type": "fuente",
    "rigor": "C",
-   "titulo": "Reclassification Risk in the Small Group Health Insurance Market (NBER Working Paper 24663)",
+   "titulo": "Reclassification Risk in the Small Group Health Insurance Market (*The Review of Economics and Statistics*, 2025, DOI 10.1162/rest_a_01582; ",
    "autor": "Fleitas, S.; Gowrisankaran, G.; Lo Sasso, A.",
-   "anio": "2018 (rev. 2024)",
+   "anio": "2018 (rev. 2024; publicado 2025)",
    "huerfana": false
   },
   {
@@ -14168,6 +14168,33 @@
    "autor": "Noah, T.; Schul, Y.; Mayo, R.",
    "anio": "2018",
    "huerfana": false
+  },
+  {
+   "id": "F-1663",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Unhealthy Insurance Markets: Search Frictions and the Cost and Quality of Health Insurance (*American Economic Review* 101(5):1842-1871; DOI",
+   "autor": "Cebul, R. D.; Rebitzer, J. B.; Taylor, L. J.; Votruba, M. E.",
+   "anio": "2011",
+   "huerfana": false
+  },
+  {
+   "id": "F-1664",
+   "type": "fuente",
+   "rigor": "A",
+   "titulo": "Distributional Effect of Insurer Competition on Premiums: Evidence From the Employer-Sponsored Health Insurance Market (*The RAND Journal of",
+   "autor": "Lin, H.; Zhou, Y.",
+   "anio": "2026",
+   "huerfana": false
+  },
+  {
+   "id": "F-1665",
+   "type": "fuente",
+   "rigor": "C",
+   "titulo": "Proyecto de «Reglamento del Proceso de Elección de la IAFAS Entidad Prestadora de Salud – EPS y del Plan de Aseguramiento en Salud para Aseg",
+   "autor": "SUSALUD (Perú)",
+   "anio": "2026",
+   "huerfana": true
   }
  ],
  "edges": [
@@ -25158,10 +25185,20 @@
    "s": "fenomenos-psicologicos",
    "t": "F-1662",
    "k": "cita"
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "F-1663",
+   "k": "cita"
+  },
+  {
+   "s": "retencion-cuentas-corporativas-salud",
+   "t": "F-1664",
+   "k": "cita"
   }
  ],
  "meta": {
-  "generado": "2026-12-31",
+  "generado": "2027-01-01",
   "timeline": [
    {
     "fecha": "2026-06-22",
@@ -25768,6 +25805,16 @@
     "AB": 3,
     "rigor": {
      "A": 3
+    }
+   },
+   {
+    "fecha": "2027-01-01",
+    "nuevas": 3,
+    "acumuladas": 1546,
+    "AB": 2,
+    "rigor": {
+     "A": 2,
+     "C": 1
     }
    }
   ],
@@ -31964,7 +32011,46 @@
      "cites": 534
     },
     "fecha": "2026-12-31",
-    "commit": "1d19439",
+    "commit": "379018d",
+    "fuente": "git"
+   },
+   {
+    "fuentes": 1546,
+    "rigor": {
+     "B": 296,
+     "A": 494,
+     "C": 379,
+     "D": 308,
+     "?": 18,
+     "E": 51
+    },
+    "nodes": 36,
+    "outputs": 5,
+    "wikilinks": 278,
+    "derivaciones": 14,
+    "fuentes_citadas_en_nodes": 1497,
+    "diseno": {
+     "hyp": {
+      "parcial": 18,
+      "cerrada sin veredicto": 2,
+      "abierta": 7,
+      "refutada": 6,
+      "respaldada": 3
+     },
+     "rules": 22,
+     "rules_cited": 22,
+     "scale": {
+      "🟢": 16,
+      "🟡": 10,
+      "🔴": 15,
+      "⚔️": 4
+     },
+     "iterations": 10,
+     "lines": 1135,
+     "cites": 534
+    },
+    "fecha": "2027-01-01",
+    "commit": "bed46c3",
     "fuente": "git"
    }
   ],
