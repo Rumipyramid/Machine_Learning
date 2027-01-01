@@ -460,3 +460,6 @@
 | F-47 | 🟠 D | 2026-12-31 | Intuición 434 — PL 08488: sin voto del Pleno hallado, el plan debe cerrar sin la ley (ficha y búsqueda; lectura débil) |
 | F-1408 | 🟢 A | 2026-12-31 | Intuición 435 — CVS 2025: parte del salto de Aetna viene de reservas de años anteriores (ficha y búsqueda; lectura débil) |
 | F-1476 | 🟢 A | 2026-12-31 | Intuición 436 — inscripción automática: el formulario aleja a jóvenes, sanos y pobres (resumen en OpenAlex; lectura débil) |
+| F-1122 | 🟢 A | 2027-01-01 | Intuición 437 — privacidad: el preocupado no se va, comparte menos (resumen en OpenAlex; lectura débil) |
+| F-1518 | 🟢 A | 2027-01-01 | Intuición 438 — autoservicio: la preparación del cliente media el primer uso (resumen en OpenAlex; lectura débil) |
+| F-1448 | 🟢 A | 2027-01-01 | Intuición 439 — Brasil: más demanda y menos operadoras de salud (ficha y resumen en OpenAlex; lectura débil) |

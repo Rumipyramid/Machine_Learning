@@ -68,3 +68,10 @@
 | 2026-12-31 | nodo | F-1660 | seguros-comportamiento-mundo-peru: En California, la mayoría de los dueños de vivienda no tiene seguro contra terremotos y el freno principal sería el prec | aplicado |
 | 2026-12-31 | nodo | F-1661 | rentabilidad-modelos-seguros: La baja demanda de seguros que pagan por un índice puede ser racional: como a veces no pagan aunque haya daño, el modelo | aplicado |
 | 2026-12-31 | nodo | F-1662 | fenomenos-psicologicos: La idea de que la cámara apagó el efecto de la sonrisa en las 17 réplicas de 2016 ya se probó: en un experimento, el efe | aplicado |
+| 2027-01-01 | lectura | F-1122 | ficha → resumen | aplicado |
+| 2027-01-01 | lectura | F-1518 | sin_dato → resumen | aplicado |
+| 2027-01-01 | cita | F-1504 | revista (The Review of Economics and Statistics, 2025) y DOI 10.1162/rest_a_01582, verificados contra el resumen oficial en OpenAlex | aplicado |
+| 2027-01-01 | nodo | F-1663 | retencion-cuentas-corporativas-salud: Lo difícil de buscar y comparar seguros de salud de grupo en EE. UU. sube la prima y también la rotación: 64% más en la  | aplicado |
+| 2027-01-01 | nodo | F-1664 | retencion-cuentas-corporativas-salud: La concentración de aseguradoras no les cuesta igual a todos los empleadores: tras fusiones en EE. UU., la prima subió p | aplicado |
+| 2027-01-01 | nodo | F-1122 | transicion-venta-fria-a-opt-in: En 166 estudios de 34 países, preocuparse por la privacidad no predijo usar menos las redes sociales, pero sí usar menos | aplicado |
+| 2027-01-01 | cita | F-718 | DOI 10.1016/j.obhdp.2022.104149 y número de artículo 104149, verificados contra el registro oficial (página de la revista vía OpenAlex) | aplicado |

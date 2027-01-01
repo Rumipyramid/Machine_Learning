@@ -36,7 +36,7 @@
 | 26 | Ante El Niño, quien compra el paramétrico es la caja; la liquidez del hogar sigue sin cubrir | 2026-12-28 | **Cae en parte:** el comprador real es la caja, que cubre su cartera (N-7), y nada muestra que el pago llegue al hogar. Atar el seguro al préstamo bajó 13 puntos la toma en Malaui (F-1552) y en Ghana solo movió las aprobaciones (F-1553). Lo que mueve la compra es cuándo se paga: 72% frente a 5% (F-1551). Media → Baja en que el canal solo lleve liquidez al hogar. P32 |
 | 27 | Las muestras sintéticas generadas por LLM sirven para ordenar hipótesis, no para estimar e | 2026-12-27 | **Cae en parte:** ordenar hipótesis queda probado en encuestas de EE. UU. (*Nature*, F-1545), pero «no estiman efectos» era demasiado redondo: un modelo que pronostica desde el plan del estudio falla por 0,053 desviaciones estándar en la mediana (F-1546, preprint). Simular personas sí sigue flojo: el parecido no predice el acierto (F-1547) y 72% de las coincidencias las lograba el cero (F-1548). Calibrar no es la única vía (F-1549). Alta en ordenar; Media en que ningún uso estime el tamaño; Baja en seguros y Perú; P31 |
 | 28 | En lealtad y gamificación retail, lo que mueve la compra es el programa bien diseñado, no  | — | — |
-| 29 | En salud empresarial la cuenta se queda por inercia, no por satisfacción | — | — |
+| 29 | En salud empresarial la renta viene de que comparar es difícil, no de que el cliente sea inerte | 2027-01-01 | **Cae en parte:** la dificultad para comparar sube la prima y también la rotación (+64%, F-1663), así que cobrar de más no exige que el cliente se quede. En EE. UU. cambiar no es tan raro (F-1504, ya arbitrado). En Perú sí lo es (F-1513), sin causa probada. La concentración castiga a la empresa mediana y favorece a la grande (F-1664). Media-baja → Baja en la inercia; P35 |
 
 ## Registro
 
@@ -363,3 +363,10 @@
   Positiva, microfinancieras y fondos de cooperación (N-18), señal de que la vía es colectiva y de que ya no está libre. Error propio: di «Alta» a la jugada con dos fuentes que no miden demanda de
   hogares (F-163 y F-164). Límites: F-1660 es un modelo, no un experimento, y F-1661 es teoría; ambos leídos por el resumen oficial; el dato turco, por búsqueda; no hay estudio de precio en Perú.
   Veredicto: cae en parte. Confianza: Alta → Media en el paramétrico sísmico, solo colectivo; Baja en la venta individual. Predicción asociada: P34.
+
+- **2027-01-01 · tesis 29 (la cuenta de salud empresarial y la inercia).** Contraevidencia buscada: mercados de grupo donde la empresa sí cambia de aseguradora, y otras causas de que se quede. En el
+  ledger: F-1504 ya daba solo 54% de retención y F-1514, la regla de votación. En la web: la dificultad para buscar y comparar sube la prima y también 64% la rotación (F-1663), lo contrario de lo que yo
+  suponía; y F-1504 ya se publicó en *The Review of Economics and Statistics*. A favor: en Perú solo 2,7% de las empresas cambió de EPS (F-1513) y el Indecopi señala lo difícil de comparar y las fricciones del
+  traspaso. Nuevo: la concentración sube la prima de las medianas y baja la de las grandes (F-1664). Error propio: puse en el título una causa que ninguna fuente mide, y traté «se queda» y «paga de más» como si fueran
+  lo mismo. Límites: F-1663 usa datos de 1997; las cifras de F-1664 son del buscador; todo es de EE. UU.; el informe del Indecopi y el proyecto de SUSALUD (F-1665) no se abrieron. Veredicto: cae en parte.
+  Confianza: Media-baja → Baja en la inercia; Media en la dificultad para comparar. Predicción asociada: P35.

@@ -1361,7 +1361,7 @@ al que ya entraba; el recordatorio trae al que no. En una app de encuestas, el j
 juego rinde menos (F-1559, 🔵B, observacional). El titular sigue en pie para la compra en retail.
 - **Actualizado:** 2026-12-30
 
-### 29. En salud empresarial la cuenta se queda por inercia, no por satisfacción — y esa inercia es una renta que el regulador peruano ya empezó a mirar
+### 29. En salud empresarial la renta viene de que comparar es difícil, no de que el cliente sea inerte — y el regulador peruano ya empezó a mirarla
 Cambiar de aseguradora de grupo es raro y caro. En Massachusetts, el empleador casi no reacciona al precio de su aseguradora
 actual y sí al de las demás; el costo de cambiar se estima cerca de la mitad de la prima (F-1503). En Perú, solo 2,7% de las
 empresas cambió de EPS entre 2024 y 2025, y dos EPS concentran cerca del 91% de los aportes (F-1513). El precio es lo peor
@@ -1378,8 +1378,18 @@ cuenta. Es barato, le da a recursos humanos con qué defender la compra y prepar
 (instinto razonado, sin prueba causal).
 - **Evidencia:** F-1503 y F-1504 (🟡C, documentos de trabajo de EE. UU.), F-1513 (🟠D, prensa sobre informe oficial), F-1511 (🟢A,
   leída por nota de Stanford), F-1514 (🟠D)
-- **Confianza:** Media en que cambiar es raro en Perú; Media-baja en que la causa sea inercia y no reglas o conformidad.
-- **Actualizado:** 2026-12-25
+- **[Reto 2027-01-01: cae en parte]** El título decía «se queda por inercia, no por satisfacción». No tengo prueba de ninguna de las dos
+  mitades, así que lo cambié. **Lo que cae:** que cambiar sea raro en general y que la renta salga de que el cliente se queda. En EE. UU., la
+  dificultad para comparar sube la prima y también la rotación, 64% en la póliza promedio (F-1663, 🟢A, modelo con datos de 1997). Un
+  mercado puede cobrar de más y perder clientes a la vez. El 54% de retención de F-1504 ya salió en revista arbitrada y su resumen también habla de
+  cambios entre aseguradoras. **Lo que aguanta:** en Perú casi nadie se mueve (2,7% de las empresas, F-1513), y el Indecopi culpa a lo difícil
+  de comparar y a las fricciones del traspaso. **Lo nuevo:** la concentración no le cuesta igual a todos; sube la prima de las empresas
+  medianas y baja la de las grandes (F-1664, 🟢A, EE. UU.). **Jugada corregida:** el reporte de renovación debe traer primas, copagos y red en un
+  formato que se pueda comparar, y empezar por la empresa mediana, que negocia peor (instinto para Perú). SUSALUD ya puso a comentarios un
+  reglamento nuevo para elegir EPS (F-1665, texto sin leer): quien viva de la confusión tiene fecha de caducidad.
+- **Confianza:** Media en que cambiar es raro en Perú; Media en que la renta viene de lo difícil de comparar; **Baja** (antes Media-baja) en que la
+  causa sea inercia del cliente y no reglas, votación o conformidad.
+- **Actualizado:** 2027-01-01
 
 ## 💰 Oportunidades
 
@@ -1752,11 +1762,11 @@ cuenta. Es barato, le da a recursos humanos con qué defender la compra y prepar
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 436 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 439 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 431 débiles,
+> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 434 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1795,10 +1805,10 @@ Un salto sobre el peor año mide la base. Dos tasas del mismo mercado suelen med
 ### 5. Asociación no es efecto: buscar la selección y el contrafactual
 Clientes leales que se afilian solos, canjes de quien ya gastaba, pilotos escalonados que no controlan la tendencia del tiempo y paneles que comparan estímulos distintos: muchas cifras de impacto son selección o diseño, no efecto. Cuando dos análisis serios del mismo dato discrepan, lo honesto es decir «en disputa».
 **Cómo se usa:** ¿Con quién se compara y quién no recibió la intervención? Sin contrafactual creíble, la cifra es un techo, no un efecto.
-- **Casos (21):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393, 399, 403, 411, 414, 415, 421, 430, 436
+- **Casos (22):** 15, 55, 71, 87, 180, 218, 269, 338, 375, 380, 384, 391, 393, 399, 403, 411, 414, 415, 421, 430, 436, 439
 - **Fuentes más sólidas:** F-59 (A), F-237 (A), F-420 (A), F-434 (A), F-514 (A), F-646 (A)
-- **Solidez:** provisional — 0 de 21 casos con lectura completa
-- **Último caso:** 436 (2026-12-31)
+- **Solidez:** provisional — 0 de 22 casos con lectura completa
+- **Último caso:** 439 (2027-01-01)
 
 ### 6. Laboratorio, campo y negocio son tres pruebas distintas
 Un efecto robusto con estímulos estilizados (señuelos en tablas, manos en agua fría, milisegundos) puede desaparecer cuando el cliente vive el producto o cuando la decisión tiene consecuencia real. La disposición simulada sobreestima la real, y un estudio en una sola empresa puede ser riguroso por dentro y no viajar.
@@ -1827,10 +1837,10 @@ Los marcos con nombre propio (CFIR, design thinking, cognición encarnada), las 
 ### 9. Informar no convierte: la estructura y la tarea sí
 Explicar mejor sube la comprensión, no la compra, y el fracaso de la divulgación se repite en muchas industrias. Lo que mueve la conducta es estructurar la comparación o hacer que el cliente opere con sus propios números. Cuando conviene que el cliente escrute antes de decidir, la fricción deliberada sirve más que la claridad.
 **Cómo se usa:** Si la palanca propuesta es «explicar mejor», preguntar qué conducta cambia y con qué evidencia.
-- **Casos (13):** 4, 44, 52, 63, 73, 88, 117, 150, 164, 176, 378, 387, 402
+- **Casos (14):** 4, 44, 52, 63, 73, 88, 117, 150, 164, 176, 378, 387, 402, 438
 - **Fuentes más sólidas:** F-3 (A), F-6 (A), F-9 (A), F-10 (A), F-19 (A), F-225 (A)
-- **Solidez:** provisional — 0 de 13 casos con lectura completa
-- **Último caso:** 402 (2026-12-19)
+- **Solidez:** provisional — 0 de 14 casos con lectura completa
+- **Último caso:** 438 (2027-01-01)
 
 ### 10. Los sesgos existen, pero su tamaño depende del menú, del cliente y de la moneda
 El ancla, el efecto certeza, el encuadre, la aversión a la pérdida, el sesgo del presente y la comparación por proporción operan, pero sin magnitud fija. Cambian con el tiempo para decidir, con lo que sabe el cliente, con el rango de opciones mostrado y con si se mide en dinero o en esfuerzo. Un aviso de que la cifra es «referencial» no neutraliza el ancla.
@@ -1859,10 +1869,10 @@ Los puntos, niveles, premios y juegos mueven la compra mientras duran, sobre tod
 ### 13. La confianza se juega en el momento del dato, no en la encuesta de actitud
 La desconfianza a veces es un vacío de información y no un juicio formado. La actitud declarada hacia la privacidad no predice la conducta de compartir datos; pedirlos en pasos sube la divulgación sin cambiar la confianza. El consentimiento comercial se puede retirar a mitad de la llamada.
 **Cómo se usa:** Medir la conducta real en el flujo y tratar cada pedido de datos y cada contacto como un permiso revocable.
-- **Casos (10):** 29, 37, 41, 54, 67, 89, 98, 133, 157, 178
+- **Casos (11):** 29, 37, 41, 54, 67, 89, 98, 133, 157, 178, 437
 - **Fuentes más sólidas:** F-142 (A), F-143 (A), F-144 (A), F-176 (A), F-241 (A), F-251 (A)
-- **Solidez:** provisional — 0 de 10 casos con lectura completa
-- **Último caso:** 178 (2026-10-06)
+- **Solidez:** provisional — 0 de 11 casos con lectura completa
+- **Último caso:** 437 (2027-01-01)
 
 ### 14. En la influencia social, la situación manda más que el carácter
 La conformidad, la obediencia y el efecto espectador existen, pero cambian con un aliado que discrepa, con el primer «no» de la víctima, con la cultura, con la época y con un liderazgo que da una causa. Las cifras famosas suelen ser de una sola condición: la obediencia promedio de Milgram fue 43,6%, no 65%.
@@ -2067,3 +2077,5 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
   seguros (guardia en orden) y citas de F-564 y F-1497. Avisos: F-564 aplicado en parte y F-685 a autorización; 2 nuevos.
 - **2026-12-31** — Ledger sin cambios al empezar. Reto a la tesis 4 (seguro contra sismos): **cae en parte**; el freno es el precio, el paramétrico puede no pagar aunque haya daño y La Positiva ya está en un piloto (entran F-1660 a F-1662, N-18 y N-19); Alta → Media, solo vía colectiva; P34.
   Casos 434-436 (F-47, F-1408, F-1476), débiles. A Mu: 3 aportes, guardia en orden (seguros en Perú, modelos de seguros, fenómenos psicológicos). Avisos: F-699 aplicado y F-573 descartado; 3 nuevos.
+- **2027-01-01** — Ledger sin cambios al empezar. Reto a la tesis 29 (cuentas de salud empresarial): **cae en parte**; la renta viene de lo difícil de comparar, no de una inercia probada (entran F-1663 a F-1665); Media-baja → Baja en la inercia; P35.
+  Casos 437-439 (F-1122, F-1518, F-1448), débiles. A Mu: F-1122 y F-1518 leídas por resumen, 3 aportes (dos a retención de cuentas, uno a datos y opt-in). Avisos: F-718, uno aplicado y otro a autorización; F-1504 ya está arbitrado; 5 nuevos.

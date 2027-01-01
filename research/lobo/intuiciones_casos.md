@@ -7125,3 +7125,30 @@ F-1476 (Shepard y Wagner, *American Economic Review*, 2025). Massachusetts dejó
 - **Conexión razonada, no forzada:** precisa el matiz de la tesis 7: un trámite filtra, y aquí se ve a quién. Es un mercado subsidiado de EE. UU.; en seguros con prima según riesgo el efecto puede ser menor (instinto). No cambia confianzas.
 - **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
 - **Lectura:** débil
+
+### 437. El cliente preocupado no se va: se calla
+F-1122 (Baruh, Secinti y Cemalcilar, *Journal of Communication*, 2017). Metaanálisis de 166 estudios en 34 países, con 75.269 personas. Preocuparse por la privacidad no predice usar menos las redes sociales. Sí va con usar menos servicios en línea, compartir menos datos y protegerse más.
+**Heurística:** no medir la desconfianza por los que se van. Medirla por el campo en blanco: el cliente sigue adentro y deja de contar.
+- **Fuente:** F-1122 (🟢A según el ledger; metaanálisis de asociaciones, no de causas)
+- **Leído a fondo:** 2027-01-01 (resumen oficial completo en OpenAlex; el artículo no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** precisa la tesis 13: pedir datos por pasos puede subir el avance y esconder el silencio. La ficha dice 37 estudios y el resumen, 166; queda como aviso. No cambia confianzas.
+- **Heurística madre:** 13 (La confianza se juega en el momento del dato, no en la encuesta de actitud)
+- **Lectura:** débil
+
+### 438. El autoservicio se estrena con un cliente listo
+F-1518 (Meuter, Bitner, Ostrom y Brown, *Journal of Marketing*, 2005). Estudia la primera vez que alguien usa un autoservicio cuando también puede pedir una persona. Saber qué le toca hacer, querer hacerlo y poder hacerlo median entre las características de la tecnología y el uso.
+**Heurística:** antes de rediseñar el portal, hacer tres preguntas sobre el cliente: ¿sabe qué le toca?, ¿gana algo?, ¿le sale a la primera? La que falle dice dónde poner la plata.
+- **Fuente:** F-1518 (🟢A según el ledger; encuesta, no experimento)
+- **Leído a fondo:** 2027-01-01 (resumen oficial completo en OpenAlex; el artículo no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** va con la tesis 16: lo directo gana en lo estándar si el cliente llega preparado. El resumen dice que la preparación *media*, no que le gane a la tecnología, como resume la ficha. Es de 2005, antes del celular. No cambia confianzas.
+- **Heurística madre:** 9 (Informar no convierte: la estructura y la tarea sí)
+- **Lectura:** débil
+
+### 439. Más demanda y menos aseguradoras
+F-1448 (Araújo y Silva, *Ciência & Saúde Coletiva*, 2018). Entre 2003 y 2014, en Brasil subieron la cobertura y la siniestralidad, y bajó el número de operadoras de salud. Los autores ven la siniestralidad como una de las causas posibles y también señalan la regulación. Advierten que el mercado va hacia un oligopolio.
+**Heurística:** un mercado que crece no paga a todos. Antes de entrar por el tamaño de la demanda, contar cuántos competidores salieron mientras crecía.
+- **Fuente:** F-1448 (🟢A según el ledger; estudio descriptivo de series de tiempo)
+- **Leído a fondo:** 2027-01-01 (ficha y resumen oficial en OpenAlex; el artículo no abre desde el entorno; lectura débil, declarada)
+- **Conexión razonada, no forzada:** va con el reto de hoy a la tesis 29: la concentración que deja esa salida no le cuesta igual a la empresa mediana que a la grande (F-1664, EE. UU.). Son tendencias que coinciden, no causa probada. No cambia confianzas.
+- **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
+- **Lectura:** débil

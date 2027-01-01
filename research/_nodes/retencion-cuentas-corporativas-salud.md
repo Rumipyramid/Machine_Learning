@@ -135,6 +135,13 @@ cotización de la competencia y al pago del corredor.
   EPS y se leyó por prensa.
 - No se encontró ningún experimento sobre qué acción de servicio retiene una cuenta de salud corporativa.
 
+## 🐺 Aportes de El Lobo
+
+> Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.
+
+- **2027-01-01 · F-1663 (A) · leído en resumen oficial:** Lo difícil de buscar y comparar seguros de salud de grupo en EE. UU. sube la prima y también la rotación: 64% más en la póliza promedio, según un modelo con datos de 1997. Cobrar de más no exige que el cliente se quede, y con más rotación la aseguradora tiene menos motivo para invertir en la salud del afiliado.
+- **2027-01-01 · F-1664 (A) · leído en resumen oficial:** La concentración de aseguradoras no les cuesta igual a todos los empleadores: tras fusiones en EE. UU., la prima subió para las empresas medianas y bajó para las grandes.
+
 ## Conexiones
 
 - [[salud-colectiva-que-funciona|Salud colectiva: qué funciona en seguros de grupo]] — qué intervenciones de salud bajan

@@ -1,7 +1,7 @@
 {
  "_nota": "Metadatos de calidad de cada ficha de research/fuentes/codice.md. Los genera research/grafo/fichas_meta.py: todo campo que no esté en 'revisado' lo calculó una regla por palabras clave y puede estar mal. Para fijar un valor a mano, edítalo y agrega el nombre del campo a 'revisado'; prellenar no lo vuelve a tocar.",
  "version": 1,
- "generado": "2026-12-31",
+ "generado": "2027-01-01",
  "fichas": {
   "F-1": {
    "lectura": "completa",
@@ -16255,7 +16255,7 @@
    "revisado": []
   },
   "F-1120": {
-   "lectura": "sin_dato",
+   "lectura": "ficha",
    "contexto": "global",
    "temas": [
     "seguros",
@@ -16285,7 +16285,7 @@
    "revisado": []
   },
   "F-1122": {
-   "lectura": "sin_dato",
+   "lectura": "resumen",
    "contexto": "global",
    "temas": [
     "conducta"
@@ -16296,7 +16296,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'resumen' registrada por El Lobo el 2027-01-01."
   },
   "F-1123": {
    "lectura": "resumen",
@@ -17503,7 +17507,7 @@
    "revisado": []
   },
   "F-1202": {
-   "lectura": "sin_dato",
+   "lectura": "ficha",
    "contexto": "global",
    "temas": [
     "seguros",
@@ -17692,7 +17696,7 @@
    "revisado": []
   },
   "F-1215": {
-   "lectura": "sin_dato",
+   "lectura": "ficha",
    "contexto": "global",
    "temas": [
     "seguros"
@@ -19136,7 +19140,7 @@
    "revisado": []
   },
   "F-1392": {
-   "lectura": "sin_dato",
+   "lectura": "ficha",
    "contexto": "peru",
    "temas": [
     "seguros"
@@ -21071,7 +21075,7 @@
    "revisado": []
   },
   "F-1518": {
-   "lectura": "sin_dato",
+   "lectura": "resumen",
    "contexto": "global",
    "temas": [
     "seguros"
@@ -21082,7 +21086,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'resumen' registrada por El Lobo el 2027-01-01."
   },
   "F-1519": {
    "lectura": "sin_dato",
@@ -22628,7 +22636,7 @@
    ]
   },
   "F-1647": {
-   "lectura": "sin_dato",
+   "lectura": "ficha",
    "contexto": "global",
    "temas": [
     "salud",
@@ -22775,11 +22783,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31."
+   ]
   },
   "F-1656": {
    "lectura": "completa",
@@ -22795,11 +22803,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31."
+   ]
   },
   "F-1657": {
    "lectura": "completa",
@@ -22815,11 +22823,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31."
+   ]
   },
   "F-1658": {
    "lectura": "completa",
@@ -22835,11 +22843,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31."
+   ]
   },
   "F-1659": {
    "lectura": "completa",
@@ -22854,11 +22862,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31."
+   ]
   },
   "F-1660": {
    "lectura": "completa",
@@ -22873,12 +22881,12 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31.",
    "revisado": [
     "contexto",
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31."
+   ]
   },
   "F-1661": {
    "lectura": "completa",
@@ -22892,11 +22900,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31."
+   ]
   },
   "F-1662": {
    "lectura": "completa",
@@ -22910,11 +22918,56 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31.",
    "revisado": [
     "lectura",
     "nota"
+   ]
+  },
+  "F-1663": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "salud"
    ],
-   "nota": "Lectura 'completa' por pedido de lectura de Pregúntale a Mu el 2026-12-31."
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1664": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "seguros",
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1665": {
+   "lectura": "sin_dato",
+   "contexto": "peru",
+   "temas": [
+    "seguros",
+    "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
   }
  }
 }

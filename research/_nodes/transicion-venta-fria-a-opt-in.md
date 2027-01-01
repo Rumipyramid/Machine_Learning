@@ -4,7 +4,7 @@
 
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-07-14 · Última actualización: 2026-12-31 · Versión: v1.0
+> Fecha de elaboración: 2026-07-14 · Última actualización: 2027-01-01 · Versión: v1.0
 > Origen: `/trinidad` — investigación de 360° (empírica + social + negocio)
 
 ---
@@ -410,6 +410,12 @@ Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada l
 - **F-1393:** Indecopi multó en primera instancia a Interbank con 74,88 UIT por comunicaciones comerciales sin consentimiento; es apelable (2026; 🟡 C; fragmento). Junto con la de BBVA, las multas reales quedan muy por debajo del tope de 450 UIT.
 - **F-1394:** La publicidad personalizada persuade algo más que la genérica, por la relevancia percibida y no por la intrusión; funciona mejor con datos reales de la persona (Yeo, Chu y Li, 2025; 🟢 A; fragmento).
 - **F-1395:** Un metaanálisis no encuentra que personalizar demasiado hunda la persuasión: la persuasión sube con el grado de personalización (2026; 🔵 B; fragmento). Autores y moderadores sin confirmar.
+
+## 🐺 Aportes de El Lobo
+
+> Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.
+
+- **2027-01-01 · F-1122 (A) · leído en resumen oficial:** En 166 estudios de 34 países, preocuparse por la privacidad no predijo usar menos las redes sociales, pero sí usar menos servicios en línea y compartir menos información: la desconfianza se ve más en el dato que falta que en el cliente que se va. Es asociación, no causa.
 
 ## Conexiones
 
