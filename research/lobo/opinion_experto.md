@@ -1351,15 +1351,21 @@ funciona: cambiar la forma de preguntar llevó a consumidores sintéticos a 90% 
 - **Confianza:** Alta en que sirven para ordenar hipótesis (sube el 2026-12-27, F-1545; encuestas de EE. UU.); Media-alta en que simular personas no estima bien el tamaño ni los segmentos; Media en que ningún uso de estos modelos lo estime (baja, F-1546); Media en que calibrar sea el camino principal; Baja en seguros y en Perú, sin prueba directa.
 - **Actualizado:** 2026-12-27
 
-### 28. En lealtad y gamificación retail, lo que mueve la compra es el programa bien diseñado, no el juego — y en Perú y LatAm no hay una sola prueba causal
+### 28. En lealtad, el premio mueve la conducta que premia mientras está prendido; que deje valor nuevo hay que probarlo — y en América Latina ya hay pruebas causales, pero en bancos y ahorro, no en seguros ni en retail peruano (reformulada el 2027-01-02)
 El node `lealtad-gamificacion-recompensas-retail.md` (F-1066 a F-1110) deja un cuadro corto. El meta-análisis de 429 efectos (F-1068, 🟢A) confirma que los programas de lealtad mueven la compra más que la actitud. Pero al corregir la autoselección de los miembros, el efecto sobre la cuota de gasto es unas 7 veces menor que el ingenuo (F-1069, clásico de 2007). Un programa de umbral subió ventas de tienda ~6% durante 8 semanas (F-1075, leído solo por secundaria). El único experimento fuerte de gamificación (F-1071, centro comercial de Asia) dio +21-23% con insignias y tablas, y el efecto sobrevivió al retiro; el cupón subió más pero se apagó. En supermercado, el único campo aleatorizado dio nulo (F-1082). Los rediseños que quitan valor al cliente generan rechazo (Starbucks 2016 y 2026, F-1087 a F-1091) y las cifras de éxito de las empresas son correlaciones (F-1097, F-1098, 🔴E/🟡C). En Perú y LatAm solo hay prensa e intenciones declaradas (Mifarma, Cencosud, Falabella; F-1099 a F-1101, 🟠D). **Jugada:** si RIMAC o un aliado de farmacia/retail va a premiar conductas (renovar, chequeos, uso de beneficios), tratarlo como hipótesis a testear con grupo control propio y medir margen y retiro del premio; no importar el +21% de Asia como proyección. Nunca citar el 6% ni los porcentajes de F-1075 hacia fuera sin abrir el original. **Instinto (sin fuente en el ledger):** en seguros el premio por conducta choca con la selección adversa y con el riesgo de debilitar la motivación de quien ya cumplía; la entrada 6 de Intuición apunta a lo mismo.
-- **Evidencia:** F-1068, F-1069, F-1071, F-1082 (🟢A, arbitrados); F-1075 (🟢A, solo secundaria); F-1084 (🟡C); F-1087 a F-1091, F-1099 a F-1101 (🟠D/🔴E)
-- **Confianza:** Media-baja (la dirección la sostienen cuatro fuentes A, pero casi todas se leyeron por resumen y la mejor prueba de gamificación es un solo experimento; sin dato de Perú).
+**[Reto 2027-01-02]** La versión anterior decía que mueve el programa y no el juego, y que en América Latina no había una sola prueba causal. Las dos frases caen.
+- **El juego sí mueve:** un banco latinoamericano apagó 50 días su módulo de ruletas, sorteos y puntos, y cayeron los ingresos a la app, los pagos de servicios y los pagos puntuales de préstamos (F-1666, 🟢A; cifras vistas por buscador). Al apagarlo se fue el efecto, al revés que en el centro comercial de Asia (F-1071).
+- **Mover no es sumar:** en Colombia, con 387.000 trabajadores, los sorteos cambiaron la fecha del depósito y casi no el ahorro total, y desplazaron seguros de vida e invalidez (F-1668, 🟡C). En México, un sorteo de dos meses sí trajo clientes nuevos y ahorro por 2 a 3 años (F-1669, 🟡C). En un minorista chileno, el canje con efectivo subió los canjes y bajó las compras siguientes (F-1670, 🔵B).
+- **Dónde está la plata:** un programa simple, sin niveles, vale sobre todo porque el cliente se queda, no porque gaste más en cada visita (F-1667, 🟢A).
+
+**Jugada corregida:** premiar lo que de verdad falta (el cliente nuevo, la renovación), no lo que el cliente ya iba a hacer. Medir el total de 12 meses y no el mes del premio, vigilar si el cliente suelta otra cobertura y presupuestar el apagado antes de prender. Lo de la renovación en seguros es instinto: ninguna de estas pruebas la mide.
+- **Evidencia:** F-1068, F-1069, F-1071, F-1082 (🟢A, arbitrados); F-1075 (🟢A, solo secundaria); F-1084 (🟡C); F-1087 a F-1091, F-1099 a F-1101 (🟠D/🔴E); F-1666, F-1667 (🟢A), F-1670 (🔵B), F-1668, F-1669 (🟡C)
+- **Confianza:** Media en que el premio mueve la conducta premiada mientras dura; Baja en que deje valor nuevo, y Baja en seguros y en el Perú (sin dato propio; casi todo leído por resumen o buscador).
 **[Ledger 2026-12-30]** Aparece la primera prueba causal peruana de una mecánica de juego, aunque en escuelas y no en retail: con 60.000
 alumnos, mostrar rachas y mandar recordatorios personalizados subió el uso de una plataforma de matemáticas (F-1558, 🔵B). Las rachas mueven
 al que ya entraba; el recordatorio trae al que no. En una app de encuestas, el juego subió uso y valor, pero quien se queda pegado al
-juego rinde menos (F-1559, 🔵B, observacional). El titular sigue en pie para la compra en retail.
-- **Actualizado:** 2026-12-30
+juego rinde menos (F-1559, 🔵B, observacional). En retail peruano sigue sin haber prueba.
+- **Actualizado:** 2027-01-02
 
 ### 29. En salud empresarial la renta viene de que comparar es difícil, no de que el cliente sea inerte — y el regulador peruano ya empezó a mirarla
 Cambiar de aseguradora de grupo es raro y caro. En Massachusetts, el empleador casi no reacciona al precio de su aseguradora
@@ -1762,11 +1768,11 @@ cuenta. Es barato, le da a recursos humanos con qué defender la compra y prepar
 
 ## 🧠 Intuición acumulada
 
-> 24 heurísticas madre destiladas de 439 casos de lectura (detalle de cada caso en
+> 24 heurísticas madre destiladas de 442 casos de lectura (detalle de cada caso en
 > `research/lobo/intuiciones_casos.md`). Una tesis es una apuesta de negocio con evidencia y confianza;
 > una heurística madre es una regla de juicio que sirve para cualquier evaluación. **Solidez:** un caso
 > leído solo por búsqueda o resumen es *provisional*; una madre pasa a *firme* cuando al menos dos de
-> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 434 débiles,
+> sus casos vienen de lectura completa. Hoy: 2 casos de lectura completa, 437 débiles,
 > 3 sin dato. Sección generada con `python research/lobo/lobo.py madres`
 > a partir de `research/lobo/madres.json`: no editar a mano.
 
@@ -1845,10 +1851,10 @@ Explicar mejor sube la comprensión, no la compra, y el fracaso de la divulgaci�
 ### 10. Los sesgos existen, pero su tamaño depende del menú, del cliente y de la moneda
 El ancla, el efecto certeza, el encuadre, la aversión a la pérdida, el sesgo del presente y la comparación por proporción operan, pero sin magnitud fija. Cambian con el tiempo para decidir, con lo que sabe el cliente, con el rango de opciones mostrado y con si se mide en dinero o en esfuerzo. Un aviso de que la cifra es «referencial» no neutraliza el ancla.
 **Cómo se usa:** Usar el sesgo como dirección y medir su tamaño en la población propia.
-- **Casos (18):** 7, 34, 45, 46, 51, 70, 82, 196, 202, 274, 284, 304, 326, 331, 342, 345, 390, 433
+- **Casos (19):** 7, 34, 45, 46, 51, 70, 82, 196, 202, 274, 284, 304, 326, 331, 342, 345, 390, 433, 440
 - **Fuentes más sólidas:** F-121 (A), F-141 (A), F-175 (A), F-220 (A), F-221 (A), F-222 (A)
-- **Solidez:** provisional — 0 de 18 casos con lectura completa
-- **Último caso:** 433 (2026-12-30)
+- **Solidez:** provisional — 0 de 19 casos con lectura completa
+- **Último caso:** 440 (2027-01-02)
 
 ### 11. La experiencia se recuerda por el pico, el final y la comparación
 El cliente juzga una espera contra las que ya vivió y recuerda el pico y el cierre más que la duración. La forma de preguntar moldea lo que dice haber visto, y la repetición construye agrado, no comprensión.
@@ -1893,10 +1899,10 @@ La IA generativa sube mucho al novato y poco al experto, acelera tareas cerradas
 ### 16. Validar el algoritmo no es validar el servicio
 La exactitud técnica, el juicio de otra IA, un benchmark con pocos humanos o la satisfacción del usuario no prueban el resultado clínico ni el comercial. Un triaje puede fallar por exceso de cautela o por exceso de confianza, y la métrica principal del canal automático no iguala el valor completo del humano que reemplaza.
 **Cómo se usa:** Exigir varias métricas que no se mueven juntas, casos raros inyectados a propósito y evidencia de uso real.
-- **Casos (16):** 8, 20, 36, 40, 48, 58, 76, 83, 85, 90, 91, 125, 140, 169, 416, 432
+- **Casos (17):** 8, 20, 36, 40, 48, 58, 76, 83, 85, 90, 91, 125, 140, 169, 416, 432, 441
 - **Fuentes más sólidas:** F-50 (A), F-63 (A), F-147 (A), F-148 (A), F-150 (A), F-151 (A)
-- **Solidez:** provisional — 0 de 16 casos con lectura completa
-- **Último caso:** 432 (2026-12-30)
+- **Solidez:** provisional — 0 de 17 casos con lectura completa
+- **Último caso:** 441 (2027-01-02)
 
 ### 17. Una muestra sintética ordena hipótesis; no reemplaza a la persona
 Los modelos de lenguaje imitan el promedio, fallan con ciertos grupos, aplanan la dispersión, son más racionales que la gente, cambian con la versión y pueden estar recordando el examen. Además ya contaminan los paneles online: un agente aprueba casi todos los controles de atención.
@@ -1957,10 +1963,10 @@ Las cifras de retorno del diseño que más circulan no tienen fuente primaria. L
 ### 24. Probar si funciona y si se puede implementar, a la vez y antes de escalar
 Un piloto mide efectividad e implementación desde el primer día, y justifica por qué no usó el diseño más riguroso. Una validación pasada no es permanente. Un efecto chico vale la pena si el canal cuesta casi cero, y una réplica que se detiene temprano mide un indicador, no el resultado final.
 **Cómo se usa:** Antes del piloto, escribir qué resultado lo mata, qué resultado lo escala y cuándo se repite la prueba.
-- **Casos (13):** 10, 11, 23, 53, 72, 120, 122, 132, 145, 309, 362, 377, 381
+- **Casos (14):** 10, 11, 23, 53, 72, 120, 122, 132, 145, 309, 362, 377, 381, 442
 - **Fuentes más sólidas:** F-21 (A), F-54 (A), F-55 (A), F-56 (A), F-58 (A), F-110 (A)
-- **Solidez:** provisional — 0 de 13 casos con lectura completa
-- **Último caso:** 381 (2026-12-12)
+- **Solidez:** provisional — 0 de 14 casos con lectura completa
+- **Último caso:** 442 (2027-01-02)
 
 ## 📔 Bitácora
 
@@ -2079,3 +2085,5 @@ Un piloto mide efectividad e implementación desde el primer día, y justifica p
   Casos 434-436 (F-47, F-1408, F-1476), débiles. A Mu: 3 aportes, guardia en orden (seguros en Perú, modelos de seguros, fenómenos psicológicos). Avisos: F-699 aplicado y F-573 descartado; 3 nuevos.
 - **2027-01-01** — Ledger sin cambios al empezar. Reto a la tesis 29 (cuentas de salud empresarial): **cae en parte**; la renta viene de lo difícil de comparar, no de una inercia probada (entran F-1663 a F-1665); Media-baja → Baja en la inercia; P35.
   Casos 437-439 (F-1122, F-1518, F-1448), débiles. A Mu: F-1122 y F-1518 leídas por resumen, 3 aportes (dos a retención de cuentas, uno a datos y opt-in). Avisos: F-718, uno aplicado y otro a autorización; F-1504 ya está arbitrado; 5 nuevos.
+- **2027-01-02** — Ledger sin cambios al empezar. Reto a la tesis 28 (lealtad y juego): **cae en parte**; el juego sí mueve conducta mientras dura y América Latina ya tiene pruebas causales en bancos y ahorro (entran F-1666 a F-1670); Media-baja → Media en mover, Baja en dejar valor nuevo; P36.
+  Casos 440-442 (F-1121, F-1531, F-1482), débiles. A Mu: F-1531 leída por resumen, 3 aportes (dos a lealtad, uno a conducta humano-IA) y citas de F-1068 y F-1121. Avisos: F-1068 aplicado y F-683 a autorización; 5 nuevos.

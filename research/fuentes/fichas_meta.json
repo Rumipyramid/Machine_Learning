@@ -1,7 +1,7 @@
 {
  "_nota": "Metadatos de calidad de cada ficha de research/fuentes/codice.md. Los genera research/grafo/fichas_meta.py: todo campo que no esté en 'revisado' lo calculó una regla por palabras clave y puede estar mal. Para fijar un valor a mano, edítalo y agrega el nombre del campo a 'revisado'; prellenar no lo vuelve a tocar.",
  "version": 1,
- "generado": "2027-01-01",
+ "generado": "2027-01-02",
  "fichas": {
   "F-1": {
    "lectura": "completa",
@@ -16296,11 +16296,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'resumen' registrada por El Lobo el 2027-01-01.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'resumen' registrada por El Lobo el 2027-01-01."
+   ]
   },
   "F-1123": {
    "lectura": "resumen",
@@ -21086,11 +21086,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
+   "nota": "Lectura 'resumen' registrada por El Lobo el 2027-01-01.",
    "revisado": [
     "lectura",
     "nota"
-   ],
-   "nota": "Lectura 'resumen' registrada por El Lobo el 2027-01-01."
+   ]
   },
   "F-1519": {
    "lectura": "sin_dato",
@@ -21264,7 +21264,7 @@
    "revisado": []
   },
   "F-1531": {
-   "lectura": "sin_dato",
+   "lectura": "resumen",
    "contexto": "global",
    "temas": [
     "seguros",
@@ -21278,7 +21278,11 @@
    "preprint": false,
    "coyuntura": false,
    "revisar_antes": null,
-   "revisado": []
+   "revisado": [
+    "lectura",
+    "nota"
+   ],
+   "nota": "Lectura 'resumen' registrada por El Lobo el 2027-01-02."
   },
   "F-1532": {
    "lectura": "completa",
@@ -22960,6 +22964,78 @@
    "temas": [
     "seguros",
     "salud"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1666": {
+   "lectura": "fragmento",
+   "contexto": "latam",
+   "temas": [
+    "conducta",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1667": {
+   "lectura": "resumen",
+   "contexto": "global",
+   "temas": [
+    "conducta"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": false,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1668": {
+   "lectura": "resumen",
+   "contexto": "latam",
+   "temas": [
+    "seguros",
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1669": {
+   "lectura": "resumen",
+   "contexto": "latam",
+   "temas": [
+    "finanzas"
+   ],
+   "estado": "vigente",
+   "reemplazada_por": null,
+   "duplicado_de": null,
+   "preprint": true,
+   "coyuntura": false,
+   "revisar_antes": null,
+   "revisado": []
+  },
+  "F-1670": {
+   "lectura": "fragmento",
+   "contexto": "latam",
+   "temas": [
+    "diseno"
    ],
    "estado": "vigente",
    "reemplazada_por": null,

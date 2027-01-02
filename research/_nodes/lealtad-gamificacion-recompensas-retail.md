@@ -1,7 +1,7 @@
 # Gamificación, recompensas y lealtad en retail: qué intervenciones existen y qué efecto demostrado tuvieron
 
 > Documento de investigación. Fuente persistente y versionada en el repositorio.
-> Fecha de elaboración: 2026-10-15 · Última actualización: 2026-12-31 · Versión: **v1.0**
+> Fecha de elaboración: 2026-10-15 · Última actualización: 2027-01-02 · Versión: **v1.0**
 > Origen: `/trinidad` (pista empírica + social + negocio), rol *behavioral designer researcher*.
 > Fuentes en `research/fuentes/codice.md`: **F-1066 a F-1110** (empírica F-1066 a F-1086 · social F-1087 a F-1094 y F-1106 · negocio F-1095 a F-1105 y F-1107 a F-1110).
 > Pregunta permanente: **¿qué intervenciones de juego, recompensa y lealtad cambian de verdad lo que compra la gente, frente a un control creíble, y cuáles solo parecen funcionar?**
@@ -219,6 +219,13 @@
 Fichas que ya estaban en el registro de fuentes pero ningún nodo citaba. Cada línea dice qué sostiene la ficha, su rigor y cómo se leyó; ninguna se volvió a leer para esto.
 
 - **F-1102:** Falabella, Cencosud y Ripley sumaban más de US$60 millones de pasivo por puntos sin canjear en Chile: mide el costo contable del programa, no su efecto en la conducta (Diario Financiero, 2011; 🟠 D, prensa; solo la ficha).
+
+## 🐺 Aportes de El Lobo
+
+> Hallazgos que la rutina diaria de El Lobo agregó al leer una fuente. Cada línea dice el rigor y cómo se leyó; no reemplaza el análisis del nodo. Registro: `research/lobo/aportes_mu.md`.
+
+- **2027-01-02 · F-1668 (C) · leído en resumen oficial:** En Colombia, un experimento con 387.000 trabajadores (documento de trabajo) halló que los sorteos por ahorrar para la vejez cambiaron la fecha de los depósitos, pero casi no el ahorro total, y desplazaron seguros de vida e invalidez: el premio puede mover la conducta sin crear valor nuevo.
+- **2027-01-02 · F-1667 (A) · leído en resumen oficial:** Un programa de lealtad simple, sin niveles, puede subir de forma importante el valor del cliente a lo largo de su relación, y la mayor parte del beneficio viene de que se queda más tiempo: al evaluar un programa conviene medir la retención, no solo el gasto por compra.
 
 ## Conexiones
 

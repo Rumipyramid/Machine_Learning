@@ -75,3 +75,9 @@
 | 2027-01-01 | nodo | F-1664 | retencion-cuentas-corporativas-salud: La concentración de aseguradoras no les cuesta igual a todos los empleadores: tras fusiones en EE. UU., la prima subió p | aplicado |
 | 2027-01-01 | nodo | F-1122 | transicion-venta-fria-a-opt-in: En 166 estudios de 34 países, preocuparse por la privacidad no predijo usar menos las redes sociales, pero sí usar menos | aplicado |
 | 2027-01-01 | cita | F-718 | DOI 10.1016/j.obhdp.2022.104149 y número de artículo 104149, verificados contra el registro oficial (página de la revista vía OpenAlex) | aplicado |
+| 2027-01-02 | lectura | F-1531 | sin_dato → resumen | aplicado |
+| 2027-01-02 | cita | F-1068 | autora que faltaba (Anne-Maree O’Rourke), verificada contra el registro oficial de la revista en OpenAlex | aplicado |
+| 2027-01-02 | cita | F-1121 | DOI 10.1207/s15327957pspr0304_2, verificado contra el resumen oficial en Crossref | aplicado |
+| 2027-01-02 | nodo | F-1668 | lealtad-gamificacion-recompensas-retail: En Colombia, un experimento con 387.000 trabajadores (documento de trabajo) halló que los sorteos por ahorrar para la ve | aplicado |
+| 2027-01-02 | nodo | F-1667 | lealtad-gamificacion-recompensas-retail: Un programa de lealtad simple, sin niveles, puede subir de forma importante el valor del cliente a lo largo de su relaci | aplicado |
+| 2027-01-02 | nodo | F-1531 | conducta-humano-ia: El estudio de Science detalla que los 13 modelos evaluados, de nueve desarrolladores, abandonaron consejos médicos segur | aplicado |

@@ -463,3 +463,6 @@
 | F-1122 | 🟢 A | 2027-01-01 | Intuición 437 — privacidad: el preocupado no se va, comparte menos (resumen en OpenAlex; lectura débil) |
 | F-1518 | 🟢 A | 2027-01-01 | Intuición 438 — autoservicio: la preparación del cliente media el primer uso (resumen en OpenAlex; lectura débil) |
 | F-1448 | 🟢 A | 2027-01-01 | Intuición 439 — Brasil: más demanda y menos operadoras de salud (ficha y resumen en OpenAlex; lectura débil) |
+| F-1121 | 🟢 A | 2027-01-02 | Intuición 440 — pie en la puerta: varios procesos, unos suben y otros bajan la aceptación (resumen en OpenAlex; lectura débil) |
+| F-1531 | 🟢 A | 2027-01-02 | Intuición 441 — consejo médico: los 13 modelos cedieron ante la insistencia (resumen en OpenAlex; lectura débil) |
+| F-1482 | 🟢 A | 2027-01-02 | Intuición 442 — lista quirúrgica: muertes de 1,5% a 0,8%, sin grupo de control (resumen en OpenAlex; lectura débil) |

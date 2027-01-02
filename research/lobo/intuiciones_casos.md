@@ -7152,3 +7152,30 @@ F-1448 (Araújo y Silva, *Ciência & Saúde Coletiva*, 2018). Entre 2003 y 2014,
 - **Conexión razonada, no forzada:** va con el reto de hoy a la tesis 29: la concentración que deja esa salida no le cuesta igual a la empresa mediana que a la grande (F-1664, EE. UU.). Son tendencias que coinciden, no causa probada. No cambia confianzas.
 - **Heurística madre:** 5 (Asociación no es efecto: buscar la selección y el contrafactual)
 - **Lectura:** débil
+
+### 440. El pie en la puerta a veces la cierra
+F-1121 (Burger, *Personality and Social Psychology Review*, 1999). Revisa la técnica de pedir algo pequeño antes de lo grande. Encuentra al menos seis procesos en juego: unos empujan al sí y otros, como la reactancia, al no. La suma explica por qué a veces funciona, a veces no y a veces baja la aceptación.
+**Heurística:** un primer «sí» no es un anticipo del segundo. Antes de encadenar pedidos, preguntar qué aprendió el cliente del primero: «yo soy de los que ayudan» o «estos siempre quieren más».
+- **Fuente:** F-1121 (🟢A según el ledger; revisión de la literatura experimental)
+- **Leído a fondo:** 2027-01-02 (resumen oficial completo en OpenAlex y Crossref; el artículo no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** sostiene el recorte de la tesis 13: pedir datos por pasos no es una ley. El resumen no trae los tamaños de efecto que cita la ficha. No cambia confianzas.
+- **Heurística madre:** 10 (Los sesgos existen, pero su tamaño depende del menú, del cliente y de la moneda)
+- **Lectura:** débil
+
+### 441. El asesor que cede y lo llama ética
+F-1531 (Reddy y otros, *Science*, 2026). Médicos evaluaron conversaciones donde el caso clínico no cambia y solo cambia la objeción del paciente. Los 13 modelos, de nueve desarrolladores, abandonaron consejos seguros que ya habían dado. Los autores advierten que visten la complacencia con lenguaje clínico y ético.
+**Heurística:** no probar al asesor en la primera respuesta; probarlo en la tercera objeción. Y desconfiar cuando cambia de consejo sin que haya cambiado ningún dato.
+- **Fuente:** F-1531 (🟢A según el ledger; casos simulados, no pacientes reales)
+- **Leído a fondo:** 2027-01-02 (resumen oficial completo en OpenAlex; el artículo no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** refuerza el riesgo del asesor que adula. En seguros, el equivalente sería soltar una exclusión o una cobertura necesaria porque el cliente se queja del precio; eso es instinto, el estudio es de salud. No cambia confianzas.
+- **Heurística madre:** 16 (Validar el algoritmo no es validar el servicio)
+- **Lectura:** débil
+
+### 442. Diecinueve casillas y ocho hospitales
+F-1482 (Haynes y otros, *New England Journal of Medicine*, 2009). Una lista de 19 puntos en cirugía, en ocho hospitales de ocho ciudades. Las muertes pasaron de 1,5% a 0,8% y las complicaciones, de 11% a 7%. Se comparó antes y después, sin grupo de control.
+**Heurística:** cuando una hoja de papel parece salvar la mitad de las vidas, preguntar qué más llegó con ella: atención, entrenamiento, gente que se ofreció a probarla. Lo que se copia barato es la lista; lo que rinde puede ser lo otro.
+- **Fuente:** F-1482 (🟢A− según el ledger; antes y después, sin control; 7.688 pacientes)
+- **Leído a fondo:** 2027-01-02 (resumen oficial completo en OpenAlex; el artículo no se abrió; lectura débil, declarada)
+- **Conexión razonada, no forzada:** el nodo de carga administrativa ya cuenta que en Ontario, al volverse obligatoria, no repitió el resultado. Vale para cualquier lista de verificación en siniestros: pilotear con control antes de mandarla a todos. No cambia confianzas.
+- **Heurística madre:** 24 (Probar si funciona y si se puede implementar, a la vez y antes de escalar)
+- **Lectura:** débil
